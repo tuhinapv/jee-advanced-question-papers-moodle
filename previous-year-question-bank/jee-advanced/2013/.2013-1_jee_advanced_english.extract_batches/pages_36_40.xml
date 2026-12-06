@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_Q53 - Points where derivative of x sin pi x vanishes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x \sin \pi x\), \(x &gt; 0\). Then for all natural numbers \(n\), \(f'(x)\) vanishes at</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the function \(f(x) = x \sin(\pi x)\) for \(x &gt; 0\), and \(n\) is any natural number (\(n \in \{1, 2, 3, \dots\}\)). We need to determine the intervals in which \(f'(x) = 0\) has solutions.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x &gt; 0\) and \(n\) is a positive integer, \(\pi x &gt; 0\). The function \(f(x)\) is infinitely differentiable on \((0, \infty)\), and we analyze the sign and monotonicity of related functions on open intervals of the form \(\left(n, n + \frac{1}{2}\right)\) and \(\left(n + \frac{1}{2}, n + 1\right)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule of differentiation, \(f'(x) = \sin(\pi x) + \pi x \cos(\pi x)\). We also use the Intermediate Value Theorem and the strict monotonicity of continuous functions to count roots of equations.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Setting \(f'(x) = 0\) gives:<br/>\[\sin(\pi x) + \pi x \cos(\pi x) = 0\]<br/>If \(\cos(\pi x) = 0\), then \(\sin(\pi x) = \pm 1 \neq 0\), so \(\cos(\pi x)\) cannot be zero at a root of \(f'(x)\). Dividing by \(\cos(\pi x)\) yields:<br/>\[\tan(\pi x) = -\pi x\]<br/>Now consider the interval \(\left(n, n + \frac{1}{2}\right)\):<br/>For \(x \in \left(n, n + \frac{1}{2}\right)\), we have \(\pi x \in \left(n\pi, n\pi + \frac{\pi}{2}\right)\). In this interval, \(\tan(\pi x) &gt; 0\), whereas \(-\pi x &lt; 0\) because \(x &gt; 0\). Thus, \(\tan(\pi x) = -\pi x\) has no solution in \(\left(n, n + \frac{1}{2}\right)\).<br/>At the endpoints \(x = n\), \(x = n + \frac{1}{2}\), and \(x = n + 1\):<br/>\(f'(n) = n\pi (-1)^n \neq 0\),<br/>\(f'\left(n + \frac{1}{2}\right) = (-1)^n \neq 0\),<br/>\(f'(n + 1) = (n+1)\pi (-1)^{n+1} \neq 0\).<br/>Now consider the interval \(\left(n + \frac{1}{2}, n + 1\right)\). Define \(g(x) = \tan(\pi x) + \pi x\).<br/>As \(x \to \left(n + \frac{1}{2}\right)^+\), \(\tan(\pi x) \to -\infty\), so \(g(x) \to -\infty\).<br/>At \(x = n + 1\), \(g(n + 1) = \tan(\pi(n + 1)) + \pi(n + 1) = \pi(n + 1) &gt; 0\).<br/>Furthermore, \(g'(x) = \pi \sec^2(\pi x) + \pi &gt; 0\) for all \(x \in \left(n + \frac{1}{2}, n + 1\right)\), so \(g(x)\) is continuous and strictly increasing on this interval. By the Intermediate Value Theorem, \(g(x) = 0\) has a unique root in \(\left(n + \frac{1}{2}, n + 1\right)\).<br/>Since \(f'(x)\) does not vanish on \(\left(n, n + \frac{1}{2}\right]\) and vanishes at a unique point in \(\left(n + \frac{1}{2}, n + 1\right)\), it also vanishes at a unique point in the combined interval \((n, n + 1)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Every endpoint and subinterval of \((n, n + 1)\) has been accounted for. Therefore, for all natural numbers \(n\), \(f'(x)\) vanishes at a unique point in the interval \(\left(n + \frac{1}{2}, n + 1\right)\) and at a unique point in the interval \((n, n + 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>a unique point in the interval \(\left(n, n+\frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>a unique point in the interval \(\left(n+\frac{1}{2}, n+1\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>a unique point in the interval \((n, n+1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>two points in the interval \((n, n+1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_Q54 - Side lengths of rectangular sheet for maximum box volume</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A rectangular sheet of fixed perimeter with sides having their lengths in the ratio \(8 : 15\) is converted into an open rectangular box by folding after removing squares of equal area from all four corners. If the total area of removed squares is \(100\), the resulting box has maximum volume. Then the lengths of the sides of the rectangular sheet are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The rectangular sheet has a fixed perimeter with sides in the ratio \(8 : 15\). Equal squares are removed from all four corners to fold the sheet into an open rectangular box. The maximum volume occurs when the total area of the four removed squares is \(100\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the sides of the rectangular sheet be \(8x\) and \(15x\) for some constant \(x &gt; 0\). Let the side length of each removed corner square be \(y &gt; 0\). For a valid open box, we require \(2y &lt; 8x\), i.e., \(0 &lt; y &lt; 4x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The volume of the resulting open box is \(V(y) = y(15x - 2y)(8x - 2y)\). At a local maximum, \(\frac{dV}{dy} = 0\) and \(\frac{d^2V}{dy^2} &lt; 0\). The total area of the four removed squares is \(4y^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding the volume function with respect to \(y\) (treating \(x\) as fixed):<br/>\[V(y) = y(120x^2 - 46xy + 4y^2) = 4y^3 - 46xy^2 + 120x^2y\]<br/>Differentiating with respect to \(y\) and setting \(\frac{dV}{dy} = 0\):<br/>\[\frac{dV}{dy} = 12y^2 - 92xy + 120x^2 = 0\]<br/>\[3y^2 - 23xy + 30x^2 = 0\]<br/>\[(3y - 5x)(y - 6x) = 0\]<br/>Thus, \(y = \frac{5x}{3}\) or \(y = 6x\). Since \(y &lt; 4x\), \(y = 6x\) is rejected.<br/>Checking the second derivative at \(y = \frac{5x}{3}\):<br/>\[\frac{d^2V}{dy^2} = 24y - 92x = 24\left(\frac{5x}{3}\right) - 92x = 40x - 92x = -52x &lt; 0\]<br/>Hence, the volume is maximized at \(y = \frac{5x}{3}\).<br/>We are given that at maximum volume, the total area of the four removed squares is \(100\):<br/>\[4y^2 = 100 \implies y^2 = 25 \implies y = 5\]<br/>Substituting \(y = 5\) into \(y = \frac{5x}{3}\):<br/>\[5 = \frac{5x}{3} \implies x = 3\]<br/>Therefore, the side lengths of the rectangular sheet are \(8x = 8(3) = 24\) and \(15x = 15(3) = 45\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>With sides \(24\) and \(45\), the ratio is \(24 : 45 = 8 : 15\), and \(2y = 10 &lt; 24\), which is physically valid. Thus, the lengths of the sides of the rectangular sheet are \(24\) and \(45\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(24\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(32\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(45\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(60\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_Q55 - Points on line l2 at distance root 17 from intersection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A line \(l\) passing through the origin is perpendicular to the lines</p><p>\[l_1 : (3 + t)\hat{i} + (-1 + 2t)\hat{j} + (4 + 2t)\hat{k}, \quad -\infty &lt; t &lt; \infty\]</p><p>\[l_2 : (3 + 2s)\hat{i} + (3 + 2s)\hat{j} + (2 + s)\hat{k}, \quad -\infty &lt; s &lt; \infty\]</p><p>Then, the coordinate(s) of the point(s) on \(l_2\) at a distance of \(\sqrt{17}\) from the point of intersection of \(l\) and \(l_1\) is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(l\) passes through the origin \((0, 0, 0)\) and is perpendicular to both \(l_1\) and \(l_2\), where:<br/>\(l_1 : \vec{r}_1(t) = (3 + t)\hat{i} + (-1 + 2t)\hat{j} + (4 + 2t)\hat{k}\)<br/>\(l_2 : \vec{r}_2(s) = (3 + 2s)\hat{i} + (3 + 2s)\hat{j} + (2 + s)\hat{k}\)<br/>We need the coordinates of the point(s) on \(l_2\) at a distance \(\sqrt{17}\) from the intersection point of \(l\) and \(l_1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard 3D Cartesian coordinates and vector algebra. Let \(\vec{d}_1\) and \(\vec{d}_2\) be the direction vectors of \(l_1\) and \(l_2\), respectively.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A line perpendicular to two non-parallel lines has a direction vector parallel to \(\vec{d}_1 \times \vec{d}_2\). The Euclidean distance between two points \((x_1, y_1, z_1)\) and \((x_2, y_2, z_2)\) is \(\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the given equations, \(\vec{d}_1 = \hat{i} + 2\hat{j} + 2\hat{k}\) and \(\vec{d}_2 = 2\hat{i} + 2\hat{j} + \hat{k}\).<br/>The direction vector of \(l\) is:<br/>\[\vec{d} = \vec{d}_1 \times \vec{d}_2 = (2 - 4)\hat{i} - (1 - 4)\hat{j} + (2 - 4)\hat{k} = -2\hat{i} + 3\hat{j} - 2\hat{k}\]<br/>Since \(l\) passes through the origin, any point on \(l\) is \((-2\lambda, 3\lambda, -2\lambda)\) for \(\lambda \in \mathbb{R}\).<br/>At the intersection of \(l\) and \(l_1\):<br/>\[-2\lambda = 3 + t, \quad 3\lambda = -1 + 2t, \quad -2\lambda = 4 + 2t\]<br/>Equating the first and third expressions for \(-2\lambda\):<br/>\[3 + t = 4 + 2t \implies t = -1\]<br/>Substituting \(t = -1\) into \(-2\lambda = 3 + t\) gives \(-2\lambda = 2 \implies \lambda = -1\). Checking the second equation: \(3(-1) = -3\) and \(-1 + 2(-1) = -3\), which is consistent.<br/>Thus, the point of intersection of \(l\) and \(l_1\) is \(P = (2, -3, 2)\).<br/>Any point \(Q\) on \(l_2\) has coordinates \((3 + 2s, 3 + 2s, 2 + s)\). The squared distance \(PQ^2 = 17\) gives:<br/>\[(3 + 2s - 2)^2 + (3 + 2s - (-3))^2 + (2 + s - 2)^2 = 17\]<br/>\[(2s + 1)^2 + (2s + 6)^2 + s^2 = 17\]<br/>\[(4s^2 + 4s + 1) + (4s^2 + 24s + 36) + s^2 = 17\]<br/>\[9s^2 + 28s + 37 = 17 \implies 9s^2 + 28s + 20 = 0\]<br/>\[(9s + 10)(s + 2) = 0\]<br/>This yields \(s = -2\) or \(s = -\frac{10}{9}\).<br/>For \(s = -2\): \(Q = (3 + 2(-2), 3 + 2(-2), 2 + (-2)) = (-1, -1, 0)\).<br/>For \(s = -\frac{10}{9}\): \(Q = \left(3 - \frac{20}{9}, 3 - \frac{20}{9}, 2 - \frac{10}{9}\right) = \left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \((-1, -1, 0)\), distance squared from \((2, -3, 2)\) is \((-3)^2 + 2^2 + (-2)^2 = 9 + 4 + 4 = 17\). For \(\left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\), distance squared is \(\left(-\frac{11}{9}\right)^2 + \left(\frac{34}{9}\right)^2 + \left(-\frac{10}{9}\right)^2 = \frac{121 + 1156 + 100}{81} = \frac{1377}{81} = 17\). Both points satisfy the condition. Thus, the required points are \((-1, -1, 0)\) and \(\left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{7}{3}, \frac{7}{3}, \frac{5}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((-1, -1, 0)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((1, 1, 1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_Q56 - Coefficients of three consecutive terms in binomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The coefficients of three consecutive terms of \((1 + x)^{n+5}\) are in the ratio \(5 : 10 : 14\). Then \(n =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three consecutive binomial coefficients in the expansion of \((1 + x)^{n+5}\) are in the ratio \(5 : 10 : 14\). Here \(n\) is a non-negative integer such that \(n + 5 \ge 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m = n + 5\), and let the three consecutive terms be the \(r\)-th, \((r+1)\)-th, and \((r+2)\)-th terms, with coefficients \(\binom{m}{r-1}\), \(\binom{m}{r}\), and \(\binom{m}{r+1}\), where \(1 \le r \le m - 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The ratio of consecutive binomial coefficients is given by:<br/>\[\frac{\binom{m}{r}}{\binom{m}{r-1}} = \frac{m - r + 1}{r}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the first ratio \(\frac{\binom{m}{r}}{\binom{m}{r-1}} = \frac{10}{5} = 2\):<br/>\[\frac{m - r + 1}{r} = 2 \implies m - r + 1 = 2r \implies m + 1 = 3r\]<br/>Using the second ratio \(\frac{\binom{m}{r+1}}{\binom{m}{r}} = \frac{14}{10} = \frac{7}{5}\):<br/>\[\frac{m - r}{r + 1} = \frac{7}{5} \implies 5m - 5r = 7r + 7 \implies 5m - 7 = 12r\]<br/>Since \(3r = m + 1\), we have \(12r = 4(m + 1) = 4m + 4\). Substituting this into \(5m - 7 = 12r\):<br/>\[5m - 7 = 4m + 4 \implies m = 11\]<br/>Since \(m = n + 5\):<br/>\[n + 5 = 11 \implies n = 6\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(m = 11\), \(r = \frac{11 + 1}{3} = 4\). The three consecutive coefficients are \(\binom{11}{3} = 165\), \(\binom{11}{4} = 330\), and \(\binom{11}{5} = 462\). Dividing by \(33\) gives \(5 : 10 : 14\), which matches the given ratio. Therefore, \(n = 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_Q57 - Smaller number on two consecutive removed cards</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A pack contains \(n\) cards numbered from \(1\) to \(n\). Two consecutive numbered cards are removed from the pack and the sum of the numbers on the remaining cards is \(1224\). If the smaller of the numbers on the removed cards is \(k\), then \(k - 20 =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A pack has \(n\) cards numbered \(1, 2, \dots, n\). Two consecutive cards \(k\) and \(k + 1\) are removed, where \(k\) is a positive integer with \(1 \le k \le n - 1\). The sum of the numbers on the remaining \(n - 2\) cards is \(1224\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n\) and \(k\) are positive integers satisfying \(1 \le k \le n - 1\), and we seek the value of \(k - 20\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of the first \(n\) natural numbers is \(\sum_{i=1}^{n} i = \frac{n(n+1)}{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Removing the cards numbered \(k\) and \(k + 1\) reduces the total sum by \(k + (k + 1) = 2k + 1\). Thus:<br/>\[\frac{n(n+1)}{2} - (2k + 1) = 1224 \implies \frac{n(n+1)}{2} - 1224 = 2k + 1\]<br/>Since \(1 \le k \le n - 1\), the removed sum \(2k + 1\) is an odd integer satisfying:<br/>\[3 \le 2k + 1 \le 2n - 1\]<br/>We test integer values of \(n\) near \(\sqrt{2 \times 1224} \approx 49.47\):<br/>For \(n = 49\): \(\frac{49 \times 50}{2} = 1225\), so \(2k + 1 = 1225 - 1224 = 1 &lt; 3\) (invalid, gives \(k = 0\)).<br/>For \(n = 50\): \(\frac{50 \times 51}{2} = 1275\), so \(2k + 1 = 1275 - 1224 = 51 \implies 2k = 50 \implies k = 25\). Since \(1 \le 25 \le 49\), this is valid.<br/>For \(n = 51\): \(\frac{51 \times 52}{2} = 1326\), so \(2k + 1 = 1326 - 1224 = 102\), which is even (impossible, since \(2k + 1\) must be odd).<br/>For \(n = 52\): \(\frac{52 \times 53}{2} = 1378\), so \(2k + 1 = 1378 - 1224 = 154\), which is even (impossible).<br/>For \(n \ge 53\): \(\frac{n(n+1)}{2} - 1224 \ge \frac{53 \times 54}{2} - 1224 = 1431 - 1224 = 207 &gt; 2(53) - 1 = 105\), and since \(\frac{n(n+1)}{2} - 1224\) grows quadratically while \(2n - 1\) grows linearly, no \(n \ge 53\) can satisfy \(2k + 1 \le 2n - 1\).<br/>Therefore, the unique solution is \(n = 50\) and \(k = 25\).<br/>Finally, \(k - 20 = 25 - 20 = 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 50\), the sum of \(1\) to \(50\) is \(1275\). Removing cards \(25\) and \(26\) leaves \(1275 - (25 + 26) = 1275 - 51 = 1224\). Thus, \(k - 20 = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_Q58 - Ratio of probabilities of independent events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Of the three independent events \(E_1\), \(E_2\) and \(E_3\), the probability that only \(E_1\) occurs is \(\alpha\), only \(E_2\) occurs is \(\beta\) and only \(E_3\) occurs is \(\gamma\). Let the probability \(p\) that none of events \(E_1\), \(E_2\) or \(E_3\) occurs satisfy the equations \((\alpha - 2\beta)p = \alpha\beta\) and \((\beta - 3\gamma)p = 2\beta\gamma\). All the given probabilities are assumed to lie in the interval \((0, 1)\).</p><p>Then \(\dfrac{\text{Probability of occurrence of } E_1}{\text{Probability of occurrence of } E_3} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Events \(E_1, E_2, E_3\) are mutually independent, with all probabilities in \((0, 1)\). We are given:<br/>\(P(\text{only } E_1) = \alpha\), \(P(\text{only } E_2) = \beta\), \(P(\text{only } E_3) = \gamma\), and \(P(\text{none of } E_1, E_2, E_3) = p\).<br/>Furthermore, \((\alpha - 2\beta)p = \alpha\beta\) and \((\beta - 3\gamma)p = 2\beta\gamma\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x = P(E_1)\), \(y = P(E_2)\), and \(z = P(E_3)\), where \(x, y, z \in (0, 1)\). Denote the complementary probabilities by \(1 - x\), \(1 - y\), and \(1 - z\), all strictly positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For independent events \(E_1, E_2, E_3\):<br/>\(\alpha = x(1 - y)(1 - z)\),<br/>\(\beta = (1 - x)y(1 - z)\),<br/>\(\gamma = (1 - x)(1 - y)z\),<br/>\(p = (1 - x)(1 - y)(1 - z)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing \(\alpha, \beta, \gamma\) by \(p\) gives:<br/>\[\frac{\alpha}{p} = \frac{x}{1 - x}, \quad \frac{\beta}{p} = \frac{y}{1 - y}, \quad \frac{\gamma}{p} = \frac{z}{1 - z}\]<br/>Now divide the first given equation \((\alpha - 2\beta)p = \alpha\beta\) by \(p^2\):<br/>\[\frac{\alpha}{p} - 2\frac{\beta}{p} = \frac{\alpha}{p}\cdot\frac{\beta}{p}\]<br/>Substitute \(\frac{\alpha}{p} = \frac{x}{1-x}\) and \(\frac{\beta}{p} = \frac{y}{1-y}\):<br/>\[\frac{x}{1-x} - \frac{2y}{1-y} = \frac{xy}{(1-x)(1-y)}\]<br/>Multiply both sides by \((1 - x)(1 - y)\):<br/>\[x(1 - y) - 2y(1 - x) = xy \implies x - xy - 2y + 2xy = xy \implies x = 2y\]<br/>Next, divide the second given equation \((\beta - 3\gamma)p = 2\beta\gamma\) by \(p^2\):<br/>\[\frac{\beta}{p} - 3\frac{\gamma}{p} = 2\frac{\beta}{p}\cdot\frac{\gamma}{p}\]<br/>Substitute \(\frac{\beta}{p} = \frac{y}{1-y}\) and \(\frac{\gamma}{p} = \frac{z}{1-z}\):<br/>\[\frac{y}{1-y} - \frac{3z}{1-z} = \frac{2yz}{(1-y)(1-z)}\]<br/>Multiply both sides by \((1 - y)(1 - z)\):<br/>\[y(1 - z) - 3z(1 - y) = 2yz \implies y - yz - 3z + 3yz = 2yz \implies y = 3z\]<br/>Combining \(x = 2y\) and \(y = 3z\) gives:<br/>\[x = 2(3z) = 6z\]<br/>Therefore:<br/>\[\frac{P(E_1)}{P(E_3)} = \frac{x}{z} = 6\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(z = \frac{1}{12}\), then \(y = \frac{1}{4}\) and \(x = \frac{1}{2}\), all in \((0, 1)\), and the equations hold identically. Thus, the required ratio is \(6\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_Q59 - Extreme areas of triangle formed by ellipse tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A vertical line passing through the point \((h, 0)\) intersects the ellipse \(\dfrac{x^2}{4} + \dfrac{y^2}{3} = 1\) at the points \(P\) and \(Q\). Let the tangents to the ellipse at \(P\) and \(Q\) meet at the point \(R\). If \(\Delta(h) = \text{area of the triangle } PQR\), \(\Delta_1 = \max_{1/2 \le h \le 1} \Delta(h)\) and \(\Delta_2 = \min_{1/2 \le h \le 1} \Delta(h)\), then \(\dfrac{8}{\sqrt{5}} \Delta_1 - 8\Delta_2 =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{4} + \frac{y^2}{3} = 1\). A vertical line \(x = h\) with \(\frac{1}{2} \le h \le 1\) intersects the ellipse at \(P\) and \(Q\). Tangents at \(P\) and \(Q\) meet at \(R\). \(\Delta(h)\) is the area of \(\triangle PQR\), with \(\Delta_1\) and \(\Delta_2\) being its maximum and minimum values on \(\left[\frac{1}{2}, 1\right]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry about the \(x\)-axis, \(P = (h, y_0)\) and \(Q = (h, -y_0)\) where \(y_0 &gt; 0\), and the intersection \(R\) of the tangents lies on the \(x\)-axis, say \(R = (x_R, 0)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(PQ\) is the chord of contact from \(R(x_R, 0)\) to the ellipse \(\frac{x^2}{4} + \frac{y^2}{3} = 1\), the equation of \(PQ\) is \(\frac{x \cdot x_R}{4} + \frac{y \cdot 0}{3} = 1\). The area of \(\triangle PQR\) is \(\frac{1}{2} \times \text{base } PQ \times \text{height}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the chord of contact \(PQ\) is the vertical line \(x = h\), comparing \(\frac{x_R}{4} x = 1\) with \(x = h\) gives:<br/>\[x_R = \frac{4}{h}\]<br/>For \(P(h, y_0)\) on the ellipse:<br/>\[\frac{h^2}{4} + \frac{y_0^2}{3} = 1 \implies y_0^2 = 3\left(1 - \frac{h^2}{4}\right) = \frac{3}{4}(4 - h^2) \implies y_0 = \frac{\sqrt{3}}{2}\sqrt{4 - h^2}\]<br/>The base of \(\triangle PQR\) is \(PQ = 2y_0 = \sqrt{3}\sqrt{4 - h^2}\), and the height from \(R\left(\frac{4}{h}, 0\right)\) to the line \(x = h\) is \(\frac{4}{h} - h = \frac{4 - h^2}{h}\).<br/>Therefore, the area \(\Delta(h)\) is:<br/>\[\Delta(h) = \frac{1}{2} \cdot \sqrt{3}\sqrt{4 - h^2} \cdot \frac{4 - h^2}{h} = \frac{\sqrt{3}}{2} \cdot \frac{(4 - h^2)^{3/2}}{h}\]<br/>For \(h \in \left[\frac{1}{2}, 1\right]\), as \(h\) increases, the numerator \((4 - h^2)^{3/2}\) decreases and the denominator \(h\) increases; hence \(\Delta(h)\) is strictly decreasing on \(\left[\frac{1}{2}, 1\right]\).<br/>Thus, the maximum occurs at \(h = \frac{1}{2}\):<br/>\[\Delta_1 = \Delta\left(\frac{1}{2}\right) = \frac{\sqrt{3}}{2} \cdot \frac{\left(4 - \frac{1}{4}\right)^{3/2}}{\frac{1}{2}} = \sqrt{3} \left(\frac{15}{4}\right)^{3/2} = \sqrt{3} \cdot \frac{15\sqrt{15}}{8} = \frac{45\sqrt{5}}{8}\]<br/>The minimum occurs at \(h = 1\):<br/>\[\Delta_2 = \Delta(1) = \frac{\sqrt{3}}{2} \cdot \frac{(4 - 1)^{3/2}}{1} = \frac{\sqrt{3} \cdot 3\sqrt{3}}{2} = \frac{9}{2}\]<br/>Computing the required expression:<br/>\[\frac{8}{\sqrt{5}}\Delta_1 - 8\Delta_2 = \frac{8}{\sqrt{5}} \cdot \frac{45\sqrt{5}}{8} - 8 \cdot \frac{9}{2} = 45 - 36 = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\Delta_1 = \frac{45\sqrt{5}}{8} \approx 12.58\) and \(\Delta_2 = 4.5\) satisfy \(\Delta_1 &gt; \Delta_2 &gt; 0\). The final value is \(\frac{8}{\sqrt{5}}\Delta_1 - 8\Delta_2 = 9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_Q60 - Ways to choose three non-coplanar vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the set of eight vectors \(V = \{a\hat{i} + b\hat{j} + c\hat{k} : a, b, c \in \{-1, 1\}\}\). Three non-coplanar vectors can be chosen from \(V\) in \(2^p\) ways. Then \(p\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(V\) consists of the \(8\) vectors \(a\hat{i} + b\hat{j} + c\hat{k}\) where \(a, b, c \in \{-1, 1\}\). We want to find the number of ways to choose \(3\) non-coplanar vectors from \(V\), expressed as \(2^p\), and determine \(p\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Geometrically, the \(8\) vectors in \(V\) represent the position vectors from the origin to the \(8\) vertices of a cube centered at the origin with side length \(2\). Every vector \(\vec{v} \in V\) has a unique opposite vector \(-\vec{v} \in V\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three vectors are coplanar if and only if they are linearly dependent. In \(V\), the \(8\) vectors form \(4\) antipodal pairs \(\{\vec{v}, -\vec{v}\}\). The total number of ways to choose \(3\) vectors from \(8\) is \(\binom{8}{3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of ways to choose any \(3\) vectors from \(8\) is:<br/>\[\binom{8}{3} = \frac{8 \times 7 \times 6}{3 \times 2 \times 1} = 56\]<br/>Now we count the number of coplanar triples:<br/>1. Any triple containing a pair of opposite vectors \(\{\vec{v}, -\vec{v}\}\) is coplanar, because \(\vec{v} + (-\vec{v}) = \vec{0}\). There are \(4\) ways to choose an antipodal pair \(\{\vec{v}, -\vec{v}\}\), and \(6\) ways to choose the third vector from the remaining \(6\) vectors. This gives \(4 \times 6 = 24\) coplanar triples.<br/>2. Next, consider triples with no antipodal pair (one vector chosen from each of \(3\) distinct antipodal pairs). A plane \(lx + my + nz = 0\) through the origin containing \(3\) vertices of the cube not in an antipodal pair would require, say, \(l + m + n = 0\) and two other sign combinations summing to \(0\); adding or subtracting them forces one of \(l, m, n\) to be \(0\) and the other two equal in magnitude, which only hits \(4\) vertices consisting of \(2\) antipodal pairs. Thus, no triple without an antipodal pair is coplanar.<br/>Hence, the number of non-coplanar triples is:<br/>\[56 - 24 = 32 = 2^5\]<br/>Comparing with \(2^p\), we get \(p = 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>There are \(4\) pairs of opposite vectors; choosing \(3\) vectors from distinct pairs gives \(\binom{4}{3} \times 2^3 = 4 \times 8 = 32 = 2^5\) triples, all of which are non-coplanar. Therefore, \(p = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

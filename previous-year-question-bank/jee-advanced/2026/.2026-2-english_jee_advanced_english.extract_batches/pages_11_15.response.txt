@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q04 - Time period of small radial oscillations in circular orbit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\), and angular momentum \(\ell\) is moving in a circular orbit of radius \(r_0\) under the influence of an attractive force \(\vec{F}(r) = -\frac{k}{r^2}\hat{r}\). Keeping its angular momentum unchanged, the particle is displaced radially by a small distance \(\delta r \ll r_0\), due to which its radial distance varies periodically. The corresponding time period is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) and constant angular momentum \(\ell\) moves in a circular orbit of radius \(r_0\) under a central attractive force \(\vec{F}(r) = -\frac{k}{r^2}\hat{r}\). It undergoes a small radial displacement \(\delta r \ll r_0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The radial coordinate is \(r = r_0 + \delta r\), with \(\delta r \ll r_0\). Since \(\ell\) is conserved, the centrifugal potential \(\frac{\ell^2}{2mr^2}\) acts alongside the attractive potential \(-\frac{k}{r}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Effective potential: \(V_{\text{eff}}(r) = \frac{\ell^2}{2mr^2} - \frac{k}{r}\).<br/>2. Circular orbit equilibrium condition: \(V_{\text{eff}}'(r_0) = 0\).<br/>3. Angular frequency of small radial oscillations about equilibrium: \(\omega = \sqrt{\frac{V_{\text{eff}}''(r_0)}{m}}\).<br/>4. Time period: \(T = \frac{2\pi}{\omega}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(V_{\text{eff}}(r)\) with respect to \(r\):<br/>\[V_{\text{eff}}'(r) = -\frac{\ell^2}{mr^3} + \frac{k}{r^2}\]<br/>At equilibrium \(r = r_0\):<br/>\[-\frac{\ell^2}{mr_0^3} + \frac{k}{r_0^2} = 0 \implies r_0 = \frac{\ell^2}{mk}\]<br/>Taking the second derivative:<br/>\[V_{\text{eff}}''(r) = \frac{3\ell^2}{mr^4} - \frac{2k}{r^3}\]<br/>Evaluating at \(r = r_0\) using \(\frac{\ell^2}{mr_0^3} = \frac{k}{r_0^2}\):<br/>\[V_{\text{eff}}''(r_0) = \frac{3k}{r_0^3} - \frac{2k}{r_0^3} = \frac{k}{r_0^3}\]<br/>Thus, the angular frequency of small radial oscillations is:<br/>\[\omega = \sqrt{\frac{k}{mr_0^3}} = \sqrt{\frac{k}{m}\left(\frac{mk}{\ell^2}\right)^3} = \frac{mk^2}{\ell^3}\]<br/>The corresponding time period is:<br/>\[T = \frac{2\pi}{\omega} = \frac{2\pi\ell^3}{mk^2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([\ell] = \text{M L}^2\text{T}^{-1}\), \([k] = \text{M L}^3\text{T}^{-2}\), so \(\left[\frac{\ell^3}{mk^2}\right] = \frac{\text{M}^3\text{L}^6\text{T}^{-3}}{\text{M} \cdot \text{M}^2\text{L}^6\text{T}^{-4}} = \text{T}\). Notice this also equals the orbital period of the circular orbit, which is a hallmark of the \(1/r^2\) central force (closed elliptical orbits). Therefore, the time period is \(\frac{2\pi\ell^3}{mk^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\pi\ell^3}{mk^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\pi\sqrt{\frac{m}{k}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2\pi\ell^3}{3mk^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2\pi\ell^3}{5mk^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION2_Q05 - Ray optics through two prisms and a plane mirror</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider two isosceles prisms \(1\) and \(2\) with prism angles \(A_1\) and \(A_2\) and refractive indices \(n_1\) and \(n_2\), respectively, as shown in the figure. The faces \(a_1b_1\) and \(a_2b_2\) are parallel to each other and perpendicular to the mirror \(M\). If a ray of light is incident on the face \(a_1c_1\) and emerges from the face \(a_2c_2\), then the correct statement(s) is/are:</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Two isosceles prisms and a mirror" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two isosceles prisms with apex angles \(A_1, A_2\) and refractive indices \(n_1, n_2\) have faces \(a_1 b_1 \parallel a_2 b_2\), both perpendicular to plane mirror \(M\). The ray enters \(a_1 c_1\) at angle \(i_1\), exits \(a_1 b_1\) at angle \(e_1\), reflects off \(M\), enters \(a_2 b_2\) at angle \(i_2\), and exits \(a_2 c_2\) at angle \(e_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All angles of incidence and emergence are measured with respect to the local surface normals, and standard laws of reflection and refraction apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Law of reflection at mirror \(M\): angle of incidence equals angle of reflection.<br/>2. Minimum deviation condition for a prism of angle \(A\) and refractive index \(n\): angle of incidence equals angle of emergence (\(i = e\)), internal refracted angles are \(r_1 = r_2 = \frac{A}{2}\), and \(\sin i = n \sin\left(\frac{A}{2}\right)\).<br/>3. Thin prism minimum deviation: \(\delta_m = (n - 1)A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Relation between \(e_1\) and \(i_2\):</strong> Since \(a_1 b_1 \parallel a_2 b_2\) and \(M\) is perpendicular to both, the normal to \(M\) is parallel to \(a_1 b_1\) and \(a_2 b_2\). By reflection at \(M\), the ray leaves \(M\) at the same angle to \(M\) as it arrived, so its angle with the normal to \(a_2 b_2\) equals its angle with the normal to \(a_1 b_1\). Hence \(e_1 = i_2\) always holds.<br/>2. <strong>When both prisms are at minimum deviation:</strong> For prism 1, \(\sin e_1 = \sin i_1 = n_1 \sin\left(\frac{A_1}{2}\right)\). For prism 2, \(\sin i_2 = \sin e_2 = n_2 \sin\left(\frac{A_2}{2}\right)\). Since \(e_1 = i_2\), we obtain:<br/>\[n_1 \sin\left(\frac{A_1}{2}\right) = n_2 \sin\left(\frac{A_2}{2}\right) \implies \frac{n_2}{n_1} = \frac{\sin(A_1/2)}{\sin(A_2/2)}\]<br/>3. <strong>When only prism 1 is at minimum deviation:</strong> \(\sin e_1 = n_1 \sin\left(\frac{A_1}{2}\right)\). Because \(e_1 = i_2\) is always true, \(\sin i_2 = n_1 \sin\left(\frac{A_1}{2}\right)\) is always true.<br/>4. <strong>When only prism 2 is at minimum deviation:</strong> \(\sin i_2 = n_2 \sin\left(\frac{A_2}{2}\right)\), which implies \(\sin e_1 = n_2 \sin\left(\frac{A_2}{2}\right)\). However, \(i_1\) need not equal \(e_1\) unless prism 1 is also at minimum deviation, so \(\sin i_1 = n_2 \sin\left(\frac{A_2}{2}\right)\) is not always true.<br/>5. <strong>Angle \(\theta\) for thin prisms:</strong> Extending faces \(c_1 a_1\) and \(c_2 a_2\) upward, they make angles \(A_1\) and \(A_2\) respectively with the parallel vertical faces \(a_1 b_1\) and \(a_2 b_2\), so \(\theta = A_1 + A_2\). For thin prisms at minimum deviation, \(A_1 = \frac{\delta_{m1}}{n_1 - 1}\) and \(A_2 = \frac{\delta_{m2}}{n_2 - 1}\), giving \(\theta = \frac{\delta_{m1}}{n_1 - 1} + \frac{\delta_{m2}}{n_2 - 1}\), not half of that value.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the correct statements are that when both prisms are at minimum deviation, \(\frac{n_2}{n_1} = \sin\left(\frac{A_1}{2}\right) / \sin\left(\frac{A_2}{2}\right)\), and when prism 1 is at minimum deviation, \(\sin i_2 = n_1 \sin\left(\frac{A_1}{2}\right)\) is always true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If both the prisms are at minimum deviation condition, then \(\frac{n_2}{n_1} = \sin\left(\frac{A_1}{2}\right) / \sin\left(\frac{A_2}{2}\right)\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If prism \(2\) is at minimum deviation condition, then \(\sin i_1 = n_2 \sin\left(\frac{A_2}{2}\right)\) is always true.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If both the prisms \(1\) and \(2\) are thin and are at minimum deviation condition with angles of deviation \(\delta_{m1}\) and \(\delta_{m2}\), respectively, then \(\theta = \frac{\delta_{m1}}{2(n_1-1)} + \frac{\delta_{m2}}{2(n_2-1)}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If prism \(1\) is at minimum deviation condition, then \(\sin i_2 = n_1 \sin\left(\frac{A_1}{2}\right)\) is always true.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION2_Q06 - Charged particle motion in electric, magnetic, and gravitational fields</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a vacuum chamber, a particle of charge \(1\,\mu\text{C}\) and mass \(1\,\text{mg}\) is projected with a velocity \((\hat{i} + 2\hat{j})\,\text{ms}^{-1}\) from the \(XZ\) plane at time \(t = 0\) in an electric field of \(1\hat{i}\,\text{Vm}^{-1}\). At \(t = 0.2\,\text{s}\), the electric field is switched off and a magnetic field of \(6\hat{j}\,\text{T}\) is switched on. The acceleration due to gravity is \(-10\hat{j}\,\text{ms}^{-2}\). Correct option(s) is/are:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Charge \(q = 1\,\mu\text{C} = 10^{-6}\,\text{C}\), mass \(m = 1\,\text{mg} = 10^{-6}\,\text{kg}\) (so \(\frac{q}{m} = 1\,\text{C}\,\text{kg}^{-1}\)). Initial position has \(y(0) = 0\), initial velocity \(\vec{v}(0) = (\hat{i} + 2\hat{j})\,\text{m}\,\text{s}^{-1}\). Gravity is \(\vec{g} = -10\hat{j}\,\text{m}\,\text{s}^{-2}\). For \(0 \le t \le 0.2\,\text{s}\), \(\vec{E} = 1\hat{i}\,\text{V}\,\text{m}^{-1}\) and \(\vec{B} = \vec{0}\). For \(t &gt; 0.2\,\text{s}\), \(\vec{E} = \vec{0}\) and \(\vec{B} = 6\hat{j}\,\text{T}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Vertical distance from the \(XZ\) plane is \(|y(t)|\). Standard Lorentz force \(\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\) and Newtonian mechanics apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Kinematics under constant acceleration: \(y(t) = y_0 + v_{y0} t + \frac{1}{2}a_y t^2\).<br/>2. Radius of circular projection in the plane perpendicular to \(\vec{B}\): \(R = \frac{mv_\perp}{qB}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Interval 1 (\(0 \le t \le 0.2\,\text{s}\)):</strong><br/>- Along \(x\): \(a_x = \frac{qE_x}{m} = 1\,\text{m}\,\text{s}^{-2}\), so \(v_x(0.2) = 1 + 1(0.2) = 1.2\,\text{m}\,\text{s}^{-1}\).<br/>- Along \(z\): \(v_z(0.2) = 0\).<br/>- Along \(y\): \(a_y = -10\,\text{m}\,\text{s}^{-2}\), so:<br/>\[v_y(0.2) = 2 - 10(0.2) = 0\,\text{m}\,\text{s}^{-1}\]<br/>\[y(0.2) = 0 + 2(0.2) - \frac{1}{2}(10)(0.2)^2 = 0.4 - 0.2 = 0.2\,\text{m} = 20\,\text{cm}\]<br/><br/><strong>Interval 2 (\(t &gt; 0.2\,\text{s}\)):</strong><br/>Since \(\vec{B} = 6\hat{j}\,\text{T}\) is along the \(y\)-axis, the magnetic force \(q(\vec{v} \times \vec{B})\) has no \(y\)-component. Thus, the \(y\)-motion remains purely under gravity:<br/>\[y(t) = 0.2 - \frac{1}{2}(10)(t - 0.2)^2 = 0.2 - 5(t - 0.2)^2\]<br/>- At \(t = 0.3\,\text{s}\): \(y(0.3) = 0.2 - 5(0.1)^2 = 0.2 - 0.05 = 0.15\,\text{m} = 15\,\text{cm}\).<br/>- At \(t = 0.4\,\text{s}\): \(y(0.4) = 0.2 - 5(0.2)^2 = 0.2 - 0.2 = 0\,\text{m}\), so the particle reaches the \(XZ\) plane at \(t = 0.4\,\text{s}\), not \(t = 0.35\,\text{s}\), and its distance at \(t = 0.4\,\text{s}\) is \(0\,\text{cm}\), not \(10\,\text{cm}\).<br/>- In the \(XZ\) plane (perpendicular to \(\vec{B}\)), the speed is \(v_\perp = \sqrt{v_x(0.2)^2 + v_z(0.2)^2} = 1.2\,\text{m}\,\text{s}^{-1}\). The radius of the helical trajectory is:<br/>\[R = \frac{mv_\perp}{qB} = \frac{1.2}{1 \times 6} = 0.2\,\text{m} = 20\,\text{cm}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0.35\,\text{s}\), \(y(0.35) = 0.2 - 5(0.15)^2 = 0.0875\,\text{m} \neq 0\). Therefore, the correct statements are that the vertical distance from the \(XZ\) plane at \(t = 0.3\,\text{s}\) is \(15\,\text{cm}\) and the radius of the trajectory for \(t &gt; 0.2\,\text{s}\) is \(20\,\text{cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The vertical distance of the particle from the \(XZ\) plane at \(t = 0.3\,\text{s}\) is \(15\,\text{cm}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The vertical distance of the particle from the \(XZ\) plane at \(t = 0.4\,\text{s}\) is \(10\,\text{cm}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The radius of the trajectory of the particle for \(t &gt; 0.2\,\text{s}\) is \(20\,\text{cm}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The particle will be in the \(XZ\) plane at \(t = 0.35\,\text{s}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION2_Q07 - Equipotential locus of two point charges in XY plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two charges \(Q_1 = q\) and \(Q_2 = mq\) are placed at the points \(P_1(a, b)\) and \(P_2(ma, mb)\), respectively, in the \(XY\) plane, where \(a, b \neq 0\) and \(m \neq 0, 1\). If \(V_1\) is the potential at a point in the \(XY\) plane due to charge \(Q_1\) and \(V_2\) is the potential at that point due to charge \(Q_2\). Correct statement(s) for the points at which \(|V_1| = |V_2|\) is/are:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Charges \(Q_1 = q\) at \(P_1(a, b)\) and \(Q_2 = mq\) at \(P_2(ma, mb)\) with \(a, b \neq 0\) and \(m \neq 0, 1\). We seek the locus of points \((x, y)\) in the \(XY\) plane where \(|V_1| = |V_2|\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Electrostatic potential due to a point charge \(Q\) at distance \(r\) is \(V = \frac{kQ}{r}\), with zero potential at infinity.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Potential magnitude equality: \(\frac{|q|}{r_1} = \frac{|mq|}{r_2} \implies r_2^2 = m^2 r_1^2\), where \(r_1^2 = (x - a)^2 + (y - b)^2\) and \(r_2^2 = (x - ma)^2 + (y - mb)^2\).<br/>2. Circle equation: \(x^2 + y^2 + 2gx + 2fy + c = 0\) has center \((-g, -f)\) and radius \(\sqrt{g^2 + f^2 - c}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(r_2^2 = m^2 r_1^2\):<br/>\[(x - ma)^2 + (y - mb)^2 = m^2\big((x - a)^2 + (y - b)^2\big)\]<br/>\[x^2 - 2max + m^2 a^2 + y^2 - 2mby + m^2 b^2 = m^2 x^2 - 2m^2 ax + m^2 a^2 + m^2 y^2 - 2m^2 by + m^2 b^2\]<br/>Canceling \(m^2(a^2 + b^2)\) and collecting terms:<br/>\[(m^2 - 1)(x^2 + y^2) - 2m(m - 1)(ax + by) = 0\]<br/>Since \(m \neq 1\), we divide by \((m - 1)\):<br/>\[(m + 1)(x^2 + y^2) - 2m(ax + by) = 0\]<br/>Now evaluate each case:<br/>- <strong>For \(m = -1\):</strong> \(0 - 2(-1)(ax + by) = 0 \implies ax + by = 0\) (a straight line).<br/>- <strong>For \(m = 2\):</strong> \(3(x^2 + y^2) - 4(ax + by) = 0 \implies x^2 + y^2 - \frac{4}{3}ax - \frac{4}{3}by = 0\). This is a circle centered at \(\left(\frac{2}{3}a, \frac{2}{3}b\right)\) with radius \(\sqrt{\left(\frac{2}{3}a\right)^2 + \left(\frac{2}{3}b\right)^2} = \frac{2}{3}\sqrt{a^2 + b^2}\).<br/>- <strong>For \(m = -2\):</strong> \(-1(x^2 + y^2) + 4(ax + by) = 0 \implies x^2 + y^2 - 4ax - 4by = 0\). This is a circle centered at \((2a, 2b)\) with radius \(\sqrt{(2a)^2 + (2b)^2} = 2\sqrt{a^2 + b^2}\).<br/>- <strong>For \(m = -3\):</strong> \(-2(x^2 + y^2) + 6(ax + by) = 0 \implies x^2 + y^2 - 3ax - 3by = 0\), which is a circle, not the straight line \(3bx + 3ay = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that for \(m = -1\), \(Q_1 = q\) and \(Q_2 = -q\) have equal magnitudes, so \(|V_1| = |V_2|\) gives the perpendicular bisector \(ax + by = 0\). For \(m \neq \pm 1\), the locus is an Apollonius circle. Thus, the statements for \(m = -1\), \(m = 2\), and \(m = -2\) are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(m = -1\), locus of these points is \(ax + by = 0\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(m = 2\), the locus of these points is a circle of radius \(\frac{2}{3}\sqrt{a^2 + b^2}\) centered at \(\left(\frac{2}{3}a, \frac{2}{3}b\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(m = -2\), the locus of these points is a circle of radius \(2\sqrt{a^2 + b^2}\) centered at \((2a, 2b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>For \(m = -3\), locus of these points is \(3bx + 3ay = 0\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION2_Q08 - Rotational dynamics of electric dipole in uniform field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an electric dipole comprising two charges \(+q\) and \(-q\) each with mass \(m\), separated by a fixed distance \(d\) and initially at rest with its dipole moment pointing along \(\hat{i}\). A uniform electric field \(E\hat{j}\) is turned on at time \(t = 0\) and it is turned off at \(t = t_{f}\), when the dipole moment makes an angle \(\theta_{f}\) with \(\hat{i}\). Neglecting any sources of energy loss, correct option(s) is/are:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electric dipole consists of two charges \(+q\) and \(-q\), each of mass \(m\), separated by fixed distance \(d\). Initially at rest with dipole moment \(\vec{p}_0 = qd\hat{i}\). A uniform electric field \(\vec{E} = E\hat{j}\) is applied from \(t = 0\) to \(t = t_f\), until \(\vec{p}\) makes an angle \(\theta_f\) with \(\hat{i}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external forces act other than the uniform electric field, and there are no dissipative losses.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Net force on a dipole in a uniform electric field: \(\vec{F}_{\text{net}} = (+q)\vec{E} + (-q)\vec{E} = \vec{0}\).<br/>2. Moment of inertia about the center of mass: \(I = m\left(\frac{d}{2}\right)^2 + m\left(\frac{d}{2}\right)^2 = \frac{md^2}{2}\).<br/>3. Potential energy of a dipole: \(U = -\vec{p} \cdot \vec{E}\).<br/>4. Conservation of mechanical energy: \(\Delta K = -\Delta U\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Center of mass motion:</strong> Since the electric field is uniform, the net force on the dipole is \(\vec{F}_{\text{net}} = qE\hat{j} - qE\hat{j} = \vec{0}\). Because the dipole is initially at rest, its center of mass remains stationary and is not deflected.<br/>2. <strong>Rotational kinetic energy:</strong> Initially \(\vec{p}_0 \perp \vec{E}\), so \(U_i = 0\) and \(K_i = 0\). When \(\vec{p}\) makes an angle \(\theta_f\) with \(\hat{i}\), its component along \(\hat{j}\) is \(p\sin\theta_f = qd\sin\theta_f\), so \(U_f = -qEd\sin\theta_f\). By conservation of energy:<br/>\[\Delta K = K_f = -\Delta U = qEd\sin\theta_f\]<br/>- For \(\theta_f = \frac{\pi}{3}\): \(\Delta K = qEd\sin\left(\frac{\pi}{3}\right) = \frac{\sqrt{3}}{2}qEd \neq 2\sqrt{3}qEd\).<br/>- Using \(K_f = \frac{1}{2}I\omega_f^2 = \frac{1}{2}\left(\frac{md^2}{2}\right)\omega_f^2 = \frac{1}{4}md^2\omega_f^2\): if \(\omega_f = \sqrt{\frac{2qE}{md}}\), then:<br/>\[K_f = \frac{1}{4}md^2\left(\frac{2qE}{md}\right) = \frac{1}{2}qEd\]<br/>Equating this to \(qEd\sin\theta_f\) gives \(\sin\theta_f = \frac{1}{2} \implies \theta_f = \frac{\pi}{6}\).<br/>3. <strong>Motion for \(t &gt; t_f\):</strong> Once the electric field is turned off at \(t = t_f\), there is no external torque on the dipole, so by conservation of angular momentum, it continues to rotate around its center of mass with a constant angular velocity.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are that \(\omega_f = \sqrt{\frac{2qE}{md}}\) implies \(\theta_f = \frac{\pi}{6}\), and for \(\theta_f = \frac{\pi}{4}\), the dipole rotates around its center of mass with a constant angular velocity after \(t &gt; t_f\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The center of mass of the dipole is deflected towards \(\hat{j}\) in the presence of the field.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If the magnitude of the final angular velocity \(\omega_{f} = \sqrt{\frac{2qE}{md}}\), then \(\theta_{f} = \frac{\pi}{6}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If \(\theta_{f} = \pi/3\), then the change in kinetic energy of the dipole is given by \(2\sqrt{3} qEd\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For \(\theta_{f} = \pi/4\), the dipole rotates around its center of mass with a constant angular velocity after \(t &gt; t_{f}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION2_Q09 - Thermodynamic processes and P-V diagram of monoatomic gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Ten moles of an ideal monoatomic gas, initially in state \(a\) at atmospheric pressure and temperature \(T_{a} = 27^{\circ}\text{C}\), is enclosed in a metal cylinder of volume \(V_{0}\) fitted with a frictionless piston. The gas is suddenly compressed to state \(b\) with volume \(V_{0}/3\). Now, keeping the piston stationary, the cylinder is submerged in a water bath of temperature \(11^{\circ}\text{C}\) until the gas reaches the temperature of the water bath, which is denoted as state \(c\). Finally, while still in the water bath, the piston is brought slowly to its initial position, which is denoted as state \(f\). If \(R\) is universal gas constant, then the correct option(s) is/are:</p>
+<p>[Given: \(9^{1 / 3} = 2.08\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n = 10\) moles of an ideal monoatomic gas (\(\gamma = \frac{5}{3}\), \(C_V = \frac{3}{2}R\)). State \(a\): \(P_a = P_{\text{atm}}\), \(T_a = 27^\circ\text{C} = 300\,\text{K}\), \(V_a = V_0\). Process \(a \to b\): sudden (adiabatic) compression to \(V_b = \frac{V_0}{3}\). Process \(b \to c\): isochoric cooling at \(V_c = \frac{V_0}{3}\) to \(T_c = 11^\circ\text{C} = 284\,\text{K}\). Process \(c \to f\): slow (isothermal) expansion at \(T_f = 284\,\text{K}\) to \(V_f = V_0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Ideal gas law \(PV = nRT\) and quasi-static adiabatic relation \(TV^{\gamma-1} = \text{constant}\) (as indicated by the given \(9^{1/3} = 2.08\)) apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Adiabatic relation: \(T_a V_a^{\gamma-1} = T_b V_b^{\gamma-1}\) and \(P_a V_a^\gamma = P_b V_b^\gamma\).<br/>2. Change in internal energy for an ideal gas: \(\Delta U = n C_V \Delta T\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>State \(b\) temperature and pressure:</strong> With \(\gamma - 1 = \frac{2}{3}\):<br/>\[T_b = T_a \left(\frac{V_a}{V_b}\right)^{2/3} = 300 \times 3^{2/3} = 300 \times 9^{1/3} = 300 \times 2.08 = 624\,\text{K}\]<br/>For pressure:<br/>\[P_b = P_a \left(\frac{V_a}{V_b}\right)^{5/3} = P_{\text{atm}} \times 3 \times 9^{1/3} = 3 \times 2.08\,P_{\text{atm}} = 6.24\,P_{\text{atm}}\]<br/>Thus \(P_b\) is \(6.24\) times atmospheric pressure, not \(2.08\) times.<br/>2. <strong>Change in internal energy from \(a\) to \(b\):</strong><br/>\[\Delta U_{ab} = n C_V (T_b - T_a) = 10 \left(\frac{3}{2}R\right)(624 - 300) = 15R \times 324 = 4860R\]<br/>3. <strong>Net change in internal energy from \(a\) to \(f\):</strong><br/>\[\Delta U_{\text{net}} = n C_V (T_f - T_a) = 10 \left(\frac{3}{2}R\right)(284 - 300) = 15R \times (-16) = -240R\]<br/>4. <strong>Schematic \(P\text{-}V\) diagram:</strong><br/>- \(a \to b\) is an adiabatic compression from \(V_0\) to \(V_0/3\), so \(P\) rises sharply along a concave-up curve.<br/>- \(b \to c\) is an isochoric cooling at \(V_0/3\), represented by a vertical downward line.<br/>- \(c \to f\) is an isothermal expansion from \(V_0/3\) to \(V_0\) at \(T_f = 284\,\text{K} &lt; T_a = 300\,\text{K}\), so \(P_f &lt; P_a\) at volume \(V_0\), represented by a concave-up curve ending below \(a\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three conditions—the schematic \(P\text{-}V\) diagram, \(\Delta U_{ab} = 4860R\), and \(\Delta U_{\text{net}} = -240R\)—are correct, while \(P_b = 6.24\,P_{\text{atm}} \neq 2.08\,P_{\text{atm}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The schematic \(P\text{-}V\) diagram of the processes described above is:</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="P-V diagram of thermodynamic process" /></p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The change in internal energy in going from state \(a\) to \(b\) is \(4860R\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The net change in the internal energy in the whole process is \(-240R\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The pressure and temperature of the state \(b\) are \(2.08\) times the atmospheric pressure and \(624\,\text{K}\), respectively.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q10 - Screw gauge zero error and wire diameter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two thin wires, Wire-1 of diameter \(0.650\,\text{mm}\) and Wire-2 of unknown diameter \(d\) are given. To obtain the value of \(d\), the diameters of the two wires are measured with a screw gauge. The screw gauge has a pitch of \(0.5\,\text{mm}\) and there are \(100\) divisions on the circular scale (CS). The smallest division on the linear scale (LS) is \(0.5\,\text{mm}\). The table shows the readings of LS and CS for the measurements. The value of \(d\) (in \(\mu\text{m}\)) is:</p>
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th colspan="2">Readings</th>
+    </tr>
+    <tr>
+      <th></th>
+      <th>LS (mm)</th>
+      <th>CS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Wire-1</td>
+      <td>0.5</td>
+      <td>42</td>
+    </tr>
+    <tr>
+      <td>Wire-2</td>
+      <td>1.5</td>
+      <td>95</td>
+    </tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Pitch \(= 0.5\,\text{mm}\), number of circular scale divisions \(= 100\), smallest linear scale division \(= 0.5\,\text{mm}\). True diameter of Wire-1 is \(d_1 = 0.650\,\text{mm}\), with reading \(\text{LS} = 0.5\,\text{mm}, \text{CS} = 42\). Wire-2 has reading \(\text{LS} = 1.5\,\text{mm}, \text{CS} = 95\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Zero error \(e\) is defined as \(\text{Observed Reading} - \text{True Value}\), and \(\text{True Value} = \text{Observed Reading} - e\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Least count: \(\text{LC} = \frac{\text{Pitch}}{\text{Number of CS divisions}}\).<br/>2. Observed reading: \(\text{OR} = \text{LS} + (\text{CS} \times \text{LC})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the least count:<br/>\[\text{LC} = \frac{0.5\,\text{mm}}{100} = 0.005\,\text{mm}\]<br/>Observed reading for Wire-1:<br/>\[\text{OR}_1 = 0.5\,\text{mm} + 42 \times 0.005\,\text{mm} = 0.5 + 0.210 = 0.710\,\text{mm}\]<br/>Zero error of the screw gauge:<br/>\[e = \text{OR}_1 - d_1 = 0.710\,\text{mm} - 0.650\,\text{mm} = +0.060\,\text{mm}\]<br/>Observed reading for Wire-2:<br/>\[\text{OR}_2 = 1.5\,\text{mm} + 95 \times 0.005\,\text{mm} = 1.5 + 0.475 = 1.975\,\text{mm}\]<br/>True diameter \(d\) of Wire-2:<br/>\[d = \text{OR}_2 - e = 1.975\,\text{mm} - 0.060\,\text{mm} = 1.915\,\text{mm}\]<br/>Converting to micrometers (\(\mu\text{m}\)):<br/>\[d = 1.915 \times 1000\,\mu\text{m} = 1915\,\mu\text{m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the difference directly: \(\text{OR}_2 - \text{OR}_1 = 1.975 - 0.710 = 1.265\,\text{mm}\), and \(0.650 + 1.265 = 1.915\,\text{mm} = 1915\,\mu\text{m}\). Therefore, \(d = 1915\,\mu\text{m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1915</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q11 - Fractional error in wavelength from single slit diffraction</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a single slit diffraction experiment, a slit of width \((0.016 \pm 0.002)\,\text{mm}\) is used to measure the wavelength of a monochromatic light source. In the diffraction pattern, the angular distance between the central maximum and first minimum is measured to be \((2^{\circ} \pm 40')\). The value of the fractional error in the measurement of wavelength is:</p>
+<p>[Given: \(\sin(2^{\circ}) = 0.035\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Slit width \(a = 0.016\,\text{mm}\) with \(\Delta a = 0.002\,\text{mm}\). First minimum angle \(\theta = 2^\circ\) with \(\Delta\theta = 40'\), and \(\sin(2^\circ) = 0.035\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Maximum fractional error is computed by adding the magnitudes of the relative errors of each independent measured quantity, with \(\Delta\theta\) converted to radians.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Condition for the first minimum in single-slit diffraction: \(a\sin\theta = \lambda\).<br/>2. Error propagation: \(\frac{\Delta\lambda}{\lambda} = \frac{\Delta a}{a} + \frac{\cos\theta\,\Delta\theta}{\sin\theta}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the fractional error in slit width \(a\):<br/>\[\frac{\Delta a}{a} = \frac{0.002}{0.016} = \frac{1}{8} = 0.125\]<br/>Next, convert \(\Delta\theta = 40'\) to radians:<br/>\[\Delta\theta = \left(\frac{40}{60}\right)^\circ = \frac{2}{3} \times \frac{\pi}{180}\,\text{rad} = \frac{\pi}{270}\,\text{rad} \approx 0.011636\,\text{rad}\]<br/>Since \(\theta = 2^\circ\) is small, \(\cos(2^\circ) \approx 0.9994 \approx 1\), so:<br/>\[\frac{\cos\theta\,\Delta\theta}{\sin\theta} \approx \frac{0.9994 \times 0.011636}{0.035} \approx 0.3322\]<br/>Adding the two contributions:<br/>\[\frac{\Delta\lambda}{\lambda} = 0.125 + 0.3322 = 0.4572 \approx 0.46\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Even using \(\cos(2^\circ) \approx 1\) directly, \(0.125 + \frac{0.011636}{0.035} = 0.4574\), which also rounds to \(0.46\) to two decimal places. Therefore, the fractional error in the measurement of wavelength is \(0.46\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.46</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

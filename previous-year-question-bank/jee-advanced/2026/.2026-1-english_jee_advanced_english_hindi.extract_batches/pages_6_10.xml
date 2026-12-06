@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION3_Q09 - Number of equivalence relations with 42 elements</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{1, 2, 3, \dots, 10\}\). Consider the set</p>
+<p>\(X = \{R : R\) is an equivalence relation on the set \(S\) such that \(R\) has exactly \(42\) elements\(\}\).</p>
+<p>Then the number of elements in \(X\) is ____.</p>
+<hr/>
+<p>मान लीजिए \(S = \{1, 2, 3, \dots, 10\}\) है। समुच्चय</p>
+<p>\(X = \{R : R\) समुच्चय \(S\) पर एक तुल्यता संबंध है जिसमें ठीक \(42\) अवयव हैं\(\}\)</p>
+<p>पर विचार करें। तब \(X\) में अवयवों की संख्या ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(S\) has \(10\) elements. An equivalence relation \(R\) on \(S\) has exactly \(42\) ordered pairs.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every equivalence relation \(R\) on \(S\) corresponds uniquely to a partition of \(S\) into non-empty equivalence classes of sizes \(n_1 \ge n_2 \ge \dots \ge n_k \ge 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sum_{i=1}^k n_i = 10\) and \(|R| = \sum_{i=1}^k n_i^2 = 42\).<br/>
+2. The number of ways to partition \(n\) distinct elements into unlabeled blocks of sizes \(n_1, \dots, n_k\) is \(\frac{n!}{\prod n_i! \prod m_j!}\), where \(m_j\) is the multiplicity of each distinct block size.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find all integer partitions of \(10\) whose sum of squares is \(42\):<br/>
+- If \(n_1 = 6\) (\(6^2 = 36\)), the remaining sizes sum to \(4\) with sum of squares \(42 - 36 = 6\). The only partition of \(4\) with sum of squares \(6\) is \(2 + 1 + 1\) (\(2^2 + 1^2 + 1^2 = 6\)). This gives the partition \((6, 2, 1, 1)\).<br/>
+- If \(n_1 = 5\) (\(5^2 = 25\)), the remaining sizes sum to \(5\) with sum of squares \(42 - 25 = 17\). The only partition of \(5\) with sum of squares \(17\) is \(4 + 1\) (\(4^2 + 1^2 = 17\)). This gives the partition \((5, 4, 1)\).<br/>
+- If \(n_1 \le 4\), the maximum possible sum of squares for a partition of \(10\) is \(4^2 + 4^2 + 2^2 = 36 &lt; 42\), so no other partitions exist.<br/>
+Now count the equivalence relations for each valid partition:<br/>
+1. For \((6, 2, 1, 1)\):
+\[\frac{10!}{6!\, 2!\, 1!\, 1!\, 2!} = \frac{10 \times 9 \times 8 \times 7}{2 \times 2} = 1260.\]
+2. For \((5, 4, 1)\):
+\[\frac{10!}{5!\, 4!\, 1!} = \frac{10 \times 9 \times 8 \times 7 \times 6}{24} = 1260.\]
+Adding both counts:
+\[1260 + 1260 = 2520.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the sums: \(6 + 2 + 1 + 1 = 10\) with \(36 + 4 + 1 + 1 = 42\), and \(5 + 4 + 1 = 10\) with \(25 + 16 + 1 = 42\). Thus, the number of elements in \(X\) is \(2520\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>समुच्चय \(S\) में \(10\) अवयव हैं। \(S\) पर एक तुल्यता संबंध \(R\) में ठीक \(42\) क्रमित युग्म हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(S\) पर प्रत्येक तुल्यता संबंध \(R\) अद्वितीय रूप से \(S\) के अरिक्त तुल्यता वर्गों के विभाजन के संगत होता है, जिनके आकार \(n_1 \ge n_2 \ge \dots \ge n_k \ge 1\) हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\sum_{i=1}^k n_i = 10\) तथा \(|R| = \sum_{i=1}^k n_i^2 = 42\)।<br/>
+2. \(n\) भिन्न अवयवों को \(n_1, \dots, n_k\) आकार के अचिह्नित खंडों में विभाजित करने के तरीकों की संख्या \(\frac{n!}{\prod n_i! \prod m_j!}\) है, जहाँ \(m_j\) प्रत्येक भिन्न खंड आकार की पुनरावृत्ति है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(10\) के वे सभी पूर्णांक विभाजन ज्ञात करते हैं जिनके वर्गों का योग \(42\) है:<br/>
+- यदि \(n_1 = 6\) (\(6^2 = 36\)), तो शेष आकारों का योग \(4\) और वर्गों का योग \(42 - 36 = 6\) होना चाहिए। इसका एकमात्र विभाजन \(2 + 1 + 1\) है (\(2^2 + 1^2 + 1^2 = 6\))। इससे विभाजन \((6, 2, 1, 1)\) प्राप्त होता है।<br/>
+- यदि \(n_1 = 5\) (\(5^2 = 25\)), तो शेष आकारों का योग \(5\) और वर्गों का योग \(42 - 25 = 17\) होना चाहिए। इसका एकमात्र विभाजन \(4 + 1\) है (\(4^2 + 1^2 = 17\))। इससे विभाजन \((5, 4, 1)\) प्राप्त होता है।<br/>
+- यदि \(n_1 \le 4\), तो \(10\) के विभाजन के लिए वर्गों का अधिकतम संभव योग \(4^2 + 4^2 + 2^2 = 36 &lt; 42\) है, अतः कोई अन्य विभाजन नहीं है।<br/>
+अब प्रत्येक वैध विभाजन के लिए तुल्यता संबंधों की गणना करते हैं:<br/>
+1. \((6, 2, 1, 1)\) के लिए:
+\[\frac{10!}{6!\, 2!\, 1!\, 1!\, 2!} = \frac{10 \times 9 \times 8 \times 7}{2 \times 2} = 1260.\]
+2. \((5, 4, 1)\) के लिए:
+\[\frac{10!}{5!\, 4!\, 1!} = \frac{10 \times 9 \times 8 \times 7 \times 6}{24} = 1260.\]
+दोनों को जोड़ने पर:
+\[1260 + 1260 = 2520.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>योगों की जांच करने पर: \(6 + 2 + 1 + 1 = 10\) तथा \(36 + 4 + 1 + 1 = 42\), और \(5 + 4 + 1 = 10\) तथा \(25 + 16 + 1 = 42\)। अतः \(X\) में अवयवों की संख्या \(2520\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2520</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION3_Q10 - Continuity and differentiability of greatest integer function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to (-\infty, \infty)\) defined by</p>
+\[
+f(x) = \left(|x| + |x - 1|\right) \sin x + [x \sin x],
+\]
+<p>where \([x\sin x]\) is the greatest integer less than or equal to \(x\sin x\).</p>
+<p>Let \(\alpha\) be the total number of points in the interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) at which \(f\) is NOT continuous, and let \(\beta\) be the total number of points in the interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) at which \(f\) is NOT differentiable.</p>
+<p>Then the value of \(\alpha + \beta\) is ____.</p>
+<hr/>
+<p>फलन \(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to (-\infty, \infty)\) पर विचार करें, जो निम्न द्वारा परिभाषित है:</p>
+\[
+f(x) = \left(|x| + |x - 1|\right) \sin x + [x \sin x],
+\]
+<p>जहाँ \([x\sin x]\), \(x\sin x\) से कम या बराबर महत्तम पूर्णांक है।</p>
+<p>मान लीजिए \(\alpha\) अंतराल \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) में उन बिंदुओं की कुल संख्या है जिन पर \(f\) संतत नहीं है, और \(\beta\) अंतराल \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) में उन बिंदुओं की कुल संख्या है जिन पर \(f\) अवकलनीय नहीं है।</p>
+<p>तब \(\alpha + \beta\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = (|x| + |x - 1|)\sin x + [x\sin x]\) on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). \(\alpha\) is the number of points of discontinuity and \(\beta\) is the number of points of non-differentiability in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We analyze \(g(x) = (|x| + |x - 1|)\sin x\) and \(h(x) = [x\sin x]\) separately.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The greatest integer function \([u(x)]\) is discontinuous where a continuous strictly monotonic function \(u(x)\) takes an integer value.<br/>
+2. A function is not differentiable at any point of discontinuity, and at points where left-hand and right-hand derivatives are unequal.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, examine \(h(x) = [x\sin x]\):<br/>
+Note that \(u(x) = x\sin x\) is an even function. On \(\left[0, \frac{\pi}{2}\right)\), \(u(x)\) is strictly increasing from \(u(0) = 0\) to \(\lim_{x \to \pi/2^-} u(x) = \frac{\pi}{2} \approx 1.5708\).<br/>
+Thus, on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(0 \le x\sin x &lt; \frac{\pi}{2} &lt; 2\).<br/>
+Since \(u(x) = 0\) only at \(x = 0\) and \(u(x) &gt; 0\) for \(x \neq 0\), \([x\sin x] = 0\) in an entire open neighborhood of \(x = 0\). Hence \(h(x)\) is continuous and differentiable at \(x = 0\).<br/>
+Because \(u(1) = \sin 1 \approx 0.8415 &lt; 1 &lt; \frac{\pi}{2}\), there is a unique \(c \in \left(1, \frac{\pi}{2}\right)\) such that \(c\sin c = 1\). By evenness, \(u(-c) = 1\) as well. At both \(x = -c\) and \(x = c\), \([x\sin x]\) jumps between \(0\) and \(1\), so \(h(x)\) is discontinuous at \(x = -c\) and \(x = c\).<br/>
+Next, examine \(g(x) = (|x| + |x - 1|)\sin x\):<br/>
+- \(g(x)\) is continuous everywhere on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).<br/>
+- At \(x = 0\): \(|x|\sin x = \pm x\sin x\), whose left-hand and right-hand derivatives at \(0\) are both \(0\). Since \(|x - 1|\sin x = (1 - x)\sin x\) near \(0\) is smooth, \(g(x)\) is differentiable at \(x = 0\).<br/>
+- At \(x = 1\): \(|x|\sin x\) is smooth, while \(|x - 1|\sin x\) has right-hand derivative \(\sin 1\) and left-hand derivative \(-\sin 1 \neq \sin 1\). Since \(h(x) = 0\) in a neighborhood of \(x = 1\) (as \(1 &lt; c\)), \(f(x)\) is continuous but not differentiable at \(x = 1\).<br/>
+Therefore:<br/>
+- Points of discontinuity of \(f\): \(x = -c\) and \(x = c\), so \(\alpha = 2\).<br/>
+- Points of non-differentiability of \(f\): \(x = -c, 1, c\), so \(\beta = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Summing the two counts gives \(\alpha + \beta = 2 + 3 = 5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>अंतराल \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर \(f(x) = (|x| + |x - 1|)\sin x + [x\sin x]\) है। \(\alpha\) असंतत बिंदुओं की संख्या है और \(\beta\) अनवकलनीय बिंदुओं की संख्या है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हम \(g(x) = (|x| + |x - 1|)\sin x\) और \(h(x) = [x\sin x]\) का अलग-अलग विश्लेषण करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. महत्तम पूर्णांक फलन \([u(x)]\) वहाँ असंतत होता है जहाँ कोई संतत निरंतर एकदिष्ट फलन \(u(x)\) पूर्णांक मान प्राप्त करता है।<br/>
+2. कोई फलन असंतत बिंदुओं पर तथा उन बिंदुओं पर अवकलनीय नहीं होता जहाँ बायाँ और दायाँ अवकलज असमान हों।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>पहले \(h(x) = [x\sin x]\) की जांच करते हैं:<br/>
+ध्यान दें कि \(u(x) = x\sin x\) एक सम फलन है। \(\left[0, \frac{\pi}{2}\right)\) पर \(u(x)\), \(u(0) = 0\) से \(\lim_{x \to \pi/2^-} u(x) = \frac{\pi}{2} \approx 1.5708\) तक निरंतर वर्धमान है।<br/>
+अतः \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर \(0 \le x\sin x &lt; \frac{\pi}{2} &lt; 2\) है।<br/>
+चूंकि \(u(x) = 0\) केवल \(x = 0\) पर है और \(x \neq 0\) के लिए \(u(x) &gt; 0\) है, इसलिए \(x = 0\) के एक विवृत प्रतिवेश में \([x\sin x] = 0\) है। अतः \(h(x)\), \(x = 0\) पर संतत और अवकलनीय है।<br/>
+चूंकि \(u(1) = \sin 1 \approx 0.8415 &lt; 1 &lt; \frac{\pi}{2}\), इसलिए एक अद्वितीय \(c \in \left(1, \frac{\pi}{2}\right)\) है जहाँ \(c\sin c = 1\)। समता के कारण \(u(-c) = 1\) भी है। \(x = -c\) और \(x = c\) दोनों पर \([x\sin x]\) का मान \(0\) और \(1\) के बीच कूदता है, अतः \(h(x)\), \(x = -c\) और \(x = c\) पर असंतत है।<br/>
+अब \(g(x) = (|x| + |x - 1|)\sin x\) की जांच करते हैं:<br/>
+- \(g(x)\) पूरे \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर संतत है।<br/>
+- \(x = 0\) पर: \(|x|\sin x = \pm x\sin x\), जिसके \(0\) पर बाएँ और दाएँ दोनों अवकलज \(0\) हैं। चूंकि \(0\) के निकट \(|x - 1|\sin x = (1 - x)\sin x\) चिकना है, इसलिए \(g(x)\), \(x = 0\) पर अवकलनीय है।<br/>
+- \(x = 1\) पर: \(|x|\sin x\) चिकना है, जबकि \(|x - 1|\sin x\) का दायाँ अवकलज \(\sin 1\) और बायाँ अवकलज \(-\sin 1 \neq \sin 1\) है। चूंकि \(x = 1\) के प्रतिवेश में \(h(x) = 0\) है (क्योंकि \(1 &lt; c\)), इसलिए \(f(x)\), \(x = 1\) पर संतत है किंतु अवकलनीय नहीं है।<br/>
+अतः:<br/>
+- \(f\) के असंतत बिंदु: \(x = -c\) और \(x = c\), इसलिए \(\alpha = 2\)।<br/>
+- \(f\) के अनवकलनीय बिंदु: \(x = -c, 1, c\), इसलिए \(\beta = 3\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>दोनों संख्याओं को जोड़ने पर \(\alpha + \beta = 2 + 3 = 5\) प्राप्त होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION3_Q11 - Distributing red and blue pens equally</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of ways to distribute 10 identical red pens and 14 identical blue pens among four persons such that each person gets 6 pens, is ____.</p>
+<hr/>
+<p>10 एकसमान लाल कलमों और 14 एकसमान नीली कलमों को चार व्यक्तियों में इस प्रकार बाँटने के तरीकों की संख्या कि प्रत्येक व्यक्ति को 6 कलमें मिलें, ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(10\) identical red pens and \(14\) identical blue pens to be distributed among \(4\) persons, with each person receiving exactly \(6\) pens.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let person \(i\) (\(i = 1, 2, 3, 4\)) receive \(r_i\) red pens and \(b_i\) blue pens, where \(r_i, b_i \ge 0\) are integers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Number of non-negative integer solutions to \(x_1 + x_2 + \dots + x_n = k\) is \(\binom{k + n - 1}{n - 1}\).<br/>
+2. Principle of Inclusion-Exclusion for upper-bounded variables.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since each person gets \(6\) pens, \(b_i = 6 - r_i\) is uniquely determined once \(r_i\) is chosen, provided \(0 \le r_i \le 6\). Also, \(\sum_{i=1}^4 r_i = 10\) automatically ensures \(\sum_{i=1}^4 b_i = 24 - 10 = 14\).<br/>
+Thus we need the number of integer solutions to:
+\[r_1 + r_2 + r_3 + r_4 = 10, \quad 0 \le r_i \le 6.\]
+Total non-negative integer solutions without upper bounds:
+\[\binom{10 + 4 - 1}{4 - 1} = \binom{13}{3} = \frac{13 \times 12 \times 11}{6} = 286.\]
+Number of solutions where at least one \(r_i \ge 7\): at most one \(r_i\) can be \(\ge 7\) since \(7 + 7 = 14 &gt; 10\). Choosing the person in \(\binom{4}{1} = 4\) ways and giving them \(7\) red pens leaves \(10 - 7 = 3\) red pens to distribute among \(4\) persons:
+\[4 \times \binom{3 + 4 - 1}{4 - 1} = 4 \times \binom{6}{3} = 4 \times 20 = 80.\]
+Subtracting the invalid cases:
+\[286 - 80 = 206.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>No two persons can simultaneously have \(7\) or more red pens, so no further inclusion-exclusion terms are needed. Therefore, the number of ways is \(206\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(10\) एकसमान लाल कलमों और \(14\) एकसमान नीली कलमों को \(4\) व्यक्तियों में इस प्रकार बाँटना है कि प्रत्येक व्यक्ति को ठीक \(6\) कलमें मिलें।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>मान लीजिए व्यक्ति \(i\) (\(i = 1, 2, 3, 4\)) को \(r_i\) लाल कलमें और \(b_i\) नीली कलमें मिलती हैं, जहाँ \(r_i, b_i \ge 0\) पूर्णांक हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x_1 + x_2 + \dots + x_n = k\) के अऋणात्मक पूर्णांक हलों की संख्या \(\binom{k + n - 1}{n - 1}\) होती है।<br/>
+2. ऊपरी सीमा वाले चरों के लिए समावेशन-अपवर्जन सिद्धांत (Inclusion-Exclusion Principle)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूंकि प्रत्येक व्यक्ति को \(6\) कलमें मिलती हैं, इसलिए \(r_i\) चुनने पर \(b_i = 6 - r_i\) स्वतः निर्धारित हो जाता है, बशर्ते \(0 \le r_i \le 6\) हो। साथ ही, \(\sum_{i=1}^4 r_i = 10\) से \(\sum_{i=1}^4 b_i = 24 - 10 = 14\) स्वतः संतुष्ट होता है।<br/>
+अतः हमें निम्न के पूर्णांक हलों की संख्या ज्ञात करनी है:
+\[r_1 + r_2 + r_3 + r_4 = 10, \quad 0 \le r_i \le 6.\]
+बिना ऊपरी सीमा के कुल अऋणात्मक पूर्णांक हल:
+\[\binom{10 + 4 - 1}{4 - 1} = \binom{13}{3} = \frac{13 \times 12 \times 11}{6} = 286.\]
+वे हल जिनमें कम से कम एक \(r_i \ge 7\) हो: चूंकि \(7 + 7 = 14 &gt; 10\), इसलिए अधिकतम एक ही \(r_i \ge 7\) हो सकता है। उस व्यक्ति को \(\binom{4}{1} = 4\) तरीकों से चुनकर \(7\) लाल कलमें देने के बाद शेष \(10 - 7 = 3\) लाल कलमों को \(4\) व्यक्तियों में बाँटने के तरीके:
+\[4 \times \binom{3 + 4 - 1}{4 - 1} = 4 \times \binom{6}{3} = 4 \times 20 = 80.\]
+अमान्य स्थितियों को घटाने पर:
+\[286 - 80 = 206.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>एक साथ दो व्यक्तियों के पास \(7\) या अधिक लाल कलमें नहीं हो सकतीं, इसलिए आगे किसी पद की आवश्यकता नहीं है। अतः तरीकों की संख्या \(206\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>206</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION3_Q12 - Product of cosine terms with eleventh roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p>
+\[
+\alpha = \left(1 - 2 \cos \left(\frac{\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{3\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{9\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{27\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{81\pi}{11}\right)\right).
+\]
+<p>Then the value of \(5 - \alpha^{2}\) is ____.</p>
+<hr/>
+<p>मान लीजिए</p>
+\[
+\alpha = \left(1 - 2 \cos \left(\frac{\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{3\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{9\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{27\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{81\pi}{11}\right)\right).
+\]
+<p>तब \(5 - \alpha^{2}\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha = \left(1 - 2\cos\frac{\pi}{11}\right)\left(1 - 2\cos\frac{3\pi}{11}\right)\left(1 - 2\cos\frac{9\pi}{11}\right)\left(1 - 2\cos\frac{27\pi}{11}\right)\left(1 - 2\cos\frac{81\pi}{11}\right)\). We need \(5 - \alpha^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using periodicity and evenness of cosine: \(\cos\left(\frac{27\pi}{11}\right) = \cos\left(2\pi + \frac{5\pi}{11}\right) = \cos\left(\frac{5\pi}{11}\right)\), and \(\cos\left(\frac{81\pi}{11}\right) = \cos\left(8\pi - \frac{7\pi}{11}\right) = \cos\left(\frac{7\pi}{11}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The polynomial \(z^{11} + 1\) factors over \(\mathbb{R}\) as:
+\[z^{11} + 1 = (z + 1) \prod_{k=1}^{5} \left(z^2 - 2z\cos\theta_k + 1\right), \quad \text{where } \theta_k = \frac{(2k - 1)\pi}{11}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Thus:
+\[\alpha = \prod_{k=1}^{5} (1 - 2\cos\theta_k).\]
+Let \(\zeta = e^{i\pi/3}\), which satisfies \(\zeta^2 - \zeta + 1 = 0\), so \(\zeta + \zeta^{-1} = 1\), \(\zeta^3 = -1\), and \(\zeta^6 = 1\).<br/>
+Substituting \(z = \zeta\) into the factorization of \(z^{11} + 1\):
+\[\zeta^2 - 2\zeta\cos\theta_k + 1 = \zeta(\zeta + \zeta^{-1} - 2\cos\theta_k) = \zeta(1 - 2\cos\theta_k).\]
+Hence:
+\[\zeta^{11} + 1 = (\zeta + 1) \prod_{k=1}^{5} \zeta(1 - 2\cos\theta_k) = (\zeta + 1)\zeta^5 \alpha.\]
+Since \(\zeta^6 = 1\), we have \(\zeta^{11} = \zeta^5 = \zeta^{-1}\) and \((\zeta + 1)\zeta^5 = \zeta^6 + \zeta^5 = 1 + \zeta^{-1}\). Therefore:
+\[\zeta^{-1} + 1 = (1 + \zeta^{-1})\alpha.\]
+Since \(1 + \zeta^{-1} \neq 0\), it follows that \(\alpha = 1\).<br/>
+Finally:
+\[5 - \alpha^2 = 5 - 1^2 = 4.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the signs of the five factors of \(\alpha\): \(\cos\frac{\pi}{11} &gt; \frac{1}{2}\) and \(\cos\frac{3\pi}{11} &gt; \frac{1}{2}\) give two negative factors, while \(\cos\frac{5\pi}{11}, \cos\frac{7\pi}{11}, \cos\frac{9\pi}{11} &lt; \frac{1}{2}\) give three positive factors, confirming \(\alpha &gt; 0\). Thus, \(5 - \alpha^2 = 4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(\alpha = \left(1 - 2\cos\frac{\pi}{11}\right)\left(1 - 2\cos\frac{3\pi}{11}\right)\left(1 - 2\cos\frac{9\pi}{11}\right)\left(1 - 2\cos\frac{27\pi}{11}\right)\left(1 - 2\cos\frac{81\pi}{11}\right)\) है। हमें \(5 - \alpha^2\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>कोसाइन की आवर्तिता और समता का उपयोग करते हुए: \(\cos\left(\frac{27\pi}{11}\right) = \cos\left(2\pi + \frac{5\pi}{11}\right) = \cos\left(\frac{5\pi}{11}\right)\), और \(\cos\left(\frac{81\pi}{11}\right) = \cos\left(8\pi - \frac{7\pi}{11}\right) = \cos\left(\frac{7\pi}{11}\right)\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>बहुपद \(z^{11} + 1\) के \(\mathbb{R}\) पर गुणनखंड हैं:
+\[z^{11} + 1 = (z + 1) \prod_{k=1}^{5} \left(z^2 - 2z\cos\theta_k + 1\right), \quad \text{जहाँ } \theta_k = \frac{(2k - 1)\pi}{11}.\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>इस प्रकार:
+\[\alpha = \prod_{k=1}^{5} (1 - 2\cos\theta_k).\]
+मान लीजिए \(\zeta = e^{i\pi/3}\), जो \(\zeta^2 - \zeta + 1 = 0\) को संतुष्ट करता है, अतः \(\zeta + \zeta^{-1} = 1\), \(\zeta^3 = -1\), और \(\zeta^6 = 1\) है।<br/>
+\(z^{11} + 1\) के गुणनखंडन में \(z = \zeta\) रखने पर:
+\[\zeta^2 - 2\zeta\cos\theta_k + 1 = \zeta(\zeta + \zeta^{-1} - 2\cos\theta_k) = \zeta(1 - 2\cos\theta_k).\]
+अतः:
+\[\zeta^{11} + 1 = (\zeta + 1) \prod_{k=1}^{5} \zeta(1 - 2\cos\theta_k) = (\zeta + 1)\zeta^5 \alpha.\]
+चूंकि \(\zeta^6 = 1\), इसलिए \(\zeta^{11} = \zeta^5 = \zeta^{-1}\) और \((\zeta + 1)\zeta^5 = \zeta^6 + \zeta^5 = 1 + \zeta^{-1}\)। अतः:
+\[\zeta^{-1} + 1 = (1 + \zeta^{-1})\alpha.\]
+चूंकि \(1 + \zeta^{-1} \neq 0\), इसलिए \(\alpha = 1\) प्राप्त होता है।<br/>
+अंत में:
+\[5 - \alpha^2 = 5 - 1^2 = 4.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(\alpha\) के पाँच गुणनखंडों के चिह्नों की जांच करने पर: \(\cos\frac{\pi}{11} &gt; \frac{1}{2}\) और \(\cos\frac{3\pi}{11} &gt; \frac{1}{2}\) दो ऋणात्मक गुणनखंड देते हैं, जबकि \(\cos\frac{5\pi}{11}, \cos\frac{7\pi}{11}, \cos\frac{9\pi}{11} &lt; \frac{1}{2}\) तीन धनात्मक गुणनखंड देते हैं, जिससे \(\alpha &gt; 0\) की पुष्टि होती है। अतः \(5 - \alpha^2 = 4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION4_Q13 - Matching quadratic roots and symmetric expressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<p><strong>List-I</strong></p>
+<p>(P) If \(\alpha\) and \(\beta\) are the distinct roots of the equation \(x^{2} + x + 1 = 0\), then the quadratic equation with roots \(\frac{1}{(\alpha + 1)^{2026}}\) and \(\frac{1}{(\beta + 1)^{2026}}\) is</p>
+<p>(Q) If \(\alpha\) and \(\beta\) are the distinct roots of the equation \(x^{2} + x + 1 = 0\), then the quadratic equation with roots \(\frac{1}{(\alpha + 1)^{2027}}\) and \(\frac{1}{(\beta + 1)^{2027}}\) is</p>
+<p>(R) If \(\gamma\) and \(\delta\) are the distinct roots of the equation \(x^{2} - x + 1 = 0\), then the value of \(\frac{1}{(\gamma - 1)^{2026}} + \frac{1}{(\delta - 1)^{2026}}\) is</p>
+<p>(S) If \(p\) and \(r\) are the distinct roots of the equation \(x^{2} + x - 1 = 0\), then the value of \(\frac{1}{(p + 1)^{3}} + \frac{1}{(r + 1)^{3}}\) is</p>
+<p><strong>List-II</strong></p>
+<p>(1) \(x^{2} + x + 1 = 0\)</p>
+<p>(2) \(x^{2} - x + 1 = 0\)</p>
+<p>(3) \(x^{2} + x - 1 = 0\)</p>
+<p>(4) \(-1\)</p>
+<p>(5) \(-4\)</p>
+<hr/>
+<p>सूची-I की प्रत्येक प्रविष्टि को सूची-II की सही प्रविष्टि से सुमेलित कीजिए और सही विकल्प चुनिए।</p>
+<p><strong>सूची-I</strong></p>
+<p>(P) यदि \(\alpha\) और \(\beta\) समीकरण \(x^{2} + x + 1 = 0\) के भिन्न मूल हैं, तो \(\frac{1}{(\alpha + 1)^{2026}}\) और \(\frac{1}{(\beta + 1)^{2026}}\) मूलों वाला द्विघात समीकरण है</p>
+<p>(Q) यदि \(\alpha\) और \(\beta\) समीकरण \(x^{2} + x + 1 = 0\) के भिन्न मूल हैं, तो \(\frac{1}{(\alpha + 1)^{2027}}\) और \(\frac{1}{(\beta + 1)^{2027}}\) मूलों वाला द्विघात समीकरण है</p>
+<p>(R) यदि \(\gamma\) और \(\delta\) समीकरण \(x^{2} - x + 1 = 0\) के भिन्न मूल हैं, तो \(\frac{1}{(\gamma - 1)^{2026}} + \frac{1}{(\delta - 1)^{2026}}\) का मान है</p>
+<p>(S) यदि \(p\) और \(r\) समीकरण \(x^{2} + x - 1 = 0\) के भिन्न मूल हैं, तो \(\frac{1}{(p + 1)^{3}} + \frac{1}{(r + 1)^{3}}\) का मान है</p>
+<p><strong>सूची-II</strong></p>
+<p>(1) \(x^{2} + x + 1 = 0\)</p>
+<p>(2) \(x^{2} - x + 1 = 0\)</p>
+<p>(3) \(x^{2} + x - 1 = 0\)</p>
+<p>(4) \(-1\)</p>
+<p>(5) \(-4\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four items in List-I involving roots of quadratic equations and asked to match them with values or equations in List-II.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\omega\) be a non-real cube root of unity, so \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Roots of \(x^2 + x + 1 = 0\) are \(\omega\) and \(\omega^2\).<br/>
+2. Roots of \(x^2 - x + 1 = 0\) are \(-\omega\) and \(-\omega^2\).<br/>
+3. Vieta's formulas: for \(ax^2 + bx + c = 0\), sum of roots is \(-b/a\) and product is \(c/a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- For (P): \(\alpha = \omega\), \(\beta = \omega^2\), so \(\alpha + 1 = -\omega^2\) and \(\beta + 1 = -\omega\). Since \(2026 = 3 \times 675 + 1\) and \(4052 = 3 \times 1350 + 2\):
+\[\frac{1}{(\alpha + 1)^{2026}} = \frac{1}{(-\omega^2)^{2026}} = \frac{1}{\omega^2} = \omega, \quad \frac{1}{(\beta + 1)^{2026}} = \frac{1}{(-\omega)^{2026}} = \frac{1}{\omega} = \omega^2.\]
+The quadratic equation with roots \(\omega, \omega^2\) is \(x^2 + x + 1 = 0\), matching (1).<br/>
+- For (Q): Using \(2027 = 3 \times 675 + 2\):
+\[\frac{1}{(\alpha + 1)^{2027}} = \frac{1}{-\omega^{4054}} = -\frac{1}{\omega} = -\omega^2, \quad \frac{1}{(\beta + 1)^{2027}} = \frac{1}{-\omega^{2027}} = -\frac{1}{\omega^2} = -\omega.\]
+The quadratic equation with roots \(-\omega, -\omega^2\) is \(x^2 - x + 1 = 0\), matching (2).<br/>
+- For (R): \(\gamma = -\omega\), \(\delta = -\omega^2\), so \(\gamma - 1 = \omega^2\) and \(\delta - 1 = \omega\). Thus:
+\[\frac{1}{(\gamma - 1)^{2026}} + \frac{1}{(\delta - 1)^{2026}} = \frac{1}{\omega^{4052}} + \frac{1}{\omega^{2026}} = \omega + \omega^2 = -1,\]
+matching (4).<br/>
+- For (S): Since \(p^2 + p - 1 = 0\), we have \(p(p + 1) = 1 \implies \frac{1}{p + 1} = p\), and similarly \(\frac{1}{r + 1} = r\). With \(p + r = -1\) and \(pr = -1\):
+\[\frac{1}{(p + 1)^3} + \frac{1}{(r + 1)^3} = p^3 + r^3 = (p + r)^3 - 3pr(p + r) = (-1)^3 - 3(-1)(-1) = -4,\]
+matching (5).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct matching is (P) \(\to\) (1), (Q) \(\to\) (2), (R) \(\to\) (4), (S) \(\to\) (5).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>सूची-I में द्विघात समीकरणों के मूलों से संबंधित चार प्रविष्टियाँ दी गई हैं जिन्हें सूची-II के मानों या समीकरणों से सुमेलित करना है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>मान लीजिए \(\omega\) इकाई का एक अवास्तविक घनमूल है, अतः \(\omega^3 = 1\) और \(1 + \omega + \omega^2 = 0\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x^2 + x + 1 = 0\) के मूल \(\omega\) और \(\omega^2\) हैं।<br/>
+2. \(x^2 - x + 1 = 0\) के मूल \(-\omega\) और \(-\omega^2\) हैं।<br/>
+3. विएटा के सूत्र: \(ax^2 + bx + c = 0\) के लिए मूलों का योग \(-b/a\) और गुणनफल \(c/a\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- (P) के लिए: \(\alpha = \omega\), \(\beta = \omega^2\), अतः \(\alpha + 1 = -\omega^2\) और \(\beta + 1 = -\omega\)। चूंकि \(2026 = 3 \times 675 + 1\) और \(4052 = 3 \times 1350 + 2\):
+\[\frac{1}{(\alpha + 1)^{2026}} = \frac{1}{(-\omega^2)^{2026}} = \frac{1}{\omega^2} = \omega, \quad \frac{1}{(\beta + 1)^{2026}} = \frac{1}{(-\omega)^{2026}} = \frac{1}{\omega} = \omega^2.\]
+मूलों \(\omega, \omega^2\) वाला द्विघात समीकरण \(x^2 + x + 1 = 0\) है, जो (1) से सुमेलित है।<br/>
+- (Q) के लिए: \(2027 = 3 \times 675 + 2\) का उपयोग करने पर:
+\[\frac{1}{(\alpha + 1)^{2027}} = \frac{1}{-\omega^{4054}} = -\frac{1}{\omega} = -\omega^2, \quad \frac{1}{(\beta + 1)^{2027}} = \frac{1}{-\omega^{2027}} = -\frac{1}{\omega^2} = -\omega.\]
+मूलों \(-\omega, -\omega^2\) वाला द्विघात समीकरण \(x^2 - x + 1 = 0\) है, जो (2) से सुमेलित है।<br/>
+- (R) के लिए: \(\gamma = -\omega\), \(\delta = -\omega^2\), अतः \(\gamma - 1 = \omega^2\) और \(\delta - 1 = \omega\)। इस प्रकार:
+\[\frac{1}{(\gamma - 1)^{2026}} + \frac{1}{(\delta - 1)^{2026}} = \frac{1}{\omega^{4052}} + \frac{1}{\omega^{2026}} = \omega + \omega^2 = -1,\]
+जो (4) से सुमेलित है।<br/>
+- (S) के लिए: चूंकि \(p^2 + p - 1 = 0\), इसलिए \(p(p + 1) = 1 \implies \frac{1}{p + 1} = p\), और इसी प्रकार \(\frac{1}{r + 1} = r\)। \(p + r = -1\) और \(pr = -1\) से:
+\[\frac{1}{(p + 1)^3} + \frac{1}{(r + 1)^3} = p^3 + r^3 = (p + r)^3 - 3pr(p + r) = (-1)^3 - 3(-1)(-1) = -4,\]
+जो (5) से सुमेलित है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सही सुमेलन (P) \(\to\) (1), (Q) \(\to\) (2), (R) \(\to\) (4), (S) \(\to\) (5) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (1), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (5), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (1), (R) \(\rightarrow\) (4), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (1), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (4), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (2), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (5), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION4_Q14 - Matching number of solutions of trigonometric equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<p><strong>List-I</strong></p>
+<p>(P) The number of elements in the set \(\{x \in [-\pi, \pi] : \sin^6 x + \cos^4 x = 1\}\)</p>
+<p>(Q) The number of elements in the set \(\{x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] : \sin^2 x + \cos^6 x = 1\}\)</p>
+<p>(R) The number of elements in the set \(\{x \in [-\pi, \pi] : \cos^2 \left(\frac{x}{2}\right) - \sin^2 x = \frac{1}{2}\}\)</p>
+<p>(S) The number of elements in the set \(\{x \in [-2\pi, 2\pi] : 6 \sin^2 \left(\frac{x}{2}\right) - \cos 3x = 3\}\)</p>
+<p><strong>List-II</strong></p>
+<p>(1) is \(1\)</p>
+<p>(2) is \(2\)</p>
+<p>(3) is \(3\)</p>
+<p>(4) is \(4\)</p>
+<p>(5) is \(5\)</p>
+<hr/>
+<p>सूची-I की प्रत्येक प्रविष्टि को सूची-II की सही प्रविष्टि से सुमेलित कीजिए और सही विकल्प चुनिए।</p>
+<p><strong>सूची-I</strong></p>
+<p>(P) समुच्चय \(\{x \in [-\pi, \pi] : \sin^6 x + \cos^4 x = 1\}\) में अवयवों की संख्या</p>
+<p>(Q) समुच्चय \(\{x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] : \sin^2 x + \cos^6 x = 1\}\) में अवयवों की संख्या</p>
+<p>(R) समुच्चय \(\{x \in [-\pi, \pi] : \cos^2 \left(\frac{x}{2}\right) - \sin^2 x = \frac{1}{2}\}\) में अवयवों की संख्या</p>
+<p>(S) समुच्चय \(\{x \in [-2\pi, 2\pi] : 6 \sin^2 \left(\frac{x}{2}\right) - \cos 3x = 3\}\) में अवयवों की संख्या</p>
+<p><strong>सूची-II</strong></p>
+<p>(1) \(1\) है</p>
+<p>(2) \(2\) है</p>
+<p>(3) \(3\) है</p>
+<p>(4) \(4\) है</p>
+<p>(5) \(5\) है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of solutions of four trigonometric equations on specified closed intervals.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all real \(x\), \(0 \le \sin^2 x \le 1\) and \(0 \le \cos^2 x \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos^2\left(\frac{x}{2}\right) = \frac{1 + \cos x}{2}\), \(\sin^2\left(\frac{x}{2}\right) = \frac{1 - \cos x}{2}\).<br/>
+2. \(\cos 3x = 4\cos^3 x - 3\cos x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- For (P): Since \(\sin^6 x \le \sin^2 x\) and \(\cos^4 x \le \cos^2 x\), we have \(\sin^6 x + \cos^4 x \le \sin^2 x + \cos^2 x = 1\), with equality if and only if \(\sin x \in \{-1, 0, 1\}\). In \([-\pi, \pi]\), this occurs at \(-\pi, -\frac{\pi}{2}, 0, \frac{\pi}{2}, \pi\), giving \(5\) elements, matching (5).<br/>
+- For (Q): Similarly, \(\sin^2 x + \cos^6 x \le \sin^2 x + \cos^2 x = 1\), with equality if and only if \(\cos x \in \{-1, 0, 1\}\). In \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), this occurs at \(-\frac{\pi}{2}, 0, \frac{\pi}{2}\), giving \(3\) elements, matching (3).<br/>
+- For (R): Substituting \(\cos^2\left(\frac{x}{2}\right) = \frac{1 + \cos x}{2}\) and \(\sin^2 x = 1 - \cos^2 x\):
+\[\frac{1 + \cos x}{2} - (1 - \cos^2 x) = \frac{1}{2} \implies 2\cos^2 x + \cos x - 2 = 0 \implies \cos x = \frac{-1 \pm \sqrt{17}}{4}.\]
+Since \(\frac{-1 - \sqrt{17}}{4} &lt; -1\) is rejected and \(\frac{-1 + \sqrt{17}}{4} \in (0, 1)\), there are \(2\) solutions in \([-\pi, \pi]\), matching (2).<br/>
+- For (S): Using \(6\sin^2\left(\frac{x}{2}\right) = 3(1 - \cos x)\):
+\[3 - 3\cos x - \cos 3x = 3 \implies \cos 3x + 3\cos x = 0 \implies 4\cos^3 x = 0 \implies \cos x = 0.\]
+In \([-2\pi, 2\pi]\), \(\cos x = 0\) at \(-\frac{3\pi}{2}, -\frac{\pi}{2}, \frac{\pi}{2}, \frac{3\pi}{2}\), giving \(4\) elements, matching (4).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct matching is (P) \(\to\) (5), (Q) \(\to\) (3), (R) \(\to\) (2), (S) \(\to\) (4).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हमें निर्दिष्ट बंद अंतरालों पर चार त्रिकोणमितीय समीकरणों के हलों की संख्या ज्ञात करनी है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>सभी वास्तविक \(x\) के लिए \(0 \le \sin^2 x \le 1\) और \(0 \le \cos^2 x \le 1\) होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\cos^2\left(\frac{x}{2}\right) = \frac{1 + \cos x}{2}\), \(\sin^2\left(\frac{x}{2}\right) = \frac{1 - \cos x}{2}\)।<br/>
+2. \(\cos 3x = 4\cos^3 x - 3\cos x\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- (P) के लिए: चूंकि \(\sin^6 x \le \sin^2 x\) और \(\cos^4 x \le \cos^2 x\), इसलिए \(\sin^6 x + \cos^4 x \le \sin^2 x + \cos^2 x = 1\), जहाँ समानता तभी होती है जब \(\sin x \in \{-1, 0, 1\}\)। \([-\pi, \pi]\) में यह \(-\pi, -\frac{\pi}{2}, 0, \frac{\pi}{2}, \pi\) पर होता है, जिससे \(5\) अवयव प्राप्त होते हैं, जो (5) से सुमेलित है।<br/>
+- (Q) के लिए: इसी प्रकार, \(\sin^2 x + \cos^6 x \le \sin^2 x + \cos^2 x = 1\), जहाँ समानता तभी होती है जब \(\cos x \in \{-1, 0, 1\}\)। \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) में यह \(-\frac{\pi}{2}, 0, \frac{\pi}{2}\) पर होता है, जिससे \(3\) अवयव प्राप्त होते हैं, जो (3) से सुमेलित है।<br/>
+- (R) के लिए: \(\cos^2\left(\frac{x}{2}\right) = \frac{1 + \cos x}{2}\) और \(\sin^2 x = 1 - \cos^2 x\) रखने पर:
+\[\frac{1 + \cos x}{2} - (1 - \cos^2 x) = \frac{1}{2} \implies 2\cos^2 x + \cos x - 2 = 0 \implies \cos x = \frac{-1 \pm \sqrt{17}}{4}.\]
+चूंकि \(\frac{-1 - \sqrt{17}}{4} &lt; -1\) अमान्य है और \(\frac{-1 + \sqrt{17}}{4} \in (0, 1)\), इसलिए \([-\pi, \pi]\) में \(2\) हल हैं, जो (2) से सुमेलित है।<br/>
+- (S) के लिए: \(6\sin^2\left(\frac{x}{2}\right) = 3(1 - \cos x)\) का उपयोग करने पर:
+\[3 - 3\cos x - \cos 3x = 3 \implies \cos 3x + 3\cos x = 0 \implies 4\cos^3 x = 0 \implies \cos x = 0.\]
+\([-2\pi, 2\pi]\) में \(\cos x = 0\) के हल \(-\frac{3\pi}{2}, -\frac{\pi}{2}, \frac{\pi}{2}, \frac{3\pi}{2}\) हैं, जिससे \(4\) अवयव प्राप्त होते हैं, जो (4) से सुमेलित है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सही सुमेलन (P) \(\to\) (5), (Q) \(\to\) (3), (R) \(\to\) (2), (S) \(\to\) (4) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (2), (Q) \(\rightarrow\) (5), (R) \(\rightarrow\) (3), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (3)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (4), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION4_Q15 - Orthogonal matrix and vector triple products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For real numbers \(\alpha\), \(\beta\), \(\gamma\), \(\delta\) and \(\mu\), consider the matrix</p>
+\[
+M = \left[ \begin{array}{ccc} \alpha &amp; \frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{3}} &amp; \beta &amp; \frac{1}{\sqrt{3}} \\ \gamma &amp; \delta &amp; \mu \end{array} \right].
+\]
+<p>Suppose that \(MM^T = I\), where \(M^T\) is the transpose of the matrix \(M\), and \(I\) is the \(3 \times 3\) identity matrix. Let</p>
+\[
+\vec{u} = \alpha \hat{i} + \frac{1}{\sqrt{3}} \hat{j} + \gamma \hat{k}, \qquad \vec{v} = \frac{1}{\sqrt{2}} \hat{i} + \beta \hat{j} + \delta \hat{k} \quad \text{and} \quad \vec{w} = -\frac{1}{\sqrt{2}} \hat{i} + \frac{1}{\sqrt{3}} \hat{j} + \mu \hat{k}.
+\]
+<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<p><strong>List-I</strong></p>
+<p>(P) The value of \(\gamma^2 + \delta^2\) is</p>
+<p>(Q) If \(x\vec{u} + y\vec{v} + z\vec{w} = \hat{j}\) for some real numbers \(x\), \(y\) and \(z\), then the value of \(x\) is</p>
+<p>(R) The value of \(|\vec{u} \cdot (\vec{v} \times \vec{w})|\) is</p>
+<p>(S) The value of \(|\vec{u} \times (\vec{v} \times \vec{w})|\) is</p>
+<p><strong>List-II</strong></p>
+<p>(1) \(0\)</p>
+<p>(2) \(1\)</p>
+<p>(3) \(\frac{1}{\sqrt{2}}\)</p>
+<p>(4) \(\frac{1}{\sqrt{3}}\)</p>
+<p>(5) \(\frac{5}{6}\)</p>
+<hr/>
+<p>वास्तविक संख्याओं \(\alpha\), \(\beta\), \(\gamma\), \(\delta\) और \(\mu\) के लिए, आव्यूह</p>
+\[
+M = \left[ \begin{array}{ccc} \alpha &amp; \frac{1}{\sqrt{2}} &amp; -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{3}} &amp; \beta &amp; \frac{1}{\sqrt{3}} \\ \gamma &amp; \delta &amp; \mu \end{array} \right]
+\]
+<p>पर विचार करें। मान लीजिए कि \(MM^T = I\) है, जहाँ \(M^T\) आव्यूह \(M\) का परिवर्त है, और \(I\), \(3 \times 3\) तत्समक आव्यूह है। मान लीजिए</p>
+\[
+\vec{u} = \alpha \hat{i} + \frac{1}{\sqrt{3}} \hat{j} + \gamma \hat{k}, \qquad \vec{v} = \frac{1}{\sqrt{2}} \hat{i} + \beta \hat{j} + \delta \hat{k} \quad \text{तथा} \quad \vec{w} = -\frac{1}{\sqrt{2}} \hat{i} + \frac{1}{\sqrt{3}} \hat{j} + \mu \hat{k}.
+\]
+<p>सूची-I की प्रत्येक प्रविष्टि को सूची-II की सही प्रविष्टि से सुमेलित कीजिए और सही विकल्प चुनिए।</p>
+<p><strong>सूची-I</strong></p>
+<p>(P) \(\gamma^2 + \delta^2\) का मान है</p>
+<p>(Q) यदि कुछ वास्तविक संख्याओं \(x\), \(y\) और \(z\) के लिए \(x\vec{u} + y\vec{v} + z\vec{w} = \hat{j}\) है, तो \(x\) का मान है</p>
+<p>(R) \(|\vec{u} \cdot (\vec{v} \times \vec{w})|\) का मान है</p>
+<p>(S) \(|\vec{u} \times (\vec{v} \times \vec{w})|\) का मान है</p>
+<p><strong>सूची-II</strong></p>
+<p>(1) \(0\)</p>
+<p>(2) \(1\)</p>
+<p>(3) \(\frac{1}{\sqrt{2}}\)</p>
+<p>(4) \(\frac{1}{\sqrt{3}}\)</p>
+<p>(5) \(\frac{5}{6}\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M\) is a \(3 \times 3\) real matrix satisfying \(MM^T = I\), and \(\vec{u}, \vec{v}, \vec{w}\) are the three columns of \(M\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(MM^T = I\), \(M\) is an orthogonal matrix, so \(M^T M = I\) as well.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Both rows and columns of an orthogonal matrix form orthonormal sets of unit vectors.<br/>
+2. \(|\vec{u} \cdot (\vec{v} \times \vec{w})| = |\det(M)| = 1\).<br/>
+3. For mutually orthogonal unit vectors \(\vec{u}, \vec{v}, \vec{w}\), \(\vec{v} \times \vec{w} = \pm \vec{u}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- For (P): Since \(\vec{w}\) (the third column of \(M\)) is a unit vector:
+\[\left(-\frac{1}{\sqrt{2}}\right)^2 + \left(\frac{1}{\sqrt{3}}\right)^2 + \mu^2 = 1 \implies \frac{1}{2} + \frac{1}{3} + \mu^2 = 1 \implies \mu^2 = \frac{1}{6}.\]
+Since the third row of \(M\) also has unit norm:
+\[\gamma^2 + \delta^2 + \mu^2 = 1 \implies \gamma^2 + \delta^2 = 1 - \frac{1}{6} = \frac{5}{6},\]
+matching (5).<br/>
+- For (Q): Taking the dot product of \(x\vec{u} + y\vec{v} + z\vec{w} = \hat{j}\) with \(\vec{u}\), and using \(\vec{u}\cdot\vec{u} = 1\), \(\vec{u}\cdot\vec{v} = \vec{u}\cdot\vec{w} = 0\):
+\[x = \hat{j} \cdot \vec{u} = \frac{1}{\sqrt{3}},\]
+matching (4).<br/>
+- For (R): \(|\vec{u} \cdot (\vec{v} \times \vec{w})| = |\det(M)| = 1\) (since \((\det M)^2 = \det(MM^T) = 1\)), matching (2).<br/>
+- For (S): Since \(\vec{v} \times \vec{w} = \pm \vec{u}\), we have \(\vec{u} \times (\vec{v} \times \vec{w}) = \pm (\vec{u} \times \vec{u}) = \vec{0}\), so \(|\vec{u} \times (\vec{v} \times \vec{w})| = 0\), matching (1).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct matching is (P) \(\to\) (5), (Q) \(\to\) (4), (R) \(\to\) (2), (S) \(\to\) (1).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(M\) एक \(3 \times 3\) वास्तविक आव्यूह है जो \(MM^T = I\) को संतुष्ट करता है, तथा \(\vec{u}, \vec{v}, \vec{w}\) आव्यूह \(M\) के तीन स्तंभ हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>चूंकि \(MM^T = I\), इसलिए \(M\) एक लांबिक आव्यूह (orthogonal matrix) है, अतः \(M^T M = I\) भी सत्य है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. लांबिक आव्यूह की पंक्तियाँ और स्तंभ दोनों ही प्रसामान्य लंब सदिशों के समुच्चय बनाते हैं।<br/>
+2. \(|\vec{u} \cdot (\vec{v} \times \vec{w})| = |\det(M)| = 1\)।<br/>
+3. परस्पर लंबवत एकांक सदिशों \(\vec{u}, \vec{v}, \vec{w}\) के लिए \(\vec{v} \times \vec{w} = \pm \vec{u}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- (P) के लिए: चूंकि \(\vec{w}\) (\(M\) का तीसरा स्तंभ) एक एकांक सदिश है:
+\[\left(-\frac{1}{\sqrt{2}}\right)^2 + \left(\frac{1}{\sqrt{3}}\right)^2 + \mu^2 = 1 \implies \frac{1}{2} + \frac{1}{3} + \mu^2 = 1 \implies \mu^2 = \frac{1}{6}.\]
+चूंकि \(M\) की तीसरी पंक्ति का परिमाण भी \(1\) है:
+\[\gamma^2 + \delta^2 + \mu^2 = 1 \implies \gamma^2 + \delta^2 = 1 - \frac{1}{6} = \frac{5}{6},\]
+जो (5) से सुमेलित है।<br/>
+- (Q) के लिए: \(x\vec{u} + y\vec{v} + z\vec{w} = \hat{j}\) का \(\vec{u}\) के साथ अदिश गुणन करने और \(\vec{u}\cdot\vec{u} = 1\), \(\vec{u}\cdot\vec{v} = \vec{u}\cdot\vec{w} = 0\) का उपयोग करने पर:
+\[x = \hat{j} \cdot \vec{u} = \frac{1}{\sqrt{3}},\]
+जो (4) से सुमेलित है।<br/>
+- (R) के लिए: \(|\vec{u} \cdot (\vec{v} \times \vec{w})| = |\det(M)| = 1\) (क्योंकि \((\det M)^2 = \det(MM^T) = 1\)), जो (2) से सुमेलित है।<br/>
+- (S) के लिए: चूंकि \(\vec{v} \times \vec{w} = \pm \vec{u}\), इसलिए \(\vec{u} \times (\vec{v} \times \vec{w}) = \pm (\vec{u} \times \vec{u}) = \vec{0}\), अतः \(|\vec{u} \times (\vec{v} \times \vec{w})| = 0\), जो (1) से सुमेलित है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सही सुमेलन (P) \(\to\) (5), (Q) \(\to\) (4), (R) \(\to\) (2), (S) \(\to\) (1) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (1)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (4), (Q) \(\rightarrow\) (5), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (2)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (1)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (2)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION4_Q16 - Matching conic sections and tangent normal points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<p><strong>List-I</strong></p>
+<p>(P) The circle with centre \((1, 2)\) and touching the straight line \(3x + 4y = 1\), passes through</p>
+<p>(Q) The common tangent to the circle \(x^2 + y^2 = 2\) and the parabola \(y^2 = 8x\) with positive slope, passes through</p>
+<p>(R) Let \(M\) be the end point of the latus rectum of the ellipse \(3x^2 + 4y^2 = 48\) such that \(M\) lies in the first quadrant. Then the normal to the ellipse drawn at \(M\) passes through</p>
+<p>(S) Let \(H\) be the hyperbola whose centre is at the origin, one of the foci is at \((5, 0)\), and one directrix is \(5x + 16 = 0\). Then \(H\) passes through</p>
+<p><strong>List-II</strong></p>
+<p>(1) the point \((1, 1)\)</p>
+<p>(2) the point \((7, 9)\)</p>
+<p>(3) the point \((3, 2)\)</p>
+<p>(4) the point \((2, 5)\)</p>
+<p>(5) the point \((8, 3\sqrt{3})\)</p>
+<hr/>
+<p>सूची-I की प्रत्येक प्रविष्टि को सूची-II की सही प्रविष्टि से सुमेलित कीजिए और सही विकल्प चुनिए।</p>
+<p><strong>सूची-I</strong></p>
+<p>(P) केंद्र \((1, 2)\) वाला और सरल रेखा \(3x + 4y = 1\) को स्पर्श करने वाला वृत्त किस बिंदु से होकर जाता है?</p>
+<p>(Q) वृत्त \(x^2 + y^2 = 2\) और परवलय \(y^2 = 8x\) की धनात्मक प्रवणता वाली उभयनिष्ठ स्पर्श रेखा किस बिंदु से होकर जाती है?</p>
+<p>(R) मान लीजिए \(M\) दीर्घवृत्त \(3x^2 + 4y^2 = 48\) के नाभिलंब का वह सिरा है जो प्रथम चतुर्थांश में स्थित है। तब \(M\) पर दीर्घवृत्त पर खींचा गया अभिलंब किस बिंदु से होकर जाता है?</p>
+<p>(S) मान लीजिए \(H\) वह अतिपरवलय है जिसका केंद्र मूलबिंदु पर है, एक नाभि \((5, 0)\) पर है, और एक नियता \(5x + 16 = 0\) है। तब \(H\) किस बिंदु से होकर जाता है?</p>
+<p><strong>सूची-II</strong></p>
+<p>(1) बिंदु \((1, 1)\)</p>
+<p>(2) बिंदु \((7, 9)\)</p>
+<p>(3) बिंदु \((3, 2)\)</p>
+<p>(4) बिंदु \((2, 5)\)</p>
+<p>(5) बिंदु \((8, 3\sqrt{3})\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have four conic-section curves/lines in List-I and five candidate points in List-II.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian equations of circle, parabola, ellipse, and hyperbola are used.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Tangent of slope \(m\) to \(y^2 = 4ax\) is \(y = mx + \frac{a}{m}\).<br/>
+2. Normal to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{a^2 x}{x_1} - \frac{b^2 y}{y_1} = a^2 - b^2\).<br/>
+3. For a standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), focus is \((\pm ae, 0)\), directrix is \(x = \pm \frac{a}{e}\), and \(b^2 = a^2(e^2 - 1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- For (P): Radius of the circle is the perpendicular distance from \((1, 2)\) to \(3x + 4y - 1 = 0\):
+\[r = \frac{|3(1) + 4(2) - 1|}{\sqrt{3^2 + 4^2}} = \frac{10}{5} = 2.\]
+The circle is \((x - 1)^2 + (y - 2)^2 = 4\), which passes through \((3, 2)\) since \((3 - 1)^2 + (2 - 2)^2 = 4\), matching (3).<br/>
+- For (Q): A tangent of slope \(m &gt; 0\) to \(y^2 = 8x\) (\(a = 2\)) is \(y = mx + \frac{2}{m}\). Since it touches \(x^2 + y^2 = 2\):
+\[\frac{|2/m|}{\sqrt{1 + m^2}} = \sqrt{2} \implies m^4 + m^2 - 2 = 0 \implies m^2 = 1 \implies m = 1.\]
+Thus the tangent is \(y = x + 2\), which passes through \((7, 9)\) since \(9 = 7 + 2\), matching (2).<br/>
+- For (R): Rewriting \(3x^2 + 4y^2 = 48\) as \(\frac{x^2}{16} + \frac{y^2}{12} = 1\) gives \(a = 4\), \(b^2 = 12\), and \(e = \sqrt{1 - \frac{12}{16}} = \frac{1}{2}\). Thus \(M = \left(ae, \frac{b^2}{a}\right) = (2, 3)\). The normal at \((2, 3)\) is:
+\[\frac{16x}{2} - \frac{12y}{3} = 16 - 12 \implies 8x - 4y = 4 \implies 2x - y = 1,\]
+which passes through \((1, 1)\), matching (1).<br/>
+- For (S): We have \(ae = 5\) and \(\frac{a}{e} = \frac{16}{5}\). Multiplying gives \(a^2 = 16\), so \(e = \frac{5}{4}\) and \(b^2 = 16\left(\frac{25}{16} - 1\right) = 9\). Thus \(H\) is \(\frac{x^2}{16} - \frac{y^2}{9} = 1\). At \((8, 3\sqrt{3})\): \(\frac{64}{16} - \frac{27}{9} = 4 - 3 = 1\), matching (5).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct matching is (P) \(\to\) (3), (Q) \(\to\) (2), (R) \(\to\) (1), (S) \(\to\) (5).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>सूची-I में चार शांकव वक्र/रेखाएँ दी गई हैं और सूची-II में पाँच संभावित बिंदु दिए गए हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>वृत्त, परवलय, दीर्घवृत्त और अतिपरवलय के मानक कार्तीय समीकरणों का उपयोग किया गया है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(y^2 = 4ax\) की प्रवणता \(m\) वाली स्पर्श रेखा \(y = mx + \frac{a}{m}\) होती है।<br/>
+2. \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) पर बिंदु \((x_1, y_1)\) पर अभिलंब \(\frac{a^2 x}{x_1} - \frac{b^2 y}{y_1} = a^2 - b^2\) होता है।<br/>
+3. मानक अतिपरवलय \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) के लिए नाभि \((\pm ae, 0)\), नियता \(x = \pm \frac{a}{e}\), तथा \(b^2 = a^2(e^2 - 1)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- (P) के लिए: वृत्त की त्रिज्या \((1, 2)\) से \(3x + 4y - 1 = 0\) की लंबवत दूरी है:
+\[r = \frac{|3(1) + 4(2) - 1|}{\sqrt{3^2 + 4^2}} = \frac{10}{5} = 2.\]
+वृत्त \((x - 1)^2 + (y - 2)^2 = 4\) है, जो \((3, 2)\) से होकर जाता है क्योंकि \((3 - 1)^2 + (2 - 2)^2 = 4\), अतः यह (3) से सुमेलित है।<br/>
+- (Q) के लिए: \(y^2 = 8x\) (\(a = 2\)) की प्रवणता \(m &gt; 0\) वाली स्पर्श रेखा \(y = mx + \frac{2}{m}\) है। चूंकि यह \(x^2 + y^2 = 2\) को स्पर्श करती है:
+\[\frac{|2/m|}{\sqrt{1 + m^2}} = \sqrt{2} \implies m^4 + m^2 - 2 = 0 \implies m^2 = 1 \implies m = 1.\]
+अतः स्पर्श रेखा \(y = x + 2\) है, जो \((7, 9)\) से होकर जाती है क्योंकि \(9 = 7 + 2\), अतः यह (2) से सुमेलित है।<br/>
+- (R) के लिए: \(3x^2 + 4y^2 = 48\) को \(\frac{x^2}{16} + \frac{y^2}{12} = 1\) लिखने पर \(a = 4\), \(b^2 = 12\), और \(e = \sqrt{1 - \frac{12}{16}} = \frac{1}{2}\) प्राप्त होता है। अतः \(M = \left(ae, \frac{b^2}{a}\right) = (2, 3)\) है। \((2, 3)\) पर अभिलंब:
+\[\frac{16x}{2} - \frac{12y}{3} = 16 - 12 \implies 8x - 4y = 4 \implies 2x - y = 1,\]
+जो \((1, 1)\) से होकर जाता है, अतः यह (1) से सुमेलित है।<br/>
+- (S) के लिए: \(ae = 5\) और \(\frac{a}{e} = \frac{16}{5}\) दिया है। गुणा करने पर \(a^2 = 16\), अतः \(e = \frac{5}{4}\) और \(b^2 = 16\left(\frac{25}{16} - 1\right) = 9\)। इस प्रकार \(H\) का समीकरण \(\frac{x^2}{16} - \frac{y^2}{9} = 1\) है। बिंदु \((8, 3\sqrt{3})\) पर: \(\frac{64}{16} - \frac{27}{9} = 4 - 3 = 1\), अतः यह (5) से सुमेलित है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सही सुमेलन (P) \(\to\) (3), (Q) \(\to\) (2), (R) \(\to\) (1), (S) \(\to\) (5) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (2)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (4), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (4), (Q) \(\rightarrow\) (1), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (3)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

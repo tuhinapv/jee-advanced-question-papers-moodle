@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q13 - Non-intersecting geometric progression circles inside disk</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong><br/>Let</p><p>\[M = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 \leq r^2\},\]</p><p>where \(r &gt; 0\). Consider the geometric progression \(a_n = \frac{1}{2^{n-1}}, n = 1, 2, 3, \ldots\). Let \(S_0 = 0\) and, for \(n \geq 1\), let \(S_n\) denote the sum of the first \(n\) terms of this progression. For \(n \geq 1\), let \(C_n\) denote the circle with center \((S_{n-1}, 0)\) and radius \(a_n\), and \(D_n\) denote the circle with center \((S_{n-1}, S_{n-1})\) and radius \(a_n\).</p><p>Consider \(M\) with \(r = \frac{1025}{513}\). Let \(k\) be the number of all those circles \(C_n\) that are inside \(M\). Let \(l\) be the maximum possible number of circles among these \(k\) circles such that no two circles intersect. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_n = \frac{1}{2^{n-1}}\) for \(n \ge 1\), \(S_0 = 0\), and \(S_n = \sum_{i=1}^n a_i = 2 - \frac{1}{2^{n-1}}\). Circle \(C_n\) has center \((S_{n-1}, 0)\) and radius \(a_n\). Disk \(M\) has center \((0, 0)\) and radius \(r = \frac{1025}{513}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Circle \(C_n\) lies inside \(M\) if and only if the distance from \((0, 0)\) to the farthest point of \(C_n\) is at most \(r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Containment condition for \(C_n\): \(S_{n-1} + a_n \le r\).<br/>2. Two circles with centers at distance \(d\) and radii \(R_1, R_2\) do not intersect if \(d &gt; R_1 + R_2\) (or \(d &lt; |R_1 - R_2|\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Note that \(S_{n-1} + a_n = S_n = 2 - \frac{1}{2^{n-1}}\). Thus \(C_n \subset M\) requires:<br/>\[2 - \frac{1}{2^{n-1}} \le \frac{1025}{513} \implies \frac{1}{2^{n-1}} \ge 2 - \frac{1025}{513} = \frac{1}{513} \implies 2^{n-1} \le 513\]<br/>Since \(2^9 = 512 \le 513 &lt; 1024 = 2^{10}\), we have \(n - 1 \le 9\), i.e., \(1 \le n \le 10\). Hence \(k = 10\).<br/>Now check intersection between \(C_i\) and \(C_j\) (\(1 \le i &lt; j \le 10\)):<br/>- For \(j = i + 1\): the distance between centers is \(d = S_i - S_{i-1} = a_i\). Since \(a_i - a_{i+1} = \frac{a_i}{2} &lt; a_i &lt; \frac{3a_i}{2} = a_i + a_{i+1}\), consecutive circles \(C_i\) and \(C_{i+1}\) intersect.<br/>- For \(j \ge i + 2\): the distance between centers is \(d = S_{j-1} - S_{i-1} \ge a_i + a_{i+1} = \frac{3}{2}a_i\), whereas \(a_i + a_j \le a_i + \frac{1}{4}a_i = \frac{5}{4}a_i &lt; d\). Thus \(C_i\) and \(C_j\) do not intersect.<br/>Therefore, a subset of \(\{C_1, \dots, C_{10}\}\) has no intersecting pair if and only if no two indices are consecutive. The maximum size of such a subset of \(\{1, 2, \dots, 10\}\) is \(l = 5\) (for example, \(\{1, 3, 5, 7, 9\}\)).<br/>Computing \(3k + 2l\):<br/>\[3k + 2l = 3(10) + 2(5) = 40\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the other combinations with \(k = 10, l = 5\): \(k + 2l = 20\), \(2k + l = 25\), \(2k + 3l = 35\). Only \(3k + 2l = 40\) holds.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(k + 2l = 22\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2k + l = 26\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2k + 3l = 34\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3k + 2l = 40\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q14 - Number of diagonal circles Dn inside disk M</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong><br/>Let</p><p>\[M = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 \leq r^2\},\]</p><p>where \(r &gt; 0\). Consider the geometric progression \(a_n = \frac{1}{2^{n-1}}, n = 1, 2, 3, \ldots\). Let \(S_0 = 0\) and, for \(n \geq 1\), let \(S_n\) denote the sum of the first \(n\) terms of this progression. For \(n \geq 1\), let \(C_n\) denote the circle with center \((S_{n-1}, 0)\) and radius \(a_n\), and \(D_n\) denote the circle with center \((S_{n-1}, S_{n-1})\) and radius \(a_n\).</p><p>Consider \(M\) with \(r = \frac{(2^{199}-1)\sqrt{2}}{2^{198}}\). The number of all those circles \(D_n\) that are inside \(M\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle \(D_n\) has center \((S_{n-1}, S_{n-1})\) and radius \(a_n = \frac{1}{2^{n-1}}\), where \(S_{n-1} = 2 - \frac{1}{2^{n-2}}\). Disk \(M\) has radius \(r = \frac{(2^{199} - 1)\sqrt{2}}{2^{198}} = \left(2 - \frac{1}{2^{198}}\right)\sqrt{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Circle \(D_n\) lies inside \(M\) if and only if the distance from the origin \((0, 0)\) to the center \((S_{n-1}, S_{n-1})\) plus the radius \(a_n\) does not exceed \(r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance of center \((S_{n-1}, S_{n-1})\) from origin is \(\sqrt{S_{n-1}^2 + S_{n-1}^2} = S_{n-1}\sqrt{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The containment condition \(S_{n-1}\sqrt{2} + a_n \le r\) gives:<br/>\[\left(2 - \frac{1}{2^{n-2}}\right)\sqrt{2} + \frac{1}{2^{n-1}} \le \left(2 - \frac{1}{2^{198}}\right)\sqrt{2}\]<br/>Subtracting \(2\sqrt{2}\) from both sides and rearranging:<br/>\[\frac{2\sqrt{2} - 1}{2^{n-1}} \ge \frac{\sqrt{2}}{2^{198}}\]<br/>Test \(n = 199\):<br/>\[\frac{2\sqrt{2} - 1}{2^{198}} \ge \frac{\sqrt{2}}{2^{198}} \iff 2\sqrt{2} - 1 \ge \sqrt{2} \iff \sqrt{2} \ge 1\]<br/>which is true. Test \(n = 200\):<br/>\[\frac{2\sqrt{2} - 1}{2^{199}} \ge \frac{\sqrt{2}}{2^{198}} \iff 2\sqrt{2} - 1 \ge 2\sqrt{2} \iff -1 \ge 0\]<br/>which is false. Since the left-hand side is strictly decreasing with \(n\), \(D_n \subset M\) holds for \(1 \le n \le 199\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the number of circles \(D_n\) inside \(M\) is \(199\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(198\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(199\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(200\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(201\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q15 - Mean value theorem and integral identities for psi and f, g</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong><br/>Let \(\psi_1\colon [0,\infty)\to \mathbb{R}\), \(\psi_2\colon [0,\infty)\to \mathbb{R}\), \(f\colon [0,\infty)\to \mathbb{R}\) and \(g\colon [0,\infty)\to \mathbb{R}\) be functions such that \(f(0) = g(0) = 0\),</p><p>\[\psi_1(x) = e^{-x} + x, \quad x \geq 0,\]</p><p>\[\psi_2(x) = x^2 - 2x - 2e^{-x} + 2, \quad x \geq 0,\]</p><p>\[f(x) = \int_{-x}^{x} (|t| - t^2)e^{-t^2}\,dt, \quad x &gt; 0\]</p><p>and</p><p>\[g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt, \quad x &gt; 0.\]</p><p>Which of the following statements is TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\psi_1(x) = e^{-x} + x\), \(\psi_2(x) = x^2 - 2x - 2e^{-x} + 2\), \(f(x) = \int_{-x}^x (|t| - t^2)e^{-t^2}\,dt\), and \(g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All four functions are continuous on \([0, \infty)\) and differentiable on \((0, \infty)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Substitution \(t = u^2\) in \(g(x)\) gives \(g(x) = 2\int_0^x u^2 e^{-u^2}\,du\).<br/>2. Mean Value Theorem on \([0, x]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Using evenness in \(f(x)\) and the substitution \(t = u^2\) in \(g(x)\):<br/>\[f(x) + g(x) = 2\int_0^x (t - t^2)e^{-t^2}\,dt + 2\int_0^x t^2 e^{-t^2}\,dt = 2\int_0^x t e^{-t^2}\,dt = 1 - e^{-x^2}\]<br/>Thus \(f(\sqrt{\ln 3}) + g(\sqrt{\ln 3}) = 1 - e^{-\ln 3} = \frac{2}{3} \neq \frac{1}{3}\).<br/>2. If \(\psi_1(x) = 1 + \alpha x\) for \(x &gt; 1\), then \(\alpha = \frac{e^{-x} + x - 1}{x} = 1 - \frac{1 - e^{-x}}{x} &lt; 1\), so \(\alpha \notin (1, x)\).<br/>3. Observe that \(\psi_2(0) = 0\) and \(\psi_2'(x) = 2x - 2 + 2e^{-x} = 2(\psi_1(x) - 1)\). By the Mean Value Theorem on \([0, x]\) for any \(x &gt; 0\), there exists \(\beta \in (0, x)\) such that:<br/>\[\frac{\psi_2(x) - \psi_2(0)}{x - 0} = \psi_2'(\beta) \implies \psi_2(x) = 2x(\psi_1(\beta) - 1)\]<br/>4. Since \(f'(x) = 2(x - x^2)e^{-x^2} &lt; 0\) for \(x \in (1, \frac{3}{2})\), \(f\) is not increasing on \([0, \frac{3}{2}]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the only true statement is that for every \(x &gt; 0\), there exists \(\beta \in (0, x)\) such that \(\psi_2(x) = 2x(\psi_1(\beta) - 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\left(\sqrt{\ln 3}\right) + g\left(\sqrt{\ln 3}\right) = \frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For every \(x &gt; 1\), there exists an \(\alpha \in (1, x)\) such that \(\psi_1(x) = 1 + \alpha x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>For every \(x &gt; 0\), there exists a \(\beta \in (0, x)\) such that \(\psi_2(x) = 2x(\psi_1(\beta) - 1)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) is an increasing function on the interval \(\left[0, \frac{3}{2}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q16 - Polynomial upper and lower bounds for f and g</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong><br/>Let \(\psi_1\colon [0,\infty)\to \mathbb{R}\), \(\psi_2\colon [0,\infty)\to \mathbb{R}\), \(f\colon [0,\infty)\to \mathbb{R}\) and \(g\colon [0,\infty)\to \mathbb{R}\) be functions such that \(f(0) = g(0) = 0\),</p><p>\[\psi_1(x) = e^{-x} + x, \quad x \geq 0,\]</p><p>\[\psi_2(x) = x^2 - 2x - 2e^{-x} + 2, \quad x \geq 0,\]</p><p>\[f(x) = \int_{-x}^{x} (|t| - t^2)e^{-t^2}\,dt, \quad x &gt; 0\]</p><p>and</p><p>\[g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt, \quad x &gt; 0.\]</p><p>Which of the following statements is TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\psi_1(x) = e^{-x} + x\), \(\psi_2(x) = x^2 - 2x - 2e^{-x} + 2\), \(f(x) = 2\int_0^x (t - t^2)e^{-t^2}\,dt\), and \(g(x) = 2\int_0^x t^2 e^{-t^2}\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(u &gt; 0\), Taylor's inequality for \(e^{-u}\) gives \(1 - u &lt; e^{-u} &lt; 1 - u + \frac{u^2}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(f(x) + g(x) = 1 - e^{-x^2}\).<br/>2. Integrating \(1 - t^2 &lt; e^{-t^2} &lt; 1 - t^2 + \frac{t^4}{2}\) yields bounds for \(g(x)\) and \(f(x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. \(\psi_1(0) = 1\) and \(\psi_1'(x) = 1 - e^{-x} &gt; 0\) for \(x &gt; 0\), so \(\psi_1(x) &gt; 1\) for all \(x &gt; 0\).<br/>2. \(\psi_2(0) = 0\) and \(\psi_2'(x) = 2(\psi_1(x) - 1) &gt; 0\) for \(x &gt; 0\), so \(\psi_2(x) &gt; 0\) for all \(x &gt; 0\).<br/>3. Using \(e^{-t^2} &gt; 1 - t^2\) for \(t &gt; 0\):<br/>\[g(x) = 2\int_0^x t^2 e^{-t^2}\,dt &gt; 2\int_0^x (t^2 - t^4)\,dt = \frac{2}{3}x^3 - \frac{2}{5}x^5\]<br/>Since \(f(x) = 1 - e^{-x^2} - g(x)\), it follows that \(f(x) &lt; 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\) for all \(x &gt; 0\).<br/>4. Using \(e^{-t^2} &lt; 1 - t^2 + \frac{t^4}{2}\) for \(t &gt; 0\):<br/>\[g(x) = 2\int_0^x t^2 e^{-t^2}\,dt &lt; 2\int_0^x \left(t^2 - t^4 + \frac{t^6}{2}\right)\,dt = \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\]<br/>for all \(x \in \left(0, \frac{1}{2}\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(g(x) \le \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\) holds for all \(x \in \left(0, \frac{1}{2}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\psi_1(x) \leq 1\), for all \(x &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\psi_2(x) \leq 0\), for all \(x &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f(x) \geq 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\), for all \(x \in \left(0, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g(x) \leq \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\), for all \(x \in \left(0, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION4_Q17 - Probability of choosing multiple of 3 or 7</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A number is chosen at random from the set \(\{1, 2, 3, \dots, 2000\}\). Let \(p\) be the probability that the chosen number is a multiple of \(3\) or a multiple of \(7\). Then the value of \(500p\) is __.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Sample space \(S = \{1, 2, 3, \dots, 2000\}\), so \(|S| = 2000\). Event \(A\): number is a multiple of \(3\); Event \(B\): number is a multiple of \(7\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each integer in \(S\) is equally likely to be chosen.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inclusion–exclusion principle: \(|A \cup B| = |A| + |B| - |A \cap B|\), where \(A \cap B\) is the set of multiples of \(\operatorname{lcm}(3, 7) = 21\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Count the elements in each set:<br/>\[|A| = \left\lfloor \frac{2000}{3} \right\rfloor = 666, \quad |B| = \left\lfloor \frac{2000}{7} \right\rfloor = 285, \quad |A \cap B| = \left\lfloor \frac{2000}{21} \right\rfloor = 95\]<br/>Thus:<br/>\[|A \cup B| = 666 + 285 - 95 = 856\]<br/>The probability is \(p = \frac{856}{2000}\), so:<br/>\[500p = 500 \times \frac{856}{2000} = \frac{856}{4} = 214\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(856\) is divisible by \(4\), \(500p = 214\) is an exact integer.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>214</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION4_Q18 - Maximum distance between midpoints of chords on ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E\) be the ellipse \(\frac{x^2}{16} + \frac{y^2}{9} = 1\). For any three distinct points \(P, Q\) and \(Q'\) on \(E\), let \(M(P, Q)\) be the mid-point of the line segment joining \(P\) and \(Q\), and \(M(P, Q')\) be the mid-point of the line segment joining \(P\) and \(Q'\). Then the maximum possible value of the distance between \(M(P, Q)\) and \(M(P, Q')\), as \(P, Q\) and \(Q'\) vary on \(E\), is __.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\) has semi-major axis \(a = 4\) and semi-minor axis \(b = 3\). Points \(P, Q, Q'\) are three distinct points on \(E\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Represent points by their position vectors \(\vec{P}, \vec{Q}, \vec{Q}'\) in \(\mathbb{R}^2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Midpoint formula: \(M(P, Q) = \frac{\vec{P} + \vec{Q}}{2}\) and \(M(P, Q') = \frac{\vec{P} + \vec{Q}'}{2}\).<br/>2. Maximum chord length of an ellipse is the length of its major axis, \(2a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The distance between \(M(P, Q)\) and \(M(P, Q')\) is:<br/>\[d = \left|\frac{\vec{P} + \vec{Q}}{2} - \frac{\vec{P} + \vec{Q}'}{2}\right| = \frac{1}{2}|\vec{Q} - \vec{Q}'|\]<br/>Since \(Q\) and \(Q'\) lie on the ellipse \(\frac{x^2}{16} + \frac{y^2}{9} = 1\), the maximum distance \(|\vec{Q} - \vec{Q}'|\) between them is the length of the major axis, \(2a = 8\) (attained when \(Q = (4, 0)\) and \(Q' = (-4, 0)\), with \(P\) any other point on \(E\)). Therefore:<br/>\[d_{\max} = \frac{1}{2}(8) = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the segment joining the midpoints of \(PQ\) and \(PQ'\) in \(\triangle PQQ'\) is parallel to \(QQ'\) and has half its length. Thus, the maximum possible distance is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION4_Q19 - Definite integral of greatest integer function of square root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any real number \(x\), let \([x]\) denote the largest integer less than or equal to \(x\). If</p><p>\[I = \int_0^{10} \left[\sqrt{\frac{10x}{x + 1}}\right]\,dx,\]</p><p>then the value of \(9I\) is __.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I = \int_0^{10} \left[\sqrt{\frac{10x}{x + 1}}\right]\,dx\), where \([\cdot]\) is the greatest integer function.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(h(x) = \sqrt{\frac{10x}{x + 1}} = \sqrt{10 - \frac{10}{x + 1}}\) on \([0, 10]\). Since \(h(x)\) is strictly increasing on \([0, 10]\), split \([0, 10]\) at the points where \(h(x)\) equals an integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a piecewise constant integrand taking value \(n\) on \([x_n, x_{n+1})\), the integral is \(\sum n(x_{n+1} - x_n)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = 0\), \(h(0) = 0\). At \(x = 10\), \(h(10) = \sqrt{\frac{100}{11}} \in (3, 4)\). Find where \(h(x) \in \{1, 2, 3\}\):<br/>- \(h(x) = 1 \iff \frac{10x}{x + 1} = 1 \implies x = \frac{1}{9}\).<br/>- \(h(x) = 2 \iff \frac{10x}{x + 1} = 4 \implies x = \frac{2}{3}\).<br/>- \(h(x) = 3 \iff \frac{10x}{x + 1} = 9 \implies x = 9\).<br/>Evaluating the integral piece by piece:<br/>\[I = \int_0^{1/9} 0\,dx + \int_{1/9}^{2/3} 1\,dx + \int_{2/3}^{9} 2\,dx + \int_9^{10} 3\,dx\]<br/>\[I = 1\left(\frac{2}{3} - \frac{1}{9}\right) + 2\left(9 - \frac{2}{3}\right) + 3(10 - 9) = \frac{5}{9} + \frac{50}{3} + 3 = \frac{5 + 150 + 27}{9} = \frac{182}{9}\]<br/>Therefore:<br/>\[9I = 182\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The average value of \([h(x)]\) on \([0, 10]\) is \(\frac{18.2}{10} = 1.82\), which is well within \([0, 3]\). Hence, \(9I = 182\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>182</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

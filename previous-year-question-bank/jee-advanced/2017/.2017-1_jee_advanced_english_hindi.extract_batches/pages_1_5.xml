@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q01 - Flat plate moving through low pressure gas</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A flat plate is moving normal to its plane through a gas under the action of a constant force \(F\). The gas is kept at a very low pressure. The speed of the plate \(v\) is much less than the average speed \(u\) of the gas molecules. Which of the following options is/are true?</p><hr/><p>एक समतल प्लेट एक नियत बल \(F\) के अधीन, किसी गैस में अपने तल के अभिलम्बवत् गति कर रही है। गैस को अति निम्न दाब पर रखा गया है। प्लेट की चाल \(v\), गैस के अणुओं की औसत चाल \(u\) से बहुत कम है। निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A flat plate moves normal to its plane through a gas at very low pressure under a constant external force \(F\). The plate speed \(v\) satisfies \(v \ll u\), where \(u\) is the average speed of the gas molecules.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At very low pressure, the mean free path of gas molecules is much larger than the dimensions of the plate, so intermolecular collisions near the plate are negligible and the kinetic theory of gases applies directly to elastic collisions with the plate faces. Take the direction of motion of the plate as positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to kinetic theory, when molecules of mass \(m_0\) and number density \(n\) collide elastically with a moving wall, the pressure on the leading face (moving toward the gas) and trailing face (moving away from the gas) depend on the relative speed of impact. The net resistive force is \(F_r = (P_{\text{leading}} - P_{\text{trailing}}) A_{\text{plate}}\), and by Newton's second law, \(M_{\text{plate}} \frac{dv}{dt} = F - F_r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For molecules moving along the normal with speed component \(u_x \sim u\), the relative speed of approach on the leading face is \(u_x + v\), so the momentum transferred per collision is \(2m_0(u_x + v)\) and the collision rate per unit area is proportional to \(n(u_x + v)\). Thus, the pressure on the leading face is \(P_{\text{leading}} \propto n m_0 (u + v)^2\).<br/>Similarly, on the trailing face, the relative speed is \(u_x - v\), giving \(P_{\text{trailing}} \propto n m_0 (u - v)^2\).<br/>Therefore, the pressure difference between the leading and trailing faces is:<br/>\[\Delta P = P_{\text{leading}} - P_{\text{trailing}} \propto n m_0 \left[(u + v)^2 - (u - v)^2\right] = 4 n m_0 u v\]<br/>Hence, the pressure difference is proportional to \(uv\).<br/>For a given gas at constant temperature and density, \(n\), \(m_0\), and \(u\) are constants, so the resistive force \(F_r = \Delta P \cdot A_{\text{plate}} \propto v\), i.e., \(F_r = k v\) for a positive constant \(k\).<br/>By Newton's second law, the acceleration of the plate is \(a = \frac{F - kv}{M_{\text{plate}}}\). As \(v\) increases, \(a\) decreases, and at a later time \(F_r\) approaches \(F\), balancing the external force so that acceleration approaches zero (terminal velocity) rather than remaining constant and non-zero.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The pressure difference is proportional to \(uv\), the resistive force is proportional to \(v\), and at a later time the external force \(F\) balances the resistive force, whereas the acceleration does not remain constant and non-zero at all times.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक समतल प्लेट एक नियत बाह्य बल \(F\) के अधीन अति निम्न दाब पर रखी किसी गैस में अपने तल के अभिलम्बवत् गति कर रही है। प्लेट की चाल \(v\), गैस के अणुओं की औसत चाल \(u\) की तुलना में बहुत कम है (\(v \ll u\))।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अति निम्न दाब पर गैस के अणुओं का माध्य मुक्त पथ प्लेट के आयामों से बहुत अधिक होता है, अतः प्लेट के पास अंतरा-आण्विक टक्करें नगण्य हैं और प्लेट के फलकों के साथ प्रत्यास्थ टक्करों के लिए अणुगति सिद्धांत सीधे लागू होता है। प्लेट की गति की दिशा को धनात्मक माना गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अणुगति सिद्धांत के अनुसार, जब द्रव्यमान \(m_0\) तथा संख्या घनत्व \(n\) के अणु किसी गतिमान दीवार से प्रत्यास्थ टक्कर करते हैं, तो अग्र फलक (गैस की ओर गतिमान) और पश्च फलक (गैस से दूर गतिमान) पर दाब आपेक्षिक टक्कर चाल पर निर्भर करता है। परिणामी प्रतिरोधी बल \(F_r = (P_{\text{leading}} - P_{\text{trailing}}) A_{\text{plate}}\) है तथा न्यूटन के द्वितीय नियम से \(M_{\text{plate}} \frac{dv}{dt} = F - F_r\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>अभिलम्ब के अनुदिश चाल घटक \(u_x \sim u\) वाले अणुओं के लिए, अग्र फलक पर उपगमन की आपेक्षिक चाल \(u_x + v\) है, अतः प्रति टक्कर संवेग अंतरण \(2m_0(u_x + v)\) तथा प्रति एकांक क्षेत्रफल टक्कर दर \(n(u_x + v)\) के समानुपाती होती है। इस प्रकार अग्र फलक पर दाब \(P_{\text{leading}} \propto n m_0 (u + v)^2\) है।<br/>इसी प्रकार, पश्च फलक पर आपेक्षिक चाल \(u_x - v\) होने से \(P_{\text{trailing}} \propto n m_0 (u - v)^2\) होता है।<br/>अतः अग्र तथा पश्च फलकों के बीच दाबांतर है:<br/>\[\Delta P = P_{\text{leading}} - P_{\text{trailing}} \propto n m_0 \left[(u + v)^2 - (u - v)^2\right] = 4 n m_0 u v\]<br/>इसलिए दाबांतर \(uv\) के समानुपाती है।<br/>नियत ताप व घनत्व पर किसी दी गई गैस के लिए \(n\), \(m_0\) और \(u\) नियत रहते हैं, अतः प्रतिरोधी बल \(F_r = \Delta P \cdot A_{\text{plate}} \propto v\) अर्थात् \(F_r = k v\) (जहाँ \(k\) धनात्मक नियतांक है)।<br/>न्यूटन के द्वितीय नियम से प्लेट का त्वरण \(a = \frac{F - kv}{M_{\text{plate}}}\) है। जैसे-जैसे \(v\) बढ़ता है, \(a\) घटता जाता है और बाद के समय में \(F_r\), \(F\) के बराबर होकर बाह्य बल को संतुलित कर लेता है, जिससे त्वरण शून्य की ओर अग्रसर होता है (सीमांत वेग), न कि सदैव नियत अशून्य बना रहता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अग्र तथा पश्च फलकों के बीच दाबांतर \(uv\) के समानुपाती है, प्रतिरोधी बल \(v\) के समानुपाती है, और बाद के समय में बाह्य बल \(F\) प्रतिरोधी बल को संतुलित कर लेता है, जबकि त्वरण सदैव नियत अशून्य नहीं रहता।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>The pressure difference between the leading and trailing faces of the plate is proportional to \(uv\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>The resistive force experienced by the plate is proportional to \(v\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The plate will continue to move with constant non-zero acceleration, at all times</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>At a later time the external force \(F\) balances the resistive force</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:kinetic-theory-of-gases</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q02 - Point mass sliding on frictionless circular cut block</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A block of mass \(M\) has a circular cut with a frictionless surface as shown. The block rests on the horizontal frictionless surface of a fixed table. Initially the right edge of the block is at \(x = 0\), in a <em>co-ordinate system fixed to the table</em>. A point mass \(m\) is released from rest at the topmost point of the path as shown and it slides down. When the mass loses contact with the block, its position is \(x\) and the velocity is \(v\). At that instant, which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Block of mass M with circular cut of radius R and point mass m" /></p><hr/><p>द्रव्यमान \(M\) के एक गुटके में दर्शाए अनुसार एक घर्षणरहित सतह वाला वृत्ताकार कट है। यह गुटका एक स्थिर मेज की क्षैतिज घर्षणरहित सतह पर रखा है। प्रारम्भ में, <em>मेज से जुड़े निर्देश तंत्र</em> में गुटके का दायाँ किनारा \(x = 0\) पर है। दर्शाए अनुसार पथ के उच्चतम बिंदु से एक बिंदु द्रव्यमान \(m\) को विरामावस्था से छोड़ा जाता है और यह नीचे फिसलता है। जब द्रव्यमान गुटके से संपर्क खोता है, तब इसकी स्थिति \(x\) और वेग \(v\) है। उस क्षण पर, निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Block of mass M with circular cut of radius R and point mass m" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A block of mass \(M\) with a frictionless circular quadrant cut of radius \(R\) rests on a frictionless horizontal table. Initially, the right edge of the block is at \(x = 0\), and the point mass \(m\) is at rest at the top of the circular cut (at horizontal coordinate \(x_i = -R\) and height \(R\) above the bottom of the cut). The mass \(m\) slides down until it loses contact with the block at the bottom of the cut.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the positive \(x\)-axis to the right in the coordinate system fixed to the table. Since all surfaces are frictionless, there is no external horizontal force acting on the \((M + m)\) system. The center of mass of the system has zero initial horizontal velocity and therefore zero horizontal displacement.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conservation of horizontal center of mass position: \(M \Delta x_M + m \Delta x_m = 0\).<br/>2. Conservation of linear momentum along the horizontal: \(m v + M V = 0\).<br/>3. Conservation of mechanical energy: \(m g R = \frac{1}{2} m v^2 + \frac{1}{2} M V^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>When \(m\) reaches the bottom of the circular cut and loses contact with the block, its velocity \(v\) is purely horizontal (to the right) and the block's velocity is \(V\) (to the left). Relative to the block, \(m\) has moved a horizontal distance \(+R\).<br/>Let \(\Delta x_M\) be the \(x\)-component of displacement of the center of mass of the block \(M\). Then the displacement of \(m\) is \(\Delta x_m = \Delta x_M + R\).<br/>Using \(M \Delta x_M + m \Delta x_m = 0\):<br/>\[M \Delta x_M + m(\Delta x_M + R) = 0 \implies \Delta x_M = -\frac{mR}{M+m}\]<br/>Since \(m\) started at \(x_i = -R\), its final position when it loses contact is:<br/>\[x = -R + \Delta x_m = -R + \left(R - \frac{mR}{M+m}\right) = -\frac{mR}{M+m}\]<br/>From conservation of horizontal momentum:<br/>\[m v + M V = 0 \implies V = -\frac{m}{M} v\]<br/>Substituting \(V\) into the conservation of mechanical energy equation:<br/>\[m g R = \frac{1}{2} m v^2 + \frac{1}{2} M \left(-\frac{m}{M} v\right)^2 = \frac{1}{2} m v^2 \left(1 + \frac{m}{M}\right)\]<br/>Solving for \(v\):<br/>\[v = \sqrt{\frac{2gR}{1 + \frac{m}{M}}}\]<br/>Consequently, the velocity of the block is \(V = -\frac{m}{M}\sqrt{\frac{2gR}{1 + \frac{m}{M}}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At the instant of losing contact, the velocity of the point mass \(m\) is \(\sqrt{\frac{2gR}{1 + \frac{m}{M}}}\) and the \(x\)-component of displacement of the center of mass of the block \(M\) is \(-\frac{mR}{M+m}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>त्रिज्या \(R\) के घर्षणरहित वृत्ताकार चतुर्थांश कट वाला द्रव्यमान \(M\) का एक गुटका घर्षणरहित क्षैतिज मेज पर रखा है। प्रारम्भ में गुटके का दायाँ किनारा \(x = 0\) पर है तथा बिंदु द्रव्यमान \(m\) वृत्ताकार कट के शीर्ष पर विरामावस्था में है (क्षैतिज निर्देशांक \(x_i = -R\) और कट के निचले सिरे से ऊँचाई \(R\) पर)। द्रव्यमान \(m\) नीचे फिसलकर कट के निचले सिरे पर गुटके से संपर्क खो देता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मेज से जुड़े निर्देश तंत्र में दाईं ओर को धनात्मक \(x\)-अक्ष माना गया है। चूँकि सभी सतहें घर्षणरहित हैं, \((M + m)\) निकाय पर कोई बाह्य क्षैतिज बल कार्य नहीं करता। निकाय के द्रव्यमान केंद्र का प्रारम्भिक क्षैतिज वेग शून्य है, अतः इसका क्षैतिज विस्थापन भी शून्य होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. क्षैतिज द्रव्यमान केंद्र की स्थिति का संरक्षण: \(M \Delta x_M + m \Delta x_m = 0\)।<br/>2. क्षैतिज दिशा में रेखीय संवेग का संरक्षण: \(m v + M V = 0\)।<br/>3. यांत्रिक ऊर्जा का संरक्षण: \(m g R = \frac{1}{2} m v^2 + \frac{1}{2} M V^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>जब \(m\) वृत्ताकार कट के निचले सिरे पर पहुँचकर संपर्क खोता है, तब उसका वेग \(v\) पूर्णतः क्षैतिज (दाईं ओर) होता है और गुटके का वेग \(V\) (बाईं ओर) होता है। गुटके के सापेक्ष \(m\) ने \(+R\) क्षैतिज दूरी तय की है।<br/>माना गुटके \(M\) के द्रव्यमान केंद्र के विस्थापन का \(x\)-घटक \(\Delta x_M\) है। तब \(m\) का विस्थापन \(\Delta x_m = \Delta x_M + R\) होगा।<br/>\(M \Delta x_M + m \Delta x_m = 0\) का उपयोग करने पर:<br/>\[M \Delta x_M + m(\Delta x_M + R) = 0 \implies \Delta x_M = -\frac{mR}{M+m}\]<br/>चूँकि \(m\) ने \(x_i = -R\) से गति प्रारम्भ की थी, संपर्क खोते समय इसकी अंतिम स्थिति:<br/>\[x = -R + \Delta x_m = -R + \left(R - \frac{mR}{M+m}\right) = -\frac{mR}{M+m}\]<br/>क्षैतिज संवेग संरक्षण से:<br/>\[m v + M V = 0 \implies V = -\frac{m}{M} v\]<br/>यांत्रिक ऊर्जा संरक्षण समीकरण में \(V\) का मान रखने पर:<br/>\[m g R = \frac{1}{2} m v^2 + \frac{1}{2} M \left(-\frac{m}{M} v\right)^2 = \frac{1}{2} m v^2 \left(1 + \frac{m}{M}\right)\]<br/>\(v\) के लिए हल करने पर:<br/>\[v = \sqrt{\frac{2gR}{1 + \frac{m}{M}}}\]<br/>अतः गुटके का वेग \(V = -\frac{m}{M}\sqrt{\frac{2gR}{1 + \frac{m}{M}}}\) होगा।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>संपर्क खोने के क्षण पर बिंदु द्रव्यमान \(m\) का वेग \(\sqrt{\frac{2gR}{1 + \frac{m}{M}}}\) है तथा गुटके \(M\) के द्रव्यमान केंद्र के विस्थापन का \(x\)-घटक \(-\frac{mR}{M+m}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The position of the point mass \(m\) is: \(x = -\sqrt{2} \frac{mR}{M+m}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The velocity of the point mass \(m\) is: \(v = \sqrt{\frac{2gR}{1+\frac{m}{M}}}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The \(x\) component of displacement of the center of mass of the block \(M\) is: \(-\frac{mR}{M+m}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The velocity of the block \(M\) is: \(V = -\frac{m}{M} \sqrt{2gR}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:center-of-mass-and-conservation-laws</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q03 - Transverse wave pulses on vertical rope</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A block \(M\) hangs vertically at the bottom end of a uniform rope of constant mass per unit length. The top end of the rope is attached to a fixed rigid support at \(O\). A transverse wave pulse (Pulse 1) of wavelength \(\lambda_0\) is produced at point \(O\) on the rope. The pulse takes time \(T_{OA}\) to reach point \(A\). If the wave pulse of wavelength \(\lambda_0\) is produced at point \(A\) (Pulse 2) without disturbing the position of \(M\) it takes time \(T_{AO}\) to reach point \(O\). Which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Vertical rope supporting block M with Pulse 1 at O and Pulse 2 at A" /></p><hr/><p>नियत प्रति एकांक लम्बाई द्रव्यमान वाली एकसमान रस्सी के निचले सिरे पर एक गुटका \(M\) ऊर्ध्वाधर लटका है। रस्सी का ऊपरी सिरा \(O\) पर एक स्थिर दृढ़ आधार से जुड़ा है। रस्सी पर बिंदु \(O\) पर तरंगदैर्ध्य \(\lambda_0\) का एक अनुप्रस्थ तरंग स्पंद (स्पंद 1) उत्पन्न किया जाता है। स्पंद को बिंदु \(A\) तक पहुँचने में \(T_{OA}\) समय लगता है। यदि \(M\) की स्थिति को विक्षुब्ध किए बिना बिंदु \(A\) पर तरंगदैर्ध्य \(\lambda_0\) का तरंग स्पंद (स्पंद 2) उत्पन्न किया जाए, तो इसे बिंदु \(O\) तक पहुँचने में \(T_{AO}\) समय लगता है। निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Vertical rope supporting block M with Pulse 1 at O and Pulse 2 at A" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform rope of length \(L\) and constant linear mass density \(\mu\) hangs vertically from a fixed support at \(O\), with a block of mass \(M\) attached at its bottom end \(A\). Pulse 1 (initial wavelength \(\lambda_0\)) travels from \(O\) to \(A\) in time \(T_{OA}\), while Pulse 2 (initial wavelength \(\lambda_0\)) travels from \(A\) to \(O\) in time \(T_{AO}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Measure distance \(y\) upward from the bottom end \(A\) (\(y = 0\) at \(A\) and \(y = L\) at \(O\)). The rope is in static equilibrium, and the wave pulse amplitude is small enough not to disturb the tension distribution.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tension at height \(y\) above \(A\) is \(T(y) = (M + \mu y)g\). The speed of a transverse wave on a stretched string/rope is \(v(y) = \sqrt{\frac{T(y)}{\mu}}\). The wave relation is \(v = f \lambda\), where the frequency \(f\) remains constant as a pulse propagates along the rope.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At any position \(y\) along the rope, the wave speed is:<br/>\[v(y) = \sqrt{\frac{(M + \mu y)g}{\mu}}\]<br/>This speed depends solely on the local tension \(T(y)\) and linear mass density \(\mu\), so the speed (and magnitude of velocity) of any pulse along the rope is independent of its frequency and wavelength.<br/>The time taken by Pulse 1 to travel from \(O\) to \(A\) is:<br/>\[T_{OA} = \int_0^L \frac{dy}{v(y)}\]<br/>Similarly, the time taken by Pulse 2 to travel from \(A\) to \(O\) is:<br/>\[T_{AO} = \int_0^L \frac{dy}{v(y)}\]<br/>Thus, \(T_{AO} = T_{OA}\).<br/>At the midpoint of the rope (\(y = L/2\)), both pulses have the same speed, but Pulse 1 moves downward while Pulse 2 moves upward; hence their velocities (being vector quantities) are opposite in direction and not the same.<br/>As Pulse 1 travels from \(O\) (where tension and speed are maximum) to \(A\) (where tension and speed are minimum), its speed decreases while its frequency \(f\) stays constant. Since \(\lambda = v/f\), the wavelength of Pulse 1 becomes shorter when it reaches point \(A\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The travel times in both directions are equal (\(T_{AO} = T_{OA}\)), and the velocity of any pulse along the rope is independent of its frequency and wavelength.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>लम्बाई \(L\) और नियत रैखिक द्रव्यमान घनत्व \(\mu\) की एकसमान रस्सी \(O\) पर एक स्थिर आधार से ऊर्ध्वाधर लटकी है, जिसके निचले सिरे \(A\) पर द्रव्यमान \(M\) का गुटका बँधा है। स्पंद 1 (प्रारम्भिक तरंगदैर्ध्य \(\lambda_0\)) \(O\) से \(A\) तक जाने में \(T_{OA}\) समय लेता है, जबकि स्पंद 2 (प्रारम्भिक तरंगदैर्ध्य \(\lambda_0\)) \(A\) से \(O\) तक जाने में \(T_{AO}\) समय लेता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>निचले सिरे \(A\) से ऊपर की ओर दूरी \(y\) मापी गई है (\(A\) पर \(y = 0\) तथा \(O\) पर \(y = L\))। रस्सी स्थैतिक साम्यावस्था में है तथा स्पंद का आयाम इतना छोटा है कि तनाव वितरण प्रभावित नहीं होता।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(A\) से ऊँचाई \(y\) पर तनाव \(T(y) = (M + \mu y)g\) है। तनी हुई रस्सी पर अनुप्रस्थ तरंग की चाल \(v(y) = \sqrt{\frac{T(y)}{\mu}}\) होती है। तरंग संबंध \(v = f \lambda\) है, जहाँ रस्सी के अनुदिश संचरण के दौरान आवृत्ति \(f\) नियत रहती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>रस्सी के किसी भी बिंदु \(y\) पर तरंग की चाल:<br/>\[v(y) = \sqrt{\frac{(M + \mu y)g}{\mu}}\]<br/>यह चाल केवल स्थानीय तनाव \(T(y)\) और रैखिक द्रव्यमान घनत्व \(\mu\) पर निर्भर करती है, अतः रस्सी के अनुदिश किसी भी स्पंद का वेग उसकी आवृत्ति और तरंगदैर्ध्य से स्वतंत्र होता है।<br/>स्पंद 1 द्वारा \(O\) से \(A\) तक जाने में लगा समय:<br/>\[T_{OA} = \int_0^L \frac{dy}{v(y)}\]<br/>इसी प्रकार, स्पंद 2 द्वारा \(A\) से \(O\) तक जाने में लगा समय:<br/>\[T_{AO} = \int_0^L \frac{dy}{v(y)}\]<br/>अतः \(T_{AO} = T_{OA}\) है।<br/>रस्सी के मध्य-बिंदु (\(y = L/2\)) पर दोनों स्पंदों की चाल समान है, परन्तु स्पंद 1 नीचे की ओर तथा स्पंद 2 ऊपर की ओर गतिमान है; अतः सदिश राशि होने के कारण उनके वेग विपरीत दिशा में हैं और समान नहीं हैं।<br/>जैसे-जैसे स्पंद 1 बिंदु \(O\) (जहाँ तनाव व चाल अधिकतम हैं) से बिंदु \(A\) (जहाँ तनाव व चाल न्यूनतम हैं) की ओर जाता है, उसकी चाल घटती है जबकि आवृत्ति \(f\) नियत रहती है। चूँकि \(\lambda = v/f\), बिंदु \(A\) पर पहुँचने पर स्पंद 1 की तरंगदैर्ध्य छोटी हो जाती है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों दिशाओं में यात्रा का समय समान है (\(T_{AO} = T_{OA}\)) तथा रस्सी के अनुदिश किसी भी स्पंद का वेग उसकी आवृत्ति और तरंगदैर्ध्य से स्वतंत्र होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The time \(T_{AO} = T_{OA}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The velocities of the two pulses (Pulse 1 and Pulse 2) are the same at the midpoint of rope</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The wavelength of Pulse 1 becomes longer when it reaches point \(A\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The velocity of any pulse along the rope is independent of its frequency and wavelength</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:waves-on-strings</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q04 - Thermal radiation from a human body</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A human body has a surface area of approximately \(1\text{ m}^2\). The normal body temperature is \(10\text{ K}\) above the surrounding room temperature \(T_0\). Take the room temperature to be \(T_0 = 300\text{ K}\). For \(T_0 = 300\text{ K}\), the value of \(\sigma T_0^4 = 460\text{ W m}^{-2}\) (where \(\sigma\) is the Stefan-Boltzmann constant). Which of the following options is/are correct?</p><hr/><p>एक मानव शरीर का पृष्ठीय क्षेत्रफल लगभग \(1\text{ m}^2\) है। शरीर का सामान्य ताप चारों ओर के कमरे के ताप \(T_0\) से \(10\text{ K}\) अधिक है। कमरे का ताप \(T_0 = 300\text{ K}\) लीजिए। \(T_0 = 300\text{ K}\) के लिए \(\sigma T_0^4 = 460\text{ W m}^{-2}\) है (जहाँ \(\sigma\) स्टीफन-बोल्ट्ज़मान नियतांक है)। निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Surface area of the human body \(A \approx 1\text{ m}^2\), surrounding temperature \(T_0 = 300\text{ K}\), body temperature \(T = T_0 + \Delta T = 310\text{ K}\) (where \(\Delta T = 10\text{ K}\)), and \(\sigma T_0^4 = 460\text{ W m}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Model the human body as a radiator with emissivity \(e \approx 1\). Distinguish carefully between the total power radiated by the body and the net power lost by radiation to the surroundings.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Stefan-Boltzmann law for total power radiated: \(P_{\text{rad}} = e \sigma A T^4\).<br/>2. Net rate of heat loss by radiation: \(P_{\text{net}} = e \sigma A (T^4 - T_0^4)\).<br/>3. Wien's displacement law: \(\lambda_m T = b\) (constant).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, evaluate the energy radiated by the body in \(1\text{ second}\):<br/>\[P_{\text{rad}} = \sigma A (T_0 + \Delta T)^4 \approx A \sigma T_0^4 \left(1 + \frac{4\Delta T}{T_0}\right) = 1 \times 460 \left(1 + \frac{40}{300}\right) \approx 521\text{ J s}^{-1}\]<br/>Thus, the energy radiated in \(1\text{ s}\) is about \(521\text{ J}\), not \(60\text{ J}\) (note that \(61.3\text{ J s}^{-1}\) is the <em>net</em> heat loss, not the total energy radiated).<br/>Second, if the surrounding temperature drops by a small amount \(\Delta T_0 \ll T_0\) while the body maintains the same temperature \(T\), the energy <em>radiated</em> by the body (\(\sigma A T^4\)) does not change; rather, the net heat loss rate increases by \(4\sigma A T_0^3 \Delta T_0\), so the body needs to generate/supply more metabolic energy, not radiate more.<br/>Third, since \(P_{\text{net}} = e \sigma A (T^4 - T_0^4)\) is directly proportional to the exposed surface area \(A\), reducing \(A\) (for example, by curling up) reduces the rate of energy lost by radiation while maintaining the same body temperature.<br/>Fourth, by Wien's displacement law \(\lambda_m = b/T\), a significant rise in body temperature \(T\) shifts the peak wavelength \(\lambda_m\) to <em>shorter</em> wavelengths, not longer wavelengths.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Reducing the exposed surface area of the body allows humans to maintain the same body temperature while reducing the energy lost by radiation.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>मानव शरीर का पृष्ठीय क्षेत्रफल \(A \approx 1\text{ m}^2\), परिवेश का ताप \(T_0 = 300\text{ K}\), शरीर का ताप \(T = T_0 + \Delta T = 310\text{ K}\) (जहाँ \(\Delta T = 10\text{ K}\)), तथा \(\sigma T_0^4 = 460\text{ W m}^{-2}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानव शरीर को उत्सर्जकता \(e \approx 1\) वाले विकिरक के रूप में माना गया है। शरीर द्वारा विकिरित कुल शक्ति और परिवेश में विकिरण द्वारा हुई शुद्ध ऊष्मा हानि के बीच स्पष्ट अंतर रखा गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. विकिरित कुल शक्ति के लिए स्टीफन-बोल्ट्ज़मान नियम: \(P_{\text{rad}} = e \sigma A T^4\)।<br/>2. विकिरण द्वारा शुद्ध ऊष्मा हानि की दर: \(P_{\text{net}} = e \sigma A (T^4 - T_0^4)\)।<br/>3. वीन का विस्थापन नियम: \(\lambda_m T = b\) (नियतांक)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>सर्वप्रथम, \(1\text{ second}\) में शरीर द्वारा विकिरित ऊर्जा की गणना करने पर:<br/>\[P_{\text{rad}} = \sigma A (T_0 + \Delta T)^4 \approx A \sigma T_0^4 \left(1 + \frac{4\Delta T}{T_0}\right) = 1 \times 460 \left(1 + \frac{40}{300}\right) \approx 521\text{ J s}^{-1}\]<br/>अतः \(1\text{ s}\) में विकिरित ऊर्जा लगभग \(521\text{ J}\) है, न कि \(60\text{ J}\) (ध्यान दें कि \(61.3\text{ J s}^{-1}\) <em>शुद्ध</em> ऊष्मा हानि है, विकिरित कुल ऊर्जा नहीं)।<br/>द्वितीय, यदि शरीर के ताप \(T\) को समान रखते हुए परिवेश का ताप अल्प मान \(\Delta T_0 \ll T_0\) से कम हो जाए, तो शरीर द्वारा <em>विकिरित</em> ऊर्जा (\(\sigma A T^4\)) अपरिवर्तित रहती है; केवल शुद्ध ऊष्मा हानि की दर \(4\sigma A T_0^3 \Delta T_0\) से बढ़ती है, जिसे पूरा करने के लिए शरीर को अधिक उपापचयी ऊर्जा उत्पन्न करनी होती है, न कि अधिक ऊर्जा विकिरित करनी होती है।<br/>तृतीय, चूँकि \(P_{\text{net}} = e \sigma A (T^4 - T_0^4)\) खुले पृष्ठीय क्षेत्रफल \(A\) के अनुक्रमानुपाती है, अतः \(A\) को कम करने (जैसे सिकुड़ कर बैठने) से शरीर का वही ताप बनाए रखते हुए विकिरण द्वारा होने वाली ऊर्जा हानि कम हो जाती है।<br/>चतुर्थ, वीन के विस्थापन नियम \(\lambda_m = b/T\) के अनुसार, शरीर का ताप \(T\) उल्लेखनीय रूप से बढ़ने पर उत्सर्जित विकिरण के स्पेक्ट्रम का शिखर <em>छोटी</em> तरंगदैर्ध्य की ओर विस्थापित होगा, न कि बड़ी तरंगदैर्ध्य की ओर।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>शरीर के खुले पृष्ठीय क्षेत्रफल को कम करने से मनुष्य विकिरण द्वारा ऊर्जा हानि को कम करते हुए भी शरीर का वही ताप बनाए रख सकते हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The amount of energy radiated by the body in \(1\text{ second}\) is close to \(60\text{ Joules}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>If the surrounding temperature reduces by a small amount \(\Delta T_0 \ll T_0\), then to maintain the same body temperature the same (living) human being needs to radiate \(\Delta W = 4\sigma T_0^3\Delta T_0\) more energy per unit time</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Reducing the exposed surface area of the body (e.g. by curling up) allows humans to maintain the same body temperature while reducing the energy lost by radiation</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>If the body temperature rises significantly then the peak in the spectrum of electromagnetic radiation emitted by the body would shift to longer wavelengths</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:thermal-radiation</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q05 - Twisted figure eight copper wire loop rotating in magnetic field</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular insulated copper wire loop is twisted to form two loops of area \(A\) and \(2A\) as shown in the figure. At the point of crossing the wires remain electrically insulated from each other. The entire loop lies in the plane (of the paper). A uniform magnetic field \(\vec{B}\) points into the plane of the paper. At \(t = 0\), the loop starts rotating about the common diameter as axis with a constant angular velocity \(\omega\) in the magnetic field. Which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Twisted wire loop with areas A and 2A rotating in uniform magnetic field B" /></p><hr/><p>एक वृत्ताकार विद्युतरोधी ताँबे के तार के लूप को मोड़कर चित्रानुसार \(A\) तथा \(2A\) क्षेत्रफल के दो लूप बनाए गए हैं। क्रॉसिंग बिंदु पर तार एक-दूसरे से विद्युतरोधी बने रहते हैं। सम्पूर्ण लूप (कागज के) तल में स्थित है। एकसमान चुम्बकीय क्षेत्र \(\vec{B}\) कागज के तल के लम्बवत् अंदर की ओर दिष्ट है। \(t = 0\) पर, लूप उभयनिष्ठ व्यास के परितः अक्ष के अनुदिश चुम्बकीय क्षेत्र में नियत कोणीय वेग \(\omega\) से घूर्णन प्रारम्भ करता है। निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Twisted wire loop with areas A and 2A rotating in uniform magnetic field B" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A closed wire loop is twisted into two connected sub-loops of areas \(A\) and \(2A\), insulated at the crossing point. A uniform magnetic field \(\vec{B}\) is directed into the plane of the paper. At \(t = 0\), the loop lies in the plane of the paper and starts rotating about the common diameter with constant angular velocity \(\omega\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Traversing the single continuous wire in one sense (say clockwise around the larger loop of area \(2A\)) automatically traverses the smaller loop of area \(A\) in the opposite sense (anticlockwise). Hence, by the right-hand rule, the area vectors of the two loops are antiparallel.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic flux through a planar loop: \(\Phi = \vec{B} \cdot \vec{A}_{\text{eff}}\).<br/>2. Faraday's law of electromagnetic induction: \(e = -\frac{d\Phi}{dt}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At time \(t\), the loop has rotated by an angle \(\theta = \omega t\) from the plane of the paper. Taking the area vector of the larger loop along the direction of \(\vec{B}\) at \(t = 0\), the area vector of the smaller loop points opposite to \(\vec{B}\) at \(t = 0\).<br/>Therefore, the net magnetic flux through the combined loop is:<br/>\[\Phi(t) = B(2A)\cos(\omega t) - B(A)\cos(\omega t) = B A \cos(\omega t)\]<br/>Differentiating with respect to time gives the induced emf:<br/>\[e(t) = -\frac{d\Phi}{dt} = B A \omega \sin(\omega t)\]<br/>From this expression:<br/>1. The net emf is proportional to \((2A - A) = A\), not the sum \(3A\).<br/>2. The maximum net emf amplitude is \(B A \omega\), which equals the maximum emf amplitude induced in the smaller loop of area \(A\) alone.<br/>3. The net emf varies as \(\sin(\omega t)\), not \(\cos(\omega t)\).<br/>4. The magnitude of the rate of change of flux, \(\left|\frac{d\Phi}{dt}\right| = B A \omega |\sin(\omega t)|\), is maximum when \(|\sin(\omega t)| = 1\), i.e., when \(\omega t = \frac{\pi}{2}, \frac{3\pi}{2}\), which corresponds to the plane of the loops being perpendicular to the plane of the paper.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The amplitude of the maximum net emf induced due to both loops equals the amplitude of the maximum emf induced in the smaller loop alone, and the rate of change of flux is maximum when the plane of the loops is perpendicular to the plane of the paper.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक बंद तार के लूप को मोड़कर क्षेत्रफल \(A\) और \(2A\) के दो जुड़े हुए उप-लूप बनाए गए हैं जो क्रॉसिंग बिंदु पर परस्पर विद्युतरोधी हैं। एकसमान चुम्बकीय क्षेत्र \(\vec{B}\) कागज के तल के लम्बवत् अंदर की ओर दिष्ट है। \(t = 0\) पर लूप कागज के तल में है तथा उभयनिष्ठ व्यास के परितः नियत कोणीय वेग \(\omega\) से घूर्णन प्रारम्भ करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>एकल सतत तार के अनुदिश एक निश्चित दिशा में (माना क्षेत्रफल \(2A\) वाले बड़े लूप में दक्षिणावर्त) चलने पर क्षेत्रफल \(A\) वाले छोटे लूप में गति स्वतः विपरीत दिशा (वामावर्त) में होती है। अतः दाएँ हाथ के नियम से दोनों लूपों के क्षेत्रफल सदिश प्रतिसमानांतर (विपरीत दिशा में) हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. समतलीय लूप से गुजरने वाला चुम्बकीय फ्लक्स: \(\Phi = \vec{B} \cdot \vec{A}_{\text{eff}}\)।<br/>2. फैराडे का विद्युतचुम्बकीय प्रेरण नियम: \(e = -\frac{d\Phi}{dt}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>समय \(t\) पर, लूप कागज के तल से \(\theta = \omega t\) कोण घूम चुका है। \(t = 0\) पर बड़े लूप के क्षेत्रफल सदिश को \(\vec{B}\) की दिशा में लेने पर, छोटे लूप का क्षेत्रफल सदिश \(\vec{B}\) के विपरीत दिशा में होगा।<br/>अतः संयुक्त लूप से गुजरने वाला कुल चुम्बकीय फ्लक्स है:<br/>\[\Phi(t) = B(2A)\cos(\omega t) - B(A)\cos(\omega t) = B A \cos(\omega t)\]<br/>समय के सापेक्ष अवकलन करने पर प्रेरित विद्युत वाहक बल प्राप्त होता है:<br/>\[e(t) = -\frac{d\Phi}{dt} = B A \omega \sin(\omega t)\]<br/>इस व्यंजक से स्पष्ट है:<br/>1. परिणामी विद्युत वाहक बल \((2A - A) = A\) के समानुपाती है, न कि योग \(3A\) के।<br/>2. दोनों लूपों के कारण प्रेरित अधिकतम परिणामी विद्युत वाहक बल का आयाम \(B A \omega\) है, जो अकेले छोटे लूप (क्षेत्रफल \(A\)) में प्रेरित अधिकतम विद्युत वाहक बल के आयाम के बराबर है।<br/>3. परिणामी विद्युत वाहक बल \(\sin(\omega t)\) के समानुपाती है, न कि \(\cos(\omega t)\) के।<br/>4. फ्लक्स परिवर्तन की दर का परिमाण \(\left|\frac{d\Phi}{dt}\right| = B A \omega |\sin(\omega t)|\) तब अधिकतम होता है जब \(|\sin(\omega t)| = 1\) हो, अर्थात् \(\omega t = \frac{\pi}{2}, \frac{3\pi}{2}\), जब लूपों का तल कागज के तल के लम्बवत् होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों लूपों के कारण प्रेरित अधिकतम परिणामी विद्युत वाहक बल का आयाम अकेले छोटे लूप में प्रेरित अधिकतम विद्युत वाहक बल के आयाम के बराबर है, तथा फ्लक्स परिवर्तन की दर तब अधिकतम होती है जब लूपों का तल कागज के तल के लम्बवत् होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The emf induced in the loop is proportional to the sum of the areas of the two loops</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The amplitude of the maximum net emf induced due to both the loops is equal to the amplitude of maximum emf induced in the smaller loop alone</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The net emf induced due to both the loops is proportional to \(\cos \omega t\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The rate of change of the flux is maximum when the plane of the loops is perpendicular to plane of the paper</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

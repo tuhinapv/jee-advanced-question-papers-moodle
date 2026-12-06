@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION2_Q09 - Dimensional relations in single-quantity unit system</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Sometimes it is convenient to construct a system of units so that all quantities can be expressed in terms of only one physical quantity. In one such system, dimensions of different quantities are given in terms of a quantity \(X\) as follows: \([\text{position}] = [X^\alpha]\); \([\text{speed}] = [X^\beta]\); \([\text{acceleration}] = [X^p]\); \([\text{linear momentum}] = [X^q]\); \([\text{force}] = [X^r]\). Then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Dimensions in terms of a single base quantity \(X\): \([\text{position}] = [X^\alpha]\), \([\text{speed}] = [X^\beta]\), \([\text{acceleration}] = [X^p]\), \([\text{linear momentum}] = [X^q]\), and \([\text{force}] = [X^r]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard kinematic and dynamic dimensional relationships hold between position \(L\), time \(T\), and mass \(M\): \([\text{speed}] = L T^{-1}\), \([\text{acceleration}] = L T^{-2}\), \([\text{linear momentum}] = M L T^{-1}\), and \([\text{force}] = M L T^{-2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\frac{[\text{speed}]^2}{[\text{position}]} = \frac{L^2 T^{-2}}{L} = L T^{-2} = [\text{acceleration}]\).<br/>2. \(\frac{[\text{force}]}{[\text{linear momentum}]} = \frac{M L T^{-2}}{M L T^{-1}} = T^{-1}\).<br/>3. \(\frac{[\text{acceleration}]}{[\text{speed}]} = \frac{L T^{-2}}{L T^{-1}} = T^{-1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the first relation:<br/>\[\frac{[X^\beta]^2}{[X^\alpha]} = [X^p] \implies X^{2\beta - \alpha} = X^p \implies 2\beta - \alpha = p \implies \alpha + p = 2\beta\]<br/>Equating the two expressions for \([T^{-1}]\):<br/>\[\frac{[\text{force}]}{[\text{linear momentum}]} = \frac{[\text{acceleration}]}{[\text{speed}]} \implies \frac{X^r}{X^q} = \frac{X^p}{X^\beta} \implies X^{r - q} = X^{p - \beta}\]<br/>Equating exponents:<br/>\[r - q = p - \beta \implies p + q - r = \beta\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with standard dimensions by taking \(X = L\) and \(T \sim L^{0}, M \sim L^{0}\): \(\alpha = 1, \beta = 1, p = 1, q = 1, r = 1\), which gives \(\alpha + p = 2 = 2\beta\) and \(p + q - r = 1 = \beta\). Both relations hold. Thus, the correct relations are \(\alpha + p = 2\beta\) and \(p + q - r = \beta\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\alpha + p = 2\beta\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(p + q - r = \beta\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(p - q + r = \alpha\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(p + q + r = \beta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION2_Q10 - Projectile motion of charged particle in electric field</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A uniform electric field, \(\vec{E} = -400\sqrt{3}\hat{y}\,\text{N C}^{-1}\) is applied in a region. A charged particle of mass \(m\) carrying positive charge \(q\) is projected in this region with an initial speed of \(2\sqrt{10} \times 10^6\,\text{m s}^{-1}\). This particle is aimed to hit a target \(T\), which is \(5\text{ m}\) away from its entry point into the field as shown schematically in the figure. Take \(\frac{q}{m} = 10^{10}\,\text{C kg}^{-1}\). Then</p><p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Charged particle projected at angle theta with speed u in a downward uniform electric field E to hit target T at horizontal distance 5 m" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Uniform electric field, \(\vec{E} = -400\sqrt{3}\hat{y}\,\text{N C}^{-1}\). Initial speed, \(u = 2\sqrt{10} \times 10^6\,\text{m s}^{-1}\). Horizontal range to target \(T\), \(R = 5\text{ m}\). Charge-to-mass ratio, \(\frac{q}{m} = 10^{10}\,\text{C kg}^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Gravity is negligible compared to the electrostatic force. The \(+x\) axis is horizontal (toward \(T\)) and the \(+y\) axis is vertically upward, so the acceleration is \(\vec{a} = \frac{q\vec{E}}{m} = -a\hat{y}\) downward.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of downward acceleration is \(a = \frac{qE}{m}\). For projectile motion in a uniform downward field, the horizontal range and time of flight for projection angle \(\theta\) above the horizontal are:<br/>\[R = \frac{u^2 \sin(2\theta)}{a}, \qquad t = \frac{2u \sin\theta}{a}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Magnitude of acceleration:<br/>\[a = (10^{10})(400\sqrt{3}) = 4\sqrt{3} \times 10^{12}\,\text{m s}^{-2}\]<br/>2. Square of initial speed:<br/>\[u^2 = (2\sqrt{10} \times 10^6)^2 = 40 \times 10^{12}\,\text{m}^2\text{ s}^{-2}\]<br/>3. Using the range formula for \(R = 5\text{ m}\):<br/>\[\sin(2\theta) = \frac{R a}{u^2} = \frac{5 \times 4\sqrt{3} \times 10^{12}}{40 \times 10^{12}} = \frac{\sqrt{3}}{2}\]<br/>Thus, \(2\theta = 60^\circ\) or \(120^\circ\), which gives \(\theta = 30^\circ\) or \(\theta = 60^\circ\).<br/>4. Time of flight for \(\theta = 30^\circ\):<br/>\[t_1 = \frac{2(2\sqrt{10} \times 10^6)\sin 30^\circ}{4\sqrt{3} \times 10^{12}} = \frac{2\sqrt{10}}{4\sqrt{3}} \times 10^{-6}\text{ s} = \sqrt{\frac{10}{12}}\,\mu\text{s} = \sqrt{\frac{5}{6}}\,\mu\text{s}\]<br/>5. Time of flight for \(\theta = 60^\circ\):<br/>\[t_2 = \frac{2(2\sqrt{10} \times 10^6)\sin 60^\circ}{4\sqrt{3} \times 10^{12}} = \frac{4\sqrt{10}(\sqrt{3}/2)}{4\sqrt{3}} \times 10^{-6}\text{ s} = \sqrt{\frac{10}{4}}\,\mu\text{s} = \sqrt{\frac{5}{2}}\,\mu\text{s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking horizontal distance: \(u\cos 30^\circ \cdot t_1 = (2\sqrt{10}\times 10^6)(\frac{\sqrt{3}}{2})\sqrt{\frac{5}{6}}\times 10^{-6} = \sqrt{30 \times \frac{5}{6}} = 5\text{ m}\), which matches. Therefore, the particle hits \(T\) if projected at either \(30^\circ\) or \(60^\circ\) from the horizontal, and the time taken can be \(\sqrt{\frac{5}{6}}\,\mu\text{s}\) as well as \(\sqrt{\frac{5}{2}}\,\mu\text{s}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>the particle will hit \(T\) if projected at an angle \(45^\circ\) from the horizontal</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the particle will hit \(T\) if projected either at an angle \(30^\circ\) or \(60^\circ\) from the horizontal</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>time taken by the particle to hit \(T\) could be \(\sqrt{\frac{5}{6}}\,\mu\text{s}\) as well as \(\sqrt{\frac{5}{2}}\,\mu\text{s}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>time taken by the particle to hit \(T\) is \(\sqrt{\frac{5}{3}}\,\mu\text{s}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION2_Q11 - Current and transverse kinetic voltage in semicircular strip</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Shown in the figure is a semicircular metallic strip that has thickness \(t\) and resistivity \(\rho\). Its inner radius is \(R_1\) and outer radius is \(R_2\). If a voltage \(V_0\) is applied between its two ends, a current \(I\) flows in it. In addition, it is observed that a transverse voltage \(\Delta V\) develops between its inner and outer surfaces due to purely kinetic effects of moving electrons (ignore any role of the magnetic field due to the current). Then (figure is schematic and not drawn to scale)</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Semicircular metallic strip of inner radius R_1 and outer radius R_2 connected to voltage V_0 with transverse voltage Delta V" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A semicircular metallic strip of uniform thickness \(t\), resistivity \(\rho\), inner radius \(R_1\), and outer radius \(R_2\) has a voltage \(V_0\) applied across its two flat ends, driving a current \(I\). A transverse voltage \(\Delta V\) develops between the inner and outer curved surfaces due to purely kinetic effects of moving electrons, ignoring magnetic effects.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The strip is modeled as concentric semicircular filaments of radius \(r\) (\(R_1 \le r \le R_2\)) connected in parallel. Charge carriers are electrons of charge \(-e\) and mass \(m_e\), moving in circular arcs of radius \(r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Resistance of an elemental semicircular strip of radius \(r\) and width \(dr\): \(dR = \rho \frac{\pi r}{t\, dr}\).<br/>2. For parallel elements, \(\frac{1}{R_{\text{eq}}} = \int \frac{1}{dR}\) and \(I = \frac{V_0}{R_{\text{eq}}}\).<br/>3. For an electron moving in a circle of radius \(r\) at drift speed \(v_d(r)\), the inward centripetal force \(\frac{m_e v_d(r)^2}{r}\) must be provided by a radial electric force \((-e)\vec{E}_r\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Integrating the elemental conductances from \(r = R_1\) to \(r = R_2\):<br/>\[\frac{1}{R_{\text{eq}}} = \int_{R_1}^{R_2} \frac{t\, dr}{\pi \rho r} = \frac{t}{\pi \rho} \ln\left(\frac{R_2}{R_1}\right)\]<br/>Thus, the total current is:<br/>\[I = \frac{V_0}{R_{\text{eq}}} = \frac{V_0 t}{\pi \rho} \ln\left(\frac{R_2}{R_1}\right)\]<br/>2. To keep the negatively charged electrons (\(-e\)) moving along circular paths of radius \(r\), the net radial electric force on each electron must point radially inward (toward the center). Because electrons have negative charge, the radial electric field \(\vec{E}_r\) must point radially outward (from the inner surface at \(R_1\) toward the outer surface at \(R_2\)). Since electric potential decreases in the direction of \(\vec{E}_r\), the outer surface is at a lower voltage than the inner surface.<br/>3. The magnitude of the radial electric field is \(E_r(r) = \frac{m_e v_d(r)^2}{e r}\). Since the drift speed at any radius \(r\) is proportional to the current density \(J(r) = \frac{V_0}{\pi \rho r} \propto I\), we have \(v_d(r) \propto I\). Integrating \(E_r(r)\) from \(R_1\) to \(R_2\) gives:<br/>\[\Delta V = \int_{R_1}^{R_2} \frac{m_e v_d(r)^2}{e r}\, dr \propto I^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions of \(I\): \([V_0 t / (\rho)] = \text{V}\cdot\text{m}/(\Omega\cdot\text{m}) = \text{A}\). Thus, \(I = \frac{V_0 t}{\pi \rho}\ln\left(\frac{R_2}{R_1}\right)\), the outer surface is at a lower voltage than the inner surface, and \(\Delta V \propto I^2\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(I = \frac{V_0 t}{\pi \rho} \ln\left(\frac{R_2}{R_1}\right)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>the outer surface is at a higher voltage than the inner surface</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the outer surface is at a lower voltage than the inner surface</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\Delta V \propto I^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION2_Q12 - Diffusion of KMnO4 molecules between two vessels</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>As shown schematically in the figure, two vessels contain water solutions (at temperature \(T\)) of potassium permanganate (\(\text{KMnO}_4\)) of different concentrations \(n_1\) and \(n_2\) (\(n_1 &gt; n_2\)) molecules per unit volume with \(\Delta n = (n_1 - n_2) \ll n_1\). When they are connected by a tube of small length \(l\) and cross-sectional area \(S\), \(\text{KMnO}_4\) starts to diffuse from the left to the right vessel through the tube. Consider the collection of molecules to behave as dilute ideal gases and the difference in their partial pressure in the two vessels causing the diffusion. The speed \(v\) of the molecules is limited by the viscous force \(-\beta v\) on each molecule, where \(\beta\) is a constant. Neglecting all terms of the order \((\Delta n)^2\), which of the following is/are correct? (\(k_B\) is the Boltzmann constant)</p><p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Two vessels with concentrations n_1 and n_2 connected by a narrow tube of length l and cross-sectional area S" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two vessels at temperature \(T\) have solute concentrations \(n_1\) (left) and \(n_2\) (right) with \(n_1 &gt; n_2\) and \(\Delta n = n_1 - n_2 \ll n_1\). They are connected by a tube of length \(l\) and cross-sectional area \(S\). Each diffusing molecule experiences a viscous drag \(-\beta v\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The solute molecules behave like an ideal gas with partial pressure \(P = n k_B T\). Terms of order \((\Delta n)^2\) are neglected, so the concentration inside the tube can be approximated by \(n_1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Driving force across the tube due to partial pressure difference: \(F_{\text{drive}} = (P_1 - P_2) S = \Delta n k_B T S\).<br/>2. Total viscous drag on the \(N \approx n_1 S l\) molecules inside the tube: \(F_{\text{viscous}} = N \beta v = n_1 S l \beta v\).<br/>3. Molecular transfer rate (number of molecules per second): \(\frac{dN}{dt} = n_1 S v\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. The net driving force pushing the molecules from left to right across the tube is:<br/>\[F_{\text{drive}} = (n_1 k_B T - n_2 k_B T)S = \Delta n k_B T S\]<br/>2. Balancing the driving force with the total viscous force on the molecules in the tube:<br/>\[n_1 S l \beta v = \Delta n k_B T S \implies n_1 \beta v l = \Delta n k_B T\]<br/>3. Solving for the drift speed \(v\) and computing the number of molecules crossing per second:<br/>\[v = \frac{\Delta n k_B T}{n_1 \beta l}\]<br/>\[\frac{dN}{dt} = n_1 S v = n_1 S \left(\frac{\Delta n k_B T}{n_1 \beta l}\right) = \left(\frac{\Delta n}{l}\right)\left(\frac{k_B T}{\beta}\right) S\]<br/>4. As diffusion proceeds, \(n_1\) decreases and \(n_2\) increases, so \(\Delta n = n_1 - n_2\) decreases with time. Hence, the transfer rate \(\frac{dN}{dt}\) decreases with time rather than remaining constant.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions of \(\frac{dN}{dt}\): \([\Delta n / l][k_B T / \beta][S] = (\text{m}^{-4})(\text{N}\cdot\text{m}/(\text{N}\cdot\text{s}\cdot\text{m}^{-1}))(\text{m}^2) = \text{s}^{-1}\), which matches molecules per second. Thus, the driving force is \(\Delta n k_B T S\), force balance gives \(n_1 \beta v l = \Delta n k_B T\), and the transfer rate is \(\left(\frac{\Delta n}{l}\right)\left(\frac{k_B T}{\beta}\right)S\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the force causing the molecules to move across the tube is \(\Delta n k_B T S\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>force balance implies \(n_1 \beta v l = \Delta n k_B T\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>total number of molecules going across the tube per sec is \((\Delta n / l)(k_B T / \beta) S\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>rate of molecules getting transferred through the tube does not change with time</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_Q13 - Meter scale slipping alternately on two fingers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Put a uniform meter scale horizontally on your extended index fingers with the left one at \(0.00\text{ cm}\) and the right one at \(90.00\text{ cm}\). When you attempt to move both the fingers slowly towards the center, initially only the left finger slips with respect to the scale and the right finger does not. After some distance, the left finger stops and the right one starts slipping. Then the right finger stops at a distance \(x_R\) from the center (\(50.00\text{ cm}\)) of the scale and the left one starts slipping again. This happens because of the difference in the frictional forces on the two fingers. If the coefficients of static and dynamic friction between the fingers and the scale are \(0.40\) and \(0.32\), respectively, the value of \(x_R\) (in cm) is ____.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform meter scale has its center of mass at \(50.00\text{ cm}\). Initially, the left finger is at \(0.00\text{ cm}\) (distance \(d_L = 50.00\text{ cm}\) from center) and the right finger is at \(90.00\text{ cm}\) (distance \(d_R = 40.00\text{ cm}\) from center). Coefficient of static friction \(\mu_s = 0.40\), coefficient of dynamic friction \(\mu_k = 0.32\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both fingers move slowly so the scale remains in quasi-static translational and rotational equilibrium at all times.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For rotational equilibrium about the center of mass of the scale:<br/>\[N_L x_L = N_R x_R\]<br/>where \(N_L\) and \(N_R\) are the normal reactions at distances \(x_L\) and \(x_R\) from the center. A slipping finger transitions to sticking (and the other finger begins to slip) when the kinetic friction on the slipping finger equals the maximum static friction on the stationary finger.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. First stage: the right finger stays at \(d_R = 40.00\text{ cm}\) while the left finger slips inward to a distance \(x_L\) from the center. At the transition:<br/>\[\mu_k N_L = \mu_s N_R \implies \frac{N_R}{N_L} = \frac{\mu_k}{\mu_s} = \frac{0.32}{0.40} = 0.80\]<br/>Using torque balance \(N_L x_L = N_R d_R\):<br/>\[x_L = \frac{N_R}{N_L} d_R = 0.80 \times 40.00\text{ cm} = 32.00\text{ cm}\]<br/>2. Second stage: the left finger stays at \(x_L = 32.00\text{ cm}\) while the right finger slips inward to a distance \(x_R\) from the center. At the next transition:<br/>\[\mu_k N_R = \mu_s N_L \implies \frac{N_L}{N_R} = \frac{\mu_k}{\mu_s} = 0.80\]<br/>Using torque balance \(N_L x_L = N_R x_R\):<br/>\[x_R = \frac{N_L}{N_R} x_L = 0.80 \times 32.00\text{ cm} = 25.60\text{ cm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(x_R &lt; x_L &lt; d_R &lt; d_L\), which is physically consistent as both fingers approach the center alternately. Thus, \(x_R = 25.60\text{ cm}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25.60</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_Q14 - Maximum height of water above glass rim</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>When water is filled carefully in a glass, one can fill it to a height \(h\) above the rim of the glass due to the surface tension of water. To calculate \(h\) just before water starts flowing, model the shape of the water above the rim as a disc of thickness \(h\) having semicircular edges, as shown schematically in the figure. When the pressure of water at the bottom of this disc exceeds what can be withstood due to the surface tension, the water surface breaks near the rim and water starts flowing from there. If the density of water, its surface tension and the acceleration due to gravity are \(10^3\text{ kg m}^{-3}\), \(0.07\text{ N m}^{-1}\) and \(10\text{ m s}^{-2}\), respectively, the value of \(h\) (in mm) is ____.</p><p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Glass filled with water bulging to height h above the rim as a disc with semicircular edges" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Density of water, \(\rho = 10^3\text{ kg m}^{-3}\). Surface tension of water, \(T = 0.07\text{ N m}^{-1}\). Acceleration due to gravity, \(g = 10\text{ m s}^{-2}\). The water above the rim forms a disc of thickness \(h\) with semicircular edges.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The radius of the glass rim \(R\) is much larger than \(h\) (\(R \gg h\)), so \(\frac{1}{R}\) is negligible compared to \(\frac{2}{h}\). The semicircular edge has a vertical radius of curvature \(r = \frac{h}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Young-Laplace equation, the maximum excess pressure that the curved water-air interface can withstand is:<br/>\[\Delta P_{\text{max}} = T\left(\frac{1}{r} + \frac{1}{R}\right) \approx \frac{T}{h/2} = \frac{2T}{h}\]<br/>At the bottom of the disc (level with the rim), the hydrostatic gauge pressure of water is \(\Delta P_{\text{hydro}} = \rho g h\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Just before water starts flowing, the hydrostatic pressure equals the maximum capillary pressure:<br/>\[\rho g h = \frac{2T}{h} \implies h^2 = \frac{2T}{\rho g}\]<br/>Substituting the given numerical values:<br/>\[h^2 = \frac{2 \times 0.07}{10^3 \times 10} = 1.4 \times 10^{-5}\text{ m}^2 = 14 \times 10^{-6}\text{ m}^2\]<br/>\[h = \sqrt{14} \times 10^{-3}\text{ m} \approx 3.74\text{ mm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \(\sqrt{\frac{\text{N}\cdot\text{m}^{-1}}{(\text{kg}\cdot\text{m}^{-3})(\text{m}\cdot\text{s}^{-2})}} = \sqrt{\text{m}^2} = \text{m}\), which is length. Thus, the height \(h\) is \(3.74\text{ mm}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.74</text>
+      <tolerance>0.10</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_Q15 - Oscillation frequency of charge on spring near dipole</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>One end of a spring of negligible unstretched length and spring constant \(k\) is fixed at the origin \((0,0)\). A point particle of mass \(m\) carrying a positive charge \(q\) is attached at its other end. The entire system is kept on a smooth horizontal surface. When a point dipole \(\vec{p}\) pointing towards the charge \(q\) is fixed at the origin, the spring gets stretched to a length \(l\) and attains a new equilibrium position (see figure below). If the point mass is now displaced slightly by \(\Delta l \ll l\) from its equilibrium position and released, it is found to oscillate at frequency \(\frac{1}{\delta}\sqrt{\frac{k}{m}}\). The value of \(\delta\) is _______.</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Point dipole p at origin pointing along x-axis toward charge q attached to a spring of length l" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Spring constant = \(k\), unstretched length \(\approx 0\). Mass = \(m\), charge = \(q &gt; 0\). Point dipole \(\vec{p}\) at the origin points along the \(+x\)-axis toward \(q\). Equilibrium length of the spring = \(l\). Small radial displacement \(\Delta l \ll l\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The horizontal surface is frictionless, and motion is along the \(x\)-axis. The dipole produces an axial electric field \(E(x) = \frac{1}{4\pi\varepsilon_0}\frac{2p}{x^3} = \frac{C}{x^3}\) in the \(+x\) direction, where \(C = \frac{2p}{4\pi\varepsilon_0}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The net force on \(q\) at position \(x\) is \(F(x) = -kx + \frac{qC}{x^3}\). For small oscillations about equilibrium \(x = l\), the effective spring constant is \(k_{\text{eff}} = -\left.\frac{dF}{dx}\right|_{x=l}\), and the linear oscillation frequency is \(f = \frac{1}{2\pi}\sqrt{\frac{k_{\text{eff}}}{m}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. At equilibrium \(x = l\):<br/>\[F(l) = -kl + \frac{qC}{l^3} = 0 \implies qC = kl^4\]<br/>2. Differentiating \(F(x)\) with respect to \(x\):<br/>\[\frac{dF}{dx} = -k - \frac{3qC}{x^4}\]<br/>Evaluating at \(x = l\) and substituting \(qC = kl^4\):<br/>\[k_{\text{eff}} = -\left.\frac{dF}{dx}\right|_{x=l} = k + \frac{3(kl^4)}{l^4} = 4k\]<br/>3. The linear frequency of oscillation is:<br/>\[f = \frac{1}{2\pi}\sqrt{\frac{4k}{m}} = \frac{1}{\pi}\sqrt{\frac{k}{m}}\]<br/>Comparing with \(f = \frac{1}{\delta}\sqrt{\frac{k}{m}}\), we obtain \(\delta = \pi \approx 3.14\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(k_{\text{eff}} = 4k &gt; k\), the equilibrium is stable and the frequency is twice that of the spring alone. Thus, \(\delta = 3.14\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.14</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_Q16 - Ratio of isothermal to adiabatic work for helium</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider one mole of helium gas enclosed in a container at initial pressure \(P_1\) and volume \(V_1\). It expands isothermally to volume \(4V_1\). After this, the gas expands adiabatically and its volume becomes \(32V_1\). The work done by the gas during isothermal and adiabatic expansion processes are \(W_{\text{iso}}\) and \(W_{\text{adia}}\), respectively. If the ratio \(\frac{W_{\text{iso}}}{W_{\text{adia}}} = f \ln 2\), then \(f\) is _______.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles of helium gas, \(n = 1\). Initial state: pressure \(P_1\), volume \(V_1\), temperature \(T_1 = \frac{P_1 V_1}{R}\). Isothermal expansion from \(V_1\) to \(V_2 = 4V_1\). Subsequent adiabatic expansion from \(V_2 = 4V_1\) to \(V_3 = 32V_1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Helium behaves as a monoatomic ideal gas with adiabatic index \(\gamma = \frac{5}{3}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Isothermal work done: \(W_{\text{iso}} = n R T_1 \ln\left(\frac{V_2}{V_1}\right)\).<br/>2. Adiabatic relation: \(T_1 V_2^{\gamma - 1} = T_3 V_3^{\gamma - 1}\).<br/>3. Adiabatic work done: \(W_{\text{adia}} = \frac{n R (T_1 - T_3)}{\gamma - 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Isothermal work done:<br/>\[W_{\text{iso}} = R T_1 \ln\left(\frac{4V_1}{V_1}\right) = R T_1 \ln 4 = 2 R T_1 \ln 2\]<br/>2. Final temperature \(T_3\) after adiabatic expansion (\(\gamma - 1 = \frac{5}{3} - 1 = \frac{2}{3}\)):<br/>\[T_3 = T_1 \left(\frac{V_2}{V_3}\right)^{\gamma - 1} = T_1 \left(\frac{4V_1}{32V_1}\right)^{2/3} = T_1 \left(\frac{1}{8}\right)^{2/3} = \frac{T_1}{4}\]<br/>3. Adiabatic work done:<br/>\[W_{\text{adia}} = \frac{R\left(T_1 - \frac{T_1}{4}\right)}{2/3} = \frac{3}{2} R \left(\frac{3}{4} T_1\right) = \frac{9}{8} R T_1\]<br/>4. Ratio of works:<br/>\[\frac{W_{\text{iso}}}{W_{\text{adia}}} = \frac{2 R T_1 \ln 2}{\frac{9}{8} R T_1} = \frac{16}{9} \ln 2\]<br/>Comparing with \(f \ln 2\), we get \(f = \frac{16}{9} \approx 1.78\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(W_{\text{iso}}\) and \(W_{\text{adia}}\) are positive for expansion, and their ratio \(f\) is dimensionless. Thus, \(f = 1.78\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.78</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_Q17 - Percentage change in pipe length for moving tuning fork</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A stationary tuning fork is in resonance with an air column in a pipe. If the tuning fork is moved with a speed of \(2\text{ m s}^{-1}\) in front of the open end of the pipe and parallel to it, the length of the pipe should be changed for the resonance to occur with the moving tuning fork. If the speed of sound in air is \(320\text{ m s}^{-1}\), the smallest value of the percentage change required in the length of the pipe is _______.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Speed of the moving tuning fork (source), \(v_s = 2\text{ m s}^{-1}\). Speed of sound in air, \(v = 320\text{ m s}^{-1}\). The tuning fork is initially stationary and in resonance with an air column in a pipe.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The tuning fork moves parallel to the pipe's axis (toward or away from the open end). End corrections are negligible, so the resonant frequency of the pipe is inversely proportional to its length \(L\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Doppler effect for a moving source and a stationary observer (the air column in the pipe), the apparent frequency received by the pipe is:<br/>\[f' = f_0 \left(\frac{v}{v \mp v_s}\right)\]<br/>For resonance in the pipe (open or closed), \(f \propto \frac{1}{L}\), so \(f_0 L = f' L'\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using \(f_0 L = f' L'\):<br/>\[L' = L \frac{f_0}{f'} = L \left(\frac{v \mp v_s}{v}\right) = L \left(1 \mp \frac{v_s}{v}\right)\]<br/>Therefore, the magnitude of the fractional change in length is:<br/>\[''\frac{|\Delta L|}{L} = \frac{v_s}{v} = \frac{2}{320} = \frac{1}{160} = 0.00625\]<br/>Converting to a percentage:<br/>\[\text{Percentage change} = 0.00625 \times 100\% = 0.625\% \approx 0.63\%\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The percentage change is independent of whether the pipe is open or closed and whether the fork moves toward or away from the pipe (for the same magnitude of change). Rounding \(0.625\) to two decimal places gives \(0.63\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.63</text>
+      <tolerance>0.015</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

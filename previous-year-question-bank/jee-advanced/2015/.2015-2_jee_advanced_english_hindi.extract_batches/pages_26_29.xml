@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_Q53 - Values of parameter and integral ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The option(s) with the values of \(a\) and \(L\) that satisfy the following equation is(are)</p>
+<p>\[\frac{\int_{0}^{4\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt}{\int_{0}^{\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt} = L\]</p>
+<hr/>
+<p>निम्नलिखित समीकरण को संतुष्ट करने वाले \(a\) और \(L\) के मानों वाला(वाले) विकल्प है(हैं):</p>
+<p>\[\frac{\int_{0}^{4\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt}{\int_{0}^{\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt} = L\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\frac{\int_{0}^{4\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt}{\int_{0}^{\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt} = L\), where \(a \in \{2, 4\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(g(t) = \sin^{6} at + \cos^{4} at\). Since \(a \in \{2, 4\}\) is an integer, \(\sin(a(t+\pi)) = \sin(at + a\pi) = \sin(at)\) and \(\cos(a(t+\pi)) = \cos(at)\). Hence \(g(t+\pi) = g(t)\) for all \(t \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use additivity of definite integrals over \([k\pi, (k+1)\pi]\) for \(k = 0, 1, 2, 3\), substitution \(t = u + k\pi\), and the geometric sum \(1 + r + r^{2} + r^{3} = \frac{r^{4} - 1}{r - 1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(I = \int_{0}^{\pi} e^{t} g(t)\, dt &gt; 0\). Splitting the numerator integral:<br/>\[\int_{0}^{4\pi} e^{t} g(t)\, dt = \sum_{k=0}^{3} \int_{k\pi}^{(k+1)\pi} e^{t} g(t)\, dt = \sum_{k=0}^{3} \int_{0}^{\pi} e^{u+k\pi} g(u)\, du = \left(\sum_{k=0}^{3} e^{k\pi}\right) I = \frac{e^{4\pi} - 1}{e^{\pi} - 1} I\]<br/>Dividing by \(I\) gives \(L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\) for both \(a = 2\) and \(a = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(e^{\pi} &gt; 1\), \(L = 1 + e^{\pi} + e^{2\pi} + e^{3\pi} &gt; 1\). Thus, the valid pairs are \(a = 2, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\) and \(a = 4, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(\frac{\int_{0}^{4\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt}{\int_{0}^{\pi} e^{t}(\sin^{6} at + \cos^{4} at)\, dt} = L\) दिया गया है, जहाँ \(a \in \{2, 4\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(g(t) = \sin^{6} at + \cos^{4} at\) है। चूँकि \(a \in \{2, 4\}\) एक पूर्णांक है, इसलिए \(\sin(a(t+\pi)) = \sin(at)\) और \(\cos(a(t+\pi)) = \cos(at)\) है। अतः सभी \(t \in \mathbb{R}\) के लिए \(g(t+\pi) = g(t)\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(k = 0, 1, 2, 3\) के लिए \([k\pi, (k+1)\pi]\) पर निश्चित समाकलनों की योज्यता, प्रतिस्थापन \(t = u + k\pi\) तथा गुणोत्तर श्रेणी सूत्र \(1 + r + r^{2} + r^{3} = \frac{r^{4} - 1}{r - 1}\) का उपयोग करें।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>माना \(I = \int_{0}^{\pi} e^{t} g(t)\, dt &gt; 0\) है। अंश के समाकलन को विभाजित करने पर:<br/>\[\int_{0}^{4\pi} e^{t} g(t)\, dt = \sum_{k=0}^{3} \int_{k\pi}^{(k+1)\pi} e^{t} g(t)\, dt = \sum_{k=0}^{3} \int_{0}^{\pi} e^{u+k\pi} g(u)\, du = \left(\sum_{k=0}^{3} e^{k\pi}\right) I = \frac{e^{4\pi} - 1}{e^{\pi} - 1} I\]<br/>\(I\) से भाग देने पर \(a = 2\) और \(a = 4\) दोनों के लिए \(L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(e^{\pi} &gt; 1\) है, इसलिए \(L = 1 + e^{\pi} + e^{2\pi} + e^{3\pi} &gt; 1\) है। अतः सही युग्म \(a = 2, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\) तथा \(a = 4, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a = 2, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a = 2, L = \frac{e^{4\pi} + 1}{e^{\pi} + 1}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a = 4, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a = 4, L = \frac{e^{4\pi} + 1}{e^{\pi} + 1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_Q54 - Number of solutions using Rolle's theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f, g: [-1, 2] \to \mathbb{R}\) be continuous functions which are twice differentiable on the interval \((-1, 2)\). Let the values of \(f\) and \(g\) at the points \(-1, 0\) and \(2\) be as given in the following table:</p>
+<table border="1">
+  <tr><th></th><th>\(x = -1\)</th><th>\(x = 0\)</th><th>\(x = 2\)</th></tr>
+  <tr><td>\(f(x)\)</td><td>\(3\)</td><td>\(6\)</td><td>\(0\)</td></tr>
+  <tr><td>\(g(x)\)</td><td>\(0\)</td><td>\(1\)</td><td>\(-1\)</td></tr>
+</table>
+<p>In each of the intervals \((-1, 0)\) and \((0, 2)\) the function \((f - 3g)''\) never vanishes. Then the correct statement(s) is(are)</p>
+<hr/>
+<p>माना \(f, g: [-1, 2] \to \mathbb{R}\) संतत फलन हैं जो अंतराल \((-1, 2)\) पर दो बार अवकलनीय हैं। बिंदुओं \(-1, 0\) तथा \(2\) पर \(f\) और \(g\) के मान निम्नलिखित सारणी में दिए गए हैं:</p>
+<table border="1">
+  <tr><th></th><th>\(x = -1\)</th><th>\(x = 0\)</th><th>\(x = 2\)</th></tr>
+  <tr><td>\(f(x)\)</td><td>\(3\)</td><td>\(6\)</td><td>\(0\)</td></tr>
+  <tr><td>\(g(x)\)</td><td>\(0\)</td><td>\(1\)</td><td>\(-1\)</td></tr>
+</table>
+<p>अंतरालों \((-1, 0)\) तथा \((0, 2)\) में से प्रत्येक में फलन \((f - 3g)''\) कभी शून्य नहीं होता है। तब सही कथन है(हैं):</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f, g: [-1, 2] \to \mathbb{R}\) are continuous on \([-1, 2]\) and twice differentiable on \((-1, 2)\), with \(f(-1)=3, f(0)=6, f(2)=0\), \(g(-1)=0, g(0)=1, g(2)=-1\), and \((f - 3g)''(x) \neq 0\) on \((-1, 0)\) and \((0, 2)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define \(h(x) = f(x) - 3g(x)\) on \([-1, 2]\), which is continuous on \([-1, 2]\) and twice differentiable on \((-1, 2)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Rolle's Theorem, if \(h\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(h(a) = h(b)\), then \(h'(c) = 0\) for at least one \(c \in (a, b)\). Since \(h''(x) \neq 0\) on \((a, b)\), \(h'(x)\) is strictly monotonic and vanishes at most once on \((a, b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We compute:<br/>\[h(-1) = 3 - 3(0) = 3, \quad h(0) = 6 - 3(1) = 3, \quad h(2) = 0 - 3(-1) = 3\]<br/>Since \(h(-1) = h(0) = 3\) and \(h''(x) \neq 0\) on \((-1, 0)\), \(h'(x) = f'(x) - 3g'(x) = 0\) has exactly one solution in \((-1, 0)\).<br/>Similarly, \(h(0) = h(2) = 3\) and \(h''(x) \neq 0\) on \((0, 2)\) imply \(f'(x) - 3g'(x) = 0\) has exactly one solution in \((0, 2)\). Thus, there are \(1 + 1 = 2\) solutions in \((-1, 0) \cup (0, 2)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(f'(x) - 3g'(x) = 0\) has exactly one solution in \((-1, 0)\) and exactly one solution in \((0, 2)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f, g: [-1, 2] \to \mathbb{R}\) अंतराल \([-1, 2]\) पर संतत तथा \((-1, 2)\) पर दो बार अवकलनीय हैं, जहाँ \(f(-1)=3, f(0)=6, f(2)=0\), \(g(-1)=0, g(0)=1, g(2)=-1\), तथा \((-1, 0)\) और \((0, 2)\) पर \((f - 3g)''(x) \neq 0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\([-1, 2]\) पर \(h(x) = f(x) - 3g(x)\) परिभाषित करें, जो \([-1, 2]\) पर संतत और \((-1, 2)\) पर दो बार अवकलनीय है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>रोले के प्रमेय से, यदि \(h\) अंतराल \([a, b]\) पर संतत, \((a, b)\) पर अवकलनीय तथा \(h(a) = h(b)\) हो, तो \((a, b)\) में कम से कम एक \(c\) ऐसा होता है जहाँ \(h'(c) = 0\) हो। चूँकि \((a, b)\) पर \(h''(x) \neq 0\) है, \(h'(x)\) निरंतर एकदिष्ट है और अधिकतम एक बार शून्य होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मान ज्ञात करने पर:<br/>\[h(-1) = 3 - 3(0) = 3, \quad h(0) = 6 - 3(1) = 3, \quad h(2) = 0 - 3(-1) = 3\]<br/>चूँकि \(h(-1) = h(0) = 3\) तथा \((-1, 0)\) पर \(h''(x) \neq 0\) है, इसलिए \((-1, 0)\) में \(f'(x) - 3g'(x) = 0\) का ठीक एक हल है।<br/>इसी प्रकार, \(h(0) = h(2) = 3\) तथा \((0, 2)\) पर \(h''(x) \neq 0\) होने से \((0, 2)\) में भी \(f'(x) - 3g'(x) = 0\) का ठीक एक हल है। अतः \((-1, 0) \cup (0, 2)\) में कुल \(1 + 1 = 2\) हल हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(f'(x) - 3g'(x) = 0\) का \((-1, 0)\) में ठीक एक हल और \((0, 2)\) में ठीक एक हल है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) - 3g'(x) = 0\) has exactly three solutions in \((-1,0)\cup (0,2)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f'(x) - 3g'(x) = 0\) has exactly one solution in \((-1,0)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f'(x) - 3g'(x) = 0\) has exactly one solution in \((0,2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) - 3g'(x) = 0\) has exactly two solutions in \((-1,0)\) and exactly two solutions in \((0,2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_Q55 - Definite integrals involving tangent powers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 7\tan^{8} x + 7\tan^{6} x - 3\tan^{4} x - 3\tan^{2} x\) for all \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Then the correct expression(s) is(are)</p>
+<hr/>
+<p>माना कि सभी \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) के लिए \(f(x) = 7\tan^{8} x + 7\tan^{6} x - 3\tan^{4} x - 3\tan^{2} x\) है। तब सही व्यंजक है(हैं):</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = 7\tan^{8} x + 7\tan^{6} x - 3\tan^{4} x - 3\tan^{2} x\) on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), and need \(\int_{0}^{\pi/4} f(x)\, dx\) and \(\int_{0}^{\pi/4} x f(x)\, dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[0, \frac{\pi}{4}\right]\), \(\tan x\) increases continuously from \(0\) to \(1\) and \(\sec^{2} x = 1 + \tan^{2} x &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use \(1 + \tan^{2} x = \sec^{2} x\), substitution \(t = \tan x\) (\(dt = \sec^{2} x\, dx\)), and integration by parts \(\int u\, dv = uv - \int v\, du\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring \(f(x)\):<br/>\[f(x) = (7\tan^{6} x - 3\tan^{2} x)(1 + \tan^{2} x) = (7\tan^{6} x - 3\tan^{2} x)\sec^{2} x\]<br/>With \(t = \tan x\):<br/>\[\int_{0}^{\pi/4} f(x)\, dx = \int_{0}^{1} (7t^{6} - 3t^{2})\, dt = \left[t^{7} - t^{3}\right]_{0}^{1} = 0\]<br/>Using \(v = \tan^{7} x - \tan^{3} x\) and \(u = x\) in integration by parts:<br/>\[\int_{0}^{\pi/4} x f(x)\, dx = \left[x(\tan^{7} x - \tan^{3} x)\right]_{0}^{\pi/4} - \int_{0}^{\pi/4} (\tan^{7} x - \tan^{3} x)\, dx\]<br/>The boundary term is \(0\). Rewriting the remaining integral:<br/>\[\int_{0}^{\pi/4} \tan^{3} x(1 - \tan^{4} x)\, dx = \int_{0}^{\pi/4} (\tan^{3} x - \tan^{5} x)\sec^{2} x\, dx = \int_{0}^{1} (t^{3} - t^{5})\, dt = \frac{1}{4} - \frac{1}{6} = \frac{1}{12}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\int_{0}^{\pi/4} f(x)\, dx = 0\) and \(\int_{0}^{\pi/4} x f(x)\, dx = \frac{1}{12}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर \(f(x) = 7\tan^{8} x + 7\tan^{6} x - 3\tan^{4} x - 3\tan^{2} x\) दिया गया है, तथा \(\int_{0}^{\pi/4} f(x)\, dx\) और \(\int_{0}^{\pi/4} x f(x)\, dx\) ज्ञात करने हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\left[0, \frac{\pi}{4}\right]\) पर \(\tan x\), \(0\) से \(1\) तक संतत वर्धमान है तथा \(\sec^{2} x = 1 + \tan^{2} x &gt; 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(1 + \tan^{2} x = \sec^{2} x\), प्रतिस्थापन \(t = \tan x\) (\(dt = \sec^{2} x\, dx\)), तथा खंडशः समाकलन \(\int u\, dv = uv - \int v\, du\) का उपयोग करें।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(f(x)\) के गुणनखंड करने पर:<br/>\[f(x) = (7\tan^{6} x - 3\tan^{2} x)(1 + \tan^{2} x) = (7\tan^{6} x - 3\tan^{2} x)\sec^{2} x\]<br/>\(t = \tan x\) रखने पर:<br/>\[\int_{0}^{\pi/4} f(x)\, dx = \int_{0}^{1} (7t^{6} - 3t^{2})\, dt = \left[t^{7} - t^{3}\right]_{0}^{1} = 0\]<br/>खंडशः समाकलन में \(u = x\) तथा \(v = \tan^{7} x - \tan^{3} x\) लेने पर:<br/>\[\int_{0}^{\pi/4} x f(x)\, dx = \left[x(\tan^{7} x - \tan^{3} x)\right]_{0}^{\pi/4} - \int_{0}^{\pi/4} (\tan^{7} x - \tan^{3} x)\, dx\]<br/>परिसीमा पद \(0\) है। शेष समाकलन को सरल करने पर:<br/>\[\int_{0}^{\pi/4} \tan^{3} x(1 - \tan^{4} x)\, dx = \int_{0}^{\pi/4} (\tan^{3} x - \tan^{5} x)\sec^{2} x\, dx = \int_{0}^{1} (t^{3} - t^{5})\, dt = \frac{1}{4} - \frac{1}{6} = \frac{1}{12}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\int_{0}^{\pi/4} f(x)\, dx = 0\) तथा \(\int_{0}^{\pi/4} x f(x)\, dx = \frac{1}{12}\) सही व्यंजक हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} x f(x)\, dx = \frac{1}{12}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} f(x)\, dx = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} x f(x)\, dx = \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} f(x)\, dx = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_Q56 - Bounds for definite integral of antiderivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f'(x) = \frac{192x^{3}}{2 + \sin^{4} \pi x}\) for all \(x \in \mathbb{R}\) with \(f\left(\frac{1}{2}\right) = 0\). If \(m \le \int_{1/2}^{1} f(x)\, dx \le M\), then the possible values of \(m\) and \(M\) are</p>
+<hr/>
+<p>माना कि सभी \(x \in \mathbb{R}\) के लिए \(f'(x) = \frac{192x^{3}}{2 + \sin^{4} \pi x}\) है तथा \(f\left(\frac{1}{2}\right) = 0\) है। यदि \(m \le \int_{1/2}^{1} f(x)\, dx \le M\) है, तो \(m\) और \(M\) के संभव मान हैं:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f'(x) = \frac{192x^{3}}{2 + \sin^{4} \pi x}\) for \(x \in \mathbb{R}\), \(f\left(\frac{1}{2}\right) = 0\), and \(m \le \int_{1/2}^{1} f(x)\, dx \le M\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[\frac{1}{2}, 1\right]\), \(x &gt; 0\) and \(0 \le \sin^{4}(\pi x) \le 1\), so \(2 \le 2 + \sin^{4}(\pi x) \le 3\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, \(f(t) = \int_{1/2}^{t} f'(x)\, dx\). Monotonicity of definite integrals preserves inequalities.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x \in \left[\frac{1}{2}, 1\right]\):<br/>\[64x^{3} \le f'(x) \le 96x^{3}\]<br/>Integrating from \(\frac{1}{2}\) to \(t\):<br/>\[16t^{4} - 1 \le f(t) \le 24t^{4} - \frac{3}{2}\]<br/>Integrating from \(\frac{1}{2}\) to \(1\):<br/>\[\int_{1/2}^{1} (16t^{4} - 1)\, dt = \left[\frac{16}{5}t^{5} - t\right]_{1/2}^{1} = \frac{11}{5} - \left(\frac{1}{10} - \frac{1}{2}\right) = \frac{13}{5} = 2.6\]<br/>\[\int_{1/2}^{1} \left(24t^{4} - \frac{3}{2}\right)\, dt = \left[\frac{24}{5}t^{5} - \frac{3}{2}t\right]_{1/2}^{1} = \frac{33}{10} - \left(\frac{3}{20} - \frac{3}{4}\right) = \frac{39}{10} = 3.9\]<br/>Hence, \(2.6 \le \int_{1/2}^{1} f(x)\, dx \le 3.9\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Among the given pairs, only \(m = 1, M = 12\) satisfies \(m \le 2.6\) and \(3.9 \le M\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(f'(x) = \frac{192x^{3}}{2 + \sin^{4} \pi x}\), \(f\left(\frac{1}{2}\right) = 0\), तथा \(m \le \int_{1/2}^{1} f(x)\, dx \le M\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\left[\frac{1}{2}, 1\right]\) पर \(x &gt; 0\) और \(0 \le \sin^{4}(\pi x) \le 1\) है, अतः \(2 \le 2 + \sin^{4}(\pi x) \le 3\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कलन के मूलभूत प्रमेय से \(f(t) = \int_{1/2}^{t} f'(x)\, dx\) है तथा निश्चित समाकलनों की एकदिष्टता से असमिकाएँ सुरक्षित रहती हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x \in \left[\frac{1}{2}, 1\right]\) के लिए:<br/>\[64x^{3} \le f'(x) \le 96x^{3}\]<br/>\(\frac{1}{2}\) से \(t\) तक समाकलन करने पर:<br/>\[16t^{4} - 1 \le f(t) \le 24t^{4} - \frac{3}{2}\]<br/>\(\frac{1}{2}\) से \(1\) तक समाकलन करने पर:<br/>\[\int_{1/2}^{1} (16t^{4} - 1)\, dt = \left[\frac{16}{5}t^{5} - t\right]_{1/2}^{1} = \frac{11}{5} - \left(\frac{1}{10} - \frac{1}{2}\right) = \frac{13}{5} = 2.6\]<br/>\[\int_{1/2}^{1} \left(24t^{4} - \frac{3}{2}\right)\, dt = \left[\frac{24}{5}t^{5} - \frac{3}{2}t\right]_{1/2}^{1} = \frac{33}{10} - \left(\frac{3}{20} - \frac{3}{4}\right) = \frac{39}{10} = 3.9\]<br/>अतः \(2.6 \le \int_{1/2}^{1} f(x)\, dx \le 3.9\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दिए गए युग्मों में केवल \(m = 1, M = 12\) शर्त \(m \le 2.6\) और \(3.9 \le M\) को संतुष्ट करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(m = 13, M = 24\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(m = \frac{1}{4}, M = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(m = -11, M = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(m = 1, M = 12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q57 - Bayes theorem for red ball drawn from box</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n_{1}\) and \(n_{2}\) be the number of red and black balls, respectively, in box I. Let \(n_{3}\) and \(n_{4}\) be the number of red and black balls, respectively, in box II.</p>
+<p>One of the two boxes, box I and box II, was selected at random and a ball was drawn randomly out of this box. The ball was found to be red. If the probability that this red ball was drawn from box II is \(\frac{1}{3}\), then the correct option(s) with the possible values of \(n_{1}, n_{2}, n_{3}\) and \(n_{4}\) is(are)</p>
+<hr/>
+<p>माना कि बक्से I में लाल तथा काली गेंदों की संख्या क्रमशः \(n_{1}\) और \(n_{2}\) है। माना कि बक्से II में लाल तथा काली गेंदों की संख्या क्रमशः \(n_{3}\) और \(n_{4}\) है।</p>
+<p>दोनों बक्सों, बक्से I तथा बक्से II, में से एक बक्सा यादृच्छया चुना जाता है और उसमें से एक गेंद यादृच्छया निकाली जाती है। निकाली गई गेंद लाल रंग की पाई जाती है। यदि इस लाल गेंद के बक्से II से निकाले जाने की प्रायिकता \(\frac{1}{3}\) है, तब \(n_{1}, n_{2}, n_{3}\) और \(n_{4}\) के संभव मानों वाला(वाले) सही विकल्प है(हैं):</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box I has \(n_{1}\) red and \(n_{2}\) black balls; Box II has \(n_{3}\) red and \(n_{4}\) black balls. A box is chosen at random, a red ball is drawn, and \(P(\text{Box II} \mid \text{Red}) = \frac{1}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(B_{1}, B_{2}\) denote choosing Box I and Box II with \(P(B_{1}) = P(B_{2}) = \frac{1}{2}\), and \(R\) denote drawing a red ball.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' Theorem: \(P(B_{2} \mid R) = \frac{P(B_{2})P(R \mid B_{2})}{P(B_{1})P(R \mid B_{1}) + P(B_{2})P(R \mid B_{2})}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(P(R \mid B_{1}) = \frac{n_{1}}{n_{1} + n_{2}}\) and \(P(R \mid B_{2}) = \frac{n_{3}}{n_{3} + n_{4}}\):<br/>\[\frac{\frac{n_{3}}{n_{3} + n_{4}}}{\frac{n_{1}}{n_{1} + n_{2}} + \frac{n_{3}}{n_{3} + n_{4}}} = \frac{1}{3} \implies \frac{n_{1}}{n_{1} + n_{2}} = 2 \cdot \frac{n_{3}}{n_{3} + n_{4}}\]<br/>Checking the candidate values:<br/>- \(n_{1}=3, n_{2}=3, n_{3}=5, n_{4}=15\): \(\frac{3}{6} = \frac{1}{2}\) and \(2 \cdot \frac{5}{20} = \frac{1}{2}\) (satisfies).<br/>- \(n_{1}=3, n_{2}=6, n_{3}=10, n_{4}=50\): \(\frac{3}{9} = \frac{1}{3}\) and \(2 \cdot \frac{10}{60} = \frac{1}{3}\) (satisfies).<br/>- \(n_{1}=8, n_{2}=6, n_{3}=5, n_{4}=20\): \(\frac{8}{14} \neq 2 \cdot \frac{5}{25}\).<br/>- \(n_{1}=6, n_{2}=12, n_{3}=5, n_{4}=20\): \(\frac{6}{18} \neq 2 \cdot \frac{5}{25}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The valid tuples are \(n_{1} = 3, n_{2} = 3, n_{3} = 5, n_{4} = 15\) and \(n_{1} = 3, n_{2} = 6, n_{3} = 10, n_{4} = 50\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>बक्से I में \(n_{1}\) लाल और \(n_{2}\) काली गेंदें हैं; बक्से II में \(n_{3}\) लाल और \(n_{4}\) काली गेंदें हैं। यादृच्छया एक बक्सा चुनकर लाल गेंद निकाली जाती है तथा \(P(\text{बक्सा II} \mid \text{लाल}) = \frac{1}{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(B_{1}, B_{2}\) बक्सा I व II चुनने की घटनाएँ हैं जहाँ \(P(B_{1}) = P(B_{2}) = \frac{1}{2}\), तथा \(R\) लाल गेंद निकालने की घटना है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>बेज़ प्रमेय से: \(P(B_{2} \mid R) = \frac{P(B_{2})P(R \mid B_{2})}{P(B_{1})P(R \mid B_{1}) + P(B_{2})P(R \mid B_{2})}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(P(R \mid B_{1}) = \frac{n_{1}}{n_{1} + n_{2}}\) तथा \(P(R \mid B_{2}) = \frac{n_{3}}{n_{3} + n_{4}}\) रखने पर:<br/>\[\frac{\frac{n_{3}}{n_{3} + n_{4}}}{\frac{n_{1}}{n_{1} + n_{2}} + \frac{n_{3}}{n_{3} + n_{4}}} = \frac{1}{3} \implies \frac{n_{1}}{n_{1} + n_{2}} = 2 \cdot \frac{n_{3}}{n_{3} + n_{4}}\]<br/>संभावित मानों की जाँच:<br/>- \(n_{1}=3, n_{2}=3, n_{3}=5, n_{4}=15\): \(\frac{3}{6} = \frac{1}{2}\) और \(2 \cdot \frac{5}{20} = \frac{1}{2}\) (संतुष्ट)।<br/>- \(n_{1}=3, n_{2}=6, n_{3}=10, n_{4}=50\): \(\frac{3}{9} = \frac{1}{3}\) और \(2 \cdot \frac{10}{60} = \frac{1}{3}\) (संतुष्ट)।<br/>- \(n_{1}=8, n_{2}=6, n_{3}=5, n_{4}=20\): \(\frac{8}{14} \neq 2 \cdot \frac{5}{25}\)।<br/>- \(n_{1}=6, n_{2}=12, n_{3}=5, n_{4}=20\): \(\frac{6}{18} \neq 2 \cdot \frac{5}{25}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सही मान \(n_{1} = 3, n_{2} = 3, n_{3} = 5, n_{4} = 15\) तथा \(n_{1} = 3, n_{2} = 6, n_{3} = 10, n_{4} = 50\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_{1} = 3, n_{2} = 3, n_{3} = 5, n_{4} = 15\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_{1} = 3, n_{2} = 6, n_{3} = 10, n_{4} = 50\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n_{1} = 8, n_{2} = 6, n_{3} = 5, n_{4} = 20\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n_{1} = 6, n_{2} = 12, n_{3} = 5, n_{4} = 20\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q58 - Probability of red ball after ball transfer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n_{1}\) and \(n_{2}\) be the number of red and black balls, respectively, in box I. Let \(n_{3}\) and \(n_{4}\) be the number of red and black balls, respectively, in box II.</p>
+<p>A ball is drawn at random from box I and transferred to box II. If the probability of drawing a red ball from box I, after this transfer, is \(\frac{1}{3}\), then the correct option(s) with the possible values of \(n_{1}\) and \(n_{2}\) is(are)</p>
+<hr/>
+<p>माना कि बक्से I में लाल तथा काली गेंदों की संख्या क्रमशः \(n_{1}\) और \(n_{2}\) है। माना कि बक्से II में लाल तथा काली गेंदों की संख्या क्रमशः \(n_{3}\) और \(n_{4}\) है।</p>
+<p>बक्से I से एक गेंद यादृच्छया निकालकर बक्से II में स्थानांतरित की जाती है। यदि इस स्थानांतरण के बाद बक्से I से एक लाल गेंद निकालने की प्रायिकता \(\frac{1}{3}\) है, तब \(n_{1}\) और \(n_{2}\) के संभव मानों वाला(वाले) सही विकल्प है(हैं):</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box I initially contains \(n_{1}\) red and \(n_{2}\) black balls. One ball is drawn at random from Box I and transferred to Box II. Afterward, a ball drawn from Box I is red with probability \(\frac{1}{3}\\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(T_{R}\) and \(T_{B}\) be the events that the transferred ball is red or black, respectively, and \(R'\) be the event of drawing a red ball from Box I after the transfer. Here \(n_{1} + n_{2} \ge 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Total Probability: \(P(R') = P(T_{R})P(R' \mid T_{R}) + P(T_{B})P(R' \mid T_{B})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing each term:<br/>\[P(R') = \frac{n_{1}}{n_{1} + n_{2}} \cdot \frac{n_{1} - 1}{n_{1} + n_{2} - 1} + \frac{n_{2}}{n_{1} + n_{2}} \cdot \frac{n_{1}}{n_{1} + n_{2} - 1}\]<br/>Factoring out \(\frac{n_{1}}{(n_{1}+n_{2})(n_{1}+n_{2}-1)}\):<br/>\[P(R') = \frac{n_{1}(n_{1} - 1 + n_{2})}{(n_{1} + n_{2})(n_{1} + n_{2} - 1)} = \frac{n_{1}}{n_{1} + n_{2}}\]<br/>Setting \(P(R') = \frac{1}{3}\) gives \(\frac{n_{1}}{n_{1} + n_{2}} = \frac{1}{3}\), i.e., \(n_{2} = 2n_{1}\).<br/>Checking the candidate pairs:<br/>- \(n_{1}=4, n_{2}=6\): \(\frac{4}{10} = \frac{2}{5} \neq \frac{1}{3}\).<br/>- \(n_{1}=2, n_{2}=3\): \(\frac{2}{5} \neq \frac{1}{3}\).<br/>- \(n_{1}=10, n_{2}=20\): \(\frac{10}{30} = \frac{1}{3}\) (satisfies).<br/>- \(n_{1}=3, n_{2}=6\): \(\frac{3}{9} = \frac{1}{3}\) (satisfies).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The valid pairs are \(n_{1} = 10, n_{2} = 20\) and \(n_{1} = 3, n_{2} = 6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>बक्से I में प्रारंभ में \(n_{1}\) लाल और \(n_{2}\) काली गेंदें हैं। बक्से I से एक गेंद यादृच्छया निकालकर बक्से II में डाली जाती है। इसके बाद बक्से I से लाल गेंद निकालने की प्रायिकता \(\frac{1}{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(T_{R}\) और \(T_{B}\) क्रमशः लाल या काली गेंद स्थानांतरित होने की घटनाएँ हैं, तथा \(R'\) स्थानांतरण के बाद बक्से I से लाल गेंद निकालने की घटना है। यहाँ \(n_{1} + n_{2} \ge 2\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>संपूर्ण प्रायिकता प्रमेय से: \(P(R') = P(T_{R})P(R' \mid T_{R}) + P(T_{B})P(R' \mid T_{B})\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रत्येक पद का मान रखने पर:<br/>\[P(R') = \frac{n_{1}}{n_{1} + n_{2}} \cdot \frac{n_{1} - 1}{n_{1} + n_{2} - 1} + \frac{n_{2}}{n_{1} + n_{2}} \cdot \frac{n_{1}}{n_{1} + n_{2} - 1}\]<br/>सरल करने पर:<br/>\[P(R') = \frac{n_{1}(n_{1} - 1 + n_{2})}{(n_{1} + n_{2})(n_{1} + n_{2} - 1)} = \frac{n_{1}}{n_{1} + n_{2}}\]<br/>\(P(R') = \frac{1}{3}\) रखने पर \(\frac{n_{1}}{n_{1} + n_{2}} = \frac{1}{3}\), अर्थात \(n_{2} = 2n_{1}\) प्राप्त होता है।<br/>दिए गए मानों की जाँच:<br/>- \(n_{1}=4, n_{2}=6\): \(\frac{4}{10} = \frac{2}{5} \neq \frac{1}{3}\)।<br/>- \(n_{1}=2, n_{2}=3\): \(\frac{2}{5} \neq \frac{1}{3}\)।<br/>- \(n_{1}=10, n_{2}=20\): \(\frac{10}{30} = \frac{1}{3}\) (संतुष्ट)।<br/>- \(n_{1}=3, n_{2}=6\): \(\frac{3}{9} = \frac{1}{3}\) (संतुष्ट)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सही युग्म \(n_{1} = 10\) और \(n_{2} = 20\) तथा \(n_{1} = 3\) और \(n_{2} = 6\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n_{1} = 4\) and \(n_{2} = 6\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n_{1} = 2\) and \(n_{2} = 3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_{1} = 10\) and \(n_{2} = 20\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_{1} = 3\) and \(n_{2} = 6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Sign and derivative properties of product function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(F: \mathbb{R} \to \mathbb{R}\) be a thrice differentiable function. Suppose that \(F(1) = 0\), \(F(3) = -4\) and \(F'(x) &lt; 0\) for all \(x \in (1/2, 3)\). Let \(f(x) = xF(x)\) for all \(x \in \mathbb{R}\).</p>
+<p>The correct statement(s) is(are)</p>
+<hr/>
+<p>माना कि \(F: \mathbb{R} \to \mathbb{R}\) तीन बार अवकलनीय फलन है। मान लीजिए कि \(F(1) = 0\), \(F(3) = -4\) तथा सभी \(x \in (1/2, 3)\) के लिए \(F'(x) &lt; 0\) है। सभी \(x \in \mathbb{R}\) के लिए माना कि \(f(x) = xF(x)\) है।</p>
+<p>सही कथन है(हैं):</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(F: \mathbb{R} \to \mathbb{R}\) is thrice differentiable, \(F(1) = 0\), \(F(3) = -4\), \(F'(x) &lt; 0\) for all \(x \in (1/2, 3)\), and \(f(x) = xF(x)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(F'(x) &lt; 0\) on \((1/2, 3)\), \(F(x)\) is strictly decreasing on \((1/2, 3)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the product rule for differentiation: \(f'(x) = F(x) + xF'(x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. At \(x = 1\): \(f'(1) = F(1) + 1 \cdot F'(1) = 0 + F'(1) = F'(1) &lt; 0\).<br/>2. Since \(F\) is strictly decreasing on \((1/2, 3)\) and \(F(1) = 0\), for all \(x \in (1, 3)\) we have \(F(x) &lt; F(1) = 0\). In particular, \(F(2) &lt; 0\), so \(f(2) = 2F(2) &lt; 0\).<br/>3. For any \(x \in (1, 3)\), both \(F(x) &lt; 0\) and \(xF'(x) &lt; 0\) (since \(x &gt; 0\) and \(F'(x) &lt; 0\)). Therefore, \(f'(x) = F(x) + xF'(x) &lt; 0\) for all \(x \in (1, 3)\), which means \(f'(x) \neq 0\) for any \(x \in (1, 3)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'(1) &lt; 0\), \(f(2) &lt; 0\), and \(f'(x) \neq 0\) for any \(x \in (1, 3)\) are all true.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(F: \mathbb{R} \to \mathbb{R}\) तीन बार अवकलनीय है, \(F(1) = 0\), \(F(3) = -4\), सभी \(x \in (1/2, 3)\) के लिए \(F'(x) &lt; 0\), तथा \(f(x) = xF(x)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \((1/2, 3)\) पर \(F'(x) &lt; 0\) है, इसलिए \(F(x)\) अंतराल \((1/2, 3)\) पर निरंतर ह्रासमान है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अवकलन के गुणन नियम से \(f'(x) = F(x) + xF'(x)\) का उपयोग करें।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(x = 1\) पर: \(f'(1) = F(1) + 1 \cdot F'(1) = 0 + F'(1) = F'(1) &lt; 0\)।<br/>2. चूँकि \((1/2, 3)\) पर \(F\) निरंतर ह्रासमान है और \(F(1) = 0\) है, इसलिए सभी \(x \in (1, 3)\) के लिए \(F(x) &lt; F(1) = 0\) है। विशेष रूप से \(F(2) &lt; 0\), अतः \(f(2) = 2F(2) &lt; 0\) है।<br/>3. किसी भी \(x \in (1, 3)\) के लिए \(F(x) &lt; 0\) तथा \(xF'(x) &lt; 0\) (क्योंकि \(x &gt; 0\) और \(F'(x) &lt; 0\)) हैं। अतः सभी \(x \in (1, 3)\) के लिए \(f'(x) = F(x) + xF'(x) &lt; 0\) है, अर्थात \((1, 3)\) में किसी भी \(x\) के लिए \(f'(x) \neq 0\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(f'(1) &lt; 0\), \(f(2) &lt; 0\), तथा किसी भी \(x \in (1, 3)\) के लिए \(f'(x) \neq 0\) सही कथन हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f'(1) &lt; 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(2) &lt; 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f'(x) \neq 0\) for any \(x \in (1, 3)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) = 0\) for some \(x \in (1, 3)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Integration by parts on differentiable function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(F: \mathbb{R} \to \mathbb{R}\) be a thrice differentiable function. Suppose that \(F(1) = 0\), \(F(3) = -4\) and \(F'(x) &lt; 0\) for all \(x \in (1/2, 3)\). Let \(f(x) = xF(x)\) for all \(x \in \mathbb{R}\).</p>
+<p>If \(\int_{1}^{3} x^{2} F'(x)\, dx = -12\) and \(\int_{1}^{3} x^{3} F''(x)\, dx = 40\), then the correct expression(s) is(are)</p>
+<hr/>
+<p>माना कि \(F: \mathbb{R} \to \mathbb{R}\) तीन बार अवकलनीय फलन है। मान लीजिए कि \(F(1) = 0\), \(F(3) = -4\) तथा सभी \(x \in (1/2, 3)\) के लिए \(F'(x) &lt; 0\) है। सभी \(x \in \mathbb{R}\) के लिए माना कि \(f(x) = xF(x)\) है।</p>
+<p>यदि \(\int_{1}^{3} x^{2} F'(x)\, dx = -12\) तथा \(\int_{1}^{3} x^{3} F''(x)\, dx = 40\) है, तब सही व्यंजक है(हैं):</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(F(1) = 0\), \(F(3) = -4\), \(f(x) = xF(x)\), \(\int_{1}^{3} x^{2} F'(x)\, dx = -12\), and \(\int_{1}^{3} x^{3} F''(x)\, dx = 40\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(F\) is thrice differentiable, \(F, F', F''\) are continuous, so integration by parts applies directly on \([1, 3]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use integration by parts \(\int_{1}^{3} u\, dv = [uv]_{1}^{3} - \int_{1}^{3} v\, du\) and the product rule \(f'(x) = F(x) + xF'(x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, integrate \(\int_{1}^{3} x^{2} F'(x)\, dx\) by parts with \(u = x^{2}, dv = F'(x)\, dx\):<br/>\[\int_{1}^{3} x^{2} F'(x)\, dx = \left[x^{2} F(x)\right]_{1}^{3} - \int_{1}^{3} 2x F(x)\, dx = (9F(3) - 1\cdot F(1)) - 2\int_{1}^{3} f(x)\, dx\]<br/>Substituting \(F(3) = -4, F(1) = 0\), and the integral value \(-12\):<br/>\[-12 = -36 - 2\int_{1}^{3} f(x)\, dx \implies 2\int_{1}^{3} f(x)\, dx = -24 \implies \int_{1}^{3} f(x)\, dx = -12\]<br/>Next, integrate \(\int_{1}^{3} x^{3} F''(x)\, dx\) by parts with \(u = x^{3}, dv = F''(x)\, dx\):<br/>\[\int_{1}^{3} x^{3} F''(x)\, dx = \left[x^{3} F'(x)\right]_{1}^{3} - 3\int_{1}^{3} x^{2} F'(x)\, dx\]<br/>Substituting the given integral values:<br/>\[40 = 27 F'(3) - F'(1) - 3(-12) \implies 27 F'(3) - F'(1) = 4\]<br/>From \(f'(x) = F(x) + xF'(x)\), we have \(f'(3) = -4 + 3F'(3)\) and \(f'(1) = 0 + F'(1) = F'(1)\). Therefore, \(3F'(3) = f'(3) + 4\), which gives \(27F'(3) = 9f'(3) + 36\). Substituting into \(27F'(3) - F'(1) = 4\):<br/>\[9f'(3) + 36 - f'(1) = 4 \implies 9f'(3) - f'(1) + 32 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both expressions \(\int_{1}^{3} f(x)\, dx = -12\) and \(9f'(3) - f'(1) + 32 = 0\) are verified.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(F(1) = 0\), \(F(3) = -4\), \(f(x) = xF(x)\), \(\int_{1}^{3} x^{2} F'(x)\, dx = -12\), तथा \(\int_{1}^{3} x^{3} F''(x)\, dx = 40\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(F\) तीन बार अवकलनीय है, इसलिए \([1, 3]\) पर खंडशः समाकलन लागू किया जा सकता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>खंडशः समाकलन \(\int_{1}^{3} u\, dv = [uv]_{1}^{3} - \int_{1}^{3} v\, du\) तथा गुणन नियम \(f'(x) = F(x) + xF'(x)\) का उपयोग करें।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>पहले \(\int_{1}^{3} x^{2} F'(x)\, dx\) का \(u = x^{2}, dv = F'(x)\, dx\) से खंडशः समाकलन करने पर:<br/>\[-12 = \left[x^{2} F(x)\right]_{1}^{3} - 2\int_{1}^{3} x F(x)\, dx = (9(-4) - 0) - 2\int_{1}^{3} f(x)\, dx\]<br/>\[-12 = -36 - 2\int_{1}^{3} f(x)\, dx \implies \int_{1}^{3} f(x)\, dx = -12\]<br/>अब \(\int_{1}^{3} x^{3} F''(x)\, dx\) का \(u = x^{3}, dv = F''(x)\, dx\) से खंडशः समाकलन करने पर:<br/>\[40 = \left[x^{3} F'(x)\right]_{1}^{3} - 3\int_{1}^{3} x^{2} F'(x)\, dx = 27 F'(3) - F'(1) - 3(-12) \implies 27 F'(3) - F'(1) = 4\]<br/>\(f'(x) = F(x) + xF'(x)\) से, \(f'(3) = -4 + 3F'(3)\) और \(f'(1) = F'(1)\) है। अतः \(27F'(3) = 9f'(3) + 36\) रखने पर:<br/>\[9f'(3) + 36 - f'(1) = 4 \implies 9f'(3) - f'(1) + 32 = 0\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों व्यंजक \(\int_{1}^{3} f(x)\, dx = -12\) तथा \(9f'(3) - f'(1) + 32 = 0\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(9f'(3) + f'(1) - 32 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{1}^{3} f(x)\, dx = 12\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(9f'(3) - f'(1) + 32 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\int_{1}^{3} f(x)\, dx = -12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q09 - Number of equivalence relations with 42 elements</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{1, 2, 3, \dots, 10\}\). Consider the set</p><p>\[X = \{R : R \text{ is an equivalence relation on the set } S \text{ such that } R \text{ has exactly } 42 \text{ elements}\}.\]</p><p>Then the number of elements in \(X\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(S\) has \(|S| = 10\) elements. \(X\) is the set of all equivalence relations \(R\) on \(S\) such that \(|R| = 42\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each equivalence relation \(R\) on a finite set \(S\) corresponds bijectively to a partition of \(S\) into disjoint non-empty equivalence classes.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If a partition of \(S\) has equivalence classes of sizes \(n_1, n_2, \dots, n_k\), then \(\sum_{i=1}^k n_i = 10\) and the number of ordered pairs in \(R\) is \(|R| = \sum_{i=1}^k n_i^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>We seek all unordered partitions \((n_1, n_2, \dots, n_k)\) of \(10\) such that \(\sum_{i=1}^k n_i^2 = 42\), with \(n_1 \ge n_2 \ge \dots \ge n_k \ge 1\).<br/>Since \(7^2 = 49 > 42\), we must have \(n_1 \le 6\).<br/>- Case 1 (\(n_1 = 6\)): The remaining parts sum to \(10 - 6 = 4\) and their squares sum to \(42 - 36 = 6\). The only way to achieve this is \(2^2 + 1^2 + 1^2 = 6\), giving the partition shape \((6, 2, 1, 1)\).<br/>  The number of such partitions of \(10\) distinct elements is:<br/>  \[\frac{10!}{6! \, 2! \, 1! \, 1! \cdot 2!} = \frac{10 \times 9 \times 8 \times 7}{2 \times 2} = 1260.\]<br/>- Case 2 (\(n_1 = 5\)): The remaining parts sum to \(10 - 5 = 5\) and their squares sum to \(42 - 25 = 17\). With parts at most \(5\), the only possibility is \(4^2 + 1^2 = 17\), giving the partition shape \((5, 4, 1)\).<br/>  The number of such partitions of \(10\) distinct elements is:<br/>  \[\frac{10!}{5! \, 4! \, 1!} = \frac{10 \times 9 \times 8 \times 7 \times 6}{24} = 1260.\]<br/>- Case 3 (\(n_1 \le 4\)): The maximum possible sum of squares for a partition of \(10\) with largest part at most \(4\) is \(4^2 + 4^2 + 2^2 = 36 < 42\), so no solutions exist.<br/><br/>Adding both valid cases:<br/>\[|X| = 1260 + 1260 = 2520.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both partition shapes satisfy \(\sum n_i = 10\) and \(\sum n_i^2 = 42\). Therefore, the number of elements in \(X\) is \(2520\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2520</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:relations-and-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q10 - Discontinuity and non-differentiability points of greatest integer function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to (-\infty, \infty)\) defined by</p><p>\[f(x) = \left(|x| + |x - 1|\right)\sin x + [x \sin x],\]</p><p>where \([x\sin x]\) is the greatest integer less than or equal to \(x\sin x\).</p><p>Let \(\alpha\) be the total number of points in the interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) at which \(f\) is NOT continuous, and let \(\beta\) be the total number of points in the interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) at which \(f\) is NOT differentiable.</p><p>Then the value of \(\alpha + \beta\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = (|x| + |x - 1|)\sin x + [x\sin x]\) on the open interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). \(\alpha\) is the number of points of discontinuity and \(\beta\) is the number of points of non-differentiability in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\([\cdot]\) denotes the floor (greatest integer) function. Every point of discontinuity is automatically a point of non-differentiability.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(|x|\sin x\) is differentiable at \(x = 0\) because both one-sided derivatives equal \(0\).<br/>2. \([g(x)]\) is discontinuous at points where \(g(x)\) crosses an integer value without staying constant.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(g(x) = (|x| + |x - 1|)\sin x\) and \(h(x) = [x\sin x]\).<br/>First, analyze \(g(x)\):<br/>- It is continuous everywhere on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).<br/>- At \(x = 0\), \(|x|\sin x\) has left and right derivatives both equal to \(0\), and \(|x-1|\sin x = (1-x)\sin x\) near \(0\) is smooth, so \(g(x)\) is differentiable at \(x = 0\).<br/>- At \(x = 1 \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(|x-1|\sin x\) has left derivative \(-\sin(1)\) and right derivative \(+\sin(1) \neq -\sin(1)\), so \(g(x)\) is NOT differentiable at \(x = 1\).<br/><br/>Next, analyze \(h(x) = [x\sin x]\):<br/>- Note that \(x\sin x\) is even, \(x\sin x \ge 0\) on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), and \(x\sin x\) is strictly increasing on \(\left[0, \frac{\pi}{2}\right)\) from \(0\) to \(\frac{\pi}{2} \approx 1.571 < 2\).<br/>- At \(x = 0\), \(x\sin x = 0\) and for \(x \neq 0\) near \(0\), \(0 < x\sin x < 1\), so \(h(x) = 0\) in an entire open neighbourhood of \(0\). Thus \(h\) is continuous and differentiable at \(x = 0\).<br/>- Since \(1 \cdot \sin(1) < 1 < \frac{\pi}{2}\), there is a unique \(c \in \left(1, \frac{\pi}{2}\right)\) such that \(c\sin c = 1\). By evenness, \((-c)\sin(-c) = 1\) as well.<br/>- At \(x = c\) and \(x = -c\), \(h(x)\) jumps between \(0\) and \(1\), so \(h(x)\) (and hence \(f(x)\)) is discontinuous at \(x = -c\) and \(x = c\).<br/>- Since \(1 < c\), \(h(x) = 0\) in a neighbourhood of \(x = 1\), so \(f(x)\) is non-differentiable at \(x = 1\) because \(g(x)\) is non-differentiable there.<br/><br/>Counting the points:<br/>- Points of discontinuity: \(x = -c, c\), so \(\alpha = 2\).<br/>- Points of non-differentiability: \(x = -c, 1, c\), so \(\beta = 3\).<br/>Hence, \(\alpha + \beta = 2 + 3 = 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), both \(g\) and \(h\) are differentiable, so \(x = 0\) is not counted in \(\alpha\) or \(\beta\). Therefore, \(\alpha + \beta = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q11 - Distribution of identical red and blue pens</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of ways to distribute \(10\) identical red pens and \(14\) identical blue pens among four persons such that each person gets \(6\) pens, is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(10\) identical red pens and \(14\) identical blue pens to be distributed among \(4\) distinct persons so that each person receives exactly \(6\) pens.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(r_i\) be the number of red pens received by person \(i\) (\(i = 1, 2, 3, 4\)). Then person \(i\) receives \(6 - r_i\) blue pens.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of non-negative integer solutions to \(x_1 + x_2 + \dots + x_k = n\) is \(\binom{n+k-1}{k-1}\). Bounded constraints are handled using the Principle of Inclusion-Exclusion.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>If \(r_1 + r_2 + r_3 + r_4 = 10\) with \(0 \le r_i \le 6\), then the total number of blue pens distributed is \((6 - r_1) + (6 - r_2) + (6 - r_3) + (6 - r_4) = 24 - 10 = 14\), and each \(6 - r_i \ge 0\). Thus, the problem reduces to finding the number of integer solutions to:<br/>\[r_1 + r_2 + r_3 + r_4 = 10, \quad 0 \le r_i \le 6.\]<br/>- Total non-negative integer solutions without upper bounds:<br/>  \[\binom{10 + 4 - 1}{4 - 1} = \binom{13}{3} = \frac{13 \times 12 \times 11}{6} = 286.\]<br/>- Solutions where at least one \(r_i \ge 7\): Since \(7 + 7 = 14 > 10\), at most one \(r_i\) can exceed \(6\). Choosing which of the \(4\) persons gets at least \(7\) red pens in \(\binom{4}{1} = 4\) ways, and setting \(r'_i = r_i - 7 \ge 0\), the remaining sum is \(10 - 7 = 3\):<br/>  \[4 \times \binom{3 + 4 - 1}{4 - 1} = 4 \times \binom{6}{3} = 4 \times 20 = 80.\]<br/><br/>Subtracting the invalid cases gives:<br/>\[286 - 80 = 206.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All constraints (\(r_i \ge 0\), \(6 - r_i \ge 0\), total red \(= 10\), total blue \(= 14\)) are satisfied. Hence, the number of ways is \(206\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>206</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q12 - Product of trigonometric expressions with eleventh roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[\alpha = \left(1 - 2 \cos \left(\frac{\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{3\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{9\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{27\pi}{11}\right)\right) \left(1 - 2 \cos \left(\frac{81\pi}{11}\right)\right).\]</p><p>Then the value of \(5 - \alpha^2\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha = \prod_{j=0}^4 \left(1 - 2\cos\left(\frac{3^j \pi}{11}\right)\right)\). We need to find \(5 - \alpha^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the periodicity and symmetry of cosine (\(\cos(2\pi \pm \theta) = \cos\theta\)), we reduce each angle to \((0, \pi)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The polynomial \(z^{11} + 1\) factors over \(\mathbb{R}\) as:<br/>\[\frac{z^{11} + 1}{z + 1} = \prod_{k=1}^{5} \left(z^2 - 2z\cos\left(\frac{(2k-1)\pi}{11}\right) + 1\right).\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Reduce the angles modulo \(2\pi\):<br/>- \(\frac{27\pi}{11} = 2\pi + \frac{5\pi}{11} \implies \cos\left(\frac{27\pi}{11}\right) = \cos\left(\frac{5\pi}{11}\right)\).<br/>- \(\frac{81\pi}{11} = 8\pi - \frac{7\pi}{11} \implies \cos\left(\frac{81\pi}{11}\right) = \cos\left(\frac{7\pi}{11}\right)\).<br/>Thus, the five angles are \(\theta_k = \frac{(2k-1)\pi}{11}\) for \(k = 1, 2, 3, 4, 5\), so:<br/>\[\alpha = \prod_{k=1}^{5} \left(1 - 2\cos\theta_k\right).\]<br/>In the identity \(\frac{z^{11} + 1}{z + 1} = \prod_{k=1}^{5} (z^2 - 2z\cos\theta_k + 1)\), substitute \(z = e^{i\pi/3}\), which satisfies \(z^2 - z + 1 = 0\) (so \(z + z^{-1} = 1\) and \(z^3 = -1\)):<br/>\[z^2 - 2z\cos\theta_k + 1 = z(z + z^{-1} - 2\cos\theta_k) = z(1 - 2\cos\theta_k).\]<br/>Taking the product over \(k = 1, \dots, 5\):<br/>\[z^5 \alpha = \frac{z^{11} + 1}{z + 1}.\]<br/>Since \(z^3 = -1\), we have \(z^{11} = (z^3)^3 z^2 = -z^2\), and \(z^5 = z^3 z^2 = -z^2\). Also \(1 - z^2 = (1 - z)(1 + z)\), so:<br/>\[\frac{z^{11} + 1}{z + 1} = \frac{1 - z^2}{1 + z} = 1 - z = -z^2\]<br/>(because \(z^2 - z + 1 = 0 \implies 1 - z = -z^2\)).<br/>Hence \(-z^2 \alpha = -z^2 \implies \alpha = 1\).<br/>Therefore, \(5 - \alpha^2 = 5 - 1^2 = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\alpha = 1\), \(5 - \alpha^2 = 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:complex-numbers-and-trigonometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q13 - Quadratic equations and powers of roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table>
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) If \(\alpha\) and \(\beta\) are the distinct roots of the equation \(x^2 + x + 1 = 0\), then the quadratic equation with roots \(\frac{1}{(\alpha + 1)^{2026}}\) and \(\frac{1}{(\beta + 1)^{2026}}\) is</td><td>(1) \(x^2 + x + 1 = 0\)</td></tr>
+    <tr><td>(Q) If \(\alpha\) and \(\beta\) are the distinct roots of the equation \(x^2 + x + 1 = 0\), then the quadratic equation with roots \(\frac{1}{(\alpha + 1)^{2027}}\) and \(\frac{1}{(\beta + 1)^{2027}}\) is</td><td>(2) \(x^2 - x + 1 = 0\)</td></tr>
+    <tr><td>(R) If \(\gamma\) and \(\delta\) are the distinct roots of the equation \(x^2 - x + 1 = 0\), then the value of \(\frac{1}{(\gamma - 1)^{2026}} + \frac{1}{(\delta - 1)^{2026}}\) is</td><td>(3) \(x^2 + x - 1 = 0\)</td></tr>
+    <tr><td>(S) If \(p\) and \(r\) are the distinct roots of the equation \(x^2 + x - 1 = 0\), then the value of \(\frac{1}{(p + 1)^3} + \frac{1}{(r + 1)^3}\) is</td><td>(4) \(-1\)</td></tr>
+    <tr><td></td><td>(5) \(-4\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four algebraic tasks involving roots of quadratic equations: \(x^2 + x + 1 = 0\) (roots \(\alpha, \beta\)), \(x^2 - x + 1 = 0\) (roots \(\gamma, \delta\)), and \(x^2 + x - 1 = 0\) (roots \(p, r\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Non-real cube roots of unity satisfy \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\). Roots of \(x^2 - x + 1 = 0\) satisfy \(\gamma^3 = -1\) and \(\gamma^6 = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Vieta's formulas: for \(x^2 + bx + c = 0\) with roots \(u, v\), \(u + v = -b\) and \(uv = c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(\alpha, \beta\) roots of \(x^2 + x + 1 = 0\): we have \(\alpha + 1 = -\alpha^2\) and \(\alpha^3 = 1\).<br/>   Since \(2026 = 3 \times 675 + 1\) and \(4052 = 3 \times 1350 + 2\):<br/>   \[(\alpha + 1)^{2026} = (-\alpha^2)^{2026} = \alpha^{4052} = \alpha^2 \implies \frac{1}{(\alpha + 1)^{2026}} = \frac{1}{\alpha^2} = \alpha.\]<br/>   Similarly, \(\frac{1}{(\beta + 1)^{2026}} = \beta\). Thus the quadratic equation with these roots is \(x^2 + x + 1 = 0\).<br/><br/>2. For the \(2027\)-th power:<br/>   \[(\alpha + 1)^{2027} = (-\alpha^2)^{2027} = -\alpha^{4054} = -\alpha \implies \frac{1}{(\alpha + 1)^{2027}} = -\frac{1}{\alpha} = -\beta.\]<br/>   Similarly, \(\frac{1}{(\beta + 1)^{2027}} = -\alpha\). The quadratic equation with roots \(-\alpha, -\beta\) is \((-x)^2 + (-x) + 1 = 0\), i.e., \(x^2 - x + 1 = 0\).<br/><br/>3. For \(\gamma, \delta\) roots of \(x^2 - x + 1 = 0\): we have \(\gamma - 1 = \gamma^2\) and \(\gamma^6 = 1\).<br/>   Since \(4052 = 6 \times 675 + 2\):<br/>   \[(\gamma - 1)^{2026} = \gamma^{4052} = \gamma^2 \implies \frac{1}{(\gamma - 1)^{2026}} + \frac{1}{(\delta - 1)^{2026}} = \frac{1}{\gamma^2} + \frac{1}{\delta^2} = \frac{\gamma^2 + \delta^2}{(\gamma\delta)^2} = \frac{(\gamma+\delta)^2 - 2\gamma\delta}{1^2} = 1 - 2 = -1.\]<br/><br/>4. For \(p, r\) roots of \(x^2 + x - 1 = 0\): \(p(p + 1) = 1 \implies \frac{1}{p+1} = p\), and similarly \(\frac{1}{r+1} = r\).<br/>   Using \(p + r = -1\) and \(pr = -1\):<br/>   \[\frac{1}{(p+1)^3} + \frac{1}{(r+1)^3} = p^3 + r^3 = (p+r)^3 - 3pr(p+r) = (-1)^3 - 3(-1)(-1) = -1 - 3 = -4.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the four List-I entries match \(x^2+x+1=0\), \(x^2-x+1=0\), \(-1\), and \(-4\) respectively, which corresponds to \((P) \rightarrow (1), (Q) \rightarrow (2), (R) \rightarrow (4), (S) \rightarrow (5)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (1), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (5), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (1), (R) \(\rightarrow\) (4), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (1), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (4), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (2), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (5), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q14 - Counting solutions of trigonometric equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table>
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) The number of elements in the set \(\{x \in [-\pi, \pi] : \sin^6 x + \cos^4 x = 1\}\)</td><td>(1) is \(1\)</td></tr>
+    <tr><td>(Q) The number of elements in the set \(\left\{x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] : \sin^2 x + \cos^6 x = 1\right\}\)</td><td>(2) is \(2\)</td></tr>
+    <tr><td>(R) The number of elements in the set \(\left\{x \in [-\pi, \pi] : \cos^2 \left(\frac{x}{2}\right) - \sin^2 x = \frac{1}{2}\right\}\)</td><td>(3) is \(3\)</td></tr>
+    <tr><td>(S) The number of elements in the set \(\left\{x \in [-2\pi, 2\pi] : 6 \sin^2 \left(\frac{x}{2}\right) - \cos 3x = 3\right\}\)</td><td>(4) is \(4\)</td></tr>
+    <tr><td></td><td>(5) is \(5\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of solutions to four trigonometric equations on their respective closed intervals.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All intervals are closed, so endpoints are included when counting solutions.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Since \(|\sin x| \le 1\) and \(|\cos x| \le 1\), \(\sin^{2m} x \le \sin^2 x\) and \(\cos^{2n} x \le \cos^2 x\) for integers \(m, n \ge 1\).<br/>2. \(\cos^2\left(\frac{x}{2}\right) = \frac{1 + \cos x}{2}\), \(2\sin^2\left(\frac{x}{2}\right) = 1 - \cos x\), and \(\cos 3x = 4\cos^3 x - 3\cos x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(\sin^6 x + \cos^4 x = 1\) on \([-\pi, \pi]\):<br/>   Since \(\sin^6 x \le \sin^2 x\) and \(\cos^4 x \le \cos^2 x\), equality in \(\sin^6 x + \cos^4 x = \sin^2 x + \cos^2 x = 1\) holds if and only if \(\sin x \in \{0, \pm 1\}\) and \(\cos x \in \{0, \pm 1\}\). In \([-\pi, \pi]\), this gives \(x \in \left\{-\pi, -\frac{\pi}{2}, 0, \frac{\pi}{2}, \pi\right\}\), which is \(5\) solutions.<br/><br/>2. For \(\sin^2 x + \cos^6 x = 1\) on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\):<br/>   Equality holds if and only if \(\cos^6 x = \cos^2 x\), i.e., \(\cos x \in \{0, \pm 1\}\). In \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), this gives \(x \in \left\{-\frac{\pi}{2}, 0, \frac{\pi}{2}\right\}\), which is \(3\) solutions.<br/><br/>3. For \(\cos^2\left(\frac{x}{2}\right) - \sin^2 x = \frac{1}{2}\) on \([-\pi, \pi]\):<br/>   \[\frac{1 + \cos x}{2} - (1 - \cos^2 x) = \frac{1}{2} \implies 2\cos^2 x + \cos x - 2 = 0.\]<br/>   By the quadratic formula, \(\cos x = \frac{-1 \pm \sqrt{17}}{4}\). Since \(\frac{-1 - \sqrt{17}}{4} < -1\) is invalid and \(\frac{-1 + \sqrt{17}}{4} \in (0, 1)\), there are \(2\) solutions in \([-\pi, \pi]\) (one in \((0, \pi/2)\) and its negative in \((-\pi/2, 0)\)).<br/><br/>4. For \(6\sin^2\left(\frac{x}{2}\right) - \cos 3x = 3\) on \([-2\pi, 2\pi]\):<br/>   \[3(1 - \cos x) - (4\cos^3 x - 3\cos x) = 3 \implies 3 - 4\cos^3 x = 3 \implies \cos x = 0.\]<br/>   In \([-2\pi, 2\pi]\), \(\cos x = 0\) at \(x \in \left\{-\frac{3\pi}{2}, -\frac{\pi}{2}, \frac{\pi}{2}, \frac{3\pi}{2}\right\}\), which is \(4\) solutions.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The solution counts are \(5\), \(3\), \(2\), and \(4\) respectively, matching \((P) \rightarrow (5), (Q) \rightarrow (3), (R) \rightarrow (2), (S) \rightarrow (4)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (2), (Q) \(\rightarrow\) (5), (R) \(\rightarrow\) (3), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (4)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (3)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (4), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q15 - Orthogonal matrix rows and vector triple products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For real numbers \(\alpha\), \(\beta\), \(\gamma\), \(\delta\) and \(\mu\), consider the matrix</p>
+<p>\[M = \begin{bmatrix} \alpha & \frac{1}{\sqrt{2}} & -\frac{1}{\sqrt{2}} \\ \frac{1}{\sqrt{3}} & \beta & \frac{1}{\sqrt{3}} \\ \gamma & \delta & \mu \end{bmatrix}.\]</p>
+<p>Suppose that \(MM^T = I\), where \(M^T\) is the transpose of the matrix \(M\), and \(I\) is the \(3 \times 3\) identity matrix. Let</p>
+<p>\[\vec{u} = \alpha \hat{i} + \frac{1}{\sqrt{3}} \hat{j} + \gamma \hat{k}, \qquad \vec{v} = \frac{1}{\sqrt{2}} \hat{i} + \beta \hat{j} + \delta \hat{k} \quad \text{and} \quad \vec{w} = -\frac{1}{\sqrt{2}} \hat{i} + \frac{1}{\sqrt{3}} \hat{j} + \mu \hat{k}.\]</p>
+<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table>
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) The value of \(\gamma^2 + \delta^2\) is</td><td>(1) \(0\)</td></tr>
+    <tr><td>(Q) If \(x\vec{u} + y\vec{v} + z\vec{w} = \hat{j}\) for some real numbers \(x\), \(y\) and \(z\), then the value of \(x\) is</td><td>(2) \(1\)</td></tr>
+    <tr><td>(R) The value of \(|\vec{u} \cdot (\vec{v} \times \vec{w})|\) is</td><td>(3) \(\frac{1}{\sqrt{2}}\)</td></tr>
+    <tr><td>(S) The value of \(|\vec{u} \times (\vec{v} \times \vec{w})|\) is</td><td>(4) \(\frac{1}{\sqrt{3}}\)</td></tr>
+    <tr><td></td><td>(5) \(\frac{5}{6}\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M\) is a \(3 \times 3\) real matrix satisfying \(MM^T = I\). The vectors \(\vec{u}, \vec{v}, \vec{w}\) are the three columns of \(M\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(MM^T = I\), \(M\) is an orthogonal matrix, so \(M^T M = I\) as well. Both the rows of \(M\) and the columns \(\vec{u}, \vec{v}, \vec{w}\) form orthonormal sets of vectors in \(\mathbb{R}^3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For an orthogonal matrix \(M\), each row and each column has Euclidean norm \(1\), and \(|\det(M)| = 1\).<br/>2. For orthonormal vectors \(\vec{u}, \vec{v}, \vec{w}\), \(\vec{v} \times \vec{w} = \pm \vec{u}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. From the first and second rows having unit norm:<br/>   \[\alpha^2 + \left(\frac{1}{\sqrt{2}}\right)^2 + \left(-\frac{1}{\sqrt{2}}\right)^2 = 1 \implies \alpha^2 + 1 = 1 \implies \alpha = 0.\]<br/>   \[\left(\frac{1}{\sqrt{3}}\right)^2 + \beta^2 + \left(\frac{1}{\sqrt{3}}\right)^2 = 1 \implies \beta^2 + \frac{2}{3} = 1 \implies \beta^2 = \frac{1}{3}.\]<br/>   From the first and second columns having unit norm:<br/>   \[\alpha^2 + \frac{1}{3} + \gamma^2 = 1 \implies \gamma^2 = 1 - \frac{1}{3} = \frac{2}{3}.\]<br/>   \[\frac{1}{2} + \beta^2 + \delta^2 = 1 \implies \delta^2 = 1 - \frac{1}{2} - \frac{1}{3} = \frac{1}{6}.\]<br/>   Therefore, \(\gamma^2 + \delta^2 = \frac{2}{3} + \frac{1}{6} = \frac{5}{6}\).<br/><br/>2. Taking the dot product of \(x\vec{u} + y\vec{v} + z\vec{w} = \hat{j}\) with \(\vec{u}\) and using orthonormality (\(\vec{u}\cdot\vec{u} = 1\), \(\vec{u}\cdot\vec{v} = \vec{u}\cdot\vec{w} = 0\)):<br/>   \[x = \hat{j} \cdot \vec{u} = \frac{1}{\sqrt{3}}.\]<br/><br/>3. The scalar triple product \(|\vec{u} \cdot (\vec{v} \times \vec{w})|\) equals \(|\det(M)|\). Since \(MM^T = I\), \((\det M)^2 = 1\), so \(|\vec{u} \cdot (\vec{v} \times \vec{w})| = 1\).<br/><br/>4. Since \(\vec{u}, \vec{v}, \vec{w}\) are mutually orthogonal unit vectors, \(\vec{v} \times \vec{w}\) is a unit vector perpendicular to both \(\vec{v}\) and \(\vec{w}\), hence parallel to \(\vec{u}\) (\(\vec{v} \times \vec{w} = \pm \vec{u}\)). Therefore, \(\vec{u} \times (\vec{v} \times \vec{w}) = \vec{0}\), so \(|\vec{u} \times (\vec{v} \times \vec{w})| = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The four values are \(\frac{5}{6}\), \(\frac{1}{\sqrt{3}}\), \(1\), and \(0\), which corresponds to \((P) \rightarrow (5), (Q) \rightarrow (4), (R) \rightarrow (2), (S) \rightarrow (1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (1)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (4), (Q) \(\rightarrow\) (5), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (2)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (3), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (1)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (5), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (2)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:vectors-and-matrices</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q16 - Points on circle, common tangent, normal, hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table>
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) The circle with centre \((1, 2)\) and touching the straight line \(3x + 4y = 1\), passes through</td><td>(1) the point \((1, 1)\)</td></tr>
+    <tr><td>(Q) The common tangent to the circle \(x^2 + y^2 = 2\) and the parabola \(y^2 = 8x\) with positive slope, passes through</td><td>(2) the point \((7, 9)\)</td></tr>
+    <tr><td>(R) Let \(M\) be the end point of the latus rectum of the ellipse \(3x^2 + 4y^2 = 48\) such that \(M\) lies in the first quadrant. Then the normal to the ellipse drawn at \(M\) passes through</td><td>(3) the point \((3, 2)\)</td></tr>
+    <tr><td>(S) Let \(H\) be the hyperbola whose centre is at the origin, one of the foci is at \((5, 0)\), and one directrix is \(5x + 16 = 0\). Then \(H\) passes through</td><td>(4) the point \((2, 5)\)</td></tr>
+    <tr><td></td><td>(5) the point \((8, 3\sqrt{3})\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four conic-section geometric objects (a circle, a common tangent, an ellipse normal, and a hyperbola) and five candidate points in the Cartesian plane.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard equations of circles, parabolas, ellipses, and hyperbolas in Cartesian coordinates apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Tangent of slope \(m\) to \(y^2 = 4ax\) is \(y = mx + \frac{a}{m}\).<br/>2. Normal to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{a^2 x}{x_1} - \frac{b^2 y}{y_1} = a^2 - b^2\).<br/>3. For a standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), focus is \((\pm ae, 0)\) and directrix is \(x = \pm \frac{a}{e}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Circle with centre \((1, 2)\) touching \(3x + 4y = 1\):<br/>   Radius \(r = \frac{|3(1) + 4(2) - 1|}{\sqrt{3^2 + 4^2}} = \frac{10}{5} = 2\).<br/>   Equation: \((x - 1)^2 + (y - 2)^2 = 4\). Substituting \((3, 2)\): \((3 - 1)^2 + (2 - 2)^2 = 4\), so it passes through \((3, 2)\).<br/><br/>2. Common tangent to \(x^2 + y^2 = 2\) and \(y^2 = 8x\) (\(a = 2\)) with slope \(m > 0\):<br/>   The tangent to \(y^2 = 8x\) is \(y = mx + \frac{2}{m}\). Since it touches \(x^2 + y^2 = 2\), the distance from \((0, 0)\) is \(\sqrt{2}\):<br/>   \[\frac{|2/m|}{\sqrt{m^2 + 1}} = \sqrt{2} \implies m^4 + m^2 - 2 = 0 \implies (m^2 + 2)(m^2 - 1) = 0 \implies m = 1.\]<br/>   Thus the tangent is \(y = x + 2\). Substituting \((7, 9)\): \(9 = 7 + 2\), so it passes through \((7, 9)\).<br/><br/>3. Ellipse \(3x^2 + 4y^2 = 48\), i.e., \(\frac{x^2}{16} + \frac{y^2}{12} = 1\):<br/>   Here \(a^2 = 16, b^2 = 12 \implies ae = \sqrt{16 - 12} = 2\). The first-quadrant endpoint of the latus rectum is \(M = \left(ae, \frac{b^2}{a}\right) = (2, 3)\).<br/>   The normal at \((2, 3)\) is:<br/>   \[\frac{16x}{2} - \frac{12y}{3} = 16 - 12 \implies 8x - 4y = 4 \implies 2x - y = 1.\]<br/>   Substituting \((1, 1)\): \(2(1) - 1 = 1\), so it passes through \((1, 1)\).<br/><br/>4. Hyperbola \(H\) with centre \((0,0)\), focus \((5, 0)\), and directrix \(x = -\frac{16}{5}\):<br/>   We have \(ae = 5\) and \(\frac{a}{e} = \frac{16}{5}\). Multiplying gives \(a^2 = 16\), so \(e = \frac{5}{4}\) and \(b^2 = a^2(e^2 - 1) = 25 - 16 = 9\).<br/>   Equation: \(\frac{x^2}{16} - \frac{y^2}{9} = 1\). Substituting \((8, 3\sqrt{3})\): \(\frac{64}{16} - \frac{27}{9} = 4 - 3 = 1\), so \(H\) passes through \((8, 3\sqrt{3})\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each curve passes through the identified point: \((3, 2)\), \((7, 9)\), \((1, 1)\), and \((8, 3\sqrt{3})\) respectively, matching \((P) \rightarrow (3), (Q) \rightarrow (2), (R) \rightarrow (1), (S) \rightarrow (5)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (4), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (2)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (1), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (3), (Q) \(\rightarrow\) (2), (R) \(\rightarrow\) (4), (S) \(\rightarrow\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\rightarrow\) (4), (Q) \(\rightarrow\) (1), (R) \(\rightarrow\) (2), (S) \(\rightarrow\) (3)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

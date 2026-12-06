@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q17 - Unit vector perpendicular to two lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the lines</p><p>\[L_1 : \frac{x+1}{3} = \frac{y+2}{1} = \frac{z+1}{2}\]</p><p>\[L_2 : \frac{x-2}{1} = \frac{y+2}{2} = \frac{z-3}{3}\]</p><p>The unit vector perpendicular to both \(L_1\) and \(L_2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two lines in symmetric form are \(L_1 : \frac{x+1}{3} = \frac{y+2}{1} = \frac{z+1}{2}\) and \(L_2 : \frac{x-2}{1} = \frac{y+2}{2} = \frac{z-3}{3}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A vector perpendicular to both lines is parallel to the cross product of their direction vectors.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(\vec{d}_1\) and \(\vec{d}_2\) are the direction vectors of \(L_1\) and \(L_2\), then a unit vector perpendicular to both is \(\pm \frac{\vec{d}_1 \times \vec{d}_2}{|\vec{d}_1 \times \vec{d}_2|}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Read the direction vectors from the denominators:<br/>\(\vec{d}_1 = 3\hat{i} + \hat{j} + 2\hat{k}\), \(\vec{d}_2 = \hat{i} + 2\hat{j} + 3\hat{k}\).<br/>Compute the cross product:<br/>\(\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 3 &amp; 1 &amp; 2 \\ 1 &amp; 2 &amp; 3 \end{vmatrix} = (3 - 4)\hat{i} - (9 - 2)\hat{j} + (6 - 1)\hat{k} = -\hat{i} - 7\hat{j} + 5\hat{k}\).<br/>Compute the magnitude:<br/>\(|\vec{d}_1 \times \vec{d}_2| = \sqrt{(-1)^2 + (-7)^2 + 5^2} = \sqrt{1 + 49 + 25} = \sqrt{75} = 5\sqrt{3}\).<br/>Divide by the magnitude to obtain the unit vector:<br/>\(\hat{n} = \frac{-\hat{i} - 7\hat{j} + 5\hat{k}}{5\sqrt{3}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Taking dot products: \(\vec{d}_1 \cdot (-\hat{i} - 7\hat{j} + 5\hat{k}) = -3 - 7 + 10 = 0\) and \(\vec{d}_2 \cdot (-\hat{i} - 7\hat{j} + 5\hat{k}) = -1 - 14 + 15 = 0\). Thus, the unit vector is \(\frac{-\hat{i} - 7\hat{j} + 5\hat{k}}{5\sqrt{3}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{-\hat{i} + 7\hat{j} + 7\hat{k}}{\sqrt{99}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{-\hat{i} - 7\hat{j} + 5\hat{k}}{5\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{-\hat{i} + 7\hat{j} + 5\hat{k}}{5\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{7\hat{i} - 7\hat{j} - \hat{k}}{\sqrt{99}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q18 - Shortest distance between two skew lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the lines</p><p>\[L_1 : \frac{x+1}{3} = \frac{y+2}{1} = \frac{z+1}{2}\]</p><p>\[L_2 : \frac{x-2}{1} = \frac{y+2}{2} = \frac{z-3}{3}\]</p><p>The shortest distance between \(L_1\) and \(L_2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L_1\) passes through \(A_1 = (-1, -2, -1)\) with direction vector \(\vec{d}_1 = 3\hat{i} + \hat{j} + 2\hat{k}\). Line \(L_2\) passes through \(A_2 = (2, -2, 3)\) with direction vector \(\vec{d}_2 = \hat{i} + 2\hat{j} + 3\hat{k}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The shortest distance between two skew lines is a non-negative scalar quantity.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The shortest distance between two lines passing through \(\vec{a}_1, \vec{a}_2\) with direction vectors \(\vec{d}_1, \vec{d}_2\) is \(D = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{d}_1 \times \vec{d}_2)|}{|\vec{d}_1 \times \vec{d}_2|}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\vec{a}_2 - \vec{a}_1\):<br/>\(\vec{a}_2 - \vec{a}_1 = (2 - (-1))\hat{i} + (-2 - (-2))\hat{j} + (3 - (-1))\hat{k} = 3\hat{i} + 0\hat{j} + 4\hat{k}\).<br/>From the direction vectors, \(\vec{d}_1 \times \vec{d}_2 = -\hat{i} - 7\hat{j} + 5\hat{k}\), with magnitude \(|\vec{d}_1 \times \vec{d}_2| = \sqrt{75} = 5\sqrt{3}\).<br/>Compute the scalar triple product:<br/>\((\vec{a}_2 - \vec{a}_1) \cdot (\vec{d}_1 \times \vec{d}_2) = 3(-1) + 0(-7) + 4(5) = -3 + 20 = 17\).<br/>Therefore, the shortest distance is:<br/>\(D = \frac{|17|}{5\sqrt{3}} = \frac{17}{5\sqrt{3}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the scalar triple product is non-zero, the lines are skew and the shortest distance is \(\frac{17}{5\sqrt{3}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>0</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{17}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{41}{5\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{17}{5\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q19 - Distance of point from plane containing line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the lines</p><p>\[L_1 : \frac{x+1}{3} = \frac{y+2}{1} = \frac{z+1}{2}\]</p><p>\[L_2 : \frac{x-2}{1} = \frac{y+2}{2} = \frac{z-3}{3}\]</p><p>The distance of the point \((1, 1, 1)\) from the plane passing through the point \((-1, -2, -1)\) and whose normal is perpendicular to both the lines \(L_1\) and \(L_2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The plane passes through \(P_0 = (-1, -2, -1)\) and has a normal vector \(\vec{n}\) perpendicular to both \(L_1\) and \(L_2\). We need the distance from \(P = (1, 1, 1)\) to this plane.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Perpendicular distance from a point to a plane is non-negative.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The distance from a point \(\vec{r}_1\) to a plane passing through \(\vec{r}_0\) with normal \(\vec{n}\) is \(d = \frac{|(\vec{r}_1 - \vec{r}_0) \cdot \vec{n}|}{|\vec{n}|}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>A normal perpendicular to both \(L_1\) and \(L_2\) is \(\vec{n} = \vec{d}_1 \times \vec{d}_2 = -\hat{i} - 7\hat{j} + 5\hat{k}\), with \(|\vec{n}| = \sqrt{(-1)^2 + (-7)^2 + 5^2} = \sqrt{75}\).<br/>Compute \(\vec{r}_1 - \vec{r}_0\):<br/>\(\vec{r}_1 - \vec{r}_0 = (1 - (-1))\hat{i} + (1 - (-2))\hat{j} + (1 - (-1))\hat{k} = 2\hat{i} + 3\hat{j} + 2\hat{k}\).<br/>Take the dot product with \(\vec{n}\):<br/>\((\vec{r}_1 - \vec{r}_0) \cdot \vec{n} = 2(-1) + 3(-7) + 2(5) = -2 - 21 + 10 = -13\).<br/>Therefore, the distance is:<br/>\(d = \frac{|-13|}{\sqrt{75}} = \frac{13}{\sqrt{75}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, the plane equation is \(-1(x + 1) - 7(y + 2) + 5(z + 1) = 0 \implies x + 7y - 5z + 10 = 0\). Distance from \((1, 1, 1)\) is \(\frac{|1 + 7 - 5 + 10|}{\sqrt{1 + 49 + 25}} = \frac{13}{\sqrt{75}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2}{\sqrt{75}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{7}{\sqrt{75}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{13}{\sqrt{75}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{23}{\sqrt{75}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q20 - Concurrency and parallelism of three straight lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the lines given by</p><p>\[L_1 : x + 3y - 5 = 0\]</p><p>\[L_2 : 3x - ky - 1 = 0\]</p><p>\[L_3 : 5x + 2y - 12 = 0\]</p><p>Match the Statements / Expressions in Column I with the corresponding values of \(k\) from \(\{-9, -\frac{6}{5}, \frac{5}{6}, 5\}\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Three lines are \(L_1 : x + 3y - 5 = 0\), \(L_2 : 3x - ky - 1 = 0\), and \(L_3 : 5x + 2y - 12 = 0\), with candidate values \(k \in \{-9, -\frac{6}{5}, \frac{5}{6}, 5\}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three lines in a plane form a triangle if and only if no two are parallel and they are not concurrent. Otherwise, they do not form a triangle.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Two lines \(a_1 x + b_1 y + c_1 = 0\) and \(a_2 x + b_2 y + c_2 = 0\) are parallel if \(\frac{a_1}{a_2} = \frac{b_1}{b_2}\).<br/>2. Three lines are concurrent if the point of intersection of two lines lies on the third line.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Find the intersection of \(L_1\) and \(L_3\):<br/>From \(L_1\), \(x = 5 - 3y\). Substituting into \(L_3\) gives \(5(5 - 3y) + 2y - 12 = 0 \implies 13 - 13y = 0 \implies y = 1\), so \(x = 2\).<br/>For the three lines to be concurrent, \((2, 1)\) must lie on \(L_2\):<br/>\(3(2) - k(1) - 1 = 0 \implies k = 5\).<br/>For \(L_2\) to be parallel to \(L_1\): \(\frac{3}{1} = \frac{-k}{3} \implies k = -9\).<br/>For \(L_2\) to be parallel to \(L_3\): \(\frac{3}{5} = \frac{-k}{2} \implies k = -\frac{6}{5}\).<br/>(Note that \(L_1\) and \(L_3\) are not parallel since \(\frac{1}{5} \neq \frac{3}{2}\).) Thus, one line is parallel to another when \(k = -9\) or \(k = -\frac{6}{5}\).<br/>The three lines form a triangle when \(k \notin \{-9, -\frac{6}{5}, 5\}\), so among the given values, \(k = \frac{5}{6}\) gives a triangle.<br/>The three lines do not form a triangle when they are concurrent or at least two are parallel, which occurs for \(k = -9, -\frac{6}{5}, 5\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Concurrent: \(k = 5\); parallel: \(k = -9, -\frac{6}{5}\); form a triangle: \(k = \frac{5}{6}\); do not form a triangle: \(k = -9, -\frac{6}{5}, 5\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(L_1, L_2, L_3\) are concurrent, if</p>]]></text>
+      <answer><text>k = 5</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>One of \(L_1, L_2, L_3\) is parallel to at least one of the other two, if</p>]]></text>
+      <answer><text>k = -9, k = -6/5</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(L_1, L_2, L_3\) form a triangle, if</p>]]></text>
+      <answer><text>k = 5/6</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(L_1, L_2, L_3\) do not form a triangle, if</p>]]></text>
+      <answer><text>k = -9, k = -6/5, k = 5</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q21 - Matrix match on algebra matrices logarithms trigonometry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the Statements / Expressions in Column I with the corresponding values from \(\{0, 1, 2, 3\}\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent algebraic, matrix, logarithmic, and trigonometric expressions are to be matched against the candidate values \(0, 1, 2, 3\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the rational expression \(\frac{x^2 + 2x + 4}{x + 2}\), the local minimum on \(x &gt; -2\) is considered. For matrices, \((AB)^t = B^t A^t\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. AM-GM inequality: \(u + \frac{4}{u} \ge 2\sqrt{4} = 4\) for \(u &gt; 0\).<br/>2. \(A^t = A\) for symmetric \(A\) and \(B^t = -B\) for skew-symmetric \(B\).<br/>3. \(b^{\log_b x} = x\) and \(\frac{1}{\log_3 2} = \log_2 3\).<br/>4. \(\sin\theta = \cos\varphi \implies \theta \pm \varphi = \frac{\pi}{2} + 2n\pi\) for \(n \in \mathbb{Z}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Minimum value of \(\frac{x^2 + 2x + 4}{x + 2}\):<br/>Rewrite as \((x + 2) + \frac{4}{x + 2} - 2\). For \(x &gt; -2\), by AM-GM, \((x + 2) + \frac{4}{x + 2} - 2 \ge 2\sqrt{4} - 2 = 2\). So the minimum value is \(2\).<br/>2. Matrix relation:<br/>\((A + B)(A - B) = (A - B)(A + B) \implies A^2 - AB + BA - B^2 = A^2 + AB - BA - B^2 \implies AB = BA\).<br/>Then \((AB)^t = B^t A^t = (-B)(A) = -BA = -AB = (-1)^k AB\), so \(k\) must be an odd integer. Among \(\{0, 1, 2, 3\}\), the possible values are \(1, 3\).<br/>3. Logarithmic inequality:<br/>\(a = \log_3 \log_3 2 \implies 3^a = \log_3 2 \implies 3^{-a} = \frac{1}{\log_3 2} = \log_2 3\).<br/>Then \(1 &lt; 2^{-k + \log_2 3} &lt; 2 \implies 0 &lt; -k + \log_2 3 &lt; 1 \implies \log_2 3 - 1 &lt; k &lt; \log_2 3\).<br/>Since \(1 &lt; \log_2 3 &lt; 2\), the integer solution is \(k = 1\), which is strictly less than \(2\) and \(3\).<br/>4. Trigonometric equation:<br/>\(\sin\theta = \cos\varphi \implies \sin\theta = \sin\left(\frac{\pi}{2} \mp \varphi\right) \implies \theta = 2n\pi + \frac{\pi}{2} \mp \varphi\) (or \(\theta = (2n + 1)\pi - \left(\frac{\pi}{2} \mp \varphi\right) = 2n\pi + \frac{\pi}{2} \pm \varphi\)).<br/>Hence, \(\frac{1}{\pi}\left(\theta \pm \varphi - \frac{\pi}{2}\right) = 2n\) (an even integer). Among \(\{0, 1, 2, 3\}\), the possible values are \(0, 2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The matches are: rational minimum \(\to 2\); matrix exponent \(k \to 1, 3\); upper bound for integer \(k \to 2, 3\); trigonometric values \(\to 0, 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>The minimum value of \(\frac{x^2 + 2x + 4}{x + 2}\) is</p>]]></text>
+      <answer><text>2</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Let \(A\) and \(B\) be \(3 \times 3\) matrices of real numbers, where \(A\) is symmetric, \(B\) is skew-symmetric, and \((A + B)(A - B) = (A - B)(A + B)\). If \((AB)^t = (-1)^k AB\), where \((AB)^t\) is the transpose of the matrix \(AB\), then the possible values of \(k\) are</p>]]></text>
+      <answer><text>1, 3</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Let \(a = \log_3 \log_3 2\). An integer \(k\) satisfying \(1 &lt; 2^{(-k + 3^{-a})} &lt; 2\), must be less than</p>]]></text>
+      <answer><text>2, 3</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>If \(\sin \theta = \cos \varphi\), then the possible values of \(\frac{1}{\pi}(\theta \pm \varphi - \frac{\pi}{2})\) are</p>]]></text>
+      <answer><text>0, 2</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q22 - Permutations of letters of word ENDEANOEL</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider all possible permutations of the letters of the word <strong>ENDEANOEL</strong>.</p><p>Match the Statements / Expressions in Column I with the corresponding counts from Column II.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The word ENDEANOEL has 9 letters: E (3), N (2), D (1), A (1), O (1), L (1). There are 5 vowels (E, E, E, A, O) and 4 consonants (N, N, D, L).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Identical letters are indistinguishable in permutations.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of permutations of \(n\) objects where \(p\) are of one kind and \(q\) are of another kind is \(\frac{n!}{p!q!}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Permutations containing ENDEA:<br/>Treat ENDEA as a single block. Together with the remaining 4 distinct letters (N, O, E, L), there are 5 units to permute, giving \(5!\).<br/>2. Permutations with E in the first and last positions:<br/>Fix one E at the start and one E at the end. The remaining 7 letters (N, N, D, A, O, L, E) can be arranged in \(\frac{7!}{2!} = \frac{7 \times 6}{2} \times 5! = 21 \times 5!\) ways.<br/>3. Permutations with none of D, L, N in the last five positions:<br/>The 4 consonants (D, L, N, N) must occupy the first 4 positions in \(\frac{4!}{2!} = 12\) ways, and the 5 vowels (E, E, E, A, O) must occupy the last 5 positions in \(\frac{5!}{3!} = 20\) ways. Total \(= 12 \times 20 = 240 = 2 \times 5!\).<br/>4. Permutations with A, E, O only in odd positions:<br/>There are 5 odd positions (1, 3, 5, 7, 9) for the 5 vowels (E, E, E, A, O), giving \(\frac{5!}{3!} = 20\) ways, and 4 even positions for the 4 consonants (N, N, D, L), giving \(\frac{4!}{2!} = 12\) ways. Total \(= 20 \times 12 = 240 = 2 \times 5!\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Containing ENDEA: \(5!\); E at both ends: \(21 \times 5!\); no D, L, N in last five: \(2 \times 5!\); A, E, O only in odd positions: \(2 \times 5!\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>The number of permutations containing the word ENDEA is</p>]]></text>
+      <answer><text>5!</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The number of permutations in which the letter E occurs in the first and the last positions is</p>]]></text>
+      <answer><text>21 × 5!</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The number of permutations in which none of the letters D, L, N occurs in the last five positions is</p>]]></text>
+      <answer><text>2 × 5!</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The number of permutations in which the letters A, E, O occur only in odd positions is</p>]]></text>
+      <answer><text>2 × 5!</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text></text>
+      <answer><text>7 × 5!</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q23 - Electrostatics of three charges on a circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a system of three charges \(\frac{q}{3}, \frac{q}{3}\) and \(-\frac{2q}{3}\) placed at points A, B and C, respectively, as shown in the figure. Take O to be the centre of the circle of radius \(R\) and angle \(\text{CAB} = 60^\circ\).</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Three charges placed on a circle of radius R" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Charges \(q_A = \frac{q}{3}\), \(q_B = \frac{q}{3}\), and \(q_C = -\frac{2q}{3}\) are placed on a circle of radius \(R\) centred at \(O\). From the figure, \(AB\) is a diameter along the line through \(O\), \(C\) lies on the negative \(x\)-axis at distance \(R\) from \(O\), and \(\angle CAB = 60^\circ\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Point charges are in vacuum with Coulomb constant \(k = \frac{1}{4\pi\varepsilon_0}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angle in a semicircle is \(90^\circ\), so \(\angle ACB = 90^\circ\).<br/>2. Coulomb's law: \(F = \frac{1}{4\pi\varepsilon_0} \frac{|q_1 q_2|}{r^2}\).<br/>3. Electric potential at \(O\): \(V_O = \frac{1}{4\pi\varepsilon_0 R}(q_A + q_B + q_C)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>In right-angled \(\triangle ACB\), the hypotenuse is \(AB = 2R\) and \(\angle CAB = 60^\circ\), so:<br/>\(AC = 2R\cos 60^\circ = R\) and \(BC = 2R\sin 60^\circ = R\sqrt{3}\).<br/>Compute the magnitude of the electrostatic force between \(C\) and \(B\):<br/>\(F_{CB} = \frac{1}{4\pi\varepsilon_0} \frac{\left|-\frac{2q}{3} \cdot \frac{q}{3}\right|}{(R\sqrt{3})^2} = \frac{1}{4\pi\varepsilon_0} \frac{2q^2}{9 \cdot 3R^2} = \frac{q^2}{54\pi\varepsilon_0 R^2}\).<br/>For completeness, check the other quantities:<br/>- Electric potential at \(O\) is \(V_O = \frac{1}{4\pi\varepsilon_0 R}\left(\frac{q}{3} + \frac{q}{3} - \frac{2q}{3}\right) = 0\).<br/>- Electric fields at \(O\) due to \(A\) and \(B\) cancel, while the field due to \(C\) is \(\frac{1}{4\pi\varepsilon_0} \frac{2q/3}{R^2} = \frac{q}{6\pi\varepsilon_0 R^2}\) along the negative \(x\)-axis.<br/>- Potential energy \(U = \frac{1}{4\pi\varepsilon_0}\left(\frac{q^2/9}{2R} - \frac{2q^2/9}{R} - \frac{2q^2/9}{R\sqrt{3}}\right) \neq 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The magnitude of the force between the charges at \(C\) and \(B\) is \(\frac{q^2}{54\pi\varepsilon_0 R^2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The electric field at point O is \(\frac{q}{8\pi\varepsilon_0 R^2}\) directed along the negative x-axis</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The potential energy of the system is zero</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The magnitude of the force between the charges at C and B is \(\frac{q^2}{54\pi\varepsilon_0 R^2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The potential at point O is \(\frac{q}{12\pi\varepsilon_0 R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q24 - Half-lives of two radioactive samples from activity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A radioactive sample S1 having an activity of \(5\,\mu\text{Ci}\) has twice the number of nuclei as another sample S2 which has an activity of \(10\,\mu\text{Ci}\). The half lives of S1 and S2 can be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Activity of sample S1 is \(A_1 = 5\,\mu\text{Ci}\), activity of sample S2 is \(A_2 = 10\,\mu\text{Ci}\), and the numbers of nuclei satisfy \(N_1 = 2 N_2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(T_1\) and \(T_2\) be the half-lives of S1 and S2, respectively.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Radioactive activity is given by \(A = \lambda N = \frac{\ln 2}{T_{1/2}} N\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Take the ratio of activities:<br/>\(\frac{A_1}{A_2} = \frac{N_1 / T_1}{N_2 / T_2}\).<br/>Substitute \(A_1 = 5\), \(A_2 = 10\), and \(N_1 = 2 N_2\):<br/>\(\frac{5}{10} = \frac{2 N_2}{N_2} \cdot \frac{T_2}{T_1} \implies \frac{1}{2} = \frac{2 T_2}{T_1} \implies T_1 = 4 T_2\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Among the given pairs, \(20\text{ years}\) and \(5\text{ years}\) satisfy \(20 = 4 \times 5\). Thus, the half-lives of S1 and S2 can be 20 years and 5 years, respectively.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>20 years and 5 years, respectively</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>20 years and 10 years, respectively</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>10 years each</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>5 years each</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q25 - Transverse particle velocity in a sinusoidal wave</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A transverse sinusoidal wave moves along a string in the positive \(x\)-direction at a speed of \(10\text{ cm/s}\). The wavelength of the wave is \(0.5\text{ m}\) and its amplitude is \(10\text{ cm}\). At a particular time \(t\), the snap-shot of the wave is shown in figure. The velocity of point P when its displacement is \(5\text{ cm}\) is</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Snapshot of transverse sinusoidal wave showing point P" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Wave speed \(v = 10\text{ cm/s} = 0.1\text{ m/s}\) in the \(+x\)-direction, wavelength \(\lambda = 0.5\text{ m}\), amplitude \(A = 10\text{ cm} = 0.1\text{ m}\), and displacement of point P is \(y = 5\text{ cm} = 0.05\text{ m}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The string lies along the \(x\)-axis and transverse displacement is along the \(y\)-axis (unit vector \(\hat{j}\)). From the snapshot, the slope \(\frac{\partial y}{\partial x}\) at point P is negative.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angular frequency \(\omega = \frac{2\pi v}{\lambda}\).<br/>2. Transverse particle velocity \(v_y = -v \frac{\partial y}{\partial x}\), with magnitude \(|v_y| = \omega \sqrt{A^2 - y^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since the wave travels in the \(+x\)-direction and \(\frac{\partial y}{\partial x} &lt; 0\) at P, we have \(v_y = -v \frac{\partial y}{\partial x} &gt; 0\), so the velocity of P is along \(+\hat{j}\).<br/>Compute \(\omega\):<br/>\(\omega = \frac{2\pi \times 0.1}{0.5} = \frac{2\pi}{5}\text{ rad/s}\).<br/>Compute the speed of point P at \(y = 0.05\text{ m} = \frac{A}{2}\):<br/>\(|v_y| = \frac{2\pi}{5} \sqrt{(0.1)^2 - (0.05)^2} = \frac{2\pi}{5} \cdot 0.1 \cdot \frac{\sqrt{3}}{2} = \frac{\sqrt{3}\pi}{50}\text{ m/s}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Combining magnitude and direction, the velocity of point P is \(\frac{\sqrt{3}\pi}{50}\hat{j}\text{ m/s}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}\pi}{50}\hat{j}\text{ m/s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{\sqrt{3}\pi}{50}\hat{j}\text{ m/s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}\pi}{50}\hat{i}\text{ m/s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{\sqrt{3}\pi}{50}\hat{i}\text{ m/s}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:waves-and-sound</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q26 - Ratio of displacements of block with unattached springs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A block (B) is attached to two unstretched springs S1 and S2 with spring constants \(k\) and \(4k\), respectively (see figure I). The other ends are attached to identical supports M1 and M2 not attached to the walls. The springs and supports have negligible mass. There is no friction anywhere. The block B is displaced towards wall 1 by a small distance \(x\) (figure II) and released. The block returns and moves a maximum distance \(y\) towards wall 2. Displacements \(x\) and \(y\) are measured with respect to the equilibrium position of the block B. The ratio \(\frac{y}{x}\) is</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Block attached to two springs with unattached supports between walls" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Spring constants are \(k_1 = k\) and \(k_2 = 4k\). Supports M1 and M2 are not attached to walls 1 and 2, and all surfaces are frictionless. Initial displacement towards wall 1 is \(x\), and maximum displacement towards wall 2 is \(y\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because M1 and M2 are massless and unattached to the walls, a spring can only be compressed against its wall and cannot sustain tension (the support simply lifts off the wall).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Elastic potential energy of a compressed spring: \(U = \frac{1}{2} k (\Delta x)^2\).<br/>2. Conservation of mechanical energy between the two extreme positions (where kinetic energy is zero).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>When the block is displaced by \(x\) towards wall 1, spring S1 is compressed by \(x\) while support M2 moves freely by \(x\) away from wall 2, leaving spring S2 unstretched.<br/>Initial potential energy: \(U_i = \frac{1}{2} k x^2\).<br/>When the block reaches its maximum displacement \(y\) towards wall 2, spring S2 is compressed by \(y\) while support M1 moves freely away from wall 1, leaving spring S1 unstretched.<br/>Final potential energy: \(U_f = \frac{1}{2} (4k) y^2\).<br/>By conservation of mechanical energy, \(U_f = U_i\):<br/>\(\frac{1}{2} (4k) y^2 = \frac{1}{2} k x^2 \implies 4y^2 = x^2 \implies \frac{y}{x} = \frac{1}{2}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since S2 is 4 times stiffer than S1, its maximum compression for the same stored energy is \(\frac{1}{\sqrt{4}} = \frac{1}{2}\) times that of S1. Thus, \(\frac{y}{x} = \frac{1}{2}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:work-energy-and-power</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q27 - Angle where bob speed halves in vertical circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A bob of mass \(M\) is suspended by a massless string of length \(L\). The horizontal velocity \(V\) at position A is just sufficient to make it reach the point B. The angle \(\theta\) at which the speed of the bob is half of that at A, satisfies</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Bob suspended by string moving in a vertical circle" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A bob of mass \(M\) moves in a vertical circle of radius \(L\). At the lowest point A, its horizontal speed \(V\) is just sufficient to reach the highest point B. At angle \(\theta\) from the downward vertical, its speed is \(v = \frac{V}{2}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is negligible, so mechanical energy is conserved. Take the lowest point A as the zero reference for gravitational potential energy.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Minimum speed at the lowest point to complete a vertical circle with a string is \(V = \sqrt{5gL}\).<br/>2. Conservation of mechanical energy: \(\frac{1}{2} M v^2 + M g L(1 - \cos\theta) = \frac{1}{2} M V^2\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(V^2 = 5gL\) and \(v = \frac{V}{2}\) into the energy conservation equation:<br/>\(v^2 = V^2 - 2gL(1 - \cos\theta)\)<br/>\(\frac{5gL}{4} = 5gL - 2gL(1 - \cos\theta)\)<br/>Divide by \(gL\):<br/>\(\frac{5}{4} = 3 + 2\cos\theta \implies 2\cos\theta = \frac{5}{4} - 3 = -\frac{7}{4} \implies \cos\theta = -\frac{7}{8} = -0.875\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\cos\pi = -1 &lt; -0.875 &lt; -\frac{1}{\sqrt{2}} = \cos\left(\frac{3\pi}{4}\right)\) and \(\cos\theta\) is strictly decreasing on \([0, \pi]\), the angle satisfies \(\frac{3\pi}{4} &lt; \theta &lt; \pi\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\theta = \frac{\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi}{4} &lt; \theta &lt; \frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi}{2} &lt; \theta &lt; \frac{3\pi}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\pi}{4} &lt; \theta &lt; \pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:circular-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

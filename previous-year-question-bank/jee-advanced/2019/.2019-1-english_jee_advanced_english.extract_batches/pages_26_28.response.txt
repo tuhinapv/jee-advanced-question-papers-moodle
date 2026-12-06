@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_Q12 - Line perpendicular to two given lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(L_1\) and \(L_2\) denote the lines</p>
+\[\vec{r} = \hat{i} + \lambda (-\hat{i} + 2\hat{j} + 2\hat{k}), \quad \lambda \in \mathbb{R} \text{ and}\]
+\[\vec{r} = \mu (2\hat{i} - \hat{j} + 2\hat{k}), \quad \mu \in \mathbb{R}\]
+<p>respectively. If \(L_3\) is a line which is perpendicular to both \(L_1\) and \(L_2\) and cuts both of them, then which of the following options describe(s) \(L_3\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The line \(L_1\) is given by \(\vec{r} = \hat{i} + \lambda(-\hat{i} + 2\hat{j} + 2\hat{k})\) with \(\lambda \in \mathbb{R}\), and the line \(L_2\) is given by \(\vec{r} = \mu(2\hat{i} - \hat{j} + 2\hat{k})\) with \(\mu \in \mathbb{R}\). The line \(L_3\) is perpendicular to both \(L_1\) and \(L_2\) and intersects both of them.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\vec{d}_1 = -\hat{i} + 2\hat{j} + 2\hat{k}\) and \(\vec{d}_2 = 2\hat{i} - \hat{j} + 2\hat{k}\) be the direction vectors of \(L_1\) and \(L_2\), respectively. Let \(P\) be the point of intersection of \(L_3\) with \(L_1\) corresponding to parameter \(\lambda\), and let \(Q\) be the point of intersection of \(L_3\) with \(L_2\) corresponding to parameter \(\mu\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A line perpendicular to both \(L_1\) and \(L_2\) has direction vector parallel to \(\vec{d}_1 \times \vec{d}_2\). Since \(L_3\) passes through \(P \in L_1\) and \(Q \in L_2\), the vector \(\overrightarrow{PQ}\) must be parallel to \(\vec{d}_1 \times \vec{d}_2\), so \(\overrightarrow{PQ} = k(\vec{d}_1 \times \vec{d}_2)\) for some scalar \(k \in \mathbb{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the cross product \(\vec{d}_1 \times \vec{d}_2\):
+\[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & 2 & 2 \\ 2 & -1 & 2 \end{vmatrix} = (4 + 2)\hat{i} - (-2 - 4)\hat{j} + (1 - 4)\hat{k} = 6\hat{i} + 6\hat{j} - 3\hat{k} = 3(2\hat{i} + 2\hat{j} - \hat{k}).\]
+Thus, the direction vector of \(L_3\) is \(\vec{d}_3 = 2\hat{i} + 2\hat{j} - \hat{k}\).<br/>
+The coordinates of \(P\) and \(Q\) are:
+\[P = (1 - \lambda,\, 2\lambda,\, 2\lambda), \qquad Q = (2\mu,\, -\mu,\, 2\mu).\]
+Therefore,
+\[\overrightarrow{PQ} = (2\mu + \lambda - 1)\hat{i} + (-\mu - 2\lambda)\hat{j} + (2\mu - 2\lambda)\hat{k}.\]
+Setting \(\overrightarrow{PQ} = k(2\hat{i} + 2\hat{j} - \hat{k})\) gives the system of equations:
+\[2\mu + \lambda - 1 = 2k, \qquad -\mu - 2\lambda = 2k, \qquad 2\mu - 2\lambda = -k.\]
+Subtracting the second equation from the first yields \(3\mu + 3\lambda - 1 = 0\), so \(\lambda + \mu = \frac{1}{3}\).<br/>
+Adding twice the third equation to the first equation gives:
+\[(2\mu + \lambda - 1) + (4\mu - 4\lambda) = 0 \implies 6\mu - 3\lambda = 1.\]
+Substituting \(\mu = \frac{1}{3} - \lambda\) into \(6\mu - 3\lambda = 1\):
+\[6\left(\frac{1}{3} - \lambda\right) - 3\lambda = 1 \implies 2 - 9\lambda = 1 \implies \lambda = \frac{1}{9}.\]
+Then \(\mu = \frac{1}{3} - \frac{1}{9} = \frac{2}{9}\).<br/>
+Hence, the intersection points are:
+\[P = \left(1 - \frac{1}{9},\, \frac{2}{9},\, \frac{2}{9}\right) = \frac{2}{9}(4\hat{i} + \hat{j} + \hat{k}),\]
+\[Q = \left(\frac{4}{9},\, -\frac{2}{9},\, \frac{4}{9}\right) = \frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k}).\]
+The midpoint \(M\) of \(PQ\) also lies on \(L_3\):
+\[M = \frac{P + Q}{2} = \left(\frac{12}{18},\, 0,\, \frac{6}{18}\right) = \frac{1}{3}(2\hat{i} + \hat{k}).\]
+Checking whether the origin \((0,0,0)\) lies on \(L_3\): the vector from \((0,0,0)\) to \(P\) is \(\frac{2}{9}(4,1,1)\), which is not parallel to \((2,2,-1)\). Thus, the origin does not lie on \(L_3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Any line passing through \(P\), \(Q\), or \(M\) with direction vector \(2\hat{i} + 2\hat{j} - \hat{k}\) represents \(L_3\). Therefore, the equations \(\vec{r} = \frac{2}{9}(4\hat{i} + \hat{j} + \hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), \(\vec{r} = \frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), and \(\vec{r} = \frac{1}{3}(2\hat{i} + \hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\) all describe \(L_3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{r} = \frac{2}{9}\big(4\hat{i} +\hat{j} +\hat{k}\big) + t\big(2\hat{i} +2\hat{j} -\hat{k}\big), t\in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{r} = \frac{2}{9}\big(2\hat{i} -\hat{j} +2\hat{k}\big) + t\big(2\hat{i} +2\hat{j} -\hat{k}\big), t\in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{r} = \frac{1}{3}\big(2\hat{i} +\hat{k}\big) + t\big(2\hat{i} +2\hat{j} -\hat{k}\big), t\in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\vec{r} = t(2\hat{i} + 2\hat{j} - \hat{k}), t \in \mathbb{R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q13 - Minimum modulus squared with cube root of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\omega \neq 1\) be a cube root of unity. Then the minimum of the set</p>
+\[\{|a + b\omega + c\omega^2|^2 : a, b, c \text{ distinct non-zero integers}\}\]
+<p>equals ___</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Here \(\omega \neq 1\) is a non-real cube root of unity, and \(a, b, c\) are distinct non-zero integers. We need to find the minimum value of \(|a + b\omega + c\omega^2|^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, since \(|a + b\omega + c\omega^2|^2\) is symmetric in \(a, b, c\) (as shown below), we may order the distinct non-zero integers as \(x &lt; y &lt; z\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a non-real cube root of unity \(\omega\), we have \(1 + \omega + \omega^2 = 0\), \(\omega^3 = 1\), \(\bar{\omega} = \omega^2\), and \(\bar{\omega}^2 = \omega\). Using \(|z|^2 = z\bar{z}\):
+\[|a + b\omega + c\omega^2|^2 = (a + b\omega + c\omega^2)(a + b\omega^2 + c\omega) = a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right].\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(a, b, c\) are distinct integers, let them be ordered as \(x &lt; y &lt; z\). Because they are integers, the differences satisfy:
+\[y - x \ge 1, \qquad z - y \ge 1, \qquad z - x = (y - x) + (z - y) \ge 2.\]
+Therefore,
+\[|a + b\omega + c\omega^2|^2 = \frac{1}{2}\left[(y - x)^2 + (z - y)^2 + (z - x)^2\right] \ge \frac{1}{2}\left(1^2 + 1^2 + 2^2\right) = \frac{6}{2} = 3.\]
+To verify that this lower bound of \(3\) is attainable with distinct non-zero integers, take \(a = 1, b = 2, c = 3\):
+\[\frac{1}{2}\left[(1 - 2)^2 + (2 - 3)^2 + (3 - 1)^2\right] = \frac{1}{2}(1 + 1 + 4) = 3.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The expression is non-negative and reaches its minimum possible value of \(3\) for consecutive non-zero integers such as \(1, 2, 3\). Thus, the minimum value is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q14 - Intersection of three infinite arithmetic progressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(AP(a; d)\) denote the set of all the terms of an infinite arithmetic progression with first term \(a\) and common difference \(d &gt; 0\). If</p>
+\[AP(1; 3) \cap AP(2; 5) \cap AP(3; 7) = AP(a; d)\]
+<p>then \(a + d\) equals ___</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given three infinite arithmetic progressions: \(AP(1; 3)\), \(AP(2; 5)\), and \(AP(3; 7)\), where \(AP(a; d) = \{a + kd : k \in \mathbb{Z}_{\ge 0}\}\) with \(d &gt; 0\). Their intersection is \(AP(a; d)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any element \(x\) in the intersection must belong to all three progressions simultaneously, meaning \(x \ge \max(1, 2, 3) = 3\) and \(x\) satisfies the three congruence conditions.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>An integer \(x\) belongs to \(AP(a_i; d_i)\) if and only if \(x \ge a_i\) and \(x \equiv a_i \pmod{d_i}\). When the common differences \(d_1, d_2, d_3\) are pairwise coprime, the common difference \(d\) of the intersection progression is \(\operatorname{lcm}(d_1, d_2, d_3) = d_1 d_2 d_3\), and the first term \(a\) is the smallest integer \(x \ge \max(a_1, a_2, a_3)\) satisfying the system of congruences.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The common differences are \(3, 5, 7\), which are pairwise coprime. Hence,
+\[d = \operatorname{lcm}(3, 5, 7) = 3 \times 5 \times 7 = 105.\]
+We seek the smallest integer \(x \ge 3\) satisfying:
+\[x \equiv 1 \pmod{3}, \qquad x \equiv 2 \pmod{5}, \qquad x \equiv 3 \pmod{7}.\]
+From \(x \equiv 3 \pmod{7}\), we can write \(x = 7k + 3\) for \(k \ge 0\).<br/>
+Substituting into \(x \equiv 2 \pmod{5}\):
+\[7k + 3 \equiv 2 \pmod{5} \implies 2k \equiv -1 \equiv 4 \pmod{5} \implies k \equiv 2 \pmod{5}.\]
+Thus \(k = 5m + 2\) for \(m \ge 0\), which gives:
+\[x = 7(5m + 2) + 3 = 35m + 17.\]
+Substituting into \(x \equiv 1 \pmod{3}\):
+\[35m + 17 \equiv 1 \pmod{3} \implies 2m + 2 \equiv 1 \pmod{3} \implies 2m \equiv 2 \pmod{3} \implies m \equiv 1 \pmod{3}.\]
+The smallest non-negative integer \(m\) is \(m = 1\), giving:
+\[a = 35(1) + 17 = 52.\]
+Therefore,
+\[a + d = 52 + 105 = 157.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check \(52\): \(52 = 1 + 17 \times 3\), \(52 = 2 + 10 \times 5\), and \(52 = 3 + 7 \times 7\). No smaller positive integer satisfies all three congruences. Hence, \(a + d = 157\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>157</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q15 - Conditional probability of singular 3x3 binary matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the sample space of all \(3 \times 3\) matrices with entries from the set \(\{0, 1\}\). Let the events \(E_1\) and \(E_2\) be given by</p>
+\[E_1 = \{A \in S : \det A = 0\} \quad \text{and}\]
+\[E_2 = \{A \in S : \text{sum of entries of } A \text{ is } 7\}.\]
+<p>If a matrix is chosen at random from \(S\), then the conditional probability \(P(E_1|E_2)\) equals ___</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is the set of all \(3 \times 3\) matrices with entries in \(\{0, 1\}\). Event \(E_1\) consists of matrices with \(\det A = 0\), and event \(E_2\) consists of matrices whose sum of all \(9\) entries is \(7\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each matrix in \(S\) is chosen uniformly at random. A matrix in \(E_2\) has exactly seven \(1\)s and two \(0\)s among its \(9\) entries.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The conditional probability is given by \(P(E_1 \mid E_2) = \frac{n(E_1 \cap E_2)}{n(E_2)}\). It is often simpler to count the complement \(n(E_1^c \cap E_2)\), i.e., matrices in \(E_2\) with \(\det A \neq 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The total number of matrices in \(E_2\) is the number of ways to choose \(2\) positions for the \(0\)s out of \(9\) entries:
+\[n(E_2) = \binom{9}{2} = 36.\]
+Now consider when \(\det A \neq 0\) for a matrix \(A \in E_2\) (having two \(0\)s and seven \(1\)s).<br/>
+If both \(0\)s are in the same row (or the same column), then the other two rows (or columns) are identical, namely \((1, 1, 1)\), so \(\det A = 0\).<br/>
+Thus, for \(\det A \neq 0\), the two \(0\)s must be in different rows AND different columns.<br/>
+Let us count the number of such matrices:
+<br/>- Choose \(2\) rows for the two \(0\)s: \(\binom{3}{2} = 3\) ways.
+<br/>- Choose \(2\) columns for the two \(0\)s and assign them to the two chosen rows in different columns: \(3 \times 2 = 6\) ways.
+<br/>This gives \(3 \times 6 = 18\) matrices where the two \(0\)s lie in distinct rows and distinct columns. In any such matrix, up to row and column permutations, it is equivalent to:
+\[\begin{pmatrix} 0 &amp; 1 &amp; 1 \\ 1 &amp; 0 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{pmatrix},\]
+whose determinant is \(0(0-1) - 1(1-1) + 1(1-0) = 1 \neq 0\).<br/>
+Hence, all \(18\) such matrices have \(\det A \neq 0\), so \(n(E_1^c \cap E_2) = 18\).<br/>
+Therefore, \(n(E_1 \cap E_2) = 36 - 18 = 18\), and:
+\[P(E_1 \mid E_2) = \frac{18}{36} = \frac{1}{2} = 0.5.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every matrix in \(E_2\) either has two \(0\)s in the same row/column (giving two identical rows/columns of all \(1\)s, hence \(\det A = 0\)) or in distinct rows and columns (giving \(|\det A| = 1 \neq 0\)). The two cases split the \(36\) matrices equally. Thus, \(P(E_1 \mid E_2) = 0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q16 - Direct common tangent of reflected circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the point \(B\) be the reflection of the point \(A(2, 3)\) with respect to the line \(8x - 6y - 23 = 0\). Let \(\Gamma_A\) and \(\Gamma_B\) be circles of radii \(2\) and \(1\) with centres \(A\) and \(B\) respectively. Let \(T\) be a common tangent to the circles \(\Gamma_A\) and \(\Gamma_B\) such that both the circles are on the same side of \(T\). If \(C\) is the point of intersection of \(T\) and the line passing through \(A\) and \(B\), then the length of the line segment \(AC\) is ___</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(A\) is \((2, 3)\), and \(B\) is its reflection across the line \(L: 8x - 6y - 23 = 0\). Circle \(\Gamma_A\) has centre \(A\) and radius \(r_A = 2\), while circle \(\Gamma_B\) has centre \(B\) and radius \(r_B = 1\). \(T\) is a direct common tangent (both circles lie on the same side of \(T\)), and \(C\) is the intersection of \(T\) with line \(AB\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(r_A = 2 &gt; r_B = 1\) and both circles are on the same side of \(T\), the point \(C\) divides the segment \(AB\) externally in the ratio \(r_A : r_B = 2 : 1\), meaning \(B\) lies between \(A\) and \(C\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance \(d\) from a point \((x_0, y_0)\) to the line \(ax + by + c = 0\) is \(\frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\). Since \(B\) is the reflection of \(A\) across \(L\), the distance \(AB = 2d\). By similar right triangles formed by the radii perpendicular to the direct common tangent \(T\), \(\frac{AC}{BC} = \frac{r_A}{r_B}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the perpendicular distance \(d\) from \(A(2, 3)\) to the line \(8x - 6y - 23 = 0\):
+\[d = \frac{|8(2) - 6(3) - 23|}{\sqrt{8^2 + (-6)^2}} = \frac{|16 - 18 - 23|}{\sqrt{64 + 36}} = \frac{25}{10} = \frac{5}{2}.\]
+Therefore, the distance between the centres \(A\) and \(B\) is:
+\[AB = 2d = 2 \times \frac{5}{2} = 5.\]
+From the similarity of the right triangles formed by the centres, the points of tangency on \(T\), and \(C\):
+\[\frac{AC}{BC} = \frac{r_A}{r_B} = \frac{2}{1} \implies AC = 2BC.\]
+Since \(B\) lies between \(A\) and \(C\), we have \(AC - BC = AB = 5\). Substituting \(BC = \frac{1}{2}AC\):
+\[AC - \frac{1}{2}AC = 5 \implies \frac{1}{2}AC = 5 \implies AC = 10.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(AB = 5 &gt; r_A + r_B = 3\), so the two circles are external to each other and a direct common tangent exists, intersecting \(AB\) externally beyond \(B\) at distance \(BC = 5\) from \(B\) and \(AC = 10\) from \(A\). Thus, the length of \(AC\) is \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q17 - Definite integral with symmetric limits and exponential</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p>
+\[I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{\sin x})(2 - \cos 2x)}\]
+<p>then \(27 I^2\) equals ___</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the definite integral
+\[I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{\sin x})(2 - \cos 2x)}\]
+and we need to find the value of \(27I^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The limits of integration are symmetric about \(0\), from \(-\frac{\pi}{4}\) to \(\frac{\pi}{4}\). On this interval, \(1 + e^{\sin x} &gt; 0\) and \(2 - \cos 2x \ge 1 &gt; 0\), so the integrand is continuous and positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the symmetric-limit property \(\int_{-a}^{a} f(x)\,dx = \int_{0}^{a} [f(x) + f(-x)]\,dx\), along with the identity \(\frac{1}{1 + e^{u}} + \frac{1}{1 + e^{-u}} = 1\) and \(\cos 2x = 1 - 2\sin^2 x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(f(x) = \frac{1}{(1 + e^{\sin x})(2 - \cos 2x)}\). Since \(\sin(-x) = -\sin x\) and \(\cos(-2x) = \cos 2x\), we have:
+\[f(x) + f(-x) = \frac{1}{2 - \cos 2x} \left(\frac{1}{1 + e^{\sin x}} + \frac{1}{1 + e^{-\sin x}}\right) = \frac{1}{2 - \cos 2x} \left(\frac{1}{1 + e^{\sin x}} + \frac{e^{\sin x}}{e^{\sin x} + 1}\right) = \frac{1}{2 - \cos 2x}.\]
+Therefore,
+\[I = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{dx}{2 - \cos 2x}.\]
+Using \(\cos 2x = 1 - 2\sin^2 x\), the denominator becomes \(2 - (1 - 2\sin^2 x) = 1 + 2\sin^2 x\). Dividing numerator and denominator by \(\cos^2 x\):
+\[I = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{\sec^2 x}{\sec^2 x + 2\tan^2 x}\,dx = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{\sec^2 x}{1 + 3\tan^2 x}\,dx.\]
+Substitute \(t = \tan x\), so \(dt = \sec^2 x\,dx\). When \(x = 0\), \(t = 0\); when \(x = \frac{\pi}{4}\), \(t = 1\):
+\[I = \frac{2}{\pi} \int_{0}^{1} \frac{dt}{1 + (\sqrt{3}t)^2} = \frac{2}{\pi\sqrt{3}} \left[\tan^{-1}(\sqrt{3}t)\right]_{0}^{1} = \frac{2}{\pi\sqrt{3}} \left(\frac{\pi}{3} - 0\right) = \frac{2}{3\sqrt{3}}.\]
+Squaring and multiplying by \(27\):
+\[27 I^2 = 27 \left(\frac{4}{27}\right) = 4.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand is positive, \(I &gt; 0\), and \(27I^2 = 4\) is a clean positive integer. Thus, \(27I^2 = 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q18 - Area of triangle formed by lines intersecting a plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three lines are given by</p>
+\[\vec{r} = \lambda \hat{i}, \quad \lambda \in \mathbb{R}\]
+\[\vec{r} = \mu (\hat{i} + \hat{j}), \quad \mu \in \mathbb{R} \quad \text{and}\]
+\[\vec{r} = \nu (\hat{i} + \hat{j} + \hat{k}), \quad \nu \in \mathbb{R}.\]
+<p>Let the lines cut the plane \(x + y + z = 1\) at the points \(A, B\) and \(C\) respectively. If the area of the triangle \(ABC\) is \(\Delta\) then the value of \((6\Delta)^2\) equals ___</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three lines through the origin are given by \(\vec{r} = \lambda\hat{i}\), \(\vec{r} = \mu(\hat{i} + \hat{j})\), and \(\vec{r} = \nu(\hat{i} + \hat{j} + \hat{k})\). They intersect the plane \(x + y + z = 1\) at points \(A, B, C\) respectively. \(\Delta\) is the area of triangle \(ABC\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard Cartesian coordinates \((x, y, z)\) in \(\mathbb{R}^3\) corresponding to \(\vec{r} = x\hat{i} + y\hat{j} + z\hat{k}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area \(\Delta\) of triangle \(ABC\) in \(\mathbb{R}^3\) is given by:
+\[\Delta = \frac{1}{2} \left|\overrightarrow{AB} \times \overrightarrow{AC}\right|.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the coordinates of \(A, B, C\) by substituting the parametric equations of each line into \(x + y + z = 1\):
+<br/>- For \(A\) on \(\vec{r} = \lambda\hat{i}\): \(\lambda + 0 + 0 = 1 \implies \lambda = 1\), so \(A = (1, 0, 0)\).
+<br/>- For \(B\) on \(\vec{r} = \mu(\hat{i} + \hat{j})\): \(\mu + \mu + 0 = 1 \implies \mu = \frac{1}{2}\), so \(B = \left(\frac{1}{2}, \frac{1}{2}, 0\right)\).
+<br/>- For \(C\) on \(\vec{r} = \nu(\hat{i} + \hat{j} + \hat{k})\): \(\nu + \nu + \nu = 1 \implies \nu = \frac{1}{3}\), so \(C = \left(\frac{1}{3}, \frac{1}{3}, \frac{1}{3}\right)\).<br/>
+Now compute the vectors \(\overrightarrow{AB}\) and \(\overrightarrow{AC}\):
+\[\overrightarrow{AB} = \left(\frac{1}{2} - 1\right)\hat{i} + \left(\frac{1}{2} - 0\right)\hat{j} + (0 - 0)\hat{k} = -\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j},\]
+\[\overrightarrow{AC} = \left(\frac{1}{3} - 1\right)\hat{i} + \left(\frac{1}{3} - 0\right)\hat{j} + \left(\frac{1}{3} - 0\right)\hat{k} = -\frac{2}{3}\hat{i} + \frac{1}{3}\hat{j} + \frac{1}{3}\hat{k}.\]
+Next, compute their cross product:
+\[\overrightarrow{AB} \times \overrightarrow{AC} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -\frac{1}{2} & \frac{1}{2} & 0 \\ -\frac{2}{3} & \frac{1}{3} & \frac{1}{3} \end{vmatrix} = \left(\frac{1}{6} - 0\right)\hat{i} - \left(-\frac{1}{6} - 0\right)\hat{j} + \left(-\frac{1}{6} + \frac{1}{3}\right)\hat{k} = \frac{1}{6}\hat{i} + \frac{1}{6}\hat{j} + \frac{1}{6}\hat{k}.\]
+The area \(\Delta\) is:
+\[\Delta = \frac{1}{2} \sqrt{\left(\frac{1}{6}\right)^2 + \left(\frac{1}{6}\right)^2 + \left(\frac{1}{6}\right)^2} = \frac{1}{2} \cdot \frac{\sqrt{3}}{6} = \frac{\sqrt{3}}{12}.\]
+Multiplying by \(6\) gives \(6\Delta = \frac{\sqrt{3}}{2}\), and squaring yields:
+\[(6\Delta)^2 = \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{4} = 0.75.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\overrightarrow{AB} \times \overrightarrow{AC} = \frac{1}{6}(\hat{i} + \hat{j} + \hat{k})\) is normal to the plane \(x + y + z = 1\), as expected since \(A, B, C\) all lie in this plane. Thus, \((6\Delta)^2 = 0.75\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

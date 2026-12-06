@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q01 - Functions from union of intervals to finite set</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S = (0,1) \cup (1,2) \cup (3,4)\) and \(T = \{0,1,2,3\}\). Then which of the following statements is(are) true?</p><hr/><p>मान लीजिए \(S = (0,1) \cup (1,2) \cup (3,4)\) और \(T = \{0,1,2,3\}\) है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the domain \(S = (0,1) \cup (1,2) \cup (3,4)\), which is a union of three disjoint open intervals in \(\mathbb{R}\), and the codomain \(T = \{0,1,2,3\}\), which is a finite discrete set with \(4\) elements.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard definitions of functions, strictly increasing functions, continuity, and differentiability on open subsets of \(\mathbb{R}\) apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A function \(f: S \to T\) assigns to each \(x \in S\) an element \(f(x) \in T\).<br/>2. A function \(f\) is strictly increasing if \(x_1 &lt; x_2 \implies f(x_1) &lt; f(x_2)\).<br/>3. The continuous image of a connected set (such as an interval) is connected. Since \(T\) is discrete, the only connected subsets of \(T\) are singletons.<br/>4. A constant function on an open interval is differentiable everywhere on that interval with derivative \(0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Total number of functions: Since \(S\) is infinite and \(|T| = 4 \ge 2\), for each \(a \in (0,1)\) we can define a distinct function \(f_a(x) = 1\) if \(x = a\) and \(0\) otherwise. Hence, there are infinitely many functions from \(S\) to \(T\).<br/>2. Strictly increasing functions: If \(f: S \to T\) were strictly increasing, picking any five points \(x_1 &lt; x_2 &lt; x_3 &lt; x_4 &lt; x_5\) in \(S\) would require \(f(x_1) &lt; f(x_2) &lt; f(x_3) &lt; f(x_4) &lt; f(x_5)\), which requires at least \(5\) distinct elements in \(T\). Since \(|T| = 4\), no strictly increasing function exists from \(S\) to \(T\).<br/>3. Continuous functions: Since \((0,1)\), \((1,2)\), and \((3,4)\) are connected intervals and \(T\) is discrete, any continuous function \(f: S \to T\) must take a constant value on each of the three intervals. For each of the three intervals, there are \(4\) independent choices in \(T\), giving \(4 \times 4 \times 4 = 64\) continuous functions. Since \(64 \le 120\), the statement that there are at most \(120\) continuous functions is true.<br/>4. Differentiability: Every continuous function from \(S\) to \(T\) is constant on each open interval \((0,1)\), \((1,2)\), and \((3,4)\). Therefore, its derivative exists and equals \(0\) at every point of \(S\), meaning every continuous function from \(S\) to \(T\) is differentiable.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are: there are infinitely many functions from \(S\) to \(T\), the number of continuous functions from \(S\) to \(T\) is at most \(120\) (specifically \(64\)), and every continuous function from \(S\) to \(T\) is differentiable.</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>हमें प्रांत \(S = (0,1) \cup (1,2) \cup (3,4)\) दिया गया है, जो \(\mathbb{R}\) में तीन असंयुक्त खुले अंतरालों का सम्मिलन है, तथा सहप्रांत \(T = \{0,1,2,3\}\) दिया गया है, जो \(4\) अवयवों वाला एक परिमित विविक्त समुच्चय है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\mathbb{R}\) के खुले उपसमुच्चयों पर फलनों, निरंतर वर्धमान फलनों, सांतत्यता और अवकलनीयता की मानक परिभाषाएँ लागू होती हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. एक फलन \(f: S \to T\) प्रत्येक \(x \in S\) को एक अवयव \(f(x) \in T\) से संबद्ध करता है।<br/>2. फलन \(f\) निरंतर वर्धमान होता है यदि \(x_1 &lt; x_2 \implies f(x_1) &lt; f(x_2)\) हो।<br/>3. किसी संबद्ध समुच्चय (जैसे अंतराल) का संतत प्रतिबिंब भी संबद्ध होता है। चूँकि \(T\) विविक्त है, \(T\) के केवल एकल-अवयव उपसमुच्चय ही संबद्ध होते हैं।<br/>4. किसी खुले अंतराल पर अचर फलन उस अंतराल के प्रत्येक बिंदु पर अवकलनीय होता है और उसका अवकलज \(0\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. कुल फलनों की संख्या: चूँकि \(S\) अनंत है और \(|T| = 4 \ge 2\) है, इसलिए प्रत्येक \(a \in (0,1)\) के लिए हम एक भिन्न फलन \(f_a(x) = 1\) (यदि \(x = a\)) तथा \(0\) (अन्यथा) परिभाषित कर सकते हैं। अतः \(S\) से \(T\) तक अनंततः अनेक फलन हैं।<br/>2. निरंतर वर्धमान फलन: यदि \(f: S \to T\) निरंतर वर्धमान होता, तो \(S\) में किन्हीं पाँच बिंदुओं \(x_1 &lt; x_2 &lt; x_3 &lt; x_4 &lt; x_5\) के लिए \(f(x_1) &lt; f(x_2) &lt; f(x_3) &lt; f(x_4) &lt; f(x_5)\) होना आवश्यक होता, जिसके लिए \(T\) में कम से कम \(5\) भिन्न अवयव चाहिए। चूँकि \(|T| = 4\) है, इसलिए \(S\) से \(T\) तक कोई भी निरंतर वर्धमान फलन विद्यमान नहीं है।<br/>3. संतत फलन: चूँकि \((0,1)\), \((1,2)\) और \((3,4)\) संबद्ध अंतराल हैं और \(T\) विविक्त है, कोई भी संतत फलन \(f: S \to T\) इन तीनों अंतरालों में से प्रत्येक पर अचर मान लेगा। तीनों अंतरालों में से प्रत्येक के लिए \(T\) में \(4\) स्वतंत्र विकल्प हैं, जिससे कुल \(4 \times 4 \times 4 = 64\) संतत फलन प्राप्त होते हैं। चूँकि \(64 \le 120\) है, अतः अधिकतम \(120\) संतत फलन होने का कथन सत्य है।<br/>4. अवकलनीयता: \(S\) से \(T\) तक प्रत्येक संतत फलन प्रत्येक खुले अंतराल \((0,1)\), \((1,2)\) और \((3,4)\) पर अचर है। अतः इसका अवकलज \(S\) के प्रत्येक बिंदु पर विद्यमान है और \(0\) के बराबर है, अर्थात प्रत्येक संतत फलन अवकलनीय है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सत्य कथन हैं: \(S\) से \(T\) तक अनंततः अनेक फलन हैं, \(S\) से \(T\) तक संतत फलनों की संख्या अधिकतम \(120\) (वास्तव में \(64\)) है, तथा \(S\) से \(T\) तक प्रत्येक संतत फलन अवकलनीय है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>There are infinitely many functions from \(S\) to \(T\)</p>]]></text>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>There are infinitely many strictly increasing functions from \(S\) to \(T\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>The number of continuous functions from \(S\) to \(T\) is at most \(120\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>Every continuous function from \(S\) to \(T\) is differentiable</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>chapter:sets-relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q02 - Common tangents to ellipse and parabola</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(T_1\) and \(T_2\) be two distinct common tangents to the ellipse \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\) and the parabola \(P: y^2 = 12x\). Suppose that the tangent \(T_1\) touches \(P\) and \(E\) at the points \(A_1\) and \(A_2\), respectively and the tangent \(T_2\) touches \(P\) and \(E\) at the points \(A_4\) and \(A_3\), respectively. Then which of the following statements is(are) true?</p><hr/><p>मान लीजिए \(T_1\) और \(T_2\) दीर्घवृत्त \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\) तथा परवलय \(P: y^2 = 12x\) की दो भिन्न उभयनिष्ठ स्पर्श रेखाएँ हैं। मान लीजिए कि स्पर्श रेखा \(T_1\), \(P\) और \(E\) को क्रमशः बिंदुओं \(A_1\) और \(A_2\) पर स्पर्श करती है तथा स्पर्श रेखा \(T_2\), \(P\) और \(E\) को क्रमशः बिंदुओं \(A_4\) और \(A_3\) पर स्पर्श करती है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\) (so \(a_E^2 = 6, b_E^2 = 3\)) and parabola \(P: y^2 = 12x\) (so \(4a = 12 \implies a = 3\)). \(T_1\) and \(T_2\) are two distinct common tangents touching \(P\) at \(A_1, A_4\) and \(E\) at \(A_2, A_3\), respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard slope form of a tangent to a parabola and the condition of tangency to an ellipse in Cartesian coordinates.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Any tangent to \(y^2 = 4ax\) with slope \(m \ne 0\) has equation \(y = mx + \frac{a}{m}\) and point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).<br/>2. A line \(y = mx + c\) is tangent to \(\frac{x^2}{a_E^2} + \frac{y^2}{b_E^2} = 1\) if and only if \(c^2 = a_E^2 m^2 + b_E^2\), with point of contact \(\left(-\frac{a_E^2 m}{c}, \frac{b_E^2}{c}\right)\).<br/>3. Area of a trapezium with parallel sides \(b_1, b_2\) and height \(h\) is \(\frac{1}{2}(b_1 + b_2)h\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Let a common tangent have slope \(m\). For \(P: y^2 = 12x\), the tangent is \(y = mx + \frac{3}{m}\).<br/>2. Applying the tangency condition to \(E\): \[\left(\frac{3}{m}\right)^2 = 6m^2 + 3 \implies \frac{9}{m^2} = 6m^2 + 3 \implies 6m^4 + 3m^2 - 9 = 0 \implies 2m^4 + m^2 - 3 = 0.\] Factoring gives \((2m^2 + 3)(m^2 - 1) = 0\). Since \(m\) is real, \(m^2 = 1\), so \(m = 1\) or \(m = -1\).<br/>3. The two common tangents are \(T_1: y = x + 3\) (for \(m = 1\)) and \(T_2: y = -x - 3\) (for \(m = -1\)).<br/>4. Intersection with the \(x\)-axis (\(y = 0\)): Both \(y = x + 3\) and \(y = -x - 3\) give \(x = -3\) when \(y = 0\). Thus, \(T_1\) and \(T_2\) meet the \(x\)-axis at \((-3, 0)\).<br/>5. Points of contact: For \(T_1\) (\(m = 1, c = 3\)): \(A_1 = \left(\frac{3}{1^2}, \frac{6}{1}\right) = (3, 6)\) and \(A_2 = \left(-\frac{6(1)}{3}, \frac{3}{3}\right) = (-2, 1)\). For \(T_2\) (\(m = -1, c = -3\)): \(A_4 = \left(\frac{3}{(-1)^2}, \frac{6}{-1}\right) = (3, -6)\) and \(A_3 = \left(-\frac{6(-1)}{-3}, \frac{3}{-3}\right) = (-2, -1)\).<br/>6. The quadrilateral \(A_1A_2A_3A_4\) has vertices \((3,6), (-2,1), (-2,-1), (3,-6)\), which is an isosceles trapezium with parallel vertical sides \(A_1A_4\) of length \(6 - (-6) = 12\) and \(A_2A_3\) of length \(1 - (-1) = 2\), and perpendicular distance (height) \(3 - (-2) = 5\).<br/>7. Area of \(A_1A_2A_3A_4 = \frac{1}{2}(12 + 2) \times 5 = 35\) square units.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the area of the quadrilateral \(A_1A_2A_3A_4\) is \(35\) square units, and the tangents \(T_1\) and \(T_2\) meet the \(x\)-axis at \((-3, 0)\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>दीर्घवृत्त \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\) (अतः \(a_E^2 = 6, b_E^2 = 3\)) तथा परवलय \(P: y^2 = 12x\) (अतः \(4a = 12 \implies a = 3\)) दिया गया है। \(T_1\) और \(T_2\) दो भिन्न उभयनिष्ठ स्पर्श रेखाएँ हैं जो \(P\) को क्रमशः \(A_1, A_4\) पर तथा \(E\) को क्रमशः \(A_2, A_3\) पर स्पर्श करती हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम कार्तीय निर्देशांकों में परवलय की स्पर्श रेखा के मानक प्रवणता रूप तथा दीर्घवृत्त की स्पर्शता की शर्त का उपयोग करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. प्रवणता \(m \ne 0\) वाली \(y^2 = 4ax\) की स्पर्श रेखा का समीकरण \(y = mx + \frac{a}{m}\) होता है तथा स्पर्श बिंदु \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) होता है।<br/>2. रेखा \(y = mx + c\), दीर्घवृत्त \(\frac{x^2}{a_E^2} + \frac{y^2}{b_E^2} = 1\) की स्पर्श रेखा होगी यदि और केवल यदि \(c^2 = a_E^2 m^2 + b_E^2\), तथा स्पर्श बिंदु \(\left(-\frac{a_E^2 m}{c}, \frac{b_E^2}{c}\right)\) होता है।<br/>3. समांतर भुजाओं \(b_1, b_2\) और ऊँचाई \(h\) वाले समलंब चतुर्भुज का क्षेत्रफल \(\frac{1}{2}(b_1 + b_2)h\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. मान लीजिए उभयनिष्ठ स्पर्श रेखा की प्रवणता \(m\) है। \(P: y^2 = 12x\) के लिए स्पर्श रेखा \(y = mx + \frac{3}{m}\) है।<br/>2. \(E\) के लिए स्पर्शता की शर्त लगाने पर: \[\left(\frac{3}{m}\right)^2 = 6m^2 + 3 \implies \frac{9}{m^2} = 6m^2 + 3 \implies 6m^4 + 3m^2 - 9 = 0 \implies 2m^4 + m^2 - 3 = 0.\] गुणनखंड करने पर \((2m^2 + 3)(m^2 - 1) = 0\) प्राप्त होता है। चूँकि \(m\) वास्तविक है, \(m^2 = 1\), अर्थात \(m = 1\) या \(m = -1\)।<br/>3. दोनों उभयनिष्ठ स्पर्श रेखाएँ \(T_1: y = x + 3\) (\(m = 1\) के लिए) और \(T_2: y = -x - 3\) (\(m = -1\) के लिए) हैं।<br/>4. \(x\)-अक्ष (\(y = 0\)) से प्रतिच्छेदन: \(y = 0\) रखने पर \(y = x + 3\) और \(y = -x - 3\) दोनों से \(x = -3\) प्राप्त होता है। अतः \(T_1\) और \(T_2\), \(x\)-अक्ष पर \((-3, 0)\) पर मिलती हैं।<br/>5. स्पर्श बिंदु: \(T_1\) (\(m = 1, c = 3\)) के लिए: \(A_1 = \left(\frac{3}{1^2}, \frac{6}{1}\right) = (3, 6)\) और \(A_2 = \left(-\frac{6(1)}{3}, \frac{3}{3}\right) = (-2, 1)\) । \(T_2\) (\(m = -1, c = -3\)) के लिए: \(A_4 = \left(\frac{3}{(-1)^2}, \frac{6}{-1}\right) = (3, -6)\) और \(A_3 = \left(-\frac{6(-1)}{-3}, \frac{3}{-3}\right) = (-2, -1)\) ।<br/>6. चतुर्भुज \(A_1A_2A_3A_4\) के शीर्ष \((3,6), (-2,1), (-2,-1), (3,-6)\) हैं, जो एक समद्विबाहु समलंब चतुर्भुज है जिसकी समांतर ऊर्ध्वाधर भुजाएँ \(A_1A_4\) (लंबाई \(6 - (-6) = 12\)) और \(A_2A_3\) (लंबाई \(1 - (-1) = 2\)) हैं, तथा लंबवत दूरी (ऊँचाई) \(3 - (-2) = 5\) है।<br/>7. \(A_1A_2A_3A_4\) का क्षेत्रफल \(= \frac{1}{2}(12 + 2) \times 5 = 35\) वर्ग इकाई।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः चतुर्भुज \(A_1A_2A_3A_4\) का क्षेत्रफल \(35\) वर्ग इकाई है, तथा स्पर्श रेखाएँ \(T_1\) और \(T_2\), \(x\)-अक्ष पर \((-3, 0)\) पर मिलती हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The area of the quadrilateral \(A_1A_2A_3A_4\) is \(35\) square units</p>]]></text>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>The area of the quadrilateral \(A_1A_2A_3A_4\) is \(36\) square units</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The tangents \(T_1\) and \(T_2\) meet the \(x\)-axis at the point \((-3, 0)\)</p>]]></text>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>The tangents \(T_1\) and \(T_2\) meet the \(x\)-axis at the point \((-6, 0)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q03 - Areas of green and red regions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: [0,1] \to [0,1]\) be the function defined by \(f(x) = \frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\). Consider the square region \(S = [0,1] \times [0,1]\). Let \(G = \{(x, y) \in S : y &gt; f(x)\}\) be called the green region and \(R = \{(x, y) \in S : y &lt; f(x)\}\) be called the red region. Let \(L_h = \{(x, h) \in S : x \in [0,1]\}\) be the horizontal line drawn at a height \(h \in [0,1]\). Then which of the following statements is(are) true?</p><hr/><p>मान लीजिए \(f: [0,1] \to [0,1]\) फलन \(f(x) = \frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\) द्वारा परिभाषित है। वर्गाकार क्षेत्र \(S = [0,1] \times [0,1]\) पर विचार कीजिए। मान लीजिए \(G = \{(x, y) \in S : y &gt; f(x)\}\) को हरा क्षेत्र कहा जाता है और \(R = \{(x, y) \in S : y &lt; f(x)\}\) को लाल क्षेत्र कहा जाता है। मान लीजिए \(L_h = \{(x, h) \in S : x \in [0,1]\}\) ऊँचाई \(h \in [0,1]\) पर खींची गई क्षैतिज रेखा है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\) on \([0,1]\), the unit square \(S = [0,1] \times [0,1]\) (total area \(1\)), green region \(G = \{(x,y) \in S : y &gt; f(x)\}\), red region \(R = \{(x,y) \in S : y &lt; f(x)\}\), and horizontal line \(L_h\) at height \(h \in [0,1]\), with candidate values \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any \(h \in [0,1]\), let \(G_A(h), G_B(h)\) denote the areas of the green region above and below \(L_h\), respectively, and \(R_A(h), R_B(h)\) denote the areas of the red region above and below \(L_h\), respectively.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\text{Area}(R) = \int_0^1 f(x)\,dx\) and \(\text{Area}(G) = 1 - \text{Area}(R)\).<br/>2. Above \(L_h\), total area is \(G_A(h) + R_A(h) = 1 - h\). Below \(L_h\), total area is \(G_B(h) + R_B(h) = h\).<br/>3. Also \(G_A(h) + G_B(h) = \text{Area}(G)\) and \(R_A(h) + R_B(h) = \text{Area}(R)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find the total area of \(R\): \[\text{Area}(R) = \int_0^1 \left(\frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\right) dx = \left[\frac{x^4}{12} - \frac{x^3}{3} + \frac{5x^2}{18} + \frac{17x}{36}\right]_0^1 = \frac{1}{12} - \frac{1}{3} + \frac{5}{18} + \frac{17}{36} = \frac{3 - 12 + 10 + 17}{36} = \frac{18}{36} = \frac{1}{2}.\] Hence, \(\text{Area}(G) = 1 - \frac{1}{2} = \frac{1}{2}\).<br/>2. Find the range of \(f(x)\) on \([0,1]\): \(f'(x) = x^2 - 2x + \frac{5}{9} = \left(x - \frac{1}{3}\right)\left(x - \frac{5}{3}\right)\). Thus \(f\) increases on \(\left[0, \frac{1}{3}\right]\) and decreases on \(\left[\frac{1}{3}, 1\right]\). Evaluating at endpoints and critical point: \(f(0) = \frac{17}{36} \approx 0.4722\), \(f\left(\frac{1}{3}\right) = \frac{1}{81} - \frac{1}{9} + \frac{5}{27} + \frac{17}{36} = \frac{181}{324} \approx 0.5586\), and \(f(1) = \frac{1}{3} - 1 + \frac{5}{9} + \frac{17}{36} = \frac{13}{36} \approx 0.3611\). Hence, \(\frac{13}{36} \le f(x) \le \frac{181}{324}\) for all \(x \in [0,1]\).<br/>3. Check equality of green areas above and below \(L_h\): Since \(f(x) \le \frac{181}{324} &lt; \frac{2}{3}\), at \(h = \frac{2}{3}\) the entire curve lies below \(L_{2/3}\). Thus \(R_A\left(\frac{2}{3}\right) = 0\), giving \(G_A\left(\frac{2}{3}\right) = 1 - \frac{2}{3} = \frac{1}{3}\) and \(G_B\left(\frac{2}{3}\right) = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}\). Since \(G_A(h)\) decreases with \(h\) and \(G_B(h)\) increases with \(h\), for every \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\), \(G_A(h) \ge \frac{1}{3} &gt; \frac{1}{6} \ge G_B(h)\). So no \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) satisfies \(G_A(h) = G_B(h)\).<br/>4. Check equality of red areas above and below \(L_h\): Since \(\frac{1}{4} &lt; \frac{13}{36} \le f(x)\), at \(h = \frac{1}{4}\) the entire line \(L_{1/4}\) lies below the curve \(y = f(x)\). Thus \(G_B\left(\frac{1}{4}\right) = 0\) and \(R_B\left(\frac{1}{4}\right) = \frac{1}{4}\), which gives \(R_A\left(\frac{1}{4}\right) = \frac{1}{2} - \frac{1}{4} = \frac{1}{4}\). Hence \(R_A(h) = R_B(h)\) holds at \(h = \frac{1}{4} \in \left[\frac{1}{4}, \frac{2}{3}\right]\).<br/>5. Check \(G_A(h) = R_B(h)\) and \(R_A(h) = G_B(h)\): Notice that \(G_A(h) - R_B(h) = (1 - h - R_A(h)) - R_B(h) = 1 - h - (R_A(h) + R_B(h)) = 1 - h - \frac{1}{2} = \frac{1}{2} - h\). Similarly, \(R_A(h) - G_B(h) = \left(\frac{1}{2} - R_B(h)\right) - \left(\frac{1}{2} - G_A(h)\right) = G_A(h) - R_B(h) = \frac{1}{2} - h\). At \(h = \frac{1}{2} \in \left[\frac{1}{4}, \frac{2}{3}\right]\), both \(G_A(h) = R_B(h)\) and \(R_A(h) = G_B(h)\) hold.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, there exists \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the red area above \(L_h\) equals the red area below \(L_h\) (at \(h = \frac{1}{4}\)), the green area above \(L_h\) equals the red area below \(L_h\) (at \(h = \frac{1}{2}\)), and the red area above \(L_h\) equals the green area below \(L_h\) (at \(h = \frac{1}{2}\)).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>हमें \([0,1]\) पर \(f(x) = \frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\), इकाई वर्ग \(S = [0,1] \times [0,1]\) (कुल क्षेत्रफल \(1\)), हरा क्षेत्र \(G = \{(x,y) \in S : y &gt; f(x)\}\), लाल क्षेत्र \(R = \{(x,y) \in S : y &lt; f(x)\}\), तथा ऊँचाई \(h \in [0,1]\) पर क्षैतिज रेखा \(L_h\) दी गई है, जहाँ \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) पर विचार करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>किसी \(h \in [0,1]\) के लिए, मान लीजिए \(G_A(h), G_B(h)\) क्रमशः \(L_h\) के ऊपर और नीचे हरे क्षेत्र के क्षेत्रफल हैं, तथा \(R_A(h), R_B(h)\) क्रमशः \(L_h\) के ऊपर और नीचे लाल क्षेत्र के क्षेत्रफल हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\text{Area}(R) = \int_0^1 f(x)\,dx\) तथा \(\text{Area}(G) = 1 - \text{Area}(R)\) ।<br/>2. \(L_h\) के ऊपर कुल क्षेत्रफल \(G_A(h) + R_A(h) = 1 - h\) है। \(L_h\) के नीचे कुल क्षेत्रफल \(G_B(h) + R_B(h) = h\) है।<br/>3. साथ ही \(G_A(h) + G_B(h) = \text{Area}(G)\) और \(R_A(h) + R_B(h) = \text{Area}(R)\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(R\) का कुल क्षेत्रफल ज्ञात करना: \[\text{Area}(R) = \int_0^1 \left(\frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\right) dx = \left[\frac{x^4}{12} - \frac{x^3}{3} + \frac{5x^2}{18} + \frac{17x}{36}\right]_0^1 = \frac{1}{12} - \frac{1}{3} + \frac{5}{18} + \frac{17}{36} = \frac{18}{36} = \frac{1}{2}.\] अतः \(\text{Area}(G) = 1 - \frac{1}{2} = \frac{1}{2}\) ।<br/>2. \([0,1]\) पर \(f(x)\) का परिसर: \(f'(x) = x^2 - 2x + \frac{5}{9} = \left(x - \frac{1}{3}\right)\left(x - \frac{5}{3}\right)\) । अतः \(f\), \(\left[0, \frac{1}{3}\right]\) पर वर्धमान और \(\left[\frac{1}{3}, 1\right]\) पर ह्रासमान है। \(f(0) = \frac{17}{36} \approx 0.4722\), \(f\left(\frac{1}{3}\right) = \frac{181}{324} \approx 0.5586\), तथा \(f(1) = \frac{13}{36} \approx 0.3611\) । अतः सभी \(x \in [0,1]\) के लिए \(\frac{13}{36} \le f(x) \le \frac{181}{324}\) है।<br/>3. \(L_h\) के ऊपर और नीचे हरे क्षेत्रों की समानता की जाँच: चूँकि \(f(x) \le \frac{181}{324} &lt; \frac{2}{3}\) है, इसलिए \(h = \frac{2}{3}\) पर पूरा वक्र \(L_{2/3}\) के नीचे स्थित है। अतः \(R_A\left(\frac{2}{3}\right) = 0\), जिससे \(G_A\left(\frac{2}{3}\right) = 1 - \frac{2}{3} = \frac{1}{3}\) और \(G_B\left(\frac{2}{3}\right) = \frac{1}{2} - \frac{1}{3} = \frac{1}{6}\) प्राप्त होता है। चूँकि \(G_A(h)\), \(h\) के साथ घटता है और \(G_B(h)\), \(h\) के साथ बढ़ता है, इसलिए प्रत्येक \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) के लिए \(G_A(h) \ge \frac{1}{3} &gt; \frac{1}{6} \ge G_B(h)\) है। अतः कोई \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) ऐसा नहीं है जहाँ \(G_A(h) = G_B(h)\) हो।<br/>4. \(L_h\) के ऊपर और नीचे लाल क्षेत्रों की समानता की जाँच: चूँकि \(\frac{1}{4} &lt; \frac{13}{36} \le f(x)\) है, इसलिए \(h = \frac{1}{4}\) पर पूरी रेखा \(L_{1/4}\) वक्र \(y = f(x)\) के नीचे स्थित है। अतः \(G_B\left(\frac{1}{4}\right) = 0\) और \(R_B\left(\frac{1}{4}\right) = \frac{1}{4}\), जिससे \(R_A\left(\frac{1}{4}\right) = \frac{1}{2} - \frac{1}{4} = \frac{1}{4}\) प्राप्त होता है। अतः \(h = \frac{1}{4} \in \left[\frac{1}{4}, \frac{2}{3}\right]\) पर \(R_A(h) = R_B(h)\) सत्य है।<br/>5. \(G_A(h) = R_B(h)\) और \(R_A(h) = G_B(h)\) की जाँच: ध्यान दें कि \(G_A(h) - R_B(h) = (1 - h - R_A(h)) - R_B(h) = 1 - h - (R_A(h) + R_B(h)) = 1 - h - \frac{1}{2} = \frac{1}{2} - h\) । इसी प्रकार, \(R_A(h) - G_B(h) = \left(\frac{1}{2} - R_B(h)\right) - \left(\frac{1}{2} - G_A(h)\right) = G_A(h) - R_B(h) = \frac{1}{2} - h\) । अतः \(h = \frac{1}{2} \in \left[\frac{1}{4}, \frac{2}{3}\right]\) पर \(G_A(h) = R_B(h)\) और \(R_A(h) = G_B(h)\) दोनों सत्य हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः ऐसे \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) विद्यमान हैं जिनके लिए \(L_h\) के ऊपर लाल क्षेत्र का क्षेत्रफल \(L_h\) के नीचे लाल क्षेत्र के क्षेत्रफल के बराबर है (\(h = \frac{1}{4}\) पर), \(L_h\) के ऊपर हरे क्षेत्र का क्षेत्रफल \(L_h\) के नीचे लाल क्षेत्र के क्षेत्रफल के बराबर है (\(h = \frac{1}{2}\) पर), तथा \(L_h\) के ऊपर लाल क्षेत्र का क्षेत्रफल \(L_h\) के नीचे हरे क्षेत्र के क्षेत्रफल के बराबर है (\(h = \frac{1}{2}\) पर)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the green region above the line \(L_h\) equals the area of the green region below the line \(L_h\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the red region above the line \(L_h\) equals the area of the red region below the line \(L_h\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the green region above the line \(L_h\) equals the area of the red region below the line \(L_h\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the red region above the line \(L_h\) equals the area of the green region below the line \(L_h\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>chapter:area-under-curves</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q04 - Limit of product of functions using squeeze theorem</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f : (0, 1) \to \mathbb{R}\) be the function defined as \(f(x) = \sqrt{n}\) if \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\) where \(n \in \mathbb{N}\). Let \(g : (0, 1) \to \mathbb{R}\) be a function such that \(\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\,dt &lt; g(x) &lt; 2\sqrt{x}\) for all \(x \in (0, 1)\). Then \(\lim_{x \to 0} f(x)g(x)\)</p><hr/><p>मान लीजिए \(f : (0, 1) \to \mathbb{R}\) एक फलन है जो \(f(x) = \sqrt{n}\) द्वारा परिभाषित है यदि \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\), जहाँ \(n \in \mathbb{N}\) है। मान लीजिए \(g : (0, 1) \to \mathbb{R}\) एक फलन है जो सभी \(x \in (0, 1)\) के लिए \(\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\,dt &lt; g(x) &lt; 2\sqrt{x}\) को संतुष्ट करता है। तब \(\lim_{x \to 0} f(x)g(x)\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\) with \(n \in \mathbb{N}\), \(f(x) = \sqrt{n}\). Also, for all \(x \in (0,1)\), \(\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\,dt &lt; g(x) &lt; 2\sqrt{x}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) and \(g\) are defined on \((0,1)\), the limit \(\lim_{x \to 0} f(x)g(x)\) is understood as the right-hand limit \(\lim_{x \to 0^+} f(x)g(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Squeeze Theorem (Sandwich Theorem) for limits.<br/>2. Monotonicity of definite integrals: if \(m(t) \le h(t)\) on \([a,b]\), then \(\int_a^b m(t)\,dt \le \int_a^b h(t)\,dt\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Bound \(f(x)\sqrt{x}\): For \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\), we have \(\frac{1}{n+1} \le x &lt; \frac{1}{n}\), which implies \(n &lt; \frac{1}{x} \le n + 1\), or \(\frac{1}{x} - 1 \le n &lt; \frac{1}{x}\). Multiplying by \(x &gt; 0\) and taking square roots gives \(\sqrt{1 - x} \le \sqrt{nx} &lt; 1\), i.e., \(\sqrt{1 - x} \le f(x)\sqrt{x} &lt; 1\). By the Squeeze Theorem, \(\lim_{x \to 0^+} f(x)\sqrt{x} = 1\).<br/>2. Bound \(g(x)\): For \(t \in [x^2, x]\) with \(x \in (0,1)\), we have \(1 - t \ge 1 - x\), so \(\sqrt{\frac{1-t}{t}} \ge \frac{\sqrt{1-x}}{\sqrt{t}}\). Integrating from \(x^2\) to \(x\): \[\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\,dt \ge \sqrt{1-x} \int_{x^2}^{x} t^{-1/2}\,dt = \sqrt{1-x} \left[2\sqrt{t}\right]_{x^2}^{x} = 2\sqrt{1-x}(\sqrt{x} - x).\] Hence, \(2\sqrt{1-x}(\sqrt{x} - x) &lt; g(x) &lt; 2\sqrt{x}\).<br/>3. Multiply the inequality by \(f(x) &gt; 0\): \[2\sqrt{1-x}(1 - \sqrt{x})\left(f(x)\sqrt{x}\right) &lt; f(x)g(x) &lt; 2\left(f(x)\sqrt{x}\right).\]<br/>4. Take the limit as \(x \to 0^+\): Since \(\lim_{x \to 0^+} f(x)\sqrt{x} = 1\), \(\lim_{x \to 0^+} \sqrt{1-x} = 1\), and \(\lim_{x \to 0^+} (1 - \sqrt{x}) = 1\), the lower bound approaches \(2\) and the upper bound approaches \(2\). By the Squeeze Theorem, \(\lim_{x \to 0^+} f(x)g(x) = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both bounds converge to \(2\), so \(\lim_{x \to 0} f(x)g(x)\) exists and is equal to \(2\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(n \in \mathbb{N}\) के साथ \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\) के लिए \(f(x) = \sqrt{n}\) है। साथ ही, सभी \(x \in (0,1)\) के लिए \(\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\,dt &lt; g(x) &lt; 2\sqrt{x}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(f\) और \(g\) अंतराल \((0,1)\) पर परिभाषित हैं, अतः सीमा \(\lim_{x \to 0} f(x)g(x)\) को दायाँ पक्ष सीमा \(\lim_{x \to 0^+} f(x)g(x)\) के रूप में लिया जाता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. सीमाओं के लिए सैंडविच प्रमेय (Squeeze Theorem)।<br/>2. निश्चित समाकलनों की एकदिष्टता: यदि \([a,b]\) पर \(m(t) \le h(t)\) है, तो \(\int_a^b m(t)\,dt \le \int_a^b h(t)\,dt\) ।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(f(x)\sqrt{x}\) को परिबद्ध करना: \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\) के लिए \(\frac{1}{n+1} \le x &lt; \frac{1}{n}\), जिससे \(n &lt; \frac{1}{x} \le n + 1\) या \(\frac{1}{x} - 1 \le n &lt; \frac{1}{x}\) प्राप्त होता है। \(x &gt; 0\) से गुणा करके वर्गमूल लेने पर \(\sqrt{1 - x} \le \sqrt{nx} &lt; 1\), अर्थात \(\sqrt{1 - x} \le f(x)\sqrt{x} &lt; 1\) प्राप्त होता है। सैंडविच प्रमेय से, \(\lim_{x \to 0^+} f(x)\sqrt{x} = 1\) ।<br/>2. \(g(x)\) को परिबद्ध करना: \(x \in (0,1)\) के साथ \(t \in [x^2, x]\) के लिए \(1 - t \ge 1 - x\), अतः \(\sqrt{\frac{1-t}{t}} \ge \frac{\sqrt{1-x}}{\sqrt{t}}\) । \(x^2\) से \(x\) तक समाकलन करने पर: \[\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\,dt \ge \sqrt{1-x} \int_{x^2}^{x} t^{-1/2}\,dt = \sqrt{1-x} \left[2\sqrt{t}\right]_{x^2}^{x} = 2\sqrt{1-x}(\sqrt{x} - x).\] अतः \(2\sqrt{1-x}(\sqrt{x} - x) &lt; g(x) &lt; 2\sqrt{x}\) ।<br/>3. असमिका को \(f(x) &gt; 0\) से गुणा करने पर: \[2\sqrt{1-x}(1 - \sqrt{x})\left(f(x)\sqrt{x}\right) &lt; f(x)g(x) &lt; 2\left(f(x)\sqrt{x}\right).\]<br/>4. \(x \to 0^+\) पर सीमा लेने पर: चूँकि \(\lim_{x \to 0^+} f(x)\sqrt{x} = 1\), \(\lim_{x \to 0^+} \sqrt{1-x} = 1\), और \(\lim_{x \to 0^+} (1 - \sqrt{x}) = 1\) है, इसलिए निचली और ऊपरी दोनों सीमाएँ \(2\) की ओर अग्रसर होती हैं। सैंडविच प्रमेय से, \(\lim_{x \to 0^+} f(x)g(x) = 2\) ।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों परिबंध \(2\) पर अभिसरित होते हैं, अतः \(\lim_{x \to 0} f(x)g(x)\) का मान \(2\) के बराबर है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>does NOT exist</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>is equal to \(1\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>is equal to \(2\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>is equal to \(3\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q05 - Shortest distance between cube diagonals</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(Q\) be the cube with the set of vertices \(\{(x_1, x_2, x_3) \in \mathbb{R}^3 : x_1, x_2, x_3 \in \{0, 1\}\}\). Let \(F\) be the set of all twelve lines containing the diagonals of the six faces of the cube \(Q\). Let \(S\) be the set of all four lines containing the main diagonals of the cube \(Q\); for instance, the line passing through the vertices \((0, 0, 0)\) and \((1, 1, 1)\) is in \(S\). For lines \(\ell_1\) and \(\ell_2\), let \(d(\ell_1, \ell_2)\) denote the shortest distance between them. Then the maximum value of \(d(\ell_1, \ell_2)\), as \(\ell_1\) varies over \(F\) and \(\ell_2\) varies over \(S\), is</p><hr/><p>मान लीजिए \(Q\) शीर्षों के समुच्चय \(\{(x_1, x_2, x_3) \in \mathbb{R}^3 : x_1, x_2, x_3 \in \{0, 1\}\}\) वाला एक घन है। मान लीजिए \(F\) घन \(Q\) के छह फलकों के विकर्णों को अंतर्विष्ट करने वाली सभी बारह रेखाओं का समुच्चय है। मान लीजिए \(S\) घन \(Q\) के मुख्य विकर्णों को अंतर्विष्ट करने वाली सभी चार रेखाओं का समुच्चय है; उदाहरण के लिए, शीर्षों \((0, 0, 0)\) और \((1, 1, 1)\) से होकर जाने वाली रेखा \(S\) में है। रेखाओं \(\ell_1\) और \(\ell_2\) के लिए, मान लीजिए \(d(\ell_1, \ell_2)\) उनके बीच की न्यूनतम दूरी को दर्शाता है। तब \(\ell_1\) के \(F\) पर और \(\ell_2\) के \(S\) पर विचरण करने पर \(d(\ell_1, \ell_2)\) का अधिकतम मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(Q\) is the unit cube \([0,1]^3\) in \(\mathbb{R}^3\). \(F\) consists of the \(12\) face-diagonal lines, and \(S\) consists of the \(4\) main-diagonal lines.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the rotational and reflectional symmetry of the cube, we may fix \(\ell_2 \in S\) to be the main diagonal passing through \(O(0,0,0)\) and \(A(1,1,1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The shortest distance between two skew lines passing through points \(\vec{a}_1, \vec{a}_2\) with direction vectors \(\vec{d}_1, \vec{d}_2\) is: \[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{d}_1 \times \vec{d}_2)|}{|\vec{d}_1 \times \vec{d}_2|}.\] If the lines intersect, the shortest distance is \(0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Fix \(\ell_2\) as the line through \((0,0,0)\) and \((1,1,1)\), so \(\vec{a}_2 = (0,0,0)\) and \(\vec{d}_2 = (1,1,1)\).<br/>2. Any face diagonal \(\ell_1 \in F\) either passes through \((0,0,0)\) or \((1,1,1)\) (in which case it intersects \(\ell_2\), so \(d(\ell_1, \ell_2) = 0\)), or it does not pass through either \((0,0,0)\) or \((1,1,1)\).<br/>3. Consider a face diagonal not passing through \((0,0,0)\) or \((1,1,1)\), for instance the line \(\ell_1\) passing through \((1,0,0)\) and \((0,1,0)\). Here \(\vec{a}_1 = (1,0,0)\) and \(\vec{d}_1 = (-1, 1, 0)\).<br/>4. Compute \(\vec{d}_1 \times \vec{d}_2\): \[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ -1 &amp; 1 &amp; 0 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = \hat{i}(1) - \hat{j}(-1) + \hat{k}(-1 - 1) = (1, 1, -2).\] Thus \(|\vec{d}_1 \times \vec{d}_2| = \sqrt{1^2 + 1^2 + (-2)^2} = \sqrt{6}\).<br/>5. Compute the shortest distance: \[d(\ell_1, \ell_2) = \frac{|(1, 0, 0) \cdot (1, 1, -2)|}{\sqrt{6}} = \frac{1}{\sqrt{6}}.\] By symmetry of the cube, every other non-intersecting pair \((\ell_1, \ell_2)\) yields the exact same distance \(\frac{1}{\sqrt{6}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The only possible values of \(d(\ell_1, \ell_2)\) are \(0\) and \(\frac{1}{\sqrt{6}}\), so the maximum value is \(\frac{1}{\sqrt{6}}\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(Q\), \(\mathbb{R}^3\) में इकाई घन \([0,1]^3\) है। \(F\) में \(12\) फलक-विकर्ण रेखाएँ हैं तथा \(S\) में \(4\) मुख्य-विकर्ण रेखाएँ हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>घन की सममिति के कारण, हम बिना व्यापकता खोए \(\ell_2 \in S\) को \(O(0,0,0)\) और \(A(1,1,1)\) से गुजरने वाले मुख्य विकर्ण के रूप में ले सकते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>बिंदुओं \(\vec{a}_1, \vec{a}_2\) से गुजरने वाली तथा दिशा सदिश \(\vec{d}_1, \vec{d}_2\) वाली दो विषमतलीय रेखाओं के बीच की न्यूनतम दूरी है: \[d = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{d}_1 \times \vec{d}_2)|}{|\vec{d}_1 \times \vec{d}_2|}.\] यदि रेखाएँ प्रतिच्छेद करती हैं, तो न्यूनतम दूरी \(0\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(\ell_2\) को \((0,0,0)\) और \((1,1,1)\) से जाने वाली रेखा मानें, अतः \(\vec{a}_2 = (0,0,0)\) और \(\vec{d}_2 = (1,1,1)\) ।<br/>2. कोई भी फलक विकर्ण \(\ell_1 \in F\) या तो \((0,0,0)\) या \((1,1,1)\) से गुजरता है (जिस स्थिति में यह \(\ell_2\) को प्रतिच्छेद करता है और \(d(\ell_1, \ell_2) = 0\) होता है), या फिर इन दोनों बिंदुओं में से किसी से नहीं गुजरता।<br/>3. ऐसा ही एक फलक विकर्ण \(\ell_1\) लें जो \((1,0,0)\) और \((0,1,0)\) से गुजरता है। यहाँ \(\vec{a}_1 = (1,0,0)\) और \(\vec{d}_1 = (-1, 1, 0)\) ।<br/>4. \(\vec{d}_1 \times \vec{d}_2\) की गणना: \[\vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ -1 &amp; 1 &amp; 0 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = (1, 1, -2).\] अतः \(|\vec{d}_1 \times \vec{d}_2| = \sqrt{1^2 + 1^2 + (-2)^2} = \sqrt{6}\) ।<br/>5. न्यूनतम दूरी की गणना: \[d(\ell_1, \ell_2) = \frac{|(1, 0, 0) \cdot (1, 1, -2)|}{\sqrt{6}} = \frac{1}{\sqrt{6}}.\] घन की सममिति से, प्रत्येक अन्य अप्रतिच्छेदी युग्म \((\ell_1, \ell_2)\) के लिए भी यही दूरी \(\frac{1}{\sqrt{6}}\) प्राप्त होती है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(d(\ell_1, \ell_2)\) के केवल दो ही संभावित मान \(0\) और \(\frac{1}{\sqrt{6}}\) हैं, अतः अधिकतम मान \(\frac{1}{\sqrt{6}}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{1}{\sqrt{6}}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{1}{\sqrt{8}}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{1}{\sqrt{12}}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q06 - Probability of triangle with integer area</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(X = \left\{ (x, y) \in \mathbb{Z} \times \mathbb{Z} : \frac{x^2}{8} + \frac{y^2}{20} &lt; 1 \text{ and } y^2 &lt; 5x \right\}\). Three distinct points \(P, Q\) and \(R\) are randomly chosen from \(X\). Then the probability that \(P, Q\) and \(R\) form a triangle whose area is a positive integer, is</p><hr/><p>मान लीजिए \(X = \left\{ (x, y) \in \mathbb{Z} \times \mathbb{Z} : \frac{x^2}{8} + \frac{y^2}{20} &lt; 1 \text{ तथा } y^2 &lt; 5x \right\}\) है। \(X\) में से तीन भिन्न बिंदु \(P, Q\) और \(R\) यादृच्छिक रूप से चुने जाते हैं। तब इस बात की प्रायिकता क्या है कि \(P, Q\) और \(R\) एक ऐसा त्रिभुज बनाते हैं जिसका क्षेत्रफल एक धनात्मक पूर्णांक है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(X\) consists of integer lattice points \((x, y) \in \mathbb{Z} \times \mathbb{Z}\) satisfying \(\frac{x^2}{8} + \frac{y^2}{20} &lt; 1\) and \(y^2 &lt; 5x\). Three distinct points \(P, Q, R\) are chosen at random from \(X\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(\binom{|X|}{3}\) selections of three distinct points are equally likely. A triangle has positive area if and only if the three points are non-collinear.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Classical probability: \(\text{Probability} = \frac{\text{Number of favorable outcomes}}{\text{Total number of outcomes}}\).<br/>2. Area of a triangle with base parallel to the \(y\)-axis of length \(|y_1 - y_2|\) and horizontal height \(h\) is \(\frac{1}{2}|y_1 - y_2|h\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Determine the elements of \(X\): From \(y^2 &lt; 5x\) and \(y^2 \ge 0\), we must have \(x &gt; 0\). From \(\frac{x^2}{8} &lt; 1\), we get \(x^2 &lt; 8\). Since \(x \in \mathbb{Z}\), the only possible values are \(x = 1\) and \(x = 2\).<br/>- For \(x = 1\): \(y^2 &lt; 5\) and \(\frac{1}{8} + \frac{y^2}{20} &lt; 1 \implies y^2 &lt; 17.5\). Thus \(y \in \{-2, -1, 0, 1, 2\}\) (\(5\) points on \(x = 1\)).<br/>- For \(x = 2\): \(y^2 &lt; 10\) and \(\frac{4}{8} + \frac{y^2}{20} &lt; 1 \implies y^2 &lt; 10\). Thus \(y \in \{-3, -2, -1, 0, 1, 2, 3\}\) (\(7\) points on \(x = 2\)).<br/>2. Total number of points: \(|X| = 5 + 7 = 12\). Total ways to choose \(3\) distinct points: \(\binom{12}{3} = \frac{12 \times 11 \times 10}{6} = 220\).<br/>3. Condition for a triangle with positive integer area: All points lie on either \(x = 1\) or \(x = 2\). Choosing all \(3\) points on the same vertical line gives collinear points (zero area). Thus we must choose \(2\) points on one line and \(1\) point on the other. In either case, the height perpendicular to the base is \(2 - 1 = 1\), so the area is \(\frac{1}{2}|y_1 - y_2| \cdot 1\). For this area to be a positive integer, \(|y_1 - y_2|\) must be a positive even integer, meaning \(y_1 \ne y_2\) and \(y_1, y_2\) have the same parity.<br/>- Case 1 (\(2\) points on \(x = 1\), \(1\) point on \(x = 2\)): Among \(\{-2, -1, 0, 1, 2\}\), there are \(3\) even integers and \(2\) odd integers. Number of same-parity pairs is \(\binom{3}{2} + \binom{2}{2} = 3 + 1 = 4\). Multiplying by \(7\) choices on \(x = 2\) gives \(4 \times 7 = 28\) triangles.<br/>- Case 2 (\(2\) points on \(x = 2\), \(1\) point on \(x = 1\)): Among \(\{-3, -2, -1, 0, 1, 2, 3\}\), there are \(3\) even integers and \(4\) odd integers. Number of same-parity pairs is \(\binom{3}{2} + \binom{4}{2} = 3 + 6 = 9\). Multiplying by \(5\) choices on \(x = 1\) gives \(9 \times 5 = 45\) triangles.<br/>4. Total favorable triangles \(= 28 + 45 = 73\). Therefore, the required probability is \(\frac{73}{220}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(73\) and \(220\) are coprime, the probability in lowest terms is \(\frac{73}{220}\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>समुच्चय \(X\) उन पूर्णांक बिंदुओं \((x, y) \in \mathbb{Z} \times \mathbb{Z}\) से बना है जो \(\frac{x^2}{8} + \frac{y^2}{20} &lt; 1\) और \(y^2 &lt; 5x\) को संतुष्ट करते हैं। \(X\) में से तीन भिन्न बिंदु \(P, Q, R\) यादृच्छिक रूप से चुने जाते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>तीन भिन्न बिंदुओं के सभी \(\binom{|X|}{3}\) चयन समप्रायिक हैं। एक त्रिभुज का क्षेत्रफल धनात्मक होगा यदि और केवल यदि तीनों बिंदु असंरेख हों।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. शास्त्रीय प्रायिकता: \(\text{प्रायिकता} = \frac{\text{अनुकूल परिणामों की संख्या}}{\text{कुल परिणामों की संख्या}}\) ।<br/>2. \(y\)-अक्ष के समांतर आधार (लंबाई \(|y_1 - y_2|\)) और क्षैतिज ऊँचाई \(h\) वाले त्रिभुज का क्षेत्रफल \(\frac{1}{2}|y_1 - y_2|h\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(X\) के अवयव ज्ञात करना: \(y^2 &lt; 5x\) और \(y^2 \ge 0\) से \(x &gt; 0\) होना चाहिए। \(\frac{x^2}{8} &lt; 1\) से \(x^2 &lt; 8\) प्राप्त होता है। चूँकि \(x \in \mathbb{Z}\), केवल \(x = 1\) और \(x = 2\) संभव हैं।<br/>- \(x = 1\) के लिए: \(y^2 &lt; 5\) तथा \(\frac{1}{8} + \frac{y^2}{20} &lt; 1 \implies y^2 &lt; 17.5\) । अतः \(y \in \{-2, -1, 0, 1, 2\}\) (\(x = 1\) पर \(5\) बिंदु)।<br/>- \(x = 2\) के लिए: \(y^2 &lt; 10\) तथा \(\frac{4}{8} + \frac{y^2}{20} &lt; 1 \implies y^2 &lt; 10\) । अतः \(y \in \{-3, -2, -1, 0, 1, 2, 3\}\) (\(x = 2\) पर \(7\) बिंदु)।<br/>2. कुल बिंदुओं की संख्या: \(|X| = 5 + 7 = 12\) । \(3\) भिन्न बिंदु चुनने के कुल तरीके: \(\binom{12}{3} = \frac{12 \times 11 \times 10}{6} = 220\) ।<br/>3. धनात्मक पूर्णांक क्षेत्रफल वाले त्रिभुज की शर्त: सभी बिंदु या तो \(x = 1\) या \(x = 2\) पर स्थित हैं। एक ही ऊर्ध्वाधर रेखा से \(3\) बिंदु चुनने पर वे संरेख होंगे (क्षेत्रफल शून्य)। अतः हमें एक रेखा से \(2\) बिंदु और दूसरी रेखा से \(1\) बिंदु चुनना होगा। दोनों ही स्थितियों में ऊँचाई \(2 - 1 = 1\) है, अतः क्षेत्रफल \(\frac{1}{2}|y_1 - y_2| \cdot 1\) है। इसके धनात्मक पूर्णांक होने के लिए \(|y_1 - y_2|\) एक धनात्मक सम पूर्णांक होना चाहिए, अर्थात \(y_1 \ne y_2\) तथा \(y_1, y_2\) की समता (parity) समान होनी चाहिए।<br/>- स्थिति 1 (\(x = 1\) पर \(2\) बिंदु, \(x = 2\) पर \(1\) बिंदु): \(\{-2, -1, 0, 1, 2\}\) में \(3\) सम और \(2\) विषम पूर्णांक हैं। समान समता वाले युग्मों की संख्या \(\binom{3}{2} + \binom{2}{2} = 3 + 1 = 4\) है। \(x = 2\) पर \(7\) विकल्पों से गुणा करने पर \(4 \times 7 = 28\) त्रिभुज मिलते हैं।<br/>- स्थिति 2 (\(x = 2\) पर \(2\) बिंदु, \(x = 1\) पर \(1\) बिंदु): \(\{-3, -2, -1, 0, 1, 2, 3\}\) में \(3\) सम और \(4\) विषम पूर्णांक हैं। समान समता वाले युग्मों की संख्या \(\binom{3}{2} + \binom{4}{2} = 3 + 6 = 9\) है। \(x = 1\) पर \(5\) विकल्पों से गुणा करने पर \(9 \times 5 = 45\) त्रिभुज मिलते हैं।<br/>4. कुल अनुकूल त्रिभुज \(= 28 + 45 = 73\) । अतः अभीष्ट प्रायिकता \(\frac{73}{220}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(73\) और \(220\) सह-अभाज्य हैं, अतः सरलतम रूप में प्रायिकता \(\frac{73}{220}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{71}{220}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{73}{220}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{79}{220}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{83}{220}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q07 - Area of triangle formed by normal and focus</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(P\) be a point on the parabola \(y^2 = 4ax\), where \(a &gt; 0\). The normal to the parabola at \(P\) meets the \(x\)-axis at a point \(Q\). The area of the triangle \(PFQ\), where \(F\) is the focus of the parabola, is \(120\). If the slope \(m\) of the normal and \(a\) are both positive integers, then the pair \((a, m)\) is</p><hr/><p>मान लीजिए \(P\) परवलय \(y^2 = 4ax\) पर एक बिंदु है, जहाँ \(a &gt; 0\) है। बिंदु \(P\) पर परवलय का अभिलंब \(x\)-अक्ष को बिंदु \(Q\) पर मिलता है। त्रिभुज \(PFQ\) का क्षेत्रफल, जहाँ \(F\) परवलय की नाभि है, \(120\) है। यदि अभिलंब की प्रवणता \(m\) और \(a\) दोनों धनात्मक पूर्णांक हैं, तो युग्म \((a, m)\) है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola \(y^2 = 4ax\) (\(a &gt; 0\)), focus \(F = (a, 0)\), normal at \(P\) with slope \(m\) meets the \(x\)-axis at \(Q\), area of \(\triangle PFQ\) is \(120\), and \(a, m \in \mathbb{N}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the slope form of the normal to the parabola \(y^2 = 4ax\) in Cartesian coordinates.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The normal to \(y^2 = 4ax\) with slope \(m\) has equation \(y = mx - 2am - am^3\), and the point of incidence on the parabola is \(P = (am^2, -2am)\).<br/>2. Area of a triangle with base \(FQ\) along the \(x\)-axis and height \(|y_P|\) is \(\frac{1}{2} \cdot |FQ| \cdot |y_P|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For the normal of slope \(m &gt; 0\), \(P = (am^2, -2am)\).<br/>2. Setting \(y = 0\) in \(y = mx - 2am - am^3\) gives \(x = 2a + am^2\), so \(Q = (a(2 + m^2), 0)\).<br/>3. The focus is \(F = (a, 0)\), so the length of the base \(FQ\) is \(|a(2 + m^2) - a| = a(1 + m^2)\).<br/>4. The height from \(P\) to the \(x\)-axis is \(|y_P| = 2am\).<br/>5. Equating the area of \(\triangle PFQ\) to \(120\): \[\frac{1}{2} \cdot a(1 + m^2) \cdot 2am = 120 \implies a^2 m(1 + m^2) = 120.\]<br/>6. Testing positive integer values for \(m\):<br/>- For \(m = 1\): \(2a^2 = 120 \implies a^2 = 60\) (not a square).<br/>- For \(m = 2\): \(10a^2 = 120 \implies a^2 = 12\) (not a square).<br/>- For \(m = 3\): \(30a^2 = 120 \implies a^2 = 4 \implies a = 2\).<br/>- For \(m = 4\): \(68a^2 = 120\) (not an integer).<br/>- For \(m \ge 5\): \(m(1 + m^2) \ge 130 &gt; 120\), impossible for \(a \ge 1\).<br/>Hence, \((a, m) = (2, 3)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(a = 2, m = 3\) gives \(2^2 \cdot 3 \cdot (1 + 9) = 120\), confirming \((a, m) = (2, 3)\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>परवलय \(y^2 = 4ax\) (\(a &gt; 0\)), नाभि \(F = (a, 0)\), बिंदु \(P\) पर प्रवणता \(m\) वाला अभिलंब \(x\)-अक्ष को \(Q\) पर मिलता है, \(\triangle PFQ\) का क्षेत्रफल \(120\) है, तथा \(a, m \in \mathbb{N}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम कार्तीय निर्देशांकों में परवलय \(y^2 = 4ax\) के अभिलंब के प्रवणता रूप का उपयोग करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. प्रवणता \(m\) वाले \(y^2 = 4ax\) के अभिलंब का समीकरण \(y = mx - 2am - am^3\) होता है, तथा परवलय पर बिंदु \(P = (am^2, -2am)\) होता है।<br/>2. \(x\)-अक्ष के अनुदिश आधार \(FQ\) और ऊँचाई \(|y_P|\) वाले त्रिभुज का क्षेत्रफल \(\frac{1}{2} \cdot |FQ| \cdot |y_P|\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. प्रवणता \(m &gt; 0\) वाले अभिलंब के लिए, \(P = (am^2, -2am)\) ।<br/>2. \(y = mx - 2am - am^3\) में \(y = 0\) रखने पर \(x = 2a + am^2\) प्राप्त होता है, अतः \(Q = (a(2 + m^2), 0)\) ।<br/>3. नाभि \(F = (a, 0)\) है, इसलिए आधार \(FQ\) की लंबाई \(|a(2 + m^2) - a| = a(1 + m^2)\) है।<br/>4. \(P\) से \(x\)-अक्ष की ऊँचाई \(|y_P| = 2am\) है।<br/>5. \(\triangle PFQ\) के क्षेत्रफल को \(120\) के बराबर रखने पर: \[\frac{1}{2} \cdot a(1 + m^2) \cdot 2am = 120 \implies a^2 m(1 + m^2) = 120.\]<br/>6. \(m\) के धनात्मक पूर्णांक मानों की जाँच:<br/>- \(m = 1\) के लिए: \(2a^2 = 120 \implies a^2 = 60\) (पूर्ण वर्ग नहीं)।<br/>- \(m = 2\) के लिए: \(10a^2 = 120 \implies a^2 = 12\) (पूर्ण वर्ग नहीं)।<br/>- \(m = 3\) के लिए: \(30a^2 = 120 \implies a^2 = 4 \implies a = 2\) ।<br/>- \(m = 4\) के लिए: \(68a^2 = 120\) (पूर्णांक नहीं)।<br/>- \(m \ge 5\) के लिए: \(m(1 + m^2) \ge 130 &gt; 120\), जो \(a \ge 1\) के लिए असंभव है।<br/>अतः \((a, m) = (2, 3)\) ।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = 2, m = 3\) रखने पर \(2^2 \cdot 3 \cdot (1 + 9) = 120\) प्राप्त होता है, जो \((a, m) = (2, 3)\) की पुष्टि करता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\((2, 3)\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\((1, 3)\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\((2, 4)\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.33333" format="html">
+      <text><![CDATA[<p>\((3, 4)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q08 - Number of real solutions of trigonometric equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), for \(x \in \mathbb{R}\). Then the number of real solutions of the equation \[\sqrt{1 + \cos(2x)} = \sqrt{2} \tan^{-1}(\tan x) \text{ in the set } \left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right) \cup \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\] is equal to</p><hr/><p>मान लीजिए \(x \in \mathbb{R}\) के लिए \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) है। तब समुच्चय \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right) \cup \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) में समीकरण \[\sqrt{1 + \cos(2x)} = \sqrt{2} \tan^{-1}(\tan x)\] के वास्तविक हलों की संख्या बराबर है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation is \(\sqrt{1 + \cos(2x)} = \sqrt{2}\tan^{-1}(\tan x)\) on the domain \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right) \cup \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), with principal range \(\tan^{-1}(u) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We analyze the equation separately on each of the three open intervals where \(\tan x\) is defined and \(\tan^{-1}(\tan x)\) is linear.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sqrt{1 + \cos(2x)} = \sqrt{2\cos^2 x} = \sqrt{2}|\cos x|\).<br/>2. \(\tan^{-1}(\tan x) = x - k\pi\) when \(x \in \left(k\pi - \frac{\pi}{2}, k\pi + \frac{\pi}{2}\right)\) for \(k \in \mathbb{Z}\).<br/>3. Intermediate Value Theorem and monotonicity for counting roots.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both sides by \(\sqrt{2}\), the equation becomes \(|\cos x| = \tan^{-1}(\tan x)\).<br/>1. Interval \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\): Here \(\cos x &gt; 0\) and \(\tan^{-1}(\tan x) = x\), so the equation is \(\cos x = x\). For \(x \le 0\), \(\cos x &gt; 0 \ge x\) gives no solution. On \(\left(0, \frac{\pi}{2}\right)\), \(h_1(x) = \cos x - x\) is strictly decreasing with \(h_1(0) = 1 &gt; 0\) and \(h_1\left(\frac{\pi}{2}\right) = -\frac{\pi}{2} &lt; 0\). Thus, there is exactly \(1\) solution in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).<br/>2. Interval \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\): Here \(\cos x &lt; 0\) (so \(|\cos x| = -\cos x\)) and \(\tan^{-1}(\tan x) = x - \pi\), giving \(-\cos x = x - \pi\). For \(x \in \left(\frac{\pi}{2}, \pi\right]\), \(-\cos x \ge 0 \ge x - \pi\) with no equality at \(x = \pi\) (\(1 \ne 0\)). On \(\left(\pi, \frac{3\pi}{2}\right)\), \(h_2(x) = -\cos x - x + \pi\) has \(h_2'(x) = \sin x - 1 &lt; 0\), so it is strictly decreasing with \(h_2(\pi) = 1 &gt; 0\) and \(h_2\left(\frac{3\pi}{2}\right) = -\frac{\pi}{2} &lt; 0\). Thus, there is exactly \(1\) solution in \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\).<br/>3. Interval \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right)\): Here \(\cos x &lt; 0\) and \(\tan^{-1}(\tan x) = x + \pi\), giving \(-\cos x = x + \pi\). For \(x \in \left(-\frac{3\\pi}{2}, -\pi\right]\), \(-\cos x \ge 0 \ge x + \pi\) with no equality at \(x = -\pi\) (\(1 \ne 0\)). On \(\left(-\pi, -\frac{\pi}{2}\right)\), \(h_3(x) = -\cos x - x - \pi\) has \(h_3'(x) = \sin x - 1 &lt; 0\), so it is strictly decreasing with \(h_3(-\pi) = 1 &gt; 0\) and \(h_3\left(-\frac{\pi}{2}\right) = -\frac{\pi}{2} &lt; 0\). Thus, there is exactly \(1\) solution in \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right)\).<br/>4. Total number of real solutions \(= 1 + 1 + 1 = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each of the three intervals contributes exactly one root, so the total number of real solutions is \(3\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>समीकरण \(\sqrt{1 + \cos(2x)} = \sqrt{2}\tan^{-1}(\tan x)\) प्रांत \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right) \cup \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\) पर दिया गया है, जहाँ मुख्य परिसर \(\tan^{-1}(u) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम तीनों खुले अंतरालों में से प्रत्येक पर अलग-अलग समीकरण का विश्लेषण करते हैं जहाँ \(\tan x\) परिभाषित है और \(\tan^{-1}(\tan x)\) रैखिक है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\sqrt{1 + \cos(2x)} = \sqrt{2\cos^2 x} = \sqrt{2}|\cos x|\) ।<br/>2. \(k \in \mathbb{Z}\) के लिए जब \(x \in \left(k\pi - \frac{\pi}{2}, k\pi + \frac{\pi}{2}\right)\), तब \(\tan^{-1}(\tan x) = x - k\pi\) ।<br/>3. मूलों की संख्या गिनने के लिए मध्यवर्ती मान प्रमेय और एकदिष्टता।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों पक्षों को \(\sqrt{2}\) से भाग देने पर समीकरण \(|\cos x| = \tan^{-1}(\tan x)\) बन जाता है।<br/>1. अंतराल \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\): यहाँ \(\cos x &gt; 0\) और \(\tan^{-1}(\tan x) = x\), अतः समीकरण \(\cos x = x\) है। \(x \le 0\) के लिए \(\cos x &gt; 0 \ge x\) से कोई हल नहीं मिलता। \(\left(0, \frac{\pi}{2}\right)\) पर \(h_1(x) = \cos x - x\) निरंतर ह्रासमान है, जहाँ \(h_1(0) = 1 &gt; 0\) और \(h_1\left(\frac{\pi}{2}\right) = -\frac{\pi}{2} &lt; 0\) है। अतः इस अंतराल में ठीक \(1\) हल है।<br/>2. अंतराल \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\): यहाँ \(\cos x &lt; 0\) (अतः \(|\cos x| = -\cos x\)) और \(\tan^{-1}(\tan x) = x - \pi\), जिससे \(-\cos x = x - \pi\) प्राप्त होता है। \(x \in \left(\frac{\pi}{2}, \pi\right]\) के लिए \(-\cos x \ge 0 \ge x - \pi\) और \(x = \pi\) पर \(1 \ne 0\) है। \(\left(\pi, \frac{3\pi}{2}\right)\) पर \(h_2(x) = -\cos x - x + \pi\) का अवकलज \(h_2'(x) = \sin x - 1 &lt; 0\) है, अतः यह निरंतर ह्रासमान है जहाँ \(h_2(\pi) = 1 &gt; 0\) और \(h_2\left(\frac{3\pi}{2}\right) = -\frac{\pi}{2} &lt; 0\) है। अतः इस अंतराल में ठीक \(1\) हल है।<br/>3. अंतराल \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right)\): यहाँ \(\cos x &lt; 0\) और \(\tan^{-1}(\tan x) = x + \pi\), जिससे \(-\cos x = x + \pi\) प्राप्त होता है। \(x \in \left(-\frac{3\pi}{2}, -\pi\right]\) के लिए कोई हल नहीं है। \(\left(-\pi, -\frac{\pi}{2}\right)\) पर \(h_3(x) = -\cos x - x - \pi\) का अवकलज \(h_3'(x) = \sin x - 1 &lt; 0\) है, अतः यह निरंतर ह्रासमान है जहाँ \(h_3(-\pi) = 1 &gt; 0\) और \(h_3\left(-\frac{\pi}{2}\right) = -\frac{\pi}{2} &lt; 0\) है। अतः इस अंतराल में ठीक \(1\) हल है।<br/>4. वास्तविक हलों की कुल संख्या \(= 1 + 1 + 1 = 3\) ।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>तीनों अंतरालों में से प्रत्येक से ठीक एक मूल प्राप्त होता है, अतः वास्तविक हलों की कुल संख्या \(3\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:trigonometric-functions-and-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q09 - Maximum value of piecewise linear function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(n \ge 2\) be a natural number and \(f : [0, 1] \to \mathbb{R}\) be the function defined by \[f(x) = \begin{cases} n(1 - 2nx) &amp; \text{if } 0 \le x \le \frac{1}{2n} \\ 2n(2nx - 1) &amp; \text{if } \frac{1}{2n} \le x \le \frac{3}{4n} \\ 4n(1 - nx) &amp; \text{if } \frac{3}{4n} \le x \le \frac{1}{n} \\ \frac{n}{n-1}(nx - 1) &amp; \text{if } \frac{1}{n} \le x \le 1 \end{cases}\] If \(n\) is such that the area of the region bounded by the curves \(x = 0\), \(x = 1\), \(y = 0\) and \(y = f(x)\) is \(4\), then the maximum value of the function \(f\) is</p><hr/><p>मान लीजिए \(n \ge 2\) एक प्राकृत संख्या है और \(f : [0, 1] \to \mathbb{R}\) एक फलन है जो \[f(x) = \begin{cases} n(1 - 2nx) &amp; \text{यदि } 0 \le x \le \frac{1}{2n} \\ 2n(2nx - 1) &amp; \text{यदि } \frac{1}{2n} \le x \le \frac{3}{4n} \\ 4n(1 - nx) &amp; \text{यदि } \frac{3}{4n} \le x \le \frac{1}{n} \\ \frac{n}{n-1}(nx - 1) &amp; \text{यदि } \frac{1}{n} \le x \le 1 \end{cases}\] द्वारा परिभाषित है। यदि \(n\) ऐसा है कि वक्रों \(x = 0\), \(x = 1\), \(y = 0\) और \(y = f(x)\) से घिरे क्षेत्र का क्षेत्रफल \(4\) है, तो फलन \(f\) का अधिकतम मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n \ge 2\) is a natural number, \(f(x)\) is piecewise linear on \([0,1]\), and the area bounded by \(x = 0\), \(x = 1\), \(y = 0\), and \(y = f(x)\) is \(4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We evaluate \(f(x)\) at the partition points \(0, \frac{1}{2n}, \frac{3}{4n}, \frac{1}{n}, 1\) to confirm \(f(x) \ge 0\) on \([0,1]\), so the bounded area equals \(\int_0^1 f(x)\,dx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area of a triangle with base \(b\) and height \(h\) is \(\frac{1}{2}bh\).<br/>2. A continuous piecewise linear function attains its maximum at one of its vertices (partition endpoints).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluate \(f(x)\) at the partition points:<br/>- \(f(0) = n(1 - 0) = n\).<br/>- \(f\left(\frac{1}{2n}\right) = n(1 - 1) = 0\).<br/>- \(f\left(\frac{3}{4n}\right) = 2n\left(\frac{3}{2} - 1\right) = n\).<br/>- \(f\left(\frac{1}{n}\right) = 4n(1 - 1) = 0\).<br/>- \(f(1) = \frac{n}{n-1}(n - 1) = n\).<br/>Thus \(f(x) \ge 0\) for all \(x \in [0,1]\), and the graph forms three triangles above the \(x\)-axis.<br/>2. Compute the area of each triangle:<br/>- On \(\left[0, \frac{1}{2n}\right]\): base \(= \frac{1}{2n}\), height \(= n\), area \(= \frac{1}{2} \cdot \frac{1}{2n} \cdot n = \frac{1}{4}\).<br/>- On \(\left[\frac{1}{2n}, \frac{1}{n}\right]\): base \(= \frac{1}{n} - \frac{1}{2n} = \frac{1}{2n}\), height \(= f\left(\frac{3}{4n}\right) = n\), area \(= \frac{1}{2} \cdot \frac{1}{2n} \cdot n = \frac{1}{4}\).<br/>- On \(\left[\frac{1}{n}, 1\right]\): base \(= 1 - \frac{1}{n} = \frac{n-1}{n}\), height \(= n\), area \(= \frac{1}{2} \cdot \frac{n-1}{n} \cdot n = \frac{n-1}{2}\).<br/>3. Sum the areas and equate to \(4\): \[\text{Total Area} = \frac{1}{4} + \frac{1}{4} + \frac{n-1}{2} = \frac{1}{2} + \frac{n-1}{2} = \frac{n}{2} = 4 \implies n = 8.\]<br/>4. Since \(f(x)\) is piecewise linear with values between \(0\) and \(n\), its maximum value on \([0,1]\) is \(n = 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 8\), the area is \(\frac{8}{2} = 4\) and the maximum value of \(f\) is \(8\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(n \ge 2\) एक प्राकृत संख्या है, \(f(x)\) अंतराल \([0,1]\) पर खंडशः रैखिक है, तथा \(x = 0\), \(x = 1\), \(y = 0\) और \(y = f(x)\) से घिरे क्षेत्र का क्षेत्रफल \(4\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम विभाजन बिंदुओं \(0, \frac{1}{2n}, \frac{3}{4n}, \frac{1}{n}, 1\) पर \(f(x)\) का मान ज्ञात करके पुष्टि करते हैं कि \([0,1]\) पर \(f(x) \ge 0\) है, अतः घिरा क्षेत्रफल \(\int_0^1 f(x)\,dx\) के बराबर है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. आधार \(b\) और ऊँचाई \(h\) वाले त्रिभुज का क्षेत्रफल \(\frac{1}{2}bh\) होता है।<br/>2. एक संतत खंडशः रैखिक फलन अपना अधिकतम मान अपने शीर्षों (विभाजन बिंदुओं) में से किसी एक पर प्राप्त करता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. विभाजन बिंदुओं पर \(f(x)\) के मान:<br/>- \(f(0) = n(1 - 0) = n\) ।<br/>- \(f\left(\frac{1}{2n}\right) = n(1 - 1) = 0\) ।<br/>- \(f\left(\frac{3}{4n}\right) = 2n\left(\frac{3}{2} - 1\right) = n\) ।<br/>- \(f\left(\frac{1}{n}\right) = 4n(1 - 1) = 0\) ।<br/>- \(f(1) = \frac{n}{n-1}(n - 1) = n\) ।<br/>अतः सभी \(x \in [0,1]\) के लिए \(f(x) \ge 0\) है, और आलेख \(x\)-अक्ष के ऊपर तीन त्रिभुज बनाता है।<br/>2. प्रत्येक त्रिभुज का क्षेत्रफल:<br/>- \(\left[0, \frac{1}{2n}\right]\) पर: आधार \(= \frac{1}{2n}\), ऊँचाई \(= n\), क्षेत्रफल \(= \frac{1}{2} \cdot \frac{1}{2n} \cdot n = \frac{1}{4}\) ।<br/>- \(\left[\frac{1}{2n}, \frac{1}{n}\right]\) पर: आधार \(= \frac{1}{n} - \frac{1}{2n} = \frac{1}{2n}\), ऊँचाई \(= n\), क्षेत्रफल \(= \frac{1}{2} \cdot \frac{1}{2n} \cdot n = \frac{1}{4}\) ।<br/>- \(\left[\frac{1}{n}, 1\right]\) पर: आधार \(= 1 - \frac{1}{n} = \frac{n-1}{n}\), ऊँचाई \(= n\), क्षेत्रफल \(= \frac{1}{2} \cdot \frac{n-1}{n} \cdot n = \frac{n-1}{2}\) ।<br/>3. कुल क्षेत्रफल को \(4\) के बराबर रखने पर: \[\text{कुल क्षेत्रफल} = \frac{1}{4} + \frac{1}{4} + \frac{n-1}{2} = \frac{n}{2} = 4 \implies n = 8.\]<br/>4. चूँकि \(f(x)\) खंडशः रैखिक है जिसका मान \(0\) और \(n\) के बीच रहता है, अतः \([0,1]\) पर इसका अधिकतम मान \(n = 8\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 8\) के लिए क्षेत्रफल \(\frac{8}{2} = 4\) है और \(f\) का अधिकतम मान \(8\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:area-under-curves</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q10 - Sum of series of numbers with digits 7 and 5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(7\overbrace{5 \cdots 5}^{r}7\) denote the \((r + 2)\) digit number where the first and the last digits are \(7\) and the remaining \(r\) digits are \(5\). Consider the sum \(S = 77 + 757 + 7557 + \cdots + 7\overbrace{5 \cdots 5}^{98}7\). If \(S = \frac{7\overbrace{5 \cdots 5}^{99}7 + m}{n}\), where \(m\) and \(n\) are natural numbers less than \(3000\), then the value of \(m + n\) is</p><hr/><p>मान लीजिए \(7\overbrace{5 \cdots 5}^{r}7\) उस \((r + 2)\) अंकों की संख्या को दर्शाता है जहाँ पहला और अंतिम अंक \(7\) है तथा शेष \(r\) अंक \(5\) हैं। योग \(S = 77 + 757 + 7557 + \cdots + 7\overbrace{5 \cdots 5}^{98}7\) पर विचार कीजिए। यदि \(S = \frac{7\overbrace{5 \cdots 5}^{99}7 + m}{n}\) है, जहाँ \(m\) और \(n\) \(3000\) से कम प्राकृत संख्याएँ हैं, तो \(m + n\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(T_r = 7\overbrace{5\cdots 5}^{r}7\) is an \((r+2)\)-digit number. We are given \(S = \sum_{r=0}^{98} T_r = \frac{T_{99} + m}{n}\), where \(m, n \in \mathbb{N}\) and \(m, n &lt; 3000\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We express \(T_r\) in base-\(10\) positional notation using geometric series.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\overbrace{5\cdots 5}^{r} = \frac{5}{9}(10^r - 1)\).<br/>2. Sum of a finite geometric progression: \(\sum_{k=0}^{N-1} 10^k = \frac{10^N - 1}{9}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Write \(T_r\) algebraically for \(r \ge 0\): \[T_r = 7 \cdot 10^{r+1} + 7 + 5 \cdot 10 \cdot \frac{10^r - 1}{9} = 7 \cdot 10^{r+1} + 7 + \frac{50}{9}10^r - \frac{50}{9} = \frac{680}{9} \cdot 10^r + \frac{13}{9}.\] (Check for \(r = 0\): \(\frac{680 + 13}{9} = \frac{693}{9} = 77\); for \(r = 1\): \(\frac{6800 + 13}{9} = \frac{6813}{9} = 757\).)<br/>2. Sum \(S\) from \(r = 0\) to \(r = 98\) (\(99\) terms): \[S = \sum_{r=0}^{98} \left(\frac{680}{9} \cdot 10^r + \frac{13}{9}\right) = \frac{680}{9} \cdot \frac{10^{99} - 1}{9} + \frac{13 \times 99}{9} = \frac{680(10^{99} - 1)}{81} + 143.\]<br/>3. Express \(T_{99}\) in the same form: \[T_{99} = \frac{680}{9} \cdot 10^{99} + \frac{13}{9} \implies \frac{T_{99}}{9} = \frac{680 \cdot 10^{99}}{81} + \frac{13}{81}.\]<br/>4. Compare \(9S\) with \(T_{99}\): \[9S = \frac{680 \cdot 10^{99} - 680}{9} + 1287 = \left(\frac{680 \cdot 10^{99} + 13}{9}\right) - \frac{693}{9} + 1287 = T_{99} - 77 + 1287 = T_{99} + 1210.\] Thus, \(S = \frac{T_{99} + 1210}{9}\).<br/>5. Verify uniqueness under \(1 \le m, n &lt; 3000\): Since \(nS - T_{99} = m\), if \(n &lt; 9\), \(m &lt; 0\); if \(n &gt; 9\), \(m = nS - T_{99} \ge S + 1210 &gt; 3000\). Thus, the unique solution is \(n = 9\) and \(m = 1210\), giving \(m + n = 1210 + 9 = 1219\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(m = 1210\) and \(n = 9\) are natural numbers less than \(3000\), so \(m + n = 1219\).</p><hr/><p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(T_r = 7\overbrace{5\cdots 5}^{r}7\) एक \((r+2)\)-अंकीय संख्या है। हमें \(S = \sum_{r=0}^{98} T_r = \frac{T_{99} + m}{n}\) दिया गया है, जहाँ \(m, n \in \mathbb{N}\) और \(m, n &lt; 3000\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम गुणोत्तर श्रेणी का उपयोग करके \(T_r\) को आधार-\(10\) स्थानीय मान रूप में व्यक्त करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\overbrace{5\cdots 5}^{r} = \frac{5}{9}(10^r - 1)\) ।<br/>2. परिमित गुणोत्तर श्रेणी का योग: \(\sum_{k=0}^{N-1} 10^k = \frac{10^N - 1}{9}\) ।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(r \ge 0\) के लिए \(T_r\) को बीजीय रूप में लिखने पर: \[T_r = 7 \cdot 10^{r+1} + 7 + 5 \cdot 10 \cdot \frac{10^r - 1}{9} = 7 \cdot 10^{r+1} + 7 + \frac{50}{9}10^r - \frac{50}{9} = \frac{680}{9} \cdot 10^r + \frac{13}{9}.\]<br/>2. \(r = 0\) से \(r = 98\) (\(99\) पदों) का योग \(S\) ज्ञात करने पर: \[S = \sum_{r=0}^{98} \left(\frac{680}{9} \cdot 10^r + \frac{13}{9}\right) = \frac{680}{9} \cdot \frac{10^{99} - 1}{9} + \frac{13 \times 99}{9} = \frac{680(10^{99} - 1)}{81} + 143.\]<br/>3. इसी रूप में \(T_{99}\) लिखने पर: \[T_{99} = \frac{680}{9} \cdot 10^{99} + \frac{13}{9}.\]<br/>4. \(9S\) की \(T_{99}\) से तुलना करने पर: \[9S = \frac{680 \cdot 10^{99} - 680}{9} + 1287 = \left(\frac{680 \cdot 10^{99} + 13}{9}\right) - \frac{693}{9} + 1287 = T_{99} - 77 + 1287 = T_{99} + 1210.\] अतः \(S = \frac{T_{99} + 1210}{9}\) ।<br/>5. \(1 \le m, n &lt; 3000\) के अंतर्गत अद्वितीयता: चूँकि \(nS - T_{99} = m\), यदि \(n &lt; 9\) हो तो \(m &lt; 0\), और यदि \(n &gt; 9\) हो तो \(m \ge S + 1210 &gt; 3000\) । अतः अद्वितीय हल \(n = 9\) और \(m = 1210\) है, जिससे \(m + n = 1210 + 9 = 1219\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(m = 1210\) और \(n = 9\) दोनों \(3000\) से कम प्राकृत संख्याएँ हैं, अतः \(m + n = 1219\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1219</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

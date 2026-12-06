@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q01 - Gravitational interaction of spherical mass and connected point masses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A large spherical mass \( M \) is fixed at one position and two identical point masses \( m \) are kept on a line passing through the centre of \( M \) (see figure). The point masses are connected by a rigid massless rod of length \( l \) and this assembly is free to move along the line connecting them. All three masses interact only through their mutual gravitational interaction. When the point mass nearer to \( M \) is at a distance \( r = 3l \) from \( M \), the tension in the rod is zero for \( m = k\left(\frac{M}{288}\right) \). The value of \( k \) is</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Spherical mass M and two point masses m connected by a rod of length l" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A large spherical mass \(M\) is fixed. Two identical point masses \(m\) are connected by a rigid massless rod of length \(l\) along a line passing through the centre of \(M\). The nearer mass is at distance \(r = 3l\) from the centre of \(M\), and the farther mass is at distance \(r + l = 4l\) from the centre of \(M\). The tension in the rod is zero when \(m = k\left(\frac{M}{288}\right)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the direction toward the fixed mass \(M\) as positive. Since the rod is rigid and the tension in the rod is zero, both point masses must have the exact same instantaneous acceleration \(a\) toward \(M\) due to gravitational forces alone.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton's law of universal gravitation, the gravitational force between two masses \(M_1\) and \(M_2\) separated by distance \(d\) is \(F = \frac{GM_1M_2}{d^2}\). By Newton's second law, \(F_{\text{net}} = ma\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For the nearer point mass \(m\) at distance \(3l\) from \(M\), the gravitational pull of \(M\) acts toward \(M\) (positive), while the gravitational pull of the farther mass \(m\) acts away from \(M\) (negative):
+      \[a = \frac{GM}{(3l)^2} - \frac{Gm}{l^2} = \frac{GM}{9l^2} - \frac{Gm}{l^2}\]
+      For the farther point mass \(m\) at distance \(4l\) from \(M\), both \(M\) and the nearer mass \(m\) pull it toward \(M\) (positive):
+      \[a = \frac{GM}{(4l)^2} + \frac{Gm}{l^2} = \frac{GM}{16l^2} + \frac{Gm}{l^2}\]
+      Equating the two expressions for \(a\):
+      \[\frac{GM}{9l^2} - \frac{Gm}{l^2} = \frac{GM}{16l^2} + \frac{Gm}{l^2}\]
+      \[\frac{2Gm}{l^2} = \frac{GM}{l^2}\left(\frac{1}{9} - \frac{1}{16}\right) = \frac{GM}{l^2}\left(\frac{7}{144}\right)\]
+      \[m = \frac{7M}{288}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(m = \frac{7M}{288}\) with \(m = k\left(\frac{M}{288}\right)\), both sides have dimensions of mass and \(0 &lt; m \ll M\) is physically consistent. Therefore, the value of \(k\) is \(7\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q02 - Percentage error in energy as a function of time</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The energy of a system as a function of time \( t \) is given as \( E(t) = A^2 \exp(-\alpha t) \), where \( \alpha = 0.2 \, \text{s}^{-1} \). The measurement of \( A \) has an error of \( 1.25\% \). If the error in the measurement of time is \( 1.50\% \), the percentage error in the value of \( E(t) \) at \( t = 5 \, \text{s} \) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Energy is given by \(E(t) = A^2 \exp(-\alpha t)\), with \(\alpha = 0.2\,\text{s}^{-1}\), \(t = 5\,\text{s}\), percentage error in \(A\) equal to \(\frac{\Delta A}{A} \times 100\% = 1.25\%\), and percentage error in \(t\) equal to \(\frac{\Delta t}{t} \times 100\% = 1.50\%\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Errors in \(A\) and \(t\) are small and independent, and we compute the maximum possible fractional/percentage error by adding the magnitudes of individual error contributions.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Taking the natural logarithm of \(E(t)\):
+      \[\ln E = 2\ln A - \alpha t\]
+      Differentiating and taking absolute contributions for maximum error:
+      \[\frac{\Delta E}{E} = 2\frac{\Delta A}{A} + \alpha \Delta t = 2\frac{\Delta A}{A} + \alpha t \left(\frac{\Delta t}{t}\right)\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the dimensionless product \(\alpha t\):
+      \[\alpha t = (0.2\,\text{s}^{-1})(5\,\text{s}) = 1\]
+      Substitute the given percentage errors into the error propagation relation:
+      \[\frac{\Delta E}{E} \times 100\% = 2\left(\frac{\Delta A}{A} \times 100\%\right) + \alpha t \left(\frac{\Delta t}{t} \times 100\%\right)\]
+      \[\frac{\Delta E}{E} \times 100\% = 2(1.25\%) + 1(1.50\%) = 2.50\% + 1.50\% = 4.00\%\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The product \(\alpha t\) is dimensionless, and all terms are percentages. The percentage error in \(E(t)\) at \(t = 5\,\text{s}\) is \(4\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q03 - Moment of inertia of spheres with varying density</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The densities of two solid spheres \( A \) and \( B \) of the same radii \( R \) vary with radial distance \( r \) as \( \rho_{A}(r) = k\left(\frac{r}{R}\right) \) and \( \rho_{B}(r) = k\left(\frac{r}{R}\right)^{5} \), respectively, where \( k \) is a constant. The moments of inertia of the individual spheres about axes passing through their centres are \( I_{A} \) and \( I_{B} \), respectively. If \( \frac{I_{B}}{I_{A}} = \frac{n}{10} \), the value of \( n \) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two solid spheres \(A\) and \(B\) have equal radii \(R\) and radial density distributions \(\rho_A(r) = k\left(\frac{r}{R}\right)\) and \(\rho_B(r) = k\left(\frac{r}{R}\right)^5\), where \(k\) is a constant. Their moments of inertia about axes passing through their centres are \(I_A\) and \(I_B\), and \(\frac{I_B}{I_A} = \frac{n}{10}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both spheres are spherically symmetric, so they can be divided into concentric thin spherical shells of radius \(r\) and thickness \(dr\), where \(0 \le r \le R\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The mass of a thin spherical shell of radius \(r\) and thickness \(dr\) is \(dm = 4\pi r^2 \rho(r)\,dr\). Its moment of inertia about a diameter is \(dI = \frac{2}{3}r^2\,dm = \frac{8\pi}{3}r^4 \rho(r)\,dr\). Integrating from \(0\) to \(R\) gives the total moment of inertia:
+      \[I = \int_0^R \frac{8\pi}{3} r^4 \rho(r)\,dr\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For sphere \(A\):
+      \[I_A = \int_0^R \frac{8\pi}{3} r^4 \left(k\frac{r}{R}\right) dr = \frac{8\pi k}{3R} \int_0^R r^5\,dr = \frac{8\pi k}{3R} \cdot \frac{R^6}{6} = \frac{4\pi k R^5}{9}\]
+      For sphere \(B\):
+      \[I_B = \int_0^R \frac{8\pi}{3} r^4 \left(k\frac{r^5}{R^5}\right) dr = \frac{8\pi k}{3R^5} \int_0^R r^9\,dr = \frac{8\pi k}{3R^5} \cdot \frac{R^{10}}{10} = \frac{4\pi k R^5}{15}\]
+      Taking the ratio \(\frac{I_B}{I_A}\):
+      \[\frac{I_B}{I_A} = \frac{\frac{4\pi k R^5}{15}}{\frac{4\pi k R^5}{9}} = \frac{9}{15} = \frac{3}{5} = \frac{6}{10}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{I_B}{I_A} = \frac{n}{10} = \frac{6}{10}\), we obtain \(n = 6\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q04 - Superposition of four harmonic waves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Four harmonic waves of equal frequencies and equal intensities \(I_0\) have phase angles \(0, \pi/3\), \(2\pi/3\) and \(\pi\). When they are superposed, the intensity of the resulting wave is \(nI_0\). The value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Four harmonic waves have equal frequencies, equal intensities \(I_0\), and phase angles \(0\), \(\frac{\pi}{3}\), \(\frac{2\pi}{3}\), and \(\pi\). Their superposition produces a resultant intensity \(nI_0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the waves have equal frequencies and constant phase differences, they are coherent and can be superposed using phasor (vector) addition of their amplitudes.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Intensity is proportional to the square of the amplitude: \(I \propto A^2\). For two coherent waves of equal amplitude \(A_0\) with phase difference \(\Delta \phi\), the resultant amplitude squared is \(A^2 = A_0^2 + A_0^2 + 2A_0^2 \cos(\Delta \phi)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(A_0\) be the amplitude of each wave, so \(I_0 = cA_0^2\) for a proportionality constant \(c\).
+      The phasors at phases \(0\) and \(\pi\) have equal magnitudes \(A_0\) and are opposite in direction (phase difference \(\pi\)), so their vector sum is zero:
+      \[\vec{A}_{0} + \vec{A}_{\pi} = 0\]
+      The remaining two phasors at phases \(\frac{\pi}{3}\) and \(\frac{2\pi}{3}\) have a phase difference of \(\Delta \phi = \frac{2\pi}{3} - \frac{\pi}{3} = \frac{\pi}{3}\).
+      Their resultant amplitude \(A_{\text{net}}\) satisfies:
+      \[A_{\text{net}}^2 = A_0^2 + A_0^2 + 2A_0^2 \cos\left(\frac{\pi}{3}\right) = 2A_0^2 + 2A_0^2\left(\frac{1}{2}\right) = 3A_0^2\]
+      Hence, the resultant intensity is:
+      \[I_{\text{net}} = c A_{\text{net}}^2 = 3(c A_0^2) = 3I_0\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(I_{\text{net}} = 3I_0\) with \(nI_0\), the value of \(n\) is \(3\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q05 - Rate of change of activity of radioactive sources</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a radioactive material, its activity \(A\) and rate of change of its activity \(R\) are defined as \(A = -\frac{dN}{dt}\) and \(R = -\frac{dA}{dt}\), where \(N(t)\) is the number of nuclei at time \(t\). Two radioactive sources \(P\) (mean life \(\tau\)) and \(Q\) (mean life \(2\tau\)) have the same activity at \(t = 0\). Their rates of change of activities at \(t = 2\tau\) are \(R_P\) and \(R_Q\), respectively. If \(\frac{R_P}{R_Q} = \frac{n}{e}\), then the value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Activity is \(A = -\frac{dN}{dt}\) and \(R = -\frac{dA}{dt}\). Source \(P\) has mean life \(\tau\) and source \(Q\) has mean life \(2\tau\). Both have the same initial activity \(A_0\) at \(t = 0\). At \(t = 2\tau\), \(\frac{R_P}{R_Q} = \frac{n}{e}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Radioactive decay follows first-order kinetics with decay constant \(\lambda = \frac{1}{\tau_{\text{mean}}}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a radioactive sample with initial activity \(A_0\) and mean life \(\tau_m\):
+      \[A(t) = A_0 e^{-t/\tau_m}\]
+      Differentiating with respect to \(t\):
+      \[R(t) = -\frac{dA}{dt} = \frac{A_0}{\tau_m} e^{-t/\tau_m}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 2\tau\), for source \(P\) (\(\tau_m = \tau\)):
+      \[R_P = \frac{A_0}{\tau} e^{-2\tau/\tau} = \frac{A_0}{\tau} e^{-2}\]
+      At \(t = 2\tau\), for source \(Q\) (\(\tau_m = 2\tau\)):
+      \[R_Q = \frac{A_0}{2\tau} e^{-2\tau/(2\tau)} = \frac{A_0}{2\tau} e^{-1}\]
+      Taking the ratio \(\frac{R_P}{R_Q}\):
+      \[\frac{R_P}{R_Q} = \frac{\frac{A_0}{\tau} e^{-2}}{\frac{A_0}{2\tau} e^{-1}} = 2 e^{-1} = \frac{2}{e}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(\frac{R_P}{R_Q} = \frac{2}{e}\) with \(\frac{n}{e}\), the value of \(n\) is \(2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q06 - Derivative of emergence angle with refractive index in prism</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A monochromatic beam of light is incident at \(60^{\circ}\) on one face of an equilateral prism of refractive index \(n\) and emerges from the opposite face making an angle \(\theta(n)\) with the normal (see the figure). For \(n = \sqrt{3}\) the value of \(\theta\) is \(60^{\circ}\) and \(\frac{d\theta}{dn} = m\). The value of \(m\) is</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Light ray refracting through an equilateral prism" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>An equilateral prism has apex angle \(A = 60^\circ\). The angle of incidence on the first face is \(i = 60^\circ\). The refractive index of the prism is \(n\), and the angle of emergence at the opposite face is \(\theta(n)\). At \(n = \sqrt{3}\), \(\theta = 60^\circ\) and \(\frac{d\theta}{dn} = m\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The surrounding medium is air with refractive index \(1\). Angles \(r_1\) and \(r_2\) are the angles of refraction at the first face and incidence at the second face, measured from the respective normals.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Snell's law at the first face: \(\sin i = n \sin r_1\).
+      Prism geometry relation: \(r_1 + r_2 = A = 60^\circ\).
+      Snell's law at the second face: \(n \sin r_2 = \sin \theta\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From Snell's law at the first face with \(i = 60^\circ\):
+      \[\sin r_1 = \frac{\sin 60^\circ}{n} = \frac{\sqrt{3}}{2n}\]
+      Differentiating with respect to \(n\):
+      \[\cos r_1 \frac{dr_1}{dn} = -\frac{\sqrt{3}}{2n^2}\]
+      At \(n = \sqrt{3}\), \(\sin r_1 = \frac{\sqrt{3}}{2\sqrt{3}} = \frac{1}{2}\), so \(r_1 = 30^\circ\) and \(r_2 = 60^\circ - 30^\circ = 30^\circ\).
+      Substituting \(n = \sqrt{3}\) and \(r_1 = 30^\circ\) gives:
+      \[\frac{\sqrt{3}}{2}\frac{dr_1}{dn} = -\frac{\sqrt{3}}{2(3)} \implies \frac{dr_1}{dn} = -\frac{1}{3}\]
+      At the second face, \(\sin\theta = n\sin(60^\circ - r_1)\). Differentiating with respect to \(n\):
+      \[\cos\theta \frac{d\theta}{dn} = \sin(60^\circ - r_1) - n\cos(60^\circ - r_1)\frac{dr_1}{dn}\]
+      Substituting \(n = \sqrt{3}\), \(\theta = 60^\circ\), \(60^\circ - r_1 = 30^\circ\), and \(\frac{dr_1}{dn} = -\frac{1}{3}\):
+      \[\cos 60^\circ \frac{d\theta}{dn} = \sin 30^\circ - \sqrt{3}\cos 30^\circ \left(-\frac{1}{3}\right)\]
+      \[\frac{1}{2}\frac{d\theta}{dn} = \frac{1}{2} + \sqrt{3}\left(\frac{\sqrt{3}}{2}\right)\left(\frac{1}{3}\right) = \frac{1}{2} + \frac{1}{2} = 1\]
+      \[\frac{d\theta}{dn} = 2\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\frac{d\theta}{dn}\) is positive, meaning the angle of emergence increases with refractive index near \(n = \sqrt{3}\), and is dimensionless (radians per unit refractive index). Thus, \(m = 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q07 - Current in a multi-loop resistor network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the following circuit, the current through the resistor \(R (= 2\,\Omega)\) is \(I\) Amperes. The value of \(I\) is</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Resistor network connected to a 6.5 V battery" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A \(6.5\,\text{V}\) battery is connected in series with resistor \(R = 2\,\Omega\) to a resistor network. Label the node after \(R\) as \(A\), the top-right corner as \(B\), the middle-left node as \(C\), the middle-right node as \(D\), the central junction of the \(2\,\Omega\), \(8\,\Omega\), and \(4\,\Omega\) resistors as \(E\), and the bottom wire connected to the negative terminal of the battery as \(G\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Connecting wires are ideal with zero resistance, and the battery has zero internal resistance.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a balanced Wheatstone bridge with resistors \(R_1, R_2, R_3, R_4\) satisfying \(\frac{R_1}{R_2} = \frac{R_3}{R_4}\), no current flows through the bridging resistor, so it can be removed. Series combination: \(R_{\text{eq}} = R_1 + R_2\); parallel combination: \(\frac{1}{R_{\text{eq}}} = \frac{1}{R_1} + \frac{1}{R_2}\). Ohm's law: \(I = \frac{V}{R_{\text{total}}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, examine the bridge formed between nodes \(A\) and \(D\) via nodes \(B\) and \(E\):
+      \[R_{AB} = 1\,\Omega, \quad R_{BD} = 2\,\Omega, \quad R_{AE} = 2\,\Omega, \quad R_{ED} = 4\,\Omega\]
+      Since \(\frac{R_{AB}}{R_{BD}} = \frac{1}{2} = \frac{2}{4} = \frac{R_{AE}}{R_{ED}}\), the bridge is balanced, and no current flows through the \(8\,\Omega\) resistor between \(B\) and \(E\).
+      Removing the \(8\,\Omega\) resistor, the parallel combination between \(A\) and \(D\) is:
+      \[R_{AD} = \frac{(1 + 2) \times (2 + 4)}{(1 + 2) + (2 + 4)} = \frac{3 \times 6}{3 + 6} = 2\,\Omega\]
+      Next, examine the bridge between nodes \(A\) and \(G\) via nodes \(C\) and \(D\):
+      \[R_{AC} = 6\,\Omega, \quad R_{CG} = 12\,\Omega, \quad R_{AD} = 2\,\Omega, \quad R_{DG} = 4\,\Omega\]
+      Since \(\frac{R_{AC}}{R_{CG}} = \frac{6}{12} = \frac{1}{2} = \frac{2}{4} = \frac{R_{AD}}{R_{DG}}\), this bridge is also balanced, and no current flows through the \(10\,\Omega\) resistor between \(C\) and \(D\).
+      Removing the \(10\,\Omega\) resistor, the equivalent resistance between \(A\) and \(G\) is:
+      \[R_{AG} = \frac{(6 + 12) \times (2 + 4)}{(6 + 12) + (2 + 4)} = \frac{18 \times 6}{18 + 6} = \frac{108}{24} = 4.5\,\Omega\]
+      The total resistance connected to the \(6.5\,\text{V}\) battery is:
+      \[R_{\text{total}} = R + R_{AG} = 2\,\Omega + 4.5\,\Omega = 6.5\,\Omega\]
+      Therefore, the current through \(R\) is:
+      \[I = \frac{6.5\,\text{V}}{6.5\,\Omega} = 1\,\text{A}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Both Wheatstone bridges satisfy the balance condition cleanly, and \(I = 1\,\text{A}\) has the correct units. Thus, the value of \(I\) is \(1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q08 - de Broglie wavelength of electron in Li2+ ion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electron in an excited state of \(\text{Li}^{2+}\) ion has angular momentum \(3h/2\pi\). The de Broglie wavelength of the electron in this state is \(p\pi a_0\) (where \(a_0\) is the Bohr radius). The value of \(p\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>For an electron in an excited state of \(\text{Li}^{2+}\) (atomic number \(Z = 3\)), the angular momentum is \(L = \frac{3h}{2\pi}\). The de Broglie wavelength is \(p\pi a_0\), where \(a_0\) is the Bohr radius.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(\text{Li}^{2+}\) ion is hydrogen-like (single electron) and is described by the Bohr atomic model with circular orbits.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Bohr's angular momentum quantization condition: \(L = \frac{nh}{2\pi}\).
+      Radius of the \(n\)-th Bohr orbit in a hydrogen-like species: \(r_n = a_0\frac{n^2}{Z}\).
+      Standing wave (de Broglie) condition for a circular orbit: \(2\pi r_n = n\lambda\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing \(L = \frac{3h}{2\pi}\) with \(L = \frac{nh}{2\pi}\), we obtain the principal quantum number \(n = 3\).
+      For \(\text{Li}^{2+}\), \(Z = 3\), so the radius of the \(n = 3\) orbit is:
+      \[r_3 = a_0 \frac{3^2}{3} = 3a_0\]
+      Using \(2\pi r_3 = 3\lambda\):
+      \[\lambda = \frac{2\pi (3a_0)}{3} = 2\pi a_0\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(\lambda = 2\pi a_0\) with \(p\pi a_0\), the value of \(p\) is \(2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION2_Q09 - Terminal velocities of spheres in immiscible liquids</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two spheres \(P\) and \(Q\) of equal radii have densities \(\rho_1\) and \(\rho_2\), respectively. The spheres are connected by a massless string and placed in liquids \(L_1\) and \(L_2\) of densities \(\sigma_1\) and \(\sigma_2\) and viscosities \(\eta_1\) and \(\eta_2\), respectively. They float in equilibrium with the sphere \(P\) in \(L_1\) and sphere \(Q\) in \(L_2\) and the string being taut (see figure). If sphere \(P\) alone in \(L_2\) has terminal velocity \(\vec{V}_P\) and \(Q\) alone in \(L_1\) has terminal velocity \(\vec{V}_Q\), then</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Spheres P and Q connected by a taut string in two immiscible liquids L1 and L2" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two spheres \(P\) and \(Q\) of equal radius \(r\) (and equal volume \(V\)) have densities \(\rho_1\) and \(\rho_2\). Liquid \(L_1\) (top layer) has density \(\sigma_1\) and viscosity \(\eta_1\); liquid \(L_2\) (bottom layer) has density \(\sigma_2\) and viscosity \(\eta_2\). They float in equilibrium with \(P\) in \(L_1\), \(Q\) in \(L_2\), and a taut string connecting them. Terminal velocities are \(\vec{V}_P\) for \(P\) alone in \(L_2\) and \(\vec{V}_Q\) for \(Q\) alone in \(L_1\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the upward vertical direction as positive. Since \(L_1\) floats above \(L_2\), \(\sigma_1 &lt; \sigma_2\). The terminal velocity is governed by Stokes' law in the laminar regime.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Buoyant force on a submerged sphere of volume \(V\) in a liquid of density \(\sigma\) is \(F_B = V\sigma g\). Weight of a sphere of density \(\rho\) is \(W = V\rho g\). Viscous drag by Stokes' law is \(F_v = 6\pi\eta r v\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>In equilibrium with the string taut (tension \(T &gt; 0\)):
+      For sphere \(P\) in \(L_1\), tension pulls downward:
+      \[V\sigma_1 g = V\rho_1 g + T \implies T = Vg(\sigma_1 - \rho_1) &gt; 0 \implies \rho_1 &lt; \sigma_1\]
+      For sphere \(Q\) in \(L_2\), tension pulls upward:
+      \[V\sigma_2 g + T = V\rho_2 g \implies T = Vg(\rho_2 - \sigma_2) &gt; 0 \implies \rho_2 &gt; \sigma_2\]
+      Equating the two expressions for \(T\):
+      \[\sigma_1 - \rho_1 = \rho_2 - \sigma_2 \implies \sigma_2 - \rho_1 = \rho_2 - \sigma_1 &gt; 0\]
+      When sphere \(P\) is placed alone in \(L_2\), since \(\rho_1 &lt; \sigma_1 &lt; \sigma_2\), the buoyant force exceeds its weight, so \(\vec{V}_P\) is directed upward with magnitude:
+      \[|\vec{V}_P| = \frac{Vg(\sigma_2 - \rho_1)}{6\pi\eta_2 r}\]
+      When sphere \(Q\) is placed alone in \(L_1\), since \(\rho_2 &gt; \sigma_2 &gt; \sigma_1\), its weight exceeds the buoyant force, so \(\vec{V}_Q\) is directed downward with magnitude:
+      \[|\vec{V}_Q| = \frac{Vg(\rho_2 - \sigma_1)}{6\pi\eta_1 r}\]
+      Since \(\sigma_2 - \rho_1 = \rho_2 - \sigma_1\), taking the ratio of speeds gives:
+      \[\frac{|\vec{V}_P|}{|\vec{V}_Q|} = \frac{\eta_1}{\eta_2}\]
+      Because \(\vec{V}_P\) is upward and \(\vec{V}_Q\) is downward (opposite directions), their dot product is negative:
+      \[\vec{V}_P \cdot \vec{V}_Q &lt; 0\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct relationships are \(\frac{|\vec{V}_P|}{|\vec{V}_Q|} = \frac{\eta_1}{\eta_2}\) and \(\vec{V}_P \cdot \vec{V}_Q &lt; 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{|\vec{V}_P|}{|\vec{V}_Q|} = \frac{\eta_1}{\eta_2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{|\vec{V}_P|}{|\vec{V}_Q|} = \frac{\eta_2}{\eta_1}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\vec{V}_P \cdot \vec{V}_Q > 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\vec{V}_P \cdot \vec{V}_Q < 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION2_Q10 - Dimensional consistency of electromagnetic equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In terms of potential difference \(V\), electric current \(I\), permittivity \(\varepsilon_0\), permeability \(\mu_0\) and speed of light \(c\), the dimensionally correct equation(s) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The physical quantities are potential difference \(V\), electric current \(I\), vacuum permittivity \(\varepsilon_0\), vacuum permeability \(\mu_0\), and speed of light \(c\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All equations must have identical dimensions on both sides in the SI dimensional system.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The speed of light in vacuum is \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\).
+      The impedance of free space \(Z_0 = \sqrt{\frac{\mu_0}{\varepsilon_0}}\) has the dimensions of electrical resistance \([R] = [V / I]\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the dimensional equivalence \(\left[\frac{V}{I}\right] = \left[\sqrt{\frac{\mu_0}{\varepsilon_0}}\right]\), squaring both sides yields:
+      \[\left[\frac{V^2}{I^2}\right] = \left[\frac{\mu_0}{\varepsilon_0}\right] \implies [\mu_0 I^2] = [\varepsilon_0 V^2]\]
+      Thus, \(\mu_0 I^2 = \varepsilon_0 V^2\) is dimensionally correct.
+      Using \(c = \frac{1}{\sqrt{\mu_0 \varepsilon_0}}\), we can rewrite the impedance of free space as:
+      \[Z_0 = \sqrt{\frac{\mu_0}{\varepsilon_0}} = \frac{1}{\varepsilon_0 c} = \mu_0 c\]
+      Since \(\left[\frac{V}{I}\right] = [Z_0] = \left[\frac{1}{\varepsilon_0 c}\right]\), it follows that:
+      \[[I] = [\varepsilon_0 c V]\]
+      Thus, \(I = \varepsilon_0 c V\) is dimensionally correct.
+      For \(\varepsilon_0 I = \mu_0 V\), the ratio \(\frac{V}{I} = \frac{\varepsilon_0}{\mu_0} = \frac{1}{Z_0^2}\), which does not match the dimensions of \(Z_0\).
+      For \(\mu_0 c I = \varepsilon_0 V\), the ratio \(\frac{V}{I} = \frac{\mu_0 c}{\varepsilon_0} = \frac{Z_0}{\varepsilon_0}\), which also does not match the dimensions of \(Z_0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the dimensionally correct equations are \(\mu_0 I^2 = \varepsilon_0 V^2\) and \(I = \varepsilon_0 c V\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\mu_0 I^2 = \varepsilon_0 V^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\varepsilon_0 I = \mu_0 V\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(I = \varepsilon_0 c V\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu_0 c I = \varepsilon_0 V\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION1_MCQ_Q04 - Internal energy and speed of sound in ideal gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An ideal gas is in thermodynamic equilibrium. The number of degrees of freedom of a molecule of the gas is \(n\). The internal energy of one mole of the gas is \(U_n\) and the speed of sound in the gas is \(v_n\). At a fixed temperature and pressure, which of the following is the correct option?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An ideal gas at fixed temperature \(T\) and pressure \(P\) has \(n\) degrees of freedom per molecule. For one mole of the gas, \(U_n\) is its internal energy and \(v_n\) is the speed of sound in the gas.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>According to the equipartition theorem, each quadratic degree of freedom contributes \(\frac{1}{2}RT\) to the molar internal energy. The gas is treated as an ideal gas of molar mass \(M\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Molar internal energy: \(U_n = \frac{n}{2}RT\).
+2. Adiabatic index: \(\gamma_n = 1 + \frac{2}{n}\).
+3. Speed of sound in an ideal gas: \(v_n = \sqrt{\frac{\gamma_n RT}{M}} = \sqrt{\left(1 + \frac{2}{n}\right)\frac{RT}{M}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At fixed temperature \(T\):
+- As \(n\) increases, \(U_n = \frac{n}{2}RT\) increases strictly. Thus:
+\[U_3 < U_5 < U_6 < U_7\]
+- As \(n\) increases, \(\gamma_n = 1 + \frac{2}{n}\) decreases strictly (\(\gamma_3 = \frac{5}{3}\), \(\gamma_5 = \frac{7}{5}\), \(\gamma_6 = \frac{4}{3}\), \(\gamma_7 = \frac{9}{7}\)). Consequently, the speed of sound \(v_n \propto \sqrt{\gamma_n}\) decreases strictly with \(n\):
+\[v_3 > v_5 > v_6 > v_7\]
+Comparing \(n = 5\) and \(n = 7\), we simultaneously have \(v_5 > v_7\) and \(U_5 < U_7\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All other comparisons either reverse the inequality for \(v_n\) or reverse the inequality for \(U_n\). Hence, the correct relation is \(v_5 > v_7\) and \(U_5 < U_7\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_3 < v_6\) and \(U_3 > U_6\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_5 > v_3\) and \(U_3 > U_5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(v_5 > v_7\) and \(U_5 < U_7\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(v_6 < v_7\) and \(U_6 < U_7\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:kinetic-theory-of-gases</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION2_MULTIPLECORRECT_Q05 - Deflection of light wave in graded index slab</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A monochromatic light wave is incident normally on a glass slab of thickness \(d\), as shown in the figure. The refractive index of the slab increases linearly from \(n_1\) to \(n_2\) over the height \(h\). Which of the following statement(s) is(are) true about the light wave emerging out of the slab?</p>
+<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Monochromatic light wave incident normally on a glass slab of thickness d and height h with refractive index increasing linearly from n1 to n2" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A plane monochromatic light wave is incident normally on a glass slab of thickness \(d\) and height \(h\). The refractive index varies linearly with vertical height \(y\) from \(n_1\) at the bottom to \(n_2\) at the top, with \(n_2 > n_1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the incident wave propagate along the \(+x\) direction and the vertical height be along the \(+y\) direction, so \(n(y) = n_1 + \frac{n_2 - n_1}{h}y\). We assume the paraxial / small-deflection regime where the ray remains nearly horizontal inside the thin slab.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Huygens' principle (or optical path length), the optical path length through thickness \(d\) at height \(y\) is \(\text{OPL}(y) = n(y)d\). Because the upper part of the wavefront experiences a higher refractive index (\(n_2 > n_1\)), it travels slower and lags behind the lower part, causing the emerging wavefront to tilt upward.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The optical path difference between the top (\(y = h\)) and bottom (\(y = 0\)) of the beam after traversing thickness \(d\) is:
+\[\Delta(\text{OPL}) = (n_2 - n_1)d\]
+In air (\(n = 1\)) outside the slab, the lower portion of the wavefront advances ahead of the upper portion by a geometrical distance \(\Delta x = (n_2 - n_1)d\) over the vertical span \(h\).
+Therefore, the emerging wavefront—and hence its normal (the direction of propagation)—is deflected upward by an angle \(\theta\) satisfying:
+\[\tan\theta = \frac{\Delta x}{h} = \frac{(n_2 - n_1)d}{h} \implies \theta = \tan^{-1}\left[\frac{(n_2 - n_1)d}{h}\right]\]
+Notice that this deflection angle \(\theta\) depends only on the difference \((n_2 - n_1)\) (along with \(d\) and \(h\)), and not on the individual values of \(n_1\) and \(n_2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(n_2 = n_1\), the formula gives \(\theta = 0\), as expected for a uniform slab. Thus, the emerging wave deflects upward by \(\tan^{-1}\left[\frac{(n_2 - n_1)d}{h}\right]\), and the deflection angle depends only on \((n_2 - n_1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>It will deflect up by an angle \(\tan^{-1}\left[\frac{(n_2^2 - n_1^2)d}{2h}\right]\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>It will deflect up by an angle \(\tan^{-1}\left[\frac{(n_2 - n_1)d}{h}\right]\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>It will not deflect.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The deflection angle depends only on \((n_2 - n_1)\) and not on the individual values of \(n_1\) and \(n_2\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:wave-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION2_MULTIPLECORRECT_Q06 - Pure rolling of annular disk under horizontal impulse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An annular disk of mass \(M\), inner radius \(a\) and outer radius \(b\) is placed on a horizontal surface with coefficient of friction \(\mu\), as shown in the figure. At some time, an impulse \(J_0\hat{x}\) is applied at a height \(h\) above the center of the disk. If \(h = h_m\) then the disk rolls without slipping along the \(x\)-axis. Which of the following statement(s) is(are) correct?</p>
+<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Annular disk of inner radius a and outer radius b receiving horizontal impulse J0 at height h above center" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An annular disk of mass \(M\), inner radius \(a\), and outer radius \(b\) rests on a horizontal surface with friction coefficient \(\mu\). A horizontal impulse \(J_0\hat{x}\) is applied at height \(h\) above its center. At \(h = h_m\), the disk rolls without slipping immediately.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is along the \(+x\) direction, and clockwise rotation in the \(xz\)-plane corresponds to positive angular velocity \(\omega\) for forward rolling.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of an annular disk about its central symmetry axis: \(I = \frac{1}{2}M(a^2 + b^2)\).
+2. Impulse-momentum theorem: \(Mv = J_0\) (when no impulsive friction acts, i.e., for \(h = h_m\)).
+3. Angular impulse-momentum theorem about the center of mass: \(I\omega = J_0 h\).
+4. Pure rolling condition on a stationary horizontal surface: \(v = \omega b\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>When \(h = h_m\), no impulsive friction is needed at the contact point, so:
+\[v = \frac{J_0}{M}, \qquad \omega = \frac{J_0 h_m}{I} = \frac{J_0 h_m}{\frac{1}{2}M(a^2 + b^2)}\]
+Applying the pure rolling condition \(v = \omega b\):
+\[\frac{J_0}{M} = \frac{J_0 h_m b}{\frac{1}{2}M(a^2 + b^2)} \implies h_m = \frac{a^2 + b^2}{2b}\]
+Now we evaluate each physical limit and property:
+1. For \(\mu \neq 0\) and \(a \to 0\) (solid disk limit): \(h_m = \frac{0 + b^2}{2b} = \frac{b}{2}\).
+2. For \(\mu \neq 0\) and \(a \to b\) (thin ring limit): \(h_m = \frac{b^2 + b^2}{2b} = b\).
+3. For \(h = h_m\), the initial angular velocity is \(\omega = \frac{v}{b} = \frac{J_0}{Mb}\), which depends only on \(J_0\), \(M\), and \(b\), and is independent of the inner radius \(a\).
+4. For \(\mu = 0\) and \(h = 0\), the impulse passes through the center of mass, giving \(v = \frac{J_0}{M} \neq 0\) and \(\omega = 0\). With \(\mu = 0\), there is no friction force to produce a torque, so \(\omega\) remains \(0\) and the disk always slides without rolling.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four physical statements are satisfied: \(h_m \to b/2\) as \(a \to 0\), \(h_m \to b\) as \(a \to b\), the initial angular velocity at \(h = h_m\) is independent of \(a\), and for \(\mu = 0, h = 0\) the disk always slides without rolling.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>For \(\mu \neq 0\) and \(a\to 0,h_m = b / 2\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>For \(\mu \neq 0\) and \(a\to b,h_m = b\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>For \(h = h_m\), the initial angular velocity does not depend on the inner radius \(a\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>For \(\mu = 0\) and \(h = 0\), the wheel always slides without rolling.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION2_MULTIPLECORRECT_Q07 - Electromagnetic wave magnetic field and refractive index</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The electric field associated with an electromagnetic wave propagating in a dielectric medium is given by \(\vec{E} = 30(2\hat{x} + \hat{y})\sin \left[2\pi \left(5 \times 10^{14}t - \frac{10^7}{3}z\right)\right] \text{ V m}^{-1}\). Which of the following option(s) is(are) correct?</p>
+<p>[Given: The speed of light in vacuum, \(c = 3 \times 10^8 \text{ m s}^{-1}\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The electric field of the electromagnetic wave is:
+\[\vec{E} = 30(2\hat{x} + \hat{y})\sin\left[2\pi\left(5 \times 10^{14} t - \frac{10^7}{3}z\right)\right]\text{ V m}^{-1}\]
+and \(c = 3 \times 10^8\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing the phase with \(2\pi(\nu t - z/\lambda)\), the wave propagates along the \(+\hat{z}\) direction (\(\hat{k} = \hat{z}\)) in a non-magnetic dielectric medium.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Wave speed in the medium: \(v = \nu\lambda = \frac{\omega}{k}\).
+2. Refractive index: \(n = \frac{c}{v}\).
+3. Magnetic field of a plane electromagnetic wave: \(\vec{B} = \frac{1}{v}(\hat{k} \times \vec{E})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the phase \(2\pi\left(5 \times 10^{14} t - \frac{10^7}{3}z\right)\):
+\[\nu = 5 \times 10^{14}\text{ Hz}, \qquad \frac{1}{\lambda} = \frac{10^7}{3}\text{ m}^{-1} \implies \lambda = 3 \times 10^{-7}\text{ m}\]
+The speed of the wave in the medium is:
+\[v = \nu\lambda = (5 \times 10^{14})(3 \times 10^{-7}) = 1.5 \times 10^8\text{ m s}^{-1}\]
+Thus, the refractive index of the medium is:
+\[n = \frac{c}{v} = \frac{3 \times 10^8}{1.5 \times 10^8} = 2\]
+Next, compute the magnetic field \(\vec{B}\):
+\[\hat{z} \times (2\hat{x} + \hat{y}) = 2\hat{y} - \hat{x} = -\hat{x} + 2\hat{y}\]
+The amplitude prefactor is \(\frac{30}{v} = \frac{30}{1.5 \times 10^8} = 2 \times 10^{-7}\text{ Wb m}^{-2}\).
+Therefore:
+\[\vec{B} = 2 \times 10^{-7}(-\hat{x} + 2\hat{y})\sin\left[2\pi\left(5 \times 10^{14} t - \frac{10^7}{3}z\right)\right]\text{ Wb m}^{-2}\]
+So \(B_x = -2 \times 10^{-7}\sin\left[2\pi\left(5 \times 10^{14} t - \frac{10^7}{3}z\right)\right]\text{ Wb m}^{-2}\), while \(B_y = +4 \times 10^{-7}\sin[\dots]\text{ Wb m}^{-2}\).
+Finally, the polarization vector is along \(2\hat{x} + \hat{y}\), making an angle \(\theta = \tan^{-1}\left(\frac{1}{2}\right) \neq 30^\circ\) with the \(x\)-axis.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The direction \(\vec{E} \times \vec{B}\) points along \((2\hat{x} + \hat{y}) \times (-\hat{x} + 2\hat{y}) = 5\hat{z}\), confirming propagation in the \(+z\) direction. Thus, the correct statements are the expression for \(B_x\) and that the refractive index of the medium is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(B_x = -2 \times 10^{-7} \sin \left[2\pi \left(5 \times 10^{14} t - \frac{10^7}{3} z\right)\right] \text{ Wb m}^{-2}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(B_y = 2 \times 10^{-7} \sin \left[2\pi \left(5 \times 10^{14} t - \frac{10^7}{3} z\right)\right] \text{ Wb m}^{-2}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The wave is polarized in the \(xy\)-plane with polarization angle \(30^\circ\) with respect to the \(x\)-axis.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The refractive index of the medium is 2.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electromagnetic-waves</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION3_NUMERICAL_Q08 - Number of rotations of tossed spinning coin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin circular coin of mass 5 gm and radius \(4/3\text{ cm}\) is initially in a horizontal \(xy\)-plane. The coin is tossed vertically up (\(+z\) direction) by applying an impulse of \(\sqrt{\frac{\pi}{2}} \times 10^{-2}\text{ N-s}\) at a distance \(2/3\text{ cm}\) from its center. The coin spins about its diameter and moves along the \(+z\) direction. By the time the coin reaches back to its initial position, it completes \(n\) rotations. The value of \(n\) is ____.</p>
+<p>[Given: The acceleration due to gravity \(g = 10\text{ m s}^{-2}\)]</p>
+<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Thin circular coin of radius 4/3 cm receiving vertical impulse at 2/3 cm from center" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of coin \(m = 5\text{ gm} = 5 \times 10^{-3}\text{ kg}\), radius \(R = \frac{4}{3}\text{ cm} = \frac{4}{3} \times 10^{-2}\text{ m}\), impulse \(J = \sqrt{\frac{\pi}{2}} \times 10^{-2}\text{ N-s}\) applied vertically (\(+z\)) at distance \(d = \frac{2}{3}\text{ cm} = \frac{2}{3} \times 10^{-2}\text{ m}\) from the center, and \(g = 10\text{ m s}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected. The coin is modeled as a uniform thin circular disk spinning about a diameter with constant angular speed \(\omega\) during its flight.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Initial vertical velocity: \(v_z = \frac{J}{m}\).
+2. Time of flight to return to initial height: \(T = \frac{2v_z}{g} = \frac{2J}{mg}\).
+3. Moment of inertia of a thin circular disk about a diameter: \(I = \frac{1}{4}mR^2\).
+4. Angular impulse-momentum relation: \(Jd = I\omega \implies \omega = \frac{4Jd}{mR^2}\).
+5. Number of complete rotations: \(n = \frac{\omega T}{2\pi}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(T\) and \(\omega\) into the expression for \(n\):
+\[n = \frac{1}{2\pi} \left(\frac{4Jd}{mR^2}\right) \left(\frac{2J}{mg}\right) = \frac{4J^2 d}{\pi m^2 g R^2}\]
+Now substitute the numerical values in SI units:
+- \(J^2 = \frac{\pi}{2} \times 10^{-4}\text{ N}^2\text{s}^2\)
+- \(d = \frac{2}{3} \times 10^{-2}\text{ m}\)
+- \(m^2 = 25 \times 10^{-6}\text{ kg}^2\)
+- \(R^2 = \frac{16}{9} \times 10^{-4}\text{ m}^2\)
+- \(g = 10\text{ m s}^{-2}\)
+Evaluating:
+\[n = \frac{4 \times \left(\frac{\pi}{2} \times 10^{-4}\right) \times \left(\frac{2}{3} \times 10^{-2}\right)}{\pi \times (25 \times 10^{-6}) \times 10 \times \left(\frac{16}{9} \times 10^{-4}\right)} = \frac{\frac{4}{3} \times 10^{-6}}{\frac{4000}{9} \times 10^{-10}} = \frac{4}{3} \times \frac{9}{4000} \times 10^4 = \frac{3}{1000} \times 10^4 = 30\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\frac{[M L T^{-1}]^2 [L]}{[M]^2 [L T^{-2}] [L]^2} = \frac{M^2 L^3 T^{-2}}{M^2 L^3 T^{-2}} = 1\) (dimensionless). Thus, \(n = 30\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION3_NUMERICAL_Q09 - Speed of rectangular conducting loop near current carrying wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A rectangular conducting loop of length \(4\text{ cm}\) and width \(2\text{ cm}\) is in the \(xy\)-plane, as shown in the figure. It is being moved away from a thin and long conducting wire along the direction \(\frac{\sqrt{3}}{2}\hat{x} + \frac{1}{2}\hat{y}\) with a constant speed \(v\). The wire is carrying a steady current \(I = 10\text{ A}\) in the positive \(x\)-direction. A current of \(10\ \mu\text{A}\) flows through the loop when it is at a distance \(d = 4\text{ cm}\) from the wire. If the resistance of the loop is \(0.1\ \Omega\), then the value of \(v\) is ____ \(\text{m s}^{-1}\).</p>
+<p>[Given: The permeability of free space \(\mu_0 = 4\pi \times 10^{-7}\text{ N A}^{-2}\)]</p>
+<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Rectangular conducting loop of length 4 cm and width 2 cm moving near a long wire carrying 10 A" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Rectangular loop dimensions: length along \(y\) is \(L = 4\text{ cm} = 0.04\text{ m}\), width along \(x\) is \(w = 2\text{ cm} = 0.02\text{ m}\). Velocity is \(\vec{v} = v\left(\frac{\sqrt{3}}{2}\hat{x} + \frac{1}{2}\hat{y}\right)\). Wire current \(I = 10\text{ A}\) along \(+x\). At \(d = 4\text{ cm} = 0.04\text{ m}\), induced current \(i = 10\ \mu\text{A} = 10^{-5}\text{ A}\), loop resistance \(R = 0.1\ \Omega\), and \(\mu_0 = 4\pi \times 10^{-7}\text{ N A}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The magnetic field due to the infinite wire along the \(x\)-axis at distance \(y\) is \(\vec{B}(y) = \frac{\mu_0 I}{2\pi y}\hat{z}\), which is independent of \(x\). Hence, only the \(y\)-component of velocity \(v_y = \frac{v}{2}\) contributes to the change in magnetic flux (or motional EMF).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic flux through the loop at distance \(d\): \(\Phi = \int_{d}^{d+L} \frac{\mu_0 I}{2\pi y} w\,dy = \frac{\mu_0 I w}{2\pi}\ln\left(\frac{d+L}{d}\right)\).
+2. Magnitude of induced EMF by Faraday's Law: \(|\mathcal{E}| = \left|\frac{d\Phi}{dt}\right| = \frac{\mu_0 I w}{2\pi}\left(\frac{1}{d} - \frac{1}{d+L}\right)v_y = \frac{\mu_0 I w L}{2\pi d(d+L)} v_y\).
+3. Ohm's Law: \(|\mathcal{E}| = iR\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating \(|\mathcal{E}| = iR\):
+\[iR = \frac{\mu_0 I w L}{2\pi d(d+L)} \left(\frac{v}{2}\right)\]
+Substitute the given values:
+- \(iR = (10^{-5}\text{ A})(0.1\ \Omega) = 10^{-6}\text{ V}\)
+- \(\frac{\mu_0 I}{2\pi} = \frac{4\pi \times 10^{-7} \times 10}{2\pi} = 2 \times 10^{-6}\text{ T}\cdot\text{m}\)
+- \(w = 0.02\text{ m}\), \(L = 0.04\text{ m}\), \(d = 0.04\text{ m}\), \(d + L = 0.08\text{ m}\)
+Thus:
+\[10^{-6} = (2 \times 10^{-6}) \cdot \frac{0.02 \times 0.04}{0.04 \times 0.08} \cdot \frac{v}{2}\]
+Simplifying the geometrical factor \(\frac{0.02 \times 0.04}{0.04 \times 0.08} = \frac{0.02}{0.08} = \frac{1}{4}\):
+\[10^{-6} = (2 \times 10^{-6}) \cdot \frac{1}{4} \cdot \frac{v}{2} = \frac{v}{4} \times 10^{-6}\]
+Solving for \(v\):
+\[v = 4\text{ m s}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both sides have units of volts (\(10^{-6}\text{ V}\)) and the factor \(10^{-6}\) cancels cleanly. Thus, \(v = 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

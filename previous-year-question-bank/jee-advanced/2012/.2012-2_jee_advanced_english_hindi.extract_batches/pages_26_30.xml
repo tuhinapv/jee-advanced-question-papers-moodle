@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q49 - Counting binary digit numbers without consecutive zeros</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 49 and 50:</strong></p><p>Let \(a_n\) denote the number of all \(n\)-digit positive integers formed by the digits \(0, 1\) or both such that no consecutive digits in them are \(0\). Let \(b_n =\) the number of such \(n\)-digit integers ending with digit \(1\) and \(c_n =\) the number of such \(n\)-digit integers ending with digit \(0\).</p><p>The value of \(b_6\) is</p><hr/><p><strong>प्रश्न 49 और 50 के लिए अनुच्छेद:</strong></p><p>माना \(a_n\) अंकों \(0, 1\) या दोनों से बनी उन सभी \(n\)-अंकीय धनात्मक पूर्णांक संख्याओं की संख्या को निरूपित करता है जिनमें कोई भी दो क्रमागत अंक \(0\) नहीं हैं। माना \(b_n =\) अंक \(1\) पर समाप्त होने वाली ऐसी \(n\)-अंकीय पूर्णांक संख्याओं की संख्या तथा \(c_n =\) अंक \(0\) पर समाप्त होने वाली ऐसी \(n\)-अंकीय पूर्णांक संख्याओं की संख्या है।</p><p>\(b_6\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_n\) is the number of valid \(n\)-digit positive integers using digits \(\{0, 1\}\) with no two consecutive \(0\)'s. Since it is an \(n\)-digit positive integer, the first digit must be \(1\). \(b_n\) and \(c_n\) are the counts ending in \(1\) and \(0\), respectively, so \(a_n = b_n + c_n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(n \ge 2\), a valid \(n\)-digit string is formed by appending \(1\) to any valid \((n-1)\)-digit string, or appending \(0\) to any valid \((n-1)\)-digit string that ends in \(1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Recurrence relations for \(n \ge 2\):<br/>\[b_n = a_{n-1} = b_{n-1} + c_{n-1}, \qquad c_n = b_{n-1}\]<br/>Thus, \(b_n = b_{n-1} + b_{n-2}\) for \(n \ge 3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n = 1\): the only valid 1-digit positive integer is \(1\), so \(b_1 = 1\), \(c_1 = 0\).<br/>For \(n = 2\): valid numbers are \(11\) and \(10\), so \(b_2 = 1\), \(c_2 = 1\).<br/>Using \(b_n = b_{n-1} + b_{n-2}\):<br/>\[b_3 = b_2 + b_1 = 1 + 1 = 2\]<br/>\[b_4 = b_3 + b_2 = 2 + 1 = 3\]<br/>\[b_5 = b_4 + b_3 = 3 + 2 = 5\]<br/>\[b_6 = b_5 + b_4 = 5 + 3 = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(b_n\) follows the Fibonacci sequence \(1, 1, 2, 3, 5, 8, \ldots\). Thus, \(b_6 = 8\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(a_n\) अंकों \(\{0, 1\}\) से बनी उन सभी \(n\)-अंकीय धनात्मक पूर्णांक संख्याओं की संख्या है जिनमें दो क्रमागत \(0\) नहीं हैं। चूँकि यह \(n\)-अंकीय धनात्मक पूर्णांक है, पहला अंक \(1\) होना चाहिए। \(b_n\) और \(c_n\) क्रमशः \(1\) और \(0\) पर समाप्त होने वाली संख्याएँ हैं, अतः \(a_n = b_n + c_n\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(n \ge 2\) के लिए, कोई भी मान्य \(n\)-अंकीय संख्या या तो किसी मान्य \((n-1)\)-अंकीय संख्या के अंत में \(1\) जोड़कर, या \(1\) पर समाप्त होने वाली मान्य \((n-1)\)-अंकीय संख्या के अंत में \(0\) जोड़कर बनाई जाती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(n \ge 2\) के लिए पुनरावृत्ति संबंध:<br/>\[b_n = a_{n-1} = b_{n-1} + c_{n-1}, \qquad c_n = b_{n-1}\]<br/>अतः \(n \ge 3\) के लिए \(b_n = b_{n-1} + b_{n-2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(n = 1\) के लिए: एकमात्र मान्य संख्या \(1\) है, अतः \(b_1 = 1\), \(c_1 = 0\)।<br/>\(n = 2\) के लिए: मान्य संख्याएँ \(11\) और \(10\) हैं, अतः \(b_2 = 1\), \(c_2 = 1\)।<br/>\(b_n = b_{n-1} + b_{n-2}\) का उपयोग करने पर:<br/>\[b_3 = 1 + 1 = 2, \quad b_4 = 2 + 1 = 3, \quad b_5 = 3 + 2 = 5, \quad b_6 = 5 + 3 = 8\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(b_n\) फिबोनाची अनुक्रम \(1, 1, 2, 3, 5, 8, \ldots\) का अनुसरण करता है। अतः \(b_6 = 8\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>8</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>9</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>11</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q50 - Recurrence relation for valid binary digit integers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 49 and 50:</strong></p><p>Let \(a_n\) denote the number of all \(n\)-digit positive integers formed by the digits \(0, 1\) or both such that no consecutive digits in them are \(0\). Let \(b_n =\) the number of such \(n\)-digit integers ending with digit \(1\) and \(c_n =\) the number of such \(n\)-digit integers ending with digit \(0\).</p><p>Which of the following is correct?</p><hr/><p><strong>प्रश्न 49 और 50 के लिए अनुच्छेद:</strong></p><p>माना \(a_n\) अंकों \(0, 1\) या दोनों से बनी उन सभी \(n\)-अंकीय धनात्मक पूर्णांक संख्याओं की संख्या को निरूपित करता है जिनमें कोई भी दो क्रमागत अंक \(0\) नहीं हैं। माना \(b_n =\) अंक \(1\) पर समाप्त होने वाली ऐसी \(n\)-अंकीय पूर्णांक संख्याओं की संख्या तथा \(c_n =\) अंक \(0\) पर समाप्त होने वाली ऐसी \(n\)-अंकीय पूर्णांक संख्याओं की संख्या है।</p><p>निम्नलिखित में से कौन-सा सही है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_n = b_n + c_n\), where \(b_n\) counts valid \(n\)-digit integers ending in \(1\) and \(c_n\) counts those ending in \(0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every valid \(n\)-digit number either ends in \(1\) (preceded by any valid \((n-1)\)-digit number) or ends in \(0\) (preceded by \(1\), which itself is preceded by any valid \((n-2)\)-digit number, for \(n \ge 3\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(b_n = a_{n-1}\) and \(c_n = b_{n-1} = a_{n-2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(b_n = a_{n-1}\) and \(c_n = a_{n-2}\) into \(a_n = b_n + c_n\):<br/>\[a_n = a_{n-1} + a_{n-2}\]<br/>Setting \(n = 17\):<br/>\[a_{17} = a_{16} + a_{15}\]<br/>Also note: \(c_{17} = b_{16} = c_{16} + b_{15} = c_{16} + c_{15}\), \(b_{17} = a_{16} = b_{16} + c_{16}\), and \(a_{17} = b_{17} + c_{17} = a_{16} + b_{16} \neq c_{17} + b_{16}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Hence, \(a_{17} = a_{16} + a_{15}\) is correct.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(a_n = b_n + c_n\), जहाँ \(b_n\) अंक \(1\) पर समाप्त होने वाली और \(c_n\) अंक \(0\) पर समाप्त होने वाली मान्य \(n\)-अंकीय संख्याओं की संख्या है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रत्येक मान्य \(n\)-अंकीय संख्या या तो \(1\) पर समाप्त होती है (जिससे पहले कोई भी मान्य \((n-1)\)-अंकीय संख्या हो सकती है) या \(0\) पर समाप्त होती है (जिससे ठीक पहले \(1\) और उससे पहले कोई भी मान्य \((n-2)\)-अंकीय संख्या हो सकती है, \(n \ge 3\) के लिए)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(b_n = a_{n-1}\) तथा \(c_n = b_{n-1} = a_{n-2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(a_n = b_n + c_n\) में \(b_n = a_{n-1}\) तथा \(c_n = a_{n-2}\) रखने पर:<br/>\[a_n = a_{n-1} + a_{n-2}\]<br/>\(n = 17\) रखने पर:<br/>\[a_{17} = a_{16} + a_{15}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(a_{17} = a_{16} + a_{15}\) सही है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_{17} = a_{16} + a_{15}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(c_{17} \neq c_{16} + c_{15}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(b_{17} \neq b_{16} + c_{16}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a_{17} = c_{17} + b_{16}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q51 - Monotonicity of integral function g(x)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 51 and 52:</strong></p><p>Let \(f(x) = (1 - x)^2 \sin^2 x + x^2\) for all \(x \in \mathbb{R}\), and let \(g(x) = \int_1^x \left(\frac{2(t-1)}{t+1} - \ln t\right) f(t)\,dt\) for all \(x \in (1, \infty)\).</p><p>Which of the following is true?</p><hr/><p><strong>प्रश्न 51 और 52 के लिए अनुच्छेद:</strong></p><p>माना सभी \(x \in \mathbb{R}\) के लिए \(f(x) = (1 - x)^2 \sin^2 x + x^2\), तथा सभी \(x \in (1, \infty)\) के लिए \(g(x) = \int_1^x \left(\frac{2(t-1)}{t+1} - \ln t\right) f(t)\,dt\) है।</p><p>निम्नलिखित में से कौन-सा सत्य है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = (1 - x)^2\sin^2 x + x^2\) for \(x \in \mathbb{R}\), and \(g(x) = \int_1^x \left(\frac{2(t-1)}{t+1} - \ln t\right) f(t)\,dt\) for \(x \in (1, \infty)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>To determine where \(g(x)\) is increasing or decreasing, we examine the sign of its derivative \(g'(x)\) on \((1, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus (Leibniz rule):<br/>\[g'(x) = \left(\frac{2(x-1)}{x+1} - \ln x\right) f(x)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, for \(x \in (1, \infty)\), \((1 - x)^2\sin^2 x \ge 0\) and \(x^2 > 1 > 0\), so \(f(x) > 0\).<br/>Next, define \(h(x) = \frac{2(x-1)}{x+1} - \ln x = 2 - \frac{4}{x+1} - \ln x\) for \(x \ge 1\).<br/>Note that \(h(1) = 0 - \ln 1 = 0\).<br/>Differentiate \(h(x)\):<br/>\[h'(x) = \frac{4}{(x+1)^2} - \frac{1}{x} = \frac{4x - (x+1)^2}{x(x+1)^2} = -\frac{(x-1)^2}{x(x+1)^2} < 0 \quad \text{for all } x > 1\]<br/>Since \(h(1) = 0\) and \(h'(x) < 0\) on \((1, \infty)\), we have \(h(x) < 0\) for all \(x \in (1, \infty)\).<br/>Therefore, \(g'(x) = h(x)f(x) < 0\) for all \(x \in (1, \infty)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(g'(x) < 0\) everywhere on \((1, \infty)\), \(g\) is strictly decreasing on \((1, \infty)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x \in \mathbb{R}\) के लिए \(f(x) = (1 - x)^2\sin^2 x + x^2\), तथा \(x \in (1, \infty)\) के लिए \(g(x) = \int_1^x \left(\frac{2(t-1)}{t+1} - \ln t\right) f(t)\,dt\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(g(x)\) के वर्धमान या ह्रासमान होने की जाँच करने के लिए हम \((1, \infty)\) पर इसके अवकलज \(g'(x)\) के चिह्न का परीक्षण करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कलन के मूलभूत प्रमेय (लाइबनिट्ज़ नियम) से:<br/>\[g'(x) = \left(\frac{2(x-1)}{x+1} - \ln x\right) f(x)\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, \(x \in (1, \infty)\) के लिए \((1 - x)^2\sin^2 x \ge 0\) और \(x^2 > 1 > 0\), अतः \(f(x) > 0\) है।<br/>अब \(x \ge 1\) के लिए \(h(x) = \frac{2(x-1)}{x+1} - \ln x = 2 - \frac{4}{x+1} - \ln x\) मानें।<br/>यहाँ \(h(1) = 0 - \ln 1 = 0\) है।<br/>\(h(x)\) का अवकलन करने पर:<br/>\[h'(x) = \frac{4}{(x+1)^2} - \frac{1}{x} = \frac{4x - (x+1)^2}{x(x+1)^2} = -\frac{(x-1)^2}{x(x+1)^2} < 0 \quad (\forall\, x > 1)\]<br/>चूँकि \(h(1) = 0\) और \((1, \infty)\) पर \(h'(x) < 0\), अतः सभी \(x \in (1, \infty)\) के लिए \(h(x) < 0\) है।<br/>इसलिए सभी \(x \in (1, \infty)\) के लिए \(g'(x) = h(x)f(x) < 0\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \((1, \infty)\) पर सर्वत्र \(g'(x) < 0\) है, अतः \(g\), \((1, \infty)\) पर ह्रासमान है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g\) is increasing on \((1, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g\) is decreasing on \((1, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g\) is increasing on \((1, 2)\) and decreasing on \((2, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g\) is decreasing on \((1, 2)\) and increasing on \((2, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q52 - Existence of real roots for equations involving f(x)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 51 and 52:</strong></p><p>Let \(f(x) = (1 - x)^2 \sin^2 x + x^2\) for all \(x \in \mathbb{R}\), and let \(g(x) = \int_1^x \left(\frac{2(t-1)}{t+1} - \ln t\right) f(t)\,dt\) for all \(x \in (1, \infty)\).</p><p>Consider the statements:</p><p><strong>P</strong>: There exists some \(x \in \mathbb{R}\) such that \(f(x) + 2x = 2(1 + x^2)\)</p><p><strong>Q</strong>: There exists some \(x \in \mathbb{R}\) such that \(2f(x) + 1 = 2x(1 + x)\)</p><p>Then</p><hr/><p><strong>प्रश्न 51 और 52 के लिए अनुच्छेद:</strong></p><p>माना सभी \(x \in \mathbb{R}\) के लिए \(f(x) = (1 - x)^2 \sin^2 x + x^2\), तथा सभी \(x \in (1, \infty)\) के लिए \(g(x) = \int_1^x \left(\frac{2(t-1)}{t+1} - \ln t\right) f(t)\,dt\) है।</p><p>निम्नलिखित कथनों पर विचार करें:</p><p><strong>P</strong>: किसी \(x \in \mathbb{R}\) का अस्तित्व इस प्रकार है कि \(f(x) + 2x = 2(1 + x^2)\)</p><p><strong>Q</strong>: किसी \(x \in \mathbb{R}\) का अस्तित्व इस प्रकार है कि \(2f(x) + 1 = 2x(1 + x)\)</p><p>तब</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = (1 - x)^2\sin^2 x + x^2\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the bound \(0 \le \sin^2 x \le 1\) for all \(x \in \mathbb{R}\) and the Intermediate Value Theorem for continuous functions.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(\phi(x)\) is continuous on \([a, b]\) and \(\phi(a)\phi(b) < 0\), then \(\phi(x) = 0\) has at least one root in \((a, b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Checking the first statement:</strong><br/>\[f(x) + 2x = 2(1 + x^2) \iff (1 - x)^2\sin^2 x + x^2 + 2x = 2 + 2x^2\]<br/>\[\iff (1 - x)^2\sin^2 x = x^2 - 2x + 2 = (1 - x)^2 + 1\]<br/>Since \(\sin^2 x \le 1\) and \((1 - x)^2 \ge 0\), we always have \((1 - x)^2\sin^2 x \le (1 - x)^2 < (1 - x)^2 + 1\). Thus, no real \(x\) satisfies this equation, so the first statement is false.<br/><br/>2. <strong>Checking the second statement:</strong><br/>\[2f(x) + 1 = 2x(1 + x) \iff 2(1 - x)^2\sin^2 x + 2x^2 + 1 = 2x + 2x^2\]<br/>\[\iff 2(1 - x)^2\sin^2 x = 2x - 1\]<br/>Let \(\phi(x) = 2(1 - x)^2\sin^2 x - 2x + 1\), which is continuous on \(\mathbb{R}\).<br/>At \(x = \frac{1}{2}\): \(\phi\left(\frac{1}{2}\right) = 2\left(\frac{1}{4}\right)\sin^2\left(\frac{1}{2}\right) - 1 + 1 = \frac{1}{2}\sin^2\left(\frac{1}{2}\right) > 0\).<br/>At \(x = 1\): \(\phi(1) = 0 - 2 + 1 = -1 < 0\).<br/>By the Intermediate Value Theorem, there exists \(x \in \left(\frac{1}{2}, 1\right)\) such that \(\phi(x) = 0\). Hence, the second statement is true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, statement P is false and statement Q is true.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(f(x) = (1 - x)^2\sin^2 x + x^2\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम सभी \(x \in \mathbb{R}\) के लिए असमिका \(0 \le \sin^2 x \le 1\) तथा सतत फलनों के लिए मध्यवर्ती मान प्रमेय का उपयोग करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि \(\phi(x)\), \([a, b]\) पर सतत है और \(\phi(a)\phi(b) < 0\), तो \((a, b)\) में \(\phi(x) = 0\) का कम से कम एक मूल होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <strong>प्रथम कथन (P) की जाँच:</strong><br/>\[f(x) + 2x = 2(1 + x^2) \iff (1 - x)^2\sin^2 x = (1 - x)^2 + 1\]<br/>चूँकि \(\sin^2 x \le 1\) और \((1 - x)^2 \ge 0\), सदैव \((1 - x)^2\sin^2 x \le (1 - x)^2 < (1 - x)^2 + 1\) होता है। अतः कोई वास्तविक \(x\) इसे संतुष्ट नहीं करता; कथन P असत्य है।<br/><br/>2. <strong>द्वितीय कथन (Q) की जाँच:</strong><br/>\[2f(x) + 1 = 2x(1 + x) \iff 2(1 - x)^2\sin^2 x = 2x - 1\]<br/>माना \(\phi(x) = 2(1 - x)^2\sin^2 x - 2x + 1\), जो \(\mathbb{R}\) पर सतत है।<br/>\(x = \frac{1}{2}\) पर: \(\phi\left(\frac{1}{2}\right) = \frac{1}{2}\sin^2\left(\frac{1}{2}\right) > 0\)।<br/>\(x = 1\) पर: \(\phi(1) = -1 < 0\)।<br/>मध्यवर्ती मान प्रमेय से \(\left(\frac{1}{2}, 1\right)\) में एक \(x\) का अस्तित्व है जहाँ \(\phi(x) = 0\)। अतः कथन Q सत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः कथन P असत्य है और कथन Q सत्य है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>both <strong>P</strong> and <strong>Q</strong> are true</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p><strong>P</strong> is true and <strong>Q</strong> is false</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><strong>P</strong> is false and <strong>Q</strong> is true</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>both <strong>P</strong> and <strong>Q</strong> are false</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:statement-based-2</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q53 - Equation of perpendicular tangent to second circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 53 and 54:</strong></p><p>A tangent \(PT\) is drawn to the circle \(x^2 + y^2 = 4\) at the point \(P(\sqrt{3}, 1)\). A straight line \(L\), perpendicular to \(PT\) is a tangent to the circle \((x - 3)^2 + y^2 = 1\).</p><p>A possible equation of \(L\) is</p><hr/><p><strong>प्रश्न 53 और 54 के लिए अनुच्छेद:</strong></p><p>वृत्त \(x^2 + y^2 = 4\) के बिंदु \(P(\sqrt{3}, 1)\) पर एक स्पर्श रेखा \(PT\) खींची गई है। \(PT\) के लंबवत एक सरल रेखा \(L\), वृत्त \((x - 3)^2 + y^2 = 1\) की स्पर्श रेखा है।</p><p>\(L\) का एक संभावित समीकरण है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle 1: \(x^2 + y^2 = 4\), point \(P(\sqrt{3}, 1)\) on it.<br/>Tangent \(PT\) at \(P\), and line \(L \perp PT\) is tangent to Circle 2: \((x - 3)^2 + y^2 = 1\) (centre \((3, 0)\), radius \(r_2 = 1\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line is tangent to a circle if and only if the perpendicular distance from the centre of the circle to the line equals the radius.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Tangent to \(x^2 + y^2 = a^2\) at \((x_1, y_1)\) is \(xx_1 + yy_1 = a^2\).<br/>A line perpendicular to \(ax + by + c = 0\) has the form \(bx - ay + k = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equation of tangent \(PT\) at \(P(\sqrt{3}, 1)\) to \(x^2 + y^2 = 4\):<br/>\[\sqrt{3}x + y = 4\]<br/>Since \(L \perp PT\), the equation of \(L\) has the form:<br/>\[x - \sqrt{3}y + k = 0\]<br/>Because \(L\) is tangent to \((x - 3)^2 + y^2 = 1\), its distance from \((3, 0)\) is \(1\):<br/>\[\frac{|3 - 0 + k|}{\sqrt{1^2 + (-\sqrt{3})^2}} = 1 \implies \frac{|3 + k|}{2} = 1 \implies |3 + k| = 2\]<br/>Thus, \(3 + k = \pm 2 \implies k = -1\) or \(k = -5\).<br/>So the possible equations of \(L\) are \(x - \sqrt{3}y = 1\) and \(x - \sqrt{3}y = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(x - \sqrt{3}y = 1\): its slope is \(\frac{1}{\sqrt{3}}\), perpendicular to \(PT\) (slope \(-\sqrt{3}\)), and its distance from \((3, 0)\) is \(\frac{|3 - 1|}{2} = 1\). Thus, a possible equation of \(L\) is \(x - \sqrt{3}y = 1\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त 1: \(x^2 + y^2 = 4\), इस पर स्थित बिंदु \(P(\sqrt{3}, 1)\) है।<br/>\(P\) पर स्पर्श रेखा \(PT\) है, और \(PT\) के लंबवत रेखा \(L\), वृत्त 2: \((x - 3)^2 + y^2 = 1\) (केंद्र \((3, 0)\), त्रिज्या \(r_2 = 1\)) की स्पर्श रेखा है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई रेखा किसी वृत्त की स्पर्श रेखा तभी होती है जब वृत्त के केंद्र से रेखा की लंबवत दूरी त्रिज्या के बराबर हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(x^2 + y^2 = a^2\) पर \((x_1, y_1)\) पर स्पर्श रेखा: \(xx_1 + yy_1 = a^2\)।<br/>\(ax + by + c = 0\) के लंबवत रेखा का रूप: \(bx - ay + k = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x^2 + y^2 = 4\) के बिंदु \(P(\sqrt{3}, 1)\) पर स्पर्श रेखा \(PT\) का समीकरण:<br/>\[\sqrt{3}x + y = 4\]<br/>चूँकि \(L \perp PT\), अतः \(L\) का समीकरण होगा:<br/>\[x - \sqrt{3}y + k = 0\]<br/>चूँकि \(L\), \((x - 3)^2 + y^2 = 1\) को स्पर्श करती है, केंद्र \((3, 0)\) से इसकी दूरी \(1\) है:<br/>\[\frac{|3 - 0 + k|}{\sqrt{1^2 + (-\sqrt{3})^2}} = 1 \implies \frac{|3 + k|}{2} = 1 \implies |3 + k| = 2\]<br/>अतः \(3 + k = \pm 2 \implies k = -1\) या \(k = -5\)।<br/>इसलिए \(L\) के संभावित समीकरण \(x - \sqrt{3}y = 1\) और \(x - \sqrt{3}y = 5\) हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x - \sqrt{3}y = 1\) की प्रवणता \(\frac{1}{\sqrt{3}}\) है (जो \(PT\) की प्रवणता \(-\sqrt{3}\) के लंबवत है) और \((3, 0)\) से इसकी दूरी \(1\) है। अतः \(L\) का एक संभावित समीकरण \(x - \sqrt{3}y = 1\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x - \sqrt{3}y = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x + \sqrt{3}y = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x - \sqrt{3}y = -1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x + \sqrt{3}y = 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q54 - Common tangent of two externally touching circles</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 53 and 54:</strong></p><p>A tangent \(PT\) is drawn to the circle \(x^2 + y^2 = 4\) at the point \(P(\sqrt{3}, 1)\). A straight line \(L\), perpendicular to \(PT\) is a tangent to the circle \((x - 3)^2 + y^2 = 1\).</p><p>A common tangent of the two circles is</p><hr/><p><strong>प्रश्न 53 और 54 के लिए अनुच्छेद:</strong></p><p>वृत्त \(x^2 + y^2 = 4\) के बिंदु \(P(\sqrt{3}, 1)\) पर एक स्पर्श रेखा \(PT\) खींची गई है। \(PT\) के लंबवत एक सरल रेखा \(L\), वृत्त \((x - 3)^2 + y^2 = 1\) की स्पर्श रेखा है।</p><p>दोनों वृत्तों की एक उभयनिष्ठ स्पर्श रेखा है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle 1: \(x^2 + y^2 = 4\), centre \(C_1(0, 0)\), radius \(r_1 = 2\).<br/>Circle 2: \((x - 3)^2 + y^2 = 1\), centre \(C_2(3, 0)\), radius \(r_2 = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line \(ax + by + c = 0\) is a common tangent to both circles if and only if its perpendicular distance from \(C_1\) is \(r_1 = 2\) and from \(C_2\) is \(r_2 = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance between centres \(C_1 C_2 = 3 = r_1 + r_2\), so the circles touch externally at \((2, 0)\). The direct common tangents pass through the external centre of similitude \(S\), which divides \(C_1 C_2\) externally in the ratio \(r_1 : r_2 = 2 : 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the external centre of similitude \(S\):<br/>\[S = \left(\frac{2(3) - 1(0)}{2 - 1}, \frac{2(0) - 1(0)}{2 - 1}\right) = (6, 0)\]<br/>Let a direct common tangent through \((6, 0)\) be \(y = m(x - 6)\), or \(mx - y - 6m = 0\).<br/>Its distance from \(C_1(0, 0)\) must equal \(r_1 = 2\):<br/>\[\frac{|-6m|}{\sqrt{m^2 + 1}} = 2 \implies 36m^2 = 4(m^2 + 1) \implies 32m^2 = 4 \implies m^2 = \frac{1}{8} \implies m = \pm\frac{1}{2\sqrt{2}}\]<br/>Taking \(m = -\frac{1}{2\sqrt{2}}\):<br/>\[-\frac{1}{2\sqrt{2}}x - y + \frac{6}{2\sqrt{2}} = 0 \implies x + 2\sqrt{2}y = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Distance from \((0, 0)\) to \(x + 2\sqrt{2}y - 6 = 0\) is \(\frac{6}{\sqrt{1 + 8}} = 2 = r_1\); distance from \((3, 0)\) is \(\frac{|3 - 6|}{3} = 1 = r_2\). Thus, \(x + 2\sqrt{2}y = 6\) is a common tangent.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त 1: \(x^2 + y^2 = 4\), केंद्र \(C_1(0, 0)\), त्रिज्या \(r_1 = 2\)।<br/>वृत्त 2: \((x - 3)^2 + y^2 = 1\), केंद्र \(C_2(3, 0)\), त्रिज्या \(r_2 = 1\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई रेखा \(ax + by + c = 0\) दोनों वृत्तों की उभयनिष्ठ स्पर्श रेखा तभी होती है जब \(C_1\) से इसकी लंबवत दूरी \(r_1 = 2\) और \(C_2\) से \(r_2 = 1\) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>केंद्रों के बीच की दूरी \(C_1 C_2 = 3 = r_1 + r_2\), अतः दोनों वृत्त बाह्यतः \((2, 0)\) पर स्पर्श करते हैं। अनुस्पर्शी उभयनिष्ठ स्पर्श रेखाएँ बाह्य समरूपता केंद्र \(S\) से गुजरती हैं, जो \(C_1 C_2\) को \(r_1 : r_2 = 2 : 1\) के अनुपात में बाह्यतः विभाजित करता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>बाह्य समरूपता केंद्र \(S\):<br/>\[S = \left(\frac{2(3) - 1(0)}{2 - 1}, 0\right) = (6, 0)\]<br/>\((6, 0)\) से गुजरने वाली रेखा \(mx - y - 6m = 0\) की \(C_1(0, 0)\) से दूरी \(2\) रखने पर:<br/>\[\frac{|-6m|}{\sqrt{m^2 + 1}} = 2 \implies 36m^2 = 4m^2 + 4 \implies m^2 = \frac{1}{8} \implies m = \pm\frac{1}{2\sqrt{2}}\]<br/>\(m = -\frac{1}{2\sqrt{2}}\) लेने पर:<br/>\[x + 2\sqrt{2}y = 6\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\((0, 0)\) से \(x + 2\sqrt{2}y - 6 = 0\) की दूरी \(\frac{6}{3} = 2\) तथा \((3, 0)\) से दूरी \(\frac{3}{3} = 1\) है। अतः \(x + 2\sqrt{2}y = 6\) एक उभयनिष्ठ स्पर्श रेखा है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x = 4\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y = 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x + \sqrt{3}y = 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x + 2\sqrt{2}y = 6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q55 - Continuity of piecewise trigonometric function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For every integer \(n\), let \(a_n\) and \(b_n\) be real numbers. Let function \(f: \mathbb{R} \to \mathbb{R}\) be given by</p><p>\[f(x) = \begin{cases} a_n + \sin \pi x, & \text{for } x \in [2n, 2n+1] \\ b_n + \cos \pi x, & \text{for } x \in (2n-1, 2n) \end{cases}, \text{ for all integers } n.\]</p><p>If \(f\) is continuous, then which of the following hold(s) for all \(n\)?</p><hr/><p>प्रत्येक पूर्णांक \(n\) के लिए, माना \(a_n\) और \(b_n\) वास्तविक संख्याएँ हैं। माना फलन \(f: \mathbb{R} \to \mathbb{R}\) निम्न प्रकार परिभाषित है:</p><p>\[f(x) = \begin{cases} a_n + \sin \pi x, & x \in [2n, 2n+1] \text{ के लिए} \\ b_n + \cos \pi x, & x \in (2n-1, 2n) \text{ के लिए} \end{cases}, \text{ सभी पूर्णांकों } n \text{ के लिए।}\]</p><p>यदि \(f\) सतत है, तो सभी \(n\) के लिए निम्नलिखित में से कौन-सा/से सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = a_n + \sin\pi x\) on \([2n, 2n+1]\) and \(f(x) = b_n + \cos\pi x\) on \((2n-1, 2n)\) for every integer \(n\). The function \(f\) is continuous on \(\mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each piece is continuous on the interior of its interval; thus continuity on \(\mathbb{R}\) requires left-hand and right-hand limits to match the function value at every integer \(x = 2n\) and \(x = 2n - 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any integer \(n\): \(\sin(2n\pi) = 0\), \(\cos(2n\pi) = 1\), \(\sin((2n-1)\pi) = 0\), and \(\cos((2n-1)\pi) = -1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Continuity at \(x = 2n\):<br/>\[\lim_{x \to 2n^-} f(x) = b_n + \cos(2n\pi) = b_n + 1\]<br/>\[f(2n) = \lim_{x \to 2n^+} f(x) = a_n + \sin(2n\pi) = a_n\]<br/>Equating these gives:<br/>\[a_n = b_n + 1 \implies a_n - b_n = 1\]<br/>2. Continuity at \(x = 2n - 1\):<br/>On the interval \([2(n-1), 2(n-1)+1] = [2n-2, 2n-1]\), \(f(x) = a_{n-1} + \sin\pi x\). Thus:<br/>\[f(2n-1) = \lim_{x \to (2n-1)^-} f(x) = a_{n-1} + \sin((2n-1)\pi) = a_{n-1}\]<br/>\[\lim_{x \to (2n-1)^+} f(x) = b_n + \cos((2n-1)\pi) = b_n - 1\]<br/>Equating these gives:<br/>\[a_{n-1} = b_n - 1 \implies a_{n-1} - b_n = -1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note also that \(a_{n-1} - b_{n-1} = 1 \neq 0\) and \(a_n - b_{n+1} = -1 \neq 1\). Hence, \(a_n - b_n = 1\) and \(a_{n-1} - b_n = -1\) hold for all \(n\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रत्येक पूर्णांक \(n\) के लिए, \([2n, 2n+1]\) पर \(f(x) = a_n + \sin\pi x\) तथा \((2n-1, 2n)\) पर \(f(x) = b_n + \cos\pi x\) है। फलन \(f\), \(\mathbb{R}\) पर सतत है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रत्येक खंड अपने अंतराल के आंतरिक भाग में सतत है; अतः \(\mathbb{R}\) पर सांतत्य के लिए प्रत्येक पूर्णांक \(x = 2n\) और \(x = 2n - 1\) पर बाएँ और दाएँ पक्ष की सीमाएँ बराबर होनी चाहिए।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>किसी भी पूर्णांक \(n\) के लिए: \(\sin(2n\pi) = 0\), \(\cos(2n\pi) = 1\), \(\sin((2n-1)\pi) = 0\), तथा \(\cos((2n-1)\pi) = -1\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(x = 2n\) पर सांतत्य:<br/>\[\lim_{x \to 2n^-} f(x) = b_n + 1, \qquad \lim_{x \to 2n^+} f(x) = a_n\]<br/>अतः \(a_n - b_n = 1\)।<br/>2. \(x = 2n - 1\) पर सांतत्य:<br/>अंतराल \([2n-2, 2n-1]\) पर \(f(x) = a_{n-1} + \sin\pi x\) है। अतः:<br/>\[\lim_{x \to (2n-1)^-} f(x) = a_{n-1}, \qquad \lim_{x \to (2n-1)^+} f(x) = b_n - 1\]<br/>अतः \(a_{n-1} - b_n = -1\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>इसलिए, सभी \(n\) के लिए \(a_n - b_n = 1\) तथा \(a_{n-1} - b_n = -1\) सत्य हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a_{n-1} - b_{n-1} = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a_n - b_n = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a_n - b_{n+1} = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a_{n-1} - b_n = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q56 - Extrema and monotonicity of integral function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(f(x) = \int_0^x e^{t^2}(t - 2)(t - 3)\,dt\) for all \(x \in (0, \infty)\), then</p><hr/><p>यदि सभी \(x \in (0, \infty)\) के लिए \(f(x) = \int_0^x e^{t^2}(t - 2)(t - 3)\,dt\) है, तो</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \int_0^x e^{t^2}(t - 2)(t - 3)\,dt\) for all \(x \in (0, \infty)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the integrand \(e^{t^2}(t - 2)(t - 3)\) is smooth on \(\mathbb{R}\), \(f\) is infinitely differentiable on \((0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus:<br/>\[f'(x) = e^{x^2}(x - 2)(x - 3)\]<br/>Also, by Rolle's Theorem, if \(f'\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(f'(a) = f'(b)\), then there exists \(c \in (a, b)\) such that \(f''(c) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(e^{x^2} > 0\) for all \(x\), the sign of \(f'(x)\) is determined by \((x - 2)(x - 3)\):<br/>- For \(x \in (0, 2)\): \(f'(x) > 0\) (increasing).<br/>- For \(x \in (2, 3)\): \(f'(x) < 0\) (decreasing).<br/>- For \(x \in (3, \infty)\): \(f'(x) > 0\) (increasing).<br/>Thus:<br/>1. \(f'(x)\) changes sign from \(+\) to \(-\) at \(x = 2\), so \(f\) has a local maximum at \(x = 2\).<br/>2. \(f\) is decreasing on \((2, 3)\).<br/>3. \(f'(x)\) changes sign from \(-\) to \(+\) at \(x = 3\), so \(f\) has a local minimum at \(x = 3\).<br/>4. Since \(f'(2) = f'(3) = 0\) and \(f'\) is differentiable on \((2, 3)\), by Rolle's Theorem there exists \(c \in (2, 3) \subset (0, \infty)\) such that \(f''(c) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four statements hold true.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सभी \(x \in (0, \infty)\) के लिए \(f(x) = \int_0^x e^{t^2}(t - 2)(t - 3)\,dt\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि समाकल्य \(e^{t^2}(t - 2)(t - 3)\), \(\mathbb{R}\) पर अवकलनीय है, अतः \(f\), \((0, \infty)\) पर अनंत बार अवकलनीय है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कलन के मूलभूत प्रमेय से:<br/>\[f'(x) = e^{x^2}(x - 2)(x - 3)\]<br/>साथ ही, रोले के प्रमेय (Rolle's Theorem) के अनुसार यदि \(f'\), \([a, b]\) पर सतत, \((a, b)\) पर अवकलनीय तथा \(f'(a) = f'(b)\) हो, तो किसी \(c \in (a, b)\) के लिए \(f''(c) = 0\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि सभी \(x\) के लिए \(e^{x^2} > 0\), \(f'(x)\) का चिह्न \((x - 2)(x - 3)\) से निर्धारित होता है:<br/>- \(x \in (0, 2)\) के लिए: \(f'(x) > 0\) (वर्धमान)।<br/>- \(x \in (2, 3)\) के लिए: \(f'(x) < 0\) (ह्रासमान)।<br/>- \(x \in (3, \infty)\) के लिए: \(f'(x) > 0\) (वर्धमान)।<br/>अतः:<br/>1. \(x = 2\) पर \(f'(x)\) का चिह्न \(+\) से \(-\) में बदलता है, इसलिए \(x = 2\) पर स्थानीय उच्चिष्ठ है।<br/>2. \(f\), \((2, 3)\) पर ह्रासमान है।<br/>3. \(x = 3\) पर \(f'(x)\) का चिह्न \(-\) से \(+\) में बदलता है, इसलिए \(x = 3\) पर स्थानीय निम्निष्ठ है।<br/>4. चूँकि \(f'(2) = f'(3) = 0\), रोले के प्रमेय से किसी \(c \in (2, 3) \subset (0, \infty)\) के लिए \(f''(c) = 0\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी चारों कथन सत्य हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f\) has a local maximum at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f\) is decreasing on \((2, 3)\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>there exists some \(c \in (0, \infty)\) such that \(f''(c) = 0\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f\) has a local minimum at \(x = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q57 - Planes containing two coplanar lines</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the straight lines \(\frac{x - 1}{2} = \frac{y + 1}{k} = \frac{z}{2}\) and \(\frac{x + 1}{5} = \frac{y + 1}{2} = \frac{z}{k}\) are coplanar, then the plane(s) containing these two lines is(are)</p><hr/><p>यदि सरल रेखाएँ \(\frac{x - 1}{2} = \frac{y + 1}{k} = \frac{z}{2}\) और \(\frac{x + 1}{5} = \frac{y + 1}{2} = \frac{z}{k}\) समतलीय हैं, तो इन दोनों रेखाओं को समाहित करने वाला/वाले समतल है/हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line 1 passes through \(A(1, -1, 0)\) with direction vector \(\vec{d}_1 = (2, k, 2)\).<br/>Line 2 passes through \(B(-1, -1, 0)\) with direction vector \(\vec{d}_2 = (5, 2, k)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two lines are coplanar if and only if the scalar triple product \([\overrightarrow{AB}\ \vec{d}_1\ \vec{d}_2] = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\overrightarrow{AB} = (-2, 0, 0)\). The normal vector to the plane containing the two non-parallel lines is \(\vec{n} = \vec{d}_1 \times \vec{d}_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Coplanarity condition:<br/>\[\begin{vmatrix} -2 & 0 & 0 \\ 2 & k & 2 \\ 5 & 2 & k \end{vmatrix} = 0 \implies -2(k^2 - 4) = 0 \implies k = \pm 2\]<br/>Compute the normal vector \(\vec{n} = \vec{d}_1 \times \vec{d}_2\):<br/>\[\vec{n} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & k & 2 \\ 5 & 2 & k \end{vmatrix} = (k^2 - 4)\hat{i} + (10 - 2k)\hat{j} + (4 - 5k)\hat{k}\]<br/>Case 1: For \(k = 2\), \(\vec{n} = (0, 6, -6) = 6(0, 1, -1)\). Passing through \(A(1, -1, 0)\):<br/>\[0(x - 1) + 1(y + 1) - 1(z - 0) = 0 \implies y - z = -1\]<br/>Case 2: For \(k = -2\), \(\vec{n} = (0, 14, 14) = 14(0, 1, 1)\). Passing through \(A(1, -1, 0)\):<br/>\[0(x - 1) + 1(y + 1) + 1(z - 0) = 0 \implies y + z = -1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(y + z = -1\) and \(y - z = -1\) contain both \(A(1, -1, 0)\) and \(B(-1, -1, 0)\) and are perpendicular to the respective direction vectors. Thus, the planes are \(y + z = -1\) and \(y - z = -1\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>रेखा 1 बिंदु \(A(1, -1, 0)\) से गुजरती है और इसका दिक्-सदिश \(\vec{d}_1 = (2, k, 2)\) है।<br/>रेखा 2 बिंदु \(B(-1, -1, 0)\) से गुजरती है और इसका दिक्-सदिश \(\vec{d}_2 = (5, 2, k)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>दो रेखाएँ समतलीय तभी होती हैं जब अदिश त्रिक गुणनफल \([\overrightarrow{AB}\ \vec{d}_1\ \vec{d}_2] = 0\) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\overrightarrow{AB} = (-2, 0, 0)\)। दोनों असमांतर रेखाओं को समाहित करने वाले समतल का अभिलंब सदिश \(\vec{n} = \vec{d}_1 \times \vec{d}_2\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>समतलीयता की शर्त से:<br/>\[\begin{vmatrix} -2 & 0 & 0 \\ 2 & k & 2 \\ 5 & 2 & k \end{vmatrix} = 0 \implies -2(k^2 - 4) = 0 \implies k = \pm 2\]<br/>अभिलंब सदिश \(\vec{n} = \vec{d}_1 \times \vec{d}_2 = (k^2 - 4)\hat{i} + (10 - 2k)\hat{j} + (4 - 5k)\hat{k}\)।<br/>स्थिति 1: \(k = 2\) के लिए, \(\vec{n} = (0, 6, -6) \parallel (0, 1, -1)\)। \(A(1, -1, 0)\) से गुजरने वाला समतल: \(y - z = -1\)।<br/>स्थिति 2: \(k = -2\) के लिए, \(\vec{n} = (0, 14, 14) \parallel (0, 1, 1)\)। \(A(1, -1, 0)\) से गुजरने वाला समतल: \(y + z = -1\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः अभीष्ट समतल \(y + z = -1\) और \(y - z = -1\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y + 2z = -1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y + z = -1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y - z = -1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y - 2z = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q58 - Conditional probability and independence of events</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(X\) and \(Y\) be two events such that \(P(X \mid Y) = \frac{1}{2}\), \(P(Y \mid X) = \frac{1}{3}\) and \(P(X \cap Y) = \frac{1}{6}\). Which of the following is (are) correct?</p><hr/><p>माना \(X\) और \(Y\) दो घटनाएँ इस प्रकार हैं कि \(P(X \mid Y) = \frac{1}{2}\), \(P(Y \mid X) = \frac{1}{3}\) तथा \(P(X \cap Y) = \frac{1}{6}\)। निम्नलिखित में से कौन-सा/से सही है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(X \mid Y) = \frac{1}{2}\), \(P(Y \mid X) = \frac{1}{3}\), and \(P(X \cap Y) = \frac{1}{6}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(P(X) > 0\) and \(P(Y) > 0\) since both conditional probabilities are defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditional probability: \(P(A \mid B) = \frac{P(A \cap B)}{P(B)}\).<br/>Addition theorem: \(P(X \cup Y) = P(X) + P(Y) - P(X \cap Y)\).<br/>Independence: \(X\) and \(Y\) are independent if \(P(X \cap Y) = P(X)P(Y)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find \(P(Y)\) and \(P(X)\):<br/>\[P(Y) = \frac{P(X \cap Y)}{P(X \mid Y)} = \frac{1/6}{1/2} = \frac{1}{3}\]<br/>\[P(X) = \frac{P(X \cap Y)}{P(Y \mid X)} = \frac{1/6}{1/3} = \frac{1}{2}\]<br/>Now check each quantity:<br/>1. \(P(X \cup Y) = \frac{1}{2} + \frac{1}{3} - \frac{1}{6} = \frac{3 + 2 - 1}{6} = \frac{4}{6} = \frac{2}{3}\).<br/>2. \(P(X)P(Y) = \frac{1}{2} \times \frac{1}{3} = \frac{1}{6} = P(X \cap Y)\), so \(X\) and \(Y\) are independent.<br/>3. \(P(X^C \cap Y) = P(Y) - P(X \cap Y) = \frac{1}{3} - \frac{1}{6} = \frac{1}{6} \neq \frac{1}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(P(X \cup Y) = \frac{2}{3}\) and \(X, Y\) are independent.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(P(X \mid Y) = \frac{1}{2}\), \(P(Y \mid X) = \frac{1}{3}\), तथा \(P(X \cap Y) = \frac{1}{6}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि दोनों सप्रतिबंध प्रायिकताएँ परिभाषित हैं, \(P(X) > 0\) तथा \(P(Y) > 0\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सप्रतिबंध प्रायिकता: \(P(A \mid B) = \frac{P(A \cap B)}{P(B)}\)।<br/>योग प्रमेय: \(P(X \cup Y) = P(X) + P(Y) - P(X \cap Y)\)।<br/>स्वतंत्रता: \(X\) और \(Y\) स्वतंत्र हैं यदि \(P(X \cap Y) = P(X)P(Y)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(P(Y)\) और \(P(X)\) ज्ञात करने पर:<br/>\[P(Y) = \frac{1/6}{1/2} = \frac{1}{3}, \qquad P(X) = \frac{1/6}{1/3} = \frac{1}{2}\]<br/>1. \(P(X \cup Y) = \frac{1}{2} + \frac{1}{3} - \frac{1}{6} = \frac{2}{3}\)।<br/>2. \(P(X)P(Y) = \frac{1}{2} \times \frac{1}{3} = \frac{1}{6} = P(X \cap Y)\), अतः \(X\) और \(Y\) स्वतंत्र हैं।<br/>3. \(P(X^C \cap Y) = \frac{1}{3} - \frac{1}{6} = \frac{1}{6} \neq \frac{1}{3}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(P(X \cup Y) = \frac{2}{3}\) तथा \(X\) और \(Y\) स्वतंत्र हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(X \cup Y) = \frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(X\) and \(Y\) are independent</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(X\) and \(Y\) are not independent</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P(X^C \cap Y) = \frac{1}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+</quiz>

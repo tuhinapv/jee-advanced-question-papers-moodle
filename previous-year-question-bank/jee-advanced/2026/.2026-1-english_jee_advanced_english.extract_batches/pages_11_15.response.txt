@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q01 - Two small disks rolling on large stationary disk</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a large disk of radius \(R\) and two smaller disks, each of radius \(r = R/50\), lying on its circumference, as shown in the figure. The smaller disks are initially in contact with each other, with an angular separation \(\Delta\theta\) between their centers. They are made to roll without slipping in opposite directions, with constant angular velocities \(\omega\) and \(2\omega\) while the large disk is held stationary. The time \(\tau\) at which the smaller disks are again in contact is:</p><p>[Use \(\sin(\Delta\theta) = \Delta\theta\) and ignore gravity.]</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Large stationary disk radius \(= R\). Two smaller disks each have radius \(r = \frac{R}{50}\). They roll without slipping in opposite directions with angular speeds \(\omega\) and \(2\omega\). Initial angular separation between their centers (measured from the center of the large disk) is \(\Delta\theta\), with \(\sin(\Delta\theta) \approx \Delta\theta\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The centers of both smaller disks move along a circle of radius \(R + r\) concentric with the large disk. Counter-clockwise orbital motion is taken as positive and clockwise as negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Rolling without slipping on a stationary surface: the linear speed of the center of a disk of radius \(r\) spinning at angular speed \(\omega_s\) is \(v = \omega_s r\).<br/>2. Orbital angular speed around the center of the large disk: \(\Omega = \frac{v}{R + r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the angular separation \(\Delta\theta\) when the two smaller disks touch each other. The distance between their centers is \(2r\), and each center is at distance \(R + r\) from the center of the large disk. For small \(\Delta\theta\):<br/>\[\Delta\theta \approx \frac{2r}{R + r} = \frac{2(R/50)}{R + R/50} = \frac{2/50}{51/50} = \frac{2}{51}.\]<br/>Next, find the orbital angular speeds of the two centers:<br/>\[\Omega_1 = \frac{\omega r}{R + r} = \frac{\omega}{51}, \qquad \Omega_2 = \frac{2\omega r}{R + r} = \frac{2\omega}{51}.\]<br/>Since they move in opposite directions, their relative orbital angular speed is:<br/>\[\Omega_{\text{rel}} = \Omega_1 + \Omega_2 = \frac{3\omega}{51}.\]<br/>Initially, the angular separation between their centers is \(\Delta\theta\). When they meet again on the opposite side, their centers are once again separated by \(\Delta\theta\) (on the other side), meaning the total relative orbital angle swept between their centers is \(2\pi - 2\Delta\theta\).<br/>Therefore, the time \(\tau\) required is:<br/>\[\tau = \frac{2\pi - 2\Delta\theta}{\Omega_{\text{rel}}} = \frac{2\pi - \frac{4}{51}}{3\omega / 51} = \frac{51 \times \left(2\pi - \frac{4}{51}\right)}{3\omega}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(\tau\) are \([\text{T}]\) (inverse of angular frequency \(\omega\)), and in the limit \(r \to 0\) (\(\Delta\theta \to 0\)), the relative angle approaches \(2\pi\). Thus, \(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/3\omega\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/\omega\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{2}{51}\right)/3\omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/3\omega\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{2}{51}\right)/\omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q02 - Resonant frequency of coaxial coupled solenoids</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a circuit consisting of a capacitor of capacitance \(C\) and a coil with \(N\) turns per unit length, cross sectional area \(S\) and length \(d\), where \(d^2 \gg S\). There is another coil of length \(d/2\), cross sectional area \(S/2\) and \(2N\) turns per unit length completely inside the larger coil, as shown in the figure. The ends of this smaller coil are connected with each other by an insulated conducting wire. The self-inductance of the larger coil is \(L\). Neglecting edge effects and all the Ohmic resistances, the resonant frequency of the circuit is:</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Larger coil: \(N\) turns per unit length, area \(S\), length \(d\) (\(d^2 \gg S\)), self-inductance \(L\), connected to capacitor \(C\). Smaller coil inside it: \(2N\) turns per unit length, area \(S/2\), length \(d/2\), ends short-circuited with zero resistance.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(d^2 \gg S\) and edge effects are neglected, both coils behave as ideal long solenoids. The smaller coil has zero resistance, so its total magnetic flux linkage remains constant (zero).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Self-inductance of an ideal solenoid of turn density \(n\), area \(A\), and length \(l\): \(L = \mu_0 n^2 A l\).<br/>2. Flux linkage in a short-circuited ideal coil: \(L_2 I_2 + M I_1 = 0\).<br/>3. Resonant angular frequency of an \(LC\) circuit: \(\omega_0 = \frac{1}{\sqrt{L_{\text{eff}} C}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The self-inductance of the larger coil is:<br/>\[L_1 = L = \mu_0 N^2 S d.\]<br/>The self-inductance of the smaller coil is:<br/>\[L_2 = \mu_0 (2N)^2 \left(\frac{S}{2}\right)\left(\frac{d}{2}\right) = \mu_0 N^2 S d = L.\]<br/>To find the mutual inductance \(M\), pass current \(I_1\) through the larger coil. The uniform magnetic field inside it is \(B_1 = \mu_0 N I_1\). The smaller coil has \((2N)\left(\frac{d}{2}\right) = Nd\) turns, each of area \(\frac{S}{2}\), so the flux linkage is:<br/>\[\Phi_{21} = (Nd) B_1 \left(\frac{S}{2}\right) = \frac{1}{2}\mu_0 N^2 S d \, I_1 = \frac{L}{2} I_1 \implies M = \frac{L}{2}.\]<br/>Since the smaller coil is short-circuited with zero resistance:<br/>\[L_2 I_2 + M I_1 = 0 \implies L I_2 + \frac{L}{2} I_1 = 0 \implies I_2 = -\frac{1}{2} I_1.\]<br/>The total flux linkage in the larger coil is:<br/>\[^1\Phi = L_1 I_1 + M I_2 = L I_1 + \frac{L}{2}\left(-\frac{1}{2} I_1\right) = \frac{3}{4} L I_1.\]<br/>Thus, the effective inductance of the larger coil is \(L_{\text{eff}} = \frac{3}{4} L\).<br/>The resonant frequency is:<br/>\[\omega_0 = \frac{1}{\sqrt{L_{\text{eff}} C}} = \frac{1}{\sqrt{\frac{3}{4} L C}} = \frac{2}{\sqrt{3 L C}}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the induced current in the inner coil opposes the change in flux, the effective inductance decreases (\(L_{\text{eff}} < L\)), which increases the resonant frequency above \(\frac{1}{\sqrt{LC}}\). Therefore, the resonant frequency is \(\frac{2}{\sqrt{3LC}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4}{\sqrt{15\,LC}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{6}{\sqrt{5\,LC}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\sqrt{3\,LC}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{3\,LC}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q03 - Solid cylinder rolling over vertical edge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A solid cylinder of radius \(R\) rolls without slipping with a center of mass speed \(v_0 = \sqrt{\frac{gR}{3}}\) on a horizontal surface with a vertical edge, as shown in the figure. Here, \(g\) is the acceleration due to the gravity. At the moment when the cylinder loses contact with the surface due to rotation around the corner, the speed of its center of mass is:</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Solid cylinder of radius \(R\) and mass \(M\) rolls without slipping on a horizontal surface at speed \(v_0 = \sqrt{\frac{gR}{3}}\), then rotates about the sharp corner without slipping until it loses contact.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta\) be the angle made by the line joining the corner to the cylinder's center of mass with the upward vertical. At the corner initially, \(\theta = 0\). No energy is lost at the corner because the contact point is instantaneously at rest.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a solid cylinder about its contact point (by parallel axis theorem): \(I = \frac{1}{2}MR^2 + MR^2 = \frac{3}{2}MR^2\).<br/>2. Conservation of mechanical energy.<br/>3. Radial equation of motion for the center of mass: \(Mg\cos\theta - N = \frac{Mv^2}{R}\), with \(N = 0\) at the instant of losing contact.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At angle \(\theta\), the center of mass has descended by \(R(1 - \cos\theta)\) and has speed \(v = \omega R\). By conservation of mechanical energy:<br/>\[\frac{1}{2} I \omega^2 = \frac{1}{2} I \omega_0^2 + MgR(1 - \cos\theta).\]<br/>Substituting \(I = \frac{3}{2}MR^2\) and \(\omega = v/R\):<br/>\[\frac{3}{4} M v^2 = \frac{3}{4} M v_0^2 + MgR(1 - \cos\theta).\]<br/>Substituting \(v_0^2 = \frac{gR}{3}\) and dividing by \(M\):<br/>\[\frac{3}{4} v^2 = \frac{3}{4}\left(\frac{gR}{3}\right) + gR(1 - \cos\theta) = \frac{5}{4}gR - gR\cos\theta.\]<br/>At the instant the cylinder loses contact, the normal reaction \(N = 0\), so:<br/>\[Mg\cos\theta = \frac{Mv^2}{R} \implies v^2 = gR\cos\theta.\]<br/>Substituting \(v^2 = gR\cos\theta\) into the energy equation:<br/>\[\frac{3}{4} gR\cos\theta = \frac{5}{4}gR - gR\cos\theta \implies \frac{7}{4}\cos\theta = \frac{5}{4} \implies \cos\theta = \frac{5}{7}.\]<br/>Therefore, the speed of the center of mass at loss of contact is:<br/>\[v = \sqrt{gR\cos\theta} = \sqrt{\frac{5gR}{7}}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\cos\theta = \frac{5}{7} \in (0, 1)\) and \(v > v_0\), the result is physically consistent. Hence, the speed of the center of mass is \(\sqrt{\frac{5gR}{7}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5gR}{7}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{gR}{15}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{3gR}{7}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q04 - Power of immersed double convex lens versus refractive index</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A double convex lens made of glass of refractive index \(1.5\) and radii of curvature of the curved surfaces \(20\text{ cm}\) each is immersed in a liquid of refractive index \(n_L\). The correct plot showing the variation of the power, in the units of diopter (\(D\)), as a function of \(n_L\) is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Double convex lens with glass refractive index \(n_g = 1.5\) and radii of curvature \(R_1 = +20\text{ cm} = +0.2\text{ m}\) and \(R_2 = -20\text{ cm} = -0.2\text{ m}\), immersed in a liquid of refractive index \(n_L\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the standard Cartesian sign convention for thin lenses, light travels from left to right, so \(R_1 > 0\) and \(R_2 < 0\). Power in diopters is \(P = \frac{1}{f}\) with \(f\) in metres.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lens Maker's formula in a surrounding medium of refractive index \(n_L\):<br/>\[P = \frac{1}{f} = \left(\frac{n_g}{n_L} - 1\right)\left(\frac{1}{R_1} - \frac{1}{R_2}\right).\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(n_g = 1.5\), \(R_1 = 0.2\text{ m}\), and \(R_2 = -0.2\text{ m}\):<br/>\[P(n_L) = \left(\frac{1.5}{n_L} - 1\right)\left(\frac{1}{0.2} - \frac{1}{-0.2}\right) = 10\left(\frac{1.5}{n_L} - 1\right) = \frac{15}{n_L} - 10\text{ D}.\]<br/>Evaluate key points and curvature:<br/>- At \(n_L = 1.0\): \(P = 15 - 10 = +5\text{ D}\).<br/>- At \(n_L = 1.5\): \(P = \frac{15}{1.5} - 10 = 0\text{ D}\).<br/>- At \(n_L = 2.0\): \(P = \frac{15}{2.0} - 10 = 7.5 - 10 = -2.5\text{ D}\).<br/>- Derivatives: \(\frac{dP}{dn_L} = -\frac{15}{n_L^2} < 0\) (strictly decreasing) and \(\frac{d^2P}{dn_L^2} = \frac{30}{n_L^3} > 0\) (concave upward).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The graph must be a smooth, strictly decreasing, concave-upward curve passing through \((1.0, 5)\), \((1.5, 0)\), and \((2.0, -2.5)\), rather than a straight line or a discontinuous curve.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-6.jpeg" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q05 - Bohr model transitions in hydrogen Lyman series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a hydrogen atom with \(v_k\), \(r_k\), and \(K_k\) denoting the velocity, orbital radius and kinetic energy of the electron in the \(k^{\text{th}}\) orbit, respectively. The electron undergoes a transition from the \(n^{\text{th}}\) orbit, emitting radiation corresponding to the Lyman series. Considering \(h\) to be the Planck's constant and \(\epsilon_0\) the permittivity of the free space, the correct statement(s) is/are:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For an electron in the \(k^{\text{th}}\) Bohr orbit of hydrogen: speed \(v_k\), radius \(r_k\), kinetic energy \(K_k\). The transition is from the \(n^{\text{th}}\) orbit to the \(1^{\text{st}}\) orbit (Lyman series).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the Bohr model of the hydrogen atom, the electron moves in circular orbits under the electrostatic Coulomb force, with angular momentum quantized in integer multiples of \(\frac{h}{2\pi}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quantization of angular momentum: \(m v_k r_k = \frac{k h}{2\pi}\).<br/>2. Kinetic energy and total energy in a Coulomb potential: \(K_k = \frac{1}{2}m v_k^2 = \frac{e^2}{8\pi\epsilon_0 r_k}\) and \(E_k = -K_k = -\frac{e^2}{8\pi\epsilon_0 r_k}\).<br/>3. de Broglie wavelength: \(\lambda_k = \frac{h}{m v_k} = \frac{2\pi r_k}{k}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Magnitude of change in kinetic energy:<br/>   Using \(m v_k r_k = \frac{k h}{2\pi}\), we can write:<br/>   \[K_k = \frac{1}{2} m v_k^2 = \frac{1}{2}(m v_k r_k)\frac{v_k}{r_k} = \frac{1}{2}\left(\frac{k h}{2\pi}\right)\frac{v_k}{r_k} = \frac{h}{4\pi}\frac{k v_k}{r_k}.\]<br/>   Therefore, for a transition between \(n\) and \(1\):<br/>   \[|K_n - K_1| = \frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|.\]<br/>   Also, since \(E_k = -K_k\), the magnitude of change in total energy is \(|E_n - E_1| = |K_n - K_1| = \frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|\), not with a factor of \(\frac{h}{2\pi}\).<br/><br/>2. Magnitude of change in de Broglie wavelength:<br/>   Since \(K_k = \frac{e^2}{8\pi\epsilon_0 r_k}\), we have \(r_k = \frac{e^2}{8\pi\epsilon_0 K_k}\).<br/>   Thus, \(\lambda_k = \frac{2\pi r_k}{k} = \frac{e^2}{4\epsilon_0 k K_k}\), which includes a factor of \(\frac{1}{k}\) (not \(\frac{e^2}{4\epsilon_0 K_k}\)). Hence, \(|\lambda_n - \lambda_1| \neq \frac{e^2}{4\epsilon_0}\left|\frac{1}{K_n} - \frac{1}{K_1}\right|\).<br/><br/>3. Frequency of emitted radiation:<br/>   \[h\nu = E_n - E_1 = \left(-\frac{e^2}{8\pi\epsilon_0 r_n}\right) - \left(-\frac{e^2}{8\pi\epsilon_0 r_1}\right) \implies \nu = \frac{e^2}{8\pi\epsilon_0 h}\left(\frac{1}{r_1} - \frac{1}{r_n}\right).\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The expressions for the magnitude of change in kinetic energy \(\frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|\) and the emitted radiation frequency \(\frac{e^2}{8\pi\epsilon_0 h}\left(\frac{1}{r_1} - \frac{1}{r_n}\right)\) are both dimensionally and algebraically exact.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Magnitude of change in kinetic energy of electron can be expressed as \(\frac{h}{4\pi} \left| \frac{nv_n}{r_n} - \frac{v_1}{r_1} \right|\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Magnitude of change in de Broglie wavelength of the electron can be expressed as \(\frac{e^2}{4\epsilon_0} \left| \frac{1}{K_n} - \frac{1}{K_1} \right|\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Frequency of the radiation emitted can be expressed as \(\frac{e^2}{8\pi\epsilon_0 h} \left( \frac{1}{r_1} - \frac{1}{r_n} \right)\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Magnitude of change in total energy of the electron can be expressed as \(\frac{h}{2\pi} \left| \frac{v_1}{r_1} - \frac{nv_n}{r_n} \right|\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:atomic-physics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q06 - Projectile trajectory passing through a given point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle is thrown with a speed \(v\) from a point \(O\) at an angle \(\theta\) with the horizontal plane such that it passes through the point \(P\) at a height of \(1\text{ m}\) and horizontal distance of \(5\text{ m}\) from \(O\), as shown in the figure. If acceleration due to gravity is \(g\text{ ms}^{-2}\), then the correct statement(s) is/are:</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A projectile launched from \(O(0, 0)\) with speed \(v\) at angle \(\theta\) above the horizontal passes through \(P(x = 5\text{ m}, y = 1\text{ m})\). Acceleration due to gravity is \(g\text{ ms}^{-2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected and \(g\) acts vertically downward.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equation of trajectory: \(y = x\tan\theta - \frac{g x^2}{2 v^2 \cos^2\theta}\).<br/>2. Horizontal distance to maximum height: \(x_{\max} = \frac{v^2 \sin\theta\cos\theta}{g}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = 5\text{ m}\) and \(y = 1\text{ m}\) into the trajectory equation:<br/>\[1 = 5\tan\theta - \frac{25g}{2 v^2 \cos^2\theta}.\]<br/>1. Case \(\theta = 45^\circ\):<br/>   \[1 = 5(1) - \frac{25g}{2 v^2 (1/2)} \implies \frac{25g}{v^2} = 4 \implies v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}.\]<br/>   At this speed and angle, the horizontal distance to maximum height is:<br/>   \[x_{\max} = \frac{v^2 \sin 45^\circ \cos 45^\circ}{g} = \frac{(25g/4)(1/2)}{g} = \frac{25}{8} = 3.125\text{ m}.\]<br/>   Since \(x_{\max} = 3.125\text{ m} < 5\text{ m}\), the particle reaches its maximum height before reaching \(P\).<br/><br/>2. Case \(\theta = 30^\circ\):<br/>   \[1 = \frac{5}{\sqrt{3}} - \frac{25g}{2 v^2 (3/4)} \implies \frac{50g}{3 v^2} = \frac{5 - \sqrt{3}}{\sqrt{3}} \implies \frac{v^2}{g} = \frac{50\sqrt{3}}{3(5 - \sqrt{3})}.\]<br/>   Then the horizontal distance to maximum height is:<br/>   \[x_{\max} = \frac{v^2}{g}\sin 30^\circ \cos 30^\circ = \frac{50\sqrt{3}}{3(5-\sqrt{3})} \cdot \frac{\sqrt{3}}{4} = \frac{25}{2(5-\sqrt{3})} \approx 3.82\text{ m} < 5\text{ m}.\]<br/>   Thus, for \(\theta = 30^\circ\) as well, the particle reaches its maximum height before reaching \(P\), not after.<br/><br/>3. Case \(\theta = \tan^{-1}\left(\frac{1}{5}\right)\):<br/>   Since \(\tan\theta = \frac{1}{5}\), \(5\tan\theta = 1\), so the trajectory equation gives \(\frac{25g}{2 v^2 \cos^2\theta} = 0\), which is impossible for any finite speed \(v\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(\theta = 45^\circ\), \(v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}\) and the maximum height occurs at \(x = 3.125\text{ m} < 5\text{ m}\) (before \(P\)). Both of these statements are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\theta = 45^\circ\), then \(v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\theta = 45^\circ\), the particle reaches its maximum height before it reaches \(P\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If \(\theta = 30^\circ\), the particle reaches its maximum height after reaching \(P\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If \(\theta = \tan^{-1}\left(\frac{1}{5}\right)\), then \(v = 125\sqrt{g}\text{ ms}^{-1}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q07 - Thermodynamic cycle with isothermal, isochoric, and adiabatic processes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A quasi-static cycle of a monoatomic ideal gas contains an isothermal process (\(ab\)), followed by an isochoric process (\(bc\)) and an adiabatic process (\(ca\)) as shown in the figure. The volumes of the gas are \(V_1\) and \(V_2\) at \(a\) and \(b\), respectively. If the cycle has heat input \(Q_{\text{in}}\) and output \(Q_{\text{out}}\), then the efficiency of the cycle is defined as \(\eta = \frac{Q_{\text{in}} - Q_{\text{out}}}{Q_{\text{in}}}\). The correct statement(s) is/are:</p><p>[Given: \(\ln 2 \approx 0.7\)]</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Monoatomic ideal gas undergoes a quasi-static cycle: \(ab\) (isothermal expansion from \(V_1\) to \(V_2\) at temperature \(T_1\)), \(bc\) (isochoric cooling at \(V_2\) to temperature \(T_c\)), and \(ca\) (adiabatic compression from \(V_2\) to \(V_1\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a monoatomic ideal gas, \(C_V = \frac{3}{2}R\) and \(\gamma = \frac{5}{3}\), so \(\gamma - 1 = \frac{2}{3}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Isothermal heat absorbed: \(Q_{ab} = n R T_1 \ln\left(\frac{V_2}{V_1}\right)\).<br/>2. Isochoric heat released: \(|Q_{bc}| = n C_V (T_1 - T_c) = \frac{3}{2} n R (T_1 - T_c)\).<br/>3. Adiabatic relation: \(T_c V_2^{\gamma - 1} = T_1 V_1^{\gamma - 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the adiabatic process \(ca\):<br/>\[T_c = T_1 \left(\frac{V_1}{V_2}\right)^{2/3}.\]<br/>1. When \(V_2 / V_1 = 8\):<br/>   \[T_c = T_1 \left(\frac{1}{8}\right)^{2/3} = \frac{T_1}{4},\]<br/>   so the temperature at \(a\) (\(T_1\)) is \(4\) times the temperature at \(c\) (\(T_c\)).<br/>   The heat released in \(bc\) is:<br/>   \[|Q_{bc}| = \frac{3}{2} n R \left(T_1 - \frac{T_1}{4}\right) = \frac{9}{8} n R T_1 = 1.125\, n R T_1.\]<br/>   The heat absorbed in \(ab\) is:<br/>   \[Q_{ab} = n R T_1 \ln 8 = 3 n R T_1 \ln 2 \approx 2.1\, n R T_1.\]<br/>   Thus, \(|Q_{bc}| < Q_{ab}\).<br/>   Also, since \(ab\) is isothermal, \(P_a V_1 = P_b V_2 \implies \frac{P_a}{P_b} = \frac{V_2}{V_1} = 8 \neq 4\).<br/><br/>2. General efficiency \(\eta\):<br/>   \[\eta = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{\frac{3}{2} n R T_1 \left(1 - (V_1/V_2)^{2/3}\right)}{n R T_1 \ln(V_2/V_1)} = 1 - \frac{3\left(1 - (V_1/V_2)^{2/3}\right)}{2\ln(V_2/V_1)}.\]<br/>   \(T_1\) cancels out, so \(\eta\) is independent of the isothermal temperature for a given \(V_2/V_1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(V_2/V_1 = 8\), the heat released in \(bc\) is smaller than the heat absorbed in \(ab\), and \(T_a = 4T_c\); furthermore, \(\eta\) does not depend on the isothermal temperature for a fixed volume ratio \(V_2/V_1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(V_2/V_1 = 8\), the heat released in the process \(bc\) is smaller than the heat absorbed in the process \(ab\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For a given value of \(V_2/V_1\), \(\eta\) does not depend on the temperature of the isothermal process.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(V_2/V_1 = 8\), then the temperature of the gas at \(a\) is \(4\) times the temperature of the gas at \(c\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If \(V_2/V_1 = 8\), then the pressure of the gas at \(a\) is \(4\) times the pressure of the gas at \(b\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

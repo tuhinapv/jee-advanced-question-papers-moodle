@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2009_SECTIONIV_Q39 - Matching calculus statements with open intervals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the statements/expressions in the first list with the open intervals in the second list:</p><p>(p) \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\)<br/>(q) \(\left(0, \frac{\pi}{2}\right)\)<br/>(r) \(\left(\frac{\pi}{8}, \frac{5\pi}{4}\right)\)<br/>(s) \(\left(0, \frac{\pi}{8}\right)\)<br/>(t) \((-\pi, \pi)\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each mathematical expression is analyzed to find its exact domain, value, extremum points, or monotonicity interval, and then compared with the given open intervals.</p><p><strong>Step 2: Evaluation of Each Item</strong><br/>1. Non-zero solutions of \((x - 3)^2 y' + y = 0\): Separating variables gives \(\frac{dy}{y} = -\frac{dx}{(x-3)^2}\), so \(y = C e^{\frac{1}{x-3}}\) (\(C \neq 0\)), which is defined on \(\mathbb{R} \setminus \{3\}\). An open interval is contained in this domain if and only if it does not contain \(3\). Since \(\frac{\pi}{2} \approx 1.57 &lt; 3 &lt; \pi \approx 3.14 &lt; \frac{5\pi}{4}\), the intervals not containing \(3\) are \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\left(0, \frac{\pi}{2}\right)\), and \(\left(0, \frac{\pi}{8}\right)\). Matches: p, q, s.<br/>2. Value of \(I = \int_{1}^{5} (x-1)(x-2)(x-3)(x-4)(x-5)\,dx\): Substituting \(u = x - 3\) gives \(I = \int_{-2}^{2} u(u^2 - 1)(u^2 - 4)\,du = 0\) because the integrand is odd over a symmetric interval. The open intervals containing \(0\) are \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) and \((-\pi, \pi)\). Matches: p, t.<br/>3. Local maxima of \(f(x) = \cos^2 x + \sin x\): Setting \(f'(x) = \cos x(1 - 2\sin x) = 0\) gives critical points \(\cos x = 0\) or \(\sin x = \frac{1}{2}\). Checking \(f''(x) = -2\cos(2x) - \sin x\): at \(x = \frac{\pi}{6}\) and \(x = \frac{5\pi}{6}\), \(f''(x) = -\frac{3}{2} &lt; 0\) (local maxima), whereas at \(x = \pm\frac{\pi}{2}\), \(f''(x) &gt; 0\) (local minima). The intervals containing at least one of \(\frac{\pi}{6}\) or \(\frac{5\pi}{6}\) are \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\left(0, \frac{\pi}{2}\right)\), \(\left(\frac{\pi}{8}, \frac{5\pi}{4}\right)\), and \((-\pi, \pi)\). Matches: p, q, r, t.<br/>4. Increasing interval of \(g(x) = \tan^{-1}(\sin x + \cos x)\): \(g'(x) = \frac{\cos x - \sin x}{1 + (\sin x + \cos x)^2} &gt; 0 \iff \cos x &gt; \sin x\). On \([-\pi, \pi]\), this holds on \(\left(-\frac{3\pi}{4}, \frac{\pi}{4}\right)\). The only given open interval lying entirely inside \(\left(-\frac{3\pi}{4}, \frac{\pi}{4}\right)\) is \(\left(0, \frac{\pi}{8}\right)\). Matches: s.</p><p><strong>Step 3: Final Conclusion</strong><br/>Domain of DE \(\to \text{p, q, s}\); Definite integral \(\to \text{p, t}\); Local maximum \(\to \text{p, q, r, t}\); Increasing interval \(\to \text{s}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>Interval contained in the domain of definition of non-zero solutions of the differential equation \((x - 3)^2 y' + y = 0\)</p>]]></text>
+      <answer><text>p, q, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Interval containing the value of the integral \(\int_{1}^{5}(x - 1)(x - 2)(x - 3)(x - 4)(x - 5)\,dx\)</p>]]></text>
+      <answer><text>p, t</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Interval in which at least one of the points of local maximum of \(\cos^2 x + \sin x\) lies</p>]]></text>
+      <answer><text>p, q, r, t</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Interval in which \(\tan^{-1}(\sin x + \cos x)\) is increasing</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2009_SECTIONIV_Q40 - Matching conics with geometric and complex loci</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the conics in the first list with the statements/expressions in the second list:</p><p>(p) The locus of the point \((h,k)\) for which the line \(hx + ky = 1\) touches the circle \(x^{2} + y^{2} = 4\)<br/>(q) Points \(z\) in the complex plane satisfying \(|z + 2| - |z - 2| = \pm 3\)<br/>(r) Points of the conic have parametric representation \(x = \sqrt{3}\left(\frac{1 - t^2}{1 + t^2}\right), y = \frac{2t}{1 + t^2}\)<br/>(s) The eccentricity of the conic lies in the interval \(1 \leq x &lt; \infty\)<br/>(t) Points \(z\) in the complex plane satisfying \(\operatorname{Re}(z + 1)^2 = |z|^2 + 1\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each locus or condition is converted to its standard Cartesian equation or eccentricity definition to identify the corresponding conic section.</p><p><strong>Step 2: Evaluation of Each Condition</strong><br/>- Condition (p): The line \(hx + ky - 1 = 0\) is tangent to \(x^2 + y^2 = 4\) if its distance from the origin equals the radius \(2\): \(\frac{1}{\sqrt{h^2 + k^2}} = 2 \implies h^2 + k^2 = \frac{1}{4}\), which is a circle.<br/>- Condition (q): \(|z + 2| - |z - 2| = \pm 3\) states that the difference of distances of \(z\) from \((-2, 0)\) and \((2, 0)\) is constant (\(3 &lt; 4\)), which defines a hyperbola.<br/>- Condition (r): Setting \(t = \tan\theta\) gives \(x = \sqrt{3}\cos(2\theta)\) and \(y = \sin(2\theta)\), so \(\frac{x^2}{3} + y^2 = 1\), which is an ellipse.<br/>- Condition (s): Eccentricity \(e = 1\) corresponds to a parabola, and \(e &gt; 1\) corresponds to a hyperbola; hence \(1 \leq e &lt; \infty\) applies to both parabola and hyperbola.<br/>- Condition (t): Writing \(z = x + iy\), \(\operatorname{Re}((x+1+iy)^2) = (x+1)^2 - y^2 = x^2 + y^2 + 1\), which simplifies to \(2y^2 = 2x \implies y^2 = x\), a parabola.</p><p><strong>Step 3: Final Conclusion</strong><br/>Circle \(\to \text{p}\); Parabola \(\to \text{s, t}\); Ellipse \(\to \text{r}\); Hyperbola \(\to \text{q, s}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>Circle</p>]]></text>
+      <answer><text>p</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Parabola</p>]]></text>
+      <answer><text>s, t</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Ellipse</p>]]></text>
+      <answer><text>r</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Hyperbola</p>]]></text>
+      <answer><text>q, s</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q41 - Charge ratio on concentric metallic spherical shells</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three concentric metallic spherical shells of radii \(R, 2R, 3R\), are given charges \(Q_1, Q_2, Q_3\), respectively. It is found that the surface charge densities on the outer surfaces of the shells are equal. Then, the ratio of the charges given to the shells, \(Q_1: Q_2: Q_3\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three concentric conducting shells of radii \(R, 2R, 3R\) are given charges \(Q_1, Q_2, Q_3\), respectively. The surface charge densities on their outer surfaces are equal.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By electrostatic induction and Gauss's law, the total charge on the outer surface of a concentric conducting shell equals the sum of all charges enclosed within that outer surface.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Outer surface charges: \(q_1 = Q_1\), \(q_2 = Q_1 + Q_2\), \(q_3 = Q_1 + Q_2 + Q_3\).<br/>Surface charge density: \(\sigma = \frac{q}{4\pi r^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the outer surface charge densities:<br/>\[\frac{Q_1}{4\pi R^2} = \frac{Q_1 + Q_2}{4\pi (2R)^2} = \frac{Q_1 + Q_2 + Q_3}{4\pi (3R)^2} = \sigma\]<br/>Letting \(Q_1 = k\):<br/>\[Q_1 + Q_2 = 4k \implies Q_2 = 3k\]<br/>\[Q_1 + Q_2 + Q_3 = 9k \implies Q_3 = 9k - 4k = 5k\]<br/>Thus \(Q_1 : Q_2 : Q_3 = 1 : 3 : 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(Q_1 = 1, Q_2 = 3, Q_3 = 5\), the outer surface charges are \(1, 4, 9\), which divided by \(R^2, 4R^2, 9R^2\) all give the same density. The ratio \(Q_1 : Q_2 : Q_3\) is \(1 : 3 : 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1:2:3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1:3:5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1:4:9\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1:8:18\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q42 - Sliding versus toppling of block on inclined plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A block of base \(10\text{ cm} \times 10\text{ cm}\) and height \(15\text{ cm}\) is kept on an inclined plane. The coefficient of friction between them is \(\sqrt{3}\). The inclination \(\theta\) of this inclined plane from the horizontal plane is gradually increased from \(0^\circ\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Square base width \(b = 10\text{ cm}\), height \(h = 15\text{ cm}\), coefficient of friction \(\mu = \sqrt{3}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block is uniform so its centre of mass is at height \(h/2\) above the base and distance \(b/2\) from the lower edge. As \(\theta\) increases from \(0^\circ\), the block will either slide or topple first depending on which critical angle is smaller.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Critical angle for sliding: \(\tan\theta_s = \mu\).<br/>Critical angle for toppling: \(\tan\theta_t = \frac{b}{h}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Sliding angle:<br/>\[\tan\theta_s = \sqrt{3} \implies \theta_s = 60^\circ\]<br/>2. Toppling angle:<br/>\[\tan\theta_t = \frac{10}{15} = \frac{2}{3} \implies \theta_t = \tan^{-1}\left(\frac{2}{3}\right) \approx 33.7^\circ\]<br/>Since \(\theta_t &lt; \theta_s\), the block reaches the toppling angle before it reaches the sliding angle.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The block will remain at rest on the plane up to \(\theta = \tan^{-1}(2/3)\) and then it will topple.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>at \(\theta = 30^{\circ}\), the block will start sliding down the plane</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>the block will remain at rest on the plane up to certain \(\theta\) and then it will topple</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>at \(\theta = 60^{\circ}\), the block will start sliding down the plane and continue to do so at higher angles</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>at \(\theta = 60^{\circ}\), the block will start sliding down the plane and on further increasing \(\theta\), it will topple at certain \(\theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q43 - Apparent speed of falling ball seen by fish</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ball is dropped from a height of \(20\text{ m}\) above the surface of water in a lake. The refractive index of water is \(4/3\). A fish inside the lake, in the line of fall of the ball, is looking at the ball. At an instant, when the ball is \(12.8\text{ m}\) above the water surface, the fish sees the speed of ball as [Take \(g = 10\text{ m/s}^2\).]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial height \(H = 20\text{ m}\), instantaneous height above water \(h = 12.8\text{ m}\), refractive index of water \(\mu = \frac{4}{3}\), \(g = 10\text{ m/s}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Light travels from the ball in air (\(\mu_1 = 1\)) to the fish in water (\(\mu_2 = \mu\)) at near-normal incidence along the vertical line of fall.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Speed of ball after falling distance \(s\): \(v = \sqrt{2gs}\).<br/>Apparent height of ball above water as seen from water: \(h_{\text{app}} = \mu h\).<br/>Apparent speed: \(v_{\text{app}} = \left|\frac{dh_{\text{app}}}{dt}\right| = \mu \left|\frac{dh}{dt}\right| = \mu v\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Distance fallen by the ball:<br/>\[s = 20 - 12.8 = 7.2\text{ m}\]<br/>Actual speed of the ball:<br/>\[v = \sqrt{2 \times 10 \times 7.2} = \sqrt{144} = 12\text{ m/s}\]<br/>Apparent speed seen by the fish:<br/>\[v_{\text{app}} = \frac{4}{3} \times 12 = 16\text{ m/s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the observer is in the denser medium looking into the rarer medium, the object appears farther and moving faster by a factor of \(\mu\). The fish sees the speed of the ball as \(16\text{ m/s}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(9\text{ m/s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(12\text{ m/s}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(16\text{ m/s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(21.33\text{ m/s}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q44 - Centre of mass of ink drawing</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Look at the drawing given in the figure which has been drawn with ink of uniform line-thickness. The mass of ink used to draw each of the two inner circles, and each of the two line segments is \(m\). The mass of the ink used to draw the outer circle is \(6m\). The coordinates of the centres of the different parts are: outer circle \((0, 0)\), left inner circle \((-a, a)\), right inner circle \((a, a)\), vertical line \((0, 0)\) and horizontal line \((0, -a)\). The \(y\)-coordinate of the centre of mass of the ink in this drawing is</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Face drawing made of outer circle, two inner circles, vertical and horizontal line segments" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Component masses and \(y\)-coordinates:<br/>- Outer circle: \(m_1 = 6m\), \(y_1 = 0\)<br/>- Left inner circle: \(m_2 = m\), \(y_2 = a\)<br/>- Right inner circle: \(m_3 = m\), \(y_3 = a\)<br/>- Vertical line: \(m_4 = m\), \(y_4 = 0\)<br/>- Horizontal line: \(m_5 = m\), \(y_5 = -a\)</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(y\)-axis points vertically upward with origin at the centre of the outer circle.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[y_{\text{cm}} = \frac{\sum m_i y_i}{\sum m_i}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total mass: \(M = 6m + m + m + m + m = 10m\).<br/>\[y_{\text{cm}} = \frac{6m(0) + m(a) + m(a) + m(0) + m(-a)}{10m} = \frac{ma}{10m} = \frac{a}{10}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The \(y\)-coordinate of the centre of mass is \(\frac{a}{10}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a}{10}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{a}{8}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{a}{12}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{a}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q45 - Elastic collisions of two particles on circular orbit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two small particles of equal masses start moving in opposite directions from a point \(A\) in a horizontal circular orbit. Their tangential velocities are \(v\) and \(2v\), respectively, as shown in the figure. Between collisions, the particles move with constant speeds. After making how many elastic collisions, other than that at \(A\), these two particles will again reach the point \(A\)?</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Two particles moving in opposite directions from point A on a circular orbit with speeds v and 2v" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two particles of equal mass \(m\) start from \(A\) in opposite directions with constant speeds \(v\) and \(2v\) along a circular track of circumference \(L\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In a head-on elastic collision between two particles of equal mass, they simply exchange their velocities.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Time between consecutive collisions: \(\Delta t = \frac{L}{v_{\text{rel}}} = \frac{L}{v + 2v} = \frac{L}{3v}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>- First collision occurs at \(t_1 = \frac{L}{3v}\), at a point \(\frac{L}{3}\) away from \(A\) (measured along the initial direction of the slower particle). They exchange velocities.<br/>- Second collision occurs after another \(\frac{L}{3v}\), i.e., at \(t_2 = \frac{2L}{3v}\), at a point \(\frac{2L}{3}\) away from \(A\). Again they exchange velocities.<br/>- After another \(\frac{L}{3v}\), i.e., at \(t_3 = \frac{L}{v}\), both particles simultaneously arrive back at \(A\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The particles undergo \(2\) elastic collisions other than at \(A\) before reaching \(A\) again.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q46 - Induced current direction in coplanar nested loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The figure shows certain wire segments joined together to form a coplanar loop. The loop is placed in a perpendicular magnetic field in the direction going into the plane of the figure. The magnitude of the field increases with time. \(I_1\) and \(I_2\) are the currents in the segments \(ab\) and \(cd\). Then,</p><p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Coplanar double-loop wire circuit in an increasing inward magnetic field" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A single continuous closed circuit consists of an outer square loop (containing segment \(cd\)) and an inner square loop (containing segment \(ab\)) joined at the bottom-right corner in opposite winding senses. The inward magnetic field \(B\) increases with time.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By Lenz's law, the induced current opposes the increase in net magnetic flux through the circuit.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Net inward flux: \(\Phi = B(A_{\text{outer}} - A_{\text{inner}})\), where \(A_{\text{outer}} &gt; A_{\text{inner}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the outer and inner segments form a single series loop, the magnitude of current is the same everywhere: \(I_1 = I_2\).<br/>Because \(A_{\text{outer}} &gt; A_{\text{inner}}\), the net inward flux is dominated by the outer loop and increases with time. To oppose this increasing inward flux, the induced current in the outer loop must produce an outward magnetic field, meaning it flows counter-clockwise: from \(d\) to \(c\) (direction \(dc\)).<br/>Tracing the continuous wire from the outer loop into the inner loop, the current flows clockwise in the inner loop: from \(a\) to \(b\) (direction \(ab\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(I_1\) is in the direction \(ab\) and \(I_2\) is in the direction \(dc\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(I_{1} &gt; I_{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(I_{1} &lt; I_{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(I_{1}\) is in the direction \(ba\) and \(I_{2}\) is in the direction \(cd\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(I_{1}\) is in the direction \(ab\) and \(I_{2}\) is in the direction \(dc\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q47 - Electric flux through cubical Gaussian surface</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A disk of radius \(a/4\) having a uniformly distributed charge \(6\text{ C}\) is placed in the \(x\)-\(y\) plane with its centre at \((-a/2, 0, 0)\). A rod of length \(a\) carrying a uniformly distributed charge \(8\text{ C}\) is placed on the \(x\)-axis from \(x = a/4\) to \(x = 5a/4\). Two point charges \(-7\text{ C}\) and \(3\text{ C}\) are placed at \((a/4, -a/4, 0)\) and \((-3a/4, 3a/4, 0)\), respectively. Consider a cubical surface formed by six surfaces \(x = \pm a/2\), \(y = \pm a/2\), \(z = \pm a/2\). The electric flux through this cubical surface is</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Cube with charged disk, rod, and two point charges" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Cubical Gaussian surface: \(|x| \leq a/2\), \(|y| \leq a/2\), \(|z| \leq a/2\).<br/>Charges: disk (\(6\text{ C}\), radius \(a/4\) at \((-a/2, 0, 0)\)), rod (\(8\text{ C}\), length \(a\) from \(x = a/4\) to \(5a/4\)), point charges \(-7\text{ C}\) at \((a/4, -a/4, 0)\) and \(3\text{ C}\) at \((-3a/4, 3a/4, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Only charges strictly inside the cubical volume contribute to the net enclosed charge \(q_{\text{enc}}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Gauss's law: \(\Phi = \frac{q_{\text{enc}}}{\varepsilon_0}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Disk: The face \(x = -a/2\) bisects the disk symmetrically, so half of its charge is inside: \(q_{\text{disk}} = \frac{6\text{ C}}{2} = 3\text{ C}\).<br/>2. Rod: The portion inside the cube spans from \(x = a/4\) to \(x = a/2\) (length \(a/4\), which is \(1/4\) of total length \(a\)): \(q_{\text{rod}} = \frac{8\text{ C}}{4} = 2\text{ C}\).<br/>3. Point charge \(-7\text{ C}\) at \((a/4, -a/4, 0)\): lies inside the cube, contributing \(-7\text{ C}\).<br/>4. Point charge \(3\text{ C}\) at \((-3a/4, 3a/4, 0)\): lies outside the cube (\(0\) contribution).<br/>Total enclosed charge: \(q_{\text{enc}} = 3\text{ C} + 2\text{ C} - 7\text{ C} = -2\text{ C}\).<br/>\[\Phi = \frac{-2\text{ C}}{\varepsilon_0}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The electric flux through the cubical surface is \(\frac{-2\text{ C}}{\varepsilon_0}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{-2\text{ C}}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2\text{ C}}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{10\text{ C}}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{12\text{ C}}{\varepsilon_0}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONI_Q48 - Acceleration of particle in simple harmonic motion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The \(x\)-\(t\) graph of a particle undergoing simple harmonic motion is shown below. The acceleration of the particle at \(t = 4/3\text{ s}\) is</p><p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Sinusoidal x-t graph with amplitude 1 cm and period 8 s" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the \(x\)-\(t\) graph: amplitude \(A = 1\text{ cm}\), time period \(T = 8\text{ s}\), and \(x(0) = 0\) with positive initial slope.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Displacement follows \(x(t) = A\sin(\omega t)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Angular frequency: \(\omega = \frac{2\pi}{T}\).<br/>Acceleration in SHM: \(a(t) = -\omega^2 x(t)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\[\omega = \frac{2\pi}{8} = \frac{\pi}{4}\text{ rad/s}\]<br/>At \(t = \frac{4}{3}\text{ s}\):<br/>\[x\left(\frac{4}{3}\right) = 1 \cdot \sin\left(\frac{\pi}{4} \cdot \frac{4}{3}\right) = \sin\left(\frac{\pi}{3}\right) = \frac{\sqrt{3}}{2}\text{ cm}\]<br/>\[a\left(\frac{4}{3}\right) = -\left(\frac{\pi}{4}\right)^2 \cdot \frac{\sqrt{3}}{2} = -\frac{\sqrt{3}}{32}\pi^2\text{ cm/s}^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 4/3\text{ s}\), \(x &gt; 0\), so acceleration must be negative. The acceleration is \(-\frac{\sqrt{3}}{32}\pi^2\text{ cm/s}^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{32}\pi^2\text{ cm/s}^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{-\pi^2}{32}\text{ cm/s}^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi^2}{32}\text{ cm/s}^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{\sqrt{3}}{32}\pi^2\text{ cm/s}^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONII_Q49 - Conservation laws when net external force is zero</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the resultant of all the external forces acting on a system of particles is zero, then from an inertial frame, one can surely say that</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In an inertial frame, Newton's second law for a system of particles gives \(\vec{F}_{\text{ext}} = \frac{d\vec{P}}{dt}\), where \(\vec{P}\) is the total linear momentum of the system.</p><p><strong>Step 2: Evaluation</strong><br/>- Since \(\vec{F}_{\text{ext}} = 0\), \(\frac{d\vec{P}}{dt} = 0\), so the linear momentum of the system does not change in time.<br/>- Internal forces can do positive or negative work, changing both the kinetic energy and the potential energy of the system.<br/>- Even when the resultant external force is zero, external forces can form a non-zero couple (net external torque \(\vec{\tau}_{\text{ext}} \neq 0\)), so angular momentum can change.</p><p><strong>Step 3: Final Conclusion</strong><br/>One can surely say that the linear momentum of the system does not change in time.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>linear momentum of the system does not change in time</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>kinetic energy of the system does not change in time</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>angular momentum of the system does not change in time</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>potential energy of the system does not change in time</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONII_Q50 - Incorrect data sets in concave mirror u-v experiment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student performed the experiment of determination of focal length of a concave mirror by \(u\)-\(v\) method using an optical bench of length \(1.5\text{ meter}\). The focal length of the mirror used is \(24\text{ cm}\). The maximum error in the location of the image can be \(0.2\text{ cm}\). The \(5\) sets of \((u, v)\) values recorded by the student (in \(\text{cm}\)) are: \((42, 56)\), \((48, 48)\), \((60, 40)\), \((66, 33)\), \((78, 39)\). The data set(s) that cannot come from experiment and is (are) incorrectly recorded, is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Focal length \(|f| = 24\text{ cm}\), maximum allowed error in \(v\) is \(\Delta v = 0.2\text{ cm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a real object and real image with a concave mirror, the mirror equation in terms of magnitudes \(u, v &gt; 0\) is \(\frac{1}{v} + \frac{1}{u} = \frac{1}{f}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[v_{\text{calc}} = \frac{uf}{u - f} = \frac{24u}{u - 24}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>- For \((42, 56)\): \(v_{\text{calc}} = \frac{24 \times 42}{42 - 24} = 56\text{ cm}\) (exact).<br/>- For \((48, 48)\): \(v_{\text{calc}} = \frac{24 \times 48}{48 - 24} = 48\text{ cm}\) (exact).<br/>- For \((66, 33)\): \(v_{\text{calc}} = \frac{24 \times 66}{66 - 24} = \frac{264}{7} \approx 37.71\text{ cm}\). Error \(= 4.71\text{ cm} \gg 0.2\text{ cm}\) (incorrect).<br/>- For \((78, 39)\): \(v_{\text{calc}} = \frac{24 \times 78}{78 - 24} = \frac{104}{3} \approx 34.67\text{ cm}\). Error \(= 4.33\text{ cm} \gg 0.2\text{ cm}\) (incorrect).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The incorrectly recorded data sets are \((66, 33)\) and \((78, 39)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((42, 56)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((48, 48)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((66, 33)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((78, 39)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONII_Q51 - Current and power dissipation in resistor network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the circuit shown in the figure</p><p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="24 V battery connected to R1 = 2 kOhm in series with parallel R2 = 6 kOhm and RL = 1.5 kOhm" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(V = 24\text{ V}\), \(R_1 = 2\text{ k}\Omega\) in series with parallel combination of \(R_2 = 6\text{ k}\Omega\) and \(R_L = 1.5\text{ k}\Omega\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The battery is ideal with zero internal resistance.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Parallel resistance: \(R_p = \frac{R_2 R_L}{R_2 + R_L}\); Ohm's law: \(I = \frac{V}{R_{\text{total}}}\); Power: \(P = I^2 R = \frac{V^2}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. \(R_p = \frac{6 \times 1.5}{6 + 1.5} = 1.2\text{ k}\Omega\), so \(R_{\text{total}} = 2 + 1.2 = 3.2\text{ k}\Omega\).<br/>2. Battery current: \(I = \frac{24\text{ V}}{3.2\text{ k}\Omega} = 7.5\text{ mA}\).<br/>3. Potential difference across \(R_L\): \(V_L = 7.5\text{ mA} \times 1.2\text{ k}\Omega = 9\text{ V}\) (not \(18\text{ V}\)).<br/>4. Power ratio: \(P_1 = (7.5)^2 \times 2 = 112.5\text{ mW}\) and \(P_2 = \frac{9^2}{6} = 13.5\text{ mW}\), so \(\frac{P_1}{P_2} = \frac{25}{3} \neq 3\).<br/>5. Interchanging \(R_1\) and \(R_2\): \(R_p' = \frac{2 \times 1.5}{2 + 1.5} = \frac{6}{7}\text{ k}\Omega\) and \(R_{\text{total}}' = 6 + \frac{6}{7} = \frac{48}{7}\text{ k}\Omega\). Thus \(V_L' = 24 \times \frac{6/7}{48/7} = 3\text{ V}\). Since \(V_L\) drops from \(9\text{ V}\) to \(3\text{ V}\) (by a factor of \(3\)), \(P_L = \frac{V_L^2}{R_L}\) decreases by a factor of \(3^2 = 9\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The current \(I\) through the battery is \(7.5\text{ mA}\), and if \(R_1\) and \(R_2\) are interchanged, the power dissipated in \(R_L\) decreases by a factor of \(9\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the current \(I\) through the battery is \(7.5\text{ mA}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the potential difference across \(R_{\mathrm{L}}\) is \(18\text{ V}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ratio of powers dissipated in \(R_{1}\) and \(R_{2}\) is \(3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>if \(R_{1}\) and \(R_{2}\) are interchanged, magnitude of the power dissipated in \(R_{\mathrm{L}}\) will decrease by a factor of \(9\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2009_SECTIONII_Q52 - Molar specific heat capacities of ideal gases</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(C_v\) and \(C_p\) denote the molar specific heat capacities of a gas at constant volume and constant pressure, respectively. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For an ideal gas with \(f\) degrees of freedom, \(C_v = \frac{f}{2}R\) and by Mayer's relation \(C_p = C_v + R = \left(\frac{f}{2} + 1\right)R\).</p><p><strong>Step 2: Evaluation</strong><br/>For a monoatomic ideal gas (\(f = 3\)): \(C_v = \frac{3}{2}R\) and \(C_p = \frac{5}{2}R\).<br/>For a diatomic ideal gas (\(f = 5\)): \(C_v = \frac{5}{2}R\) and \(C_p = \frac{7}{2}R\).<br/>- \(C_p - C_v = R\) is identical for both.<br/>- \(C_p + C_v\) is \(6R\) for diatomic and \(4R\) for monoatomic, so it is larger for a diatomic ideal gas.<br/>- \(C_p / C_v\) is \(\frac{7}{5} = 1.4\) for diatomic and \(\frac{5}{3} \approx 1.67\) for monoatomic, so it is smaller for a diatomic ideal gas.<br/>- \(C_p \cdot C_v\) is \(\frac{35}{4}R^2\) for diatomic and \(\frac{15}{4}R^2\) for monoatomic, so it is larger for a diatomic ideal gas.</p><p><strong>Step 3: Final Conclusion</strong><br/>Both \(C_p + C_v\) and \(C_p \cdot C_v\) are larger for a diatomic ideal gas than for a monoatomic ideal gas.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(C_p - C_v\) is larger for a diatomic ideal gas than for a monoatomic ideal gas</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(C_p + C_v\) is larger for a diatomic ideal gas than for a monoatomic ideal gas</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(C_p / C_v\) is larger for a diatomic ideal gas than for a monoatomic ideal gas</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(C_p \cdot C_v\) is larger for a diatomic ideal gas than for a monoatomic ideal gas</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2009</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_Q52 - Matching properties of a logarithmic function</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p><strong>Answer the following by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>Let \(f(x) = x + \log_e x - x \log_e x\), \(x \in (0, \infty)\).</p>
+      <ul>
+        <li>Column 1 contains information about zeros of \(f(x)\), \(f'(x)\) and \(f''(x)\).</li>
+        <li>Column 2 contains information about the limiting behavior of \(f(x)\), \(f'(x)\) and \(f''(x)\) at infinity.</li>
+        <li>Column 3 contains information about increasing/decreasing nature of \(f(x)\) and \(f'(x)\).</li>
+      </ul>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Column 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>(I) \(f(x) = 0\) for some \(x \in (1, e^2)\)</td>
+            <td>(i) \(\lim_{x \to \infty} f(x) = 0\)</td>
+            <td>(P) \(f\) is increasing in \((0, 1)\)</td>
+          </tr>
+          <tr>
+            <td>(II) \(f'(x) = 0\) for some \(x \in (1, e)\)</td>
+            <td>(ii) \(\lim_{x \to \infty} f(x) = -\infty\)</td>
+            <td>(Q) \(f\) is decreasing in \((e, e^2)\)</td>
+          </tr>
+          <tr>
+            <td>(III) \(f'(x) = 0\) for some \(x \in (0, 1)\)</td>
+            <td>(iii) \(\lim_{x \to \infty} f'(x) = -\infty\)</td>
+            <td>(R) \(f'\) is increasing in \((0, 1)\)</td>
+          </tr>
+          <tr>
+            <td>(IV) \(f''(x) = 0\) for some \(x \in (1, e)\)</td>
+            <td>(iv) \(\lim_{x \to \infty} f''(x) = 0\)</td>
+            <td>(S) \(f'\) is decreasing in \((e, e^2)\)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Q.52 Which of the following options is the only CORRECT combination?</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the function \(f(x) = x + \log_e x - x \log_e x\) defined on the domain \(x \in (0, \infty)\). We need to determine which combination of a zero property, a limiting behavior as \(x \to \infty\), and a monotonicity property holds true simultaneously.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0, \infty)\), \(\log_e x\) is well-defined, continuous, and infinitely differentiable on the entire domain. For monotonicity, a differentiable function \(g\) is strictly increasing on an interval if \(g'(x) > 0\) and strictly decreasing if \(g'(x) < 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule for differentiation: \(\frac{d}{dx}(x \log_e x) = \log_e x + x \cdot \frac{1}{x} = \log_e x + 1\).<br/>2. Intermediate Value Theorem (IVT): If a continuous function takes opposite signs at the endpoints of a closed interval \([a, b]\), it has at least one root in \((a, b)\).<br/>3. Standard limits: \(\lim_{x \to \infty} \frac{\log_e x}{x} = 0\) and \(\lim_{x \to \infty} \log_e x = \infty\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the first and second derivatives of \(f(x)\):<br/>\[f'(x) = 1 + \frac{1}{x} - (\log_e x + 1) = \frac{1}{x} - \log_e x\]<br/>\[f''(x) = -\frac{1}{x^2} - \frac{1}{x} = -\frac{1+x}{x^2}\]<br/>Now evaluate the zero properties:<br/>- At \(x = 1\), \(f'(1) = \frac{1}{1} - \log_e 1 = 1 > 0\). At \(x = e\), \(f'(e) = \frac{1}{e} - \log_e e = \frac{1}{e} - 1 < 0\) since \(e > 1\). By the Intermediate Value Theorem on \([1, e]\), there exists some \(x \in (1, e)\) such that \(f'(x) = 0\).<br/>- For \(x \in (0, 1)\), \(\frac{1}{x} > 1\) and \(\log_e x < 0\), so \(f'(x) > 1 > 0\), meaning \(f'(x) \neq 0\) on \((0, 1)\).<br/>- For all \(x \in (0, \infty)\), \(f''(x) = -\frac{1+x}{x^2} < 0\), so \(f''(x)\) has no zeros.<br/><br/>Next, evaluate the limiting behavior as \(x \to \infty\):<br/>\[f(x) = x\left(1 - \log_e x + \frac{\log_e x}{x}\right)\]<br/>As \(x \to \infty\), \(\frac{\log_e x}{x} \to 0\) and \(\log_e x \to \infty\), so \(1 - \log_e x + \frac{\log_e x}{x} \to -\infty\). Multiplying by \(x \to \infty\) gives \(\lim_{x \to \infty} f(x) = -\infty\).<br/><br/>Finally, evaluate the monotonicity of \(f\) on \((e, e^2)\):<br/>For \(x \in (e, e^2)\), we have \(x > e > 1\), which implies \(\frac{1}{x} < \frac{1}{e} < 1\) and \(\log_e x > 1\). Hence,<br/>\[f'(x) = \frac{1}{x} - \log_e x < \frac{1}{e} - 1 < 0\]<br/>Thus, \(f\) is strictly decreasing on \((e, e^2)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Checking the three verified properties together: \(f'(x) = 0\) for some \(x \in (1, e)\), \(\lim_{x \to \infty} f(x) = -\infty\), and \(f\) is decreasing in \((e, e^2)\). All three statements are mathematically true, so the correct combination is (II) (ii) (Q).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (i) (P)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(II) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (iii) (R)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (iv) (S)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_Q53 - Matching derivative limits and monotonicity</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p><strong>Answer the following by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>Let \(f(x) = x + \log_e x - x \log_e x\), \(x \in (0, \infty)\).</p>
+      <ul>
+        <li>Column 1 contains information about zeros of \(f(x)\), \(f'(x)\) and \(f''(x)\).</li>
+        <li>Column 2 contains information about the limiting behavior of \(f(x)\), \(f'(x)\) and \(f''(x)\) at infinity.</li>
+        <li>Column 3 contains information about increasing/decreasing nature of \(f(x)\) and \(f'(x)\).</li>
+      </ul>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Column 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>(I) \(f(x) = 0\) for some \(x \in (1, e^2)\)</td>
+            <td>(i) \(\lim_{x \to \infty} f(x) = 0\)</td>
+            <td>(P) \(f\) is increasing in \((0, 1)\)</td>
+          </tr>
+          <tr>
+            <td>(II) \(f'(x) = 0\) for some \(x \in (1, e)\)</td>
+            <td>(ii) \(\lim_{x \to \infty} f(x) = -\infty\)</td>
+            <td>(Q) \(f\) is decreasing in \((e, e^2)\)</td>
+          </tr>
+          <tr>
+            <td>(III) \(f'(x) = 0\) for some \(x \in (0, 1)\)</td>
+            <td>(iii) \(\lim_{x \to \infty} f'(x) = -\infty\)</td>
+            <td>(R) \(f'\) is increasing in \((0, 1)\)</td>
+          </tr>
+          <tr>
+            <td>(IV) \(f''(x) = 0\) for some \(x \in (1, e)\)</td>
+            <td>(iv) \(\lim_{x \to \infty} f''(x) = 0\)</td>
+            <td>(S) \(f'\) is decreasing in \((e, e^2)\)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Q.53 Which of the following options is the only CORRECT combination?</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x + \log_e x - x \log_e x\) for \(x \in (0, \infty)\). We need to identify the unique combination in which all three statements (zero property, limit at infinity, and monotonicity) are true.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The function \(f\) and all its derivatives are continuous on \((0, \infty)\). A differentiable function \(f'\) is strictly decreasing on an interval if its derivative \(f''(x) < 0\) on that interval.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Derivatives: \(f'(x) = \frac{1}{x} - \log_e x\) and \(f''(x) = -\frac{1}{x^2} - \frac{1}{x} = -\frac{1+x}{x^2}\).<br/>2. Intermediate Value Theorem for continuous functions.<br/>3. Limit laws: \(\lim_{x \to \infty} \frac{1}{x} = 0\) and \(\lim_{x \to \infty} \log_e x = \infty\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Checking the zero of \(f'(x)\) on \((1, e)\):<br/>\(f'(1) = 1 - 0 = 1 > 0\) and \(f'(e) = \frac{1}{e} - 1 < 0\). Because \(f'\) is continuous on \([1, e]\), by the Intermediate Value Theorem there exists some \(x \in (1, e)\) such that \(f'(x) = 0\).<br/><br/>2. Checking the limit of \(f'(x)\) as \(x \to \infty\):<br/>\[\lim_{x \to \infty} f'(x) = \lim_{x \to \infty} \left(\frac{1}{x} - \log_e x\right) = 0 - \infty = -\infty\]<br/><br/>3. Checking the monotonicity of \(f'(x)\) on \((e, e^2)\):<br/>For all \(x \in (0, \infty)\), and in particular for \(x \in (e, e^2)\), we have<br/>\[f''(x) = -\frac{1+x}{x^2} < 0\]<br/>Since \(f''(x) < 0\) on \((e, e^2)\), \(f'\) is strictly decreasing in \((e, e^2)\).<br/><br/>4. Verifying why other combinations fail: \(f''(x) < 0\) everywhere on \((0, \infty)\) means \(f'\) is decreasing on \((0, 1)\) (so \(f'\) is not increasing on \((0, 1)\)), \(f'(x) > 0\) on \((0, 1)\) means \(f'(x)\) has no zero in \((0, 1)\), and \(f''(x) = 0\) has no solution in \((1, e)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>All three statements—\(f'(x) = 0\) for some \(x \in (1, e)\), \(\lim_{x \to \infty} f'(x) = -\infty\), and \(f'\) is decreasing in \((e, e^2)\)—are true. Therefore, the only correct combination is (II) (iii) (S).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (ii) (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(II) (iii) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (iv) (P)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (i) (S)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_Q54 - Identifying the incorrect matching combination</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p><strong>Answer the following by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>Let \(f(x) = x + \log_e x - x \log_e x\), \(x \in (0, \infty)\).</p>
+      <ul>
+        <li>Column 1 contains information about zeros of \(f(x)\), \(f'(x)\) and \(f''(x)\).</li>
+        <li>Column 2 contains information about the limiting behavior of \(f(x)\), \(f'(x)\) and \(f''(x)\) at infinity.</li>
+        <li>Column 3 contains information about increasing/decreasing nature of \(f(x)\) and \(f'(x)\).</li>
+      </ul>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Column 1</th>
+            <th>Column 2</th>
+            <th>Column 3</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>(I) \(f(x) = 0\) for some \(x \in (1, e^2)\)</td>
+            <td>(i) \(\lim_{x \to \infty} f(x) = 0\)</td>
+            <td>(P) \(f\) is increasing in \((0, 1)\)</td>
+          </tr>
+          <tr>
+            <td>(II) \(f'(x) = 0\) for some \(x \in (1, e)\)</td>
+            <td>(ii) \(\lim_{x \to \infty} f(x) = -\infty\)</td>
+            <td>(Q) \(f\) is decreasing in \((e, e^2)\)</td>
+          </tr>
+          <tr>
+            <td>(III) \(f'(x) = 0\) for some \(x \in (0, 1)\)</td>
+            <td>(iii) \(\lim_{x \to \infty} f'(x) = -\infty\)</td>
+            <td>(R) \(f'\) is increasing in \((0, 1)\)</td>
+          </tr>
+          <tr>
+            <td>(IV) \(f''(x) = 0\) for some \(x \in (1, e)\)</td>
+            <td>(iv) \(\lim_{x \to \infty} f''(x) = 0\)</td>
+            <td>(S) \(f'\) is decreasing in \((e, e^2)\)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Q.54 Which of the following options is the only <strong>INCORRECT</strong> combination?</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x + \log_e x - x \log_e x\) for \(x \in (0, \infty)\). We must identify the single combination that is incorrect (i.e., contains at least one false statement).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \((0, \infty)\), \(f\), \(f'\), and \(f''\) are continuous. A function is strictly increasing where its derivative is positive and strictly decreasing where its derivative is negative.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(f'(x) = \frac{1}{x} - \log_e x\) and \(f''(x) = -\frac{1+x}{x^2}\).<br/>2. Intermediate Value Theorem on closed intervals.<br/>3. Standard limits at infinity: \(\lim_{x \to \infty} \frac{1}{x} = 0\) and \(\lim_{x \to \infty} \log_e x = \infty\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate each relevant statement:<br/>- For \(f(x) = 0\) on \((1, e^2)\): \(f(1) = 1 > 0\) and \(f(e^2) = e^2 + 2 - 2e^2 = 2 - e^2 < 0\) (since \(e^2 \approx 7.39 > 2\)). By the Intermediate Value Theorem, \(f(x) = 0\) for some \(x \in (1, e^2)\), which is true.<br/>- For \(f'(x) = 0\) on \((1, e)\): \(f'(1) = 1 > 0\) and \(f'(e) = \frac{1}{e} - 1 < 0\), so \(f'(x) = 0\) for some \(x \in (1, e)\), which is true.<br/>- For \(f'(x) = 0\) on \((0, 1)\): for \(x \in (0, 1)\), \(\frac{1}{x} > 1\) and \(\log_e x < 0\), so \(f'(x) = \frac{1}{x} - \log_e x > 1 > 0\). Thus \(f'(x)\) is never zero on \((0, 1)\) (false), and \(f\) is increasing on \((0, 1)\) (true).<br/>- Limits at infinity: \(\lim_{x \to \infty} f(x) = -\infty\) (so \(\lim_{x \to \infty} f(x) = 0\) is false), \(\lim_{x \to \infty} f'(x) = -\infty\) (true), and \(\lim_{x \to \infty} f''(x) = \lim_{x \to \infty} \left(-\frac{1}{x^2} - \frac{1}{x}\right) = 0\) (true).<br/>- Monotonicity of \(f'\): since \(f''(x) = -\frac{1+x}{x^2} < 0\) for all \(x \in (0, \infty)\), \(f'\) is strictly decreasing on \((0, 1)\), so the claim that \(f'\) is increasing on \((0, 1)\) is false.<br/>- Monotonicity of \(f\) on \((e, e^2)\): \(f'(x) = \frac{1}{x} - \log_e x < \frac{1}{e} - 1 < 0\) on \((e, e^2)\), so \(f\) is decreasing on \((e, e^2)\) (true).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The combinations (I) (iii) (P), (II) (iv) (Q), and (II) (iii) (P) consist entirely of true statements. In contrast, the combination (III) (i) (R) pairs three false statements: \(f'(x) = 0\) has no root in \((0, 1)\), \(\lim_{x \to \infty} f(x) \neq 0\), and \(f'\) is not increasing in \((0, 1)\). Therefore, the only incorrect combination is (III) (i) (R).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (iii) (P)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iv) (Q)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(III) (i) (R)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iii) (P)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

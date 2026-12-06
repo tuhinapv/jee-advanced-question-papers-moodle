@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q01 - Alternating current and battery charging capacitor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>At time \(t = 0\), terminal A in the circuit shown in the figure is connected to B by a key and an alternating current \(I(t) = I_0 \cos(\omega t)\), with \(I_0 = 1\text{ A}\) and \(\omega = 500\text{ rad s}^{-1}\) starts flowing in it with the initial direction shown in the figure. At \(t = \frac{7\pi}{6\omega}\), the key is switched from B to D. Now onwards only A and D are connected. A total charge \(Q\) flows from the battery to charge the capacitor fully. If \(C = 20\,\mu\text{F}\), \(R = 10\,\Omega\) and the battery is ideal with emf of \(50\text{ V}\), identify the correct statement(s).</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Circuit diagram with AC source, capacitor, resistor, and battery" /></p><hr/><p>समय \(t = 0\) पर, चित्र में दर्शाए गए परिपथ में टर्मिनल A को एक कुंजी द्वारा B से जोड़ा जाता है और इसमें चित्र में दिखाई गई प्रारंभिक दिशा के साथ एक प्रत्यावर्ती धारा \(I(t) = I_0 \cos(\omega t)\) प्रवाहित होने लगती है, जहाँ \(I_0 = 1\text{ A}\) तथा \(\omega = 500\text{ rad s}^{-1}\) है। समय \(t = \frac{7\pi}{6\omega}\) पर, कुंजी को B से हटाकर D से जोड़ दिया जाता है। इसके बाद केवल A और D जुड़े रहते हैं। संधारित्र को पूर्णतः आवेशित करने के लिए बैटरी से कुल आवेश \(Q\) प्रवाहित होता है। यदि \(C = 20\,\mu\text{F}\), \(R = 10\,\Omega\) तथा बैटरी आदर्श है जिसका विद्युत वाहक बल \(50\text{ V}\) है, तो सही कथन/कथनों की पहचान कीजिए।</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Circuit diagram with AC source, capacitor, resistor, and battery" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Alternating current \(I(t) = I_0 \cos(\omega t)\) with \(I_0 = 1\text{ A}\) and \(\omega = 500\text{ rad s}^{-1}\) flows for \(0 \le t \le \frac{7\pi}{6\omega}\). Capacitance \(C = 20\,\mu\text{F} = 20 \times 10^{-6}\text{ F}\), resistance \(R = 10\,\Omega\), and battery emf \(V = 50\text{ V}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The initial current direction shown (clockwise in the left loop, entering the top plate of the capacitor) is taken as positive. Accordingly, charge \(q(t)\) on the top plate of the capacitor is positive when positive current flows into it. The capacitor is initially uncharged at \(t = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Charge on the capacitor is \(q(t) = \int_0^t I(t')\,dt'\). Potential difference across the capacitor is \(V_C = \frac{q}{C}\). By Kirchhoff's Voltage Law (KVL) in the right loop after switching to D, \(V - V_C - I_R R = 0\), and total charge delivered by the battery is \(Q = q_f - q_i\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating the current gives \(q(t) = \frac{I_0}{\omega} \sin(\omega t) = \frac{1}{500}\sin(\omega t) = (2 \times 10^{-3}\text{ C})\sin(\omega t)\). Since \(\omega t = \frac{7\pi}{6} &gt; \frac{\pi}{2}\), the maximum charge before switching occurs at \(\omega t = \frac{\pi}{2}\) with magnitude \(2 \times 10^{-3}\text{ C}\).<br/>Just before \(t = \frac{7\pi}{6\omega}\), the current is \(I = I_0 \cos\left(\frac{7\pi}{6}\right) = -\frac{\sqrt{3}}{2}\text{ A} &lt; 0\), so the current in the left part is anticlockwise.<br/>At \(t = \frac{7\pi}{6\omega}\), the charge on the top plate is \(q_i = (2 \times 10^{-3})\sin\left(\frac{7\pi}{6}\right) = -1 \times 10^{-3}\text{ C}\). Thus the top plate is at potential \(V_C = \frac{q_i}{C} = \frac{-1 \times 10^{-3}}{20 \times 10^{-6}} = -50\text{ V}\) relative to the bottom plate.<br/>Immediately after A is connected to D, applying KVL gives \(50 - (-50) - I_R(10) = 0 \implies I_R = \frac{100}{10} = 10\text{ A}\).<br/>When fully charged by the \(50\text{ V}\) battery, the final charge on the top plate is \(q_f = CV = (20 \times 10^{-6})(50) = +1 \times 10^{-3}\text{ C}\). Therefore, total charge flowing from the battery is \(Q = q_f - q_i = 1 \times 10^{-3} - (-1 \times 10^{-3}) = 2 \times 10^{-3}\text{ C}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Units and signs are consistent: the opposing initial voltage of \(-50\text{ V}\) doubles the initial driving voltage across \(R\) to \(100\text{ V}\), yielding \(10\text{ A}\), and reverses the charge from \(-1\text{ mC}\) to \(+1\text{ mC}\), requiring \(2\text{ mC}\) from the battery. Hence, immediately after A is connected to D, the current in \(R\) is \(10\text{ A}\), and \(Q = 2 \times 10^{-3}\text{ C}\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>प्रत्यावर्ती धारा \(I(t) = I_0 \cos(\omega t)\), जहाँ \(I_0 = 1\text{ A}\) तथा \(\omega = 500\text{ rad s}^{-1}\), समय \(0 \le t \le \frac{7\pi}{6\omega}\) के लिए प्रवाहित होती है। धारिता \(C = 20\,\mu\text{F} = 20 \times 10^{-6}\text{ F}\), प्रतिरोध \(R = 10\,\Omega\) तथा बैटरी का विद्युत वाहक बल \(V = 50\text{ V}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चित्र में दर्शाई गई प्रारंभिक धारा की दिशा (बाएँ लूप में दक्षिणावर्त, संधारित्र की ऊपरी प्लेट में प्रवेश करते हुए) को धनात्मक माना गया है। इसके अनुसार, संधारित्र की ऊपरी प्लेट पर आवेश \(q(t)\) धनात्मक है जब उसमें धनात्मक धारा प्रवेश करती है। \(t = 0\) पर संधारित्र प्रारंभ में अनावेशित है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>संधारित्र पर आवेश \(q(t) = \int_0^t I(t')\,dt'\) है। संधारित्र के सिरों पर विभवांतर \(V_C = \frac{q}{C}\) है। D से जोड़ने के बाद दाएँ लूप में किरचॉफ के वोल्टता नियम (KVL) से \(V - V_C - I_R R = 0\), तथा बैटरी से प्रवाहित कुल आवेश \(Q = q_f - q_i\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>धारा का समाकलन करने पर \(q(t) = \frac{I_0}{\omega} \sin(\omega t) = \frac{1}{500}\sin(\omega t) = (2 \times 10^{-3}\text{ C})\sin(\omega t)\) प्राप्त होता है। चूँकि \(\omega t = \frac{7\pi}{6} &gt; \frac{\pi}{2}\), स्विच बदलने से पहले अधिकतम आवेश \(\omega t = \frac{\pi}{2}\) पर \(2 \times 10^{-3}\text{ C}\) परिमाण का होता है।<br/>\(t = \frac{7\pi}{6\omega}\) से ठीक पहले धारा \(I = I_0 \cos\left(\frac{7\pi}{6}\right) = -\frac{\sqrt{3}}{2}\text{ A} &lt; 0\) है, अतः बाएँ भाग में धारा वामावर्त है।<br/>\(t = \frac{7\pi}{6\omega}\) पर ऊपरी प्लेट पर आवेश \(q_i = (2 \times 10^{-3})\sin\left(\frac{7\pi}{6}\right) = -1 \times 10^{-3}\text{ C}\) है। इस प्रकार निचली प्लेट के सापेक्ष ऊपरी प्लेट का विभव \(V_C = \frac{q_i}{C} = \frac{-1 \times 10^{-3}}{20 \times 10^{-6}} = -50\text{ V}\) है।<br/>A को D से जोड़ने के तुरंत बाद KVL लगाने पर \(50 - (-50) - I_R(10) = 0 \implies I_R = \frac{100}{10} = 10\text{ A}\) प्राप्त होता है।<br/>\(50\text{ V}\) बैटरी द्वारा पूर्णतः आवेशित होने पर ऊपरी प्लेट पर अंतिम आवेश \(q_f = CV = (20 \times 10^{-6})(50) = +1 \times 10^{-3}\text{ C}\) होता है। अतः बैटरी से प्रवाहित कुल आवेश \(Q = q_f - q_i = 1 \times 10^{-3} - (-1 \times 10^{-3}) = 2 \times 10^{-3}\text{ C}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>मात्रक और चिह्न सुसंगत हैं: विपरीत प्रारंभिक वोल्टता \(-50\text{ V}\) के कारण \(R\) के सिरों पर प्रारंभिक प्रभावी वोल्टता दोगुनी होकर \(100\text{ V}\) हो जाती है, जिससे \(10\text{ A}\) धारा प्राप्त होती है, तथा आवेश को \(-1\text{ mC}\) से \(+1\text{ mC}\) करने के लिए बैटरी से \(2\text{ mC}\) आवेश प्रवाहित होता है। अतः A को D से जोड़ने के तुरंत बाद \(R\) में धारा \(10\text{ A}\) है, तथा \(Q = 2 \times 10^{-3}\text{ C}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Magnitude of the maximum charge on the capacitor before \(t = \frac{7\pi}{6\omega}\) is \(1 \times 10^{-3}\text{ C}\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The current in the left part of the circuit just before \(t = \frac{7\pi}{6\omega}\) is clockwise.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Immediately after A is connected to D, the current in \(R\) is \(10\text{ A}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(Q = 2 \times 10^{-3}\text{ C}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q02 - Two wavelengths in Youngs double slit experiment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A light source, which emits two wavelengths \(\lambda_1 = 400\text{ nm}\) and \(\lambda_2 = 600\text{ nm}\), is used in a Young's double slit experiment. If recorded fringe widths for \(\lambda_1\) and \(\lambda_2\) are \(\beta_1\) and \(\beta_2\) and the number of fringes for them within a distance \(y\) on one side of the central maximum are \(m_1\) and \(m_2\), respectively, then</p><hr/><p>एक प्रकाश स्रोत, जो दो तरंगदैर्ध्य \(\lambda_1 = 400\text{ nm}\) तथा \(\lambda_2 = 600\text{ nm}\) उत्सर्जित करता है, का उपयोग यंग के द्वि-झिरी प्रयोग में किया जाता है। यदि \(\lambda_1\) तथा \(\lambda_2\) के लिए अंकित फ्रिंज चौड़ाइयाँ क्रमशः \(\beta_1\) और \(\beta_2\) हैं तथा केंद्रीय उच्चिष्ठ के एक ओर \(y\) दूरी के भीतर उनके लिए फ्रिंजों की संख्या क्रमशः \(m_1\) और \(m_2\) है, तो</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two wavelengths are \(\lambda_1 = 400\text{ nm}\) and \(\lambda_2 = 600\text{ nm}\). Their fringe widths are \(\beta_1\) and \(\beta_2\), and the number of fringes within distance \(y\) on one side of the central maximum are \(m_1\) and \(m_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Young's double-slit geometry is assumed with slit separation \(d\), screen distance \(D \gg d\), and small-angle approximation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fringe width: \(\beta = \frac{\lambda D}{d}\). Angular fringe separation: \(\theta = \frac{\lambda}{d}\). Number of fringes in distance \(y\): \(m = \frac{y}{\beta}\). Position of \(n\)-th maximum: \(y_{\max, n} = n\frac{\lambda D}{d}\). Position of \(n\)-th minimum: \(y_{\min, n} = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\beta \propto \lambda\) and \(\lambda_2 &gt; \lambda_1\) (\(600\text{ nm} &gt; 400\text{ nm}\)), we have \(\beta_2 &gt; \beta_1\).<br/>Since \(m = \frac{y}{\beta}\), a smaller fringe width yields more fringes in the same distance \(y\), so \(m_1 &gt; m_2\).<br/>Checking overlap: the 3rd maximum of \(\lambda_2\) is at \(y = 3\frac{\lambda_2 D}{d} = 3(600\text{ nm})\frac{D}{d} = 1800\text{ nm}\cdot\frac{D}{d}\). The 5th minimum of \(\lambda_1\) is at \(y = \left(5 - \frac{1}{2}\right)\frac{\lambda_1 D}{d} = 4.5(400\text{ nm})\frac{D}{d} = 1800\text{ nm}\cdot\frac{D}{d}\). Both positions are identical, so they overlap.<br/>Since angular separation \(\theta = \frac{\lambda}{d} \propto \lambda\), the angular separation for \(\lambda_1\) is smaller than that for \(\lambda_2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four relations follow directly from proportionality to \(\lambda\). Therefore, \(\beta_2 &gt; \beta_1\), \(m_1 &gt; m_2\), and from the central maximum, the 3rd maximum of \(\lambda_2\) overlaps with the 5th minimum of \(\lambda_1\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>दो तरंगदैर्ध्य \(\lambda_1 = 400\text{ nm}\) तथा \(\lambda_2 = 600\text{ nm}\) हैं। उनकी फ्रिंज चौड़ाइयाँ \(\beta_1\) और \(\beta_2\) हैं तथा केंद्रीय उच्चिष्ठ के एक ओर \(y\) दूरी में फ्रिंजों की संख्या क्रमशः \(m_1\) और \(m_2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>झिरी पृथक्करण \(d\), पर्दे की दूरी \(D \gg d\) तथा लघु-कोण सन्निकटन के साथ मानक यंग द्वि-झिरी ज्यामिति मानी गई है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>फ्रिंज चौड़ाई: \(\beta = \frac{\lambda D}{d}\)। कोणीय फ्रिंज पृथक्करण: \(\theta = \frac{\lambda}{d}\)। \(y\) दूरी में फ्रिंजों की संख्या: \(m = \frac{y}{\beta}\)। \(n\)-वें उच्चिष्ठ की स्थिति: \(y_{\max, n} = n\frac{\lambda D}{d}\)। \(n\)-वें निम्निष्ठ की स्थिति: \(y_{\min, n} = \left(n - \frac{1}{2}\right)\frac{\lambda D}{d}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(\beta \propto \lambda\) और \(\lambda_2 &gt; \lambda_1\) (\(600\text{ nm} &gt; 400\text{ nm}\)), इसलिए \(\beta_2 &gt; \beta_1\) है।<br/>चूँकि \(m = \frac{y}{\beta}\), कम फ्रिंज चौड़ाई होने पर समान दूरी \(y\) में अधिक फ्रिंजें बनती हैं, अतः \(m_1 &gt; m_2\) है।<br/>अतिव्यापन की जाँच: \(\lambda_2\) का तीसरा उच्चिष्ठ \(y = 3\frac{\lambda_2 D}{d} = 3(600\text{ nm})\frac{D}{d} = 1800\text{ nm}\cdot\frac{D}{d}\) पर है। \(\lambda_1\) का पाँचवाँ निम्निष्ठ \(y = \left(5 - \frac{1}{2}\right)\frac{\lambda_1 D}{d} = 4.5(400\text{ nm})\frac{D}{d} = 1800\text{ nm}\cdot\frac{D}{d}\) पर है। दोनों स्थितियाँ समान हैं, अतः वे अतिव्यापित होते हैं।<br/>चूँकि कोणीय पृथक्करण \(\theta = \frac{\lambda}{d} \propto \lambda\), \(\lambda_1\) के लिए कोणीय पृथक्करण \(\lambda_2\) की तुलना में कम है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी चार संबंध सीधे \(\lambda\) के अनुक्रमानुपाती होने से प्राप्त होते हैं। अतः \(\beta_2 &gt; \beta_1\), \(m_1 &gt; m_2\), तथा केंद्रीय उच्चिष्ठ से \(\lambda_2\) का तीसरा उच्चिष्ठ \(\lambda_1\) के पाँचवें निम्निष्ठ के साथ अतिव्यापित होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\beta_2 &gt; \beta_1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(m_1 &gt; m_2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>From the central maximum, 3rd maximum of \(\lambda_2\) overlaps with 5th minimum of \(\lambda_1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The angular separation of fringes for \(\lambda_1\) is greater than \(\lambda_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q03 - Stationary waves on a taut string</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One end of a taut string of length \(3\text{ m}\) along the \(x\) axis is fixed at \(x = 0\). The speed of the waves in the string is \(100\text{ m s}^{-1}\). The other end of the string is vibrating in the \(y\) direction so that stationary waves are set up in the string. The possible waveform(s) of these stationary waves is(are)</p><hr/><p>\(x\)-अक्ष के अनुदिश \(3\text{ m}\) लंबाई की एक तनी हुई डोरी का एक सिरा \(x = 0\) पर स्थिर है। डोरी में तरंगों की चाल \(100\text{ m s}^{-1}\) है। डोरी का दूसरा सिरा \(y\)-दिशा में कंपन कर रहा है जिससे डोरी में अप्रगामी तरंगें उत्पन्न होती हैं। इन अप्रगामी तरंगों का/के संभावित तरंगरूप है/हैं</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of the taut string \(L = 3\text{ m}\), fixed at \(x = 0\), vibrating in the \(y\)-direction at \(x = 3\text{ m}\). Wave speed \(v = 100\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A stationary wave on a string fixed at \(x = 0\) has the form \(y(x, t) = A \sin(kx)\cos(\omega t)\), where \(k\) is the wave number and \(\omega\) is the angular frequency. Because the end at \(x = 3\text{ m}\) is vibrating, it cannot be a node, meaning \(y(3, t) \not\equiv 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Wave speed relation: \(v = \frac{\omega}{k} = 100\text{ m s}^{-1}\). Boundary condition at \(x = 0\): \(\sin(0) = 0\) (satisfied). Condition at the vibrating end \(x = 3\text{ m}\): \(\sin(3k) \neq 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating each candidate waveform:<br/>1. For \(y = A\sin\left(\frac{\pi x}{6}\right)\cos\left(\frac{50\pi t}{3}\right)\): \(v = \frac{50\pi/3}{\pi/6} = 100\text{ m s}^{-1}\), and at \(x = 3\), \(\sin\left(\frac{3\pi}{6}\right) = \sin\left(\frac{\pi}{2}\right) = 1 \neq 0\). This is valid.<br/>2. For \(y = A\sin\left(\frac{\pi x}{3}\right)\cos\left(\frac{100\pi t}{3}\right)\): \(v = \frac{100\pi/3}{\pi/3} = 100\text{ m s}^{-1}\), but at \(x = 3\), \(\sin\left(\frac{3\pi}{3}\right) = \sin(\pi) = 0\), which places a node at the vibrating end. This is invalid.<br/>3. For \(y = A\sin\left(\frac{5\pi x}{6}\right)\cos\left(\frac{250\pi t}{3}\right)\): \(v = \frac{250\pi/3}{5\pi/6} = 100\text{ m s}^{-1}\), and at \(x = 3\), \(\sin\left(\frac{15\pi}{6}\right) = \sin\left(\frac{5\pi}{2}\right) = 1 \neq 0\). This is valid.<br/>4. For \(y = A\sin\left(\frac{5\pi x}{2}\right)\cos(250\pi t)\): \(v = \frac{250\pi}{5\pi/2} = 100\text{ m s}^{-1}\), and at \(x = 3\), \(\sin\left(\frac{15\pi}{2}\right) = -1 \neq 0\). This is valid.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All valid waveforms satisfy \(v = \omega/k = 100\text{ m s}^{-1}\), have a node at \(x = 0\), and have non-zero amplitude at \(x = 3\text{ m}\). Therefore, the possible waveforms are \(y(t) = A\sin\frac{\pi x}{6}\cos\frac{50\pi t}{3}\), \(y(t) = A\sin\frac{5\pi x}{6}\cos\frac{250\pi t}{3}\), and \(y(t) = A\sin\frac{5\pi x}{2}\cos 250\pi t\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>तनी हुई डोरी की लंबाई \(L = 3\text{ m}\) है, जो \(x = 0\) पर स्थिर है तथा \(x = 3\text{ m}\) पर \(y\)-दिशा में कंपन कर रही है। तरंग चाल \(v = 100\text{ m s}^{-1}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x = 0\) पर स्थिर डोरी में अप्रगामी तरंग का रूप \(y(x, t) = A \sin(kx)\cos(\omega t)\) होता है, जहाँ \(k\) तरंग संख्या तथा \(\omega\) कोणीय आवृत्ति है। चूँकि \(x = 3\text{ m}\) वाला सिरा कंपन कर रहा है, वह निस्पंद नहीं हो सकता, अर्थात \(y(3, t) \not\equiv 0\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>तरंग चाल संबंध: \(v = \frac{\omega}{k} = 100\text{ m s}^{-1}\)। \(x = 0\) पर परिसीमा शर्त: \(\sin(0) = 0\) (संतुष्ट)। कंपन करते सिरे \(x = 3\text{ m}\) पर शर्त: \(\sin(3k) \neq 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रत्येक संभावित तरंगरूप की जाँच करने पर:<br/>1. \(y = A\sin\left(\frac{\pi x}{6}\right)\cos\left(\frac{50\pi t}{3}\right)\) के लिए: \(v = \frac{50\pi/3}{\pi/6} = 100\text{ m s}^{-1}\), तथा \(x = 3\) पर \(\sin\left(\frac{3\pi}{6}\right) = \sin\left(\frac{\pi}{2}\right) = 1 \neq 0\)। यह मान्य है।<br/>2. \(y = A\sin\left(\frac{\pi x}{3}\right)\cos\left(\frac{100\pi t}{3}\right)\) के लिए: \(v = \frac{100\pi/3}{\pi/3} = 100\text{ m s}^{-1}\), परंतु \(x = 3\) पर \(\sin\left(\frac{3\pi}{3}\right) = \sin(\pi) = 0\), जो कंपन करते सिरे पर निस्पंद बनाता है। यह अमान्य है।<br/>3. \(y = A\sin\left(\frac{5\pi x}{6}\right)\cos\left(\frac{250\pi t}{3}\right)\) के लिए: \(v = \frac{250\pi/3}{5\pi/6} = 100\text{ m s}^{-1}\), तथा \(x = 3\) पर \(\sin\left(\frac{15\pi}{6}\right) = \sin\left(\frac{5\pi}{2}\right) = 1 \neq 0\)। यह मान्य है।<br/>4. \(y = A\sin\left(\frac{5\pi x}{2}\right)\cos(250\pi t)\) के लिए: \(v = \frac{250\pi}{5\pi/2} = 100\text{ m s}^{-1}\), तथा \(x = 3\) पर \(\sin\left(\frac{15\pi}{2}\right) = -1 \neq 0\)। यह मान्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी मान्य तरंगरूप \(v = \omega/k = 100\text{ m s}^{-1}\), \(x = 0\) पर निस्पंद, तथा \(x = 3\text{ m}\) पर अशून्य आयाम की शर्त को संतुष्ट करते हैं। अतः संभावित तरंगरूप \(y(t) = A\sin\frac{\pi x}{6}\cos\frac{50\pi t}{3}\), \(y(t) = A\sin\frac{5\pi x}{6}\cos\frac{250\pi t}{3}\), तथा \(y(t) = A\sin\frac{5\pi x}{2}\cos 250\pi t\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{\pi x}{6} \cos \frac{50\pi t}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{\pi x}{3} \cos \frac{100\pi t}{3}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{5\pi x}{6} \cos \frac{250\pi t}{3}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{5\pi x}{2} \cos 250\pi t\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q04 - Parallel plate capacitor with partial dielectric</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A parallel plate capacitor has a dielectric slab of dielectric constant \(K\) between its plates that covers \(1/3\) of the area of its plates, as shown in the figure. The total capacitance of the capacitor is \(C\) while that of the portion with dielectric in between is \(C_1\). When the capacitor is charged, the plate area covered by the dielectric gets charge \(Q_1\) and the rest of the area gets charge \(Q_2\). The electric field in the dielectric is \(E_1\) and that in the other portion is \(E_2\). Choose the correct option/options, ignoring edge effects.</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Parallel plate capacitor with dielectric covering one-third of plate area" /></p><hr/><p>एक समांतर प्लेट संधारित्र की प्लेटों के बीच परावैद्युतांक \(K\) की एक परावैद्युत पट्टी रखी है, जो चित्र में दर्शाए अनुसार इसकी प्लेटों के क्षेत्रफल के \(1/3\) भाग को ढकती है। संधारित्र की कुल धारिता \(C\) है जबकि बीच में परावैद्युत वाले भाग की धारिता \(C_1\) है। जब संधारित्र को आवेशित किया जाता है, तो परावैद्युत से ढके प्लेट क्षेत्रफल पर आवेश \(Q_1\) तथा शेष क्षेत्रफल पर आवेश \(Q_2\) आता है। परावैद्युत में विद्युत क्षेत्र \(E_1\) है तथा अन्य भाग में \(E_2\) है। किनारों के प्रभावों को नगण्य मानते हुए, सही विकल्प/विकल्पों का चयन कीजिए।</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Parallel plate capacitor with dielectric covering one-third of plate area" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total plate area is \(A\) and plate separation is \(d\). A dielectric slab of constant \(K\) fills area \(A_1 = \frac{A}{3}\) across the full gap \(d\), while the remaining area \(A_2 = \frac{2A}{3}\) is air/vacuum. Total capacitance is \(C\), dielectric-portion capacitance is \(C_1\), charges are \(Q_1\) and \(Q_2\), and electric fields are \(E_1\) and \(E_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Edge effects are neglected. Since both portions share the same conducting plates, they are at the same potential difference \(V\) and act as two capacitors in parallel.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Uniform electric field between parallel plates: \(E = \frac{V}{d}\). Parallel-plate capacitance: \(C = \frac{K\varepsilon_0 A}{d}\). Equivalent capacitance in parallel: \(C = C_1 + C_2\). Charge on a capacitor: \(Q = CV\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since both regions have the same potential difference \(V\) and separation \(d\), the electric fields are \(E_1 = \frac{V}{d}\) and \(E_2 = \frac{V}{d}\), giving \(\frac{E_1}{E_2} = 1\).<br/>The capacitance of the dielectric portion is \(C_1 = \frac{K\varepsilon_0 (A/3)}{d} = \frac{K\varepsilon_0 A}{3d}\).<br/>The capacitance of the air portion is \(C_2 = \frac{\varepsilon_0 (2A/3)}{d} = \frac{2\varepsilon_0 A}{3d}\).<br/>Total capacitance is \(C = C_1 + C_2 = \frac{(K + 2)\varepsilon_0 A}{3d}\).<br/>Taking the ratio \(\frac{C}{C_1} = \frac{(K + 2)\varepsilon_0 A / (3d)}{K\varepsilon_0 A / (3d)} = \frac{2 + K}{K}\).<br/>The charge ratio is \(\frac{Q_1}{Q_2} = \frac{C_1 V}{C_2 V} = \frac{K}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(K = 1\), \(\frac{C}{C_1} = 3\) and \(\frac{Q_1}{Q_2} = \frac{1}{2}\), which matches the area ratio \(1:2\). Thus, \(\frac{E_1}{E_2} = 1\) and \(\frac{C}{C_1} = \frac{2 + K}{K}\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>प्लेट का कुल क्षेत्रफल \(A\) तथा प्लेटों के बीच की दूरी \(d\) है। परावैद्युतांक \(K\) की एक पट्टी पूरे अंतराल \(d\) में क्षेत्रफल \(A_1 = \frac{A}{3}\) को भरती है, जबकि शेष क्षेत्रफल \(A_2 = \frac{2A}{3}\) में वायु/निर्वात है। कुल धारिता \(C\), परावैद्युत भाग की धारिता \(C_1\), आवेश \(Q_1\) और \(Q_2\) तथा विद्युत क्षेत्र \(E_1\) और \(E_2\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>किनारों के प्रभावों को नगण्य माना गया है। चूँकि दोनों भाग समान चालक प्लेटों से जुड़े हैं, उन पर विभवांतर \(V\) समान है और वे समांतर क्रम में जुड़े दो संधारित्रों की भाँति व्यवहार करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>समांतर प्लेटों के बीच एकसमान विद्युत क्षेत्र: \(E = \frac{V}{d}\)। समांतर प्लेट धारिता: \(C = \frac{K\varepsilon_0 A}{d}\)। समांतर क्रम में तुल्य धारिता: \(C = C_1 + C_2\)। संधारित्र पर आवेश: \(Q = CV\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि दोनों क्षेत्रों में विभवांतर \(V\) तथा दूरी \(d\) समान हैं, इसलिए विद्युत क्षेत्र \(E_1 = \frac{V}{d}\) और \(E_2 = \frac{V}{d}\) हैं, जिससे \(\frac{E_1}{E_2} = 1\) प्राप्त होता है।<br/>परावैद्युत भाग की धारिता \(C_1 = \frac{K\varepsilon_0 (A/3)}{d} = \frac{K\varepsilon_0 A}{3d}\) है।<br/>वायु भाग की धारिता \(C_2 = \frac{\varepsilon_0 (2A/3)}{d} = \frac{2\varepsilon_0 A}{3d}\) है।<br/>कुल धारिता \(C = C_1 + C_2 = \frac{(K + 2)\varepsilon_0 A}{3d}\) है।<br/>अनुपात लेने पर \(\frac{C}{C_1} = \frac{(K + 2)\varepsilon_0 A / (3d)}{K\varepsilon_0 A / (3d)} = \frac{2 + K}{K}\) प्राप्त होता है।<br/>आवेशों का अनुपात \(\frac{Q_1}{Q_2} = \frac{C_1 V}{C_2 V} = \frac{K}{2}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(K = 1\) के लिए \(\frac{C}{C_1} = 3\) तथा \(\frac{Q_1}{Q_2} = \frac{1}{2}\) प्राप्त होता है, जो क्षेत्रफल अनुपात \(1:2\) के अनुरूप है। अतः \(\frac{E_1}{E_2} = 1\) तथा \(\frac{C}{C_1} = \frac{2 + K}{K}\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{E_1}{E_2} = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{E_1}{E_2} = \frac{1}{K}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{Q_1}{Q_2} = \frac{3}{K}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{C}{C_1} = \frac{2 + K}{K}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q05 - Electric fields of point charge, line charge, and plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E_1(r)\), \(E_2(r)\) and \(E_3(r)\) be the respective electric fields at a distance \(r\) from a point charge \(Q\), an infinitely long wire with constant linear charge density \(\lambda\), and an infinite plane with uniform surface charge density \(\sigma\). If \(E_1(r_0) = E_2(r_0) = E_3(r_0)\) at a given distance \(r_0\), then</p><hr/><p>मान लीजिए कि एक बिंदु आवेश \(Q\), एकसमान रैखिक आवेश घनत्व \(\lambda\) वाले अनंत लंबे तार, तथा एकसमान पृष्ठीय आवेश घनत्व \(\sigma\) वाले अनंत समतल से \(r\) दूरी पर विद्युत क्षेत्र क्रमशः \(E_1(r)\), \(E_2(r)\) और \(E_3(r)\) हैं। यदि किसी दी गई दूरी \(r_0\) पर \(E_1(r_0) = E_2(r_0) = E_3(r_0)\) है, तो</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E_1(r)\), \(E_2(r)\), and \(E_3(r)\) are the electric field magnitudes at distance \(r\) from a point charge \(Q\), an infinite line charge \(\lambda\), and an infinite charged plane \(\sigma\), respectively. At \(r = r_0\), \(E_1(r_0) = E_2(r_0) = E_3(r_0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Charges are in vacuum/free space, and \(E_1, E_2, E_3\) represent magnitudes of the electric fields.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Point charge: \(E_1(r) = \frac{Q}{4\pi\varepsilon_0 r^2}\). Infinite line charge: \(E_2(r) = \frac{\lambda}{2\pi\varepsilon_0 r}\). Infinite plane sheet: \(E_3(r) = \frac{\sigma}{2\varepsilon_0}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(E_1(r_0) = E_2(r_0) = E_3(r_0) = E_0\).<br/>Equating \(E_1(r_0) = E_3(r_0)\): \(\frac{Q}{4\pi\varepsilon_0 r_0^2} = \frac{\sigma}{2\varepsilon_0} \implies Q = 2\pi\sigma r_0^2\).<br/>Equating \(E_2(r_0) = E_3(r_0)\): \(\frac{\lambda}{2\pi\varepsilon_0 r_0} = \frac{\sigma}{2\varepsilon_0} \implies r_0 = \frac{\lambda}{\pi\sigma}\).<br/>Now evaluating the fields at \(r = \frac{r_0}{2}\):<br/>\(E_1\left(\frac{r_0}{2}\right) = \frac{Q}{4\pi\varepsilon_0 (r_0/2)^2} = 4 E_1(r_0) = 4E_0\).<br/>\(E_2\left(\frac{r_0}{2}\right) = \frac{\lambda}{2\pi\varepsilon_0 (r_0/2)} = 2 E_2(r_0) = 2E_0\).<br/>\(E_3\left(\frac{r_0}{2}\right) = \frac{\sigma}{2\varepsilon_0} = E_3(r_0) = E_0\).<br/>Comparing these values gives \(E_1\left(\frac{r_0}{2}\right) = 2 E_2\left(\frac{r_0}{2}\right)\) and \(E_2\left(\frac{r_0}{2}\right) = 2 E_3\left(\frac{r_0}{2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(E_1 \propto r^{-2}\), \(E_2 \propto r^{-1}\), and \(E_3 \propto r^0\), halving the distance scales them by \(4\), \(2\), and \(1\) respectively. Therefore, \(E_1(r_0/2) = 2E_2(r_0/2)\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(E_1(r)\), \(E_2(r)\) तथा \(E_3(r)\) क्रमशः बिंदु आवेश \(Q\), अनंत रैखिक आवेश \(\lambda\) तथा अनंत आवेशित समतल \(\sigma\) से \(r\) दूरी पर विद्युत क्षेत्र के परिमाण हैं। \(r = r_0\) पर, \(E_1(r_0) = E_2(r_0) = E_3(r_0)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आवेश निर्वात में स्थित हैं तथा \(E_1, E_2, E_3\) विद्युत क्षेत्रों के परिमाण को दर्शाते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>बिंदु आवेश: \(E_1(r) = \frac{Q}{4\pi\varepsilon_0 r^2}\)। अनंत रैखिक आवेश: \(E_2(r) = \frac{\lambda}{2\pi\varepsilon_0 r}\)। अनंत समतल चादर: \(E_3(r) = \frac{\sigma}{2\varepsilon_0}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मान लीजिए \(E_1(r_0) = E_2(r_0) = E_3(r_0) = E_0\)।<br/>\(E_1(r_0) = E_3(r_0)\) रखने पर: \(\frac{Q}{4\pi\varepsilon_0 r_0^2} = \frac{\sigma}{2\varepsilon_0} \implies Q = 2\pi\sigma r_0^2\)।<br/>\(E_2(r_0) = E_3(r_0)\) रखने पर: \(\frac{\lambda}{2\pi\varepsilon_0 r_0} = \frac{\sigma}{2\varepsilon_0} \implies r_0 = \frac{\lambda}{\pi\sigma}\)।<br/>अब \(r = \frac{r_0}{2}\) पर क्षेत्रों का मान निकालने पर:<br/>\(E_1\left(\frac{r_0}{2}\right) = \frac{Q}{4\pi\varepsilon_0 (r_0/2)^2} = 4 E_1(r_0) = 4E_0\)।<br/>\(E_2\left(\frac{r_0}{2}\right) = \frac{\lambda}{2\pi\varepsilon_0 (r_0/2)} = 2 E_2(r_0) = 2E_0\)।<br/>\(E_3\left(\frac{r_0}{2}\right) = \frac{\sigma}{2\varepsilon_0} = E_3(r_0) = E_0\)।<br/>इन मानों की तुलना करने पर \(E_1\left(\frac{r_0}{2}\right) = 2 E_2\left(\frac{r_0}{2}\right)\) तथा \(E_2\left(\frac{r_0}{2}\right) = 2 E_3\left(\frac{r_0}{2}\right)\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(E_1 \propto r^{-2}\), \(E_2 \propto r^{-1}\), तथा \(E_3 \propto r^0\), दूरी को आधा करने पर वे क्रमशः \(4\), \(2\) तथा \(1\) के गुणक से बदलते हैं। अतः \(E_1(r_0/2) = 2E_2(r_0/2)\) सही है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q = 4\sigma\pi r_0^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(r_0 = \frac{\lambda}{2\pi\sigma}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(E_1(r_0/2) = 2E_2(r_0/2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(E_2(r_0/2) = 4E_3(r_0/2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q06 - Resonance column experiment with unknown gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student is performing an experiment using a resonance column and a tuning fork of frequency \(244\text{ s}^{-1}\). He is told that the air in the tube has been replaced by another gas (assume that the column remains filled with the gas). If the minimum height at which resonance occurs is \((0.350 \pm 0.005)\text{ m}\), the gas in the tube is</p><p>(Useful information: \(\sqrt{167RT} = 640\text{ J}^{1/2}\text{ mole}^{-1/2}\); \(\sqrt{140RT} = 590\text{ J}^{1/2}\text{ mole}^{-1/2}\). The molar masses \(M\) in grams are given in the options. Take the values of \(\sqrt{\frac{10}{M}}\) for each gas as given there.)</p><hr/><p>एक छात्र \(244\text{ s}^{-1}\) आवृत्ति के स्वरित्र द्विभुज तथा अनुनाद स्तंभ का उपयोग करके एक प्रयोग कर रहा है। उसे बताया जाता है कि नली में स्थित वायु को किसी अन्य गैस से प्रतिस्थापित कर दिया गया है (मान लें कि स्तंभ गैस से भरा रहता है)। यदि वह न्यूनतम ऊँचाई जिस पर अनुनाद होता है, \((0.350 \pm 0.005)\text{ m}\) है, तो नली में भरी गैस है</p><p>(उपयोगी जानकारी: \(\sqrt{167RT} = 640\text{ J}^{1/2}\text{ mole}^{-1/2}\); \(\sqrt{140RT} = 590\text{ J}^{1/2}\text{ mole}^{-1/2}\)। ग्राम में मोलर द्रव्यमान \(M\) विकल्पों में दिए गए हैं। प्रत्येक गैस के लिए \(\sqrt{\frac{10}{M}}\) के मान वहीं दिए गए अनुसार लें।)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Tuning fork frequency \(f = 244\text{ s}^{-1}\). Minimum resonance height \(l_1 = (0.350 \pm 0.005)\text{ m}\). Constants: \(\sqrt{167RT} = 640\text{ J}^{1/2}\text{ mol}^{-1/2}\) and \(\sqrt{140RT} = 590\text{ J}^{1/2}\text{ mol}^{-1/2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A resonance column behaves as a pipe closed at one end, so the fundamental (minimum height) resonance occurs at \(l_1 = \frac{\lambda}{4}\) (ignoring end correction). Neon and Argon are monoatomic gases (\(\gamma = \frac{5}{3} \approx 1.67\)), while Nitrogen and Oxygen are diatomic gases (\(\gamma = \frac{7}{5} = 1.40\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Speed of sound from resonance: \(v = f\lambda = 4fl_1\). Speed of sound in an ideal gas: \(v = \sqrt{\frac{\gamma RT}{M_{\text{kg}}}} = \sqrt{\frac{\gamma RT}{M \times 10^{-3}}} = \sqrt{100\gamma RT}\sqrt{\frac{10}{M}}\), where \(M\) is the molar mass in grams.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the experiment, the speed of sound is \(v = 4(244)(0.350) = 341.6\text{ m s}^{-1}\), with uncertainty bounds from \(4(244)(0.345) = 336.7\text{ m s}^{-1}\) to \(4(244)(0.355) = 346.5\text{ m s}^{-1}\).<br/>Calculating theoretical speeds for each gas:<br/>1. Neon (\(M = 20\), monoatomic, \(\gamma = 1.67\)): \(v = 640 \times \frac{7}{10} = 448\text{ m s}^{-1}\).<br/>2. Nitrogen (\(M = 28\), diatomic, \(\gamma = 1.40\)): \(v = 590 \times \frac{3}{5} = 354\text{ m s}^{-1}\).<br/>3. Oxygen (\(M = 32\), diatomic, \(\gamma = 1.40\)): \(v = 590 \times \frac{9}{16} = 331.9\text{ m s}^{-1}\).<br/>4. Argon (\(M = 36\), monoatomic, \(\gamma = 1.67\)): \(v = 640 \times \frac{17}{32} = 340\text{ m s}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only \(340\text{ m s}^{-1}\) lies within the experimental range \([336.7, 346.5]\text{ m s}^{-1}\). Therefore, the gas in the tube is Argon (\(M = 36\), \(\sqrt{\frac{10}{36}} = \frac{17}{32}\)).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>स्वरित्र द्विभुज की आवृत्ति \(f = 244\text{ s}^{-1}\) है। न्यूनतम अनुनाद ऊँचाई \(l_1 = (0.350 \pm 0.005)\text{ m}\) है। स्थिरांक: \(\sqrt{167RT} = 640\text{ J}^{1/2}\text{ mol}^{-1/2}\) तथा \(\sqrt{140RT} = 590\text{ J}^{1/2}\text{ mol}^{-1/2}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अनुनाद स्तंभ एक सिरे पर बंद नली की भाँति व्यवहार करता है, अतः मूल (न्यूनतम ऊँचाई) अनुनाद \(l_1 = \frac{\lambda}{4}\) पर होता है (सिरा संशोधन नगण्य मानते हुए)। नियॉन तथा आर्गन एकपरमाणुक गैसें हैं (\(\gamma = \frac{5}{3} \approx 1.67\)), जबकि नाइट्रोजन तथा ऑक्सीजन द्विपरमाणुक गैसें हैं (\(\gamma = \frac{7}{5} = 1.40\))।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अनुनाद से ध्वनि की चाल: \(v = f\lambda = 4fl_1\)। आदर्श गैस में ध्वनि की चाल: \(v = \sqrt{\frac{\gamma RT}{M_{\text{kg}}}} = \sqrt{\frac{\gamma RT}{M \times 10^{-3}}} = \sqrt{100\gamma RT}\sqrt{\frac{10}{M}}\), जहाँ \(M\) ग्राम में मोलर द्रव्यमान है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रयोग से ध्वनि की चाल \(v = 4(244)(0.350) = 341.6\text{ m s}^{-1}\) है, जिसकी अनिश्चितता सीमा \(4(244)(0.345) = 336.7\text{ m s}^{-1}\) से \(4(244)(0.355) = 346.5\text{ m s}^{-1}\) तक है।<br/>प्रत्येक गैस के लिए सैद्धांतिक चाल की गणना:<br/>1. नियॉन (\(M = 20\), एकपरमाणुक, \(\gamma = 1.67\)): \(v = 640 \times \frac{7}{10} = 448\text{ m s}^{-1}\)।<br/>2. नाइट्रोजन (\(M = 28\), द्विपरमाणुक, \(\gamma = 1.40\)): \(v = 590 \times \frac{3}{5} = 354\text{ m s}^{-1}\)।<br/>3. ऑक्सीजन (\(M = 32\), द्विपरमाणुक, \(\gamma = 1.40\)): \(v = 590 \times \frac{9}{16} = 331.9\text{ m s}^{-1}\)।<br/>4. आर्गन (\(M = 36\), एकपरमाणुक, \(\gamma = 1.67\)): \(v = 640 \times \frac{17}{32} = 340\text{ m s}^{-1}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>केवल \(340\text{ m s}^{-1}\) ही प्रायोगिक सीमा \([336.7, 346.5]\text{ m s}^{-1}\) के भीतर स्थित है। अतः नली में भरी गैस आर्गन (\(M = 36\), \(\sqrt{\frac{10}{36}} = \frac{17}{32}\)) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Neon (\(M = 20\), \(\sqrt{\frac{10}{20}} = \frac{7}{10}\))</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Nitrogen (\(M = 28\), \(\sqrt{\frac{10}{28}} = \frac{3}{5}\))</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Oxygen (\(M = 32\), \(\sqrt{\frac{10}{32}} = \frac{9}{16}\))</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Argon (\(M = 36\), \(\sqrt{\frac{10}{36}} = \frac{17}{32}\))</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q07 - Electric kettle heater wires in series and parallel</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Heater of an electric kettle is made of a wire of length \(L\) and diameter \(d\). It takes \(4\text{ minutes}\) to raise the temperature of \(0.5\text{ kg}\) water by \(40\text{ K}\). This heater is replaced by a new heater having two wires of the same material, each of length \(L\) and diameter \(2d\). The way these wires are connected is given in the options. How much time in minutes will it take to raise the temperature of the same amount of water by \(40\text{ K}\)?</p><hr/><p>एक विद्युत केतली का हीटर \(L\) लंबाई और \(d\) व्यास के तार से बना है। यह \(0.5\text{ kg}\) पानी का तापमान \(40\text{ K}\) बढ़ाने में \(4\text{ मिनट}\) लेता है। इस हीटर को एक नए हीटर से प्रतिस्थापित किया जाता है जिसमें उसी पदार्थ के दो तार हैं, जिनमें से प्रत्येक की लंबाई \(L\) और व्यास \(2d\) है। इन तारों को जोड़ने का तरीका विकल्पों में दिया गया है। पानी की उतनी ही मात्रा का तापमान \(40\text{ K}\) बढ़ाने में इसे कितने मिनट लगेंगे?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Original wire: length \(L\), diameter \(d\), heating time \(t_0 = 4\text{ min}\) for \(0.5\text{ kg}\) of water by \(40\text{ K}\). New heater: two wires of the same material, each of length \(L\) and diameter \(2d\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The kettle operates across a constant supply voltage \(V\), heat losses are negligible or identical, and the same amount of heat \(H\) is required in all cases.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Resistance of a wire: \(R = \frac{\rho L}{A} = \frac{4\rho L}{\pi d^2}\). Heat supplied at constant voltage: \(H = \frac{V^2}{R}t\), so for fixed \(H\) and \(V\), \(t \propto R\). Series combination: \(R_{\text{s}} = R_1 + R_2\). Parallel combination: \(\frac{1}{R_{\text{p}}} = \frac{1}{R_1} + \frac{1}{R_2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let the resistance of the original wire be \(R_0 = \frac{4\rho L}{\pi d^2}\).<br/>For each new wire of diameter \(2d\), its resistance is \(R_1 = \frac{4\rho L}{\pi (2d)^2} = \frac{R_0}{4}\).<br/>When the two new wires are connected in series, the equivalent resistance is \(R_{\text{s}} = R_1 + R_1 = 2\left(\frac{R_0}{4}\right) = \frac{R_0}{2}\). Since \(t \propto R\), the time taken is \(t_{\text{s}} = \frac{R_{\text{s}}}{R_0} t_0 = \frac{1}{2}(4\text{ min}) = 2\text{ min}\).<br/>When the two new wires are connected in parallel, the equivalent resistance is \(R_{\text{p}} = \frac{R_1}{2} = \frac{R_0}{8}\). Thus the time taken is \(t_{\text{p}} = \frac{R_{\text{p}}}{R_0} t_0 = \frac{1}{8}(4\text{ min}) = 0.5\text{ min}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Doubling the diameter reduces resistance by a factor of \(4\), and parallel connection halves it again, giving an \(8\)-fold reduction in time (\(0.5\text{ min}\)), whereas series connection doubles the single-wire resistance, giving a \(2\)-fold reduction in time (\(2\text{ min}\)). Thus, it takes \(2\text{ minutes}\) if the wires are in series and \(0.5\text{ minutes}\) if the wires are in parallel.</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>मूल तार: लंबाई \(L\), व्यास \(d\), \(0.5\text{ kg}\) पानी का तापमान \(40\text{ K}\) बढ़ाने में लगा समय \(t_0 = 4\text{ मिनट}\)। नया हीटर: उसी पदार्थ के दो तार, प्रत्येक की लंबाई \(L\) तथा व्यास \(2d\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>केतली नियत वोल्टता \(V\) पर कार्य करती है, ऊष्मा हानि नगण्य या समान है, तथा सभी स्थितियों में समान ऊष्मा \(H\) आवश्यक है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>तार का प्रतिरोध: \(R = \frac{\rho L}{A} = \frac{4\rho L}{\pi d^2}\)। नियत वोल्टता पर प्रदत्त ऊष्मा: \(H = \frac{V^2}{R}t\), अतः नियत \(H\) और \(V\) के लिए \(t \propto R\)। श्रेणी संयोजन: \(R_{\text{s}} = R_1 + R_2\)। समांतर संयोजन: \(\frac{1}{R_{\text{p}}} = \frac{1}{R_1} + \frac{1}{R_2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मान लीजिए मूल तार का प्रतिरोध \(R_0 = \frac{4\rho L}{\pi d^2}\) है।<br/>\(2d\) व्यास वाले प्रत्येक नए तार का प्रतिरोध \(R_1 = \frac{4\rho L}{\pi (2d)^2} = \frac{R_0}{4}\) है।<br/>जब दोनों नए तारों को श्रेणी क्रम में जोड़ा जाता है, तो तुल्य प्रतिरोध \(R_{\text{s}} = R_1 + R_1 = 2\left(\frac{R_0}{4}\right) = \frac{R_0}{2}\) होता है। चूँकि \(t \propto R\), लगा समय \(t_{\text{s}} = \frac{R_{\text{s}}}{R_0} t_0 = \frac{1}{2}(4\text{ मिनट}) = 2\text{ मिनट}\) है।<br/>जब दोनों नए तारों को समांतर क्रम में जोड़ा जाता है, तो तुल्य प्रतिरोध \(R_{\text{p}} = \frac{R_1}{2} = \frac{R_0}{8}\) होता है। अतः लगा समय \(t_{\text{p}} = \frac{R_{\text{p}}}{R_0} t_0 = \frac{1}{8}(4\text{ मिनट}) = 0.5\text{ मिनट}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>व्यास दोगुना करने पर प्रतिरोध \(4\) गुना कम हो जाता है, और समांतर संयोजन इसे पुनः आधा कर देता है, जिससे समय \(8\) गुना कम (\(0.5\text{ मिनट}\)) हो जाता है, जबकि श्रेणी संयोजन में प्रतिरोध मूल का आधा रह जाता है, जिससे समय \(2\) गुना कम (\(2\text{ मिनट}\)) हो जाता है। अतः तारों के श्रेणी क्रम में होने पर \(2\text{ मिनट}\) तथा समांतर क्रम में होने पर \(0.5\text{ मिनट}\) लगेंगे।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\) if wires are in parallel</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\) if wires are in series</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\) if wires are in series</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(0.5\) if wires are in parallel</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q08 - Static equilibrium of a ladder leaning against a wall</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the figure, a ladder of mass \(m\) is shown leaning against a wall. It is in static equilibrium making an angle \(\theta\) with the horizontal floor. The coefficient of friction between the wall and the ladder is \(\mu_1\) and that between the floor and the ladder is \(\mu_2\). The normal reaction of the wall on the ladder is \(N_1\) and that of the floor is \(N_2\). If the ladder is about to slip, then</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Ladder leaning against a vertical wall and resting on a horizontal floor" /></p><hr/><p>चित्र में, \(m\) द्रव्यमान की एक सीढ़ी एक दीवार के सहारे झुकी हुई दिखाई गई है। यह क्षैतिज फर्श के साथ \(\theta\) कोण बनाते हुए स्थैतिक संतुलन में है। दीवार और सीढ़ी के बीच घर्षण गुणांक \(\mu_1\) है तथा फर्श और सीढ़ी के बीच घर्षण गुणांक \(\mu_2\) है। सीढ़ी पर दीवार की अभिलंब प्रतिक्रिया \(N_1\) तथा फर्श की अभिलंब प्रतिक्रिया \(N_2\) है। यदि सीढ़ी फिसलने ही वाली है, तो</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Ladder leaning against a vertical wall and resting on a horizontal floor" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform ladder of mass \(m\) and length \(L\) leans at angle \(\theta\) to the horizontal floor against a vertical wall. Coefficients of friction are \(\mu_1\) (wall) and \(\mu_2\) (floor). Normal reactions are \(N_1\) (wall) and \(N_2\) (floor). The ladder is on the verge of slipping.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>When the ladder is about to slip, the bottom end tends to slide away from the wall (leftward) and the top end tends to slide down the wall. Therefore, limiting friction \(f_2 = \mu_2 N_2\) acts rightward toward the wall, and limiting friction \(f_1 = \mu_1 N_1\) acts upward along the wall. Weight \(mg\) acts downward at the midpoint of the ladder.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditions for static equilibrium: \(\sum F_x = 0\), \(\sum F_y = 0\), and net torque \(\sum \tau = 0\) about any point (chosen here as the bottom contact point with the floor).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Horizontal force balance: \(N_1 = f_2 = \mu_2 N_2\).<br/>Vertical force balance: \(N_2 + f_1 = mg \implies N_2 + \mu_1 N_1 = mg\).<br/>Substituting \(N_1 = \mu_2 N_2\) into the vertical equation gives \(N_2 + \mu_1 \mu_2 N_2 = mg \implies N_2 = \frac{mg}{1 + \mu_1 \mu_2}\) (valid for \(\mu_1 \neq 0, \mu_2 \neq 0\)).<br/>Note that if \(\mu_2 = 0\), then \(f_2 = 0 \implies N_1 = 0 \implies f_1 = 0\), which makes rotational equilibrium impossible.<br/>Taking torques about the bottom end of the ladder: \(mg\left(\frac{L}{2}\cos\theta\right) = N_1(L\sin\theta) + f_1(L\cos\theta)\).<br/>If \(\mu_1 = 0\) and \(\mu_2 \neq 0\), then \(f_1 = 0\), so the torque equation becomes \(\frac{mg}{2}\cos\theta = N_1\sin\theta \implies N_1 \tan\theta = \frac{mg}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(\mu_1 = 0\), \(N_2 = mg\) and \(N_1 = \frac{mg}{2\tan\theta}\), which matches the torque balance. Therefore, the valid relations are \(\mu_1 \neq 0\), \(\mu_2 \neq 0\) with \(N_2 = \frac{mg}{1 + \mu_1 \mu_2}\), and \(\mu_1 = 0\), \(\mu_2 \neq 0\) with \(N_1 \tan\theta = \frac{mg}{2}\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(m\) द्रव्यमान तथा \(L\) लंबाई की एक एकसमान सीढ़ी क्षैतिज फर्श से \(\theta\) कोण पर ऊर्ध्वाधर दीवार के सहारे झुकी है। घर्षण गुणांक \(\mu_1\) (दीवार) तथा \(\mu_2\) (फर्श) हैं। अभिलंब प्रतिक्रियाएँ \(N_1\) (दीवार) तथा \(N_2\) (फर्श) हैं। सीढ़ी फिसलने ही वाली है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>जब सीढ़ी फिसलने वाली होती है, तो निचला सिरा दीवार से दूर (बाईं ओर) तथा ऊपरी सिरा दीवार के अनुदिश नीचे की ओर फिसलने की प्रवृत्ति रखता है। अतः सीमांत घर्षण \(f_2 = \mu_2 N_2\) दाईं ओर दीवार की दिशा में तथा सीमांत घर्षण \(f_1 = \mu_1 N_1\) दीवार के अनुदिश ऊपर की ओर कार्य करता है। भार \(mg\) सीढ़ी के मध्यबिंदु पर नीचे की ओर कार्य करता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>स्थैतिक संतुलन की शर्तें: \(\sum F_x = 0\), \(\sum F_y = 0\), तथा किसी भी बिंदु (यहाँ फर्श के साथ संपर्क बिंदु) के परितः कुल बलाघूर्ण \(\sum \tau = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>क्षैतिज बल संतुलन: \(N_1 = f_2 = \mu_2 N_2\)।<br/>ऊर्ध्वाधर बल संतुलन: \(N_2 + f_1 = mg \implies N_2 + \mu_1 N_1 = mg\)।<br/>ऊर्ध्वाधर समीकरण में \(N_1 = \mu_2 N_2\) रखने पर \(N_2 + \mu_1 \mu_2 N_2 = mg \implies N_2 = \frac{mg}{1 + \mu_1 \mu_2}\) प्राप्त होता है (\(\mu_1 \neq 0, \mu_2 \neq 0\) के लिए मान्य)।<br/>ध्यान दें कि यदि \(\mu_2 = 0\), तो \(f_2 = 0 \implies N_1 = 0 \implies f_1 = 0\), जिससे घूर्णी संतुलन असंभव हो जाता है।<br/>सीढ़ी के निचले सिरे के परितः बलाघूर्ण लेने पर: \(mg\left(\frac{L}{2}\cos\theta\right) = N_1(L\sin\theta) + f_1(L\cos\theta)\)।<br/>यदि \(\mu_1 = 0\) तथा \(\mu_2 \neq 0\), तो \(f_1 = 0\) होता है, जिससे बलाघूर्ण समीकरण \(\frac{mg}{2}\cos\theta = N_1\sin\theta \implies N_1 \tan\theta = \frac{mg}{2}\) हो जाता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जब \(\mu_1 = 0\) है, तब \(N_2 = mg\) तथा \(N_1 = \frac{mg}{2\tan\theta}\) प्राप्त होता है, जो बलाघूर्ण संतुलन से मेल खाता है। अतः सही संबंध \(\mu_1 \neq 0\), \(\mu_2 \neq 0\) के साथ \(N_2 = \frac{mg}{1 + \mu_1 \mu_2}\), तथा \(\mu_1 = 0\), \(\mu_2 \neq 0\) के साथ \(N_1 \tan\theta = \frac{mg}{2}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu_1 = 0\), \(\mu_2 \neq 0\) and \(N_2 \tan\theta = \frac{mg}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu_1 \neq 0\), \(\mu_2 = 0\) and \(N_1 \tan\theta = \frac{mg}{2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\mu_1 \neq 0\), \(\mu_2 \neq 0\) and \(N_2 = \frac{mg}{1 + \mu_1\mu_2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\mu_1 = 0\), \(\mu_2 \neq 0\) and \(N_1 \tan\theta = \frac{mg}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q09 - Refraction through a thin film on a glass cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A transparent thin film of uniform thickness and refractive index \(n_1 = 1.4\) is coated on the convex spherical surface of radius \(R\) at one end of a long solid glass cylinder of refractive index \(n_2 = 1.5\), as shown in the figure. Rays of light parallel to the axis of the cylinder traversing through the film from air to glass get focused at distance \(f_1\) from the film, while rays of light traversing from glass to air get focused at distance \(f_2\) from the film. Then</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Thin transparent film coated on convex spherical end of a glass cylinder" /></p><hr/><p>एकसमान मोटाई तथा अपवर्तनांक \(n_1 = 1.4\) की एक पारदर्शी पतली फिल्म, अपवर्तनांक \(n_2 = 1.5\) वाले एक लंबे ठोस काँच के बेलन के एक सिरे पर \(R\) त्रिज्या की उत्तल गोलीय सतह पर लेपित है, जैसा कि चित्र में दर्शाया गया है। बेलन की अक्ष के समांतर प्रकाश की किरणें जो वायु से काँच में फिल्म से होकर गुजरती हैं, फिल्म से \(f_1\) दूरी पर फोकस होती हैं, जबकि काँच से वायु में जाने वाली प्रकाश की किरणें फिल्म से \(f_2\) दूरी पर फोकस होती हैं। तब</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Thin transparent film coated on convex spherical end of a glass cylinder" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Thin film of uniform thickness and refractive index \(n_1 = 1.4\) is coated on a convex spherical surface of radius \(R\) of a long glass cylinder of refractive index \(n_2 = 1.5\). Outside medium is air (\(n_0 = 1\)). Parallel rays from air to glass focus at \(f_1\); parallel rays from glass to air focus at \(f_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Paraxial approximation is valid, and the film thickness \(t \to 0\) is negligible compared to \(R\) and focal lengths. Distances measured along the direction of incident light are positive. For rays traveling from air to glass, the convex surface has radius of curvature \(+R\); for rays traveling from glass to air, the same surface is concave toward the incident light, so its radius of curvature is \(-R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Refraction at a single spherical surface: \(\frac{n_{\text{t}}}{v} - \frac{n_{\text{i}}}{u} = \frac{n_{\text{t}} - n_{\text{i}}}{R_{\text{eff}}}\). For two closely spaced spherical surfaces of equal radius \(R_{\text{eff}}\) separated by \(t \to 0\), adding the two refraction equations eliminates the intermediate medium \(n_1\), yielding \(\frac{n_{\text{final}}}{v} - \frac{n_{\text{initial}}}{u} = \frac{n_{\text{final}} - n_{\text{initial}}}{R_{\text{eff}}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1 (Air to glass): \(n_{\text{initial}} = 1\), \(n_{\text{final}} = 1.5\), \(u = \infty\), \(v = f_1\), and \(R_{\text{eff}} = +R\).<br/>\(\frac{1.5}{f_1} - \frac{1}{\infty} = \frac{1.5 - 1}{+R} = \frac{0.5}{R} \implies f_1 = \frac{1.5}{0.5}R = 3R\). Thus \(|f_1| = 3R\).<br/>Case 2 (Glass to air): \(n_{\text{initial}} = 1.5\), \(n_{\text{final}} = 1\), \(u = \infty\), \(v = f_2\), and \(R_{\text{eff}} = -R\).<br/>\(\frac{1}{f_2} - \frac{1.5}{\infty} = \frac{1 - 1.5}{-R} = \frac{0.5}{R} \implies f_2 = \frac{1}{0.5}R = 2R\). Thus \(|f_2| = 2R\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(f_1\) and \(f_2\) are positive (real foci in the respective transmission media), and their ratio \(f_1 / f_2 = 1.5 / 1 = n_2 / n_0\) agrees with the standard ratio of focal lengths of a single refracting surface. Therefore, \(|f_1| = 3R\) and \(|f_2| = 2R\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>एकसमान मोटाई और अपवर्तनांक \(n_1 = 1.4\) की एक पतली फिल्म, अपवर्तनांक \(n_2 = 1.5\) वाले एक लंबे काँच के बेलन की \(R\) त्रिज्या की उत्तल गोलीय सतह पर लेपित है। बाहरी माध्यम वायु (\(n_0 = 1\)) है। वायु से काँच में जाने वाली समांतर किरणें \(f_1\) पर फोकस होती हैं; काँच से वायु में जाने वाली समांतर किरणें \(f_2\) पर फोकस होती हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>उपाक्षीय (paraxial) सन्निकटन मान्य है, और फिल्म की मोटाई \(t \to 0\) त्रिज्या \(R\) व फोकस दूरियों की तुलना में नगण्य है। आपतित प्रकाश की दिशा में मापी गई दूरियाँ धनात्मक हैं। वायु से काँच में जाने वाली किरणों के लिए उत्तल सतह की वक्रता त्रिज्या \(+R\) है; काँच से वायु में जाने वाली किरणों के लिए यही सतह आपतित प्रकाश की ओर अवतल है, अतः इसकी वक्रता त्रिज्या \(-R\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>एकल गोलीय सतह पर अपवर्तन: \(\frac{n_{\text{t}}}{v} - \frac{n_{\text{i}}}{u} = \frac{n_{\text{t}} - n_{\text{i}}}{R_{\text{eff}}}\)। \(t \to 0\) दूरी पर स्थित समान त्रिज्या \(R_{\text{eff}}\) वाली दो अत्यंत निकट गोलीय सतहों के अपवर्तन समीकरणों को जोड़ने पर मध्यवर्ती माध्यम \(n_1\) निरस्त हो जाता है, जिससे \(\frac{n_{\text{final}}}{v} - \frac{n_{\text{initial}}}{u} = \frac{n_{\text{final}} - n_{\text{initial}}}{R_{\text{eff}}}\) प्राप्त होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>स्थिति 1 (वायु से काँच): \(n_{\text{initial}} = 1\), \(n_{\text{final}} = 1.5\), \(u = \infty\), \(v = f_1\), तथा \(R_{\text{eff}} = +R\)।<br/>\(\frac{1.5}{f_1} - \frac{1}{\infty} = \frac{1.5 - 1}{+R} = \frac{0.5}{R} \implies f_1 = \frac{1.5}{0.5}R = 3R\)। अतः \(|f_1| = 3R\)।<br/>स्थिति 2 (काँच से वायु): \(n_{\text{initial}} = 1.5\), \(n_{\text{final}} = 1\), \(u = \infty\), \(v = f_2\), तथा \(R_{\text{eff}} = -R\)।<br/>\(\frac{1}{f_2} - \frac{1.5}{\infty} = \frac{1 - 1.5}{-R} = \frac{0.5}{R} \implies f_2 = \frac{1}{0.5}R = 2R\)। अतः \(|f_2| = 2R\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(f_1\) और \(f_2\) दोनों धनात्मक हैं (संबंधित पारगमन माध्यमों में वास्तविक फोकस), तथा उनका अनुपात \(f_1 / f_2 = 1.5 / 1 = n_2 / n_0\) एकल अपवर्तक सतह की फोकस दूरियों के मानक अनुपात से मेल खाता है। अतः \(|f_1| = 3R\) तथा \(|f_2| = 2R\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|f_1| = 3R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(|f_1| = 2.8R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|f_2| = 2R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(|f_2| = 1.4R\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q43 - Non-zero square of matrix with cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\omega\) be a complex cube root of unity with \(\omega \neq 1\) and \(P = [p_{ij}]\) be a \(n \times n\) matrix with \(p_{ij} = \omega^{i+j}\). Then \(P^2 \neq 0\), when \(n =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\omega\) is a complex cube root of unity with \(\omega \neq 1\) (so \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\)). \(P = [p_{ij}]\) is an \(n \times n\) matrix with \(p_{ij} = \omega^{i+j}\) for \(1 \le i, j \le n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Matrix multiplication gives \((P^2)_{ij} = \sum_{k=1}^n p_{ik} p_{kj}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(\omega^2\) is also a non-real cube root of unity, \(1 + \omega^2 + \omega^4 = 0\). Therefore, the sum of any three consecutive powers of \(\omega^2\) is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\((P^2)_{ij} = \sum_{k=1}^n \omega^{i+k} \omega^{k+j} = \omega^{i+j} \sum_{k=1}^n \omega^{2k}\)<br/>Since \(\omega^{i+j} \neq 0\), we have \(P^2 = 0\) if and only if \(\sum_{k=1}^n \omega^{2k} = 0\), which holds if and only if \(n\) is a multiple of \(3\).<br/>Checking the given values of \(n\):<br/>- \(57 = 3 \times 19\) (divisible by \(3 \implies P^2 = 0\))<br/>- \(55 = 3 \times 18 + 1\) (not divisible by \(3 \implies P^2 \neq 0\))<br/>- \(58 = 3 \times 19 + 1\) (not divisible by \(3 \implies P^2 \neq 0\))<br/>- \(56 = 3 \times 18 + 2\) (not divisible by \(3 \implies P^2 \neq 0\))</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(P^2 \neq 0\) when \(n = 55\), \(58\), or \(56\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(57\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(55\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(58\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(56\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q44 - Local extrema of nested absolute value function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The function \(f(x) = 2|x| + |x+2| - \big| |x+2| - 2|x| \big|\) has a local minimum or a local maximum at \(x =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = 2|x| + |x+2| - \big| |x+2| - 2|x| \big|\) for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the identity \(a + b - |a - b| = 2\min(a, b)\) for real numbers \(a, b\), we can rewrite \(f(x)\) as \(f(x) = 2\min(2|x|, |x+2|)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A continuous piecewise-linear function has a local extremum at a corner point \(x_0\) if the slope changes sign across \(x_0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points where \(2|x| = |x+2|\):<br/>- For \(x \ge 0\): \(2x = x + 2 \implies x = 2\).<br/>- For \(-2 \le x &lt; 0\): \(-2x = x + 2 \implies x = -\frac{2}{3}\).<br/>- For \(x &lt; -2\): \(-2x = -x - 2 \implies x = -2\) (boundary).<br/>Writing \(f(x)\) piecewise:<br/>- For \(x &lt; -2\): \(f(x) = 2(-x - 2) = -2x - 4\) (slope \(-2\)).<br/>- For \(-2 \le x \le -\frac{2}{3}\): \(f(x) = 2(x + 2) = 2x + 4\) (slope \(+2\)).<br/>- For \(-\frac{2}{3} \le x \le 0\): \(f(x) = 2(-2x) = -4x\) (slope \(-4\)).<br/>- For \(0 \le x \le 2\): \(f(x) = 2(2x) = 4x\) (slope \(+4\)).<br/>- For \(x &gt; 2\): \(f(x) = 2(x + 2) = 2x + 4\) (slope \(+2\)).<br/>Checking slope sign changes:<br/>- At \(x = -2\): slope changes from \(-2\) to \(+2\) (local minimum).<br/>- At \(x = -\frac{2}{3}\): slope changes from \(+2\) to \(-4\) (local maximum).<br/>- At \(x = 0\): slope changes from \(-4\) to \(+4\) (local minimum).<br/>- At \(x = 2\): slope stays positive (\(+4\) to \(+2\)), so no extremum.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Among the given values, \(f(x)\) has a local minimum at \(x = -2\) and a local maximum at \(x = -\frac{2}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q45 - Limit of power sum ratio as n tends to infinity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(a \in \mathbb{R}\) (the set of all real numbers), \(a \neq -1\),</p><p>\[\lim_{n \rightarrow \infty} \frac{(1^a + 2^a + \dots + n^a)}{(n+1)^{a-1}[(na+1) + (na+2) + \dots + (na+n)]} = \frac{1}{60}\]</p><p>Then \(a =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a \in \mathbb{R}\), \(a \neq -1\), and \(\lim_{n \to \infty} \frac{1^a + 2^a + \dots + n^a}{(n+1)^{a-1}[(na+1) + (na+2) + \dots + (na+n)]} = \frac{1}{60}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider the cases \(a &gt; -1\) and \(a &lt; -1\) separately for the asymptotic behavior of \(\sum_{k=1}^n k^a\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of an arithmetic progression: \(\sum_{k=1}^n (na + k) = n^2 a + \frac{n(n+1)}{2}\)<br/>2. Riemann sum limit for \(a &gt; -1\): \(\lim_{n \to \infty} \frac{1}{n}\sum_{k=1}^n \left(\frac{k}{n}\right)^a = \int_0^1 x^a \, dx = \frac{1}{a+1}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the denominator:<br/>\((n+1)^{a-1} \left(n^2 a + \frac{n(n+1)}{2}\right) = n^{a+1} \left(1 + \frac{1}{n}\right)^{a-1} \left(a + \frac{1}{2} + \frac{1}{2n}\right)\)<br/>- If \(a &lt; -1\), the numerator \(\sum_{k=1}^n k^a\) converges to a positive finite constant while \(n^{a+1} \to 0\), so the limit does not equal \(\frac{1}{60}\) (it diverges).<br/>- If \(a &gt; -1\), dividing numerator and denominator by \(n^{a+1}\) gives:<br/>\(\lim_{n \to \infty} \frac{\frac{1}{n}\sum_{k=1}^n \left(\frac{k}{n}\right)^a}{\left(1 + \frac{1}{n}\right)^{a-1}\left(a + \frac{1}{2} + \frac{1}{2n}\right)} = \frac{\frac{1}{a+1}}{a + \frac{1}{2}} = \frac{2}{(a+1)(2a+1)}\)<br/>Setting this equal to \(\frac{1}{60}\):<br/>\((a+1)(2a+1) = 120 \implies 2a^2 + 3a - 119 = 0 \implies (2a + 17)(a - 7) = 0\)<br/>Since \(a &gt; -1\), we reject \(a = -\frac{17}{2}\) and obtain \(a = 7\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(a = 7\) gives \(\frac{2}{(8)(15)} = \frac{1}{60}\). Thus, \(a = 7\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{15}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{17}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q46 - Circles touching x-axis with given y-intercept</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Circle(s) touching \(x\)-axis at a distance \(3\) from the origin and having an intercept of length \(2\sqrt{7}\) on \(y\)-axis is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circle touches the \(x\)-axis at a distance \(3\) from the origin, so the point of tangency is \((\pm 3, 0)\), and the length of the intercept on the \(y\)-axis is \(2\sqrt{7}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the circle touches the \(x\)-axis at \((3, 0)\) (corresponding to the \(-6x\) term in the family of equations), its centre is \((3, k)\) and its radius is \(r = |k|\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of a circle with centre \((h, k)\) and radius \(r\): \((x - h)^2 + (y - k)^2 = r^2\).<br/>Length of \(y\)-intercept for \(x^2 + y^2 + 2gx + 2fy + c = 0\) is \(2\sqrt{f^2 - c}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>With centre \((3, k)\) and radius \(|k|\):<br/>\((x - 3)^2 + (y - k)^2 = k^2 \implies x^2 + y^2 - 6x - 2ky + 9 = 0\)<br/>Here \(f = -k\) and \(c = 9\). Setting the \(y\)-intercept length equal to \(2\sqrt{7}\):<br/>\(2\sqrt{k^2 - 9} = 2\sqrt{7} \implies k^2 - 9 = 7 \implies k^2 = 16 \implies k = \pm 4\)<br/>Substituting \(k = \pm 4\) gives the two circles:<br/>\(x^2 + y^2 - 6x - 8y + 9 = 0\) and \(x^2 + y^2 - 6x + 8y + 9 = 0\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both circles touch the \(x\)-axis at \((3, 0)\) (since \((x-3)^2 + 9 - 9 = 0 \implies x = 3\)) and cut \(y\)-intercepts of length \(2\sqrt{16 - 9} = 2\sqrt{7}\). Thus, \(x^2 + y^2 - 6x + 8y + 9 = 0\) and \(x^2 + y^2 - 6x - 8y + 9 = 0\) are the required circles.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 6x + 8y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 6x + 7y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 6x - 8y + 9 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 6x - 7y + 9 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q47 - Coplanarity condition for two 3D lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two lines \(L_1 : x = 5, \frac{y}{3 - \alpha} = \frac{z}{-2}\) and \(L_2 : x = \alpha, \frac{y}{-1} = \frac{z}{2 - \alpha}\) are coplanar. Then \(\alpha\) can take value(s)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L_1\): \(x = 5\), \(\frac{y}{3 - \alpha} = \frac{z}{-2}\). Line \(L_2\): \(x = \alpha\), \(\frac{y}{-1} = \frac{z}{2 - \alpha}\). Both lines are coplanar.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Point \(A(5, 0, 0)\) lies on \(L_1\) with direction vector \(\vec{d}_1 = (0, 3 - \alpha, -2)\), and point \(B(\alpha, 0, 0)\) lies on \(L_2\) with direction vector \(\vec{d}_2 = (0, -1, 2 - \alpha)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Two lines are coplanar if and only if the scalar triple product \([\overrightarrow{AB}, \vec{d}_1, \vec{d}_2] = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\(\overrightarrow{AB} = (\alpha - 5, 0, 0)\). Setting the determinant to zero:<br/>\(\begin{vmatrix} \alpha - 5 &amp; 0 &amp; 0 \\ 0 &amp; 3 - \alpha &amp; -2 \\ 0 &amp; -1 &amp; 2 - \alpha \end{vmatrix} = 0\)<br/>Expanding along the first row:<br/>\((\alpha - 5)[(3 - \alpha)(2 - \alpha) - 2] = 0\)<br/>\((\alpha - 5)(\alpha^2 - 5\alpha + 6 - 2) = 0\)<br/>\((\alpha - 5)(\alpha^2 - 5\alpha + 4) = 0\)<br/>\((\alpha - 5)(\alpha - 1)(\alpha - 4) = 0 \implies \alpha = 1, 4, 5\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Among the given choices, \(\alpha\) can take the values \(1\) and \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q48 - Side lengths of triangle with incircle tangent segments</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(PQR\), \(P\) is the largest angle and \(\cos P = \frac{1}{3}\). Further the incircle of the triangle touches the sides \(PQ\), \(QR\) and \(RP\) at \(N\), \(L\) and \(M\) respectively, such that the lengths of \(PN\), \(QL\) and \(RM\) are consecutive even integers. Then possible length(s) of the side(s) of the triangle is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), \(P\) is the largest angle with \(\cos P = \frac{1}{3}\). The incircle touches \(PQ, QR, RP\) at \(N, L, M\) respectively, and \(PN, QL, RM\) are consecutive even integers.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the side lengths be \(p = QR\), \(q = RP\), \(r = PQ\), and semiperimeter \(s = \frac{p+q+r}{2}\). Using equal tangents from a vertex to a circle, \(PN = PM = s - p\), \(QL = QN = s - q\), and \(RM = RL = s - r\). Since \(P\) is the largest angle, \(p\) is the largest side, so \(PN = s - p\) is the smallest of the three tangent segments.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Law of cosines: \(\cos P = \frac{q^2 + r^2 - p^2}{2qr}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(PN\) is the smallest of the three consecutive even integers, let \(PN = 2k\), and let the other two segments \(QL\) and \(RM\) be \(2k + 2\) and \(2k + 4\) (in either order, as the cosine formula is symmetric in \(q\) and \(r\)), where \(k \ge 1\) is an integer.<br/>Then the side lengths are:<br/>\(p = QL + RM = 4k + 6\)<br/>\(q = PM + RM = 4k + 4\)<br/>\(r = PN + QN = 4k + 2\)<br/>Applying the law of cosines at angle \(P\):<br/>\({\frac{1}{3}} = \frac{(4k+4)^2 + (4k+2)^2 - (4k+6)^2}{2(4k+4)(4k+2)}\)<br/>Simplifying the numerator:<br/>\((16k^2 + 32k + 16) + (16k^2 + 16k + 4) - (16k^2 + 48k + 36) = 16k^2 - 16 = 16(k^2 - 1)\)<br/>Substituting back:<br/>\({\frac{1}{3}} = \frac{16(k-1)(k+1)}{16(k+1)(2k+1)} = \frac{k-1}{2k+1}\)<br/>Cross-multiplying gives \(2k + 1 = 3k - 3 \implies k = 4\).<br/>Thus, the side lengths are \(p = 22\), \(q = 20\), and \(r = 18\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>With sides \(18, 20, 22\), the triangle inequality holds and \(\cos P = \frac{20^2 + 18^2 - 22^2}{2(20)(18)} = \frac{240}{720} = \frac{1}{3}\). Among the given choices, \(18\) and \(22\) are possible side lengths.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(16\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(18\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(24\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(22\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q49 - Area of complex region S</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(S = S_1 \cap S_2 \cap S_3\), where</p><p>\[S_1 = \{z \in \mathbb{C} : |z| &lt; 4\}, \quad S_2 = \left\{z \in \mathbb{C} : \operatorname{Im}\left[\frac{z - 1 + \sqrt{3}i}{1 - \sqrt{3}i}\right] &gt; 0\right\} \text{ and } S_3 = \{z \in \mathbb{C} : \operatorname{Re} z &gt; 0\}.\]</p><p>Area of \(S =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_1 = \{z : |z| &lt; 4\}\), \(S_2 = \left\{z : \operatorname{Im}\left[\frac{z - (1 - \sqrt{3}i)}{1 - \sqrt{3}i}\right] &gt; 0\right\}\), and \(S_3 = \{z : \operatorname{Re} z &gt; 0\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(z = x + iy = r(\cos\theta + i\sin\theta)\) with \(r &gt; 0\) and \(\theta \in (-\pi, \pi]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area of a circular sector of radius \(R\) and central angle \(\Delta\theta\): \(\text{Area} = \frac{1}{2} R^2 \Delta\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the condition for \(S_2\):<br/>\({\frac{z - (1 - \sqrt{3}i)}{1 - \sqrt{3}i}} = \frac{z}{1 - \sqrt{3}i} - 1\)<br/>Since \(-1\) is purely real, its imaginary part is \(0\). Thus:<br/>\(\operatorname{Im}\left(\frac{(x + iy)(1 + \sqrt{3}i)}{4}\right) &gt; 0 \implies \frac{\sqrt{3}x + y}{4} &gt; 0 \implies y &gt; -\sqrt{3}x\)<br/>Combining all three conditions:<br/>- \(S_1\): \(r &lt; 4\) (interior of circle of radius \(4\) centered at origin).<br/>- \(S_3\): \(x &gt; 0 \implies \theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).<br/>- \(S_2\) with \(x &gt; 0\): \(\frac{y}{x} &gt; -\sqrt{3} \implies \tan\theta &gt; -\sqrt{3} \implies \theta &gt; -\frac{\pi}{3}\).<br/>Hence, \(S\) is a circular sector of radius \(R = 4\) spanning \(\theta \in \left(-\frac{\pi}{3}, \frac{\pi}{2}\right)\), with central angle:<br/>\(\Delta\theta = \frac{\pi}{2} - \left(-\frac{\pi}{3}\right) = \frac{5\pi}{6}\)<br/>The area of \(S\) is:<br/>\(\text{Area} = \frac{1}{2} (4)^2 \left(\frac{5\pi}{6}\right) = \frac{20\pi}{3}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{5\pi}{6}\) is between \(\frac{\pi}{2}\) and \(\pi\), the area is between \(\frac{1}{4}\pi(16) = 4\pi\) and \(\frac{1}{2}\pi(16) = 8\pi\). Indeed, \(\frac{20\pi}{3} \approx 6.67\pi\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{10\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{20\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{16\pi}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{32\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q50 - Minimum distance from point to complex region S</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(S = S_1 \cap S_2 \cap S_3\), where</p><p>\[S_1 = \{z \in \mathbb{C} : |z| &lt; 4\}, \quad S_2 = \left\{z \in \mathbb{C} : \operatorname{Im}\left[\frac{z - 1 + \sqrt{3}i}{1 - \sqrt{3}i}\right] &gt; 0\right\} \text{ and } S_3 = \{z \in \mathbb{C} : \operatorname{Re} z &gt; 0\}.\]</p><p>\(\min_{z \in S} |1 - 3i - z| =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is the open circular sector \(\{(x, y) : x^2 + y^2 &lt; 16,\ x &gt; 0,\ \sqrt{3}x + y &gt; 0\}\), and we seek \(\min_{z \in S} |1 - 3i - z|\) (infimum distance from \(P(1, -3)\) to \(S\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The point \(P\) corresponding to \(1 - 3i\) has coordinates \((1, -3)\), which lies inside \(|z| &lt; 4\) (since \(1^2 + (-3)^2 = 10 &lt; 16\)) and in \(x &gt; 0\), but outside \(S_2\) (since \(\sqrt{3}(1) - 3 &lt; 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Perpendicular distance from \((x_0, y_0)\) to the line \(ax + by + c = 0\) is \(\frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The nearest boundary of \(S\) to \(P(1, -3)\) is the ray \(\sqrt{3}x + y = 0\) (\(x &gt; 0, r &lt; 4\)).<br/>The perpendicular distance from \(P(1, -3)\) to the line \(\sqrt{3}x + y = 0\) is:<br/>\(d = \frac{|\sqrt{3}(1) + (-3)|}{\sqrt{(\sqrt{3})^2 + 1^2}} = \frac{3 - \sqrt{3}}{2}\)<br/>Since \(|1 - 3i| = \sqrt{10} &lt; 4\), the foot of the perpendicular from \(P\) to \(\sqrt{3}x + y = 0\) has modulus strictly less than \(\sqrt{10} &lt; 4\) and lies in the fourth quadrant (\(x &gt; 0\)), so it lies on the boundary of \(S\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the minimum distance is \(\frac{3 - \sqrt{3}}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2 - \sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2 + \sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3 - \sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3 + \sqrt{3}}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q51 - Probability of drawing 3 balls of same colour</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> A box \(B_1\) contains \(1\) white ball, \(3\) red balls and \(2\) black balls. Another box \(B_2\) contains \(2\) white balls, \(3\) red balls and \(4\) black balls. A third box \(B_3\) contains \(3\) white balls, \(4\) red balls and \(5\) black balls.</p><p>If \(1\) ball is drawn from each of the boxes \(B_1, B_2\) and \(B_3\), the probability that all \(3\) drawn balls are of the same colour is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box \(B_1\): \(1\text{ W}, 3\text{ R}, 2\text{ B}\) (total \(6\)).<br/>Box \(B_2\): \(2\text{ W}, 3\text{ R}, 4\text{ B}\) (total \(9\)).<br/>Box \(B_3\): \(3\text{ W}, 4\text{ R}, 5\text{ B}\) (total \(12\)).<br/>One ball is drawn independently from each box.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Draws from the three boxes are independent, and the three colour outcomes (all white, all red, all black) are mutually exclusive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(P(\text{all same colour}) = P(\text{WWW}) + P(\text{RRR}) + P(\text{BBB})\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>- \(P(\text{WWW}) = \frac{1}{6} \times \frac{2}{9} \times \frac{3}{12} = \frac{6}{648}\)<br/>- \(P(\text{RRR}) = \frac{3}{6} \times \frac{3}{9} \times \frac{4}{12} = \frac{36}{648}\)<br/>- \(P(\text{BBB}) = \frac{2}{6} \times \frac{4}{9} \times \frac{5}{12} = \frac{40}{648}\)<br/>Summing the three probabilities:<br/>\(P(\text{all same colour}) = \frac{6 + 36 + 40}{648} = \frac{82}{648}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>The required probability is \(\frac{82}{648}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{82}{648}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{90}{648}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{558}{648}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{566}{648}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q52 - Bayes theorem probability for box B2</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> A box \(B_1\) contains \(1\) white ball, \(3\) red balls and \(2\) black balls. Another box \(B_2\) contains \(2\) white balls, \(3\) red balls and \(4\) black balls. A third box \(B_3\) contains \(3\) white balls, \(4\) red balls and \(5\) black balls.</p><p>If \(2\) balls are drawn (without replacement) from a randomly selected box and one of the balls is white and the other ball is red, the probability that these \(2\) balls are drawn from box \(B_2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box \(B_1\): \(1\text{ W}, 3\text{ R}, 2\text{ B}\) (total \(6\)).<br/>Box \(B_2\): \(2\text{ W}, 3\text{ R}, 4\text{ B}\) (total \(9\)).<br/>Box \(B_3\): \(3\text{ W}, 4\text{ R}, 5\text{ B}\) (total \(12\)).<br/>One box is selected at random, so \(P(B_1) = P(B_2) = P(B_3) = \frac{1}{3}\). Let \(E\) be the event of drawing \(1\) white and \(1\) red ball without replacement.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All pairs of balls within a box are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Bayes' theorem:<br/>\(P(B_2 \mid E) = \frac{P(B_2) P(E \mid B_2)}{P(B_1) P(E \mid B_1) + P(B_2) P(E \mid B_2) + P(B_3) P(E \mid B_3)}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the conditional probabilities:<br/>- \(P(E \mid B_1) = \frac{\binom{1}{1}\binom{3}{1}}{\binom{6}{2}} = \frac{3}{15} = \frac{1}{5}\)<br/>- \(P(E \mid B_2) = \frac{\binom{2}{1}\binom{3}{1}}{\binom{9}{2}} = \frac{6}{36} = \frac{1}{6}\)<br/>- \(P(E \mid B_3) = \frac{\binom{3}{1}\binom{4}{1}}{\binom{12}{2}} = \frac{12}{66} = \frac{2}{11}\)<br/>Applying Bayes' theorem (canceling \(\frac{1}{3}\)):<br/>\(P(B_2 \mid E) = \frac{\frac{1}{6}}{\frac{1}{5} + \frac{1}{6} + \frac{2}{11}} = \frac{\frac{1}{6}}{\frac{66 + 55 + 60}{330}} = \frac{\frac{1}{6}}{\frac{181}{330}} = \frac{55}{181}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability that the \(2\) balls were drawn from box \(B_2\) is \(\frac{55}{181}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{116}{181}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{126}{181}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{65}{181}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{55}{181}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q53 - Sign of function satisfying differential inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(f: [0, 1] \rightarrow \mathbb{R}\) (the set of all real numbers) be a function. Suppose the function \(f\) is twice differentiable, \(f(0) = f(1) = 0\) and satisfies \(f''(x) - 2f'(x) + f(x) \geq e^x\), \(x \in [0, 1]\).</p><p>Which of the following is true for \(0 &lt; x &lt; 1\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: [0, 1] \to \mathbb{R}\) is twice differentiable with \(f(0) = f(1) = 0\) and \(f''(x) - 2f'(x) + f(x) \ge e^x\) for all \(x \in [0, 1]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define the auxiliary function \(g(x) = e^{-x} f(x)\) on \([0, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Product rule for derivatives and convexity criterion: if \(g''(x) &gt; 0\) on \((0, 1)\) and \(g\) is continuous on \([0, 1]\), then \(g\) is strictly convex on \([0, 1]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(g(x) = e^{-x} f(x)\) twice:<br/>\(g'(x) = e^{-x}(f'(x) - f(x))\)<br/>\(g''(x) = e^{-x}(f''(x) - 2f'(x) + f(x))\)<br/>Using the given inequality \(f''(x) - 2f'(x) + f(x) \ge e^x\):<br/>\(g''(x) \ge e^{-x} \cdot e^x = 1 &gt; 0\) for all \(x \in [0, 1]\).<br/>Thus, \(g(x)\) is strictly convex on \([0, 1]\). Since \(g(0) = e^0 f(0) = 0\) and \(g(1) = e^{-1} f(1) = 0\), strict convexity implies:<br/>\(g(x) &lt; (1 - x)g(0) + x g(1) = 0\) for all \(x \in (0, 1)\).<br/>Since \(e^x &gt; 0\), it follows that \(f(x) = e^x g(x) &lt; 0\) for all \(x \in (0, 1)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(-\infty &lt; f(x) &lt; 0\) for all \(0 &lt; x &lt; 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0 &lt; f(x) &lt; \infty\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{1}{2} &lt; f(x) &lt; \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{1}{4} &lt; f(x) &lt; 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\infty &lt; f(x) &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q54 - Monotonicity from minimum of auxiliary function</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(f: [0, 1] \rightarrow \mathbb{R}\) (the set of all real numbers) be a function. Suppose the function \(f\) is twice differentiable, \(f(0) = f(1) = 0\) and satisfies \(f''(x) - 2f'(x) + f(x) \geq e^x\), \(x \in [0, 1]\).</p><p>If the function \(e^{-x}f(x)\) assumes its minimum in the interval \([0, 1]\) at \(x = \frac{1}{4}\), which of the following is true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = e^{-x} f(x)\) satisfies \(g''(x) \ge 1 &gt; 0\) on \([0, 1]\), and \(g(x)\) attains its minimum on \([0, 1]\) at the interior point \(x = \frac{1}{4}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x = \frac{1}{4}\) is an interior minimum of the differentiable function \(g\), we have \(g'\left(\frac{1}{4}\right) = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(g'(x) = e^{-x}(f'(x) - f(x))\), and since \(g''(x) &gt; 0\), \(g'(x)\) is strictly increasing on \([0, 1]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Because \(g'(x)\) is strictly increasing and \(g'\left(\frac{1}{4}\right) = 0\):<br/>- For \(0 &lt; x &lt; \frac{1}{4}\), we have \(g'(x) &lt; 0\).<br/>- For \(\frac{1}{4} &lt; x &lt; 1\), we have \(g'(x) &gt; 0\).<br/>Since \(g'(x) = e^{-x}(f'(x) - f(x))\) and \(e^{-x} &gt; 0\) for all \(x\), the inequality \(g'(x) &lt; 0\) on \(0 &lt; x &lt; \frac{1}{4}\) implies:<br/>\(f'(x) - f(x) &lt; 0 \implies f'(x) &lt; f(x)\) for \(0 &lt; x &lt; \frac{1}{4}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'(x) &lt; f(x)\) for \(0 &lt; x &lt; \frac{1}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) &lt; f(x)\), \(\frac{1}{4} &lt; x &lt; \frac{3}{4}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) &gt; f(x)\), \(0 &lt; x &lt; \frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f'(x) &lt; f(x)\), \(0 &lt; x &lt; \frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) &lt; f(x)\), \(\frac{3}{4} &lt; x &lt; 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

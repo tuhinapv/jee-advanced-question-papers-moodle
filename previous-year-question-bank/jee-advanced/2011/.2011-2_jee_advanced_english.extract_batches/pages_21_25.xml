@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q49 - Continuity and differentiability of piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p>
+\[
+f(x) = \begin{cases} 
+-x - \frac{\pi}{2}, & x \leq -\frac{\pi}{2} \\
+-\cos x, & -\frac{\pi}{2} < x \leq 0 \\
+x - 1, & 0 < x \leq 1 \\
+\ln x, & x > 1,
+\end{cases}
+\]
+<p>then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a piecewise-defined function \(f(x)\) on \(\mathbb{R}\) with transition points at \(x = -\frac{\pi}{2}\), \(x = 0\), and \(x = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function is continuous at a point \(c\) if \(\lim_{x \to c^-} f(x) = \lim_{x \to c^+} f(x) = f(c)\). It is differentiable at \(c\) if it is continuous at \(c\) and the left-hand derivative equals the right-hand derivative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard derivatives: \(\frac{d}{dx}(-\cos x) = \sin x\), \(\frac{d}{dx}(x - 1) = 1\), and \(\frac{d}{dx}(\ln x) = \frac{1}{x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = -\frac{\pi}{2}\): The left-hand limit is \(\lim_{x \to -\frac{\pi}{2}^-} \left(-x - \frac{\pi}{2}\right) = \frac{\pi}{2} - \frac{\pi}{2} = 0 = f\left(-\frac{\pi}{2}\right)\), and the right-hand limit is \(\lim_{x \to -\frac{\pi}{2}^+} (-\cos x) = -\cos\left(-\frac{\pi}{2}\right) = 0\). Thus \(f(x)\) is continuous at \(x = -\frac{\pi}{2}\).<br/>At \(x = 0\): The left-hand derivative is \(\left.\frac{d}{dx}(-\cos x)\right|_{x=0} = \sin(0) = 0\), whereas the right-hand derivative is \(\left.\frac{d}{dx}(x - 1)\right|_{x=0} = 1\). Since \(0 \neq 1\), \(f(x)\) is not differentiable at \(x = 0\).<br/>At \(x = 1\): The left-hand limit is \(\lim_{x \to 1^-} (x - 1) = 0 = f(1)\) and the right-hand limit is \(\lim_{x \to 1^+} \ln x = 0\), so \(f(x)\) is continuous at \(x = 1\). The left-hand derivative is \(1\) and the right-hand derivative is \(\left.\frac{1}{x}\right|_{x=1} = 1\). Since both one-sided derivatives are equal, \(f(x)\) is differentiable at \(x = 1\).<br/>At \(x = -\frac{3}{2}\): Since \(-\frac{\pi}{2} < -\frac{3}{2} < 0\), in an open neighborhood of \(x = -\frac{3}{2}\), \(f(x) = -\cos x\), which is differentiable everywhere.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four statements—continuity at \(x = -\frac{\pi}{2}\), non-differentiability at \(x = 0\), differentiability at \(x = 1\), and differentiability at \(x = -\frac{3}{2}\)—are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is continuous at \(x = -\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is not differentiable at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable at \(x = -\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q50 - Probabilities of two independent events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E\) and \(F\) be two independent events. The probability that exactly one of them occurs is \(\frac{11}{25}\) and the probability of none of them occurring is \(\frac{2}{25}\). If \(P(T)\) denotes the probability of occurrence of the event \(T\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E\) and \(F\) are independent events with \(P(\text{exactly one of } E, F) = \frac{11}{25}\) and \(P(\text{neither } E \text{ nor } F) = \frac{2}{25}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(p = P(E)\) and \(q = P(F)\), where \(0 \leq p, q \leq 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For independent events, \(P(E \cap F) = pq\), \(P(\overline{E} \cap \overline{F}) = (1 - p)(1 - q)\), and \(P(\text{exactly one}) = p(1 - q) + q(1 - p)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We have \((1 - p)(1 - q) = \frac{2}{25}\) and \(p(1 - q) + q(1 - p) = \frac{11}{25}\).<br/>Adding these two equations gives \(1 - pq = \frac{13}{25}\), so \(pq = \frac{12}{25}\).<br/>Expanding \((1 - p)(1 - q) = 1 - (p + q) + pq = \frac{2}{25}\) and substituting \(pq = \frac{12}{25}\) yields \(p + q = 1 + \frac{12}{25} - \frac{2}{25} = \frac{35}{25} = \frac{7}{5}\).<br/>Thus \(p\) and \(q\) are roots of \(t^2 - \frac{7}{5}t + \frac{12}{25} = 0\), which factors as \(\left(t - \frac{4}{5}\right)\left(t - \frac{3}{5}\right) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\frac{4}{5}\) and \(\frac{3}{5}\) lie in \([0, 1]\). Therefore, either \(P(E) = \frac{4}{5}, P(F) = \frac{3}{5}\) or \(P(E) = \frac{3}{5}, P(F) = \frac{4}{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(E) = \frac{4}{5}, P(F) = \frac{3}{5}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P(E) = \frac{1}{5}, P(F) = \frac{2}{5}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P(E) = \frac{2}{5}, P(F) = \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(E) = \frac{3}{5}, P(F) = \frac{4}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q51 - Normals to parabola passing through a point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(L\) be a normal to the parabola \(y^2 = 4x\). If \(L\) passes through the point \((9, 6)\), then \(L\) is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = 4x\), and the normal line \(L\) passes through \((9, 6)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing \(y^2 = 4x\) with \(y^2 = 4ax\), we have \(a = 1\). Let \(m\) be the slope of the normal \(L\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of a normal to \(y^2 = 4ax\) with slope \(m\) is \(y = mx - 2am - am^3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(a = 1\), the normal equation is \(y = mx - 2m - m^3\).<br/>Since it passes through \((9, 6)\), substituting \(x = 9\) and \(y = 6\) gives:<br/>\(6 = 9m - 2m - m^3 \implies m^3 - 7m + 6 = 0\).<br/>Factoring the cubic equation: \((m - 1)(m^2 + m - 6) = (m - 1)(m - 2)(m + 3) = 0\), so \(m = 1, 2, -3\).<br/>For \(m = 1\): \(y = x - 2 - 1 \implies y - x + 3 = 0\).<br/>For \(m = 2\): \(y = 2x - 4 - 8 \implies y - 2x + 12 = 0\).<br/>For \(m = -3\): \(y = -3x + 6 + 27 \implies y + 3x - 33 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three lines satisfy the parabola normal condition and pass through \((9, 6)\). Thus the equations of \(L\) are \(y - x + 3 = 0\), \(y + 3x - 33 = 0\), and \(y - 2x + 12 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y - x + 3 = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y + 3x - 33 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y + x - 15 = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y - 2x + 12 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q52 - Invertibility of rational function on open interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : (0, 1) \to \mathbb{R}\) be defined by</p>
+\[f(x) = \frac{b - x}{1 - bx},\]
+<p>where \(b\) is a constant such that \(0 < b < 1\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f : (0, 1) \to \mathbb{R}\) defined by \(f(x) = \frac{b - x}{1 - bx}\) with \(0 < b < 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function \(f : A \to B\) is invertible if and only if it is both injective (one-to-one) and surjective (onto \(B\)). Here the codomain is \(B = \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Quotient rule for differentiation: \(\frac{d}{dx}\left(\frac{u}{v}\right) = \frac{u'v - uv'}{v^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\) on \((0, 1)\):<br/>\(f'(x) = \frac{-(1 - bx) - (b - x)(-b)}{(1 - bx)^2} = \frac{b^2 - 1}{(1 - bx)^2}\).<br/>Since \(0 < b < 1\), \(b^2 - 1 < 0\), so \(f'(x) < 0\) for all \(x \in (0, 1)\). Thus \(f\) is strictly decreasing on \((0, 1)\).<br/>Evaluating the endpoint limits:<br/>\(\lim_{x \to 0^+} f(x) = b\) and \(\lim_{x \to 1^-} f(x) = \frac{b - 1}{1 - b} = -1\).<br/>Hence, the range of \(f\) is \((-1, b)\), which is a proper subset of the codomain \(\mathbb{R}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because the range \((-1, b) \neq \mathbb{R}\), \(f\) is not surjective and therefore \(f\) is not invertible on \((0, 1)\), so \(f^{-1}\) does not exist.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is not invertible on \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f \neq f^{-1}\) on \((0, 1)\) and \(f'(b) = \frac{1}{f'(0)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f = f^{-1}\) on \((0, 1)\) and \(f'(b) = \frac{1}{f'(0)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f^{-1}\) is differentiable on \((0, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q53 - Ratio of squared moduli of complex numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\omega = e^{\frac{i\pi}{5}}\), and \(a, b, c, x, y, z\) be non-zero complex numbers such that</p>
+\[
+\begin{array}{l}
+a + b + c = x \\
+a + b\omega + c\omega^2 = y \\
+a + b\omega^2 + c\omega = z.
+\end{array}
+\]
+<p>Then the value of \(\frac{|x|^2 + |y|^2 + |z|^2}{|a|^2 + |b|^2 + |c|^2}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Review Notice</strong><br/>This question requires manual review. In the source paper, the official answer key awarded MARKS TO ALL because \(\omega = e^{\frac{i\pi}{5}}\) (a 10th root of unity rather than a cube root of unity \(e^{\frac{2\pi i}{3}}\)) does not make \(\frac{|x|^2 + |y|^2 + |z|^2}{|a|^2 + |b|^2 + |c|^2}\) a constant independent of \(a, b, c\). Native Moodle numerical questions cannot represent a "MARKS TO ALL" rule.</p>
+<p><strong>Step 2: Algebraic Expansion</strong><br/>Expanding \(|x|^2 + |y|^2 + |z|^2 = x\overline{x} + y\overline{y} + z\overline{z}\) using \(\overline{\omega} = \omega^{-1}\):<br/>The coefficient of \(|a|^2, |b|^2, |c|^2\) is \(3\), while the cross terms such as \(a\overline{b}(1 + \overline{\omega} + \overline{\omega}^2)\) do not vanish for \(\omega = e^{\frac{i\pi}{5}}\) (since \(1 + \omega + \omega^2 \neq 0\)). Hence the ratio is not uniquely determined as a single integer.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q54 - Number of distinct real roots of quartic</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of distinct real roots of \(x^4 - 4x^3 + 12x^2 + x - 1 = 0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of distinct real roots of the polynomial equation \(f(x) = x^4 - 4x^3 + 12x^2 + x - 1 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x)\) is a polynomial, it is continuous and infinitely differentiable on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's theorem, convexity via the second derivative \(f''(x)\), and the Intermediate Value Theorem.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the first and second derivatives:<br/>\(f'(x) = 4x^3 - 12x^2 + 24x + 1\)<br/>\(f''(x) = 12x^2 - 24x + 24 = 12(x - 1)^2 + 12\).<br/>Since \(12(x - 1)^2 + 12 \geq 12 > 0\) for all \(x \in \mathbb{R}\), \(f'(x)\) is strictly increasing on \(\mathbb{R}\).<br/>Because \(f'(x)\) is a cubic polynomial that is strictly increasing, \(f'(x) = 0\) has exactly one real root, say \(x_0\), where \(f(x)\) attains its unique global minimum.<br/>Note that \(f(0) = -1 < 0\), so the global minimum satisfies \(f(x_0) \leq f(0) = -1 < 0\).<br/>Moreover, \(\lim_{x \to -\infty} f(x) = +\infty\) and \(\lim_{x \to +\infty} f(x) = +\infty\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By the Intermediate Value Theorem and strict monotonicity on \((-\infty, x_0)\) and \((x_0, \infty)\), \(f(x)\) crosses the \(x\)-axis once in \((-\infty, x_0)\) and once in \((x_0, \infty)\). Hence, the number of distinct real roots is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q55 - First-order linear differential equation value</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y'(x) + y(x)g'(x) = g(x)g'(x)\), \(y(0) = 0\), \(x \in \mathbb{R}\), where \(f'(x)\) denotes \(\frac{df(x)}{dx}\) and \(g(x)\) is a given non-constant differentiable function on \(\mathbb{R}\) with \(g(0) = g(2) = 0\). Then the value of \(y(2)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(y'(x) + y(x)g'(x) = g(x)g'(x)\) with \(y(0) = 0\) and \(g(0) = g(2) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>This is a first-order linear differential equation in \(y(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The integrating factor for \(y' + P(x)y = Q(x)\) is \(\text{IF} = e^{\int P(x)\,dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The integrating factor is \(e^{\int g'(x)\,dx} = e^{g(x)}\).<br/>Multiplying both sides by \(e^{g(x)}\) gives:<br/>\(\frac{d}{dx}\left(y(x)e^{g(x)}\right) = g(x)g'(x)e^{g(x)}\).<br/>Integrating both sides (using substitution \(u = g(x)\), \(du = g'(x)\,dx\) and integration by parts):<br/>\(y(x)e^{g(x)} = \int u e^u \,du = (u - 1)e^u + C = (g(x) - 1)e^{g(x)} + C\).<br/>Thus, \(y(x) = g(x) - 1 + C e^{-g(x)}\).<br/>Applying \(y(0) = 0\) and \(g(0) = 0\):<br/>\(0 = 0 - 1 + C e^0 \implies C = 1\).<br/>So \(y(x) = g(x) - 1 + e^{-g(x)}\).<br/>Evaluating at \(x = 2\) using \(g(2) = 0\):<br/>\(y(2) = 0 - 1 + e^0 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(y(x) = g(x) - 1 + e^{-g(x)}\) back into the ODE gives \(g'(x) - g'(x)e^{-g(x)} + (g(x) - 1 + e^{-g(x)})g'(x) = g(x)g'(x)\), which holds identically. Thus \(y(2) = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q56 - Sum of diagonal entries of a matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(M\) be a \(3 \times 3\) matrix satisfying</p>
+\[
+M \begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix} = \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix}, \quad M \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix}, \text{ and } M \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix}.
+\]
+<p>Then the sum of the diagonal entries of \(M\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M\) is a \(3 \times 3\) matrix with its action given on three linearly independent column vectors.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the columns of \(M\) be \(C_1, C_2, C_3\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Matrix-vector multiplication \(M\begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix} = x_1 C_1 + x_2 C_2 + x_3 C_3\), and the trace of \(M\) is \(M_{11} + M_{22} + M_{33}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the first equation: \(C_2 = \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix}\).<br/>From the second equation: \(C_1 - C_2 = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} \implies C_1 = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} + \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 0 \\ 3 \\ 2 \end{bmatrix}\).<br/>From the third equation: \(C_1 + C_2 + C_3 = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix} \implies C_3 = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix} - \begin{bmatrix} 0 \\ 3 \\ 2 \end{bmatrix} - \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 1 \\ -5 \\ 7 \end{bmatrix}\).<br/>Thus \(M = \begin{bmatrix} 0 & -1 & 1 \\ 3 & 2 & -5 \\ 2 & 3 & 7 \end{bmatrix}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The sum of the diagonal entries is \(0 + 2 + 7 = 9\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q57 - Vector cross and dot product equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a} = -\hat{i} - \hat{k}\), \(\vec{b} = -\hat{i} + \hat{j}\) and \(\vec{c} = \hat{i} + 2\hat{j} + 3\hat{k}\) be three given vectors. If \(\vec{r}\) is a vector such that \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\), then the value of \(\vec{r} \cdot \vec{b}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a} = -\hat{i} - \hat{k}\), \(\vec{b} = -\hat{i} + \hat{j}\), \(\vec{c} = \hat{i} + 2\hat{j} + 3\hat{k}\), with \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two vectors have a zero cross product if and only if they are parallel (collinear).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\((\vec{r} - \vec{c}) \times \vec{b} = \vec{0} \implies \vec{r} - \vec{c} = \lambda \vec{b}\) for some scalar \(\lambda \in \mathbb{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Write \(\vec{r} = \vec{c} + \lambda \vec{b}\).<br/>Taking the dot product with \(\vec{a}\) and using \(\vec{r} \cdot \vec{a} = 0\):<br/>\(\vec{c} \cdot \vec{a} + \lambda (\vec{b} \cdot \vec{a}) = 0\).<br/>Computing the dot products:<br/>\(\vec{c} \cdot \vec{a} = (1)(-1) + (2)(0) + (3)(-1) = -4\)<br/>\(\vec{b} \cdot \vec{a} = (-1)(-1) + (1)(0) + (0)(-1) = 1\).<br/>Thus \(-4 + \lambda(1) = 0 \implies \lambda = 4\), so \(\vec{r} = \vec{c} + 4\vec{b}\).<br/>Now compute \(\vec{r} \cdot \vec{b} = \vec{c} \cdot \vec{b} + 4(\vec{b} \cdot \vec{b})\):<br/>\(\vec{c} \cdot \vec{b} = (1)(-1) + (2)(1) + (3)(0) = 1\)<br/>\(\vec{b} \cdot \vec{b} = (-1)^2 + 1^2 = 2\).<br/>Therefore, \(\vec{r} \cdot \vec{b} = 1 + 4(2) = 9\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(\vec{r} \cdot \vec{b}\) is \(9\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q58 - Points lying in smaller part of circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The straight line \(2x - 3y = 1\) divides the circular region \(x^2 + y^2 \leq 6\) into two parts. If</p>
+\[
+S = \left\{ \left(2, \frac{3}{4}\right), \left(\frac{5}{2}, \frac{3}{4}\right), \left(\frac{1}{4}, -\frac{1}{4}\right), \left(\frac{1}{8}, \frac{1}{4}\right) \right\},
+\]
+<p>then the number of point(s) in \(S\) lying inside the smaller part is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circular region is \(x^2 + y^2 \leq 6\), divided by the line \(L(x, y) = 2x - 3y - 1 = 0\). Four candidate points are given in \(S\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The center of the circle is \((0, 0)\). Since \(L(0, 0) = -1 \neq 0\), the center lies in the larger part of the circular region.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A point \((x, y)\) lies strictly inside the smaller part if and only if \(x^2 + y^2 < 6\) and \(L(x, y)\) has the opposite sign to \(L(0, 0)\), i.e., \(2x - 3y - 1 > 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Checking each point in \(S\):<br/>1. For \(\left(2, \frac{3}{4}\right)\): \(2^2 + \left(\frac{3}{4}\right)^2 = 4 + \frac{9}{16} = \frac{73}{16} < 6\), and \(2(2) - 3\left(\frac{3}{4}\right) - 1 = 4 - \frac{9}{4} - 1 = \frac{3}{4} > 0\). Lies in the smaller part.<br/>2. For \(\left(\frac{5}{2}, \frac{3}{4}\right)\): \(\left(\frac{5}{2}\right)^2 + \left(\frac{3}{4}\right)^2 = \frac{25}{4} + \frac{9}{16} = \frac{109}{16} > 6\). Lies outside the circle.<br/>3. For \(\left(\frac{1}{4}, -\frac{1}{4}\right)\): \(\left(\frac{1}{4}\right)^2 + \left(-\frac{1}{4}\right)^2 = \frac{1}{8} < 6\), and \(2\left(\frac{1}{4}\right) - 3\left(-\frac{1}{4}\right) - 1 = \frac{1}{2} + \frac{3}{4} - 1 = \frac{1}{4} > 0\). Lies in the smaller part.<br/>4. For \(\left(\frac{1}{8}, \frac{1}{4}\right)\): \(\left(\frac{1}{8}\right)^2 + \left(\frac{1}{4}\right)^2 = \frac{5}{64} < 6\), and \(2\left(\frac{1}{8}\right) - 3\left(\frac{1}{4}\right) - 1 = \frac{1}{4} - \frac{3}{4} - 1 = -\frac{3}{2} < 0\). Lies in the larger part (same side as the origin).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only \(\left(2, \frac{3}{4}\right)\) and \(\left(\frac{1}{4}, -\frac{1}{4}\right)\) lie inside the smaller part. Thus, the number of points is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIV_Q59 - Matrix match on vectors, integrals, and complex numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the statements given in the first list with the values given in the second list.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Review Notice</strong><br/>This question requires manual review. First, the source Matrix-Match format allows one-to-many matching, whereas native Moodle matching assigns a single dropdown choice per item. Second, the integral in the third item appears as \(\frac{\pi^2}{\ln 3}\int_{\frac{5}{6}}^{\frac{5}{6}}\sec(\pi x)\,dx\) in the source text (which evaluates to \(0\), whereas the key gives \(\pi\)). Third, the key for the second item lists either \(\frac{\pi}{6}\) alone or all five values.</p>
+<p><strong>Step 2: Triangle Angle Between Vectors</strong><br/>Given \(\vec{a} = \hat{j} + \sqrt{3}\hat{k}\), \(\vec{b} = -\hat{j} + \sqrt{3}\hat{k}\), and \(\vec{c} = 2\sqrt{3}\hat{k}\), notice that \(\vec{a} + \vec{b} = 2\sqrt{3}\hat{k} = \vec{c}\). Thus \(\vec{a}\) and \(\vec{b}\) are placed head-to-tail to form the triangle, so the internal angle between them is \(\pi - \theta\), where \(\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|} = \frac{-1 + 3}{2 \cdot 2} = \frac{1}{2}\), giving \(\theta = \frac{\pi}{3}\). Hence the internal angle is \(\pi - \frac{\pi}{3} = \frac{2\pi}{3}\).</p>
+<p><strong>Step 3: Definite Integral Equation</strong><br/>Given \(\int_{a}^{b}(f(x) - 3x)\,dx = a^2 - b^2\), differentiating with respect to \(b\) yields \(f(b) - 3b = -2b\), so \(f(b) = b\). Evaluating at \(x = \frac{\pi}{6}\) gives \(f\left(\frac{\pi}{6}\right) = \frac{\pi}{6}\).</p>
+<p><strong>Step 4: Maximum Argument of Complex Expression</strong><br/>For \(|z| = 1\) and \(z \neq 1\), write \(z = e^{i\theta}\) with \(\theta \in (0, 2\pi)\). Then \(\frac{1}{1 - z} = \frac{1}{1 - e^{i\theta}} = \frac{1}{2} + \frac{i}{2}\cot\left(\frac{\theta}{2}\right)\). As \(\theta \to 0^+\) or \(\theta \to 2\pi^-\), the imaginary part tends to \(\pm\infty\) while the real part remains \(\frac{1}{2}\), so the argument approaches \(\pm\frac{\pi}{2}\). Thus the supremum (maximum limiting value) of \(\left|\operatorname{Arg}\left(\frac{1}{1 - z}\right)\right|\) is \(\frac{\pi}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>8.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>If \(\vec{a} = \hat{j} + \sqrt{3}\hat{k}\), \(\vec{b} = -\hat{j} + \sqrt{3}\hat{k}\) and \(\vec{c} = 2\sqrt{3}\hat{k}\) form a triangle, then the internal angle of the triangle between \(\vec{a}\) and \(\vec{b}\) is</p>]]></text>
+      <answer><text>2π/3</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>If \(\int_{a}^{b}(f(x) - 3x)\,dx = a^2 - b^2\), then the value of \(f\left(\frac{\pi}{6}\right)\) is</p>]]></text>
+      <answer><text>π/6</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The value of \(\frac{\pi^2}{\ln 3}\int_{\frac{5}{6}}^{\frac{5}{6}}\sec(\pi x)\,dx\) is</p>]]></text>
+      <answer><text>π</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The maximum value of \(\left|\operatorname{Arg}\left(\frac{1}{1 - z}\right)\right|\) for \(|z| = 1, z \neq 1\) is given by</p>]]></text>
+      <answer><text>π/2</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text></text>
+      <answer><text>π/3</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+</quiz>

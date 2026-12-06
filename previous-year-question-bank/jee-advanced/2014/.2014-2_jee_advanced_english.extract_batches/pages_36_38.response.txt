@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION3_MCQ_Q57 - Matching properties of tenth roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z_k = \cos\left(\frac{2k\pi}{10}\right) + i \sin\left(\frac{2k\pi}{10}\right);\; k = 1, 2, \dots, 9\).</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>P. For each \(z_k\) there exists a \(z_j\) such that \(z_k \cdot z_j = 1\)</td><td>1. True</td></tr><tr><td>Q. There exists a \(k \in \{1, 2, \dots, 9\}\) such that \(z_1 \cdot z = z_k\) has no solution \(z\) in the set of complex numbers.</td><td>2. False</td></tr><tr><td>R. \(\frac{|1-z_1||1-z_2|\cdots|1-z_9|}{10}\) equals</td><td>3. \(1\)</td></tr><tr><td>S. \(1 - \sum_{k=1}^{9} \cos\left(\frac{2k\pi}{10}\right)\) equals</td><td>4. \(2\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(z_k = \cos\left(\frac{2k\pi}{10}\right) + i\sin\left(\frac{2k\pi}{10}\right) = e^{i\frac{2k\pi}{10}}\) for \(k = 1, 2, \dots, 9\), which are the nine non-real and real tenth roots of unity other than \(1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The tenth roots of unity satisfy \(z^{10} - 1 = 0\), and \(z_k \neq 0\) for all \(k\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(z^{10} - 1 = (z - 1)\prod_{k=1}^{9} (z - z_k)\), so \(\prod_{k=1}^{9} (z - z_k) = 1 + z + z^2 + \dots + z^9\).<br/>2. The sum of all tenth roots of unity is zero: \(1 + \sum_{k=1}^{9} z_k = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For item P: For any \(k \in \{1, 2, \dots, 9\}\), choose \(j = 10 - k \in \{1, 2, \dots, 9\}\). Then:<br/>\[z_k \cdot z_{10-k} = e^{i\frac{2k\pi}{10}} \cdot e^{i\frac{2(10-k)\pi}{10}} = e^{i 2\pi} = 1\]<br/>Thus, item P is True (1).<br/><br/>For item Q: Since \(z_1 \neq 0\), for every \(k \in \{1, 2, \dots, 9\}\), the equation \(z_1 \cdot z = z_k\) has the unique complex solution \(z = \frac{z_k}{z_1}\). Hence, the statement claiming there exists a \(k\) with no solution is False (2).<br/><br/>For item R: Setting \(z = 1\) in the identity \(\prod_{k=1}^{9} (z - z_k) = 1 + z + z^2 + \dots + z^9\) gives:<br/>\[\prod_{k=1}^{9} (1 - z_k) = 1 + 1 + \dots + 1 = 10\]<br/>Taking the modulus, \(\prod_{k=1}^{9} |1 - z_k| = 10\), so \(\frac{|1-z_1||1-z_2|\cdots|1-z_9|}{10} = \frac{10}{10} = 1\) (3).<br/><br/>For item S: Taking the real part of \(1 + \sum_{k=1}^{9} z_k = 0\) yields:<br/>\[1 + \sum_{k=1}^{9} \cos\left(\frac{2k\pi}{10}\right) = 0 \implies \sum_{k=1}^{9} \cos\left(\frac{2k\pi}{10}\right) = -1\]<br/>Therefore, \(1 - \sum_{k=1}^{9} \cos\left(\frac{2k\pi}{10}\right) = 1 - (-1) = 2\) (4).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The correct matching is P-1, Q-2, R-3, S-4.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-1, Q-2, R-4, S-3</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-2, Q-1, R-3, S-4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P-1, Q-2, R-3, S-4</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-2, Q-1, R-4, S-3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>chapter:complex-numbers</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION3_MCQ_Q58 - Matching definite integrals and extrema problems</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match List I with List II and select the correct combination:</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>P. The number of polynomials \(f(x)\) with non-negative integer coefficients of degree \(\le 2\), satisfying \(f(0) = 0\) and \(\int_0^1 f(x)\,dx = 1\), is</td><td>1. \(8\)</td></tr><tr><td>Q. The number of points in the interval \([-\sqrt{13}, \sqrt{13}]\) at which \(f(x) = \sin(x^2) + \cos(x^2)\) attains its maximum value, is</td><td>2. \(2\)</td></tr><tr><td>R. \(\int_{-2}^2 \frac{3x^2}{1+e^x}\,dx\) equals</td><td>3. \(4\)</td></tr><tr><td>S. \(\frac{\int_{-\frac{1}{2}}^{\frac{1}{2}} \cos 2x \log\left(\frac{1+x}{1-x}\right)\,dx}{\int_0^{\frac{1}{2}} \cos 2x \log\left(\frac{1+x}{1-x}\right)\,dx}\) equals</td><td>4. \(0\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the four quantities P, Q, R, and S and match them with the values 8, 2, 4, and 0.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For definite integrals on symmetric intervals \([-a, a]\), we use the parity of the integrand and the property \(\int_{-a}^a g(x)\,dx = \int_0^a \left(g(x) + g(-x)\right)\,dx\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sin\theta + \cos\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right)\) has maximum value \(\sqrt{2}\) at \(\theta = 2n\pi + \frac{\pi}{4}\) for integers \(n\).<br/>2. An odd continuous function integrated over \([-a, a]\) gives \(0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For item P: Let \(f(x) = ax^2 + bx + c\) with \(a, b, c \in \mathbb{Z}_{\ge 0}\). Since \(f(0) = 0\), we have \(c = 0\). Then:<br/>\[\int_0^1 (ax^2 + bx)\,dx = \frac{a}{3} + \frac{b}{2} = 1 \implies 2a + 3b = 6\]<br/>The non-negative integer solutions \((a, b)\) are \((3, 0)\) and \((0, 2)\), giving 2 polynomials (\(3x^2\) and \(2x\)). Thus, P matches 2 (value \(2\)).<br/><br/>For item Q: \(f(x) = \sin(x^2) + \cos(x^2) = \sqrt{2}\sin\left(x^2 + \frac{\pi}{4}\right)\). Its maximum value is \(\sqrt{2}\), attained when:<br/>\[x^2 + \frac{\pi}{4} = 2n\pi + \frac{\pi}{2} \implies x^2 = 2n\pi + \frac{\pi}{4}, \quad n \in \mathbb{Z}_{\ge 0}\]<br/>For \(n = 0\): \(x^2 = \frac{\pi}{4} \approx 0.785 \le 13\), giving \(x = \pm\frac{\sqrt{\pi}}{2}\) (2 points).<br/>For \(n = 1\): \(x^2 = \frac{9\pi}{4} \approx 7.069 \le 13\), giving \(x = \pm\frac{3\sqrt{\pi}}{2}\) (2 points).<br/>For \(n = 2\): \(x^2 = \frac{17\pi}{4} \approx 13.35 &gt; 13\), which lies outside \([-\sqrt{13}, \sqrt{13}]\).<br/>Hence, there are \(2 + 2 = 4\) points. Thus, Q matches 3 (value \(4\)).<br/><br/>For item R: Using \(\int_{-2}^2 g(x)\,dx = \int_0^2 \left(g(x) + g(-x)\right)\,dx\):<br/>\[\int_{-2}^2 \frac{3x^2}{1+e^x}\,dx = \int_0^2 3x^2 \left(\frac{1}{1+e^x} + \frac{1}{1+e^{-x}}\right)\,dx = \int_0^2 3x^2 \left(\frac{1 + e^x}{1 + e^x}\right)\,dx = \int_0^2 3x^2\,dx = \left[x^3\right]_0^2 = 8\]<br/>Thus, R matches 1 (value \(8\)).<br/><br/>For item S: Let \(h(x) = \cos 2x \log\left(\frac{1+x}{1-x}\right)\). Since \(h(-x) = \cos(-2x)\log\left(\frac{1-x}{1+x}\right) = -h(x)\), \(h(x)\) is an odd function, so \(\int_{-1/2}^{1/2} h(x)\,dx = 0\). Meanwhile, on \((0, 1/2)\), both \(\cos 2x &gt; 0\) and \(\log\left(\frac{1+x}{1-x}\right) &gt; 0\), so the denominator \(\int_0^{1/2} h(x)\,dx &gt; 0\). Therefore, the ratio is \(0\). Thus, S matches 4 (value \(0\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The correct matching is P-2, Q-3, R-1, S-4.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-3, Q-2, R-4, S-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-2, Q-3, R-4, S-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-3, Q-2, R-1, S-4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P-2, Q-3, R-1, S-4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION3_MCQ_Q59 - Matching calculus, vectors, ellipse, and inverse trigonometry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match List I with List II and select the correct combination:</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>P. Let \(y(x) = \cos(3\cos^{-1} x)\), \(x \in [-1, 1]\), \(x \neq \pm\frac{\sqrt{3}}{2}\). Then \(\frac{1}{y(x)}\left\{(x^2 - 1)\frac{d^2y(x)}{dx^2} + x\frac{dy(x)}{dx}\right\}\) equals</td><td>1. \(1\)</td></tr><tr><td>Q. Let \(A_1, A_2, \dots, A_n\) (\(n &gt; 2\)) be the vertices of a regular polygon of \(n\) sides with its centre at the origin. Let \(\overline{a_k}\) be the position vector of the point \(A_k\), \(k = 1, 2, \dots, n\). If \(\left|\sum_{k=1}^{n-1} (\overline{a_k} \times \overline{a_{k+1}})\right| = \left|\sum_{k=1}^{n-1} (\overline{a_k} \cdot \overline{a_{k+1}})\right|\), then the minimum value of \(n\) is</td><td>2. \(2\)</td></tr><tr><td>R. If the normal from the point \(P(h, 1)\) on the ellipse \(\frac{x^2}{6} + \frac{y^2}{3} = 1\) is perpendicular to the line \(x + y = 8\), then the value of \(h\) is</td><td>3. \(8\)</td></tr><tr><td>S. Number of positive solutions satisfying the equation \(\tan^{-1}\left(\frac{1}{2x+1}\right) + \tan^{-1}\left(\frac{1}{4x+1}\right) = \tan^{-1}\left(\frac{2}{x^2}\right)\) is</td><td>4. \(9\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have four independent problems (P, Q, R, S) whose numerical answers belong to \(\{1, 2, 8, 9\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For item P, \(x = \pm\frac{\sqrt{3}}{2}\) is excluded so that \(y(x) = \cos(3\cos^{-1} x) \neq 0\). For item S, \(x &gt; 0\) is required.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(y = \cos(3\cos^{-1} x)\), \(\frac{dy}{dx} = \frac{3\sin(3\cos^{-1} x)}{\sqrt{1-x^2}}\).<br/>2. For a regular \(n\)-gon centered at the origin with circumradius \(r\), the angle between consecutive position vectors \(\overline{a_k}\) and \(\overline{a_{k+1}}\) is \(\frac{2\pi}{n}\).<br/>3. Normal at \((x_1, y_1)\) to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) is \(\frac{a^2 x}{x_1} - \frac{b^2 y}{y_1} = a^2 - b^2\).<br/>4. For \(u, v &gt; 0\) with \(uv &lt; 1\), \(\tan^{-1} u + \tan^{-1} v = \tan^{-1}\left(\frac{u+v}{1-uv}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For item P: Differentiating \(y(x) = \cos(3\cos^{-1} x)\) gives \(\sqrt{1-x^2}\frac{dy}{dx} = 3\sin(3\cos^{-1} x)\). Squaring both sides:<br/>\[(1 - x^2)\left(\frac{dy}{dx}\right)^2 = 9\left(1 - y^2\right)\]<br/>Differentiating with respect to \(x\):<br/>\[-2x\left(\frac{dy}{dx}\right)^2 + 2(1 - x^2)\frac{dy}{dx}\frac{d^2y}{dx^2} = -18y\frac{dy}{dx}\]<br/>Dividing by \(-2\frac{dy}{dx}\) yields \((x^2 - 1)\frac{d^2y}{dx^2} + x\frac{dy}{dx} = 9y\). Thus, the required ratio is \(9\), so P matches 4.<br/><br/>For item Q: All cross products \(\overline{a_k} \times \overline{a_{k+1}}\) have the same direction perpendicular to the plane of the polygon, each with magnitude \(r^2 \sin\left(\frac{2\pi}{n}\right)\). Each dot product \(\overline{a_k} \cdot \overline{a_{k+1}}\) equals \(r^2 \cos\left(\frac{2\pi}{n}\right)\). Thus:<br/>\[(n - 1)r^2 \sin\left(\frac{2\pi}{n}\right) = (n - 1)r^2 \left|\cos\left(\frac{2\pi}{n}\right)\right| \implies \tan\left(\frac{2\pi}{n}\right) = \pm 1\]<br/>Since \(n &gt; 2\), \(\frac{2\pi}{n} \in (0, \pi)\), so \(\frac{2\pi}{n} = \frac{\pi}{4}\) or \(\frac{3\pi}{4}\). Only \(\frac{2\pi}{n} = \frac{\pi}{4}\) gives an integer \(n = 8\). Thus, Q matches 3.<br/><br/>For item R: The line \(x + y = 8\) has slope \(-1\), so the normal perpendicular to it has slope \(1\). For the ellipse \(\frac{x^2}{6} + \frac{y^2}{3} = 1\), the normal at \((x_1, y_1)\) is \(\frac{6x}{x_1} - \frac{3y}{y_1} = 3\), which has slope \(\frac{2y_1}{x_1}\). Setting \(\frac{2y_1}{x_1} = 1\) gives \(x_1 = 2y_1\). Substituting into the ellipse equation:<br/>\[\frac{4y_1^2}{6} + \frac{y_1^2}{3} = 1 \implies y_1^2 = 1 \implies y_1 = \pm 1, \; x_1 = \pm 2\]<br/>For \((x_1, y_1) = (2, 1)\), the normal is \(3x - 3y = 3\), i.e., \(x - y = 1\). Passing through \(P(h, 1)\) gives \(h - 1 = 1 \implies h = 2\). (The other point \((-2, -1)\) gives \(h = 0\), which is not listed.) Thus, R matches 2.<br/><br/>For item S: Since \(x &gt; 0\), both \(\frac{1}{2x+1}\) and \(\frac{1}{4x+1}\) are positive and their product is less than \(1\). Combining the left-hand side:<br/>\[\frac{\frac{1}{2x+1} + \frac{1}{4x+1}}{1 - \frac{1}{(2x+1)(4x+1)}} = \frac{6x + 2}{8x^2 + 6x} = \frac{3x + 1}{4x^2 + 3x}\]<br/>Equating this to \(\frac{2}{x^2}\):<br/>\[x^2(3x + 1) = 2(4x^2 + 3x) \implies 3x^3 - 7x^2 - 6x = 0 \implies x(3x + 2)(x - 3) = 0\]<br/>The only positive solution is \(x = 3\), so there is \(1\) positive solution. Thus, S matches 1.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The correct matching is P-4, Q-3, R-2, S-1.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P-4, Q-3, R-2, S-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-2, Q-4, R-3, S-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-4, Q-3, R-1, S-2</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-2, Q-4, R-1, S-3</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:mixed-mathematics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION3_MCQ_Q60 - Matching continuity, differentiability, and bijectivity of functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_1: \mathbb{R} \to \mathbb{R}\), \(f_2: [0, \infty) \to \mathbb{R}\), \(f_3: \mathbb{R} \to \mathbb{R}\) and \(f_4: \mathbb{R} \to [0, \infty)\) be defined by</p><p>\[f_1(x) = \begin{cases} |x| &amp; \text{if } x &lt; 0, \\ e^x &amp; \text{if } x \ge 0; \end{cases}\]</p><p>\[f_2(x) = x^2;\]</p><p>\[f_3(x) = \begin{cases} \sin x &amp; \text{if } x &lt; 0, \\ x &amp; \text{if } x \ge 0 \end{cases}\]</p><p>and</p><p>\[f_4(x) = \begin{cases} f_2(f_1(x)) &amp; \text{if } x &lt; 0, \\ f_2(f_1(x)) - 1 &amp; \text{if } x \ge 0. \end{cases}\]</p><table><thead><tr><th>List I</th><th>List II</th></tr></thead><tbody><tr><td>P. \(f_4\) is</td><td>1. onto but not one-one</td></tr><tr><td>Q. \(f_3\) is</td><td>2. neither continuous nor one-one</td></tr><tr><td>R. \(f_2 \circ f_1\) is</td><td>3. differentiable but not one-one</td></tr><tr><td>S. \(f_2\) is</td><td>4. continuous and one-one</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function is one-one (injective) if distinct inputs give distinct outputs, onto (surjective) if its range equals its codomain, continuous at a boundary point if left-hand limit, right-hand limit, and function value agree, and differentiable at a boundary point if it is continuous and the left-hand and right-hand derivatives agree.</p><p><strong>Step 2: Evaluation of \(f_4\) and \(f_2 \circ f_1\)</strong><br/>For \(x &lt; 0\), \(f_1(x) = |x| = -x &gt; 0\), so \((f_2 \circ f_1)(x) = (-x)^2 = x^2\).<br/>For \(x \ge 0\), \(f_1(x) = e^x \ge 1\), so \((f_2 \circ f_1)(x) = e^{2x}\).<br/><br/>Therefore, for \(f_4: \mathbb{R} \to [0, \infty)\):<br/>\[f_4(x) = \begin{cases} x^2 &amp; \text{if } x &lt; 0, \\ e^{2x} - 1 &amp; \text{if } x \ge 0. \end{cases}\]<br/>Its range is \((0, \infty) \cup [0, \infty) = [0, \infty)\), which equals its codomain, so \(f_4\) is onto. However, \(f_4(-1) = 1 = f_4\left(\frac{1}{2}\ln 2\right)\), so \(f_4\) is not one-one. Thus, P matches 1.</p><p><strong>Step 3: Evaluation of \(f_3\), \(f_2 \circ f_1\), and \(f_2\)</strong><br/>For \(f_3: \mathbb{R} \to \mathbb{R}\): At \(x = 0\), \(\lim_{x \to 0^-} \sin x = 0 = f_3(0) = \lim_{x \to 0^+} x\), so \(f_3\) is continuous. Moreover, the left-hand derivative at \(0\) is \(\cos 0 = 1\) and the right-hand derivative at \(0\) is \(1\), so \(f_3\) is differentiable on \(\mathbb{R}\). Since \(f_3(-\pi) = \sin(-\pi) = 0 = f_3(0)\), \(f_3\) is not one-one. Thus, Q matches 3.<br/><br/>For \(f_2 \circ f_1: \mathbb{R} \to \mathbb{R}\): At \(x = 0\), the left-hand limit is \(\lim_{x \to 0^-} x^2 = 0\) while the right-hand limit is \(\lim_{x \to 0^+} e^{2x} = 1\), so it is not continuous. Also \((f_2 \circ f_1)(-1) = 1 = (f_2 \circ f_1)(0)\), so it is not one-one. Thus, R matches 2.<br/><br/>For \(f_2: [0, \infty) \to \mathbb{R}\): \(f_2(x) = x^2\) is a polynomial, hence continuous, and is strictly increasing on \([0, \infty)\), hence one-one. Thus, S matches 4.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is P-1, Q-3, R-2, S-4.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-3, Q-1, R-4, S-2</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-1, Q-3, R-4, S-2</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>P-3, Q-1, R-2, S-4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P-1, Q-3, R-2, S-4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>chapter:functions-continuity-and-differentiability</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2019-1-english.pdf",
+  "source_sha256": "c93299dddcdb2f0d90b86888e0143cbdefbbcc5aa48caa66d8568003df499ee5",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english",
+      "hindi"
+    ],
+    "standards": "jee_advanced",
+    "tags": "year:2019",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "94995b9c513d57da3d7c5fa12d4cf529063e9e0bc140621e1ebb93c59af87fdc",
+    "category_path": "$module$/top/previous-year-question-bank/previous-year-question-bank/jee-advanced/2019/2019-1-english/english_hindi",
+    "grading_profile_markdown_sha256": "c5036b8b17c33a19a60ce809c203c98f582f721cf18e19b49412ba3eb78f750e"
+  },
+  "output_file": "2019-1-english_jee_advanced_english_hindi.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_25",
+    "pages_26_28"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 6,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 11,
+      "error": null,
+      "attempt_count": 3,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 10,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Corrected Chemistry question names mislabeled as Physics; retained existing Chemistry tags and content.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 12,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_21_25",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 25,
+      "response_file": "pages_21_25.response.txt",
+      "questions_file": "pages_21_25.xml",
+      "question_count": 8,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_26_28",
+      "status": "completed",
+      "page_start": 26,
+      "page_end": 28,
+      "response_file": "pages_26_28.response.txt",
+      "questions_file": "pages_26_28.xml",
+      "question_count": 7,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    }
+  ],
+  "final_sha256": "e7fe3c0ad39b9af07fa1c316b598213daa86c64eb3b1f1972f7b73e629426713",
+  "manual_corrections": [
+    {
+      "original_final_sha256": "0c066449242c3bfab59145a6d10156d322530582a4187d2ba0f0a131e969abb6",
+      "description": "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key."
+    },
+    {
+      "original_final_sha256": "1317bb58addb9d939609d1d45a1c52f29e4e9af17ce36d44c1656670c1a8a497",
+      "description": "Corrected Chemistry question names mislabeled as Physics; retained existing Chemistry tags and content."
+    },
+    {
+      "original_final_sha256": "95167d18a6e5a6f26fe098e423ef3418ef89e5c85a9e8d4fda8a07c0eef12af8",
+      "description": "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+    }
+  ]
+}

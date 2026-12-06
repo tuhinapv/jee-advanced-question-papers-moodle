@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2015-2.pdf",
+  "source_sha256": "eea767abd87818f30fee413455dfeddde206671e14a3a64fd14d6ffd35055837",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english"
+    ],
+    "standards": "jee_advanced",
+    "tags": "year:2015",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "94995b9c513d57da3d7c5fa12d4cf529063e9e0bc140621e1ebb93c59af87fdc",
+    "category_path": "$module$/top/previous-year-question-bank/previous-year-question-bank/jee-advanced/2015/2015-2/english",
+    "grading_profile_markdown_sha256": "b5bc5c96c44bdd0f9128a0de7ebbd3bbad82adf15a3f6f4ab46a9c4f2325776c"
+  },
+  "output_file": "2015-2_jee_advanced_english.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_25",
+    "pages_26_29"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 10,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling."
+      ]
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 6,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling."
+      ]
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 12,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Corrected question-name subject labels for Chemistry Q21-Q28.",
+        "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling."
+      ]
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 12,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling."
+      ]
+    },
+    {
+      "id": "pages_21_25",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 25,
+      "response_file": "pages_21_25.response.txt",
+      "questions_file": "pages_21_25.xml",
+      "question_count": 12,
+      "error": null,
+      "attempt_count": 2,
+      "manual_corrections": [
+        "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling.",
+        "Flagged Mathematics Q48: the official key awards all candidates four marks, including unanswered attempts."
+      ]
+    },
+    {
+      "id": "pages_26_29",
+      "status": "completed",
+      "page_start": 26,
+      "page_end": 29,
+      "response_file": "pages_26_29.response.txt",
+      "questions_file": "pages_26_29.xml",
+      "question_count": 8,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling."
+      ]
+    }
+  ],
+  "final_sha256": "d6fdf783fca1979554b5906b1e8424f38a10b6608e27633f68a86f1291d501ed",
+  "manual_corrections": [
+    {
+      "original_final_sha256": "dba98d8339fdff20d540eb95bdc1157165bbd76f1e3509c42720be73c6375e3b",
+      "description": "Reconciled question coverage and subject labels; original model responses are unchanged."
+    },
+    {
+      "original_final_sha256": "4269c207f60c20d12cc524c565d9aa66f7588a4c6b8b46ba81d2101e5d7cf2af",
+      "description": "Converted ordinary multi-response questions to exact-set scoring using their existing unverified keys; flagged all questions for grading and answer-key review. Paper 1 Physics Q12, matrix questions and Paper 2 Mathematics Q48 still require special handling."
+    },
+    {
+      "original_final_sha256": "c9cf09e84c5794d8a4fc355877c8b7600caa4474377e455ba29412e521407268",
+      "description": "Flagged Mathematics Q48: the official key awards all candidates four marks, including unanswered attempts."
+    }
+  ]
+}

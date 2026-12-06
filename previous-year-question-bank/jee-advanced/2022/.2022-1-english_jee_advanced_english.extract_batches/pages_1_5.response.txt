@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q01 - Value of inverse trigonometric expression</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Considering only the principal values of the inverse trigonometric functions, the value of</p><p>\[\frac{3}{2} \cos^{-1} \sqrt{\frac{2}{2 + \pi^2}} + \frac{1}{4} \sin^{-1} \frac{2\sqrt{2}\pi}{2 + \pi^2} + \tan^{-1} \frac{\sqrt{2}}{\pi}\]</p><p>is _________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the expression \(\frac{3}{2} \cos^{-1} \sqrt{\frac{2}{2 + \pi^2}} + \frac{1}{4} \sin^{-1} \frac{2\sqrt{2}\pi}{2 + \pi^2} + \tan^{-1} \frac{\sqrt{2}}{\pi}\) using only the principal value branches of the inverse trigonometric functions.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta = \tan^{-1}\left(\frac{\pi}{\sqrt{2}}\right)\). Since \(\pi > \sqrt{2} > 0\), we have \(\frac{\pi}{\sqrt{2}} > 1\), which implies \(\theta \in \left(\frac{\pi}{4}, \frac{\pi}{2}\right)\) and \(2\theta \in \left(\frac{\pi}{2}, \pi\right)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\theta \in \left(0, \frac{\pi}{2}\right)\): \(\cos\theta = \frac{1}{\sqrt{1 + \tan^2\theta}}\), \(\sin(2\theta) = \frac{2\tan\theta}{1 + \tan^2\theta}\), and \(\tan^{-1}(x) + \tan^{-1}\left(\frac{1}{x}\right) = \frac{\pi}{2}\) for \(x > 0\). Also, for \(2\theta \in \left(\frac{\pi}{2}, \pi\right)\), the principal value of \(\sin^{-1}(\sin 2\theta)\) is \(\pi - 2\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>With \(\tan\theta = \frac{\pi}{\sqrt{2}}\), we compute \(\cos\theta = \sqrt{\frac{2}{2 + \pi^2}}\), so \(\cos^{-1}\sqrt{\frac{2}{2 + \pi^2}} = \theta\).<br/>Next, \(\sin(2\theta) = \frac{2(\pi/\sqrt{2})}{1 + \pi^2/2} = \frac{2\sqrt{2}\pi}{2 + \pi^2}\). Since \(2\theta \in \left(\frac{\pi}{2}, \pi\right)\), we obtain \(\sin^{-1}\left(\frac{2\sqrt{2}\pi}{2 + \pi^2}\right) = \pi - 2\theta\).<br/>Finally, \(\tan^{-1}\left(\frac{\sqrt{2}}{\pi}\right) = \cot^{-1}\left(\frac{\pi}{\sqrt{2}}\right) = \frac{\pi}{2} - \theta\).<br/>Substituting these into the given expression gives:<br/>\[\frac{3}{2}\theta + \frac{1}{4}(\pi - 2\theta) + \left(\frac{\pi}{2} - \theta\right) = \left(\frac{3}{2} - \frac{1}{2} - 1\right)\theta + \frac{\pi}{4} + \frac{\pi}{2} = \frac{3\pi}{4}.\]<br/>Numerically, \(\frac{3\pi}{4} \approx \frac{3 \times 3.14159265}{4} \approx 2.3562\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each inverse trigonometric term lies within its principal value range: \(\theta \in (0, \pi)\), \(\pi - 2\theta \in (0, \pi/2) \subset [-\pi/2, \pi/2]\), and \(\pi/2 - \theta \in (0, \pi/4) \subset (-\pi/2, \pi/2)\). Rounding to two decimal places gives \(2.36\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.36</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q02 - Limit of composite logarithmic sine function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\alpha\) be a positive real number. Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: (\alpha, \infty) \to \mathbb{R}\) be the functions defined by</p><p>\[f(x) = \sin\left(\frac{\pi x}{12}\right) \quad \text{and} \quad g(x) = \frac{2 \log_e (\sqrt{x} - \sqrt{\alpha})}{\log_e (e^{\sqrt{x}} - e^{\sqrt{\alpha}})}.\]</p><p>Then the value of \(\lim_{x \to \alpha^+} f(g(x))\) is _________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\alpha > 0\), \(f(x) = \sin\left(\frac{\pi x}{12}\right)\) on \(\mathbb{R}\), and \(g(x) = \frac{2 \log_e (\sqrt{x} - \sqrt{\alpha})}{\log_e (e^{\sqrt{x}} - e^{\sqrt{\alpha}})}\) for \(x > \alpha\). We must find \(\lim_{x \to \alpha^+} f(g(x))\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(h = \sqrt{x} - \sqrt{\alpha}\). As \(x \to \alpha^+\), we have \(h \to 0^+\), so both \(\sqrt{x} - \sqrt{\alpha} > 0\) and \(e^{\sqrt{x}} - e^{\sqrt{\alpha}} > 0\), ensuring all logarithms are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(f(x) = \sin\left(\frac{\pi x}{12}\right)\) is continuous everywhere on \(\mathbb{R}\), \(\lim_{x \to \alpha^+} f(g(x)) = f\left(\lim_{x \to \alpha^+} g(x)\right)\) provided the inner limit exists. Also, \(\lim_{h \to 0} \frac{e^h - 1}{h} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(g(x)\) in terms of \(h = \sqrt{x} - \sqrt{\alpha}\):<br/>\[e^{\sqrt{x}} - e^{\sqrt{\alpha}} = e^{\sqrt{\alpha} + h} - e^{\sqrt{\alpha}} = e^{\sqrt{\alpha}}(e^h - 1).\]<br/>Taking the natural logarithm of the denominator gives:<br/>\[\log_e(e^{\sqrt{x}} - e^{\sqrt{\alpha}}) = \sqrt{\alpha} + \log_e(e^h - 1) = \sqrt{\alpha} + \log_e h + \log_e\left(\frac{e^h - 1}{h}\right).\]<br/>Thus,<br/>\[g(x) = \frac{2 \log_e h}{\sqrt{\alpha} + \log_e h + \log_e\left(\frac{e^h - 1}{h}\right)} = \frac{2}{\frac{\sqrt{\alpha}}{\log_e h} + 1 + \frac{\log_e\left(\frac{e^h - 1}{h}\right)}{\log_e h}}.\]<br/>As \(h \to 0^+\), \(\log_e h \to -\infty\) and \(\log_e\left(\frac{e^h - 1}{h}\right) \to \log_e(1) = 0\). Therefore, \(\lim_{x \to \alpha^+} g(x) = \frac{2}{0 + 1 + 0} = 2\).<br/>By continuity of \(f\), we have:<br/>\[\lim_{x \to \alpha^+} f(g(x)) = f(2) = \sin\left(\frac{2\pi}{12}\right) = \sin\left(\frac{\pi}{6}\right) = \frac{1}{2} = 0.5.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both numerator and denominator of \(g(x)\) tend to \(-\infty\) as \(x \to \alpha^+\), and their ratio converges to \(2\) regardless of the positive value of \(\alpha\). Thus \(\lim_{x \to \alpha^+} f(g(x)) = 0.5\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q03 - Probability of at most one symptom</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a study about a pandemic, data of 900 persons was collected. It was found that</p><ul><li>190 persons had symptom of fever,</li><li>220 persons had symptom of cough,</li><li>220 persons had symptom of breathing problem,</li><li>330 persons had symptom of fever or cough or both,</li><li>350 persons had symptom of cough or breathing problem or both,</li><li>340 persons had symptom of fever or breathing problem or both,</li><li>30 persons had all three symptoms (fever, cough and breathing problem).</li></ul><p>If a person is chosen randomly from these 900 persons, then the probability that the person has at most one symptom is _________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total persons \(N = 900\). Let \(F\), \(C\), and \(B\) denote the sets of persons having fever, cough, and breathing problem, respectively. We are given:<br/>\(n(F) = 190\), \(n(C) = 220\), \(n(B) = 220\),<br/>\(n(F \cup C) = 330\), \(n(C \cup B) = 350\), \(n(F \cup B) = 340\), and \(n(F \cap C \cap B) = 30\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each of the 900 persons is equally likely to be chosen. "At most one symptom" means having \(0\) or \(1\) symptom, which is the complement of having "at least two symptoms".</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any two sets \(X, Y\): \(n(X \cap Y) = n(X) + n(Y) - n(X \cup Y)\).<br/>The number of elements in at least two of the three sets \(F, C, B\) is:<br/>\[n(\text{at least two}) = n(F \cap C) + n(C \cap B) + n(F \cap B) - 2n(F \cap C \cap B).\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the pairwise intersections:<br/>\[n(F \cap C) = 190 + 220 - 330 = 80\]<br/>\[n(C \cap B) = 220 + 220 - 350 = 90\]<br/>\[n(F \cap B) = 190 + 220 - 340 = 70\]<br/>Now find the number of persons with at least two symptoms:<br/>\[n(\text{at least two}) = 80 + 90 + 70 - 2(30) = 240 - 60 = 180.\]<br/>Therefore, the number of persons with at most one symptom is:<br/>\[n(\text{at most one}) = 900 - 180 = 720.\]<br/>The required probability is:<br/>\[P(\text{at most one symptom}) = \frac{720}{900} = \frac{4}{5} = 0.8.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the Venn diagram regions: only \(F \cap C\) (without \(B\)) has \(80 - 30 = 50\), only \(C \cap B\) has \(90 - 30 = 60\), only \(F \cap B\) has \(70 - 30 = 40\), and all three have \(30\). Total with at least two symptoms is \(50 + 60 + 40 + 30 = 180\), leaving \(720\) out of \(900\), so the probability is \(0.8\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q04 - Modulus squared of complex number</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(z\) be a complex number with non-zero imaginary part. If</p><p>\[\frac{2 + 3z + 4z^2}{2 - 3z + 4z^2}\]</p><p>is a real number, then the value of \(|z|^2\) is ________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(z \in \mathbb{C}\) with \(\text{Im}(z) \neq 0\), which means \(z \neq \bar{z}\) and \(z \neq 0\). We are given that \(\frac{2 + 3z + 4z^2}{2 - 3z + 4z^2} \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the denominator \(2 - 3z + 4z^2\) is non-zero, we can rewrite the fraction by separating a constant term.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A complex number \(w\) is real if and only if \(w = \bar{w}\). Also, \(z \bar{z} = |z|^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the given expression:<br/>\[\frac{2 + 3z + 4z^2}{2 - 3z + 4z^2} = \frac{(2 - 3z + 4z^2) + 6z}{2 - 3z + 4z^2} = 1 + \frac{6z}{2 - 3z + 4z^2}.\]<br/>Since this expression is real, \(\frac{6z}{2 - 3z + 4z^2}\) must be real. Because \(z \neq 0\), its reciprocal \(\frac{2 - 3z + 4z^2}{6z}\) is also real, which implies:<br/>\[\frac{2}{z} - 3 + 4z \in \mathbb{R} \implies \frac{2}{z} + 4z \in \mathbb{R}.\]<br/>Using the condition \(w = \bar{w}\) for a real number:<br/>\[\frac{2}{z} + 4z = \frac{2}{\bar{z}} + 4\bar{z}.\]<br/>Rearranging terms:<br/>\[2\left(\frac{1}{z} - \frac{1}{\bar{z}}\right) + 4(z - \bar{z}) = 0 \implies 2\left(\frac{\bar{z} - z}{z\bar{z}}\right) + 4(z - \bar{z}) = 0.\]<br/>Factoring out \((z - \bar{z})\):<br/>\[(z - \bar{z})\left(4 - \frac{2}{|z|^2}\right) = 0.\]<br/>Since \(\text{Im}(z) \neq 0\), we have \(z - \bar{z} \neq 0\), so:<br/>\[4 - \frac{2}{|z|^2} = 0 \implies |z|^2 = \frac{2}{4} = \frac{1}{2} = 0.5.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(z = \frac{1 + i}{2}\) (where \(|z|^2 = 0.5\)): \(z^2 = \frac{i}{2}\), so numerator \(= 2 + \frac{3}{2} + \frac{3i}{2} + 2i = \frac{7 + 7i}{2}\) and denominator \(= 2 - \frac{3}{2} - \frac{3i}{2} + 2i = \frac{1 + i}{2}\), whose ratio is \(7 \in \mathbb{R}\). Thus \(|z|^2 = 0.5\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q05 - Number of distinct complex roots</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\bar{z}\) denote the complex conjugate of a complex number \(z\) and let \(i = \sqrt{-1}\). In the set of complex numbers, the number of distinct roots of the equation</p><p>\[\bar{z} - z^2 = i(\bar{z} + z^2)\]</p><p>is ________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the number of distinct complex roots \(z \in \mathbb{C}\) of the equation \(\bar{z} - z^2 = i(\bar{z} + z^2)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We can separate the terms involving \(\bar{z}\) and \(z^2\) and analyze the modulus and argument of \(z\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any complex number \(z\), \(|\bar{z}| = |z|\), \(|z^2| = |z|^2\), and \(z\bar{z} = |z|^2\). Also, \(\frac{1 + i}{1 - i} = i\), and a non-zero complex equation \(z^n = w\) has \(n\) distinct roots in \(\mathbb{C}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the given equation:<br/>\[(1 - i)\bar{z} = (1 + i)z^2 \implies \bar{z} = \frac{1 + i}{1 - i} z^2.\]<br/>Since \(\frac{1 + i}{1 - i} = \frac{(1 + i)^2}{2} = i\), the equation simplifies to:<br/>\[\bar{z} = i z^2.\]<br/>Taking the modulus on both sides:<br/>\[|\bar{z}| = |i z^2| \implies |z| = |z|^2 \implies |z|(|z| - 1) = 0.\]<br/>This gives two cases:<br/>Case 1: \(|z| = 0\), which yields \(z = 0\). Substituting \(z = 0\) into \(\bar{z} = i z^2\) gives \(0 = 0\), so \(z = 0\) is a valid root.<br/>Case 2: \(|z| = 1\). Here \(z\bar{z} = 1\), so \(\bar{z} = \frac{1}{z}\). Substituting into \(\bar{z} = i z^2\) gives:<br/>\[\frac{1}{z} = i z^2 \implies z^3 = \frac{1}{i} = -i.\]<br/>Since \(-i \neq 0\), the cubic equation \(z^3 = -i\) has \(3\) distinct non-zero roots (each with modulus \(1\)).<br/>Combining both cases, the total number of distinct roots is \(1 + 3 = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The root \(z = 0\) has modulus \(0\), while the \(3\) roots of \(z^3 = -i\) have modulus \(1\), so all \(4\) roots are distinct. The final answer is \(4\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q06 - Difference of areas of rectangles</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(l_1, l_2, \ldots, l_{100}\) be consecutive terms of an arithmetic progression with common difference \(d_1\), and let \(w_1, w_2, \ldots, w_{100}\) be consecutive terms of another arithmetic progression with common difference \(d_2\), where \(d_1d_2 = 10\). For each \(i = 1, 2, \ldots, 100\), let \(R_i\) be a rectangle with length \(l_i\), width \(w_i\) and area \(A_i\). If \(A_{51} - A_{50} = 1000\), then the value of \(A_{100} - A_{90}\) is ________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have two arithmetic progressions: \(l_i = l_1 + (i - 1)d_1\) and \(w_i = w_1 + (i - 1)d_2\) for \(i = 1, 2, \ldots, 100\), with \(d_1 d_2 = 10\). The area of rectangle \(R_i\) is \(A_i = l_i w_i\), and \(A_{51} - A_{50} = 1000\). We need to find \(A_{100} - A_{90}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(l_i\) and \(w_i\) are linear functions of \(i\), their product \(A_i = l_i w_i\) is a quadratic polynomial in \(i\), so the first differences \(A_{i+1} - A_i\) form an arithmetic progression.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For consecutive terms, \(l_{i+1} = l_i + d_1\) and \(w_{i+1} = w_i + d_2\). Thus:<br/>\[A_{i+1} - A_i = (l_i + d_1)(w_i + d_2) - l_i w_i = l_i d_2 + w_i d_1 + d_1 d_2.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\Delta_i = A_{i+1} - A_i\). Substituting \(l_i = l_1 + (i - 1)d_1\) and \(w_i = w_1 + (i - 1)d_2\):<br/>\[\Delta_i = (l_1 d_2 + w_1 d_1) + 2(i - 1)d_1 d_2 + d_1 d_2 = (l_1 d_2 + w_1 d_1) + (2i - 1)d_1 d_2.\]<br/>Notice that \(\Delta_{i+1} - \Delta_i = 2 d_1 d_2 = 2(10) = 20\).<br/>Therefore, \(\Delta_i\) is an arithmetic progression with common difference \(20\).<br/>We are given \(\Delta_{50} = A_{51} - A_{50} = 1000\).<br/>Using the arithmetic progression property for \(\Delta_i\):<br/>\[\Delta_i = \Delta_{50} + 20(i - 50) = 1000 + 20(i - 50) = 20i.\]<br/>Now we express \(A_{100} - A_{90}\) as the sum of consecutive differences:<br/>\[A_{100} - A_{90} = \sum_{i=90}^{99} \Delta_i = \sum_{i=90}^{99} 20i.\]<br/>Since there are \(10\) terms from \(i = 90\) to \(i = 99\), the sum is:<br/>\[A_{100} - A_{90} = 20 \times \frac{10}{2} (90 + 99) = 100 \times 189 = 18900.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(l_1 = 0, d_1 = 2, w_1 = 5, d_2 = 5\): \(d_1 d_2 = 10\), \(A_{51} - A_{50} = 100 \times 255 - 98 \times 250 = 25500 - 24500 = 1000\), and \(A_{100} - A_{90} = 198 \times 500 - 178 \times 450 = 99000 - 80100 = 18900\). Thus, the answer is \(18900\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18900</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q07 - Count of four digit integers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of 4-digit integers in the closed interval \([2022, 4482]\) formed by using the digits \(0, 2, 3, 4, 6, 7\) is ________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to count the 4-digit integers in \([2022, 4482]\) formed using only the digits from the set \(S = \{0, 2, 3, 4, 6, 7\}\) (repetition of digits is allowed).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the 4-digit integer be \(\overline{d_1 d_2 d_3 d_4}\), where each \(d_k \in S\). We partition the interval \([2022, 4482]\) by the leading digit(s) to count systematically without overlap.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the fundamental counting principle, if there are \(n_k\) choices for position \(k\) independently, the total number of integers in that case is \(n_1 n_2 n_3 n_4\). Note that \(|S| = 6\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: Numbers starting with \(2\) or \(3\) (i.e., \(2000\) to \(3777\)), excluding those less than \(2022\):<br/>Total 4-digit numbers from \(S\) starting with \(2\) or \(3\): \(2 \times 6 \times 6 \times 6 = 432\).<br/>Numbers from \(S\) starting with \(2\) that are less than \(2022\) must be of the form \(200d_4\) (with \(d_4 \in S\), giving \(6\) numbers: \(2000, 2002, 2003, 2004, 2006, 2007\)) or \(2020\) (\(1\) number). That is \(6 + 1 = 7\) excluded numbers.<br/>So valid numbers in Case 1: \(432 - 7 = 425\).<br/><br/>Case 2: Numbers starting with \(4\) (i.e., \(4000\) to \(4482\)):<br/>- Subcase 2a: \(d_2 \in \{0, 2, 3\}\) (3 choices). Then \(d_3, d_4 \in S\) freely: \(3 \times 6 \times 6 = 108\) numbers.<br/>- Subcase 2b: \(d_2 = 4\). Since the upper bound is \(4482\), and every digit in \(S\) is at most \(7 &lt; 8\), any choice of \(d_3, d_4 \in S\) gives a number \(\le 4477 &lt; 4482\). Thus there are \(1 \times 6 \times 6 = 36\) numbers.<br/>- Subcase 2c: \(d_2 \in \{6, 7\}\). All such numbers are \(\ge 4600 &gt; 4482\), giving \(0\) numbers.<br/><br/>Total valid numbers in Case 2: \(108 + 36 = 144\).<br/>Total count across both cases: \(425 + 144 = 569\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the boundaries: \(2022\) is included (using digits \(2, 0\)), and the largest valid number is \(4477 &lt; 4482\). The total number of 4-digit integers is \(569\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>569</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_NUMERICAL_Q08 - Radius of internally tangent circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(ABC\) be the triangle with \(AB = 1\), \(AC = 3\) and \(\angle BAC = \frac{\pi}{2}\). If a circle of radius \(r &gt; 0\) touches the sides \(AB\), \(AC\) and also touches internally the circumcircle of the triangle \(ABC\), then the value of \(r\) is ________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Triangle \(ABC\) is right-angled at \(A\) (\(\angle BAC = \frac{\pi}{2}\)) with \(AB = 1\) and \(AC = 3\). A circle of radius \(r &gt; 0\) touches sides \(AB\) and \(AC\) and touches the circumcircle of \(\triangle ABC\) internally.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place \(\triangle ABC\) in the Cartesian coordinate plane with \(A = (0, 0)\), \(B = (1, 0)\) along the positive \(x\)-axis, and \(C = (0, 3)\) along the positive \(y\)-axis. Since the circle of radius \(r\) touches the sides \(AB\) and \(AC\) (both in the first quadrant), its center is \(P = (r, r)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a right-angled triangle, the circumcenter \(M\) is the midpoint of the hypotenuse \(BC\), and the circumradius is \(R = \frac{BC}{2}\). If a circle of radius \(r &lt; R\) touches a circle of radius \(R\) internally, the distance between their centers equals \(R - r\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The hypotenuse has length \(BC = \sqrt{1^2 + 3^2} = \sqrt{10}\), so the circumradius is \(R = \frac{\sqrt{10}}{2}\).<br/>The circumcenter is the midpoint of \(B(1, 0)\) and \(C(0, 3)\), which is \(M = \left(\frac{1}{2}, \frac{3}{2}\right)\).<br/>Using the internal tangency condition \(PM = R - r\):<br/>\[\sqrt{\left(r - \frac{1}{2}\right)^2 + \left(r - \frac{3}{2}\right)^2} = \frac{\sqrt{10}}{2} - r.\]<br/>Squaring both sides:<br/>\[r^2 - r + \frac{1}{4} + r^2 - 3r + \frac{9}{4} = \frac{10}{4} - \sqrt{10}\,r + r^2\]<br/>\[2r^2 - 4r + \frac{5}{2} = \frac{5}{2} - \sqrt{10}\,r + r^2\]<br/>\[r^2 - (4 - \sqrt{10})r = 0.\]<br/>Since \(r &gt; 0\), we obtain:<br/>\[r = 4 - \sqrt{10}.\]<br/>Numerically, \(\sqrt{10} \approx 3.16228\), so \(r \approx 4 - 3.16228 = 0.83772\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check \(r &lt; R\): \(0.8377 &lt; \frac{3.1623}{2} \approx 1.5811\), so \(R - r &gt; 0\) is satisfied. Rounding to two decimal places gives \(0.84\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.84</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_MCQ_Q09 - Solutions of definite integral equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the equation</p><p>\[\int_{1}^{e} \frac{(\log_e x)^{1/2}}{x \left(a - (\log_e x)^{3/2}\right)^2} dx = 1, \quad a \in (-\infty, 0) \cup (1, \infty).\]</p><p>Which of the following statements is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the integral equation \(\int_{1}^{e} \frac{(\log_e x)^{1/2}}{x \left(a - (\log_e x)^{3/2}\right)^2} dx = 1\) for \(a \in (-\infty, 0) \cup (1, \infty)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [1, e]\), we have \(\log_e x \in [0, 1]\), so \((\log_e x)^{3/2} \in [0, 1]\). Because \(a \notin [0, 1]\), the denominator \(a - (\log_e x)^{3/2}\) never vanishes on \([1, e]\), so the integral is proper.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the substitution \(t = (\log_e x)^{3/2}\). Then \(dt = \frac{3}{2} (\log_e x)^{1/2} \cdot \frac{1}{x} dx\), and \(\int \frac{dt}{(a - t)^2} = \frac{1}{a - t} + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Under \(t = (\log_e x)^{3/2}\): when \(x = 1\), \(t = 0\); when \(x = e\), \(t = 1\).<br/>The integral becomes:<br/>\[\frac{2}{3} \int_{0}^{1} \frac{dt}{(a - t)^2} = \frac{2}{3} \left[ \frac{1}{a - t} \right]_{0}^{1} = \frac{2}{3} \left(\frac{1}{a - 1} - \frac{1}{a}\right) = \frac{2}{3a(a - 1)}.\]<br/>Setting this equal to \(1\):<br/>\[\frac{2}{3a(a - 1)} = 1 \implies 3a^2 - 3a - 2 = 0.\]<br/>Solving the quadratic equation:<br/>\[a = \frac{3 \pm \sqrt{9 + 24}}{6} = \frac{3 \pm \sqrt{33}}{6}.\]<br/>Since \(5 &lt; \sqrt{33} &lt; 6\), we have:<br/>\(a_1 = \frac{3 + \sqrt{33}}{6} &gt; \frac{8}{6} &gt; 1\) and \(a_2 = \frac{3 - \sqrt{33}}{6} &lt; \frac{-2}{6} &lt; 0\).<br/>Both values lie in \((-\infty, 0) \cup (1, \infty)\), and since \(\sqrt{33}\) is irrational, both solutions are irrational.</p><p><strong>Step 5: Check and Final Answer</strong><br/>There are two distinct irrational values of \(a\) satisfying the equation (and no integer solutions). Therefore, an irrational number \(a\) satisfies the equation, and more than one \(a\) satisfy the equation.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>No \(a\) satisfies the above equation</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>An integer \(a\) satisfies the above equation</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>An irrational number \(a\) satisfies the above equation</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>More than one \(a\) satisfy the above equation</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_MCQ_Q10 - Terms and sums of difference sequence</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(a_1, a_2, a_3, \ldots\) be an arithmetic progression with \(a_1 = 7\) and common difference \(8\). Let \(T_1, T_2, T_3, \ldots\) be such that \(T_1 = 3\) and \(T_{n+1} - T_n = a_n\) for \(n \geq 1\). Then, which of the following is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given an arithmetic progression \(a_n\) with \(a_1 = 7\) and common difference \(d = 8\), and a sequence \(T_n\) with \(T_1 = 3\) and \(T_{n+1} - T_n = a_n\) for \(n \ge 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using telescoping summation, \(T_n\) can be expressed in closed form as a quadratic polynomial in \(n\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(a_k = a_1 + (k - 1)d\), \(\sum_{k=1}^{m} k = \frac{m(m+1)}{2}\), and \(\sum_{k=1}^{m} k^2 = \frac{m(m+1)(2m+1)}{6}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, \(a_k = 7 + 8(k - 1) = 8k - 1\).<br/>By telescoping summation:<br/>\[T_n = T_1 + \sum_{k=1}^{n-1} a_k = 3 + \sum_{k=1}^{n-1} (8k - 1) = 3 + 8 \cdot \frac{(n - 1)n}{2} - (n - 1) = 4n^2 - 5n + 4.\]<br/>Now evaluate \(T_{20}\) and \(T_{30}\):<br/>\[T_{20} = 4(400) - 5(20) + 4 = 1600 - 100 + 4 = 1504\]<br/>\[T_{30} = 4(900) - 5(30) + 4 = 3600 - 150 + 4 = 3454.\]<br/>Next, compute the sum \(S_N = \sum_{k=1}^{N} T_k = \sum_{k=1}^{N} (4k^2 - 5k + 4)\):<br/>\[S_N = 4 \cdot \frac{N(N+1)(2N+1)}{6} - 5 \cdot \frac{N(N+1)}{2} + 4N.\]<br/>For \(N = 20\):<br/>\[S_{20} = 4 \cdot \frac{20 \times 21 \times 41}{6} - 5 \cdot \frac{20 \times 21}{2} + 4(20) = 4(2870) - 5(210) + 80 = 11480 - 1050 + 80 = 10510.\]<br/>For \(N = 30\):<br/>\[S_{30} = 4 \cdot \frac{30 \times 31 \times 61}{6} - 5 \cdot \frac{30 \times 31}{2} + 4(30) = 4(9455) - 5(465) + 120 = 37820 - 2325 + 120 = 35615.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with the given values: \(T_{20} = 1504 \neq 1604\), \(\sum_{k=1}^{20} T_k = 10510\), \(T_{30} = 3454\), and \(\sum_{k=1}^{30} T_k = 35615 \neq 35610\). Thus, the true statements are \(\sum_{k=1}^{20} T_k = 10510\) and \(T_{30} = 3454\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(T_{20} = 1604\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\sum_{k=1}^{20} T_k = 10510\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(T_{30} = 3454\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\sum_{k=1}^{30} T_k = 35610\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_MCQ_Q11 - Edge of tetrahedron from two planes</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(P_1\) and \(P_2\) be two planes given by</p><p>\[P_1: 10x + 15y + 12z - 60 = 0,\]</p><p>\[P_2: -2x + 5y + 4z - 20 = 0.\]</p><p>Which of the following straight lines can be an edge of some tetrahedron whose two faces lie on \(P_1\) and \(P_2\)?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two intersecting planes \(P_1: 10x + 15y + 12z - 60 = 0\) and \(P_2: -2x + 5y + 4z - 20 = 0\), and four candidate straight lines.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A tetrahedron with two faces lying on \(P_1\) and \(P_2\) has \(4\) vertices: \(2\) vertices on the line of intersection \(P_1 \cap P_2\), \(1\) vertex on \(P_1 \setminus P_2\), and \(1\) vertex on \(P_2 \setminus P_1\). Consequently, every edge of such a tetrahedron must have both of its endpoints in \(P_1 \cup P_2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A straight line \(L\) can contain an edge of such a tetrahedron if and only if:<br/>1. \(L\) lies in \(P_1\) or \(P_2\) (so infinitely many segments on \(L\) have both endpoints in \(P_1\) or \(P_2\), and we can pick a vertex on \(P_1 \cap P_2\) if needed), OR<br/>2. \(L\) intersects \(P_1\) and \(P_2\) at two distinct points (one in \(P_1 \setminus P_2\) and one in \(P_2 \setminus P_1\)), which then serve as the two opposite vertices of the 6th edge.<br/>If \(L\) intersects both \(P_1\) and \(P_2\) at the exact same point (on \(P_1 \cap P_2\)) and does not lie in either plane, it has only one point in \(P_1 \cup P_2\) and cannot contain any edge.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Check each line:<br/>1. Line \(\frac{x-1}{0} = \frac{y-1}{0} = \frac{z-1}{5} = t\): Points are \((1, 1, 1 + 5t)\).<br/>On \(P_1\): \(10(1) + 15(1) + 12(1 + 5t) - 60 = 60t - 23 = 0 \implies t = \frac{23}{60}\).<br/>On \(P_2\): \(-2(1) + 5(1) + 4(1 + 5t) - 20 = 20t - 13 = 0 \implies t = \frac{13}{20}\).<br/>Since \(\frac{23}{60} \neq \frac{13}{20}\), this line meets \(P_1\) and \(P_2\) at two distinct points, so it can be an edge.<br/><br/>2. Line \(\frac{x-6}{-5} = \frac{y}{2} = \frac{z}{3} = t\): Points are \((6 - 5t, 2t, 3t)\).<br/>On \(P_1\): \(10(6 - 5t) + 15(2t) + 12(3t) - 60 = 16t = 0 \implies t = 0\).<br/>On \(P_2\): \(-2(6 - 5t) + 5(2t) + 4(3t) - 20 = 32t - 32 = 0 \implies t = 1\).<br/>Since \(t = 0 \neq 1\), this line meets \(P_1\) and \(P_2\) at two distinct points, so it can be an edge.<br/><br/>3. Line \(\frac{x}{-2} = \frac{y-4}{5} = \frac{z}{4} = t\): Points are \((-2t, 4 + 5t, 4t)\).<br/>On \(P_1\): \(10(-2t) + 15(4 + 5t) + 12(4t) - 60 = 103t = 0 \implies t = 0\).<br/>On \(P_2\): \(-2(-2t) + 5(4 + 5t) + 4(4t) - 20 = 45t = 0 \implies t = 0\).<br/>This line intersects both \(P_1\) and \(P_2\) only at the single point \((0, 4, 0) \in P_1 \cap P_2\), so it cannot be an edge.<br/><br/>4. Line \(\frac{x}{1} = \frac{y-4}{-2} = \frac{z}{3} = t\): Points are \((t, 4 - 2t, 3t)\).<br/>On \(P_2\): \(-2(t) + 5(4 - 2t) + 4(3t) - 20 = 0\) identically for all \(t \in \mathbb{R}\). Thus this line lies entirely in \(P_2\) and passes through \((0, 4, 0) \in P_1 \cap P_2\), so it can be an edge of the face on \(P_2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The lines \(\frac{x-1}{0} = \frac{y-1}{0} = \frac{z-1}{5}\), \(\frac{x-6}{-5} = \frac{y}{2} = \frac{z}{3}\), and \(\frac{x}{1} = \frac{y-4}{-2} = \frac{z}{3}\) can each be an edge of such a tetrahedron, while \(\frac{x}{-2} = \frac{y-4}{5} = \frac{z}{4}\) cannot.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\frac{x-1}{0} = \frac{y-1}{0} = \frac{z-1}{5}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\frac{x-6}{-5} = \frac{y}{2} = \frac{z}{3}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\frac{x}{-2} = \frac{y-4}{5} = \frac{z}{4}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\frac{x}{1} = \frac{y-4}{-2} = \frac{z}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_MCQ_Q12 - Reflection of point in parametric plane</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) be the reflection of a point \(Q\) with respect to the plane given by</p><p>\[\vec{r} = -(t + p)\hat{i} + t\hat{j} + (1 + p)\hat{k}\]</p><p>where \(t, p\) are real parameters and \(\hat{i}, \hat{j}, \hat{k}\) are the unit vectors along the three positive coordinate axes. If the position vectors of \(Q\) and \(S\) are \(10\hat{i} + 15\hat{j} + 20\hat{k}\) and \(\alpha\hat{i} + \beta\hat{j} + \gamma\hat{k}\) respectively, then which of the following is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The plane is given parametrically by \(\vec{r} = -(t + p)\hat{i} + t\hat{j} + (1 + p)\hat{k}\), where \(t, p \in \mathbb{R}\). Point \(Q\) has coordinates \((10, 15, 20)\) and its reflection \(S\) in the plane has coordinates \((\alpha, \beta, \gamma)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We convert the parametric form of the plane into Cartesian form \(ax + by + cz = d\) and apply the standard reflection formula.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The reflection \((\alpha, \beta, \gamma)\) of a point \((x_0, y_0, z_0)\) in the plane \(ax + by + cz - d = 0\) is given by:<br/>\[\frac{\alpha - x_0}{a} = \frac{\beta - y_0}{b} = \frac{\gamma - z_0}{c} = \frac{-2(ax_0 + by_0 + cz_0 - d)}{a^2 + b^2 + c^2}.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the plane equation as:<br/>\[\vec{r} = \hat{k} + t(-\hat{i} + \hat{j}) + p(-\hat{i} + \hat{k}).\]<br/>A normal vector to the plane is:<br/>\[\vec{n} = (-\hat{i} + \hat{j}) \times (-\hat{i} + \hat{k}) = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ -1 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 1 \end{vmatrix} = \hat{i} + \hat{j} + \hat{k}.\]<br/>Since the plane passes through \((0, 0, 1)\), its Cartesian equation is:<br/>\[x + y + z - 1 = 0.\]<br/>Applying the reflection formula to \(Q(10, 15, 20)\):<br/>\[\frac{\alpha - 10}{1} = \frac{\beta - 15}{1} = \frac{\gamma - 20}{1} = \frac{-2(10 + 15 + 20 - 1)}{1^2 + 1^2 + 1^2} = \frac{-2(44)}{3} = -\frac{88}{3}.\]<br/>Thus:<br/>\[\alpha = 10 - \frac{88}{3} = -\frac{58}{3}, \quad \beta = 15 - \frac{88}{3} = -\frac{43}{3}, \quad \gamma = 20 - \frac{88}{3} = -\frac{28}{3}.\]<br/>Now compute the required combinations:<br/>\[3(\alpha + \beta) = -58 - 43 = -101\]<br/>\[3(\beta + \gamma) = -43 - 28 = -71\]<br/>\[3(\gamma + \alpha) = -28 - 58 = -86\]<br/>\[3(\alpha + \beta + \gamma) = -58 - 43 - 28 = -129.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The midpoint of \(Q\) and \(S\) is \(\left(\frac{-28}{6}, \frac{2}{6}, \frac{32}{6}\right)\), and its coordinate sum is \(\frac{-28 + 2 + 32}{6} = 1\), confirming it lies on \(x + y + z = 1\). Thus, \(3(\alpha + \beta) = -101\), \(3(\beta + \gamma) = -71\), and \(3(\gamma + \alpha) = -86\) are true.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(3(\alpha + \beta) = -101\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(3(\beta + \gamma) = -71\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(3(\gamma + \alpha) = -86\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(3(\alpha + \beta + \gamma) = -121\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_MCQ_Q13 - Tangents and perpendiculars to parabola</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the parabola \(y^2 = 4x\). Let \(S\) be the focus of the parabola. A pair of tangents drawn to the parabola from the point \(P = (-2, 1)\) meet the parabola at \(P_1\) and \(P_2\). Let \(Q_1\) and \(Q_2\) be points on the lines \(SP_1\) and \(SP_2\) respectively such that \(PQ_1\) is perpendicular to \(SP_1\) and \(PQ_2\) is perpendicular to \(SP_2\). Then, which of the following is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola \(y^2 = 4x\) has focus \(S = (1, 0)\). Tangents from \(P = (-2, 1)\) touch the parabola at \(P_1\) and \(P_2\). Points \(Q_1\) and \(Q_2\) are the feet of perpendiculars from \(P\) to lines \(SP_1\) and \(SP_2\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Parametrize points on \(y^2 = 4x\) as \((t^2, 2t)\). Since the labeling of \(P_1\) and \(P_2\) is symmetric, we check whether \(SQ_1, SQ_2, PQ_1\) depend on which point is labeled \(P_1\) or \(P_2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tangent to \(y^2 = 4x\) at \((t^2, 2t)\) is \(ty = x + t^2\). The perpendicular distance from a point \((x_0, y_0)\) to a line \(ax + by + c = 0\) is \(\frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since the tangent \(ty = x + t^2\) passes through \(P(-2, 1)\):<br/>\[t(1) = -2 + t^2 \implies t^2 - t - 2 = 0 \implies (t - 2)(t + 1) = 0.\]<br/>So \(t = 2\) and \(t = -1\), giving points of contact \((4, 4)\) and \((1, -2)\).<br/>1. Line through \(S(1, 0)\) and \((4, 4)\): slope is \(\frac{4}{3}\), equation \(4x - 3y - 4 = 0\).<br/>Distance from \(P(-2, 1)\) to this line is:<br/>\[PQ = \frac{|4(-2) - 3(1) - 4|}{\sqrt{4^2 + (-3)^2}} = \frac{15}{5} = 3.\]<br/>Also \(SP = \sqrt{(-2 - 1)^2 + (1 - 0)^2} = \sqrt{10}\), so by the Pythagorean theorem in \(\triangle SPQ\):<br/>\[SQ = \sqrt{SP^2 - PQ^2} = \sqrt{10 - 9} = 1.\]<br/>2. Line through \(S(1, 0)\) and \((1, -2)\): vertical line \(x = 1\).<br/>Distance from \(P(-2, 1)\) to \(x = 1\) is \(PQ' = | -2 - 1 | = 3\), and \(Q' = (1, 1)\), so \(SQ' = |1 - 0| = 1\).<br/>Notice that regardless of which point is \(P_1\) or \(P_2\), we have \(SQ_1 = 1\), \(SQ_2 = 1\), and \(PQ_1 = PQ_2 = 3\).<br/>Finally, find \(Q\) on \(4x - 3y - 4 = 0\): projecting \(P(-2, 1)\) onto \(4x - 3y - 4 = 0\) gives \(Q = \left(\frac{2}{5}, -\frac{4}{5}\right)\).<br/>Since \(Q' = (1, 1)\), the distance \(Q_1 Q_2\) is:<br/>\[Q_1 Q_2 = \sqrt{\left(1 - \frac{2}{5}\right)^2 + \left(1 + \frac{4}{5}\right)^2} = \sqrt{\frac{9}{25} + \frac{81}{25}} = \sqrt{\frac{90}{25}} = \frac{3\sqrt{10}}{5}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>We obtain \(SQ_1 = 1\), \(SQ_2 = 1\), \(PQ_1 = 3\), and \(Q_1 Q_2 = \frac{3\sqrt{10}}{5}\). Hence, \(Q_1 Q_2 = \frac{3\sqrt{10}}{5}\), \(PQ_1 = 3\), and \(SQ_2 = 1\) are true, while \(SQ_1 = 2\) is false.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(SQ_1 = 2\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(Q_1Q_2 = \frac{3\sqrt{10}}{5}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(PQ_1 = 3\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(SQ_2 = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_MCQ_Q14 - Extrema of determinant function and polynomial</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(|M|\) denote the determinant of a square matrix \(M\). Let \(g: \left[0, \frac{\pi}{2}\right] \to \mathbb{R}\) be the function defined by</p><p>\[g(\theta) = \sqrt{f(\theta) - 1} + \sqrt{f\left(\frac{\pi}{2} - \theta\right) - 1}\]</p><p>where</p><p>\[f(\theta) = \frac{1}{2} \begin{vmatrix} 1 &amp; \sin \theta &amp; 1 \\ -\sin \theta &amp; 1 &amp; \sin \theta \\ -1 &amp; -\sin \theta &amp; 1 \end{vmatrix} + \begin{vmatrix} \sin \pi &amp; \cos\left(\theta + \frac{\pi}{4}\right) &amp; \tan\left(\theta - \frac{\pi}{4}\right) \\ \sin\left(\theta - \frac{\pi}{4}\right) &amp; -\cos \frac{\pi}{2} &amp; \log_e\left(\frac{4}{\pi}\right) \\ \cot\left(\theta + \frac{\pi}{4}\right) &amp; \log_e\left(\frac{\pi}{4}\right) &amp; \tan \pi \end{vmatrix}.\]</p><p>Let \(p(x)\) be a quadratic polynomial whose roots are the maximum and minimum values of the function \(g(\theta)\), and \(p(2) = 2 - \sqrt{2}\). Then, which of the following is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(g(\theta) = \sqrt{f(\theta) - 1} + \sqrt{f\left(\frac{\pi}{2} - \theta\right) - 1}\) on \(\left[0, \frac{\pi}{2}\right]\), where \(f(\theta)\) is the sum of half of a \(3 \times 3\) determinant and a second \(3 \times 3\) determinant. The quadratic polynomial \(p(x)\) has the maximum and minimum values of \(g(\theta)\) as its roots and satisfies \(p(2) = 2 - \sqrt{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in \left[0, \frac{\pi}{2}\right]\), both \(\sin\theta \ge 0\) and \(\cos\theta \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The determinant of any \(3 \times 3\) skew-symmetric matrix is \(0\). Also, \(\cos\left(\theta + \frac{\pi}{4}\right) = \sin\left(\frac{\pi}{4} - \theta\right) = -\sin\left(\theta - \frac{\pi}{4}\right)\) and \(\cot\left(\theta + \frac{\pi}{4}\right) = \tan\left(\frac{\pi}{4} - \theta\right) = -\tan\left(\theta - \frac{\pi}{4}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, examine the second determinant in \(f(\theta)\):<br/>Since \(\sin\pi = 0\), \(-\cos\frac{\pi}{2} = 0\), \(\tan\pi = 0\), \(\log_e\left(\frac{\pi}{4}\right) = -\log_e\left(\frac{4}{\pi}\right)\), \(\sin\left(\theta - \frac{\pi}{4}\right) = -\cos\left(\theta + \frac{\pi}{4}\right)\), and \(\cot\left(\theta + \frac{\pi}{4}\right) = -\tan\left(\theta - \frac{\pi}{4}\right)\), the second matrix is a \(3 \times 3\) skew-symmetric matrix. Therefore, its determinant is \(0\).<br/><br/>Now expand the first determinant:<br/>\[\begin{vmatrix} 1 &amp; \sin\theta &amp; 1 \\ -\sin\theta &amp; 1 &amp; \sin\theta \\ -1 &amp; -\sin\theta &amp; 1 \end{vmatrix} = 1(1 + \sin^2\theta) - \sin\theta(-\sin\theta + \sin\theta) + 1(\sin^2\theta + 1) = 2(1 + \sin^2\theta).\]<br/>Thus \(f(\theta) = \frac{1}{2} \cdot 2(1 + \sin^2\theta) + 0 = 1 + \sin^2\theta\).<br/>Then \(f(\theta) - 1 = \sin^2\theta\) and \(f\left(\frac{\pi}{2} - \theta\right) - 1 = \cos^2\theta\).<br/>For \(\theta \in \left[0, \frac{\pi}{2}\right]\):<br/>\[g(\theta) = |\sin\theta| + |\cos\theta| = \sin\theta + \cos\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right).\]<br/>On \(\left[0, \frac{\pi}{2}\right]\), \(\theta + \frac{\pi}{4} \in \left[\frac{\pi}{4}, \frac{3\pi}{4}\right]\), so the minimum value of \(g(\theta)\) is \(1\) (at \(\theta = 0, \frac{\pi}{2}\)) and the maximum value is \(\sqrt{2}\) (at \(\theta = \frac{\pi}{4}\)).<br/>Hence \(p(x) = k(x - 1)(x - \sqrt{2})\). Using \(p(2) = k(2 - 1)(2 - \sqrt{2}) = 2 - \sqrt{2}\), we get \(k = 1\), so:<br/>\[p(x) = (x - 1)(x - \sqrt{2}).\]<br/>Note that \(p(x) &lt; 0\) for \(x \in (1, \sqrt{2})\) and \(p(x) &gt; 0\) for \(x &lt; 1\) or \(x &gt; \sqrt{2}\).<br/>Now check the four values (using \(\sqrt{2} \approx 1.414\)):<br/>- \(\frac{3 + \sqrt{2}}{4} \approx \frac{4.414}{4} = 1.1035 \in (1, \sqrt{2}) \implies p\left(\frac{3 + \sqrt{2}}{4}\right) &lt; 0\).<br/>- \(\frac{1 + 3\sqrt{2}}{4} \approx \frac{5.242}{4} = 1.3105 \in (1, \sqrt{2}) \implies p\left(\frac{1 + 3\sqrt{2}}{4}\right) &lt; 0\).<br/>- \(\frac{5\sqrt{2} - 1}{4} \approx \frac{6.071}{4} = 1.5178 &gt; \sqrt{2} \implies p\left(\frac{5\sqrt{2} - 1}{4}\right) &gt; 0\).<br/>- \(\frac{5 - \sqrt{2}}{4} \approx \frac{3.586}{4} = 0.8965 &lt; 1 \implies p\left(\frac{5 - \sqrt{2}}{4}\right) &gt; 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(p\left(\frac{3 + \sqrt{2}}{4}\right) &lt; 0\) and \(p\left(\frac{5\sqrt{2} - 1}{4}\right) &gt; 0\) are true.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(p\left(\frac{3+\sqrt{2}}{4}\right) &lt; 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(p\left(\frac{1+3\sqrt{2}}{4}\right) &gt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(p\left(\frac{5\sqrt{2}-1}{4}\right) &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(p\left(\frac{5-\sqrt{2}}{4}\right) &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

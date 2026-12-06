@@ -1,0 +1,575 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_MCQ_Q01 - Value of differentiable function at e</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f:[1,\infty)\rightarrow\mathbb{R}\) be a differentiable function such that \(f(1)=\frac{1}{3}\) and \(3\int_1^x f(t)\,dt=x f(x)-\frac{x^3}{3}\), \(x\in[1,\infty)\). Let \(e\) denote the base of the natural logarithm. Then the value of \(f(e)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a differentiable function \(f:[1,\infty)\rightarrow\mathbb{R}\) satisfying \(f(1)=\frac{1}{3}\) and the integral equation \(3\int_1^x f(t)\,dt = x f(x) - \frac{x^3}{3}\) for all \(x\in[1,\infty)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \ge 1\), we have \(x > 0\) and \(\log_e x \ge 0\). All logarithms are natural logarithms to the base \(e\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, differentiating \(\int_1^x f(t)\,dt\) with respect to \(x\) yields \(f(x)\). A first-order linear differential equation \(\frac{dy}{dx} + P(x)y = Q(x)\) is solved using the integrating factor \(\mu(x) = e^{\int P(x)\,dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides of \(3\int_1^x f(t)\,dt = x f(x) - \frac{x^3}{3}\) with respect to \(x\), we obtain:
+\[3f(x) = f(x) + x f'(x) - x^2\]
+Rearranging terms gives:
+\[x f'(x) - 2f(x) = x^2\]
+Dividing by \(x\) (since \(x \ge 1\)):
+\[f'(x) - \frac{2}{x}f(x) = x\]
+The integrating factor is:
+\[\mu(x) = e^{\int -\frac{2}{x}\,dx} = e^{-2\log_e x} = \frac{1}{x^2}\]
+Multiplying the differential equation by \(\frac{1}{x^2}\):
+\[\frac{d}{dx}\left(\frac{f(x)}{x^2}\right) = \frac{1}{x}\]
+Integrating both sides with respect to \(x\):
+\[\frac{f(x)}{x^2} = \log_e x + C\]
+Using the initial condition \(f(1) = \frac{1}{3}\):
+\[\frac{1/3}{1^2} = \log_e(1) + C \implies C = \frac{1}{3}\]
+Therefore:
+\[f(x) = x^2\left(\log_e x + \frac{1}{3}\right)\]
+Evaluating at \(x = e\):
+\[f(e) = e^2\left(\log_e e + \frac{1}{3}\right) = e^2\left(1 + \frac{1}{3}\right) = \frac{4e^2}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking at \(x=1\): \(f(1) = 1^2(0 + 1/3) = 1/3\), and \(3\int_1^x t^2(\log_e t + 1/3)\,dt = x^3\log_e x = x f(x) - x^3/3\), which matches the given equation. Thus, the value of \(f(e)\) is \(\frac{4e^2}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{e^2+4}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\log_e 4+e}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4e^2}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{e^2-4}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_MCQ_Q02 - Probability of coin tossing stopping with head</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an experiment of tossing a coin repeatedly until the outcomes of two consecutive tosses are same. If the probability of a random toss resulting in head is \(\frac{1}{3}\), then the probability that the experiment stops with head is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A coin is tossed repeatedly until two consecutive tosses yield the same outcome (either \(HH\) or \(TT\)). The probability of a head on any single toss is \(P(H) = \frac{1}{3}\), and the tosses are independent.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the coin has two outcomes, the probability of a tail on any single toss is \(P(T) = 1 - \frac{1}{3} = \frac{2}{3}\). Let \(p_H\) be the probability that the experiment stops with \(HH\) given that the most recent toss was \(H\) (and the experiment has not yet stopped), and let \(p_T\) be the probability that the experiment stops with \(HH\) given that the most recent toss was \(T\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the Law of Total Probability and the Markov property of independent coin tosses, we can set up linear recurrence equations for the conditional probabilities \(p_H\) and \(p_T\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the state where the last toss was \(H\):
+- If the next toss is \(H\) (probability \(\frac{1}{3}\)), we get \(HH\) and stop with head (success probability \(1\)).
+- If the next toss is \(T\) (probability \(\frac{2}{3}\)), we transition to the state where the last toss is \(T\).
+Thus:
+\[p_H = \frac{1}{3}(1) + \frac{2}{3}p_T\]
+From the state where the last toss was \(T\):
+- If the next toss is \(H\) (probability \(\frac{1}{3}\)), we transition to the state where the last toss is \(H\).
+- If the next toss is \(T\) (probability \(\frac{2}{3}\)), we get \(TT\) and stop with tail (success probability \(0\)).
+Thus:
+\[p_T = \frac{1}{3}p_H + \frac{2}{3}(0) = \frac{1}{3}p_H\]
+Substituting \(p_T = \frac{1}{3}p_H\) into the first equation:
+\[p_H = \frac{1}{3} + \frac{2}{3}\left(\frac{1}{3}p_H\right) = \frac{1}{3} + \frac{2}{9}p_H\]
+\[\frac{7}{9}p_H = \frac{1}{3} \implies p_H = \frac{3}{7}\]
+Consequently, \(p_T = \frac{1}{3} \cdot \frac{3}{7} = \frac{1}{7}\).
+The overall probability \(P\) that the experiment stops with head depends on the first toss:
+\[P = \frac{1}{3}p_H + \frac{2}{3}p_T = \frac{1}{3}\left(\frac{3}{7}\right) + \frac{2}{3}\left(\frac{1}{7}\right) = \frac{3}{21} + \frac{2}{21} = \frac{5}{21}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The probability lies in \((0, 1)\) and is less than \(\frac{1}{3}\) because tails are more likely than heads. Thus, the probability that the experiment stops with head is \(\frac{5}{21}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{21}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4}{21}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2}{7}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_MCQ_Q03 - Sum of solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any \(y\in\mathbb{R}\), let \(\cot^{-1}(y)\in(0,\pi)\) and \(\tan^{-1}(y)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\). Then the sum of all the solutions of the equation \(\tan^{-1}\left(\frac{6y}{9-y^2}\right)+\cot^{-1}\left(\frac{9-y^2}{6y}\right)=\frac{2\pi}{3}\) for \(0<|y|<3\), is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cot^{-1}(y) \in (0,\pi)\), \(\tan^{-1}(y) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), and the equation:
+\[\tan^{-1}\left(\frac{6y}{9-y^2}\right) + \cot^{-1}\left(\frac{9-y^2}{6y}\right) = \frac{2\pi}{3}\]
+for \(0 < |y| < 3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 < |y| < 3\), we have \(9 - y^2 > 0\) and \(y \neq 0\). Let \(t = \frac{6y}{9-y^2}\). Then \(t > 0\) when \(y \in (0, 3)\), and \(t < 0\) when \(y \in (-3, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the principal ranges \(\tan^{-1}(t) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) and \(\cot^{-1}(1/t) \in (0, \pi)\):
+- If \(t > 0\), \(\cot^{-1}\left(\frac{1}{t}\right) = \tan^{-1}(t)\).
+- If \(t < 0\), \(\cot^{-1}\left(\frac{1}{t}\right) = \pi + \tan^{-1}(t)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(0 < y < 3\), so \(t > 0\).
+The equation becomes:
+\[2\tan^{-1}(t) = \frac{2\pi}{3} \implies \tan^{-1}(t) = \frac{\pi}{3} \implies t = \sqrt{3}\]
+Thus:
+\[\frac{6y}{9 - y^2} = \sqrt{3} \implies \sqrt{3}y^2 + 6y - 9\sqrt{3} = 0 \implies y^2 + 2\sqrt{3}y - 9 = 0\]
+Solving by the quadratic formula:
+\[y = \frac{-2\sqrt{3} \pm \sqrt{12 + 36}}{2} = -\sqrt{3} \pm 2\sqrt{3}\]
+This gives \(y = \sqrt{3}\) or \(y = -3\sqrt{3}\). Only \(y_1 = \sqrt{3}\) lies in \((0, 3)\).
+
+Case 2: \(-3 < y < 0\), so \(t < 0\).
+The equation becomes:
+\[\tan^{-1}(t) + \pi + \tan^{-1}(t) = \frac{2\pi}{3} \implies 2\tan^{-1}(t) = -\frac{\pi}{3} \implies \tan^{-1}(t) = -\frac{\pi}{6} \implies t = -\frac{1}{\sqrt{3}}\]
+Thus:
+\[\frac{6y}{9 - y^2} = -\frac{1}{\sqrt{3}} \implies y^2 - 6\sqrt{3}y - 9 = 0\]
+Solving by the quadratic formula:
+\[y = \frac{6\sqrt{3} \pm \sqrt{108 + 36}}{2} = 3\sqrt{3} \pm 6\]
+Since \(3\sqrt{3} \approx 5.196\), \(3\sqrt{3} + 6 > 0\) and \(3\sqrt{3} - 6 \approx -0.804 \in (-3, 0)\). Thus, the only valid solution in \((-3, 0)\) is \(y_2 = 3\sqrt{3} - 6\).
+
+The sum of all solutions is:
+\[y_1 + y_2 = \sqrt{3} + (3\sqrt{3} - 6) = 4\sqrt{3} - 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(y_1 = \sqrt{3}\) and \(y_2 = 3\sqrt{3} - 6\) satisfy \(0 < |y| < 3\). Hence, the sum of all solutions is \(4\sqrt{3} - 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\sqrt{3}-3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3-2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\sqrt{3}-6\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(6-4\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:inverse-trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_MCQ_Q04 - Coplanarity and section formula for position vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the position vectors of the points \(P, Q, R\) and \(S\) be \(\vec{a} = \hat{i} + 2\hat{j} - 5\hat{k}\), \(\vec{b} = 3\hat{i} + 6\hat{j} + 3\hat{k}\), \(\vec{c} = \frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\) and \(\vec{d} = 2\hat{i} + \hat{j} + \hat{k}\), respectively. Then which of the following statements is true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vectors of points \(P, Q, R, S\) are:
+\(\vec{a} = (1, 2, -5)\), \(\vec{b} = (3, 6, 3)\), \(\vec{c} = \left(\frac{17}{5}, \frac{16}{5}, 7\right)\), and \(\vec{d} = (2, 1, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Vectors are represented in the standard right-handed Cartesian basis \(\{\hat{i}, \hat{j}, \hat{k}\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Four points \(P, Q, R, S\) are coplanar if and only if the scalar triple product \([\overrightarrow{PQ}\ \overrightarrow{PR}\ \overrightarrow{PS}] = 0\).
+2. The position vector of a point dividing the line segment joining \(P(\vec{a})\) and \(R(\vec{c})\) internally in the ratio \(m : n\) is \(\frac{n\vec{a} + m\vec{c}}{m + n}\).
+3. The cross product of \(\vec{b} = (b_1, b_2, b_3)\) and \(\vec{d} = (d_1, d_2, d_3)\) is \(\vec{b} \times \vec{d} = (b_2 d_3 - b_3 d_2)\hat{i} + (b_3 d_1 - b_1 d_3)\hat{j} + (b_1 d_2 - b_2 d_1)\hat{k}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, check coplanarity:
+\(\overrightarrow{PQ} = \vec{b} - \vec{a} = (2, 4, 8)\)
+\(\overrightarrow{PR} = \vec{c} - \vec{a} = \left(\frac{12}{5}, \frac{6}{5}, 12\right)\)
+\(\overrightarrow{PS} = \vec{d} - \vec{a} = (1, -1, 6)\)
+Computing the determinant:
+\[\det \begin{pmatrix} 2 & 4 & 8 \\ \frac{12}{5} & \frac{6}{5} & 12 \\ 1 & -1 & 6 \end{pmatrix} = \frac{1}{5} \det \begin{pmatrix} 2 & 4 & 8 \\ 12 & 6 & 60 \\ 1 & -1 & 6 \end{pmatrix}\]
+Expanding along the first row:
+\[2(36 + 60) - 4(72 - 60) + 8(-12 - 6) = 192 - 48 - 144 = 0\]
+Thus, the four points \(P, Q, R, S\) are coplanar.
+
+Next, compute \(\frac{\vec{b} + 2\vec{d}}{3}\):
+\[\frac{\vec{b} + 2\vec{d}}{3} = \frac{(3, 6, 3) + (4, 2, 2)}{3} = \left(\frac{7}{3}, \frac{8}{3}, \frac{5}{3}\right)\]
+Now compute the point dividing \(PR\) internally in the ratio \(5 : 4\):
+\[\frac{4\vec{a} + 5\vec{c}}{5 + 4} = \frac{4(1, 2, -5) + 5\left(\frac{17}{5}, \frac{16}{5}, 7\right)}{9} = \frac{(4, 8, -20) + (17, 16, 35)}{9} = \frac{(21, 24, 15)}{9} = \left(\frac{7}{3}, \frac{8}{3}, \frac{5}{3}\right)\]
+The two position vectors are identical!
+
+Finally, check \(|\vec{b} \times \vec{d}|^2\):
+\[\vec{b} \times \vec{d} = (6(1) - 3(1))\hat{i} + (3(2) - 3(1))\hat{j} + (3(1) - 6(2))\hat{k} = 3\hat{i} + 3\hat{j} - 9\hat{k}\]
+\[|\vec{b} \times \vec{d}|^2 = 3^2 + 3^2 + (-9)^2 = 9 + 9 + 81 = 99 \neq 95\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only the statement that \(\frac{\vec{b} + 2\vec{d}}{3}\) is the position vector of a point dividing \(PR\) internally in the ratio \(5 : 4\) is true.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The points \(P, Q, R\) and \(S\) are NOT coplanar</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\vec{b} + 2\vec{d}}{3}\) is the position vector of a point which divides \(PR\) internally in the ratio 5 : 4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\vec{b} + 2\vec{d}}{3}\) is the position vector of a point which divides \(PR\) externally in the ratio 5 : 4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The square of the magnitude of the vector \(\vec{b} \times \vec{d}\) is 95</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_MULTIPLECORRECT_Q05 - Invertibility and eigenvalues of three by three matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(M = (a_{ij})\), \(i, j \in \{1, 2, 3\}\), be the \(3 \times 3\) matrix such that \(a_{ij} = 1\) if \(j + 1\) is divisible by \(i\), otherwise \(a_{ij} = 0\). Then which of the following statements is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = (a_{ij})\) is a \(3 \times 3\) matrix with \(i, j \in \{1, 2, 3\}\), where \(a_{ij} = 1\) if \(i \mid (j + 1)\), and \(a_{ij} = 0\) otherwise.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Row index is \(i\) and column index is \(j\), both ranging over \(\{1, 2, 3\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A square matrix \(A\) is invertible if and only if \(\det(A) \neq 0\). Equivalently, \(AX = \mathbf{0}\) has a nonzero solution if and only if \(\det(A) = 0\). Similarly, \(MX = -X \iff (M + I)X = \mathbf{0}\), which has a nonzero solution if and only if \(\det(M + I) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Constructing the matrix \(M\):
+- For \(i = 1\): \(1\) divides \(j + 1\) for \(j = 1, 2, 3\) (values \(2, 3, 4\)), so row 1 is \((1, 1, 1)\).
+- For \(i = 2\): \(2\) divides \(j + 1\) for \(j = 1, 3\) (values \(2, 4\)), so row 2 is \((1, 0, 1)\).
+- For \(i = 3\): \(3\) divides \(j + 1\) for \(j = 2\) (value \(3\)), so row 3 is \((0, 1, 0)\).
+Thus:
+\[M = \begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\]
+1. Invertibility of \(M\): Since the first and third columns of \(M\) are identical, \(\det(M) = 0\). Hence, \(M\) is not invertible.
+2. Existence of nonzero \(X\) with \(MX = \mathbf{0}\): Since \(\det(M) = 0\), the homogeneous system \(MX = \mathbf{0}\) has nontrivial solutions; for example, \(X = (1, 0, -1)^T \neq \mathbf{0}\) satisfies \(MX = \mathbf{0}\). Thus \(\{X \in \mathbb{R}^3 : MX = \mathbf{0}\} \neq \{\mathbf{0}\}\).
+3. Existence of nonzero \(X\) with \(MX = -X\): Consider \(M + I = \begin{pmatrix} 2 & 1 & 1 \\ 1 & 1 & 1 \\ 0 & 1 & 1 \end{pmatrix}\). Its second and third columns are identical, so \(\det(M + I) = 0\). Specifically, for \(X = (0, 1, -1)^T\), \(MX = (0, -1, 1)^T = -X\). Thus, such a nonzero column matrix exists.
+4. Invertibility of \(M - 2I\):
+\[\det(M - 2I) = \det \begin{pmatrix} -1 & 1 & 1 \\ 1 & -2 & 1 \\ 0 & 1 & -2 \end{pmatrix} = -1(4 - 1) - 1(-2 - 0) + 1(1 - 0) = -3 + 2 + 1 = 0\]
+Hence, \(M - 2I\) is not invertible.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are that there exists a nonzero column matrix satisfying \(M\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} = \begin{pmatrix} -a_1 \\ -a_2 \\ -a_3 \end{pmatrix}\), and that \(\{X \in \mathbb{R}^3 : MX = \mathbf{0}\} \neq \{\mathbf{0}\}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(M\) is invertible</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There exists a nonzero column matrix \(\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}\) such that \(M\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} = \begin{pmatrix} -a_1 \\ -a_2 \\ -a_3 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The set \(\{X\in \mathbb{R}^3:MX = \mathbf{0}\} \neq \{\mathbf{0}\}\), where \(\mathbf{0} = \begin{pmatrix} 0\\ 0\\ 0 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The matrix \((M - 2I)\) is invertible, where \(I\) is the \(3\times 3\) identity matrix</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_MULTIPLECORRECT_Q06 - Continuity differentiability and minimum of piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : (0, 1) \to \mathbb{R}\) be the function defined as \(f(x) = [4x]\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\), where \([x]\) denotes the greatest integer less than or equal to \(x\). Then which of the following statements is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f:(0,1)\to\mathbb{R}\) is defined by \(f(x) = [4x]\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the open interval \((0,1)\), \(4x \in (0,4)\), so \([4x]\) takes integer values \(0, 1, 2, 3\) with potential jump points at \(x = \frac{1}{4}, \frac{1}{2}, \frac{3}{4}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function is continuous at \(c\) if \(\lim_{x\to c^-} f(x) = \lim_{x\to c^+} f(x) = f(c)\), and differentiable at \(c\) if it is continuous at \(c\) and the left-hand derivative equals the right-hand derivative.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Writing \(f(x)\) piecewise on \((0,1)\):
+- For \(x \in \left(0, \frac{1}{4}\right)\): \(f(x) = 0\).
+- For \(x \in \left[\frac{1}{4}, \frac{1}{2}\right)\): \(f(x) = \left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\).
+- For \(x \in \left[\frac{1}{2}, \frac{3}{4}\right)\): \(f(x) = 2\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\).
+- For \(x \in \left[\frac{3}{4}, 1\right)\): \(f(x) = 3\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\).
+
+Checking continuity and differentiability at the breakpoints:
+1. At \(x = \frac{1}{4}\):
+\(\lim_{x\to \frac{1}{4}^-} f(x) = 0 = \lim_{x\to \frac{1}{4}^+} f(x) = f\left(\frac{1}{4}\right)\), so \(f\) is continuous at \(\frac{1}{4}\).
+The left derivative is \(0\). For \(x > \frac{1}{4}\), \(f'(x) = 2\left(x - \frac{1}{4}\right)\left(x - \frac{1}{2}\right) + \left(x - \frac{1}{4}\right)^2\), which approaches \(0\) as \(x \to \frac{1}{4}^+\). Thus \(f\) is differentiable at \(x = \frac{1}{4}\).
+
+2. At \(x = \frac{1}{2}\):
+\(\lim_{x\to \frac{1}{2}^-} f(x) = 0 = \lim_{x\to \frac{1}{2}^+} f(x) = f\left(\frac{1}{2}\right)\), so \(f\) is continuous at \(\frac{1}{2}\).
+The left derivative at \(\frac{1}{2}\) is \(\left(\frac{1}{2} - \frac{1}{4}\right)^2 = \frac{1}{16}\), while the right derivative is \(2\left(\frac{1}{2} - \frac{1}{4}\right)^2 = \frac{1}{8}\). Since \(\frac{1}{16} \neq \frac{1}{8}\), \(f\) is continuous but not differentiable at \(x = \frac{1}{2}\).
+
+3. At \(x = \frac{3}{4}\):
+\(\lim_{x\to \frac{3}{4}^-} f(x) = 2\left(\frac{1}{2}\right)^2\left(\frac{1}{4}\right) = \frac{1}{8}\), whereas \(f\left(\frac{3}{4}\right) = \lim_{x\to \frac{3}{4}^+} f(x) = 3\left(\frac{1}{2}\right)^2\left(\frac{1}{4}\right) = \frac{3}{16}\). Thus \(f\) is discontinuous (and not differentiable) at \(x = \frac{3}{4}\).
+
+Everywhere else in \((0,1)\), \(f\) is a polynomial and hence differentiable. So \(f\) is discontinuous at exactly one point \(\left(x = \frac{3}{4}\right)\), continuous but not differentiable at exactly one point \(\left(x = \frac{1}{2}\right)\), and not differentiable at exactly two points in total.
+
+Finally, finding the minimum value of \(f\):
+On \(\left(0, \frac{1}{4}\right)\), \(f(x) = 0\). On \(\left[\frac{1}{2}, 1\right)\), \(f(x) \ge 0\). On \(\left[\frac{1}{4}, \frac{1}{2}\right)\), \(f(x) \le 0\).
+Differentiating \(g(x) = \left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\) on \(\left(\frac{1}{4}, \frac{1}{2}\right)\):
+\[g'(x) = \left(x - \frac{1}{4}\right)\left[2\left(x - \frac{1}{2}\right) + \left(x - \frac{1}{4}\right)\right] = \left(x - \frac{1}{4}\right)\left(3x - \frac{5}{4}\right)\]
+Setting \(g'(x) = 0\) gives \(x = \frac{5}{12} \in \left(\frac{1}{4}, \frac{1}{2}\right)\).
+The minimum value is:
+\[f\left(\frac{5}{12}\right) = \left(\frac{5}{12} - \frac{3}{12}\right)^2\left(\frac{5}{12} - \frac{6}{12}\right) = \left(\frac{1}{6}\right)^2\left(-\frac{1}{12}\right) = -\frac{1}{432} \neq -\frac{1}{512}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are that \(f\) is discontinuous at exactly one point in \((0,1)\), and that there is exactly one point in \((0,1)\) at which \(f\) is continuous but not differentiable.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The function \(f\) is discontinuous exactly at one point in \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There is exactly one point in \((0, 1)\) at which the function \(f\) is continuous but NOT differentiable</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The function \(f\) is NOT differentiable at more than three points in \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The minimum value of the function \(f\) is \(-\frac{1}{512}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_MULTIPLECORRECT_Q07 - Fixed points of strictly convex twice differentiable functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the set of all twice differentiable functions \(f\) from \(\mathbb{R}\) to \(\mathbb{R}\) such that \(\frac{d^2f}{dx^2}(x) > 0\) for all \(x \in (-1, 1)\). For \(f \in S\), let \(X_f\) be the number of points \(x \in (-1, 1)\) for which \(f(x) = x\). Then which of the following statements is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is the set of all twice differentiable functions \(f:\mathbb{R}\to\mathbb{R}\) satisfying \(f''(x) > 0\) for all \(x \in (-1, 1)\). For \(f \in S\), \(X_f\) is the number of solutions to \(f(x) = x\) in \((-1, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define the auxiliary function \(g(x) = f(x) - x\) for \(x \in (-1, 1)\). Then \(g\) is twice differentiable on \((-1, 1)\) with \(g''(x) = f''(x) > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Rolle's Theorem, between any two distinct roots of a differentiable function \(g\), there is at least one root of \(g'\). Since \(g''(x) > 0\) on \((-1, 1)\), \(g'(x)\) is strictly increasing on \((-1, 1)\) and hence can have at most one zero in \((-1, 1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Upper bound on \(X_f\): Suppose \(g(x) = 0\) had three or more distinct roots in \((-1, 1)\), say \(x_1 < x_2 < x_3\). By Rolle's Theorem, \(g'(x) = 0\) would have at least one root in \((x_1, x_2)\) and at least one root in \((x_2, x_3)\). However, since \(g''(x) > 0\) on \((-1, 1)\), \(g'\) is strictly increasing and can vanish at most once in \((-1, 1)\), a contradiction. Therefore, \(X_f \le 2\) for every \(f \in S\).
+
+2. Example for \(X_f = 0\): Consider \(f(x) = x^2 + 2\). Then \(f''(x) = 2 > 0\) for all \(x\), so \(f \in S\). The equation \(x^2 + 2 = x \iff x^2 - x + 2 = 0\) has discriminant \(1 - 8 = -7 < 0\), so it has no real roots. Thus \(X_f = 0\).
+
+3. Example for \(X_f = 2\): Consider \(f(x) = x^2 + x - \frac{1}{4}\). Then \(f''(x) = 2 > 0\) for all \(x\), so \(f \in S\). The equation \(f(x) = x\) gives \(x^2 - \frac{1}{4} = 0\), which has two roots \(x = \pm \frac{1}{2} \in (-1, 1)\). Thus \(X_f = 2\).
+
+4. Example for \(X_f = 1\): Consider \(f(x) = x^2 + x\). Then \(f''(x) = 2 > 0\) for all \(x\), so \(f \in S\). The equation \(f(x) = x\) gives \(x^2 = 0\), which has exactly one root \(x = 0 \in (-1, 1)\). Thus \(X_f = 1\) is possible.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are that there exists \(f \in S\) with \(X_f = 0\), for every \(f \in S\) we have \(X_f \le 2\), and there exists \(f \in S\) with \(X_f = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists a function \(f \in S\) such that \(X_f = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For every function \(f \in S\), we have \(X_f \leq 2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists a function \(f \in S\) such that \(X_f = 2\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>There does NOT exist any function \(f\) in \(S\) such that \(X_f = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_NUMERICAL_Q08 - Minimum value of definite integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in \mathbb{R}\), let \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Then the minimum value of the function \(f : \mathbb{R} \to \mathbb{R}\) defined by \(f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(x \in \mathbb{R}\), \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), and \(f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(x \in \mathbb{R}\), \(x\) and \(\tan^{-1}(x)\) have the same sign (both positive for \(x > 0\), both negative for \(x < 0\), and both zero at \(x = 0\)). Thus, the upper limit of integration \(u(x) = x \tan^{-1}(x) \ge 0\) for all \(x \in \mathbb{R}\), with equality if and only if \(x = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If an integrand \(g(t) > 0\) on \([0, \infty)\) and \(u(x) \ge 0\), then \(\int_0^{u(x)} g(t)\,dt \ge 0\), with equality when \(u(x) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For every \(t \ge 0\):
+- The numerator \(e^{t - \cos t} > 0\) since the exponential function is always positive.
+- The denominator \(1 + t^{2023} \ge 1 > 0\) since \(t \ge 0\).
+Therefore, the integrand \(\frac{e^{t - \cos t}}{1 + t^{2023}} > 0\) for all \(t \ge 0\).
+Since \(x \tan^{-1}(x) \ge 0\) for all \(x \in \mathbb{R}\):
+\[f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt \ge 0\]
+At \(x = 0\), the upper limit is \(0 \cdot \tan^{-1}(0) = 0\), so:
+\[f(0) = \int_{0}^{0} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x) \ge 0\) for all \(x \in \mathbb{R}\) and \(f(0) = 0\), the minimum value of \(f\) is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_NUMERICAL_Q09 - Maximum value of solution to differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in \mathbb{R}\), let \(y(x)\) be a solution of the differential equation \((x^2 - 5)\frac{dy}{dx} - 2xy = -2x(x^2 - 5)^2\) such that \(y(2) = 7\). Then the maximum value of the function \(y(x)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \((x^2 - 5)\frac{dy}{dx} - 2xy = -2x(x^2 - 5)^2\) for \(x \in \mathbb{R}\), with initial condition \(y(2) = 7\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x^2 \neq 5\), we can divide both sides of the differential equation by \((x^2 - 5)^2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the quotient rule of differentiation:
+\[\frac{d}{dx}\left(\frac{y}{x^2 - 5}\right) = \frac{(x^2 - 5)\frac{dy}{dx} - 2xy}{(x^2 - 5)^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing the given differential equation by \((x^2 - 5)^2\):
+\[\frac{(x^2 - 5)\frac{dy}{dx} - 2xy}{(x^2 - 5)^2} = -2x\]
+Recognizing the left-hand side as an exact derivative:
+\[\frac{d}{dx}\left(\frac{y}{x^2 - 5}\right) = -2x\]
+Integrating both sides with respect to \(x\):
+\[\frac{y}{x^2 - 5} = -x^2 + C\]
+Applying the initial condition \(y(2) = 7\):
+\[\frac{7}{2^2 - 5} = -2^2 + C \implies \frac{7}{-1} = -4 + C \implies C = -3\]
+Thus, for \(x \in \mathbb{R}\):
+\[y(x) = (x^2 - 5)(-x^2 - 3) = -(x^2 - 5)(x^2 + 3) = -x^4 + 2x^2 + 15\]
+Completing the square in \(x^2\):
+\[y(x) = 16 - (x^2 - 1)^2\]
+Since \((x^2 - 1)^2 \ge 0\) for all \(x \in \mathbb{R}\), we have \(y(x) \le 16\), with equality achieved at \(x = \pm 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verifying at \(x = 2\): \(y(2) = 16 - (4 - 1)^2 = 16 - 9 = 7\). Also \(y(x)\) is a polynomial satisfying the differential equation for all \(x \in \mathbb{R}\). Thus, the maximum value of \(y(x)\) is \(16\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_NUMERICAL_Q10 - Conditional probability of five digit multiples of 20</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be the set of all five digit numbers formed using 1,2,2,2,4,4,0. For example, 22240 is in \(X\) while 02244 and 44422 are not in \(X\). Suppose that each element of \(X\) has an equal chance of being chosen. Let \(p\) be the conditional probability that an element chosen at random is a multiple of 20 given that it is a multiple of 5. Then the value of \(38p\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We form 5-digit numbers using the multiset of digits \(\{0, 1, 2, 2, 2, 4, 4\}\) without exceeding the multiplicity of any digit. The leading digit cannot be \(0\). Let \(A\) be the event that the chosen number is a multiple of \(20\), and \(B\) be the event that it is a multiple of \(5\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A 5-digit number formed from \(\{0, 1, 2, 2, 2, 4, 4\}\) is a multiple of \(5\) if and only if its units digit is \(0\) (since \(5\) is not available). It is a multiple of \(20\) if and only if its units digit is \(0\) and its tens digit is even (i.e., \(2\) or \(4\), as \(0\) is already used once in the units place).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditional probability is given by \(p = P(A \mid B) = \frac{n(A \cap B)}{n(B)}\), since all elements of \(X\) are equally likely and \(A \subseteq B\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, count \(n(B)\), the number of 5-digit numbers in \(X\) ending in \(0\):
+After placing \(0\) in the units place, we must choose and arrange 4 digits from the remaining multiset \(\{1, 2, 2, 2, 4, 4\}\).
+Case 1: Three \(2\)'s and one other digit (\(1\) or \(4\)) gives 2 choices for the other digit, each giving \(\frac{4!}{3!} = 4\) arrangements. Count: \(2 \times 4 = 8\).
+Case 2: Two \(2\)'s and two \(4\)'s gives \(\frac{4!}{2!2!} = 6\) arrangements.
+Case 3: Two \(2\)'s, one \(4\), and one \(1\) gives \(\frac{4!}{2!} = 12\) arrangements.
+Case 4: One \(2\), two \(4\)'s, and one \(1\) gives \(\frac{4!}{2!} = 12\) arrangements.
+Total \(n(B) = 8 + 6 + 12 + 12 = 38\).
+
+Next, count the number of elements in \(B\) that are NOT multiples of \(20\) (i.e., those ending in \(10\)):
+After placing \(0\) in the units place and \(1\) in the tens place, we must choose and arrange 3 digits from \(\{2, 2, 2, 4, 4\}\).
+- Three \(2\)'s: \(1\) way (\(222\)).
+- Two \(2\)'s and one \(4\): \(\frac{3!}{2!} = 3\) ways.
+- One \(2\) and two \(4\)'s: \(\frac{3!}{2!} = 3\) ways.
+Total number of multiples of \(5\) that are NOT multiples of \(20\) is \(1 + 3 + 3 = 7\).
+
+Therefore, the number of multiples of \(20\) is:
+\[n(A \cap B) = 38 - 7 = 31\]
+Hence:
+\[p = \frac{31}{38} \implies 38p = 31\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both counts are verified by exhaustive enumeration of the digit multisets. Thus, \(38p = 31\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>31</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_NUMERICAL_Q11 - Maximum product of distances from octagon vertices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A_1, A_2, A_3, \ldots, A_8\) be the vertices of a regular octagon that lie on a circle of radius 2. Let \(P\) be a point on the circle and let \(PA_i\) denote the distance between the points \(P\) and \(A_i\) for \(i = 1, 2, \ldots, 8\). If \(P\) varies over the circle, then the maximum value of the product \(PA_1 \cdot PA_2 \cdots PA_8\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A_1, A_2, \ldots, A_8\) are the vertices of a regular octagon inscribed in a circle of radius \(R = 2\), and \(P\) is any point on this circle.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place the circle in the complex plane centered at the origin, so \(|z| = 2\). Without loss of generality, let the vertices \(A_k\) correspond to the complex numbers \(z_k = 2e^{i\frac{2\pi(k-1)}{8}}\) for \(k = 1, 2, \ldots, 8\), which are the 8 roots of \(z^8 - 2^8 = 0\). Let \(P\) correspond to \(z = 2e^{i\theta}\) where \(\theta \in [0, 2\pi)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(z_1, z_2, \ldots, z_8\) are the roots of \(z^8 - 2^8\), we have the polynomial factorization:
+\[z^8 - 2^8 = \prod_{k=1}^{8} (z - z_k)\]
+Taking the modulus of both sides gives:
+\[\prod_{k=1}^{8} PA_k = \prod_{k=1}^{8} |z - z_k| = |z^8 - 2^8|\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(z = 2e^{i\theta}\):
+\[\prod_{k=1}^{8} PA_k = |2^8 e^{i 8\theta} - 2^8| = 2^8 |e^{i 8\theta} - 1|\]
+Using the half-angle identity \(|e^{i\alpha} - 1| = 2\left|\sin\left(\frac{\alpha}{2}\right)\right|\):
+\[\prod_{k=1}^{8} PA_k = 2^8 \cdot 2 |\sin(4\theta)| = 2^9 |\sin(4\theta)| = 512 |\sin(4\theta)|\]
+Since the maximum value of \(|\sin(4\theta)|\) is \(1\) (attained when \(4\theta = \frac{\pi}{2} + m\pi\), i.e., when \(P\) is the midpoint of any arc \(A_k A_{k+1}\)), the maximum value of the product is \(512\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\theta = \frac{\pi}{8}\), \(z^8 = -2^8\), so \(|z^8 - 2^8| = |-2^8 - 2^8| = 2 \cdot 256 = 512\). Thus, the maximum value of the product is \(512\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>512</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_NUMERICAL_Q12 - Number of invertible matrices in given set</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(R = \left\{ \begin{pmatrix} a & 3 & b \\ c & 2 & d \\ 0 & 5 & 0 \end{pmatrix} : a, b, c, d \in \{0, 3, 5, 7, 11, 13, 17, 19\} \right\}\). Then the number of invertible matrices in \(R\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(R\) consists of all \(3 \times 3\) matrices of the form \(M = \begin{pmatrix} a & 3 & b \\ c & 2 & d \\ 0 & 5 & 0 \end{pmatrix}\) where \(a, b, c, d \in S = \{0, 3, 5, 7, 11, 13, 17, 19\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that \(|S| = 8\), consisting of \(0\) and \(7\) distinct prime numbers \(P = \{3, 5, 7, 11, 13, 17, 19\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A square matrix \(M\) is invertible if and only if \(\det(M) \neq 0\). By complementary counting, the number of invertible matrices in \(R\) equals the total number of matrices in \(R\) minus the number of singular matrices (\(\det(M) = 0\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of matrices in \(R\) is \(8^4 = 4096\).
+Expanding the determinant along the third row:
+\[\det(M) = -5(ad - bc)\]
+Thus, \(M\) is singular if and only if \(ad = bc\).
+We count the number of 4-tuples \((a, b, c, d) \in S^4\) such that \(ad = bc\):
+Case 1: \(ad = bc = 0\).
+For \(ad = 0\), either \(a = 0\) or \(d = 0\) (or both), giving \(8^2 - 7^2 = 64 - 49 = 15\) pairs \((a, d)\).
+Similarly, for \(bc = 0\), there are \(15\) pairs \((b, c)\).
+Number of 4-tuples in Case 1: \(15 \times 15 = 225\).
+
+Case 2: \(ad = bc \neq 0\).
+Here \(a, b, c, d \in P\) (the 7 distinct primes). Since primes factor uniquely, \(ad = bc\) implies the multiset \(\{a, d\}\) equals the multiset \(\{b, c\}\).
+- Subcase 2a: \(a = d \in P\) (7 choices). Then \(b = c = a\) (1 choice). Count: \(7 \times 1 = 7\).
+- Subcase 2b: \(a \neq d\) in \(P\) (\(7 \times 6 = 42\) ordered pairs \((a, d)\)). Then \((b, c)\) can be either \((a, d)\) or \((d, a)\) (2 choices). Count: \(42 \times 2 = 84\).
+
+Total number of singular matrices:
+\[225 + 7 + 84 = 316\]
+Therefore, the number of invertible matrices in \(R\) is:
+\[4096 - 316 = 3780\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All cases are mutually exclusive and exhaustive. Thus, the number of invertible matrices in \(R\) is \(3780\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3780</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

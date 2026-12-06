@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION4_Q15 - AC circuit current waveforms for RLC loads</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A circuit with an electrical load having impedance \(Z\) is connected with an AC source as shown in the diagram. The source voltage varies in time as \(V(t) = 300\sin(400t)\text{ V}\), where \(t\) is time in \(\text{s}\). List-I shows various options for the load. The possible currents \(i(t)\) in the circuit as a function of time are given in List-II.</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="AC source connected to load Z" /></p><p>Choose the option that describes the correct match between the entries in List-I to those in List-II.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Load P" /></td><td><img src="@@PLUGINFILE@@/img-23.jpeg" alt="Current 1" /></td></tr><tr><td><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Load Q" /></td><td><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Current 2" /></td></tr><tr><td><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Load R" /></td><td><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Current 3" /></td></tr><tr><td><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Load S" /></td><td><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Current 4" /></td></tr><tr><td></td><td><img src="@@PLUGINFILE@@/img-27.jpeg" alt="Current 5" /></td></tr></tbody></table><hr/><p>प्रतिबाधा \(Z\) वाले एक विद्युत भार (load) से जुड़ा एक परिपथ चित्र में दिखाए अनुसार एक AC स्रोत से जुड़ा है। स्रोत वोल्टता समय के साथ \(V(t) = 300\sin(400t)\text{ V}\) के रूप में परिवर्तित होती है, जहाँ \(t\) सेकंड में समय है। सूची-I में भार के लिए विभिन्न विकल्प दिखाए गए हैं। समय के फलन के रूप में परिपथ में संभावित धाराएँ \(i(t)\) सूची-II में दी गई हैं।</p><p>वह विकल्प चुनें जो सूची-I की प्रविष्टियों और सूची-II की प्रविष्टियों के बीच सही मिलान का वर्णन करता है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>AC source voltage \(V(t) = 300\sin(400t)\text{ V}\), so peak voltage \(V_0 = 300\text{ V}\) and angular frequency \(\omega = 400\text{ rad/s}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a series RLC circuit, current is \(i(t) = \frac{V_0}{Z}\sin(\omega t - \phi)\), where \(\tan\phi = \frac{X_L - X_C}{R}\). Positive \(\phi\) means current lags voltage; negative \(\phi\) means current leads voltage.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Inductive reactance: \(X_L = \omega L\).<br/>2. Capacitive reactance: \(X_C = \frac{1}{\omega C}\).<br/>3. Impedance: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Pure resistor \(R = 30\;\Omega\):<br/>\(Z = 30\;\Omega\), \(\phi = 0\), so \(i(t) = \frac{300}{30}\sin(400t) = 10\sin(400t)\text{ A}\). This is a sine wave in phase with \(V(t)\) having amplitude \(10\text{ A}\).<br/><br/>2. Series RL with \(R = 30\;\Omega\), \(L = 100\text{ mH} = 0.1\text{ H}\):<br/>\(X_L = 400 \times 0.1 = 40\;\Omega\), \(Z = \sqrt{30^2 + 40^2} = 50\;\Omega\), \(i_0 = \frac{300}{50} = 6\text{ A}\). Current lags voltage by \(\phi = \tan^{-1}\left(\frac{40}{30}\right) \approx 53^\circ\), so \(i(0) = -6\sin 53^\circ = -4.8\text{ A}\) and increases toward its peak after \(\omega t = \pi/2\).<br/><br/>3. Series RLC with \(C = 50\;\mu\text{F}\), \(R = 30\;\Omega\), \(L = 25\text{ mH} = 0.025\text{ H}\):<br/>\(X_C = \frac{1}{400 \times 50 \times 10^{-6}} = 50\;\Omega\), \(X_L = 400 \times 0.025 = 10\;\Omega\). Net reactance \(X_L - X_C = -40\;\Omega\), so \(Z = 50\;\Omega\) and \(i_0 = 6\text{ A}\). Current leads voltage by \(53^\circ\), so \(i(0) = +4.8\text{ A}\) and reaches its peak before \(\omega t = \pi/2\).<br/><br/>4. Series RLC with \(C = 50\;\mu\text{F}\), \(R = 60\;\Omega\), \(L = 125\text{ mH} = 0.125\text{ H}\):<br/>\(X_C = 50\;\Omega\) and \(X_L = 400 \times 0.125 = 50\;\Omega\). Since \(X_L = X_C\), the circuit is at resonance: \(Z = R = 60\;\Omega\) and \(\phi = 0\), giving \(i(t) = \frac{300}{60}\sin(400t) = 5\sin(400t)\text{ A}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the four loads correspond to the in-phase \(10\text{ A}\) sine wave, the lagging \(6\text{ A}\) wave starting near \(-5\text{ A}\), the leading \(6\text{ A}\) wave starting near \(+5\text{ A}\), and the in-phase \(5\text{ A}\) sine wave, respectively.</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>AC स्रोत वोल्टता \(V(t) = 300\sin(400t)\text{ V}\) है, इसलिए शिखर वोल्टता \(V_0 = 300\text{ V}\) और कोणीय आवृत्ति \(\omega = 400\text{ rad/s}\) है।</p><p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>श्रेणी RLC परिपथ के लिए, धारा \(i(t) = \frac{V_0}{Z}\sin(\omega t - \phi)\) होती है, जहाँ \(\tan\phi = \frac{X_L - X_C}{R}\) है। धनात्मक \(\phi\) का अर्थ है कि धारा वोल्टता से पश्चगामी है; ऋणात्मक \(\phi\) का अर्थ है कि धारा वोल्टता से अग्रगामी है।</p><p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. प्रेरकीय प्रतिघात: \(X_L = \omega L\)।<br/>2. धारितीय प्रतिघात: \(X_C = \frac{1}{\omega C}\)।<br/>3. प्रतिबाधा: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. शुद्ध प्रतिरोध \(R = 30\;\Omega\):<br/>\(Z = 30\;\Omega\), \(\phi = 0\), अतः \(i(t) = \frac{300}{30}\sin(400t) = 10\sin(400t)\text{ A}\)। यह \(V(t)\) के साथ समान कला में \(10\text{ A}\) आयाम की ज्या तरंग है।<br/><br/>2. श्रेणी RL (\(R = 30\;\Omega\), \(L = 100\text{ mH} = 0.1\text{ H}\)):<br/>\(X_L = 400 \times 0.1 = 40\;\Omega\), \(Z = \sqrt{30^2 + 40^2} = 50\;\Omega\), \(i_0 = \frac{300}{50} = 6\text{ A}\)। धारा वोल्टता से \(\phi = \tan^{-1}\left(\frac{40}{30}\right) \approx 53^\circ\) पश्चगामी है, इसलिए \(i(0) = -6\sin 53^\circ = -4.8\text{ A}\) है और \(\omega t = \pi/2\) के बाद शिखर पर पहुँचती है।<br/><br/>3. श्रेणी RLC (\(C = 50\;\mu\text{F}\), \(R = 30\;\Omega\), \(L = 25\text{ mH} = 0.025\text{ H}\)):<br/>\(X_C = \frac{1}{400 \times 50 \times 10^{-6}} = 50\;\Omega\), \(X_L = 400 \times 0.025 = 10\;\Omega\)। नेट प्रतिघात \(X_L - X_C = -40\;\Omega\), अतः \(Z = 50\;\Omega\) और \(i_0 = 6\text{ A}\)। धारा वोल्टता से \(53^\circ\) अग्रगामी है, इसलिए \(i(0) = +4.8\text{ A}\) है और \(\omega t = \pi/2\) से पहले शिखर पर पहुँचती है।<br/><br/>4. श्रेणी RLC (\(C = 50\;\mu\text{F}\), \(R = 60\;\Omega\), \(L = 125\text{ mH} = 0.125\text{ H}\)):<br/>\(X_C = 50\;\Omega\) और \(X_L = 400 \times 0.125 = 50\;\Omega\)। चूँकि \(X_L = X_C\), परिपथ अनुनाद पर है: \(Z = R = 60\;\Omega\) और \(\phi = 0\), जिससे \(i(t) = \frac{300}{60}\sin(400t) = 5\sin(400t)\text{ A}\) प्राप्त होता है।</p><p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>इस प्रकार, चारों भार क्रमशः समान कला वाली \(10\text{ A}\) ज्या तरंग, \(-5\text{ A}\) के निकट से प्रारंभ होने वाली पश्चगामी \(6\text{ A}\) तरंग, \(+5\text{ A}\) के निकट से प्रारंभ होने वाली अग्रगामी \(6\text{ A}\) तरंग, और समान कला वाली \(5\text{ A}\) ज्या तरंग से मेल खाते हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P\(\to\)3, Q\(\to\)5, R\(\to\)2, S\(\to\)1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P\(\to\)1, Q\(\to\)5, R\(\to\)2, S\(\to\)3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P\(\to\)3, Q\(\to\)4, R\(\to\)2, S\(\to\)1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P\(\to\)1, Q\(\to\)4, R\(\to\)2, S\(\to\)5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:alternating-current</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION4_Q16 - Dependence of atomic and nuclear energies on Z</text></name>
+    <questiontext format="html"><text><![CDATA[<p>List-I shows various functional dependencies of energy (\(E\)) on the atomic number (\(Z\)). Energies associated with certain phenomena are given in List-II.</p><p>Choose the option that describes the correct match between the entries in List-I to those in List-II.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) \(E \propto Z^2\)</td><td>(1) energy of characteristic x-rays</td></tr><tr><td>(Q) \(E \propto (Z - 1)^2\)</td><td>(2) electrostatic part of the nuclear binding energy for stable nuclei with mass numbers in the range \(30\) to \(170\)</td></tr><tr><td>(R) \(E \propto Z(Z - 1)\)</td><td>(3) energy of continuous x-rays</td></tr><tr><td>(S) \(E\) is practically independent of \(Z\)</td><td>(4) average nuclear binding energy per nucleon for stable nuclei with mass number in the range \(30\) to \(170\)</td></tr><tr><td></td><td>(5) energy of radiation due to electronic transitions from hydrogen-like atoms</td></tr></tbody></table><hr/><p>सूची-I परमाणु क्रमांक (\(Z\)) पर ऊर्जा (\(E\)) की विभिन्न फलनीय निर्भरताओं को दर्शाती है। कुछ परिघटनाओं से संबंधित ऊर्जाएँ सूची-II में दी गई हैं।</p><p>वह विकल्प चुनें जो सूची-I की प्रविष्टियों और सूची-II की प्रविष्टियों के बीच सही मिलान का वर्णन करता है।</p><table><thead><tr><th>सूची-I</th><th>सूची-II</th></tr></thead><tbody><tr><td>(P) \(E \propto Z^2\)</td><td>(1) अभिलाक्षणिक x-किरणों की ऊर्जा</td></tr><tr><td>(Q) \(E \propto (Z - 1)^2\)</td><td>(2) \(30\) से \(170\) की द्रव्यमान संख्या वाले स्थायी नाभिकों के लिए नाभिकीय बंधन ऊर्जा का स्थिरवैद्युत भाग</td></tr><tr><td>(R) \(E \propto Z(Z - 1)\)</td><td>(3) सतत x-किरणों की ऊर्जा</td></tr><tr><td>(S) \(E\), \(Z\) से व्यावहारिक रूप से स्वतंत्र है</td><td>(4) \(30\) से \(170\) की द्रव्यमान संख्या वाले स्थायी नाभिकों के लिए प्रति न्यूक्लिऑन औसत नाभिकीय बंधन ऊर्जा</td></tr><tr><td></td><td>(5) हाइड्रोजन-सदृश परमाणुओं में इलेक्ट्रॉनिक संक्रमणों के कारण विकिरण की ऊर्जा</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each energy dependence on atomic number \(Z\) corresponds to a fundamental law in atomic or nuclear physics: Bohr's atomic model, Moseley's law for characteristic X-rays, the Coulomb term in the semi-empirical mass formula, and saturation of nuclear forces.</p><p><strong>Step 2: Evaluation of Each Relation</strong><br/>1. \(E \propto Z^2\): In a hydrogen-like atom, the energy of an electronic transition between levels \(n_i\) and \(n_f\) is \(\Delta E = R_H hc Z^2 \left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)\), which is directly proportional to \(Z^2\).<br/>2. \(E \propto (Z - 1)^2\): According to Moseley's law for \(K_\alpha\) characteristic X-rays, the screening constant is \(b = 1\), so the photon energy is \(E = h\nu \propto (Z - 1)^2\).<br/>3. \(E \propto Z(Z - 1)\): In a nucleus with \(Z\) protons, there are \(\frac{Z(Z - 1)}{2}\) proton-proton pairs; hence the electrostatic repulsion energy (the Coulomb term in nuclear binding energy) is proportional to \(Z(Z - 1)\).<br/>4. \(E\) is practically independent of \(Z\): Because the strong nuclear force is short-ranged (saturates), the average binding energy per nucleon is nearly constant (around \(8\text{ MeV}\)) for stable nuclei with mass number \(A\) in the range \(30\) to \(170\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, \(E \propto Z^2\) matches electronic transitions in hydrogen-like atoms, \(E \propto (Z - 1)^2\) matches characteristic X-rays, \(E \propto Z(Z - 1)\) matches the electrostatic part of nuclear binding energy, and \(Z\)-independence matches the average nuclear binding energy per nucleon in \(A \in [30, 170]\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>परमाणु क्रमांक \(Z\) पर प्रत्येक ऊर्जा निर्भरता परमाणु या नाभिकीय भौतिकी के एक मौलिक नियम से संबंधित है: बोर का परमाणु मॉडल, अभिलाक्षणिक X-किरणों के लिए मोज़ले का नियम, नाभिकीय बंधन ऊर्जा में कूलॉम पद, और नाभिकीय बलों की संतृप्ति।</p><p><strong>चरण 2: प्रत्येक संबंध का मूल्यांकन</strong><br/>1. \(E \propto Z^2\): हाइड्रोजन-सदृश परमाणु में स्तरों \(n_i\) और \(n_f\) के बीच इलेक्ट्रॉनिक संक्रमण की ऊर्जा \(\Delta E = R_H hc Z^2 \left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)\) होती है, जो \(Z^2\) के अनुक्रमानुपाती है।<br/>2. \(E \propto (Z - 1)^2\): \(K_\alpha\) अभिलाक्षणिक X-किरणों के लिए मोज़ले के नियम के अनुसार परिरक्षण नियतांक \(b = 1\) होता है, अतः फोटॉन ऊर्जा \(E = h\nu \propto (Z - 1)^2\) होती है।<br/>3. \(E \propto Z(Z - 1)\): \(Z\) प्रोटॉनों वाले नाभिक में \(\frac{Z(Z - 1)}{2}\) प्रोटॉन-प्रोटॉन युग्म होते हैं; अतः स्थिरवैद्युत प्रतिकर्षण ऊर्जा (नाभिकीय बंधन ऊर्जा का स्थिरवैद्युत भाग) \(Z(Z - 1)\) के अनुक्रमानुपाती होती है।<br/>4. \(E\), \(Z\) से व्यावहारिक रूप से स्वतंत्र है: प्रबल नाभिकीय बल की लघु-परास (संतृप्ति) प्रकृति के कारण, \(30\) से \(170\) की द्रव्यमान संख्या वाले स्थायी नाभिकों के लिए प्रति न्यूक्लिऑन औसत बंधन ऊर्जा लगभग नियत (लगभग \(8\text{ MeV}\)) रहती है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः \(E \propto Z^2\) हाइड्रोजन-सदृश परमाणुओं में इलेक्ट्रॉनिक संक्रमणों से, \(E \propto (Z - 1)^2\) अभिलाक्षणिक X-किरणों से, \(E \propto Z(Z - 1)\) नाभिकीय बंधन ऊर्जा के स्थिरवैद्युत भाग से, और \(Z\)-स्वतंत्रता \(A \in [30, 170]\) में प्रति न्यूक्लिऑन औसत बंधन ऊर्जा से सुमेलित होती है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P\(\to\)4, Q\(\to\)3, R\(\to\)1, S\(\to\)2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P\(\to\)5, Q\(\to\)2, R\(\to\)1, S\(\to\)4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P\(\to\)5, Q\(\to\)1, R\(\to\)2, S\(\to\)4</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P\(\to\)3, Q\(\to\)2, R\(\to\)1, S\(\to\)5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:atomic-and-nuclear-physics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2025_SECTION1_Q01 - Thermal decomposition of ammonium nitrite and nitrate</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The heating of \(\text{NH}_4\text{NO}_2\) at \(60\text{–}70\;^\circ\text{C}\) and \(\text{NH}_4\text{NO}_3\) at \(200\text{–}250\;^\circ\text{C}\) is associated with the formation of nitrogen containing compounds \(X\) and \(Y\), respectively. \(X\) and \(Y\), respectively, are</p><hr/><p>\(\text{NH}_4\text{NO}_2\) को \(60\text{–}70\;^\circ\text{C}\) पर और \(\text{NH}_4\text{NO}_3\) को \(200\text{–}250\;^\circ\text{C}\) पर गर्म करने पर क्रमशः नाइट्रोजन युक्त यौगिक \(X\) और \(Y\) बनते हैं। \(X\) और \(Y\) क्रमशः हैं</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Ammonium salts of oxoacids of nitrogen undergo thermal decomposition via intramolecular redox (comproportionation) reactions, where the ammonium nitrogen (\(-3\) oxidation state) reduces the nitrogen in the anion.</p><p><strong>Step 2: Reaction Analysis</strong><br/>1. Heating ammonium nitrite (\(\text{NH}_4\text{NO}_2\), where \(\text{NO}_2^-\) has nitrogen in \(+3\) oxidation state) at \(60\text{–}70\;^\circ\text{C}\) yields dinitrogen gas (\(\text{N}_2\), \(0\) oxidation state):<br/>\[\text{NH}_4\text{NO}_2 \xrightarrow{60\text{–}70\;^\circ\text{C}} \text{N}_2 + 2\text{H}_2\text{O}.\]<br/>Thus, \(X = \text{N}_2\).<br/><br/>2. Heating ammonium nitrate (\(\text{NH}_4\text{NO}_3\), where \(\text{NO}_3^-\) has nitrogen in \(+5\) oxidation state) at \(200\text{–}250\;^\circ\text{C}\) yields nitrous oxide (\(\text{N}_2\text{O}\), \(+1\) oxidation state):<br/>\[\text{NH}_4\text{NO}_3 \xrightarrow{200\text{–}250\;^\circ\text{C}} \text{N}_2\text{O} + 2\text{H}_2\text{O}.\]<br/>Thus, \(Y = \text{N}_2\text{O}\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, \(X\) and \(Y\) are \(\text{N}_2\) and \(\text{N}_2\text{O}\), respectively.</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>नाइट्रोजन के ऑक्सीअम्लों के अमोनियम लवण तापीय अपघटन पर अंतःआण्विक रेडॉक्स (comproportionation) अभिक्रियाओं से गुजरते हैं, जहाँ अमोनियम नाइट्रोजन (\(-3\) ऑक्सीकरण अवस्था) ऋणायन में उपस्थित नाइट्रोजन को अपचयित करता है।</p><p><strong>चरण 2: अभिक्रिया विश्लेषण</strong><br/>1. अमोनियम नाइट्राइट (\(\text{NH}_4\text{NO}_2\), जहाँ \(\text{NO}_2^-\) में नाइट्रोजन \(+3\) ऑक्सीकरण अवस्था में है) को \(60\text{–}70\;^\circ\text{C}\) पर गर्म करने पर डाइनाइट्रोजन गैस (\(\text{N}_2\), \(0\) ऑक्सीकरण अवस्था) प्राप्त होती है:<br/>\[\text{NH}_4\text{NO}_2 \xrightarrow{60\text{–}70\;^\circ\text{C}} \text{N}_2 + 2\text{H}_2\text{O}.\]<br/>अतः, \(X = \text{N}_2\) है।<br/><br/>2. अमोनियम नाइट्रेट (\(\text{NH}_4\text{NO}_3\), जहाँ \(\text{NO}_3^-\) में नाइट्रोजन \(+5\) ऑक्सीकरण अवस्था में है) को \(200\text{–}250\;^\circ\text{C}\) पर गर्म करने पर नाइट्रस ऑक्साइड (\(\text{N}_2\text{O}\), \(+1\) ऑक्सीकरण अवस्था) प्राप्त होती है:<br/>\[\text{NH}_4\text{NO}_3 \xrightarrow{200\text{–}250\;^\circ\text{C}} \text{N}_2\text{O} + 2\text{H}_2\text{O}.\]<br/>अतः, \(Y = \text{N}_2\text{O}\) है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः \(X\) और \(Y\) क्रमशः \(\text{N}_2\) और \(\text{N}_2\text{O}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{N}_2\) and \(\text{N}_2\text{O}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NH}_3\) and \(\text{NO}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NO}\) and \(\text{N}_2\text{O}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{N}_2\) and \(\text{NH}_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2025_SECTION1_Q02 - Absorption wavelength maxima of cobalt complexes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The correct order of the wavelength maxima of the absorption band in the ultraviolet-visible region for the given complexes is</p><hr/><p>दिए गए संकुलों के लिए पराबैंगनी-दृश्य (ultraviolet-visible) क्षेत्र में अवशोषण बैंड की अधिकतम तरंगदैर्घ्य का सही क्रम है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In octahedral coordination complexes, the \(d\text{–}d\) absorption energy corresponds to the crystal field splitting energy \(\Delta_0 = \frac{hc}{\lambda_{\max}}\). Thus, the wavelength of maximum absorption \(\lambda_{\max}\) is inversely proportional to \(\Delta_0\).</p><p><strong>Step 2: Ligand Strength Evaluation</strong><br/>All four complexes contain \(\text{Co}^{3+}\) in an octahedral geometry. According to the spectrochemical series, the field strength of the varying ligands increases in the order:<br/>\[\text{Cl}^- &lt; \text{H}_2\text{O} &lt; \text{NH}_3 &lt; \text{CN}^-.\]<br/>Therefore, the crystal field splitting energy \(\Delta_0\) increases in the order:<br/>\[[\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-}.\]</p><p><strong>Step 3: Final Conclusion</strong><br/>Because \(\lambda_{\max} \propto \frac{1}{\Delta_0}\), the order of \(\lambda_{\max}\) is the reverse of the \(\Delta_0\) order:<br/>\[[\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+}.\]</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>अष्टफलकीय उपसहसंयोजन संकुलों में, \(d\text{–}d\) अवशोषण ऊर्जा क्रिस्टल क्षेत्र विपाटन ऊर्जा \(\Delta_0 = \frac{hc}{\lambda_{\max}}\) के संगत होती है। अतः अधिकतम अवशोषण की तरंगदैर्घ्य \(\lambda_{\max}\), \(\Delta_0\) के व्युत्क्रमानुपाती होती है।</p><p><strong>चरण 2: लिगैंड प्रबलता का मूल्यांकन</strong><br/>सभी चारों संकुलों में अष्टफलकीय ज्यामिति में \(\text{Co}^{3+}\) है। स्पेक्ट्रमीरासायनिक श्रेणी के अनुसार, परिवर्ती लिगैंडों की क्षेत्र प्रबलता निम्न क्रम में बढ़ती है:<br/>\[\text{Cl}^- &lt; \text{H}_2\text{O} &lt; \text{NH}_3 &lt; \text{CN}^-.\]<br/>अतः क्रिस्टल क्षेत्र विपाटन ऊर्जा \(\Delta_0\) निम्न क्रम में बढ़ती है:<br/>\[[\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-}.\]</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>चूँकि \(\lambda_{\max} \propto \frac{1}{\Delta_0}\) है, इसलिए \(\lambda_{\max}\) का क्रम \(\Delta_0\) के क्रम के विपरीत होगा:<br/>\[[\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+}.\]</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:coordination-compounds</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2025_SECTION1_Q03 - Permanganate oxidation of iodide in neutral medium</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One of the products formed from the reaction of permanganate ion with iodide ion in neutral aqueous medium is</p><hr/><p>उदासीन जलीय माध्यम में परमैंगनेट आयन की आयोडाइड आयन के साथ अभिक्रिया से बनने वाले उत्पादों में से एक है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Potassium permanganate (\(\text{MnO}_4^-\)) is a strong oxidizing agent whose reduction product and oxidizing behavior depend on the pH of the medium. In neutral or faintly alkaline aqueous solution, \(\text{MnO}_4^-\) is reduced to \(\text{MnO}_2\) and oxidizes iodide (\(\text{I}^-\)) to iodate (\(\text{IO}_3^-\)).</p><p><strong>Step 2: Balanced Chemical Equation</strong><br/>The balanced redox reaction in neutral or faintly alkaline medium is:<br/>\[2\text{MnO}_4^- + \text{H}_2\text{O} + \text{I}^- \longrightarrow 2\text{MnO}_2 + 2\text{OH}^- + \text{IO}_3^-.\]<br/>(In contrast, in acidic medium, \(\text{MnO}_4^-\) oxidizes \(\text{I}^-\) to \(\text{I}_2\).)</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, one of the products formed in neutral aqueous medium is the iodate ion, \(\text{IO}_3^-\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>पोटैशियम परमैंगनेट (\(\text{MnO}_4^-\)) एक प्रबल ऑक्सीकारक है जिसका अपचयन उत्पाद और ऑक्सीकरण व्यवहार माध्यम के pH पर निर्भर करता है। उदासीन या हल्के क्षारीय जलीय विलयन में, \(\text{MnO}_4^-\), \(\text{MnO}_2\) में अपचयित होता है और आयोडाइड (\(\text{I}^-\)) को आयोडेट (\(\text{IO}_3^-\)) में ऑक्सीकृत करता है।</p><p><strong>चरण 2: संतुलित रासायनिक समीकरण</strong><br/>उदासीन या हल्के क्षारीय माध्यम में संतुलित रेडॉक्स अभिक्रिया है:<br/>\[2\text{MnO}_4^- + \text{H}_2\text{O} + \text{I}^- \longrightarrow 2\text{MnO}_2 + 2\text{OH}^- + \text{IO}_3^-.\]<br/>(इसके विपरीत, अम्लीय माध्यम में \(\text{MnO}_4^-\), \(\text{I}^-\) को \(\text{I}_2\) में ऑक्सीकृत करता है।)</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः उदासीन जलीय माध्यम में बनने वाले उत्पादों में से एक आयोडेट आयन, \(\text{IO}_3^-\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{I}_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{IO}_3^-\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{IO}_4^-\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{IO}_2^-\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:d-and-f-block-elements</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2025_SECTION1_Q04 - Most acidic hydrogen in hydrocarbons</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the depicted hydrogen (\(\text{H}\)) in the hydrocarbons given below. The most acidic hydrogen (\(\text{H}\)) is</p><hr/><p>नीचे दिए गए हाइड्रोकार्बनों में दर्शाए गए हाइड्रोजन (\(\text{H}\)) पर विचार करें। सबसे अम्लीय हाइड्रोजन (\(\text{H}\)) है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Manual Review Required:</strong> The structural diagrams for the four hydrocarbon options are missing from the source OCR and no image assets were supplied for this page. Therefore, the question cannot be resolved reliably from the available context. The fifth choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary import placeholder, not part of the source paper, and this question has been marked hidden pending manual review.</p><hr/><p><strong>मैन्युअल समीक्षा आवश्यक:</strong> चारों हाइड्रोकार्बन विकल्पों के संरचनात्मक आरेख स्रोत OCR में अनुपस्थित हैं और इस पृष्ठ के लिए कोई छवि उपलब्ध नहीं कराई गई है। अतः उपलब्ध संदर्भ से इस प्रश्न को विश्वसनीय रूप से हल नहीं किया जा सकता। पाँचवाँ विकल्प ("This question requires manual review; its text, options, or answer may be unclear.") एक अस्थायी इम्पोर्ट प्लेसहोल्डर है, मूल प्रश्नपत्र का भाग नहीं है, और इस प्रश्न को मैन्युअल समीक्षा तक छिपाया गया है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(Structure A missing in source)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(Structure B missing in source)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(Structure C missing in source)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(Structure D missing in source)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.<br/>इस प्रश्न की मैन्युअल समीक्षा आवश्यक है; इसका पाठ, विकल्प या उत्तर अस्पष्ट हो सकते हैं।</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:general-organic-chemistry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2025_SECTION2_Q05 - Molecular orbital energy levels of homonuclear diatomics</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Regarding the molecular orbital (MO) energy levels for homonuclear diatomic molecules, the INCORRECT statement(s) is(are)</p><hr/><p>समनाभिकीय द्विपरमाणुक अणुओं के आण्विक कक्षक (MO) ऊर्जा स्तरों के संबंध में, असत्य कथन है/हैं</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Molecular orbital theory (MOT) determines bond order, HOMO/LUMO symmetry, relative bond energy, and bond length from the filling of bonding (\(\sigma, \pi\)) and antibonding (\(\sigma^*, \pi^*\)) orbitals.</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. \(\text{Ne}_2\) has \(20\) electrons: \(10\) in bonding MOs and \(10\) in antibonding MOs, so its bond order is \(\frac{10 - 10}{2} = 0\). This statement is correct.<br/>2. \(\text{F}_2\) has \(18\) electrons with configuration \((\sigma 1s)^2 (\sigma^* 1s)^2 (\sigma 2s)^2 (\sigma^* 2s)^2 (\sigma 2p_z)^2 (\pi 2p_x)^2 (\pi 2p_y)^2 (\pi^* 2p_x)^2 (\pi^* 2p_y)^2\). Therefore, the HOMO of \(\text{F}_2\) is \(\pi^* 2p\) (\(\pi\)-type), NOT \(\sigma\)-type. Thus, claiming the HOMO of \(\text{F}_2\) is \(\sigma\)-type is INCORRECT.<br/>3. \(\text{O}_2\) (\(16\) electrons) has bond order \(2.0\), while \(\text{O}_2^+\) (\(15\) electrons, formed by removing an antibonding \(\pi^* 2p\) electron) has bond order \(2.5\). Because higher bond order corresponds to greater bond strength, the bond energy of \(\text{O}_2^+\) is LARGER than that of \(\text{O}_2\), NOT smaller. Thus, claiming the bond energy of \(\text{O}_2^+\) is smaller than that of \(\text{O}_2\) is INCORRECT.<br/>4. Both \(\text{Li}_2\) and \(\text{B}_2\) have bond order \(1\), but \(\text{Li}\) has a much larger atomic radius than \(\text{B}\), so the bond length of \(\text{Li}_2\) is larger than that of \(\text{B}_2\). This statement is correct.</p><p><strong>Step 3: Final Conclusion</strong><br/>The incorrect statements are that the HOMO of \(\text{F}_2\) is \(\sigma\)-type, and that the bond energy of \(\text{O}_2^+\) is smaller than the bond energy of \(\text{O}_2\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>आण्विक कक्षक सिद्धांत (MOT) आबंधी (\(\sigma, \pi\)) और प्रतिआबंधी (\(\sigma^*, \pi^*\)) कक्षकों में इलेक्ट्रॉनों के भराव से आबंध कोटि, HOMO/LUMO सममिति, आपेक्षिक आबंध ऊर्जा और आबंध लंबाई निर्धारित करता है।</p><p><strong>चरण 2: प्रत्येक कथन का मूल्यांकन</strong><br/>1. \(\text{Ne}_2\) में \(20\) इलेक्ट्रॉन होते हैं: \(10\) आबंधी MO में और \(10\) प्रतिआबंधी MO में, अतः इसकी आबंध कोटि \(\frac{10 - 10}{2} = 0\) है। यह कथन सत्य है।<br/>2. \(\text{F}_2\) में \(18\) इलेक्ट्रॉन होते हैं जिनका विन्यास \((\sigma 1s)^2 (\sigma^* 1s)^2 (\sigma 2s)^2 (\sigma^* 2s)^2 (\sigma 2p_z)^2 (\pi 2p_x)^2 (\pi 2p_y)^2 (\pi^* 2p_x)^2 (\pi^* 2p_y)^2\) है। अतः \(\text{F}_2\) का HOMO \(\pi^* 2p\) (\(\pi\)-प्रकार) है, \(\sigma\)-प्रकार नहीं। इसलिए यह कथन कि \(\text{F}_2\) का HOMO \(\sigma\)-प्रकार का है, असत्य है।<br/>3. \(\text{O}_2\) (\(16\) इलेक्ट्रॉन) की आबंध कोटि \(2.0\) है, जबकि \(\text{O}_2^+\) (\(15\) इलेक्ट्रॉन, एक प्रतिआबंधी \(\pi^* 2p\) इलेक्ट्रॉन हटाने से निर्मित) की आबंध कोटि \(2.5\) है। चूँकि उच्च आबंध कोटि अधिक आबंध प्रबलता के संगत होती है, इसलिए \(\text{O}_2^+\) की आबंध ऊर्जा \(\text{O}_2\) से अधिक होती है, कम नहीं। अतः यह कथन कि \(\text{O}_2^+\) की आबंध ऊर्जा \(\text{O}_2\) से कम है, असत्य है।<br/>4. \(\text{Li}_2\) और \(\text{B}_2\) दोनों की आबंध कोटि \(1\) है, किंतु \(\text{Li}\) की परमाणु त्रिज्या \(\text{B}\) से बहुत बड़ी है, इसलिए \(\text{Li}_2\) की आबंध लंबाई \(\text{B}_2\) से अधिक है। यह कथन सत्य है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>असत्य कथन ये हैं कि \(\text{F}_2\) का HOMO \(\sigma\)-प्रकार का है, और \(\text{O}_2^+\) की आबंध ऊर्जा \(\text{O}_2\) की आबंध ऊर्जा से कम है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>Bond order of \(\text{Ne}_2\) is zero.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The highest occupied molecular orbital (HOMO) of \(\text{F}_2\) is \(\sigma\)-type.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Bond energy of \(\text{O}_2^+\) is smaller than the bond energy of \(\text{O}_2\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>Bond length of \(\text{Li}_2\) is larger than the bond length of \(\text{B}_2\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:chemical-bonding</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2025_SECTION2_Q06 - Diamagnetic lanthanide ion pairs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The pair(s) of diamagnetic ions is(are)</p><hr/><p>प्रतिचुंबकीय (diamagnetic) आयनों का/के युग्म है/हैं</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>An ion is diamagnetic if and only if all of its electrons are paired (zero unpaired electrons). For lanthanide ions, \(4f^0\) and \(4f^{14}\) configurations have no unpaired electrons and are diamagnetic.</p><p><strong>Step 2: Electronic Configurations</strong><br/>- \(\text{La}^{3+}\) (\(Z = 57\)): \([\text{Xe}]\,4f^0\) (\(0\) unpaired electrons, diamagnetic).<br/>- \(\text{Ce}^{4+}\) (\(Z = 58\)): \([\text{Xe}]\,4f^0\) (\(0\) unpaired electrons, diamagnetic).<br/>- \(\text{Yb}^{2+}\) (\(Z = 70\)): \([\text{Xe}]\,4f^{14}\) (\(0\) unpaired electrons, diamagnetic).<br/>- \(\text{Lu}^{3+}\) (\(Z = 71\)): \([\text{Xe}]\,4f^{14}\) (\(0\) unpaired electrons, diamagnetic).<br/>- \(\text{La}^{2+}\) (\(Z = 57\)): \([\text{Xe}]\,5d^1\) or \(4f^1\) (\(1\) unpaired electron, paramagnetic).<br/>- \(\text{Ce}^{3+}\) (\(Z = 58\)): \([\text{Xe}]\,4f^1\) (\(1\) unpaired electron, paramagnetic).<br/>- \(\text{Yb}^{3+}\) (\(Z = 70\)): \([\text{Xe}]\,4f^{13}\) (\(1\) unpaired electron, paramagnetic).<br/>- \(\text{Lu}^{2+}\) (\(Z = 71\)): \([\text{Xe}]\,4f^{14} 6s^1\) (\(1\) unpaired electron, paramagnetic).</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the pairs of diamagnetic ions are \(\text{La}^{3+}, \text{Ce}^{4+}\) and \(\text{Yb}^{2+}, \text{Lu}^{3+}\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>कोई आयन प्रतिचुंबकीय (diamagnetic) तभी होता है जब उसके सभी इलेक्ट्रॉन युग्मित हों (शून्य अयुग्मित इलेक्ट्रॉन)। लैंथेनॉइड आयनों के लिए, \(4f^0\) और \(4f^{14}\) विन्यास में कोई अयुग्मित इलेक्ट्रॉन नहीं होता और वे प्रतिचुंबकीय होते हैं।</p><p><strong>चरण 2: इलेक्ट्रॉनिक विन्यास</strong><br/>- \(\text{La}^{3+}\) (\(Z = 57\)): \([\text{Xe}]\,4f^0\) (\(0\) अयुग्मित इलेक्ट्रॉन, प्रतिचुंबकीय)।<br/>- \(\text{Ce}^{4+}\) (\(Z = 58\)): \([\text{Xe}]\,4f^0\) (\(0\) अयुग्मित इलेक्ट्रॉन, प्रतिचुंबकीय)।<br/>- \(\text{Yb}^{2+}\) (\(Z = 70\)): \([\text{Xe}]\,4f^{14}\) (\(0\) अयुग्मित इलेक्ट्रॉन, प्रतिचुंबकीय)।<br/>- \(\text{Lu}^{3+}\) (\(Z = 71\)): \([\text{Xe}]\,4f^{14}\) (\(0\) अयुग्मित इलेक्ट्रॉन, प्रतिचुंबकीय)।<br/>- \(\text{La}^{2+}\) (\(Z = 57\)): \([\text{Xe}]\,5d^1\) या \(4f^1\) (\(1\) अयुग्मित इलेक्ट्रॉन, अनुचुंबकीय)।<br/>- \(\text{Ce}^{3+}\) (\(Z = 58\)): \([\text{Xe}]\,4f^1\) (\(1\) अयुग्मित इलेक्ट्रॉन, अनुचुंबकीय)।<br/>- \(\text{Yb}^{3+}\) (\(Z = 70\)): \([\text{Xe}]\,4f^{13}\) (\(1\) अयुग्मित इलेक्ट्रॉन, अनुचुंबकीय)।<br/>- \(\text{Lu}^{2+}\) (\(Z = 71\)): \([\text{Xe}]\,4f^{14} 6s^1\) (\(1\) अयुग्मित इलेक्ट्रॉन, अनुचुंबकीय)।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः प्रतिचुंबकीय आयनों के युग्म \(\text{La}^{3+}, \text{Ce}^{4+}\) और \(\text{Yb}^{2+}, \text{Lu}^{3+}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{La}^{3+}, \text{Ce}^{4+}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{Yb}^{2+}, \text{Lu}^{3+}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\text{La}^{2+}, \text{Ce}^{3+}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\text{Yb}^{3+}, \text{Lu}^{2+}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:d-and-f-block-elements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

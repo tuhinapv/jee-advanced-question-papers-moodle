@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2021_SECTION3_Q11 - Rolling cylinder acceleration and friction under horizontal force</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A horizontal force \(F\) is applied at the center of mass of a cylindrical object of mass \(m\) and radius \(R\), perpendicular to its axis as shown in the figure. The coefficient of friction between the object and the ground is \(\mu\). The center of mass of the object has an acceleration \(a\). The acceleration due to gravity is \(g\). Given that the object rolls without slipping, which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Cylindrical object with horizontal force F at center of mass" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A cylindrical object of mass \(m\) and radius \(R\) experiences a horizontal force \(F\) at its center of mass. The coefficient of friction with the ground is \(\mu\), and the object rolls without slipping with center-of-mass acceleration \(a\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the direction of \(F\) as positive. Static friction \(f\) acts backward at the point of contact to produce clockwise angular acceleration \(\alpha\). For pure rolling without slipping, \(a = \alpha R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Newton's second law for translation: \(F - f = ma\).<br/>Newton's second law for rotation about the center of mass: \(fR = I\alpha = k m R^2 \left(\frac{a}{R}\right) \implies f = kma\), where \(k = \frac{1}{2}\) for a solid cylinder and \(k = 1\) for a thin-walled hollow cylinder.<br/>Static friction constraint: \(f \le \mu mg\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(f = kma\) into the translational equation gives:<br/>\(F - kma = ma \implies a = \frac{F}{m(1 + k)}\).<br/>For a solid cylinder (\(k = \frac{1}{2}\)), \(a = \frac{2F}{3m}\) and \(f = \frac{1}{2}ma\). Applying \(f \le \mu mg\) yields \(\frac{1}{2}ma \le \mu mg \implies a \le 2\mu g\), so the maximum possible acceleration is \(2\mu g\).<br/>For a thin-walled hollow cylinder (\(k = 1\)), \(a = \frac{F}{m(1 + 1)} = \frac{F}{2m}\).<br/>Because \(a\) depends on \(k\), it depends on whether the cylinder is solid or hollow. Moreover, the static friction \(f = \frac{k}{1 + k}F\) is only equal to \(\mu mg\) at the verge of slipping, not always.</p><p><strong>Step 5: Check and Final Answer</strong><br/>For a solid cylinder, the maximum possible value of \(a\) is \(2\mu g\), and for a thin-walled hollow cylinder, \(a = F / 2m\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For the same \(F\), the value of \(a\) does not depend on whether the cylinder is solid or hollow</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For a solid cylinder, the maximum possible value of \(a\) is \(2\mu g\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The magnitude of the frictional force on the object due to the ground is always \(\mu mg\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For a thin-walled hollow cylinder, \(a = F / 2m\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2021_SECTION3_Q12 - Total internal reflection in two-layer slab in air</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A wide slab consisting of two media of refractive indices \(n_1\) and \(n_2\) is placed in air as shown in the figure. A ray of light is incident from medium \(n_1\) to \(n_2\) at an angle \(\theta\), where \(\sin\theta\) is slightly larger than \(1/n_1\). Take refractive index of air as \(1\). Which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Wide slab with media n1 and n2 placed in air" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Across parallel planar interfaces, Snell's law states that \(n \sin\phi\) remains invariant along the ray path, where \(n\) is the local refractive index and \(\phi\) is the angle with the normal. Here, \(n_1 \sin\theta &gt; 1\).</p><p><strong>Step 2: Evaluation of Each Case</strong><br/>If the ray were to enter air (\(n_{\text{air}} = 1\)), Snell's law would require \(1 \cdot \sin\phi_{\text{air}} = n_1 \sin\theta &gt; 1\), which is impossible. Thus, the ray can never enter air; it must undergo total internal reflection (TIR) at either the \(n_1\)-\(n_2\) interface or the \(n_2\)-air interface.<br/>When \(n_2 = n_1\), the ray reaches the \(n_2\)-air interface at angle \(\theta\) with \(n_2\sin\theta &gt; 1\), so it undergoes TIR back into the slab and does not enter air.<br/>When \(n_2 = 1\), since \(n_1\sin\theta &gt; 1 = n_2\), TIR occurs immediately at the \(n_1\)-\(n_2\) interface, reflecting the ray back into medium \(n_1\).<br/>When \(n_2 &lt; n_1\), either \(n_2 \le n_1\sin\theta\) (causing immediate TIR at the \(n_1\)-\(n_2\) interface) or \(n_2 &gt; n_1\sin\theta\) (causing refraction into \(n_2\) followed by TIR at the \(n_2\)-air interface, and then refraction back into \(n_1\)). In both subcases, the ray is finally reflected back into medium \(n_1\).<br/>When \(n_2 &gt; n_1\), the ray refracts into \(n_2\) with \(n_2\sin\theta_2 = n_1\sin\theta &gt; 1\), undergoes TIR at the \(n_2\)-air interface, and refracts back into \(n_1\) at the \(n_2\)-\(n_1\) interface.</p><p><strong>Step 3: Final Conclusion</strong><br/>The light ray is finally reflected back into the medium of refractive index \(n_1\) if \(n_2 &lt; n_1\), if \(n_2 &gt; n_1\), and if \(n_2 = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The light ray enters air if \(n_2 = n_1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The light ray is finally reflected back into the medium of refractive index \(n_1\) if \(n_2 &lt; n_1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The light ray is finally reflected back into the medium of refractive index \(n_1\) if \(n_2 &gt; n_1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The light ray is reflected back into the medium of refractive index \(n_1\) if \(n_2 = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2021_SECTION3_Q13 - Angular momentum and torque of accelerating particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(M = 0.2\text{ kg}\) is initially at rest in the \(xy\)-plane at a point (\(x = -l\), \(y = -h\)), where \(l = 10\text{ m}\) and \(h = 1\text{ m}\). The particle is accelerated at time \(t = 0\) with a constant acceleration \(a = 10\text{ m/s}^2\) along the positive \(x\)-direction. Its angular momentum and torque with respect to the origin, in SI units, are represented by \(\vec{L}\) and \(\vec{\tau}\), respectively. \(\hat{i}\), \(\hat{j}\) and \(\hat{k}\) are unit vectors along the positive \(x\), \(y\) and \(z\)-directions, respectively. If \(\hat{k} = \hat{i} \times \hat{j}\) then which of the following statement(s) is(are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass \(M = 0.2\text{ kg}\), initial velocity \(\vec{u} = \vec{0}\), initial position \(\vec{r}_0 = -10\hat{i} - 1\hat{j}\text{ m}\), and constant acceleration \(\vec{a} = 10\hat{i}\text{ m/s}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard right-handed Cartesian coordinate system with \(\hat{i} \times \hat{j} = \hat{k}\) and \(\hat{j} \times \hat{i} = -\hat{k}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinematics: \(x(t) = x_0 + \frac{1}{2}at^2\), \(\vec{v}(t) = \vec{a}t\).<br/>Torque about the origin: \(\vec{\tau} = \vec{r} \times \vec{F} = \vec{r} \times (M\vec{a})\).<br/>Angular momentum about the origin: \(\vec{L} = \vec{r} \times (M\vec{v})\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Position at time \(t\) is \(x(t) = -10 + \frac{1}{2}(10)t^2 = -10 + 5t^2\) and \(y(t) = -1\).<br/>When the particle reaches \((x = l = 10, y = -h = -1)\):<br/>\(-10 + 5t^2 = 10 \implies 5t^2 = 20 \implies t = 2\text{ s}\).<br/>The force on the particle is \(\vec{F} = M\vec{a} = 0.2 \times 10\hat{i} = 2\hat{i}\text{ N}\).<br/>At any point on the trajectory, \(\vec{r} = x\hat{i} - 1\hat{j}\), so the torque about the origin is constant:<br/>\(\vec{\tau} = (x\hat{i} - \hat{j}) \times (2\hat{i}) = -2(\hat{j} \times \hat{i}) = 2\hat{k}\text{ N}\cdot\text{m}\).<br/>Hence, \(\vec{\tau} = 2\hat{k}\) at \((l, -h)\) as well as at \((0, -h)\).<br/>At \(t = 2\text{ s}\), the velocity is \(\vec{v} = 10(2)\hat{i} = 20\hat{i}\text{ m/s}\), so the angular momentum at \((l, -h)\) is:<br/>\(\vec{L} = (10\hat{i} - \hat{j}) \times (0.2 \times 20\hat{i}) = (10\hat{i} - \hat{j}) \times (4\hat{i}) = -4(\hat{j} \times \hat{i}) = 4\hat{k}\text{ kg}\cdot\text{m}^2/\text{s}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\vec{\tau} = 2\hat{k}\) is constant, \(\vec{L} = \vec{\tau}t = (2\hat{k})(2) = 4\hat{k}\) at \(t = 2\text{ s}\), confirming the result. Thus, the particle arrives at \((l, -h)\) at \(t = 2\text{ s}\), where \(\vec{\tau} = 2\hat{k}\) and \(\vec{L} = 4\hat{k}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The particle arrives at the point (\(x = l\), \(y = -h\)) at time \(t = 2\text{ s}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{\tau} = 2\hat{k}\) when the particle passes through the point (\(x = l\), \(y = -h\))</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{L} = 4\hat{k}\) when the particle passes through the point (\(x = l\), \(y = -h\))</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\vec{\tau} = \hat{k}\) when the particle passes through the point (\(x = 0\), \(y = -h\))</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2021_SECTION3_Q14 - Wavelengths and series overlap in hydrogen spectrum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statement(s) is(are) correct about the spectrum of hydrogen atom?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The spectral lines of the hydrogen atom are described by the Rydberg formula \(\frac{1}{\lambda} = R\left(\frac{1}{n_1^2} - \frac{1}{n_2^2}\right)\), where \(R\) is the Rydberg constant and \(n_2 &gt; n_1\) are positive integers.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Lyman series corresponds to \(n_1 = 1\), Balmer series to \(n_1 = 2\), and Paschen series to \(n_1 = 3\). Longest wavelength corresponds to \(n_2 = n_1 + 1\), and shortest wavelength (series limit) corresponds to \(n_2 \to \infty\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\lambda_{\max}(n_1) = \frac{1}{R}\left(\frac{n_1^2 (n_1 + 1)^2}{2n_1 + 1}\right)\) and \(\lambda_{\min}(n_1) = \frac{n_1^2}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the Balmer series (\(n_1 = 2\)):<br/>\(\lambda_{\max, B} = \frac{1}{R\left(\frac{1}{4} - \frac{1}{9}\right)} = \frac{36}{5R}\) and \(\lambda_{\min, B} = \frac{4}{R}\).<br/>Their ratio is \(\frac{\lambda_{\max, B}}{\lambda_{\min, B}} = \frac{36/5R}{4/R} = \frac{9}{5}\).<br/>For the Paschen series (\(n_1 = 3\)), the shortest wavelength is \(\lambda_{\min, P} = \frac{9}{R}\). Since \(\lambda_{\max, B} = \frac{7.2}{R} &lt; \frac{9}{R} = \lambda_{\min, P}\), the Balmer and Paschen series do not overlap.<br/>For the Lyman series (\(n_1 = 1\)), the shortest wavelength is \(\lambda_0 = \frac{1}{R}\). A general wavelength in the Lyman series (\(n_2 = m \ge 2\)) satisfies \(\frac{1}{\lambda} = \frac{1}{\lambda_0}\left(1 - \frac{1}{m^2}\right) \implies \lambda = \left(\frac{m^2}{m^2 - 1}\right)\lambda_0 = \left(1 + \frac{1}{m^2 - 1}\right)\lambda_0\), not \(\left(1 + \frac{1}{m^2}\right)\lambda_0\).<br/>Finally, the longest wavelength in the Lyman series is \(\lambda_{\max, L} = \frac{4}{3R} \approx \frac{1.33}{R}\), which is strictly less than \(\lambda_{\min, B} = \frac{4}{R}\). Thus, the Lyman and Balmer series do not overlap.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The ratio of the longest to shortest wavelength in the Balmer series is \(9/5\), and the wavelength ranges of the Lyman and Balmer series do not overlap.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The ratio of the longest wavelength to the shortest wavelength in Balmer series is \(9/5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>There is an overlap between the wavelength ranges of Balmer and Paschen series</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The wavelengths of Lyman series are given by \(\left(1 + \frac{1}{m^2}\right)\lambda_0\), where \(\lambda_0\) is the shortest wavelength of Lyman series and \(m\) is an integer</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The wavelength ranges of Lyman and Balmer series do not overlap</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2021_SECTION3_Q15 - Maximum current and charge in moving rod RC circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A long straight wire carries a current, \(I = 2\text{ ampere}\). A semi-circular conducting rod is placed beside it on two conducting parallel rails of negligible resistance. Both the rails are parallel to the wire. The wire, the rod and the rails lie in the same horizontal plane, as shown in the figure. Two ends of the semi-circular rod are at distances \(1\text{ cm}\) and \(4\text{ cm}\) from the wire. At time \(t = 0\), the rod starts moving on the rails with a speed \(v = 3.0\text{ m/s}\) (see the figure).</p><p>A resistor \(R = 1.4\ \Omega\) and a capacitor \(C_o = 5.0\ \mu\text{F}\) are connected in series between the rails. At time \(t = 0\), \(C_o\) is uncharged. Which of the following statement(s) is(are) correct? [\(\mu_0 = 4\pi \times 10^{-7}\text{ SI units}\). Take \(\ln 2 = 0.7\)]</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Semi-circular conducting rod moving on rails beside current-carrying wire" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Current in the long straight wire is \(I = 2\text{ A}\). The semi-circular rod spans radial distances \(r_1 = 1\text{ cm} = 0.01\text{ m}\) to \(r_2 = 4\text{ cm} = 0.04\text{ m}\) and moves parallel to the wire at speed \(v = 3.0\text{ m/s}\). Circuit parameters are \(R = 1.4\ \Omega\) and \(C_o = 5.0\ \mu\text{F} = 5.0 \times 10^{-6}\text{ F}\), with \(C_o\) initially uncharged.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The magnetic field from the wire is perpendicular to the plane of the rails and depends only on the radial distance \(r\) from the wire. Because the rod moves parallel to the wire, the induced motional EMF \(\mathcal{E}\) is constant in time.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field of a long straight wire: \(B(r) = \frac{\mu_0 I}{2\pi r}\).<br/>Motional EMF across the rod: \(\mathcal{E} = \int_{r_1}^{r_2} B(r) v \, dr = \frac{\mu_0 I v}{2\pi} \ln\left(\frac{r_2}{r_1}\right)\).<br/>In a series \(RC_o\) circuit driven by constant EMF \(\mathcal{E}\) with an initially uncharged capacitor, \(I_{\max} = \frac{\mathcal{E}}{R}\) (at \(t = 0\)) and \(q_{\max} = C_o \mathcal{E}\) (as \(t \to \infty\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the induced EMF:<br/>\(\mathcal{E} = \frac{4\pi \times 10^{-7} \times 2 \times 3.0}{2\pi} \ln\left(\frac{4}{1}\right) = (1.2 \times 10^{-6}) \times (2\ln 2) = 1.2 \times 10^{-6} \times 1.4 = 1.68 \times 10^{-6}\text{ V}\).<br/>Calculate the maximum current through \(R\):<br/>\(I_{\max} = \frac{\mathcal{E}}{R} = \frac{1.68 \times 10^{-6}\text{ V}}{1.4\ \Omega} = 1.2 \times 10^{-6}\text{ A}\).<br/>Calculate the maximum charge on capacitor \(C_o\):<br/>\(q_{\max} = C_o \mathcal{E} = (5.0 \times 10^{-6}\text{ F}) \times (1.68 \times 10^{-6}\text{ V}) = 8.4 \times 10^{-12}\text{ C}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both orders of magnitude are consistent with microvolt-level motional EMF across centimeter-scale rails. The maximum current through \(R\) is \(1.2 \times 10^{-6}\text{ ampere}\) and the maximum charge on capacitor \(C_o\) is \(8.4 \times 10^{-12}\text{ coulomb}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Maximum current through \(R\) is \(1.2 \times 10^{-6}\text{ ampere}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Maximum current through \(R\) is \(3.8 \times 10^{-6}\text{ ampere}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Maximum charge on capacitor \(C_o\) is \(8.4 \times 10^{-12}\text{ coulomb}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Maximum charge on capacitor \(C_o\) is \(2.4 \times 10^{-12}\text{ coulomb}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2021_SECTION3_Q16 - Pressure difference in accelerating water-filled tube on incline</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A cylindrical tube, with its base as shown in the figure, is filled with water. It is moving down with a constant acceleration \(a\) along a fixed inclined plane with angle \(\theta = 45^\circ\). \(P_1\) and \(P_2\) are pressures at points 1 and 2, respectively, located at the base of the tube. Let \(\beta = (P_1 - P_2)/(\rho gd)\), where \(\rho\) is density of water, \(d\) is the inner diameter of the tube and \(g\) is the acceleration due to gravity. Which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Water-filled cylindrical tube sliding down a 45 degree inclined plane" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A vertical cylindrical tube of inner diameter \(d\) filled with water of density \(\rho\) slides down a \(45^\circ\) inclined plane with constant acceleration \(a\). Points 1 and 2 lie at the lower and upper ends of the inclined base of the tube, respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Work in the non-inertial reference frame of the tube. The effective gravitational acceleration is \(\vec{g}_{\text{eff}} = \vec{g} - \vec{a}\). The distance along the incline from point 2 to point 1 is \(L = \frac{d}{\cos 45^\circ} = d\sqrt{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In hydrostatic equilibrium within an accelerating frame, the pressure difference between two points separated by displacement \(\Delta\vec{r}\) is \(\Delta P = \rho \, \vec{g}_{\text{eff}} \cdot \Delta\vec{r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The component of \(\vec{g}_{\text{eff}} = \vec{g} - \vec{a}\) along the incline (directed from point 2 toward point 1) is:<br/>\(g_{\text{eff},\parallel} = g\sin 45^\circ - a = \frac{g}{\sqrt{2}} - a\).<br/>Multiplying by \(\rho\) and the separation \(L = d\sqrt{2}\) along the incline gives:<br/>\(P_1 - P_2 = \rho \left(\frac{g}{\sqrt{2}} - a\right)(d\sqrt{2}) = \rho d(g - a\sqrt{2})\).<br/>Therefore, the dimensionless parameter \(\beta\) is:<br/>\(\beta = \frac{P_1 - P_2}{\rho g d} = 1 - \frac{a\sqrt{2}}{g}\).<br/>Evaluating \(\beta\) for the two given accelerations:<br/>When \(a = \frac{g}{\sqrt{2}}\), \(\beta = 1 - \frac{(g/\sqrt{2})\sqrt{2}}{g} = 1 - 1 = 0\).<br/>When \(a = \frac{g}{2}\), \(\beta = 1 - \frac{(g/2)\sqrt{2}}{g} = 1 - \frac{1}{\sqrt{2}} = \frac{\sqrt{2} - 1}{\sqrt{2}}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(a = g\sin 45^\circ = g/\sqrt{2}\) (free frictionless slide down the incline), the free surface of water is parallel to the incline, so points 1 and 2 lie on an isobar (\(\beta = 0\)), confirming the formula. Thus, \(\beta = 0\) when \(a = g/\sqrt{2}\), and \(\beta = \frac{\sqrt{2}-1}{\sqrt{2}}\) when \(a = g/2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\beta = 0\) when \(a = g/\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\beta &gt; 0\) when \(a = g/\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\beta = \frac{\sqrt{2}-1}{\sqrt{2}}\) when \(a = g/2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\beta = \frac{1}{\sqrt{2}}\) when \(a = g/2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION4_Q17 - Ratio of orbital radii of sulfur ion and alpha particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An \(\alpha\)-particle (mass \(4\text{ amu}\)) and a singly charged sulfur ion (mass \(32\text{ amu}\)) are initially at rest. They are accelerated through a potential \(V\) and then allowed to pass into a region of uniform magnetic field which is normal to the velocities of the particles. Within this region, the \(\alpha\)-particle and the sulfur ion move in circular orbits of radii \(r_{\alpha}\) and \(r_{S}\), respectively. The ratio \((r_{S}/r_{\alpha})\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For the \(\alpha\)-particle: mass \(m_\alpha = 4\text{ amu}\), charge \(q_\alpha = 2e\). For the singly charged sulfur ion: mass \(m_S = 32\text{ amu}\), charge \(q_S = 1e\). Both are accelerated from rest through the same potential difference \(V\) and enter the same uniform perpendicular magnetic field \(B\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Relativistic effects are negligible. Magnetic force provides the centripetal force for uniform circular motion.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinetic energy gained: \(K = \frac{p^2}{2m} = qV \implies p = \sqrt{2mqV}\).<br/>Radius of circular orbit in magnetic field: \(r = \frac{p}{qB} = \frac{1}{B}\sqrt{\frac{2mV}{q}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(V\) and \(B\) are identical for both particles, the radius scales as \(r \propto \sqrt{\frac{m}{q}}\).<br/>Taking the ratio of the radii:<br/>\(\frac{r_S}{r_\alpha} = \sqrt{\frac{m_S / q_S}{m_\alpha / q_\alpha}} = \sqrt{\frac{32 / 1}{4 / 2}} = \sqrt{\frac{32}{2}} = \sqrt{16} = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The sulfur ion has \(8\) times the mass and half the charge of the \(\alpha\)-particle, giving \(16\) times the mass-to-charge ratio and hence \(\sqrt{16} = 4\) times the radius. The ratio \((r_S/r_\alpha)\) is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION4_Q18 - Total angular momentum of rotating rod and pivoted disc</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin rod of mass \(M\) and length \(a\) is free to rotate in horizontal plane about a fixed vertical axis passing through point O. A thin circular disc of mass \(M\) and of radius \(a/4\) is pivoted on this rod with its center at a distance \(a/4\) from the free end so that it can rotate freely about its vertical axis, as shown in the figure. Assume that both the rod and the disc have uniform density and they remain horizontal during the motion. An outside stationary observer finds the rod rotating with an angular velocity \(\Omega\) and the disc rotating about its vertical axis with angular velocity \(4\Omega\). The total angular momentum of the system about the point O is \(\left(\frac{Ma^{2}\Omega}{48}\right)n\).</p><p>The value of \(n\) is ____.</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Thin rod rotating about O with pivoted circular disc" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Thin uniform rod of mass \(M\) and length \(a\) rotates about one end O with angular velocity \(\Omega\). Thin uniform circular disc of mass \(M\) and radius \(R = a/4\) has its center at distance \(d = a - \frac{a}{4} = \frac{3a}{4}\) from O, and rotates about its own vertical axis at \(4\Omega\) as seen by an outside stationary observer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>From the figure, both the rod's rotation about O and the disc's rotation about its center are in the same sense (counter-clockwise when viewed from above), so their angular momentum vectors point in the same upward vertical direction.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Moment of inertia of a rod about one end: \(I_{\text{rod}} = \frac{1}{3}Ma^2\).<br/>Moment of inertia of a disc about its central vertical axis: \(I_{\text{disc, CM}} = \frac{1}{2}MR^2\).<br/>Total angular momentum of a rigid body about O: \(\vec{L}_O = \vec{L}_{\text{orbital of CM}} + \vec{L}_{\text{spin about CM}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Angular momentum of the rod about O:<br/>\(L_{\text{rod}} = \frac{1}{3}Ma^2\Omega\).<br/>Orbital angular momentum of the disc's center of mass about O (moving in a circle of radius \(d = \frac{3a}{4}\) at angular speed \(\Omega\)):<br/>\(L_{\text{orbital}} = M d^2 \Omega = M\left(\frac{3a}{4}\right)^2\Omega = \frac{9}{16}Ma^2\Omega\).<br/>Spin angular momentum of the disc about its center of mass:<br/>\(L_{\text{spin}} = I_{\text{disc, CM}}(4\Omega) = \frac{1}{2}M\left(\frac{a}{4}\right)^2(4\Omega) = \frac{1}{8}Ma^2\Omega\).<br/>Summing all three contributions:<br/>\(L_{\text{total}} = \left(\frac{1}{3} + \frac{9}{16} + \frac{1}{8}\right)Ma^2\Omega = \left(\frac{16 + 27 + 6}{48}\right)Ma^2\Omega = \frac{49}{48}Ma^2\Omega\).<br/>Comparing with \(\left(\frac{Ma^2\Omega}{48}\right)n\), we get \(n = 49\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each term is positive and has units of \(Ma^2\Omega\). The value of \(n\) is \(49\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>49</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

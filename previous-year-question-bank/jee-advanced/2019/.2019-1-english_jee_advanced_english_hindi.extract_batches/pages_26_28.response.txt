@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q12 - Line perpendicular to and intersecting two given lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(L_1\) and \(L_2\) denote the lines</p>
+\[ \vec{r} = \hat{i} + \lambda (-\hat{i} + 2\hat{j} + 2\hat{k}), \quad \lambda \in \mathbb{R} \quad \text{and} \]
+\[ \vec{r} = \mu (2\hat{i} - \hat{j} + 2\hat{k}), \quad \mu \in \mathbb{R} \]
+<p>respectively. If \(L_3\) is a line which is perpendicular to both \(L_1\) and \(L_2\) and cuts both of them, then which of the following options describe(s) \(L_3\)?</p>
+<hr/>
+<p>माना \(L_1\) और \(L_2\) क्रमशः रेखाओं</p>
+\[ \vec{r} = \hat{i} + \lambda (-\hat{i} + 2\hat{j} + 2\hat{k}), \quad \lambda \in \mathbb{R} \quad \text{और} \]
+\[ \vec{r} = \mu (2\hat{i} - \hat{j} + 2\hat{k}), \quad \mu \in \mathbb{R} \]
+<p>को निरूपित करती हैं। यदि \(L_3\) एक ऐसी रेखा है जो \(L_1\) और \(L_2\) दोनों के लंबवत है और दोनों को काटती है, तो निम्नलिखित में से कौन-सा/कौन-से विकल्प \(L_3\) को निरूपित करता है / करते हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The vector equations of lines \(L_1\) and \(L_2\) are \(\vec{r} = \hat{i} + \lambda(-\hat{i} + 2\hat{j} + 2\hat{k})\) and \(\vec{r} = \mu(2\hat{i} - \hat{j} + 2\hat{k})\), where \(\lambda, \mu \in \mathbb{R}\). Line \(L_3\) is perpendicular to both \(L_1\) and \(L_2\) and intersects both lines.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P_1\) be the point of intersection of \(L_3\) with \(L_1\) corresponding to parameter \(\lambda\), and \(P_2\) be the point of intersection of \(L_3\) with \(L_2\) corresponding to parameter \(\mu\). Any vector along \(L_3\) is parallel to \(\overrightarrow{P_1P_2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A line perpendicular to two non-parallel lines with direction vectors \(\vec{d}_1\) and \(\vec{d}_2\) has direction vector parallel to \(\vec{d}_1 \times \vec{d}_2\). A line passing through a point with position vector \(\vec{a}\) and direction vector \(\vec{d}\) is given by \(\vec{r} = \vec{a} + t\vec{d}\), \(t \in \mathbb{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here, \(\vec{d}_1 = -\hat{i} + 2\hat{j} + 2\hat{k}\) and \(\vec{d}_2 = 2\hat{i} - \hat{j} + 2\hat{k}\). Computing the cross product:
+\[ \vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & 2 & 2 \\ 2 & -1 & 2 \end{vmatrix} = (4 + 2)\hat{i} - (-2 - 4)\hat{j} + (1 - 4)\hat{k} = 6\hat{i} + 6\hat{j} - 3\hat{k} = 3(2\hat{i} + 2\hat{j} - \hat{k}) \]
+Thus, the direction vector of \(L_3\) is \(\vec{d}_3 = 2\hat{i} + 2\hat{j} - \hat{k}\).<br/>
+The position vectors of \(P_1\) and \(P_2\) are \(\vec{p}_1 = (1 - \lambda)\hat{i} + 2\lambda\hat{j} + 2\lambda\hat{k}\) and \(\vec{p}_2 = 2\mu\hat{i} - \mu\hat{j} + 2\mu\hat{k}\).<br/>
+Since \(\overrightarrow{P_1P_2} = k\vec{d}_3\) for some scalar \(k\):
+\[ (2\mu - 1 + \lambda)\hat{i} + (-\mu - 2\lambda)\hat{j} + (2\mu - 2\lambda)\hat{k} = k(2\hat{i} + 2\hat{j} - \hat{k}) \]
+Comparing components:<br/>
+(1) \(\lambda + 2\mu - 1 = 2k\)<br/>
+(2) \(-2\lambda - \mu = 2k\)<br/>
+(3) \(-2\lambda + 2\mu = -k\)<br/>
+From (1) and (2): \(\lambda + 2\mu - 1 = -2\lambda - \mu \implies 3\lambda + 3\mu = 1 \implies \lambda + \mu = \frac{1}{3}\).<br/>
+From (2) and (3): \(-2\lambda - \mu = 2(2\lambda - 2\mu) = 4\lambda - 4\mu \implies 3\mu = 6\lambda \implies \mu = 2\lambda\).<br/>
+Substituting \(\mu = 2\lambda\) into \(\lambda + \mu = \frac{1}{3}\) gives \(3\lambda = \frac{1}{3} \implies \lambda = \frac{1}{9}\) and \(\mu = \frac{2}{9}\).<br/>
+Therefore, \(\vec{p}_1 = \frac{8}{9}\hat{i} + \frac{2}{9}\hat{j} + \frac{2}{9}\hat{k} = \frac{2}{9}(4\hat{i} + \hat{j} + \hat{k})\) and \(\vec{p}_2 = \frac{4}{9}\hat{i} - \frac{2}{9}\hat{j} + \frac{4}{9}\hat{k} = \frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k})\).<br/>
+Also, the midpoint of \(P_1P_2\) lies on \(L_3\) and has position vector \(\frac{\vec{p}_1 + \vec{p}_2}{2} = \frac{1}{2}\left(\frac{12}{9}\hat{i} + 0\hat{j} + \frac{6}{9}\hat{k}\right) = \frac{1}{3}(2\hat{i} + \hat{k})\).<br/>
+For the origin \((0,0,0)\), \(\vec{0} - \vec{p}_1 = -\frac{2}{9}(4\hat{i} + \hat{j} + \hat{k})\), which is not parallel to \(2\hat{i} + 2\hat{j} - \hat{k}\), so the origin does not lie on \(L_3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each of \(\frac{2}{9}(4\hat{i} + \hat{j} + \hat{k})\), \(\frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k})\), and \(\frac{1}{3}(2\hat{i} + \hat{k})\) lies on \(L_3\), and the direction vector is \(2\hat{i} + 2\hat{j} - \hat{k}\). Hence, \(L_3\) is described by \(\vec{r} = \frac{2}{9}(4\hat{i} + \hat{j} + \hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), \(\vec{r} = \frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), and \(\vec{r} = \frac{1}{3}(2\hat{i} + \hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), \(t \in \mathbb{R}\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>रेखाओं \(L_1\) और \(L_2\) के सदिश समीकरण क्रमशः \(\vec{r} = \hat{i} + \lambda(-\hat{i} + 2\hat{j} + 2\hat{k})\) और \(\vec{r} = \mu(2\hat{i} - \hat{j} + 2\hat{k})\) हैं, जहाँ \(\lambda, \mu \in \mathbb{R}\)। रेखा \(L_3\) दोनों रेखाओं \(L_1\) और \(L_2\) के लंबवत है और दोनों को प्रतिच्छेद करती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(P_1\) रेखा \(L_3\) और \(L_1\) का प्रतिच्छेद बिंदु है (प्राचल \(\lambda\) के संगत), तथा \(P_2\) रेखा \(L_3\) और \(L_2\) का प्रतिच्छेद बिंदु है (प्राचल \(\mu\) के संगत)। रेखा \(L_3\) के अनुदिश कोई भी सदिश \(\overrightarrow{P_1P_2}\) के समांतर होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दो असमांतर रेखाओं, जिनके दिक्-सदिश \(\vec{d}_1\) और \(\vec{d}_2\) हैं, के लंबवत रेखा का दिक्-सदिश \(\vec{d}_1 \times \vec{d}_2\) के समांतर होता है। स्थिति सदिश \(\vec{a}\) वाले बिंदु से गुजरने वाली तथा दिक्-सदिश \(\vec{d}\) वाली रेखा का समीकरण \(\vec{r} = \vec{a} + t\vec{d}\), \(t \in \mathbb{R}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>यहाँ \(\vec{d}_1 = -\hat{i} + 2\hat{j} + 2\hat{k}\) और \(\vec{d}_2 = 2\hat{i} - \hat{j} + 2\hat{k}\) हैं। सदिश गुणनफल ज्ञात करने पर:
+\[ \vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & 2 & 2 \\ 2 & -1 & 2 \end{vmatrix} = 6\hat{i} + 6\hat{j} - 3\hat{k} = 3(2\hat{i} + 2\hat{j} - \hat{k}) \]
+अतः \(L_3\) का दिक्-सदिश \(\vec{d}_3 = 2\hat{i} + 2\hat{j} - \hat{k}\) है।<br/>
+\(P_1\) और \(P_2\) के स्थिति सदिश \(\vec{p}_1 = (1 - \lambda)\hat{i} + 2\lambda\hat{j} + 2\lambda\hat{k}\) और \(\vec{p}_2 = 2\mu\hat{i} - \mu\hat{j} + 2\mu\hat{k}\) हैं।<br/>
+चूँकि किसी अदिश \(k\) के लिए \(\overrightarrow{P_1P_2} = k\vec{d}_3\):
+\[ (2\mu - 1 + \lambda)\hat{i} + (-\mu - 2\lambda)\hat{j} + (2\mu - 2\lambda)\hat{k} = k(2\hat{i} + 2\hat{j} - \hat{k}) \]
+घटकों की तुलना करने पर:<br/>
+(1) \(\lambda + 2\mu - 1 = 2k\)<br/>
+(2) \(-2\lambda - \mu = 2k\)<br/>
+(3) \(-2\lambda + 2\mu = -k\)<br/>
+(1) और (2) से: \(\lambda + 2\mu - 1 = -2\lambda - \mu \implies \lambda + \mu = \frac{1}{3}\)।<br/>
+(2) और (3) से: \(-2\lambda - \mu = 4\lambda - 4\mu \implies \mu = 2\lambda\)।<br/>
+\(\mu = 2\lambda\) रखने पर \(3\lambda = \frac{1}{3} \implies \lambda = \frac{1}{9}\) और \(\mu = \frac{2}{9}\) प्राप्त होता है।<br/>
+अतः \(\vec{p}_1 = \frac{2}{9}(4\hat{i} + \hat{j} + \hat{k})\) तथा \(\vec{p}_2 = \frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k})\) हैं।<br/>
+\(P_1P_2\) का मध्य-बिंदु भी \(L_3\) पर स्थित है, जिसका स्थिति सदिश \(\frac{\vec{p}_1 + \vec{p}_2}{2} = \frac{1}{3}(2\hat{i} + \hat{k})\) है।<br/>
+मूलबिंदु \((0,0,0)\) के लिए \(\vec{0} - \vec{p}_1 = -\frac{2}{9}(4\hat{i} + \hat{j} + \hat{k})\), जो \(2\hat{i} + 2\hat{j} - \hat{k}\) के समांतर नहीं है, इसलिए मूलबिंदु \(L_3\) पर स्थित नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>बिंदु \(\frac{2}{9}(4\hat{i} + \hat{j} + \hat{k})\), \(\frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k})\), और \(\frac{1}{3}(2\hat{i} + \hat{k})\) सभी \(L_3\) पर स्थित हैं तथा दिक्-सदिश \(2\hat{i} + 2\hat{j} - \hat{k}\) है। अतः \(L_3\) को \(\vec{r} = \frac{2}{9}(4\hat{i} + \hat{j} + \hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), \(\vec{r} = \frac{2}{9}(2\hat{i} - \hat{j} + 2\hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), तथा \(\vec{r} = \frac{1}{3}(2\hat{i} + \hat{k}) + t(2\hat{i} + 2\hat{j} - \hat{k})\), \(t \in \mathbb{R}\) द्वारा निरूपित किया जाता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\vec{r} = \frac{2}{9}\big(4\hat{i} +\hat{j} +\hat{k}\big) + t\big(2\hat{i} +2\hat{j} -\hat{k}\big), \ t\in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\vec{r} = \frac{2}{9}\big(2\hat{i} -\hat{j} +2\hat{k}\big) + t\big(2\hat{i} +2\hat{j} -\hat{k}\big), \ t\in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\vec{r} = \frac{1}{3}\big(2\hat{i} +\hat{k}\big) + t\big(2\hat{i} +2\hat{j} -\hat{k}\big), \ t\in \mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\vec{r} = t(2\hat{i} + 2\hat{j} - \hat{k}), \ t \in \mathbb{R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q13 - Minimum modulus squared with cube roots of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\omega \neq 1\) be a cube root of unity. Then the minimum of the set</p>
+\[ \{|a + b\omega + c\omega^2|^2 : a, b, c \text{ distinct non-zero integers}\} \]
+<p>equals ___</p>
+<hr/>
+<p>माना \(\omega \neq 1\) इकाई का एक घनमूल है। तब समुच्चय</p>
+\[ \{|a + b\omega + c\omega^2|^2 : a, b, c \text{ भिन्न शून्येतर पूर्णांक हैं}\} \]
+<p>का न्यूनतम मान ___ के बराबर है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\omega \neq 1\) is a non-real cube root of unity, and \(a, b, c\) are distinct non-zero integers. We need to find the minimum value of \(|a + b\omega + c\omega^2|^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b, c\) are real integers, the complex conjugate of \(a + b\omega + c\omega^2\) is \(a + b\bar{\omega} + c\bar{\omega}^2 = a + b\omega^2 + c\omega\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a non-real cube root of unity \(\omega\), we have \(\omega^3 = 1\), \(1 + \omega + \omega^2 = 0\), and \(|z|^2 = z\bar{z}\). Using these identities:
+\[ |a + b\omega + c\omega^2|^2 = (a + b\omega + c\omega^2)(a + b\omega^2 + c\omega) = a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right] \]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(a, b, c\) are distinct integers, the absolute differences \(|a - b|\), \(|b - c|\), and \(|c - a|\) are all positive integers. Without loss of generality, assume \(a &lt; b &lt; c\). Then \(b - a \ge 1\), \(c - b \ge 1\), and \(c - a = (c - b) + (b - a) \ge 2\).<br/>
+Therefore:
+\[ |a + b\omega + c\omega^2|^2 = \frac{1}{2}\left[(b - a)^2 + (c - b)^2 + (c - a)^2\right] \ge \frac{1}{2}(1^2 + 1^2 + 2^2) = \frac{6}{2} = 3 \]
+Equality holds when \(b - a = 1\) and \(c - b = 1\), i.e., \(a, b, c\) are three consecutive non-zero integers, such as \(a = 1, b = 2, c = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 1, b = 2, c = 3\), all three are distinct non-zero integers, and \(\frac{1}{2}[(1-2)^2 + (2-3)^2 + (3-1)^2] = \frac{1}{2}(1 + 1 + 4) = 3\). Thus, the minimum value is \(3\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(\omega \neq 1\) इकाई का एक अवास्तविक घनमूल है, और \(a, b, c\) भिन्न शून्येतर पूर्णांक हैं। हमें \(|a + b\omega + c\omega^2|^2\) का न्यूनतम मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(a, b, c\) वास्तविक पूर्णांक हैं, इसलिए \(a + b\omega + c\omega^2\) का संयुग्मी \(a + b\bar{\omega} + c\bar{\omega}^2 = a + b\omega^2 + c\omega\) होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>इकाई के अवास्तविक घनमूल \(\omega\) के लिए \(\omega^3 = 1\), \(1 + \omega + \omega^2 = 0\), और \(|z|^2 = z\bar{z}\) होता है। इन सर्वसमिकाओं का उपयोग करने पर:
+\[ |a + b\omega + c\omega^2|^2 = (a + b\omega + c\omega^2)(a + b\omega^2 + c\omega) = a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right] \]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(a, b, c\) भिन्न पूर्णांक हैं, इसलिए \(|a - b|\), \(|b - c|\), और \(|c - a|\) सभी धनात्मक पूर्णांक हैं। व्यापकता के बिना मान लें कि \(a &lt; b &lt; c\)। तब \(b - a \ge 1\), \(c - b \ge 1\), और \(c - a = (c - b) + (b - a) \ge 2\) होगा।<br/>
+अतः:
+\[ |a + b\omega + c\omega^2|^2 = \frac{1}{2}\left[(b - a)^2 + (c - b)^2 + (c - a)^2\right] \ge \frac{1}{2}(1^2 + 1^2 + 2^2) = \frac{6}{2} = 3 \]
+समता तब प्राप्त होती है जब \(b - a = 1\) और \(c - b = 1\), अर्थात् \(a, b, c\) तीन क्रमागत शून्येतर पूर्णांक हों, जैसे \(a = 1, b = 2, c = 3\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = 1, b = 2, c = 3\) लेने पर तीनों भिन्न शून्येतर पूर्णांक हैं, और \(\frac{1}{2}[(1-2)^2 + (2-3)^2 + (3-1)^2] = \frac{1}{2}(1 + 1 + 4) = 3\)। अतः न्यूनतम मान \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q14 - Intersection of three infinite arithmetic progressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(AP(a; d)\) denote the set of all the terms of an infinite arithmetic progression with first term \(a\) and common difference \(d &gt; 0\). If</p>
+\[ AP(1; 3) \cap AP(2; 5) \cap AP(3; 7) = AP(a; d) \]
+<p>then \(a + d\) equals ___</p>
+<hr/>
+<p>माना \(AP(a; d)\) प्रथम पद \(a\) और सार्व अंतर \(d &gt; 0\) वाली एक अनंत समांतर श्रेढ़ी के सभी पदों के समुच्चय को निरूपित करता है। यदि</p>
+\[ AP(1; 3) \cap AP(2; 5) \cap AP(3; 7) = AP(a; d) \]
+<p>तब \(a + d\) का मान ___ के बराबर है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(AP(a; d)\) is the set of all terms of an infinite arithmetic progression \(\{a + nd : n \in \mathbb{Z}_{\ge 0}\}\) with \(d &gt; 0\). We are given \(AP(1; 3) \cap AP(2; 5) \cap AP(3; 7) = AP(a; d)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An integer \(x\) belongs to \(AP(a_i; d_i)\) if and only if \(x \ge a_i\) and \(x \equiv a_i \pmod{d_i}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Chinese Remainder Theorem, since \(3, 5, 7\) are pairwise coprime, the system of congruences \(x \equiv 1 \pmod 3\), \(x \equiv 2 \pmod 5\), \(x \equiv 3 \pmod 7\) has a unique solution modulo \(\operatorname{lcm}(3, 5, 7) = 3 \times 5 \times 7 = 105\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The common difference of the intersection is \(d = \operatorname{lcm}(3, 5, 7) = 105\).<br/>
+We need the smallest integer \(a \ge \max(1, 2, 3) = 3\) satisfying:<br/>
+\(a \equiv 1 \pmod 3\)<br/>
+\(a \equiv 2 \pmod 5\)<br/>
+\(a \equiv 3 \pmod 7\)<br/>
+From \(a \equiv 3 \pmod 7\), the possible values are \(3, 10, 17, 24, 31, 38, 45, 52, \dots\).<br/>
+Checking \(a \equiv 2 \pmod 5\) (units digit 2 or 7) narrows this to \(17, 52, \dots\).<br/>
+Checking \(a \equiv 1 \pmod 3\): \(17 \equiv 2 \pmod 3\) (fails), while \(52 = 3 \times 17 + 1 \equiv 1 \pmod 3\) (satisfies).<br/>
+Also \(52 = 5 \times 10 + 2 \equiv 2 \pmod 5\) and \(52 = 7 \times 7 + 3 \equiv 3 \pmod 7\).<br/>
+Thus, the first term of the intersection is \(a = 52\) and the common difference is \(d = 105\).<br/>
+Therefore, \(a + d = 52 + 105 = 157\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(52 \in AP(1; 3)\) since \(52 = 1 + 17 \times 3\), \(52 \in AP(2; 5)\) since \(52 = 2 + 10 \times 5\), and \(52 \in AP(3; 7)\) since \(52 = 3 + 7 \times 7\). No smaller positive integer satisfies all three congruences. Hence, \(a + d = 157\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(AP(a; d)\), प्रथम पद \(a\) और सार्व अंतर \(d &gt; 0\) वाली अनंत समांतर श्रेढ़ी \(\{a + nd : n \in \mathbb{Z}_{\ge 0}\}\) के सभी पदों का समुच्चय है। हमें \(AP(1; 3) \cap AP(2; 5) \cap AP(3; 7) = AP(a; d)\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई पूर्णांक \(x\) समुच्चय \(AP(a_i; d_i)\) में तभी होगा जब \(x \ge a_i\) और \(x \equiv a_i \pmod{d_i}\) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>चीनी शेषफल प्रमेय (Chinese Remainder Theorem) के अनुसार, चूँकि \(3, 5, 7\) परस्पर सह-अभाज्य हैं, इसलिए समशेषताओं के निकाय \(x \equiv 1 \pmod 3\), \(x \equiv 2 \pmod 5\), \(x \equiv 3 \pmod 7\) का मापांक \(\operatorname{lcm}(3, 5, 7) = 3 \times 5 \times 7 = 105\) के सापेक्ष एक अद्वितीय हल होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वनिष्ठ समांतर श्रेढ़ी का सार्व अंतर \(d = \operatorname{lcm}(3, 5, 7) = 105\) है।<br/>
+हमें सबसे छोटा पूर्णांक \(a \ge \max(1, 2, 3) = 3\) ज्ञात करना है जो निम्न को संतुष्ट करे:<br/>
+\(a \equiv 1 \pmod 3\)<br/>
+\(a \equiv 2 \pmod 5\)<br/>
+\(a \equiv 3 \pmod 7\)<br/>
+\(a \equiv 3 \pmod 7\) से संभावित मान \(3, 10, 17, 24, 31, 38, 45, 52, \dots\) हैं।<br/>
+\(a \equiv 2 \pmod 5\) (इकाई का अंक 2 या 7) की जाँच करने पर \(17, 52, \dots\) प्राप्त होते हैं।<br/>
+\(a \equiv 1 \pmod 3\) की जाँच करने पर: \(17 \equiv 2 \pmod 3\) (असफल), जबकि \(52 = 3 \times 17 + 1 \equiv 1 \pmod 3\) (सफल)।<br/>
+साथ ही \(52 = 5 \times 10 + 2 \equiv 2 \pmod 5\) और \(52 = 7 \times 7 + 3 \equiv 3 \pmod 7\)।<br/>
+अतः सर्वनिष्ठ श्रेढ़ी का प्रथम पद \(a = 52\) और सार्व अंतर \(d = 105\) है।<br/>
+इसलिए, \(a + d = 52 + 105 = 157\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(52 = 1 + 17 \times 3 \in AP(1; 3)\), \(52 = 2 + 10 \times 5 \in AP(2; 5)\), और \(52 = 3 + 7 \times 7 \in AP(3; 7)\) है। इससे छोटा कोई भी धनात्मक पूर्णांक तीनों शर्तों को संतुष्ट नहीं करता। अतः \(a + d = 157\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>157</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q15 - Conditional probability of singular binary matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the sample space of all \(3 \times 3\) matrices with entries from the set \(\{0, 1\}\). Let the events \(E_1\) and \(E_2\) be given by</p>
+\[ E_1 = \{A \in S : \det A = 0\} \quad \text{and} \]
+\[ E_2 = \{A \in S : \text{sum of entries of } A \text{ is } 7\}. \]
+<p>If a matrix is chosen at random from \(S\), then the conditional probability \(P(E_1|E_2)\) equals ___</p>
+<hr/>
+<p>माना \(S\), समुच्चय \(\{0, 1\}\) से ली गई प्रविष्टियों वाले सभी \(3 \times 3\) आव्यूहों का प्रतिदर्श समष्टि है। माना घटनाएँ \(E_1\) और \(E_2\) निम्न प्रकार दी गई हैं:</p>
+\[ E_1 = \{A \in S : \det A = 0\} \quad \text{और} \]
+\[ E_2 = \{A \in S : A \text{ की प्रविष्टियों का योग } 7 \text{ है}\}। \]
+<p>यदि \(S\) से यादृच्छया एक आव्यूह चुना जाता है, तो सप्रतिबंध प्रायिकता \(P(E_1|E_2)\) का मान ___ के बराबर है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is the set of all \(3 \times 3\) matrices with entries in \(\{0, 1\}\). \(E_1\) is the event \(\det A = 0\), and \(E_2\) is the event that the sum of the 9 entries of \(A\) is 7.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each matrix in \(S\) is equally likely. Since the entries are from \(\{0, 1\}\) and their sum is 7, any matrix in \(E_2\) has exactly 7 ones and 2 zeros.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The conditional probability is given by \(P(E_1|E_2) = \frac{n(E_1 \cap E_2)}{n(E_2)}\). A \(3 \times 3\) matrix has \(\det A = 0\) if any row or column is all zeros, or if two rows or two columns are identical, or more generally if its rows are linearly dependent.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, the number of matrices in \(E_2\) is the number of ways to choose 2 positions out of 9 for the zeros:
+\[ n(E_2) = \binom{9}{2} = \frac{9 \times 8}{2} = 36 \]
+Now, we classify matrices in \(E_2\) by the placement of the two zeros:<br/>
+Case 1: Both zeros are in the same row. There are 3 rows, and \(\binom{3}{2} = 3\) ways to place 2 zeros in a chosen row, giving \(3 \times 3 = 9\) matrices. In every such matrix, the other two rows are \((1, 1, 1)\), so two rows are identical and \(\det A = 0\).<br/>
+Case 2: Both zeros are in the same column (and not the same row). There are 3 columns and \(\binom{3}{2} = 3\) ways to place 2 zeros in a chosen column, giving \(3 \times 3 = 9\) matrices. In every such matrix, the other two columns are \((1, 1, 1)^T\), so two columns are identical and \(\det A = 0\).<br/>
+Case 3: The two zeros are in different rows and different columns. There are \(36 - 9 - 9 = 18\) such matrices. Up to row and column permutations, any such matrix is equivalent to:
+\[ \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 1 \end{pmatrix} \]
+Its determinant is \(0(0 - 1) - 1(1 - 1) + 1(1 - 0) = 1 \neq 0\). Since row/column swaps only change the sign of the determinant, all 18 matrices in Case 3 have \(\det A = \pm 1 \neq 0\).<br/>
+Therefore, \(n(E_1 \cap E_2) = 9 + 9 = 18\), and:
+\[ P(E_1|E_2) = \frac{18}{36} = \frac{1}{2} = 0.5 \]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Cases 1, 2, and 3 are mutually exclusive and exhaustive (\(9 + 9 + 18 = 36\)). Exactly 18 of the 36 matrices have determinant zero. Thus, \(P(E_1|E_2) = 0.5\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(S\), \(\{0, 1\}\) से ली गई प्रविष्टियों वाले सभी \(3 \times 3\) आव्यूहों का समुच्चय है। \(E_1\) घटना \(\det A = 0\) है, और \(E_2\) घटना है कि \(A\) की सभी 9 प्रविष्टियों का योग 7 है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(S\) में प्रत्येक आव्यूह समसंभावी है। चूँकि प्रविष्टियाँ \(\{0, 1\}\) से हैं और उनका योग 7 है, अतः \(E_2\) के किसी भी आव्यूह में ठीक 7 बार 1 और 2 बार 0 होंगे।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सप्रतिबंध प्रायिकता \(P(E_1|E_2) = \frac{n(E_1 \cap E_2)}{n(E_2)}\) होती है। किसी \(3 \times 3\) आव्यूह के लिए \(\det A = 0\) होता है यदि दो पंक्तियाँ या दो स्तंभ समान हों, अथवा पंक्तियाँ रैखिकतः परतंत्र हों।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, \(E_2\) में आव्यूहों की संख्या 9 स्थानों में से 2 शून्य चुनने के तरीकों के बराबर है:
+\[ n(E_2) = \binom{9}{2} = \frac{9 \times 8}{2} = 36 \]
+अब दो शून्यों की स्थिति के आधार पर \(E_2\) के आव्यूहों को वर्गीकृत करते हैं:<br/>
+स्थिति 1: दोनों शून्य एक ही पंक्ति में हैं। 3 पंक्तियाँ हैं और किसी पंक्ति में 2 शून्य रखने के \(\binom{3}{2} = 3\) तरीके हैं, अतः \(3 \times 3 = 9\) आव्यूह हैं। ऐसे प्रत्येक आव्यूह में शेष दो पंक्तियाँ \((1, 1, 1)\) होती हैं, इसलिए दो पंक्तियाँ समान हैं और \(\det A = 0\) है।<br/>
+स्थिति 2: दोनों शून्य एक ही स्तंभ में हैं (और अलग-अलग पंक्तियों में हैं)। 3 स्तंभ हैं और किसी स्तंभ में 2 शून्य रखने के \(\binom{3}{2} = 3\) तरीके हैं, अतः \(3 \times 3 = 9\) आव्यूह हैं। ऐसे प्रत्येक आव्यूह में शेष दो स्तंभ समान हैं और \(\det A = 0\) है।<br/>
+स्थिति 3: दोनों शून्य अलग-अलग पंक्तियों और अलग-अलग स्तंभों में हैं। ऐसे \(36 - 9 - 9 = 18\) आव्यूह हैं। पंक्ति और स्तंभ विनिमय के अंतर्गत ऐसा प्रत्येक आव्यूह निम्न के समतुल्य है:
+\[ \begin{pmatrix} 0 & 1 & 1 \\ 1 & 0 & 1 \\ 1 & 1 & 1 \end{pmatrix} \]
+इसका सारणिक \(0(0 - 1) - 1(1 - 1) + 1(1 - 0) = 1 \neq 0\) है। पंक्ति/स्तंभ बदलने से केवल सारणिक का चिह्न बदलता है, अतः स्थिति 3 के सभी 18 आव्यूहों का सारणिक \(\pm 1 \neq 0\) है।<br/>
+इसलिए, \(n(E_1 \cap E_2) = 9 + 9 = 18\), और:
+\[ P(E_1|E_2) = \frac{18}{36} = \frac{1}{2} = 0.5 \]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>स्थितियाँ 1, 2 और 3 परस्पर अपवर्जी और निःशेष हैं (\(9 + 9 + 18 = 36\))। 36 आव्यूहों में से ठीक 18 का सारणिक शून्य है। अतः \(P(E_1|E_2) = 0.5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q16 - Common tangent to circle and its reflection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the point \(B\) be the reflection of the point \(A(2, 3)\) with respect to the line \(8x - 6y - 23 = 0\). Let \(\Gamma_A\) and \(\Gamma_B\) be circles of radii 2 and 1 with centres \(A\) and \(B\) respectively. Let \(T\) be a common tangent to the circles \(\Gamma_A\) and \(\Gamma_B\) such that both the circles are on the same side of \(T\). If \(C\) is the point of intersection of \(T\) and the line passing through \(A\) and \(B\), then the length of the line segment \(AC\) is ___</p>
+<hr/>
+<p>माना बिंदु \(B\), रेखा \(8x - 6y - 23 = 0\) के सापेक्ष बिंदु \(A(2, 3)\) का प्रतिबिंब है। माना \(\Gamma_A\) और \(\Gamma_B\) क्रमशः केंद्र \(A\) और \(B\) वाले तथा त्रिज्या 2 और 1 के वृत्त हैं। माना \(T\) वृत्तों \(\Gamma_A\) और \(\Gamma_B\) की एक ऐसी उभयनिष्ठ स्पर्श रेखा है कि दोनों वृत्त \(T\) के एक ही ओर स्थित हैं। यदि \(C\), स्पर्श रेखा \(T\) तथा \(A\) और \(B\) से गुजरने वाली रेखा का प्रतिच्छेद बिंदु है, तो रेखाखंड \(AC\) की लंबाई ___ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(A = (2, 3)\), and \(B\) is its reflection across the line \(L: 8x - 6y - 23 = 0\). Circle \(\Gamma_A\) has centre \(A\) and radius \(r_1 = 2\), while \(\Gamma_B\) has centre \(B\) and radius \(r_2 = 1\). \(T\) is a direct common tangent (both circles on the same side of \(T\)), and \(C\) is the intersection of \(T\) with the line \(AB\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(r_1 &gt; r_2\), the direct common tangent \(T\) intersects the line \(AB\) externally on the side of \(B\), so \(B\) lies between \(A\) and \(C\), meaning \(AC - BC = AB\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance from \((x_0, y_0)\) to \(ax + by + c = 0\) is \(d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\). Since \(B\) is the reflection of \(A\) across \(L\), \(AB = 2d\). Furthermore, if \(P\) and \(Q\) are the points of tangency of \(T\) on \(\Gamma_A\) and \(\Gamma_B\), then \(\triangle CPA \sim \triangle CQB\) (right triangles at \(P\) and \(Q\) sharing angle at \(C\)), so \(\frac{AC}{BC} = \frac{r_1}{r_2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The distance from \(A(2, 3)\) to \(8x - 6y - 23 = 0\) is:
+\[ d = \frac{|8(2) - 6(3) - 23|}{\sqrt{8^2 + (-6)^2}} = \frac{|16 - 18 - 23|}{\sqrt{64 + 36}} = \frac{25}{10} = \frac{5}{2} \]
+Therefore, the distance between the centres \(A\) and \(B\) is:
+\[ AB = 2d = 2 \times \frac{5}{2} = 5 \]
+By similar triangles \(\triangle CPA \sim \triangle CQB\):
+\[ \frac{AC}{BC} = \frac{r_1}{r_2} = \frac{2}{1} \implies AC = 2BC \]
+Since \(B\) lies between \(A\) and \(C\), we have \(BC = AC - AB = AC - 5\). Substituting this gives:
+\[ AC = 2(AC - 5) \implies AC = 2AC - 10 \implies AC = 10 \]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(AC = 10\) and \(AB = 5\), we get \(BC = 5\), so \(\frac{AC}{BC} = \frac{10}{5} = 2 = \frac{r_1}{r_2}\). Also \(AB = 5 &gt; r_1 - r_2 = 1\), so direct common tangents exist. Thus, \(AC = 10\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>बिंदु \(A = (2, 3)\) है, और \(B\) रेखा \(L: 8x - 6y - 23 = 0\) के सापेक्ष \(A\) का प्रतिबिंब है। वृत्त \(\Gamma_A\) का केंद्र \(A\) व त्रिज्या \(r_1 = 2\) है, तथा \(\Gamma_B\) का केंद्र \(B\) व त्रिज्या \(r_2 = 1\) है। \(T\) एक अनुस्पर्शी उभयनिष्ठ स्पर्श रेखा है (दोनों वृत्त \(T\) के एक ही ओर हैं), और \(C\), \(T\) तथा रेखा \(AB\) का प्रतिच्छेद बिंदु है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(r_1 &gt; r_2\) है, इसलिए अनुस्पर्शी उभयनिष्ठ स्पर्श रेखा \(T\) रेखा \(AB\) को \(B\) की ओर बाह्य रूप से काटती है, अर्थात् \(B\), \(A\) और \(C\) के बीच स्थित है, जिससे \(AC - BC = AB\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>बिंदु \((x_0, y_0)\) से रेखा \(ax + by + c = 0\) की लंबवत दूरी \(d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\) होती है। चूँकि \(B\), \(L\) के सापेक्ष \(A\) का प्रतिबिंब है, इसलिए \(AB = 2d\)। यदि \(P\) और \(Q\) क्रमशः \(\Gamma_A\) और \(\Gamma_B\) पर \(T\) के स्पर्श बिंदु हैं, तो \(\triangle CPA \sim \triangle CQB\) (दोनों \(P\) और \(Q\) पर समकोण हैं तथा \(\angle C\) उभयनिष्ठ है), अतः \(\frac{AC}{BC} = \frac{r_1}{r_2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(A(2, 3)\) से रेखा \(8x - 6y - 23 = 0\) की दूरी:
+\[ d = \frac{|8(2) - 6(3) - 23|}{\sqrt{8^2 + (-6)^2}} = \frac{|16 - 18 - 23|}{\sqrt{64 + 36}} = \frac{25}{10} = \frac{5}{2} \]
+अतः केंद्रों \(A\) और \(B\) के बीच की दूरी:
+\[ AB = 2d = 2 \times \frac{5}{2} = 5 \]
+समरूप त्रिभुजों \(\triangle CPA \sim \triangle CQB\) से:
+\[ \frac{AC}{BC} = \frac{r_1}{r_2} = \frac{2}{1} \implies AC = 2BC \]
+चूँकि \(B\), \(A\) और \(C\) के बीच स्थित है, \(BC = AC - AB = AC - 5\)। इसे रखने पर:
+\[ AC = 2(AC - 5) \implies AC = 2AC - 10 \implies AC = 10 \]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(AC = 10\) और \(AB = 5\) के लिए \(BC = 5\) प्राप्त होता है, जिससे \(\frac{AC}{BC} = \frac{10}{5} = 2 = \frac{r_1}{r_2}\)। साथ ही \(AB = 5 &gt; r_1 - r_2 = 1\), अतः उभयनिष्ठ अनुस्पर्शी रेखा विद्यमान है। इसलिए \(AC = 10\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>10</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q17 - Definite integral over symmetric interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p>
+\[ I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{\sin x})(2 - \cos 2x)} \]
+<p>then \(27 I^2\) equals ___</p>
+<hr/>
+<p>यदि</p>
+\[ I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{\sin x})(2 - \cos 2x)} \]
+<p>तब \(27 I^2\) का मान ___ के बराबर है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the definite integral:
+\[ I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{\sin x})(2 - \cos 2x)} \]
+We need to find the value of \(27I^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integration interval \([-\pi/4, \pi/4]\) is symmetric about \(0\), and the integrand is continuous and positive on \([-\pi/4, \pi/4]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the property \(\int_{-a}^{a} f(x)\,dx = \int_{-a}^{a} f(-x)\,dx\), and for an even function \(g(x)\), \(\int_{-a}^{a} g(x)\,dx = 2\int_{0}^{a} g(x)\,dx\). Also, \(\cos 2x = \frac{1 - \tan^2 x}{1 + \tan^2 x}\) and \(\int \frac{dt}{a^2 + t^2} = \frac{1}{a}\tan^{-1}\left(\frac{t}{a}\right) + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Replacing \(x\) by \(-x\) in the integral:
+\[ I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{-\sin x})(2 - \cos 2x)} = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{e^{\sin x}\,dx}{(1 + e^{\sin x})(2 - \cos 2x)} \]
+Adding the two expressions for \(I\):
+\[ 2I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{1 + e^{\sin x}}{(1 + e^{\sin x})(2 - \cos 2x)}\,dx = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{2 - \cos 2x} \]
+Since \(\frac{1}{2 - \cos 2x}\) is an even function:
+\[ I = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{dx}{2 - \cos 2x} \]
+Substituting \(\cos 2x = \frac{1 - \tan^2 x}{1 + \tan^2 x}\):
+\[ 2 - \cos 2x = 2 - \frac{1 - \tan^2 x}{1 + \tan^2 x} = \frac{1 + 3\tan^2 x}{1 + \tan^2 x} \]
+Thus:
+\[ I = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{\sec^2 x\,dx}{1 + 3\tan^2 x} \]
+Let \(t = \tan x\), so \(dt = \sec^2 x\,dx\). When \(x = 0\), \(t = 0\); when \(x = \pi/4\), \(t = 1\).
+\[ I = \frac{2}{\pi} \int_{0}^{1} \frac{dt}{1 + 3t^2} = \frac{2}{\pi} \cdot \frac{1}{\sqrt{3}} \left[ \tan^{-1}(\sqrt{3}t) \right]_{0}^{1} = \frac{2}{\pi\sqrt{3}} \left(\frac{\pi}{3} - 0\right) = \frac{2}{3\sqrt{3}} \]
+Squaring both sides:
+\[ I^2 = \frac{4}{27} \implies 27I^2 = 4 \]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(I &gt; 0\) and \(\frac{2}{3\sqrt{3}} \approx 0.3849\), \(27I^2 = 27 \times \frac{4}{27} = 4\). Thus, the value of \(27I^2\) is \(4\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>हमें निश्चित समाकल दिया गया है:
+\[ I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{\sin x})(2 - \cos 2x)} \]
+हमें \(27I^2\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>समाकलन अंतराल \([-\pi/4, \pi/4]\) शून्य के परितः सममित है, और समाकल्य \([-\pi/4, \pi/4]\) पर सतत एवं धनात्मक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गुणधर्म \(\int_{-a}^{a} f(x)\,dx = \int_{-a}^{a} f(-x)\,dx\) तथा सम फलन \(g(x)\) के लिए \(\int_{-a}^{a} g(x)\,dx = 2\int_{0}^{a} g(x)\,dx\) का उपयोग करते हैं। साथ ही, \(\cos 2x = \frac{1 - \tan^2 x}{1 + \tan^2 x}\) और \(\int \frac{dt}{a^2 + t^2} = \frac{1}{a}\tan^{-1}\left(\frac{t}{a}\right) + C\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>समाकल में \(x\) को \(-x\) से प्रतिस्थापित करने पर:
+\[ I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{(1 + e^{-\sin x})(2 - \cos 2x)} = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{e^{\sin x}\,dx}{(1 + e^{\sin x})(2 - \cos 2x)} \]
+\(I\) के दोनों व्यंजकों को जोड़ने पर:
+\[ 2I = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{1 + e^{\sin x}}{(1 + e^{\sin x})(2 - \cos 2x)}\,dx = \frac{2}{\pi} \int_{-\pi/4}^{\pi/4} \frac{dx}{2 - \cos 2x} \]
+चूँकि \(\frac{1}{2 - \cos 2x}\) एक सम फलन है:
+\[ I = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{dx}{2 - \cos 2x} \]
+\(\cos 2x = \frac{1 - \tan^2 x}{1 + \tan^2 x}\) रखने पर:
+\[ 2 - \cos 2x = 2 - \frac{1 - \tan^2 x}{1 + \tan^2 x} = \frac{1 + 3\tan^2 x}{1 + \tan^2 x} \]
+अतः:
+\[ I = \frac{2}{\pi} \int_{0}^{\pi/4} \frac{\sec^2 x\,dx}{1 + 3\tan^2 x} \]
+माना \(t = \tan x\), जिससे \(dt = \sec^2 x\,dx\)। जब \(x = 0\), \(t = 0\); जब \(x = \pi/4\), \(t = 1\)।
+\[ I = \frac{2}{\pi} \int_{0}^{1} \frac{dt}{1 + 3t^2} = \frac{2}{\pi} \cdot \frac{1}{\sqrt{3}} \left[ \tan^{-1}(\sqrt{3}t) \right]_{0}^{1} = \frac{2}{\pi\sqrt{3}} \left(\frac{\pi}{3} - 0\right) = \frac{2}{3\sqrt{3}} \]
+दोनों पक्षों का वर्ग करने पर:
+\[ I^2 = \frac{4}{27} \implies 27I^2 = 4 \]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(I &gt; 0\) और \(\frac{2}{3\sqrt{3}} \approx 0.3849\) है, इसलिए \(27I^2 = 27 \times \frac{4}{27} = 4\)। अतः \(27I^2\) का मान \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION3_Q18 - Area of triangle formed by three lines and plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three lines are given by</p>
+\[ \vec{r} = \lambda \hat{i}, \quad \lambda \in \mathbb{R} \]
+\[ \vec{r} = \mu (\hat{i} + \hat{j}), \quad \mu \in \mathbb{R} \quad \text{and} \]
+\[ \vec{r} = \nu (\hat{i} + \hat{j} + \hat{k}), \quad \nu \in \mathbb{R}. \]
+<p>Let the lines cut the plane \(x + y + z = 1\) at the points \(A\), \(B\) and \(C\) respectively. If the area of the triangle \(ABC\) is \(\Delta\) then the value of \((6\Delta)^2\) equals ___</p>
+<hr/>
+<p>तीन रेखाएँ</p>
+\[ \vec{r} = \lambda \hat{i}, \quad \lambda \in \mathbb{R} \]
+\[ \vec{r} = \mu (\hat{i} + \hat{j}), \quad \mu \in \mathbb{R} \quad \text{और} \]
+\[ \vec{r} = \nu (\hat{i} + \hat{j} + \hat{k}), \quad \nu \in \mathbb{R} \]
+<p>दी गई हैं। माना ये रेखाएँ समतल \(x + y + z = 1\) को क्रमशः बिंदुओं \(A\), \(B\) और \(C\) पर काटती हैं। यदि त्रिभुज \(ABC\) का क्षेत्रफल \(\Delta\) है, तो \((6\Delta)^2\) का मान ___ के बराबर है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three lines are \(\vec{r} = \lambda\hat{i}\), \(\vec{r} = \mu(\hat{i} + \hat{j})\), and \(\vec{r} = \nu(\hat{i} + \hat{j} + \hat{k})\) for \(\lambda, \mu, \nu \in \mathbb{R}\). They intersect the plane \(x + y + z = 1\) at \(A\), \(B\), and \(C\) respectively. \(\Delta\) is the area of \(\triangle ABC\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A point \((x, y, z)\) on a line lies on the plane \(x + y + z = 1\) when its coordinates satisfy the plane equation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of \(\triangle ABC\) in 3D space is given by \(\Delta = \frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the intersection points with \(x + y + z = 1\):<br/>
+1. For point \(A\): \((x, y, z) = (\lambda, 0, 0) \implies \lambda + 0 + 0 = 1 \implies \lambda = 1\), so \(A = (1, 0, 0)\).<br/>
+2. For point \(B\): \((x, y, z) = (\mu, \mu, 0) \implies \mu + \mu + 0 = 1 \implies \mu = \frac{1}{2}\), so \(B = \left(\frac{1}{2}, \frac{1}{2}, 0\right)\).<br/>
+3. For point \(C\): \((x, y, z) = (\nu, \nu, \nu) \implies \nu + \nu + \nu = 1 \implies \nu = \frac{1}{3}\), so \(C = \left(\frac{1}{3}, \frac{1}{3}, \frac{1}{3}\right)\).<br/>
+Now compute the vectors \(\overrightarrow{AB}\) and \(\overrightarrow{AC}\):
+\[ \overrightarrow{AB} = \left(\frac{1}{2} - 1\right)\hat{i} + \left(\frac{1}{2} - 0\right)\hat{j} + (0 - 0)\hat{k} = -\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j} \]
+\[ \overrightarrow{AC} = \left(\frac{1}{3} - 1\right)\hat{i} + \left(\frac{1}{3} - 0\right)\hat{j} + \left(\frac{1}{3} - 0\right)\hat{k} = -\frac{2}{3}\hat{i} + \frac{1}{3}\hat{j} + \frac{1}{3}\hat{k} \]
+Compute the cross product \(\overrightarrow{AB} \times \overrightarrow{AC}\):
+\[ \overrightarrow{AB} \times \overrightarrow{AC} = \frac{1}{6} \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & 1 & 0 \\ -2 & 1 & 1 \end{vmatrix} = \frac{1}{6}\left[(1 - 0)\hat{i} - (-1 - 0)\hat{j} + (-1 + 2)\hat{k}\right] = \frac{1}{6}(\hat{i} + \hat{j} + \hat{k}) \]
+Therefore, the area of \(\triangle ABC\) is:
+\[ \Delta = \frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}| = \frac{1}{2} \cdot \frac{\sqrt{1^2 + 1^2 + 1^2}}{6} = \frac{\sqrt{3}}{12} \]
+Hence:
+\[ 6\Delta = 6 \times \frac{\sqrt{3}}{12} = \frac{\sqrt{3}}{2} \implies (6\Delta)^2 = \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{4} = 0.75 \]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\overrightarrow{AB} \times \overrightarrow{AC}\) is parallel to \(\hat{i} + \hat{j} + \hat{k}\), which is indeed the normal vector to the plane \(x + y + z = 1\), confirming the calculation. Thus, \((6\Delta)^2 = 0.75\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>तीन रेखाएँ \(\vec{r} = \lambda\hat{i}\), \(\vec{r} = \mu(\hat{i} + \hat{j})\), और \(\vec{r} = \nu(\hat{i} + \hat{j} + \hat{k})\) (\(\lambda, \mu, \nu \in \mathbb{R}\)) हैं। ये समतल \(x + y + z = 1\) को क्रमशः \(A\), \(B\), और \(C\) पर काटती हैं। \(\triangle ABC\) का क्षेत्रफल \(\Delta\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>किसी रेखा का बिंदु \((x, y, z)\) समतल \(x + y + z = 1\) पर तब स्थित होता है जब उसके निर्देशांक समतल के समीकरण को संतुष्ट करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>त्रिविमीय समष्टि में \(\triangle ABC\) का क्षेत्रफल \(\Delta = \frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}|\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>समतल \(x + y + z = 1\) के साथ प्रतिच्छेद बिंदु ज्ञात करने पर:<br/>
+1. बिंदु \(A\) के लिए: \((x, y, z) = (\lambda, 0, 0) \implies \lambda = 1\), अतः \(A = (1, 0, 0)\)।<br/>
+2. बिंदु \(B\) के लिए: \((x, y, z) = (\mu, \mu, 0) \implies 2\mu = 1 \implies \mu = \frac{1}{2}\), अतः \(B = \left(\frac{1}{2}, \frac{1}{2}, 0\right)\)।<br/>
+3. बिंदु \(C\) के लिए: \((x, y, z) = (\nu, \nu, \nu) \implies 3\nu = 1 \implies \nu = \frac{1}{3}\), अतः \(C = \left(\frac{1}{3}, \frac{1}{3}, \frac{1}{3}\right)\)।<br/>
+अब सदिश \(\overrightarrow{AB}\) और \(\overrightarrow{AC}\) ज्ञात करने पर:
+\[ \overrightarrow{AB} = -\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j}, \qquad \overrightarrow{AC} = -\frac{2}{3}\hat{i} + \frac{1}{3}\hat{j} + \frac{1}{3}\hat{k} \]
+सदिश गुणनफल \(\overrightarrow{AB} \times \overrightarrow{AC}\) ज्ञात करने पर:
+\[ \overrightarrow{AB} \times \overrightarrow{AC} = \frac{1}{6} \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & 1 & 0 \\ -2 & 1 & 1 \end{vmatrix} = \frac{1}{6}(\hat{i} + \hat{j} + \hat{k}) \]
+अतः \(\triangle ABC\) का क्षेत्रफल:
+\[ \Delta = \frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}| = \frac{1}{2} \cdot \frac{\sqrt{3}}{6} = \frac{\sqrt{3}}{12} \]
+इसलिए:
+\[ 6\Delta = 6 \times \frac{\sqrt{3}}{12} = \frac{\sqrt{3}}{2} \implies (6\Delta)^2 = \left(\frac{\sqrt{3}}{2}\right)^2 = \frac{3}{4} = 0.75 \]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(\overrightarrow{AB} \times \overrightarrow{AC}\), सदिश \(\hat{i} + \hat{j} + \hat{k}\) के समांतर है, जो समतल \(x + y + z = 1\) का अभिलंब सदिश है। यह गणना की पुष्टि करता है। अतः \((6\Delta)^2 = 0.75\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

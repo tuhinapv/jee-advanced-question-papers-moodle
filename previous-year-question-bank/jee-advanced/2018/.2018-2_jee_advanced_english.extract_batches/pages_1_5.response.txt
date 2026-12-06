@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q01 - Kinetic energy varying linearly with time</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\) is initially at rest at the origin. It is subjected to a force and starts moving along the \(x\)-axis. Its kinetic energy \(K\) changes with time as \(\frac{dK}{dt} = \gamma t\), where \(\gamma\) is a positive constant of appropriate dimensions. Which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) starts from rest (\(v = 0\)) at the origin (\(x = 0\)) at \(t = 0\). It moves along the \(x\)-axis, and the rate of change of its kinetic energy with time is \(\frac{dK}{dt} = \gamma t\), where \(\gamma > 0\) is a constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion is strictly one-dimensional along the \(+x\)-axis, so velocity \(v \ge 0\) and displacement \(x \ge 0\) for \(t \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinetic energy is \(K = \frac{1}{2}mv^2\). Acceleration is \(a = \frac{dv}{dt}\), force is \(F = ma\), and displacement is \(x(t) = \int_0^t v(t')\,dt'\). In one dimension, any constant force is conservative because it can be derived from a potential energy function \(U(x) = -Fx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating \(\frac{dK}{dt} = \gamma t\) from \(0\) to \(t\) with \(K(0) = 0\):<br/>\[K(t) = \int_0^t \gamma t'\,dt' = \frac{1}{2}\gamma t^2\]<br/>Equating this to \(\frac{1}{2}mv^2\):<br/>\[\frac{1}{2}mv^2 = \frac{1}{2}\gamma t^2 \implies v(t) = \sqrt{\frac{\gamma}{m}}\,t\]<br/>Thus, the speed of the particle is directly proportional to time \(t\).<br/>Differentiating velocity with respect to time gives the acceleration:<br/>\[a = \frac{dv}{dt} = \sqrt{\frac{\gamma}{m}}\]<br/>Since \(\gamma\) and \(m\) are constants, the force \(F = ma = \sqrt{m\gamma}\) is constant.<br/>Integrating velocity gives the position:<br/>\[x(t) = \int_0^t \sqrt{\frac{\gamma}{m}}\,t'\,dt' = \frac{1}{2}\sqrt{\frac{\gamma}{m}}\,t^2\]<br/>Hence, the distance from the origin increases quadratically with time, not linearly. Because the force is constant, the work done depends only on the initial and final positions, so the force is conservative.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([\gamma] = \mathrm{M L^2 T^{-4}}\), so \([\sqrt{m\gamma}] = \mathrm{M L T^{-2}}\) (force) and \([\sqrt{\gamma/m}\,t] = \mathrm{L T^{-1}}\) (speed). Therefore, the true statements are that the force applied on the particle is constant, the speed of the particle is proportional to time, and the force is conservative.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The force applied on the particle is constant</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The speed of the particle is proportional to time</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The distance of the particle from the origin increases linearly with time</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The force is conservative</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q02 - Thin square plate floating on viscous liquid</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a thin square plate floating on a viscous liquid in a large tank. The height \(h\) of the liquid in the tank is much less than the width of the tank. The floating plate is pulled horizontally with a constant velocity \(u_0\). Which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin square plate of area \(A\) floats on a viscous liquid of viscosity \(\eta\) in a large tank of liquid depth \(h\), where \(h\) is much smaller than the tank width. The plate is pulled horizontally at constant velocity \(u_0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(h\) is much smaller than the lateral dimensions of the tank and the plate moves at a steady constant velocity, steady planar Couette flow is established beneath the plate. The liquid at the tank floor (\(y = 0\)) satisfies the no-slip condition (\(v = 0\)), and the liquid in contact with the plate (\(y = h\)) moves at \(v = u_0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a Newtonian viscous fluid in steady Couette flow, the velocity varies linearly with height \(y\), giving a uniform velocity gradient \(\frac{dv}{dy} = \frac{u_0}{h}\). By Newton's law of viscosity, the shear stress is \(\tau = \eta\frac{dv}{dy}\), and the viscous resistive force on the plate of area \(A\) is \(F = \tau A\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the velocity gradient into the shear stress formula:<br/>\[\tau = \eta \frac{u_0}{h}\]<br/>Since the velocity gradient is uniform throughout the depth \(h\), the magnitude of the tangential shear stress on both the floating plate and the floor of the tank is \(\tau = \frac{\eta u_0}{h}\).<br/>Therefore:<br/>1. The resistive force on the plate is \(F = \tau A = \frac{\eta A u_0}{h}\), which is inversely proportional to \(h\) and directly proportional to the area \(A\) (not independent of \(A\)).<br/>2. The tangential shear stress on the floor of the tank is \(\tau = \frac{\eta u_0}{h}\), which increases linearly with \(u_0\).<br/>3. The tangential shear stress on the plate is \(\tau = \frac{\eta u_0}{h}\), which varies linearly with the viscosity \(\eta\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \([\eta u_0 / h] = (\mathrm{Pa\cdot s})(\mathrm{m\cdot s^{-1}})/\mathrm{m} = \mathrm{Pa}\), which matches shear stress. Thus, the true statements are that the resistive force on the plate is inversely proportional to \(h\), the tangential shear stress on the floor of the tank increases with \(u_0\), and the tangential shear stress on the plate varies linearly with \(\eta\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The resistive force of liquid on the plate is inversely proportional to \(h\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The resistive force of liquid on the plate is independent of the area of the plate</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The tangential (shear) stress on the floor of the tank increases with \(u_0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The tangential (shear) stress on the plate varies linearly with the viscosity \(\eta\) of the liquid</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q03 - Electric flux through spherical shell pierced by wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An infinitely long thin non-conducting wire is parallel to the \(z\)-axis and carries a uniform line charge density \(\lambda\). It pierces a thin non-conducting spherical shell of radius \(R\) in such a way that the arc \(PQ\) subtends an angle \(120^\circ\) at the centre \(O\) of the spherical shell, as shown in the figure. The permittivity of free space is \(\varepsilon_0\). Which of the following statements is (are) true?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Infinitely long charged wire piercing a spherical shell" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinitely long thin non-conducting wire with uniform linear charge density \(\lambda\) runs parallel to the \(z\)-axis. It intersects a spherical shell of radius \(R\) centred at \(O\) at points \(P\) and \(Q\) such that \(\angle POQ = 120^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The spherical shell is non-conducting and does not distort the electric field of the wire. The permittivity of free space is \(\varepsilon_0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law, the total electric flux \(\Phi\) through a closed surface is \(\Phi = \frac{q_{\text{in}}}{\varepsilon_0}\), where \(q_{\text{in}}\) is the total charge enclosed inside the surface. The electric field due to an infinitely long uniform line charge along or parallel to the \(z\)-axis is radially outward (or inward) perpendicular to the \(z\)-axis.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In \(\triangle OPQ\), \(OP = OQ = R\) and \(\angle POQ = 120^\circ\). Dropping a perpendicular from \(O\) to the chord \(PQ\) bisects \(\angle POQ\) into two \(60^\circ\) angles, so the length of the chord \(PQ\) inside the shell is:<br/>\[L_{PQ} = 2R\sin 60^\circ = 2R\left(\frac{\sqrt{3}}{2}\right) = \sqrt{3}R\]<br/>The charge enclosed inside the spherical shell is:<br/>\[q_{\text{in}} = \lambda L_{PQ} = \sqrt{3}R\lambda\]<br/>By Gauss's law, the electric flux through the shell is:<br/>\[\Phi = \frac{q_{\text{in}}}{\varepsilon_0} = \frac{\sqrt{3}R\lambda}{\varepsilon_0}\]<br/>Furthermore, because the wire is infinitely long, uniform, and parallel to the \(z\)-axis, translational symmetry along the \(z\)-axis guarantees that the electric field has no \(z\)-component anywhere in space; hence \(E_z = 0\) at all points on the surface of the shell.<br/>Because the electric field is everywhere perpendicular to the \(z\)-axis while the outward normal to the sphere generally has a \(z\)-component (and the wire does not even pass through the centre \(O\)), the electric field is not normal to the surface of the shell at all points.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \([\sqrt{3}R\lambda/\varepsilon_0] = \mathrm{m \cdot (C/m) / (C^2 \cdot N^{-1} \cdot m^{-2})} = \mathrm{N\cdot m^2/C}\), which is the unit of electric flux. Thus, the true statements are that the electric flux through the shell is \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\) and the \(z\)-component of the electric field is zero at all points on the surface of the shell.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The electric flux through the shell is \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The \(z\)-component of the electric field is zero at all the points on the surface of the shell</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The electric flux through the shell is \(\frac{\sqrt{2}R\lambda}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The electric field is normal to the surface of the shell at all points</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q04 - Image of triangular wire in concave mirror</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A wire is bent in the shape of a right angled triangle and is placed in front of a concave mirror of focal length \(f\), as shown in the figure. Which of the figures shown in the four options qualitatively represent(s) the shape of the image of the bent wire? (These figures are not to scale.)</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Right-angled triangular wire placed in front of a concave mirror" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A right-angled triangular wire is placed in front of a concave mirror of focal length \(f\). Its base lies along the principal axis from \(x = \frac{f}{2}\) to \(x = f\) (where \(x\) is the distance in front of the pole), its vertical side is at \(x = \frac{f}{2}\), and its hypotenuse makes a \(45^\circ\) angle with the principal axis at the focus \(x = f\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the paraxial approximation and Cartesian sign convention with the pole at the origin and light incident from the right, object coordinates are \(u = -x\) (with \(\frac{f}{2} \le x \le f\)) and the focal length is \(-f\). Virtual images behind the mirror have \(v = x' > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The mirror formula is \(\frac{1}{v} + \frac{1}{u} = \frac{1}{-f}\), and the transverse magnification is \(m = \frac{y'}{y} = -\frac{v}{u}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For any point on the hypotenuse at distance \(x \in [\frac{f}{2}, f]\) in front of the mirror, the height above the principal axis is:<br/>\[y = (f - x)\tan 45^\circ = f - x\]<br/>From the mirror formula with \(u = -x\):<br/>\[\frac{1}{v} = -\frac{1}{f} + \frac{1}{x} = \frac{f - x}{fx} \implies v = \frac{fx}{f - x}\]<br/>Since \(x < f\), \(v > 0\), so the entire image is virtual (formed behind the mirror).<br/>For the vertical side at \(x = \frac{f}{2}\), \(v = \frac{f(f/2)}{f - f/2} = f\), and the image of this vertical side remains vertical with magnification \(m = \frac{v}{x} = 2\), giving height \(y' = 2(f/2) = f\).<br/>For every point on the hypotenuse, the image height is:<br/>\[y' = m y = \left(\frac{v}{x}\right)(f - x) = \left(\frac{f}{f - x}\right)(f - x) = f\]<br/>Thus, \(y' = f\) is constant and independent of \(x\). As \(x \to f\), \(v \to \infty\) while \(y'\) stays equal to \(f\). Therefore, the image of the hypotenuse is a horizontal dashed line parallel to the principal axis extending to infinity.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the limiting cases: at \(x = f/2\), \((v, y') = (f, f)\); as \(x \to f^-\), \((v, y') \to (\infty, f)\). Hence, the qualitative shape of the virtual image consists of a vertical dashed segment rising from the principal axis and meeting a horizontal dashed line parallel to the principal axis extending to infinity.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Image shape with acute angle greater than 45 degrees" /></p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Image shape with upward sloping line towards infinity" /></p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Image shape with acute angle between 0 and 45 degrees" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Image shape with horizontal line parallel to principal axis extending to infinity" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q05 - Alpha and beta decay from Thorium to Lead</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a radioactive decay chain, \({}^{232}_{90}\mathrm{Th}\) nucleus decays to \({}^{212}_{82}\mathrm{Pb}\) nucleus. Let \(N_{\alpha}\) and \(N_{\beta}\) be the number of \(\alpha\) and \(\beta^{-}\) particles, respectively, emitted in this decay process. Which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parent nucleus is \({}^{232}_{90}\mathrm{Th}\) (mass number \(A_i = 232\), atomic number \(Z_i = 90\)) and the daughter nucleus is \({}^{212}_{82}\mathrm{Pb}\) (mass number \(A_f = 212\), atomic number \(Z_f = 82\)). The decay emits \(N_{\alpha}\) alpha particles (\({}^{4}_{2}\mathrm{He}\)) and \(N_{\beta}\) beta-minus particles (\({}^{0}_{-1}e\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No other nucleons or charged particles are emitted in the decay chain.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conservation of mass number (nucleon number) and conservation of atomic number (electric charge):<br/>\[A_i = A_f + 4N_{\alpha}, \qquad Z_i = Z_f + 2N_{\alpha} - N_{\beta}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying conservation of mass number:<br/>\[232 = 212 + 4N_{\alpha} \implies 4N_{\alpha} = 20 \implies N_{\alpha} = 5\]<br/>Applying conservation of atomic number:<br/>\[90 = 82 + 2(5) - N_{\beta} \implies 90 = 92 - N_{\beta} \implies N_{\beta} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the totals: \(212 + 4(5) = 232\) and \(82 + 2(5) - 1(2) = 90\). Both conservation laws are satisfied. Thus, \(N_{\alpha} = 5\) and \(N_{\beta} = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(N_{\alpha} = 5\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(N_{\alpha} = 6\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(N_{\beta} = 2\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(N_{\beta} = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q06 - Speed of sound by resonating air column</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In an experiment to measure the speed of sound by a resonating air column, a tuning fork of frequency \(500\text{ Hz}\) is used. The length of the air column is varied by changing the level of water in the resonance tube. Two successive resonances are heard at air columns of length \(50.7\text{ cm}\) and \(83.9\text{ cm}\). Which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Frequency of the tuning fork \(f = 500\text{ Hz}\). Two successive resonance lengths of the air column are \(l_1 = 50.7\text{ cm}\) and \(l_2 = 83.9\text{ cm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The resonance tube is closed at the water surface (a displacement node) and open at the top (where the displacement antinode forms slightly outside the tube by an end correction \(e > 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a closed organ pipe, successive resonances occur at effective lengths \(l_n + e = (2n - 1)\frac{\lambda}{4}\) for \(n = 1, 2, 3, \dots\). The difference between any two successive resonance lengths is \(\Delta l = l_2 - l_1 = \frac{\lambda}{2}\), and the speed of sound is \(v = f\lambda\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The wavelength \(\lambda\) is determined from the difference of successive resonance lengths:<br/>\[\frac{\lambda}{2} = l_2 - l_1 = 83.9\text{ cm} - 50.7\text{ cm} = 33.2\text{ cm} \implies \lambda = 66.4\text{ cm} = 0.664\text{ m}\]<br/>The speed of sound is:<br/>\[v = f\lambda = 500\text{ Hz} \times 0.664\text{ m} = 332\text{ m s}^{-1}\]<br/>To check which harmonic corresponds to \(l_1 = 50.7\text{ cm}\), note that \(\frac{\lambda}{4} = 16.6\text{ cm}\) and \(\frac{3\lambda}{4} = 49.8\text{ cm}\). Since \(l_1 = 50.7\text{ cm}\) is close to \(\frac{3\lambda}{4}\) (and \(50.7 - 33.2 = 17.5\text{ cm}\) would be near the fundamental \(\frac{\lambda}{4}\)), \(50.7\text{ cm}\) does not correspond to the fundamental harmonic.<br/>Furthermore, using \(l_1 + e = \frac{3\lambda}{4}\) gives \(e = 49.8\text{ cm} - 50.7\text{ cm} = -0.9\text{ cm}\), which is not \(0.9\text{ cm}\) (and a physical end correction must be positive).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \[f\lambda] = \mathrm{s^{-1}\cdot m} = \mathrm{m\,s^{-1}}\), which matches speed. Thus, the true statements are that the speed of sound determined from this experiment is \(332\text{ m s}^{-1}\) and the wavelength of the sound wave is \(66.4\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The speed of sound determined from this experiment is \(332\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The end correction in this experiment is \(0.9\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The wavelength of the sound wave is \(66.4\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The resonance at \(50.7\text{ cm}\) corresponds to the fundamental harmonic</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q07 - Displacement of block with exponentially decaying velocity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A solid horizontal surface is covered with a thin layer of oil. A rectangular block of mass \(m = 0.4\text{ kg}\) is at rest on this surface. An impulse of \(1.0\text{ N s}\) is applied to the block at time \(t = 0\) so that it starts moving along the \(x\)-axis with a velocity \(v(t) = v_0 e^{-t/\tau}\), where \(v_0\) is a constant and \(\tau = 4\text{ s}\). The displacement of the block, in metres, at \(t = \tau\) is ________. Take \(e^{-1} = 0.37\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the block \(m = 0.4\text{ kg}\), initial velocity before the impulse is zero, impulse applied at \(t = 0\) is \(J = 1.0\text{ N s}\), velocity as a function of time is \(v(t) = v_0 e^{-t/\tau}\) with \(\tau = 4\text{ s}\), and \(e^{-1} = 0.37\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block starts at \(x(0) = 0\) and moves along the \(+x\)-axis after receiving the impulse in the \(+x\) direction.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the impulse-momentum theorem, \(J = m v_0 - 0 \implies v_0 = \frac{J}{m}\). Displacement at time \(t\) is \(x(t) = \int_0^t v(t')\,dt'\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the initial velocity \(v_0\) immediately after the impulse:<br/>\[v_0 = \frac{J}{m} = \frac{1.0\text{ N s}}{0.4\text{ kg}} = 2.5\text{ m s}^{-1}\]<br/>Next, integrate \(v(t)\) from \(t' = 0\) to \(t' = \tau\):<br/>\[x(\tau) = \int_0^{\tau} v_0 e^{-t'/\tau}\,dt' = v_0 \left[-\tau e^{-t'/\tau}\right]_0^{\tau} = v_0 \tau (1 - e^{-1})\]<br/>Substituting \(v_0 = 2.5\text{ m s}^{-1}\), \(\tau = 4\text{ s}\), and \(e^{-1} = 0.37\):<br/>\[x(\tau) = (2.5)(4)(1 - 0.37) = 10 \times 0.63 = 6.30\text{ m}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \([v_0 \tau] = (\mathrm{m\,s^{-1}})(\mathrm{s}) = \mathrm{m}\). Since \(0 < x(\tau) < v_0 \tau = 10\text{ m}\), the result is physically consistent. The displacement of the block at \(t = \tau\) is \(6.30\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.30</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q08 - Maximum height of bouncing projectile</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ball is projected from the ground at an angle of \(45^\circ\) with the horizontal surface. It reaches a maximum height of \(120\text{ m}\) and returns to the ground. Upon hitting the ground for the first time, it loses half of its kinetic energy. Immediately after the bounce, the velocity of the ball makes an angle of \(30^\circ\) with the horizontal surface. The maximum height it reaches after the bounce, in metres, is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial launch angle \(\theta_1 = 45^\circ\), initial maximum height \(H_1 = 120\text{ m}\). On hitting the ground, the ball loses half of its kinetic energy, so \(K_2 = \frac{1}{2}K_1\). Rebound angle with the horizontal is \(\theta_2 = 30^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected, so mechanical energy is conserved during flight and the speed just before hitting the ground equals the initial launch speed \(u_1\). Acceleration due to gravity \(g\) is constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maximum height of a projectile launched with speed \(u\) at angle \(\theta\) is \(H = \frac{u^2 \sin^2\theta}{2g}\). Kinetic energy is \(K = \frac{1}{2}mu^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first flight:<br/>\[H_1 = \frac{u_1^2 \sin^2 45^\circ}{2g} = \frac{u_1^2 (1/2)}{2g} = \frac{u_1^2}{4g} = 120\text{ m} \implies \frac{u_1^2}{2g} = 240\text{ m}\]<br/>Since the ball loses half of its kinetic energy upon hitting the ground:<br/>\[\frac{1}{2}mu_2^2 = \frac{1}{2}\left(\frac{1}{2}mu_1^2\right) \implies u_2^2 = \frac{u_1^2}{2}\]<br/>For the flight after the bounce with \(\theta_2 = 30^\circ\):<br/>\[H_2 = \frac{u_2^2 \sin^2 30^\circ}{2g} = \frac{(u_1^2 / 2)(1/4)}{2g} = \frac{1}{8}\left(\frac{u_1^2}{2g}\right) = \frac{240\text{ m}}{8} = 30\text{ m}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking ratios: \(H_2 / H_1 = (u_2^2 / u_1^2)(\sin^2 30^\circ / \sin^2 45^\circ) = (1/2)(1/4)/(1/2) = 1/4\), and \(120 / 4 = 30\text{ m}\). Thus, the maximum height reached after the bounce is \(30.00\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q09 - Maximum speed of charged particle in sinusoidal electric field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle, of mass \(10^{-3}\text{ kg}\) and charge \(1.0\text{ C}\), is initially at rest. At time \(t = 0\), the particle comes under the influence of an electric field \(\vec{E}(t) = E_0 \sin \omega t\,\hat{i}\), where \(E_0 = 1.0\text{ N C}^{-1}\) and \(\omega = 10^3\text{ rad s}^{-1}\). Consider the effect of only the electrical force on the particle. Then the maximum speed, in \(\text{m s}^{-1}\), attained by the particle at subsequent times is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass \(m = 10^{-3}\text{ kg}\), charge \(q = 1.0\text{ C}\), initial velocity \(v(0) = 0\), electric field \(\vec{E}(t) = E_0 \sin(\omega t)\,\hat{i}\) with \(E_0 = 1.0\text{ N C}^{-1}\) and \(\omega = 10^3\text{ rad s}^{-1}\). Only the electric force acts on the particle.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Motion takes place purely along the \(+x\)-axis (\(\hat{i}\) direction) because the initial velocity is zero and the force is always along \(\hat{i}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Newton's second law gives the acceleration \(a(t) = \frac{F(t)}{m} = \frac{q E(t)}{m}\), and velocity is \(v(t) = v(0) + \int_0^t a(t')\,dt'\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The acceleration along the \(x\)-axis is:<br/>\[a(t) = \frac{q E_0}{m}\sin(\omega t)\]<br/>Integrating from \(0\) to \(t\) with \(v(0) = 0\):<br/>\[v(t) = \int_0^t \frac{q E_0}{m}\sin(\omega t')\,dt' = \frac{q E_0}{m\omega}\left[-\cos(\omega t')\right]_0^t = \frac{q E_0}{m\omega}\left(1 - \cos(\omega t)\right)\]<br/>Since \(-1 \le \cos(\omega t) \le 1\), the quantity \(1 - \cos(\omega t)\) attains its maximum value of \(2\) when \(\cos(\omega t) = -1\) (for example, at \(\omega t = \pi\)).<br/>Therefore, the maximum speed is:<br/>\[v_{\max} = \frac{2 q E_0}{m \omega} = \frac{2 \times 1.0\text{ C} \times 1.0\text{ N C}^{-1}}{10^{-3}\text{ kg} \times 10^3\text{ rad s}^{-1}} = \frac{2.0}{1.0} = 2.00\text{ m s}^{-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \([q E_0 / (m\omega)] = \mathrm{N / (kg \cdot s^{-1})} = \mathrm{(kg\cdot m\cdot s^{-2}) / (kg\cdot s^{-1})} = \mathrm{m\,s^{-1}}\). The maximum speed attained by the particle is \(2.00\text{ m s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q10 - Shunt resistance for moving coil galvanometer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A moving coil galvanometer has \(50\) turns and each turn has an area \(2 \times 10^{-4}\text{ m}^2\). The magnetic field produced by the magnet inside the galvanometer is \(0.02\text{ T}\). The torsional constant of the suspension wire is \(10^{-4}\text{ N m rad}^{-1}\). When a current flows through the galvanometer, a full scale deflection occurs if the coil rotates by \(0.2\text{ rad}\). The resistance of the coil of the galvanometer is \(50\ \Omega\). This galvanometer is to be converted into an ammeter capable of measuring current in the range \(0 - 1.0\text{ A}\). For this purpose, a shunt resistance is to be added in parallel to the galvanometer. The value of this shunt resistance, in ohms, is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of turns \(N = 50\), area of each turn \(A = 2 \times 10^{-4}\text{ m}^2\), magnetic field \(B = 0.02\text{ T}\), torsional constant \(k = 10^{-4}\text{ N m rad}^{-1}\), full-scale deflection angle \(\theta = 0.2\text{ rad}\), galvanometer coil resistance \(R_g = 50\ \Omega\), and desired ammeter range \(I = 1.0\text{ A}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In a moving coil galvanometer with a radial magnetic field, the magnetic deflecting torque \(\tau_B = N I_g A B\) is balanced at equilibrium by the restoring torsional torque \(\tau_r = k\theta\). When converted to an ammeter, the shunt resistance \(R_s\) is connected in parallel with the galvanometer coil so that at full-scale current \(I\), current \(I_g\) passes through the galvanometer and \(I - I_g\) passes through the shunt.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Torque equilibrium: \(N I_g A B = k\theta\).<br/>Parallel potential equality: \(I_g R_g = (I - I_g) R_s\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the full-scale deflection current \(I_g\):<br/>\[I_g = \frac{k\theta}{N A B} = \frac{10^{-4}\text{ N m rad}^{-1} \times 0.2\text{ rad}}{50 \times 2 \times 10^{-4}\text{ m}^2 \times 0.02\text{ T}} = \frac{0.2 \times 10^{-4}}{2 \times 10^{-4}} = 0.1\text{ A}\]<br/>Next, find the required shunt resistance \(R_s\):<br/>\[R_s = \frac{I_g R_g}{I - I_g} = \frac{0.1\text{ A} \times 50\ \Omega}{1.0\text{ A} - 0.1\text{ A}} = \frac{5}{0.9}\ \Omega = \frac{50}{9}\ \Omega \approx 5.56\ \Omega\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: at \(I = 1.0\text{ A}\), the voltage across the parallel combination is \(I_g R_g = 0.1 \times 50 = 5\text{ V}\), and the shunt carries \(0.9\text{ A}\) with \(0.9 \times (50/9) = 5\text{ V}\). Rounded to two decimal places, the shunt resistance is \(5.56\ \Omega\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5.56</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_NUMERICAL_Q13 - Radius squared of circle from common tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(C_1\) be the circle of radius 1 with center at the origin. Let \(C_2\) be the circle of radius \(r\) with center at the point \(A = (4,1)\), where \(1 < r < 3\). Two distinct common tangents \(PQ\) and \(ST\) of \(C_1\) and \(C_2\) are drawn. The tangent \(PQ\) touches \(C_1\) at \(P\) and \(C_2\) at \(Q\). The tangent \(ST\) touches \(C_1\) at \(S\) and \(C_2\) at \(T\). Mid points of the line segments \(PQ\) and \(ST\) are joined to form a line which meets the \(x\)-axis at a point \(B\). If \(AB = \sqrt{5}\), then the value of \(r^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle \(C_1\) has center \(O(0,0)\) and radius \(1\). Circle \(C_2\) has center \(A(4,1)\) and radius \(r\) with \(1 < r < 3\). Common tangents \(PQ\) and \(ST\) touch \(C_1\) at \(P, S\) and \(C_2\) at \(Q, T\). The line joining the midpoints of \(PQ\) and \(ST\) intersects the \(x\)-axis at \(B\), and \(AB = \sqrt{5}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The equations of the circles in standard form are \(S_1 \equiv x^2 + y^2 - 1 = 0\) and \(S_2 \equiv (x - 4)^2 + (y - 1)^2 - r^2 = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any point \(M\) that is the midpoint of a common tangent segment \(PQ\) to circles \(C_1\) and \(C_2\), the tangent lengths \(MP\) and \(MQ\) are equal. Therefore, the power of \(M\) with respect to \(C_1\) equals its power with respect to \(C_2\) (\(MP^2 = MQ^2\)), which means \(M\) lies on the radical axis \(S_1 - S_2 = 0\) of the two circles.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since both midpoints lie on the radical axis, the line joining them is the radical axis itself. Expanding \(S_2 = 0\):
+\[x^2 + y^2 - 8x - 2y + 17 - r^2 = 0\]
+Subtracting \(S_2 = 0\) from \(S_1 = 0\) gives the radical axis:
+\[8x + 2y - 18 + r^2 = 0\]
+This line meets the \(x\)-axis (\(y = 0\)) at \(B(x_B, 0)\), where:
+\[8x_B - 18 + r^2 = 0 \implies x_B = \frac{18 - r^2}{8}\]
+Using the distance formula for \(AB = \sqrt{5}\) with \(A(4, 1)\):
+\[\left(4 - x_B\right)^2 + (1 - 0)^2 = 5 \implies \left(4 - \frac{18 - r^2}{8}\right)^2 = 4\]
+Taking the square root:
+\[4 - \frac{18 - r^2}{8} = \pm 2\]
+Case 1: \(4 - \frac{18 - r^2}{8} = 2 \implies \frac{18 - r^2}{8} = 2 \implies 18 - r^2 = 16 \implies r^2 = 2\).
+Case 2: \(4 - \frac{18 - r^2}{8} = -2 \implies \frac{18 - r^2}{8} = 6 \implies 18 - r^2 = 48 \implies r^2 = -30\) (impossible).
+Since \(1 < r < 3\), we require \(1 < r^2 < 9\), which is satisfied by \(r^2 = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(r = \sqrt{2}\), the distance between centers is \(\sqrt{17} > 1 + \sqrt{2}\), so the circles are externally disjoint and have distinct common tangents. Thus, \(r^2 = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION4_NUMERICAL_Q14 - Area of obtuse triangle with sides in AP</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "I"</strong></p>
+<p>Consider an obtuse angled triangle \(ABC\) in which the difference between the largest and the smallest angle is \(\frac{\pi}{2}\) and whose sides are in arithmetic progression. Suppose that the vertices of this triangle lie on a circle of radius 1.</p>
+<p>Let \(a\) be the area of the triangle \(ABC\). Then the value of \((64a)^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Triangle \(ABC\) is obtuse-angled, its circumradius is \(R = 1\), its sides are in arithmetic progression, and the difference between its largest and smallest angles is \(\frac{\pi}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Without loss of generality, let the angles satisfy \(A < B < C\), so \(C > \frac{\pi}{2}\) is the obtuse angle and \(A\) is the smallest angle. Then \(C - A = \frac{\pi}{2}\), and the corresponding side lengths satisfy \(2b = a_{\text{side}} + c\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angle sum in a triangle: \(A + B + C = \pi\).
+2. Sine Rule: \(a_{\text{side}} = 2R\sin A\), \(b = 2R\sin B\), \(c = 2R\sin C\).
+3. Area of triangle \(ABC\): \(\Delta = 2R^2 \sin A \sin B \sin C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(C = A + \frac{\pi}{2}\) and \(A + B + C = \pi\):
+\[2A + B = \frac{\pi}{2} \implies B = \frac{\pi}{2} - 2A\]
+Since \(B > 0\), we have \(0 < A < \frac{\pi}{4}\).
+By the Sine Rule, \(2b = a_{\text{side}} + c\) becomes:
+\[2\sin B = \sin A + \sin C\]
+Substituting \(B = \frac{\pi}{2} - 2A\) and \(C = \frac{\pi}{2} + A\):
+\[2\cos(2A) = \sin A + \cos A\]
+\[2(\cos^2 A - \sin^2 A) = \sin A + \cos A\]
+Since \(A \in \left(0, \frac{\pi}{4}\right)\), \(\cos A + \sin A > 0\), so we can divide both sides by \(\cos A + \sin A\):
+\[2(\cos A - \sin A) = 1 \implies \cos A - \sin A = \frac{1}{2}\]
+Squaring both sides:
+\[1 - \sin(2A) = \frac{1}{4} \implies \sin(2A) = \frac{3}{4}\]
+Since \(2A \in \left(0, \frac{\pi}{2}\right)\), we have:
+\[\cos(2A) = \sqrt{1 - \left(\frac{3}{4}\right)^2} = \frac{\sqrt{7}}{4}\]
+Now compute the area \(a\) of triangle \(ABC\) with \(R = 1\):
+\[a = 2(1)^2 \sin A \sin B \sin C = 2 \sin A \cos(2A) \cos A = \sin(2A)\cos(2A)\]
+\[a = \left(\frac{3}{4}\right)\left(\frac{\sqrt{7}}{4}\right) = \frac{3\sqrt{7}}{16}\]
+Therefore:
+\[64a = 64 \cdot \frac{3\sqrt{7}}{16} = 12\sqrt{7}\]
+\[(64a)^2 = (12\sqrt{7})^2 = 144 \times 7 = 1008\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the angles: \(\sin(2A) = \frac{3}{4}\) gives \(2A \approx 48.59^\circ < 90^\circ\), so \(A \approx 24.30^\circ\), \(B \approx 41.41^\circ\), \(C \approx 114.30^\circ > 90^\circ\), confirming \(A < B < C\) and \(C\) is obtuse. Thus, \((64a)^2 = 1008\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1008</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION4_NUMERICAL_Q15 - Inradius of obtuse triangle with sides in AP</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "I"</strong></p>
+<p>Consider an obtuse angled triangle \(ABC\) in which the difference between the largest and the smallest angle is \(\frac{\pi}{2}\) and whose sides are in arithmetic progression. Suppose that the vertices of this triangle lie on a circle of radius 1.</p>
+<p>Then the inradius of the triangle \(ABC\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Triangle \(ABC\) is obtuse-angled, its circumradius is \(R = 1\), its sides \(a_{\text{side}} < b < c\) are in arithmetic progression, and the difference between its largest and smallest angles is \(\frac{\pi}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(A < B < C\), so \(C - A = \frac{\pi}{2}\) and \(B = \frac{\pi}{2} - 2A\) with \(A \in \left(0, \frac{\pi}{4}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The inradius \(r\) of a triangle is given by \(r = \frac{\Delta}{s}\), where \(\Delta\) is the area and \(s = \frac{a_{\text{side}} + b + c}{2}\) is the semi-perimeter. By the Sine Rule, \(b = 2R\sin B\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>As established from the angle and AP conditions:
+\[2\cos(2A) = \sin A + \cos A \implies \cos A - \sin A = \frac{1}{2}\]
+Squaring gives \(\sin(2A) = \frac{3}{4}\) and \(\cos(2A) = \frac{\sqrt{7}}{4}\).
+The area of triangle \(ABC\) is:
+\[\Delta = 2R^2\sin A \sin B \sin C = \sin(2A)\cos(2A) = \frac{3\sqrt{7}}{16}\]
+Since the sides are in arithmetic progression, \(a_{\text{side}} + b + c = 3b\), so the semi-perimeter is:
+\[s = \frac{3b}{2} = \frac{3(2R\sin B)}{2} = 3R\sin B = 3(1)\cos(2A) = \frac{3\sqrt{7}}{4}\]
+Therefore, the inradius \(r\) is:
+\[r = \frac{\Delta}{s} = \frac{\frac{3\sqrt{7}}{16}}{\frac{3\sqrt{7}}{4}} = \frac{1}{4} = 0.25\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The inradius \(r = 0.25 < R = 1\), which satisfies Euler's inequality \(r \le \frac{R}{2}\). Thus, the inradius of triangle \(ABC\) is \(0.25\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION4_NUMERICAL_Q16 - Expected number of friends on grid</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "II"</strong></p>
+<p>Consider the \(6 \times 6\) square in the figure. Let \(A_{1}, A_{2}, \ldots, A_{49}\) be the points of intersections (dots in the picture) in some order. We say that \(A_{i}\) and \(A_{j}\) are friends if they are adjacent along a row or along a column. Assume that each point \(A_{i}\) has an equal chance of being chosen.</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="6x6 square grid with 49 intersection dots" /></p>
+<p>Let \(p_i\) be the probability that a randomly chosen point has \(i\) many friends, \(i = 0,1,2,3,4\). Let \(X\) be a random variable such that for \(i = 0,1,2,3,4\), the probability \(P(X = i) = p_i\). Then the value of \(7E(X)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(6 \times 6\) square grid of unit squares has \(7 \times 7 = 49\) intersection points \(A_1, A_2, \ldots, A_{49}\). Two points are friends if they are adjacent along a row or column. Each point is chosen with equal probability \(\frac{1}{49}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The random variable \(X\) represents the number of friends (degree in the \(7 \times 7\) grid graph) of a randomly selected point.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The expected value of \(X\) is \(E(X) = \sum_{i=0}^{4} i \cdot p_i = \frac{1}{49}\sum_{k=1}^{49} \text{friends}(A_k)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Classify the 49 points in the \(7 \times 7\) grid by their number of friends:
+- Corner points (\(4\) points): each has \(2\) friends, so \(p_2 = \frac{4}{49}\).
+- Non-corner boundary points (\(4 \times 5 = 20\) points): each has \(3\) friends, so \(p_3 = \frac{20}{49}\).
+- Interior points (\(5 \times 5 = 25\) points): each has \(4\) friends, so \(p_4 = \frac{25}{49}\).
+- No point has \(0\) or \(1\) friend, so \(p_0 = p_1 = 0\).
+
+Computing the expected value \(E(X)\):
+\[E(X) = 2\left(\frac{4}{49}\right) + 3\left(\frac{20}{49}\right) + 4\left(\frac{25}{49}\right) = \frac{8 + 60 + 100}{49} = \frac{168}{49} = \frac{24}{7}\]
+Therefore:
+\[7E(X) = 7 \cdot \frac{24}{7} = 24\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the sum of probabilities: \(\frac{4 + 20 + 25}{49} = \frac{49}{49} = 1\). Thus, \(7E(X) = 24\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>24</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION4_NUMERICAL_Q17 - Probability that two random grid points are friends</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "II"</strong></p>
+<p>Consider the \(6 \times 6\) square in the figure. Let \(A_{1}, A_{2}, \ldots, A_{49}\) be the points of intersections (dots in the picture) in some order. We say that \(A_{i}\) and \(A_{j}\) are friends if they are adjacent along a row or along a column. Assume that each point \(A_{i}\) has an equal chance of being chosen.</p>
+<p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="6x6 square grid with 49 intersection dots" /></p>
+<p>Two distinct points are chosen randomly out of the points \(A_{1}, A_{2}, \ldots, A_{49}\). Let \(p\) be the probability that they are friends. Then the value of \(7p\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(49\) intersection points in a \(7 \times 7\) grid forming a \(6 \times 6\) square. Two distinct points are chosen at random, and \(p\) is the probability that they are adjacent along a row or column (friends).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each unordered pair of distinct points is equally likely to be chosen.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total number of ways to choose 2 distinct points from 49 is \(\binom{49}{2}\). The probability is \(p = \frac{\text{Number of friend pairs}}{\binom{49}{2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Counting the number of friend pairs (edges in the \(7 \times 7\) grid):
+- Along each of the \(7\) horizontal rows, there are \(6\) adjacent pairs: \(7 \times 6 = 42\) horizontal friend pairs.
+- Along each of the \(7\) vertical columns, there are \(6\) adjacent pairs: \(7 \times 6 = 42\) vertical friend pairs.
+Total number of friend pairs \(= 42 + 42 = 84\).
+Total number of pairs of distinct points:
+\[\binom{49}{2} = \frac{49 \times 48}{2} = 49 \times 24 = 1176\]
+Therefore:
+\[p = \frac{84}{49 \times 24} = \frac{7 \times 12}{49 \times 24} = \frac{1}{14}\]
+Hence:
+\[7p = 7 \cdot \frac{1}{14} = \frac{1}{2} = 0.5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, by the Handshaking Lemma, the number of edges is half the sum of degrees: \(\frac{168}{2} = 84\), matching our count. Thus, \(7p = 0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION1_MCQ_Q01 - Electric potential due to displaced dipole charges</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electric dipole is formed by two charges \(+q\) and \(-q\) located in \(xy\)-plane at \((0,2)\text{ mm}\) and \((0,-2)\text{ mm}\), respectively, as shown in the figure. The electric potential at point \(P(100,100)\text{ mm}\) due to the dipole is \(V_0\). The charges \(+q\) and \(-q\) are then moved to the points \((-1,2)\text{ mm}\) and \((1,-2)\text{ mm}\), respectively. What is the value of electric potential at \(P\) due to the new dipole?</p>
+<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Electric dipole charges in xy-plane and point P(100, 100) mm" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initially, charge \(+q\) is at \((0, 2)\text{ mm}\) and \(-q\) is at \((0, -2)\text{ mm}\), producing potential \(V_0\) at \(P(100, 100)\text{ mm}\). Later, \(+q\) is moved to \((-1, 2)\text{ mm}\) and \(-q\) is moved to \((1, -2)\text{ mm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The distance of point \(P\) from the origin is \(r = \sqrt{100^2 + 100^2} = 100\sqrt{2}\text{ mm} \approx 141.4\text{ mm}\), which is much larger than the dipole separation (\(\approx 4\text{ mm}\)). Hence, the far-field electric dipole approximation applies. The dipole moment \(\vec{p}\) points from \(-q\) to \(+q\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electric potential at position \(\vec{r}\) due to a short electric dipole of moment \(\vec{p}\) at the origin is:
+\[V = \frac{1}{4\pi\varepsilon_0} \frac{\vec{p} \cdot \hat{r}}{r^2} = \frac{1}{4\pi\varepsilon_0} \frac{\vec{p} \cdot \vec{r}}{r^3}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Position vector of \(P\) is \(\vec{r} = (100\hat{i} + 100\hat{j})\text{ mm}\).
+For the initial dipole:
+\[\vec{p}_0 = q\left[(0\hat{i} + 2\hat{j}) - (0\hat{i} - 2\hat{j})\right]\text{ mm} = 4q\hat{j}\text{ mm}\]
+Thus:
+\[V_0 = \frac{1}{4\pi\varepsilon_0 r^3} (4q\hat{j}) \cdot (100\hat{i} + 100\hat{j}) = \frac{400q}{4\pi\varepsilon_0 r^3}\]
+For the new dipole:
+\[\vec{p}_1 = q\left[(-1\hat{i} + 2\hat{j}) - (1\hat{i} - 2\hat{j})\right]\text{ mm} = q(-2\hat{i} + 4\hat{j})\text{ mm}\]
+The new potential \(V_1\) at \(P\) is:
+\[V_1 = \frac{1}{4\pi\varepsilon_0 r^3} q(-2\hat{i} + 4\hat{j}) \cdot (100\hat{i} + 100\hat{j}) = \frac{q(-200 + 400)}{4\pi\varepsilon_0 r^3} = \frac{200q}{4\pi\varepsilon_0 r^3}\]
+Comparing \(V_1\) and \(V_0\):
+\[\frac{V_1}{V_0} = \frac{200q}{400q} = \frac{1}{2} \implies V_1 = \frac{V_0}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The \(x\)-component of the new dipole moment is negative, which reduces \(\vec{p} \cdot \vec{r}\) by half since \(P\) lies on \(x = y\). Thus, the electric potential at \(P\) due to the new dipole is \(\frac{V_0}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{V_0}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{V_0}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{V_0}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3V_0}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION1_MCQ_Q02 - Dimensional expression for Youngs modulus using c h G</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Young's modulus of elasticity \(Y\) is expressed in terms of three derived quantities, namely, the gravitational constant \(G\), Planck's constant \(h\) and the speed of light \(c\), as \(Y = c^\alpha h^\beta G^\gamma\). Which of the following is the correct option?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Young's modulus \(Y\) is expressed as \(Y = c^\alpha h^\beta G^\gamma\), where \(c\) is the speed of light, \(h\) is Planck's constant, and \(G\) is the universal gravitational constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the fundamental mechanical dimensions: Mass \([M]\), Length \([L]\), and Time \([T]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the principle of dimensional homogeneity, the dimensions on both sides of \(Y = c^\alpha h^\beta G^\gamma\) must be identical:
+- \([Y] = [\text{Stress}] = [M L^{-1} T^{-2}]\)
+- \([c] = [L T^{-1}]\)
+- \([h] = [E T] = [M L^2 T^{-1}]\)
+- \([G] = \left[\frac{F r^2}{m^2}\right] = [M^{-1} L^3 T^{-2}]\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating dimensions:
+\[[M^1 L^{-1} T^{-2}] = [L T^{-1}]^\alpha [M L^2 T^{-1}]^\beta [M^{-1} L^3 T^{-2}]^\gamma = [M^{\beta - \gamma} L^{\alpha + 2\beta + 3\gamma} T^{-\alpha - \beta - 2\gamma}]\]
+Comparing the exponents of \(M\), \(L\), and \(T\):
+1. \(M\): \(\beta - \gamma = 1\)
+2. \(L\): \(\alpha + 2\beta + 3\gamma = -1\)
+3. \(T\): \(-\alpha - \beta - 2\gamma = -2 \implies \alpha + \beta + 2\gamma = 2\)
+
+Subtracting equation (3) from equation (2):
+\[\beta + \gamma = -3\]
+Adding \(\beta - \gamma = 1\) and \(\beta + \gamma = -3\):
+\[2\beta = -2 \implies \beta = -1\]
+Substituting \(\beta = -1\) into \(\beta - \gamma = 1\):
+\[-1 - \gamma = 1 \implies \gamma = -2\]
+Substituting \(\beta = -1\) and \(\gamma = -2\) into \(\alpha + \beta + 2\gamma = 2\):
+\[\alpha - 1 - 4 = 2 \implies \alpha = 7\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the length exponent: \(\alpha + 2\beta + 3\gamma = 7 + 2(-1) + 3(-2) = 7 - 2 - 6 = -1\), which matches \([Y]\). Thus, \(\alpha = 7\), \(\beta = -1\), and \(\gamma = -2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\alpha = 7, \beta = -1, \gamma = -2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\alpha = -7, \beta = -1, \gamma = -2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\alpha = 7, \beta = -1, \gamma = 2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\alpha = -7, \beta = 1, \gamma = -2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:units-and-dimensions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2023_SECTION1_MCQ_Q03 - Force acting on particle from velocity field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\) is moving in the \(xy\)-plane such that its velocity at a point \((x, y)\) is given as \(\vec{v} = \alpha(y\hat{x} + 2x\hat{y})\), where \(\alpha\) is a non-zero constant. What is the force \(\vec{F}\) acting on the particle?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves in the \(xy\)-plane with velocity field \(\vec{v}(x, y) = \alpha(y\hat{x} + 2x\hat{y})\), where \(\alpha\) is a non-zero constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The components of velocity are \(v_x = \frac{dx}{dt} = \alpha y\) and \(v_y = \frac{dy}{dt} = 2\alpha x\), where \(\hat{x}\) and \(\hat{y}\) are unit vectors along the \(x\)- and \(y\)-axes.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton's second law, the force is \(\vec{F} = m\vec{a} = m\frac{d\vec{v}}{dt}\). Using the chain rule for a steady velocity field:
+\[a_x = \frac{dv_x}{dt} = \frac{\partial v_x}{\partial x}v_x + \frac{\partial v_x}{\partial y}v_y, \quad a_y = \frac{dv_y}{dt} = \frac{\partial v_y}{\partial x}v_x + \frac{\partial v_y}{\partial y}v_y\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(v_x = \alpha y\) with respect to time \(t\):
+\[a_x = \frac{dv_x}{dt} = \alpha\frac{dy}{dt} = \alpha v_y = \alpha(2\alpha x) = 2\alpha^2 x\]
+Differentiating \(v_y = 2\alpha x\) with respect to time \(t\):
+\[a_y = \frac{dv_y}{dt} = 2\alpha\frac{dx}{dt} = 2\alpha v_x = 2\alpha(\alpha y) = 2\alpha^2 y\]
+Thus, the acceleration vector is:
+\[\vec{a} = 2\alpha^2(x\hat{x} + y\hat{y})\]
+Multiplying by the mass \(m\), the force is:
+\[\vec{F} = m\vec{a} = 2m\alpha^2(x\hat{x} + y\hat{y})\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(m\alpha^2 x\) are \([M][T^{-1}]^2[L] = [M L T^{-2}]\), which is the dimension of force. Thus, \(\vec{F} = 2m\alpha^2(x\hat{x} + y\hat{y})\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\vec{F} = 2m\alpha^2(x\hat{x} + y\hat{y})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\vec{F} = m\alpha^2(y\hat{x} + 2x\hat{y})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\vec{F} = 2m\alpha^2(y\hat{x} + x\hat{y})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\vec{F} = m\alpha^2(x\hat{x} + 2y\hat{y})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

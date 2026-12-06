@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION1_Q01 - Kinetic energy rate and motion along axis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A particle of mass \(m\) is initially at rest at the origin. It is subjected to a force and starts moving along the \(x\)-axis. Its kinetic energy \(K\) changes with time as \(\frac{dK}{dt} = \gamma t\), where \(\gamma\) is a positive constant of appropriate dimensions. Which of the following statements is (are) true?</p><hr/><p>द्रव्यमान \(m\) का एक कण प्रारंभ में मूल बिंदु पर विराम अवस्था में है। इस पर एक बल लगाया जाता है और यह \(x\)-अक्ष के अनुदिश गति करना प्रारंभ करता है। इसकी गतिज ऊर्जा \(K\) समय के साथ \(\frac{dK}{dt} = \gamma t\) के अनुसार परिवर्तित होती है, जहाँ \(\gamma\) उचित विमाओं का एक धनात्मक नियतांक है। निम्नलिखित में से कौन-सा/कौन-से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the particle is \(m\). Initially at \(t = 0\), the particle is at rest (\(v = 0\), \(K = 0\)) at the origin (\(x = 0\)). The particle moves along the \(x\)-axis and the rate of change of kinetic energy is \(\frac{dK}{dt} = \gamma t\), where \(\gamma &gt; 0\) is a constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The motion is one-dimensional along the positive \(x\)-axis, so velocity \(v \ge 0\) and displacement equals distance from the origin for \(t \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinetic energy is \(K = \frac{1}{2}mv^2\). Acceleration is \(a = \frac{dv}{dt}\), force is \(F = ma\), and position is \(x(t) = \int_0^t v\,dt\). A constant force in one dimension is conservative because it can be expressed as the negative gradient of a potential energy function \(U(x) = -Fx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating \(\frac{dK}{dt} = \gamma t\) from \(t = 0\) to \(t\):<br/>\[K(t) = \int_0^t \gamma t'\,dt' = \frac{1}{2}\gamma t^2\]<br/>Equating this to \(\frac{1}{2}mv^2\):<br/>\[\frac{1}{2}mv^2 = \frac{1}{2}\gamma t^2 \implies v(t) = \sqrt{\frac{\gamma}{m}}\,t\]<br/>Thus, the speed of the particle is directly proportional to time \(t\).<br/>Differentiating velocity with respect to time gives the acceleration:<br/>\[a = \frac{dv}{dt} = \sqrt{\frac{\gamma}{m}} = \text{constant}\]<br/>Hence, the applied force is \(F = ma = \sqrt{m\gamma}\), which is constant in magnitude and direction. Because the force is constant, it is conservative.<br/>Integrating velocity with respect to time gives the distance from the origin:<br/>\[x(t) = \int_0^t \sqrt{\frac{\gamma}{m}}\,t'\,dt' = \frac{1}{2}\sqrt{\frac{\gamma}{m}}\,t^2\]<br/>Thus, the distance increases quadratically with time, not linearly.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(\gamma\) are \([\text{ML}^2\text{T}^{-4}]\), so \(\sqrt{m\gamma}\) has dimensions of force \([\text{MLT}^{-2}]\). Therefore, the true statements are that the force applied on the particle is constant, the speed of the particle is proportional to time, and the force is conservative.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>कण का द्रव्यमान \(m\) है। प्रारंभ में \(t = 0\) पर, कण मूल बिंदु (\(x = 0\)) पर विराम अवस्था (\(v = 0\), \(K = 0\)) में है। कण \(x\)-अक्ष के अनुदिश गति करता है और गतिज ऊर्जा के परिवर्तन की दर \(\frac{dK}{dt} = \gamma t\) है, जहाँ \(\gamma &gt; 0\) एक नियतांक है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>गति धनात्मक \(x\)-अक्ष के अनुदिश एकविमीय है, इसलिए \(t \ge 0\) के लिए वेग \(v \ge 0\) है और विस्थापन मूल बिंदु से दूरी के बराबर है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गतिज ऊर्जा \(K = \frac{1}{2}mv^2\) है। त्वरण \(a = \frac{dv}{dt}\), बल \(F = ma\), तथा स्थिति \(x(t) = \int_0^t v\,dt\) है। एक विमा में एक नियत बल संरक्षी होता है क्योंकि इसे स्थितिज ऊर्जा फलन \(U(x) = -Fx\) के ऋणात्मक प्रवणता के रूप में व्यक्त किया जा सकता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(t = 0\) से \(t\) तक \(\frac{dK}{dt} = \gamma t\) का समाकलन करने पर:<br/>\[K(t) = \int_0^t \gamma t'\,dt' = \frac{1}{2}\gamma t^2\]<br/>इसे \(\frac{1}{2}mv^2\) के बराबर रखने पर:<br/>\[\frac{1}{2}mv^2 = \frac{1}{2}\gamma t^2 \implies v(t) = \sqrt{\frac{\gamma}{m}}\,t\]<br/>अतः कण की चाल समय \(t\) के अनुक्रमानुपाती है।<br/>वेग का समय के सापेक्ष अवकलन करने पर त्वरण प्राप्त होता है:<br/>\[a = \frac{dv}{dt} = \sqrt{\frac{\gamma}{m}} = \text{नियत}\]<br/>इसलिए आरोपित बल \(F = ma = \sqrt{m\gamma}\) है, जो परिमाण और दिशा में नियत है। चूँकि बल नियत है, अतः यह संरक्षी है।<br/>वेग का समय के सापेक्ष समाकलन करने पर मूल बिंदु से दूरी प्राप्त होती है:<br/>\[x(t) = \int_0^t \sqrt{\frac{\gamma}{m}}\,t'\,dt' = \frac{1}{2}\sqrt{\frac{\gamma}{m}}\,t^2\]<br/>अतः दूरी समय के वर्ग के अनुक्रमानुपाती रूप से बढ़ती है, रैखिक रूप से नहीं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\gamma\) की विमाएँ \([\text{ML}^2\text{T}^{-4}]\) हैं, इसलिए \(\sqrt{m\gamma}\) की विमाएँ बल \([\text{MLT}^{-2}]\) के समान हैं। अतः सत्य कथन हैं कि कण पर लगाया गया बल नियत है, कण की चाल समय के अनुक्रमानुपाती है, और बल संरक्षी है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The force applied on the particle is constant</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The speed of the particle is proportional to time</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The distance of the particle from the origin increases linearly with time</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>The force is conservative</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION1_Q02 - Thin square plate on viscous liquid</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a thin square plate floating on a viscous liquid in a large tank. The height \(h\) of the liquid in the tank is much less than the width of the tank. The floating plate is pulled horizontally with a constant velocity \(u_0\). Which of the following statements is (are) true?</p><hr/><p>एक बड़े टैंक में श्यान द्रव पर तैरती हुई एक पतली वर्गाकार प्लेट पर विचार कीजिए। टैंक में द्रव की ऊँचाई \(h\), टैंक की चौड़ाई से बहुत कम है। तैरती हुई प्लेट को एक नियत वेग \(u_0\) से क्षैतिज रूप से खींचा जाता है। निम्नलिखित में से कौन-सा/कौन-से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin square plate of area \(A\) floats on a viscous liquid of viscosity \(\eta\) and depth \(h\) in a large tank. The depth \(h\) is much smaller than the tank width. The plate moves horizontally at constant velocity \(u_0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(h\) is much smaller than the width of the tank and the plate moves steadily at \(u_0\), the fluid flow beneath the plate is steady laminar Couette flow with a linear velocity profile from \(0\) at the tank floor (\(y = 0\)) to \(u_0\) at the plate (\(y = h\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to Newton's law of viscosity, the tangential (shear) stress is \(\tau = \eta \frac{du}{dy}\). The viscous resistive force on a plate of area \(A\) is \(F = \tau A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The velocity gradient across the liquid layer is uniform:<br/>\[\frac{du}{dy} = \frac{u_0 - 0}{h} = \frac{u_0}{h}\]<br/>Therefore, the shear stress on both the floating plate and the floor of the tank has magnitude:<br/>\[\tau = \eta \frac{u_0}{h}\]<br/>This shows that the shear stress on the floor increases with \(u_0\), and the shear stress on the plate varies linearly with the viscosity \(\eta\).<br/>The viscous resistive force exerted by the liquid on the plate is:<br/>\[F = \tau A = \frac{\eta A u_0}{h}\]<br/>Thus, the resistive force is inversely proportional to \(h\) and directly proportional to the area \(A\) of the plate (so it is not independent of \(A\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each expression has consistent units: \([\tau] = \text{N m}^{-2}\) and \([F] = \text{N}\). Therefore, the true statements are that the resistive force of the liquid on the plate is inversely proportional to \(h\), the tangential (shear) stress on the floor of the tank increases with \(u_0\), and the tangential (shear) stress on the plate varies linearly with the viscosity \(\eta\) of the liquid.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>क्षेत्रफल \(A\) की एक पतली वर्गाकार प्लेट एक बड़े टैंक में श्यानता \(\eta\) और गहराई \(h\) के श्यान द्रव पर तैर रही है। गहराई \(h\) टैंक की चौड़ाई से बहुत कम है। प्लेट क्षैतिज रूप से नियत वेग \(u_0\) से गति करती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(h\) टैंक की चौड़ाई से बहुत कम है और प्लेट नियत वेग \(u_0\) से गति कर रही है, इसलिए प्लेट के नीचे द्रव का प्रवाह अपरिवर्ती स्तरीय कूएट प्रवाह (Couette flow) है, जिसमें वेग प्रवणता टैंक के तल (\(y = 0\)) पर \(0\) से लेकर प्लेट (\(y = h\)) पर \(u_0\) तक रैखिक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>न्यूटन के श्यानता नियम के अनुसार, स्पर्शरेखीय (अपरूपण) प्रतिबल \(\tau = \eta \frac{du}{dy}\) होता है। क्षेत्रफल \(A\) की प्लेट पर श्यान प्रतिरोधी बल \(F = \tau A\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>द्रव परत में वेग प्रवणता एकसमान है:<br/>\[\frac{du}{dy} = \frac{u_0 - 0}{h} = \frac{u_0}{h}\]<br/>अतः तैरती प्लेट और टैंक के तल दोनों पर अपरूपण प्रतिबल का परिमाण है:<br/>\[\tau = \eta \frac{u_0}{h}\]<br/>इससे स्पष्ट है कि टैंक के तल पर अपरूपण प्रतिबल \(u_0\) के साथ बढ़ता है, तथा प्लेट पर अपरूपण प्रतिबल श्यानता \(\eta\) के साथ रैखिक रूप से परिवर्तित होता है।<br/>द्रव द्वारा प्लेट पर लगाया गया श्यान प्रतिरोधी बल है:<br/>\[F = \tau A = \frac{\eta A u_0}{h}\]<br/>इस प्रकार प्रतिरोधी बल \(h\) के व्युत्क्रमानुपाती है और प्लेट के क्षेत्रफल \(A\) के अनुक्रमानुपाती है (अर्थात् यह \(A\) से स्वतंत्र नहीं है)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रत्येक व्यंजक के मात्रक संगत हैं: \([\tau] = \text{N m}^{-2}\) और \([F] = \text{N}\)। अतः सत्य कथन हैं कि प्लेट पर द्रव का प्रतिरोधी बल \(h\) के व्युत्क्रमानुपाती है, टैंक के तल पर स्पर्शरेखीय (अपरूपण) प्रतिबल \(u_0\) के साथ बढ़ता है, और प्लेट पर स्पर्शरेखीय (अपरूपण) प्रतिबल द्रव की श्यानता \(\eta\) के साथ रैखिक रूप से परिवर्तित होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The resistive force of liquid on the plate is inversely proportional to \(h\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The resistive force of liquid on the plate is independent of the area of the plate</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The tangential (shear) stress on the floor of the tank increases with \(u_0\)</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>The tangential (shear) stress on the plate varies linearly with the viscosity \(\eta\) of the liquid</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION1_Q03 - Electric flux of line charge through shell</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An infinitely long thin non-conducting wire is parallel to the \(z\)-axis and carries a uniform line charge density \(\lambda\). It pierces a thin non-conducting spherical shell of radius \(R\) in such a way that the arc \(PQ\) subtends an angle \(120^\circ\) at the centre \(O\) of the spherical shell, as shown in the figure. The permittivity of free space is \(\varepsilon_0\). Which of the following statements is (are) true?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" /></p><hr/><p>एक अनंत लंबाई का पतला अचालक तार \(z\)-अक्ष के समानांतर है और इस पर एकसमान रैखिक आवेश घनत्व \(\lambda\) है। यह त्रिज्या \(R\) के एक पतले अचालक गोलीय कोश को इस प्रकार भेदता है कि चाप \(PQ\) गोलीय कोश के केंद्र \(O\) पर \(120^\circ\) का कोण अंतरित करता है, जैसा कि चित्र में दिखाया गया है। निर्वात की विद्युतशीलता \(\varepsilon_0\) है। निम्नलिखित में से कौन-सा/कौन-से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinitely long thin non-conducting wire parallel to the \(z\)-axis has uniform linear charge density \(\lambda\). It intersects a spherical shell of radius \(R\) centered at \(O\) at points \(P\) and \(Q\) such that \(\angle POQ = 120^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The spherical shell is treated as a closed Gaussian surface. The wire is straight and passes through the shell along the chord \(PQ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law, the total electric flux through a closed surface is \(\Phi = \frac{q_{\text{in}}}{\varepsilon_0}\). For an infinitely long uniform line charge along the \(z\)-axis, the electric field at any point is directed radially outward perpendicular to the wire (in the \(xy\)-plane), with magnitude \(E = \frac{\lambda}{2\pi\varepsilon_0 r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In \(\triangle OPQ\), \(OP = OQ = R\) and \(\angle POQ = 120^\circ\). Dropping a perpendicular from \(O\) to the chord \(PQ\) bisects the angle into \(60^\circ\), so the length of the chord \(PQ\) inside the shell is:<br/>\[L = 2R \sin\left(\frac{120^\circ}{2}\right) = 2R \sin 60^\circ = 2R \left(\frac{\sqrt{3}}{2}\right) = \sqrt{3}R\]<br/>The total charge enclosed inside the spherical shell is:<br/>\[q_{\text{in}} = \lambda L = \sqrt{3}R\lambda\]<br/>Therefore, the electric flux through the shell is:<br/>\[\Phi = \frac{q_{\text{in}}}{\varepsilon_0} = \frac{\sqrt{3}R\lambda}{\varepsilon_0}\]<br/>Because the wire is parallel to the \(z\)-axis and infinitely long with uniform charge density, by symmetry the electric field has no component parallel to the wire. Thus, \(E_z = 0\) at all points in space, including on the surface of the shell.<br/>Furthermore, the electric field is directed radially away from the wire (cylindrical symmetry), not radially away from the centre \(O\) of the sphere (except at points on the \(xy\)-plane passing through \(O\)). Hence, the electric field is not normal to the surface of the shell at all points.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The flux \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\) has dimensions of \([\text{N m}^2 \text{C}^{-1}]\). Thus, the true statements are that the electric flux through the shell is \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\) and the \(z\)-component of the electric field is zero at all points on the surface of the shell.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(z\)-अक्ष के समानांतर एक अनंत लंबाई के पतले अचालक तार पर एकसमान रैखिक आवेश घनत्व \(\lambda\) है। यह केंद्र \(O\) और त्रिज्या \(R\) वाले गोलीय कोश को बिंदुओं \(P\) और \(Q\) पर इस प्रकार काटता है कि \(\angle POQ = 120^\circ\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>गोलीय कोश को एक बंद गाउसीय पृष्ठ माना जाता है। तार सीधा है और जीवा \(PQ\) के अनुदिश कोश से होकर गुजरता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गाउस के नियम के अनुसार, किसी बंद पृष्ठ से गुजरने वाला कुल विद्युत फ्लक्स \(\Phi = \frac{q_{\text{in}}}{\varepsilon_0}\) होता है। \(z\)-अक्ष के समानांतर अनंत लंबाई के एकसमान रैखिक आवेश के लिए किसी भी बिंदु पर विद्युत क्षेत्र तार के लंबवत् त्रिज्यीय रूप से बाहर की ओर (\(xy\)-तल में) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\triangle OPQ\) में, \(OP = OQ = R\) और \(\angle POQ = 120^\circ\) है। \(O\) से जीवा \(PQ\) पर लंब डालने पर कोण \(60^\circ\) में समद्विभाजित होता है, अतः कोश के भीतर जीवा \(PQ\) की लंबाई है:<br/>\[L = 2R \sin\left(\frac{120^\circ}{2}\right) = 2R \sin 60^\circ = 2R \left(\frac{\sqrt{3}}{2}\right) = \sqrt{3}R\]<br/>गोलीय कोश के भीतर परिबद्ध कुल आवेश है:<br/>\[q_{\text{in}} = \lambda L = \sqrt{3}R\lambda\]<br/>अतः कोश से गुजरने वाला विद्युत फ्लक्स है:<br/>\[\Phi = \frac{q_{\text{in}}}{\varepsilon_0} = \frac{\sqrt{3}R\lambda}{\varepsilon_0}\]<br/>चूँकि तार \(z\)-अक्ष के समानांतर है और एकसमान आवेश घनत्व के साथ अनंत लंबाई का है, सममिति के कारण विद्युत क्षेत्र का तार के समानांतर कोई घटक नहीं होता। इसलिए कोश के पृष्ठ के सभी बिंदुओं सहित संपूर्ण अंतरिक्ष में \(E_z = 0\) है।<br/>इसके अतिरिक्त, विद्युत क्षेत्र तार से त्रिज्यीय रूप से दूर (बेलनाकार सममिति) दिष्ट है, न कि गोले के केंद्र \(O\) से त्रिज्यीय रूप से दूर। अतः विद्युत क्षेत्र सभी बिंदुओं पर कोश के पृष्ठ के अभिलंबवत् नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>फ्लक्स \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\) की विमा \([\text{N m}^2 \text{C}^{-1}]\) है। अतः सत्य कथन हैं कि कोश से गुजरने वाला विद्युत फ्लक्स \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\) है तथा कोश के पृष्ठ के सभी बिंदुओं पर विद्युत क्षेत्र का \(z\)-घटक शून्य है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The electric flux through the shell is \(\frac{\sqrt{3}R\lambda}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The \(z\)-component of the electric field is zero at all the points on the surface of the shell</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The electric flux through the shell is \(\frac{\sqrt{2}R\lambda}{\varepsilon_0}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The electric field is normal to the surface of the shell at all points</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION1_Q04 - Concave mirror image of triangular wire</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A wire is bent in the shape of a right angled triangle and is placed in front of a concave mirror of focal length \(f\), as shown in the figure. Which of the figures shown in the four options qualitatively represent(s) the shape of the image of the bent wire? (These figures are not to scale.)</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" /></p><hr/><p>एक तार को समकोण त्रिभुज के आकार में मोड़ा गया है और इसे फोकस दूरी \(f\) वाले अवतल दर्पण के सामने रखा गया है, जैसा कि चित्र में दिखाया गया है। चारों विकल्पों में दिखाए गए चित्रों में से कौन-सा/कौन-से मुड़े हुए तार के प्रतिबिंब के आकार को गुणात्मक रूप से निरूपित करता है/करते हैं? (ये चित्र पैमाने के अनुसार नहीं हैं।)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A right-angled triangular wire has its horizontal base along the principal axis of a concave mirror of focal length \(f\), extending from distance \(\frac{f}{2}\) to \(f\) in front of the pole. The vertical side is at distance \(\frac{f}{2}\) from the pole, and the hypotenuse makes an angle of \(45^\circ\) with the principal axis at the focus \(f\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the Cartesian sign convention with the pole as origin and light travelling toward the mirror (to the left) as negative: for any point on the object at distance \(x\) in front of the mirror (\(\frac{f}{2} \le x &lt; f\)), the object coordinate is \(u = -x\) and the focal length is \(-f\). Virtual images have \(v &gt; 0\) (behind the mirror, to the left in the diagram).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Mirror formula: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{-f}\). Transverse magnification: \(m = -\frac{v}{u} = \frac{y'}{y}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since the hypotenuse makes \(45^\circ\) at \((x = f, y = 0)\), the height of any point on the hypotenuse at distance \(x\) from the pole is:<br/>\[y = (f - x)\tan 45^\circ = f - x\]<br/>In particular, the vertical side at \(x = \frac{f}{2}\) has height \(y_0 = \frac{f}{2}\).<br/>Using the mirror formula for \(u = -x\):<br/>\[\frac{1}{v} = -\frac{1}{f} + \frac{1}{x} = \frac{f - x}{fx} \implies v = \frac{fx}{f - x}\]<br/>Since \(x &lt; f\), \(v &gt; 0\), meaning the image is virtual and formed behind the mirror (to the left of the mirror in the given orientation).<br/>For the vertical side at \(x = \frac{f}{2}\):<br/>\[v = \frac{f(f/2)}{f - f/2} = f\]<br/>The transverse magnification for any \(x \in [\frac{f}{2}, f)\) is:<br/>\[m = -\frac{v}{u} = -\frac{fx/(f - x)}{-x} = \frac{f}{f - x}\]<br/>Thus, the image height of every point on the hypotenuse is:<br/>\[y' = m y = \left(\frac{f}{f - x}\right)(f - x) = f\]<br/>This shows that \(y' = f\) is constant for all points on the hypotenuse! As \(x \to f^-\), \(v \to +\infty\) behind the mirror while \(y'\) remains \(f\).<br/>Therefore, the vertical side maps to a vertical virtual segment at \(v = f\) of height \(f\), and the hypotenuse maps to a horizontal virtual line at constant height \(f\) extending to \(\infty\) to the left.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The image is virtual (dashed), has a vertical segment at \(v = f\), and a horizontal ray parallel to the principal axis extending to \(\infty\) to the left. This matches the figure showing a vertical dashed line connected to a horizontal dashed line pointing to \(\infty\) to the left.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक समकोण त्रिभुजाकार तार का क्षैतिज आधार फोकस दूरी \(f\) वाले अवतल दर्पण के मुख्य अक्ष के अनुदिश ध्रुव के सामने \(\frac{f}{2}\) से \(f\) दूरी तक स्थित है। ऊर्ध्वाधर भुजा ध्रुव से \(\frac{f}{2}\) दूरी पर है और कर्ण फोकस \(f\) पर मुख्य अक्ष के साथ \(45^\circ\) का कोण बनाता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ध्रुव को मूल बिंदु मानकर कार्तीय चिह्न परिपाटी का उपयोग करने पर: दर्पण के सामने दूरी \(x\) (\(\frac{f}{2} \le x &lt; f\)) पर स्थित किसी बिंदु के लिए वस्तु निर्देशांक \(u = -x\) और फोकस दूरी \(-f\) है। आभासी प्रतिबिंबों के लिए \(v &gt; 0\) (दर्पण के पीछे, चित्र में बाईं ओर) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दर्पण सूत्र: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{-f}\)। अनुप्रस्थ आवर्धन: \(m = -\frac{v}{u} = \frac{y'}{y}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि कर्ण \((x = f, y = 0)\) पर \(45^\circ\) का कोण बनाता है, अतः ध्रुव से दूरी \(x\) पर कर्ण के किसी बिंदु की ऊँचाई है:<br/>\[y = (f - x)\tan 45^\circ = f - x\]<br/>विशेष रूप से, \(x = \frac{f}{2}\) पर ऊर्ध्वाधर भुजा की ऊँचाई \(y_0 = \frac{f}{2}\) है।<br/>\(u = -x\) के लिए दर्पण सूत्र का उपयोग करने पर:<br/>\[\frac{1}{v} = -\frac{1}{f} + \frac{1}{x} = \frac{f - x}{fx} \implies v = \frac{fx}{f - x}\]<br/>चूँकि \(x &lt; f\), इसलिए \(v &gt; 0\) है, अर्थात् प्रतिबिंब आभासी है और दर्पण के पीछे (दिए गए चित्र में बाईं ओर) बनता है।<br/>\(x = \frac{f}{2}\) पर ऊर्ध्वाधर भुजा के लिए:<br/>\[v = \frac{f(f/2)}{f - f/2} = f\]<br/>किसी भी \(x \in [\frac{f}{2}, f)\) के लिए अनुप्रस्थ आवर्धन है:<br/>\[m = -\frac{v}{u} = -\frac{fx/(f - x)}{-x} = \frac{f}{f - x}\]<br/>अतः कर्ण के प्रत्येक बिंदु के प्रतिबिंब की ऊँचाई है:<br/>\[y' = m y = \left(\frac{f}{f - x}\right)(f - x) = f\]<br/>इससे पता चलता है कि कर्ण के सभी बिंदुओं के लिए \(y' = f\) नियत है! जैसे-जैसे \(x \to f^-\), \(y'\) का मान \(f\) रहते हुए दर्पण के पीछे \(v \to +\infty\) हो जाता है।<br/>इसलिए, ऊर्ध्वाधर भुजा \(v = f\) पर ऊँचाई \(f\) के एक ऊर्ध्वाधर आभासी खंड में प्रतिबिंबित होती है, और कर्ण नियत ऊँचाई \(f\) पर बाईं ओर \(\infty\) तक फैली एक क्षैतिज आभासी रेखा में प्रतिबिंबित होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रतिबिंब आभासी (डैश रेखा) है, इसमें \(v = f\) पर एक ऊर्ध्वाधर खंड है, और मुख्य अक्ष के समानांतर बाईं ओर \(\infty\) की ओर जाती एक क्षैतिज रेखा है। यह उस आकृति से मेल खाता है जिसमें एक ऊर्ध्वाधर डैश रेखा बाईं ओर \(\infty\) की ओर इंगित करती हुई एक क्षैतिज डैश रेखा से जुड़ी है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-2.jpeg" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION1_Q05 - Radioactive decay chain of Thorium</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a radioactive decay chain, \(^{232}_{90}\text{Th}\) nucleus decays to \(^{212}_{82}\text{Pb}\) nucleus. Let \(N_{\alpha}\) and \(N_{\beta}\) be the number of \(\alpha\) and \(\beta^{-}\) particles, respectively, emitted in this decay process. Which of the following statements is (are) true?</p><hr/><p>एक रेडियोधर्मी क्षय श्रृंखला में, \(^{232}_{90}\text{Th}\) नाभिक का क्षय \(^{212}_{82}\text{Pb}\) नाभिक में होता है। माना इस क्षय प्रक्रम में उत्सर्जित \(\alpha\) और \(\beta^{-}\) कणों की संख्या क्रमशः \(N_{\alpha}\) और \(N_{\beta}\) है। निम्नलिखित में से कौन-सा/कौन-से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parent nucleus: \(^{232}_{90}\text{Th}\) (mass number \(A_i = 232\), atomic number \(Z_i = 90\)).<br/>Daughter nucleus: \(^{212}_{82}\text{Pb}\) (mass number \(A_f = 212\), atomic number \(Z_f = 82\)).<br/>Number of emitted \(\alpha\) particles is \(N_\alpha\) and \(\beta^-\) particles is \(N_\beta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>An \(\alpha\) particle is \(^4_2\text{He}\) (decreases \(A\) by \(4\) and \(Z\) by \(2\)). A \(\beta^-\) particle is \(^0_{-1}e\) (does not change \(A\) and increases \(Z\) by \(1\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conservation of mass number (nucleon number) and conservation of atomic number (charge):<br/>\[A_i = A_f + 4N_\alpha\]<br/>\[Z_i = Z_f + 2N_\alpha - N_\beta\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying conservation of mass number:<br/>\[232 = 212 + 4N_\alpha \implies 4N_\alpha = 20 \implies N_\alpha = 5\]<br/>Applying conservation of atomic number:<br/>\[90 = 82 + 2(5) - N_\beta \implies 90 = 92 - N_\beta \implies N_\beta = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the decay equation: \(^{232}_{90}\text{Th} \to {}^{212}_{82}\text{Pb} + 5\,{}^4_2\text{He} + 2\,{}^0_{-1}e\). Mass number: \(212 + 20 = 232\); atomic number: \(82 + 10 - 2 = 90\). Both balance. Therefore, \(N_\alpha = 5\) and \(N_\beta = 2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>जनक नाभिक: \(^{232}_{90}\text{Th}\) (द्रव्यमान संख्या \(A_i = 232\), परमाणु क्रमांक \(Z_i = 90\))।<br/>संतति नाभिक: \(^{212}_{82}\text{Pb}\) (द्रव्यमान संख्या \(A_f = 212\), परमाणु क्रमांक \(Z_f = 82\))।<br/>उत्सर्जित \(\alpha\) कणों की संख्या \(N_\alpha\) और \(\beta^-\) कणों की संख्या \(N_\beta\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>एक \(\alpha\) कण \(^4_2\text{He}\) होता है (जो \(A\) को \(4\) से और \(Z\) को \(2\) से कम करता है)। एक \(\beta^-\) कण \(^0_{-1}e\) होता है (जो \(A\) को नहीं बदलता और \(Z\) को \(1\) से बढ़ाता है)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>द्रव्यमान संख्या (न्यूक्लिऑन संख्या) संरक्षण तथा परमाणु क्रमांक (आवेश) संरक्षण:<br/>\[A_i = A_f + 4N_\alpha\]<br/>\[Z_i = Z_f + 2N_\alpha - N_\beta\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>द्रव्यमान संख्या संरक्षण लागू करने पर:<br/>\[232 = 212 + 4N_\alpha \implies 4N_\alpha = 20 \implies N_\alpha = 5\]<br/>परमाणु क्रमांक संरक्षण लागू करने पर:<br/>\[90 = 82 + 2(5) - N_\beta \implies 90 = 92 - N_\beta \implies N_\beta = 2\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>क्षय समीकरण की जाँच: \(^{232}_{90}\text{Th} \to {}^{212}_{82}\text{Pb} + 5\,{}^4_2\text{He} + 2\,{}^0_{-1}e\)। द्रव्यमान संख्या: \(212 + 20 = 232\); परमाणु क्रमांक: \(82 + 10 - 2 = 90\)। दोनों संतुलित हैं। अतः \(N_\alpha = 5\) और \(N_\beta = 2\) सत्य हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(N_{\alpha} = 5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(N_{\alpha} = 6\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(N_{\beta} = 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(N_{\beta} = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION1_Q06 - Resonance tube speed of sound experiment</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In an experiment to measure the speed of sound by a resonating air column, a tuning fork of frequency \(500\text{ Hz}\) is used. The length of the air column is varied by changing the level of water in the resonance tube. Two successive resonances are heard at air columns of length \(50.7\text{ cm}\) and \(83.9\text{ cm}\). Which of the following statements is (are) true?</p><hr/><p>एक अनुनादी वायु स्तंभ द्वारा ध्वनि की चाल मापने के प्रयोग में, \(500\text{ Hz}\) आवृत्ति का एक स्वरित्र द्विभुज उपयोग किया जाता है। अनुनाद नली में जल के स्तर को बदलकर वायु स्तंभ की लंबाई परिवर्तित की जाती है। दो क्रमागत अनुनाद \(50.7\text{ cm}\) और \(83.9\text{ cm}\) लंबाई के वायु स्तंभों पर सुने जाते हैं। निम्नलिखित में से कौन-सा/कौन-से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Frequency of the tuning fork: \(f = 500\text{ Hz}\).<br/>Two successive resonance lengths of the air column: \(l_1 = 50.7\text{ cm}\) and \(l_2 = 83.9\text{ cm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A resonance tube acts as an air column closed at one end (the water surface) and open at the other end. Let \(e \ge 0\) be the end correction at the open end.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For successive resonances in a closed-end air column, the effective lengths are odd multiples of \(\frac{\lambda}{4}\):<br/>\[l_1 + e = \frac{(2n - 1)\lambda}{4}, \quad l_2 + e = \frac{(2n + 1)\lambda}{4}\]<br/>The difference between two successive resonance lengths is \(l_2 - l_1 = \frac{\lambda}{2}\), and the speed of sound is \(v = f\lambda\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Subtracting the two resonance lengths:<br/>\[\frac{\lambda}{2} = l_2 - l_1 = 83.9\text{ cm} - 50.7\text{ cm} = 33.2\text{ cm}\]<br/>Therefore, the wavelength of the sound wave is:<br/>\[\lambda = 2 \times 33.2\text{ cm} = 66.4\text{ cm} = 0.664\text{ m}\]<br/>The speed of sound determined from this experiment is:<br/>\[v = f\lambda = 500\text{ s}^{-1} \times 0.664\text{ m} = 332\text{ m s}^{-1}\]<br/>Next, check the harmonic corresponding to \(l_1 = 50.7\text{ cm}\):<br/>\[\frac{\lambda}{4} = \frac{66.4\text{ cm}}{4} = 16.6\text{ cm}\]<br/>The fundamental harmonic corresponds to \(l + e = 16.6\text{ cm}\), which is far smaller than \(50.7\text{ cm}\). Instead, \(3 \times \frac{\lambda}{4} = 49.8\text{ cm}\), which is close to \(50.7\text{ cm}\), so \(50.7\text{ cm}\) corresponds to the third harmonic (first overtone), not the fundamental harmonic.<br/>Moreover, for the third harmonic, \(50.7 + e = 49.8 \implies e = -0.9\text{ cm}\), which is unphysical since end correction cannot be negative (and it is not \(+0.9\text{ cm}\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The calculated speed of sound is \(332\text{ m s}^{-1}\) and the wavelength is \(66.4\text{ cm}\), which are physically consistent. Neither the end correction being \(0.9\text{ cm}\) nor the \(50.7\text{ cm}\) resonance being the fundamental harmonic is true.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>स्वरित्र द्विभुज की आवृत्ति: \(f = 500\text{ Hz}\)।<br/>वायु स्तंभ की दो क्रमागत अनुनाद लंबाइयाँ: \(l_1 = 50.7\text{ cm}\) और \(l_2 = 83.9\text{ cm}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>एक अनुनाद नली एक सिरे (जल सतह) पर बंद और दूसरे सिरे पर खुले वायु स्तंभ की तरह कार्य करती है। माना खुले सिरे पर अंत्य संशोधन \(e \ge 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>एक सिरे पर बंद वायु स्तंभ में क्रमागत अनुनादों के लिए प्रभावी लंबाइयाँ \(\frac{\lambda}{4}\) के विषम गुणज होती हैं:<br/>\[l_1 + e = \frac{(2n - 1)\lambda}{4}, \quad l_2 + e = \frac{(2n + 1)\lambda}{4}\]<br/>दो क्रमागत अनुनाद लंबाइयों का अंतर \(l_2 - l_1 = \frac{\lambda}{2}\) होता है, तथा ध्वनि की चाल \(v = f\lambda\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों अनुनाद लंबाइयों को घटाने पर:<br/>\[\frac{\lambda}{2} = l_2 - l_1 = 83.9\text{ cm} - 50.7\text{ cm} = 33.2\text{ cm}\]<br/>अतः ध्वनि तरंग की तरंगदैर्ध्य है:<br/>\[\lambda = 2 \times 33.2\text{ cm} = 66.4\text{ cm} = 0.664\text{ m}\]<br/>इस प्रयोग से निर्धारित ध्वनि की चाल है:<br/>\[v = f\lambda = 500\text{ s}^{-1} \times 0.664\text{ m} = 332\text{ m s}^{-1}\]<br/>अब \(l_1 = 50.7\text{ cm}\) से संबंधित सन्नादी की जाँच करते हैं:<br/>\[\frac{\lambda}{4} = \frac{66.4\text{ cm}}{4} = 16.6\text{ cm}\]<br/>मूल सन्नादी \(l + e = 16.6\text{ cm}\) के संगत है, जो \(50.7\text{ cm}\) से बहुत कम है। इसके विपरीत, \(3 \times \frac{\lambda}{4} = 49.8\text{ cm}\) है, जो \(50.7\text{ cm}\) के निकट है; अतः \(50.7\text{ cm}\) तीसरे सन्नादी (प्रथम अधिस्वरक) के संगत है, मूल सन्नादी के नहीं।<br/>इसके अतिरिक्त, तीसरे सन्नादी के लिए \(50.7 + e = 49.8 \implies e = -0.9\text{ cm}\) प्राप्त होता है, जो अभौतिक है क्योंकि अंत्य संशोधन ऋणात्मक नहीं हो सकता (और यह \(+0.9\text{ cm}\) नहीं है)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>गणित की गई ध्वनि की चाल \(332\text{ m s}^{-1}\) और तरंगदैर्ध्य \(66.4\text{ cm}\) भौतिक रूप से संगत हैं। न तो अंत्य संशोधन \(0.9\text{ cm}\) है और न ही \(50.7\text{ cm}\) पर अनुनाद मूल सन्नादी के संगत है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The speed of sound determined from this experiment is \(332\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The end correction in this experiment is \(0.9\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The wavelength of the sound wave is \(66.4\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The resonance at \(50.7\text{ cm}\) corresponds to the fundamental harmonic</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION2_Q07 - Displacement of block with exponential velocity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A solid horizontal surface is covered with a thin layer of oil. A rectangular block of mass \(m = 0.4\text{ kg}\) is at rest on this surface. An impulse of \(1.0\text{ N s}\) is applied to the block at time \(t = 0\) so that it starts moving along the \(x\)-axis with a velocity \(v(t) = v_0 e^{-t/\tau}\), where \(v_0\) is a constant and \(\tau = 4\text{ s}\). The displacement of the block, in metres, at \(t = \tau\) is ________. Take \(e^{-1} = 0.37\).</p><hr/><p>एक ठोस क्षैतिज सतह तेल की एक पतली परत से ढकी है। द्रव्यमान \(m = 0.4\text{ kg}\) का एक आयताकार गुटका इस सतह पर विराम अवस्था में है। समय \(t = 0\) पर गुटके पर \(1.0\text{ N s}\) का एक आवेग लगाया जाता है जिससे वह \(x\)-अक्ष के अनुदिश वेग \(v(t) = v_0 e^{-t/\tau}\) से गति करना प्रारंभ करता है, जहाँ \(v_0\) एक नियतांक है और \(\tau = 4\text{ s}\) है। \(t = \tau\) पर गुटके का विस्थापन, मीटर में, ________ है। \(e^{-1} = 0.37\) लें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the block: \(m = 0.4\text{ kg}\).<br/>Initial velocity before impulse: \(0\).<br/>Impulse applied at \(t = 0\): \(J = 1.0\text{ N s}\).<br/>Velocity for \(t \ge 0\): \(v(t) = v_0 e^{-t/\tau}\), with \(\tau = 4\text{ s}\) and \(e^{-1} = 0.37\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block moves along the positive \(x\)-axis from \(x(0) = 0\). The impulse acts instantaneously at \(t = 0\) to impart the initial velocity \(v(0) = v_0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Impulse-momentum theorem: \(J = \Delta p = m v_0 - 0\).<br/>Displacement from velocity: \(x(t) = \int_0^t v(t')\,dt'\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the impulse-momentum theorem, the initial velocity at \(t = 0\) is:<br/>\[v_0 = \frac{J}{m} = \frac{1.0\text{ N s}}{0.4\text{ kg}} = 2.5\text{ m s}^{-1}\]<br/>Integrating the velocity from \(t = 0\) to \(t = \tau\):<br/>\[x(\tau) = \int_0^\tau v_0 e^{-t/\tau}\,dt = v_0 \left[-\tau e^{-t/\tau}\right]_0^\tau = v_0 \tau (1 - e^{-1})\]<br/>Substituting \(v_0 = 2.5\text{ m s}^{-1}\), \(\tau = 4\text{ s}\), and \(e^{-1} = 0.37\):<br/>\[x(\tau) = 2.5 \times 4 \times (1 - 0.37) = 10 \times 0.63 = 6.30\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v(t) &gt; 0\) and decreases from \(2.5\text{ m s}^{-1}\) to \(2.5 \times 0.37 = 0.925\text{ m s}^{-1}\) over \(4\text{ s}\), a displacement of \(6.30\text{ m}\) lies reasonably between \(0.925 \times 4 = 3.7\text{ m}\) and \(2.5 \times 4 = 10\text{ m}\). The displacement at \(t = \tau\) is \(6.30\text{ m}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>गुटके का द्रव्यमान: \(m = 0.4\text{ kg}\)।<br/>आवेग से पहले प्रारंभिक वेग: \(0\)।<br/>\(t = 0\) पर लगाया गया आवेग: \(J = 1.0\text{ N s}\)।<br/>\(t \ge 0\) के लिए वेग: \(v(t) = v_0 e^{-t/\tau}\), जहाँ \(\tau = 4\text{ s}\) और \(e^{-1} = 0.37\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>गुटका \(x(0) = 0\) से धनात्मक \(x\)-अक्ष के अनुदिश गति करता है। आवेग \(t = 0\) पर तात्क्षणिक रूप से कार्य करके प्रारंभिक वेग \(v(0) = v_0\) प्रदान करता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>आवेग-संवेग प्रमेय: \(J = \Delta p = m v_0 - 0\)।<br/>वेग से विस्थापन: \(x(t) = \int_0^t v(t')\,dt'\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>आवेग-संवेग प्रमेय से, \(t = 0\) पर प्रारंभिक वेग है:<br/>\[v_0 = \frac{J}{m} = \frac{1.0\text{ N s}}{0.4\text{ kg}} = 2.5\text{ m s}^{-1}\]<br/>\(t = 0\) से \(t = \tau\) तक वेग का समाकलन करने पर:<br/>\[x(\tau) = \int_0^\tau v_0 e^{-t/\tau}\,dt = v_0 \left[-\tau e^{-t/\tau}\right]_0^\tau = v_0 \tau (1 - e^{-1})\]<br/>\(v_0 = 2.5\text{ m s}^{-1}\), \(\tau = 4\text{ s}\), और \(e^{-1} = 0.37\) रखने पर:<br/>\[x(\tau) = 2.5 \times 4 \times (1 - 0.37) = 10 \times 0.63 = 6.30\text{ m}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(v(t) &gt; 0\) है और \(4\text{ s}\) में \(2.5\text{ m s}^{-1}\) से घटकर \(2.5 \times 0.37 = 0.925\text{ m s}^{-1}\) हो जाता है, अतः \(6.30\text{ m}\) का विस्थापन \(0.925 \times 4 = 3.7\text{ m}\) और \(2.5 \times 4 = 10\text{ m}\) के बीच उपयुक्त रूप से स्थित है। \(t = \tau\) पर विस्थापन \(6.30\text{ m}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.30</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION2_Q08 - Maximum height of ball after bounce</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A ball is projected from the ground at an angle of \(45^\circ\) with the horizontal surface. It reaches a maximum height of \(120\text{ m}\) and returns to the ground. Upon hitting the ground for the first time, it loses half of its kinetic energy. Immediately after the bounce, the velocity of the ball makes an angle of \(30^\circ\) with the horizontal surface. The maximum height it reaches after the bounce, in metres, is ________.</p><hr/><p>एक गेंद को क्षैतिज सतह से \(45^\circ\) के कोण पर जमीन से प्रक्षेपित किया जाता है। यह \(120\text{ m}\) की अधिकतम ऊँचाई तक पहुँचती है और जमीन पर लौट आती है। पहली बार जमीन से टकराने पर, यह अपनी गतिज ऊर्जा का आधा भाग खो देती है। उछाल के ठीक बाद, गेंद का वेग क्षैतिज सतह से \(30^\circ\) का कोण बनाता है। उछाल के बाद यह अधिकतम ________ मीटर ऊँचाई तक पहुँचती है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial projection angle: \(\theta_1 = 45^\circ\).<br/>Initial maximum height: \(H_1 = 120\text{ m}\).<br/>Kinetic energy after the first bounce: \(K_2 = \frac{1}{2} K_1\).<br/>Projection angle after the bounce: \(\theta_2 = 30^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected and acceleration due to gravity \(g\) is constant. On a level ground, the speed just before hitting the ground equals the initial projection speed \(u_1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maximum height of a projectile: \(H = \frac{u^2 \sin^2\theta}{2g}\).<br/>Kinetic energy: \(K = \frac{1}{2}mu^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the first flight:<br/>\[H_1 = \frac{u_1^2 \sin^2 45^\circ}{2g} = 120\text{ m}\]<br/>Since \(\sin 45^\circ = \frac{1}{\sqrt{2}}\), \(\sin^2 45^\circ = \frac{1}{2}\), which gives:<br/>\[\frac{u_1^2}{4g} = 120\text{ m} \implies \frac{u_1^2}{2g} = 240\text{ m}\]<br/>Upon hitting the ground, half of the kinetic energy is lost:<br/>\[K_2 = \frac{1}{2} K_1 \implies \frac{1}{2} m u_2^2 = \frac{1}{2}\left(\frac{1}{2} m u_1^2\right) \implies u_2^2 = \frac{u_1^2}{2}\]<br/>For the flight after the bounce at \(\theta_2 = 30^\circ\) (\(\sin 30^\circ = \frac{1}{2}\)):<br/>\[H_2 = \frac{u_2^2 \sin^2 30^\circ}{2g} = \frac{(u_1^2 / 2)(1/4)}{2g} = \frac{1}{8}\left(\frac{u_1^2}{2g}\right) = \frac{240\text{ m}}{8} = 30\text{ m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(H_2\) is smaller than \(H_1\) as expected since both kinetic energy and the vertical launch angle decrease. The maximum height reached after the bounce is \(30.00\text{ m}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रारंभिक प्रक्षेपण कोण: \(\theta_1 = 45^\circ\)।<br/>प्रारंभिक अधिकतम ऊँचाई: \(H_1 = 120\text{ m}\)।<br/>पहले उछाल के बाद गतिज ऊर्जा: \(K_2 = \frac{1}{2} K_1\)।<br/>उछाल के बाद प्रक्षेपण कोण: \(\theta_2 = 30^\circ\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>वायु प्रतिरोध नगण्य है और गुरुत्वीय त्वरण \(g\) नियत है। समतल जमीन पर, जमीन से टकराने से ठीक पहले की चाल प्रारंभिक प्रक्षेपण चाल \(u_1\) के बराबर होती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>प्रक्षेप्य की अधिकतम ऊँचाई: \(H = \frac{u^2 \sin^2\theta}{2g}\)।<br/>गतिज ऊर्जा: \(K = \frac{1}{2}mu^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>पहली उड़ान के लिए:<br/>\[H_1 = \frac{u_1^2 \sin^2 45^\circ}{2g} = 120\text{ m}\]<br/>चूँकि \(\sin 45^\circ = \frac{1}{\sqrt{2}}\), इसलिए \(\sin^2 45^\circ = \frac{1}{2}\), जिससे प्राप्त होता है:<br/>\[\frac{u_1^2}{4g} = 120\text{ m} \implies \frac{u_1^2}{2g} = 240\text{ m}\]<br/>जमीन से टकराने पर गतिज ऊर्जा का आधा भाग नष्ट हो जाता है:<br/>\[K_2 = \frac{1}{2} K_1 \implies \frac{1}{2} m u_2^2 = \frac{1}{2}\left(\frac{1}{2} m u_1^2\right) \implies u_2^2 = \frac{u_1^2}{2}\]<br/>उछाल के बाद \(\theta_2 = 30^\circ\) (\(\sin 30^\circ = \frac{1}{2}\)) पर उड़ान के लिए:<br/>\[H_2 = \frac{u_2^2 \sin^2 30^\circ}{2g} = \frac{(u_1^2 / 2)(1/4)}{2g} = \frac{1}{8}\left(\frac{u_1^2}{2g}\right) = \frac{240\text{ m}}{8} = 30\text{ m}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(H_2\), \(H_1\) से कम है जो अपेक्षित है क्योंकि गतिज ऊर्जा और ऊर्ध्वाधर प्रक्षेपण कोण दोनों घटते हैं। उछाल के बाद प्राप्त अधिकतम ऊँचाई \(30.00\text{ m}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION2_Q09 - Maximum speed in oscillating electric field</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A particle, of mass \(10^{-3}\text{ kg}\) and charge \(1.0\text{ C}\), is initially at rest. At time \(t = 0\), the particle comes under the influence of an electric field \(\vec{E}(t) = E_0 \sin \omega t\,\hat{i}\), where \(E_0 = 1.0\text{ N C}^{-1}\) and \(\omega = 10^3\text{ rad s}^{-1}\). Consider the effect of only the electrical force on the particle. Then the maximum speed, in \(\text{m s}^{-1}\), attained by the particle at subsequent times is ________.</p><hr/><p>द्रव्यमान \(10^{-3}\text{ kg}\) और आवेश \(1.0\text{ C}\) का एक कण प्रारंभ में विराम अवस्था में है। समय \(t = 0\) पर, कण एक विद्युत क्षेत्र \(\vec{E}(t) = E_0 \sin \omega t\,\hat{i}\) के प्रभाव में आता है, जहाँ \(E_0 = 1.0\text{ N C}^{-1}\) और \(\omega = 10^3\text{ rad s}^{-1}\) है। कण पर केवल विद्युत बल के प्रभाव पर विचार कीजिए। तो बाद के समय में कण द्वारा प्राप्त अधिकतम चाल, \(\text{m s}^{-1}\) में, ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the particle: \(m = 10^{-3}\text{ kg}\).<br/>Charge: \(q = 1.0\text{ C}\).<br/>Initial velocity at \(t = 0\): \(v(0) = 0\).<br/>Electric field: \(\vec{E}(t) = E_0 \sin \omega t\,\hat{i}\), with \(E_0 = 1.0\text{ N C}^{-1}\) and \(\omega = 10^3\text{ rad s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Only the electric force acts on the particle, so motion is purely along the \(x\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Newton's second law for electric force: \(F_x = qE_x = m\frac{dv_x}{dt}\).<br/>Velocity is obtained by integrating acceleration: \(v_x(t) = \int_0^t a_x(t')\,dt'\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The acceleration of the particle along the \(x\)-axis is:<br/>\[a_x(t) = \frac{q E_0}{m}\sin \omega t\]<br/>Integrating from \(0\) to \(t\) with \(v_x(0) = 0\):<br/>\[v_x(t) = \int_0^t \frac{q E_0}{m}\sin(\omega t')\,dt' = \frac{q E_0}{m\omega}\left[-\cos(\omega t')\right]_0^t = \frac{q E_0}{m\omega}(1 - \cos \omega t)\]<br/>Since \(-1 \le \cos \omega t \le 1\), the factor \((1 - \cos \omega t)\) reaches its maximum value of \(2\) when \(\cos \omega t = -1\). Therefore, the maximum speed is:<br/>\[v_{\max} = \frac{2 q E_0}{m\omega}\]<br/>Substituting the given values:<br/>\[v_{\max} = \frac{2 \times 1.0 \times 1.0}{10^{-3} \times 10^3} = \frac{2.0}{1.0} = 2.00\text{ m s}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The units of \(\frac{qE_0}{m\omega}\) are \(\frac{\text{C}\cdot\text{N C}^{-1}}{\text{kg}\cdot\text{s}^{-1}} = \frac{\text{N}\cdot\text{s}}{\text{kg}} = \text{m s}^{-1}\). The maximum speed attained by the particle is \(2.00\text{ m s}^{-1}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>कण का द्रव्यमान: \(m = 10^{-3}\text{ kg}\)।<br/>आवेश: \(q = 1.0\text{ C}\)।<br/>\(t = 0\) पर प्रारंभिक वेग: \(v(0) = 0\)।<br/>विद्युत क्षेत्र: \(\vec{E}(t) = E_0 \sin \omega t\,\hat{i}\), जहाँ \(E_0 = 1.0\text{ N C}^{-1}\) और \(\omega = 10^3\text{ rad s}^{-1}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कण पर केवल विद्युत बल कार्य करता है, इसलिए गति केवल \(x\)-अक्ष के अनुदिश होती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>विद्युत बल के लिए न्यूटन का द्वितीय नियम: \(F_x = qE_x = m\frac{dv_x}{dt}\)।<br/>त्वरण का समाकलन करने पर वेग प्राप्त होता है: \(v_x(t) = \int_0^t a_x(t')\,dt'\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x\)-अक्ष के अनुदिश कण का त्वरण है:<br/>\[a_x(t) = \frac{q E_0}{m}\sin \omega t\]<br/>\(v_x(0) = 0\) के साथ \(0\) से \(t\) तक समाकलन करने पर:<br/>\[v_x(t) = \int_0^t \frac{q E_0}{m}\sin(\omega t')\,dt' = \frac{q E_0}{m\omega}\left[-\cos(\omega t')\right]_0^t = \frac{q E_0}{m\omega}(1 - \cos \omega t)\]<br/>चूँकि \(-1 \le \cos \omega t \le 1\), इसलिए गुणक \((1 - \cos \omega t)\) अपना अधिकतम मान \(2\) तब प्राप्त करता है जब \(\cos \omega t = -1\) होता है। अतः अधिकतम चाल है:<br/>\[v_{\max} = \frac{2 q E_0}{m\omega}\]<br/>दिए गए मान रखने पर:<br/>\[v_{\max} = \frac{2 \times 1.0 \times 1.0}{10^{-3} \times 10^3} = \frac{2.0}{1.0} = 2.00\text{ m s}^{-1}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{qE_0}{m\omega}\) के मात्रक \(\frac{\text{C}\cdot\text{N C}^{-1}}{\text{kg}\cdot\text{s}^{-1}} = \frac{\text{N}\cdot\text{s}}{\text{kg}} = \text{m s}^{-1}\) हैं। कण द्वारा प्राप्त अधिकतम चाल \(2.00\text{ m s}^{-1}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2018_SECTION2_Q10 - Shunt resistance for moving coil galvanometer</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A moving coil galvanometer has \(50\) turns and each turn has an area \(2 \times 10^{-4}\text{ m}^2\). The magnetic field produced by the magnet inside the galvanometer is \(0.02\text{ T}\). The torsional constant of the suspension wire is \(10^{-4}\text{ N m rad}^{-1}\). When a current flows through the galvanometer, a full scale deflection occurs if the coil rotates by \(0.2\text{ rad}\). The resistance of the coil of the galvanometer is \(50\,\Omega\). This galvanometer is to be converted into an ammeter capable of measuring current in the range \(0 - 1.0\text{ A}\). For this purpose, a shunt resistance is to be added in parallel to the galvanometer. The value of this shunt resistance, in ohms, is ________.</p><hr/><p>एक चल कुंडली धारामापी में \(50\) फेरे हैं और प्रत्येक फेरे का क्षेत्रफल \(2 \times 10^{-4}\text{ m}^2\) है। धारामापी के भीतर चुंबक द्वारा उत्पन्न चुंबकीय क्षेत्र \(0.02\text{ T}\) है। निलंबन तार का मरोड़ नियतांक \(10^{-4}\text{ N m rad}^{-1}\) है। जब धारामापी से धारा प्रवाहित होती है, तो कुंडली के \(0.2\text{ rad}\) घूमने पर पूर्ण पैमाने का विक्षेप प्राप्त होता है। धारामापी की कुंडली का प्रतिरोध \(50\,\Omega\) है। इस धारामापी को \(0 - 1.0\text{ A}\) परास की धारा मापने वाले अमीटर में परिवर्तित किया जाना है। इसके लिए धारामापी के समानांतर में एक शंट प्रतिरोध जोड़ा जाना है। इस शंट प्रतिरोध का मान, ओम में, ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of turns: \(N = 50\).<br/>Area of each turn: \(A = 2 \times 10^{-4}\text{ m}^2\).<br/>Magnetic field: \(B = 0.02\text{ T}\).<br/>Torsional constant: \(k = 10^{-4}\text{ N m rad}^{-1}\).<br/>Full-scale deflection angle: \(\theta = 0.2\text{ rad}\).<br/>Galvanometer coil resistance: \(R_g = 50\,\Omega\).<br/>Desired ammeter range: \(I = 1.0\text{ A}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The magnetic field in the galvanometer is radial, so the magnetic deflecting torque is \(\tau_m = N I_g A B\) at all deflection angles. At equilibrium, the deflecting torque balances the restoring torsional torque.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Torque balance at full-scale deflection: \(N I_g A B = k \theta\).<br/>Shunt resistance \(R_s\) in parallel with the galvanometer: \(I_g R_g = (I - I_g) R_s\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the full-scale deflection current \(I_g\):<br/>\[I_g = \frac{k \theta}{N A B} = \frac{10^{-4} \times 0.2}{50 \times (2 \times 10^{-4}) \times 0.02} = \frac{0.2 \times 10^{-4}}{2 \times 10^{-4}} = 0.1\text{ A}\]<br/>Next, calculate the shunt resistance \(R_s\) required for an ammeter of range \(I = 1.0\text{ A}\):<br/>\[R_s = \frac{I_g R_g}{I - I_g} = \frac{0.1 \times 50}{1.0 - 0.1} = \frac{5}{0.9} = \frac{50}{9} \approx 5.56\,\Omega\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(I = 10\,I_g\), the shunt must carry \(9\) times the current of the galvanometer, so \(R_s = \frac{R_g}{9} = \frac{50}{9} \approx 5.56\,\Omega\). Rounded to two decimal places, the shunt resistance is \(5.56\,\Omega\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>फेरों की संख्या: \(N = 50\)।<br/>प्रत्येक फेरे का क्षेत्रफल: \(A = 2 \times 10^{-4}\text{ m}^2\)।<br/>चुंबकीय क्षेत्र: \(B = 0.02\text{ T}\)।<br/>मरोड़ नियतांक: \(k = 10^{-4}\text{ N m rad}^{-1}\)।<br/>पूर्ण पैमाने का विक्षेप कोण: \(\theta = 0.2\text{ rad}\)।<br/>धारामापी की कुंडली का प्रतिरोध: \(R_g = 50\,\Omega\)।<br/>वांछित अमीटर परास: \(I = 1.0\text{ A}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>धारामापी में चुंबकीय क्षेत्र त्रिज्यीय है, इसलिए सभी विक्षेप कोणों पर चुंबकीय विक्षेपक बल आघूर्ण \(\tau_m = N I_g A B\) है। साम्यावस्था में, विक्षेपक बल आघूर्ण मरोड़ प्रत्यानयन बल आघूर्ण को संतुलित करता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>पूर्ण पैमाने के विक्षेप पर बल आघूर्ण संतुलन: \(N I_g A B = k \theta\)।<br/>धारामापी के समानांतर में शंट प्रतिरोध \(R_s\): \(I_g R_g = (I - I_g) R_s\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, पूर्ण पैमाने की विक्षेप धारा \(I_g\) ज्ञात करते हैं:<br/>\[I_g = \frac{k \theta}{N A B} = \frac{10^{-4} \times 0.2}{50 \times (2 \times 10^{-4}) \times 0.02} = \frac{0.2 \times 10^{-4}}{2 \times 10^{-4}} = 0.1\text{ A}\]<br/>अब, \(I = 1.0\text{ A}\) परास के अमीटर के लिए आवश्यक शंट प्रतिरोध \(R_s\) की गणना करते हैं:<br/>\[R_s = \frac{I_g R_g}{I - I_g} = \frac{0.1 \times 50}{1.0 - 0.1} = \frac{5}{0.9} = \frac{50}{9} \approx 5.56\,\Omega\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(I = 10\,I_g\) है, अतः शंट से धारामापी की तुलना में \(9\) गुना धारा प्रवाहित होनी चाहिए, इसलिए \(R_s = \frac{R_g}{9} = \frac{50}{9} \approx 5.56\,\Omega\)। दशमलव के दो स्थानों तक पूर्णांकित करने पर शंट प्रतिरोध \(5.56\,\Omega\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5.56</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

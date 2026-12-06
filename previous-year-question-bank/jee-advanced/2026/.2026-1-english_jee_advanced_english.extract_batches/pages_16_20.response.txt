@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q08 - Electromagnetic wave propagation and magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The electric field associated with an electromagnetic wave travelling in vacuum is given by \(E_0 \sin(3y + 4z + \omega t)\hat{i}\), where \(\omega\) is the angular frequency. All quantities are in SI units. The correct statement(s) about this wave is/are:</p><p>[Given: speed of light in vacuum \(c = 3 \times 10^8\text{ ms}^{-1}\).]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Electric field of the electromagnetic wave in vacuum: \(\vec{E} = E_0 \sin(3y + 4z + \omega t)\hat{i}\) (SI units), with \(c = 3 \times 10^8\text{ ms}^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The standard plane-wave phase for propagation along unit vector \(\hat{n}\) is \(\phi = \vec{k}\cdot\vec{r} - \omega t\), or equivalently \(\phi = (-\vec{k})\cdot\vec{r} + \omega t\), where \(\vec{k}\) points in the direction of propagation \(\hat{n}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Dispersion relation in vacuum: \(\omega = c |\vec{k}|\).<br/>2. Magnetic field of a plane electromagnetic wave in vacuum: \(\vec{B} = \frac{1}{c}(\hat{n} \times \vec{E})\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the phase as \(3y + 4z + \omega t = \omega t - (-3y - 4z) = \omega t - \vec{k}\cdot\vec{r}\), where the wave vector is:<br/>\[\vec{k} = -3\hat{j} - 4\hat{k}.\]<br/>1. Magnitude of the wave vector:<br/>   \[|\vec{k}| = \sqrt{(-3)^2 + (-4)^2} = 5\text{ m}^{-1} \neq 0.5\text{ m}^{-1}.\]<br/>2. Direction of propagation \(\hat{n}\):<br/>   \[\hat{n} = \frac{\vec{k}}{|\vec{k}|} = -\frac{1}{5}(3\hat{j} + 4\hat{k}).\]<br/>3. Angular frequency \(\omega\):<br/>   \[\omega = c|\vec{k}| = (3 \times 10^8\text{ ms}^{-1})(5\text{ m}^{-1}) = 1.5 \times 10^9\text{ rad s}^{-1}.\]<br/>4. Associated magnetic field \(\vec{B}\):<br/>   \[\vec{B} = \frac{1}{c}(\hat{n} \times \vec{E}) = \frac{E_0}{c}\sin(3y + 4z + \omega t)\left[-\frac{1}{5}(3\hat{j} + 4\hat{k}) \times \hat{i}\right] = \frac{E_0}{5c}\sin(3y + 4z + \omega t)(3\hat{k} - 4\hat{j}).\]<br/>   Notice this differs by both a factor of \(\frac{1}{5}\) and a sign from \(\frac{E_0}{c}\sin(3y + 4z + \omega t)(4\hat{j} - 3\hat{k})\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking orthogonality: \(\hat{n}\cdot\vec{E} = 0\), \(\hat{n}\cdot\vec{B} = 0\), \(\vec{E}\cdot\vec{B} = 0\), and \(|\vec{B}| = \frac{E_0}{c}\). Therefore, the wave travels in the direction \(-\frac{1}{5}(3\hat{j} + 4\hat{k})\), and the angular frequency is \(\omega = 1.5 \times 10^9\text{ rad s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The wave is travelling in \(-\frac{1}{5}(3\hat{j} + 4\hat{k})\) direction.</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The magnitude of the wave vector is \(0.5\text{ m}^{-1}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The value of \(\omega\) is \(1.5 \times 10^9\text{ rad s}^{-1}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The magnetic field associated with this wave is given by \(\frac{E_0}{c}\sin(3y + 4z + \omega t)(4\hat{j} - 3\hat{k})\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:electromagnetic-waves</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION3_Q09 - Small oscillations of hinged rod in two liquids</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A tank contains two immiscible liquids of densities \(6\rho\) and \(2\rho\). The higher density liquid is filled up to a height \(L/2\) from the bottom. A thin rod of density \(\rho\) and length \(L\) is fully immersed and hinged at the bottom so that it can oscillate freely, as shown in the figure. If the rod is slightly disturbed from its equilibrium, the time period of small oscillations is \(\frac{2\pi}{n}\sqrt{\frac{L}{g}}\), where \(g\) is the acceleration due to gravity. The value of \(n\) is:</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Lower liquid density \(= 6\rho\) up to height \(L/2\); upper liquid density \(= 2\rho\) above \(L/2\). Thin uniform rod of density \(\rho\) and length \(L\) is fully immersed and hinged at the bottom.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the rod have cross-sectional area \(A\) and mass \(M = \rho A L\). For a small angular displacement \(\theta\) from the upward vertical, \(\sin\theta \approx \theta\) and \(\cos\theta \approx 1\), so the length of the rod in each liquid remains \(L/2\) to first order in \(\theta\). Restoring torques toward the vertical are taken as negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Buoyant force on a submerged volume \(V_{\text{sub}}\) in fluid of density \(\rho_f\): \(B = \rho_f V_{\text{sub}} g\), acting at the centroid of \(V_{\text{sub}}\).<br/>2. Moment of inertia of a uniform rod of length \(L\) about one end: \(I = \frac{1}{3}ML^2\).<br/>3. For simple harmonic angular oscillation \(I\ddot{\theta} = -\kappa\theta\), the time period is \(T = 2\pi\sqrt{\frac{I}{\kappa}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the torques about the bottom hinge for a small tilt angle \(\theta\):<br/>- Weight \(Mg = \rho A L g\) acts downward at distance \(\frac{L}{2}\) from the hinge (destabilizing):<br/>  \[\tau_g = +Mg\frac{L}{2}\sin\theta \approx +\frac{1}{2}MgL\theta.\]<br/>- Buoyancy from the lower liquid (density \(6\rho\), submerged length \(\frac{L}{2}\), center at \(\frac{L}{4}\)):<br/>  \[B_1 = (6\rho)\left(A\frac{L}{2}\right)g = 3Mg \implies \tau_1 = -3Mg\frac{L}{4}\sin\theta \approx -\frac{3}{4}MgL\theta.\]<br/>- Buoyancy from the upper liquid (density \(2\rho\), submerged length \(\frac{L}{2}\), center at \(\frac{3L}{4}\)):<br/>  \[B_2 = (2\rho)\left(A\frac{L}{2}\right)g = Mg \implies \tau_2 = -Mg\frac{3L}{4}\sin\theta \approx -\frac{3}{4}MgL\theta.\]<br/><br/>Net torque about the hinge:<br/>\[\tau_{\text{net}} = \left(\frac{1}{2} - \frac{3}{4} - \frac{3}{4}\right)MgL\theta = -MgL\theta.\]<br/>Thus \(\kappa = MgL\). Using \(I = \frac{1}{3}ML^2\):<br/>\[T = 2\pi\sqrt{\frac{\frac{1}{3}ML^2}{MgL}} = \frac{2\pi}{\sqrt{3}}\sqrt{\frac{L}{g}}.\]<br/>Comparing with \(\frac{2\pi}{n}\sqrt{\frac{L}{g}}\), we obtain \(n = \sqrt{3} \approx 1.73\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the net restoring torque is positive (\(\kappa > 0\)), the vertical equilibrium is stable and \(T\) is real. Rounded to two decimal places, \(n = 1.73\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.73</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:simple-harmonic-motion-and-fluid-mechanics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION3_Q10 - Efficiency of five Carnot engines in series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>As shown in the figure, five Carnot engines, each with efficiency \(\eta\) and same number of cycles per unit time, are operating between six heat reservoirs. The amount of heat released per cycle by one engine is completely absorbed by the next engine. Consider \(Q_0\) to be the amount of heat absorbed per cycle by the first engine and \(W\) as the amount of total work done by all the engines per cycle, then the net efficiency of the system is found to be \(\eta_{\text{net}} = \frac{W}{Q_0} = \frac{211}{243}\). The value of \(\eta\) is:</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Five Carnot engines operate in series, each having efficiency \(\eta\). Heat absorbed by the first engine is \(Q_0\), and heat rejected by engine \(k\) is completely absorbed by engine \(k+1\). Net efficiency is \(\eta_{\text{net}} = \frac{W}{Q_0} = \frac{211}{243}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each engine operates in steady cyclic state with no intermediate heat losses between reservoirs.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an engine of efficiency \(\eta\) absorbing heat \(Q_{\text{in}}\), the heat rejected is \(Q_{\text{out}} = Q_{\text{in}}(1 - \eta)\). By conservation of energy, total work done by the cascade is \(W = Q_0 - Q_5\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the heat rejection relation successively across the \(5\) engines:<br/>\[Q_1 = Q_0(1 - \eta), \quad Q_2 = Q_1(1 - \eta) = Q_0(1 - \eta)^2, \quad \dots, \quad Q_5 = Q_0(1 - \eta)^5.\]<br/>Therefore, the total work done per cycle is:<br/>\[W = Q_0 - Q_5 = Q_0\left[1 - (1 - \eta)^5\right].\]<br/>Equating \(\eta_{\text{net}} = \frac{W}{Q_0}\) to \(\frac{211}{243}\):<br/>\[1 - (1 - \eta)^5 = \frac{211}{243} \implies (1 - \eta)^5 = 1 - \frac{211}{243} = \frac{32}{243} = \left(\frac{2}{3}\right)^5.\]<br/>Taking the fifth root of both sides:<br/>\[1 - \eta = \frac{2}{3} \implies \eta = \frac{1}{3} \approx 0.33.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\eta = \frac{1}{3}\) gives \(1 - (2/3)^5 = 1 - 32/243 = 211/243\). Rounded to two decimal places, \(\eta = 0.33\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.33</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION3_Q11 - Heat conduction between constant-volume and constant-pressure gases</text></name>
+    <questiontext format="html"><text><![CDATA[<p>As shown in the figure, an insulated container is fitted with a thermally conducting but immovable partition (\(P_1\)) and a freely movable but thermally insulated piston (\(P_2\)). The partition \(P_1\) with thermal conductivity \(K\), cross sectional area \(A\) and width \(x\) divides the container into two sections, \(S_1\) and \(S_2\), each containing one mole of a monoatomic gas. The piston \(P_2\) moves freely such that the gas in \(S_2\) is always at the atmospheric pressure. Initially, the difference between the temperatures of \(S_1\) and \(S_2\) is \(\Delta T_0\). The time it takes for the temperature difference to become \(\frac{\Delta T_0}{2}\) is \(nxR/KA\), where \(R\) is the universal gas constant. The value of \(n\) is:</p><p>[Given: \(\ln 2 \approx 0.7\)]</p><p><img src="@@PLUGINFILE@@/img-11.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Partition \(P_1\) has thermal conductivity \(K\), area \(A\), thickness \(x\), and is immovable. Piston \(P_2\) is thermally insulated and moves freely against constant atmospheric pressure. Sections \(S_1\) and \(S_2\) each contain \(1\) mole of a monoatomic ideal gas. Initial temperature difference is \(\Delta T_0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Section \(S_1\) has constant volume (isochoric), while section \(S_2\) is at constant pressure (isobaric). Heat capacity of the partition is negligible, and heat conduction through \(P_1\) is quasi-steady. Without loss of generality, let \(\Delta T = T_1 - T_2 > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Fourier's law of heat conduction: \(\frac{dQ}{dt} = \frac{KA}{x}(T_1 - T_2)\).<br/>2. For \(1\) mole of a monoatomic ideal gas: \(C_V = \frac{3}{2}R\) and \(C_P = \frac{5}{2}R\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Heat leaving \(S_1\) at constant volume lowers \(T_1\), while the same heat entering \(S_2\) at constant pressure raises \(T_2\):<br/>\[-\frac{dQ}{dt} = C_V \frac{dT_1}{dt}, \qquad +\frac{dQ}{dt} = C_P \frac{dT_2}{dt}.\]<br/>Subtracting the two rates of temperature change gives the rate of change of \(\Delta T = T_1 - T_2\):<br/>\[\frac{d(\Delta T)}{dt} = \frac{dT_1}{dt} - \frac{dT_2}{dt} = -\left(\frac{1}{C_V} + \frac{1}{C_P}\right)\frac{dQ}{dt} = -\left(\frac{1}{C_V} + \frac{1}{C_P}\right)\frac{KA}{x}\Delta T.\]<br/>Substitute \(C_V = \frac{3}{2}R\) and \(C_P = \frac{5}{2}R\):<br/>\[\frac{1}{C_V} + \frac{1}{C_P} = \frac{2}{3R} + \frac{2}{5R} = \frac{16}{15R}.\]<br/>Thus:<br/>\[\frac{d(\Delta T)}{\Delta T} = -\frac{16KA}{15xR}dt.\]<br/>Integrating from \(\Delta T = \Delta T_0\) at \(t = 0\) to \(\Delta T = \frac{\Delta T_0}{2}\) at \(t = \tau\):<br/>\[\ln\left(\frac{1}{2}\right) = -\frac{16KA}{15xR}\tau \implies \tau = \frac{15\ln 2}{16}\frac{xR}{KA}.\]<br/>Using \(\ln 2 \approx 0.7\):<br/>\[n = \frac{15 \times 0.7}{16} = \frac{10.5}{16} = \frac{21}{32} = 0.65625 \approx 0.66.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The factor \(\frac{xR}{KA}\) has dimensions of time, confirming dimensional consistency. Rounded to two decimal places, \(n = 0.66\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.66</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:heat-transfer-and-thermodynamics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION3_Q12 - Far-field axial magnetic field of rotating charged cone</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A hollow, right circular cone of base radius \(R\) and height \(h\), with its tip at the origin is rotating about the Z-axis with an angular velocity \(\omega\), as shown in the figure. The cone carries a total charge \(Q\) uniformly distributed on its curved surface. The magnitude of magnetic field at a point \((0,0,z)\), where \(z \gg R\) and \(z \gg h\), is \(\frac{n\mu_0}{4\pi}\frac{QR^2\omega}{z^3}\). The value of \(n\) is:</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A hollow right circular cone of base radius \(R\) and height \(h\), tip at \((0,0,0)\), rotates about the \(Z\)-axis at angular speed \(\omega\). Total charge \(Q\) is uniformly distributed on its curved surface. Field point is \((0, 0, z)\) with \(z \gg R\) and \(z \gg h\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(z \gg R\) and \(z \gg h\), the far-field magnetic dipole approximation applies, where the magnetic field on the symmetry axis is determined by the total magnetic dipole moment \(\mu\) along the \(Z\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic dipole moment of a current loop of area \(A\) carrying current \(I\): \(d\mu = I A\).<br/>2. Far-field axial magnetic field of a dipole \(\mu\): \(B = \frac{\mu_0}{4\pi}\frac{2\mu}{z^3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The slant height of the cone is \(\ell = \sqrt{R^2 + h^2}\), and its curved surface area is \(A_{\text{cone}} = \pi R \ell\). Thus, the uniform surface charge density is \(\sigma = \frac{Q}{\pi R \ell}\).<br/>Consider an elemental circular ring on the cone at height \(z' \in [0, h]\) of thickness \(dz'\). Its radius is \(r = \frac{R}{h}z'\) and its slant width is \(ds = \frac{\ell}{h}dz'\).<br/>The charge on this ring is:<br/>\[dq = \sigma (2\pi r \, ds) = \frac{Q}{\pi R \ell} \cdot 2\pi \left(\frac{R}{h}z'\right)\left(\frac{\ell}{h}dz'\right) = \frac{2Q}{h^2}z'\,dz'.\]<br/>Since the ring completes one revolution in time \(T = \frac{2\pi}{\omega}\), the equivalent current is:<br/>\[dI = \frac{dq}{T} = \frac{\omega}{2\pi}dq = \frac{Q\omega}{\pi h^2}z'\,dz'.\]<br/>The magnetic dipole moment of this ring is:<br/>\[d\mu = dI \cdot (\pi r^2) = \left(\frac{Q\omega}{\pi h^2}z'\,dz'\right)\pi\left(\frac{R}{h}z'\right)^2 = \frac{QR^2\omega}{h^4}(z')^3\,dz'.\]<br/>Integrating from \(z' = 0\) to \(z' = h\):<br/>\[\mu = \frac{QR^2\omega}{h^4}\int_0^h (z')^3\,dz' = \frac{QR^2\omega}{h^4}\cdot\frac{h^4}{4} = \frac{1}{4}QR^2\omega.\]<br/>Therefore, the far-field axial magnetic field at \((0, 0, z)\) is:<br/>\[B = \frac{\mu_0}{4\pi}\frac{2\mu}{z^3} = \frac{\mu_0}{4\pi}\frac{2\left(\frac{1}{4}QR^2\omega\right)}{z^3} = \frac{0.5\,\mu_0}{4\pi}\frac{QR^2\omega}{z^3}.\]<br/>Comparing with \(\frac{n\mu_0}{4\pi}\frac{QR^2\omega}{z^3}\), we get \(n = 0.5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\mu = \frac{1}{4}QR^2\omega\) is independent of \(h\), matching the limiting case of a flat charged disk (\(h \to 0\)) of radius \(R\). Thus, \(n = 0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:moving-charges-and-magnetism</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

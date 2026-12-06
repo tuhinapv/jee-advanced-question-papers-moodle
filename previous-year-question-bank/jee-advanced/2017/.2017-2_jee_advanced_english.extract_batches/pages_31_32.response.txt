@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q53 - Recurrence relation for linear combination of roots</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>PARAGRAPH 2</strong></p><p>Let \(p, q\) be integers and let \(\alpha, \beta\) be the roots of the equation, \(x^2 - x - 1 = 0\), where \(\alpha \neq \beta\). For \(n = 0, 1, 2, \dots\), let \(a_n = p\alpha^n + q\beta^n\).</p><p><strong>FACT:</strong> If \(a\) and \(b\) are rational numbers and \(a + b\sqrt{5} = 0\), then \(a = 0 = b\).</p><p>\(a_{12} =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the distinct roots of \(x^2 - x - 1 = 0\), and \(a_n = p\alpha^n + q\beta^n\) for \(n = 0, 1, 2, \dots\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(\alpha\) and \(\beta\) are nonzero (since the constant term \(-1 \neq 0\)), so all non-negative powers \(\alpha^n\) and \(\beta^n\) are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(\alpha\) and \(\beta\) satisfy \(x^2 - x - 1 = 0\), we have \[\alpha^2 = \alpha + 1, \qquad \beta^2 = \beta + 1\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying \(\alpha^2 = \alpha + 1\) by \(\alpha^{10}\) and \(\beta^2 = \beta + 1\) by \(\beta^{10}\) gives \[\alpha^{12} = \alpha^{11} + \alpha^{10}, \qquad \beta^{12} = \beta^{11} + \beta^{10}\] Forming the linear combination \(a_{12} = p\alpha^{12} + q\beta^{12}\): \[a_{12} = p(\alpha^{11} + \alpha^{10}) + q(\beta^{11} + \beta^{10}) = (p\alpha^{11} + q\beta^{11}) + (p\alpha^{10} + q\beta^{10}) = a_{11} + a_{10}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>More generally, \(a_{n+2} = a_{n+1} + a_n\) for all \(n \ge 0\) (the Fibonacci-type recurrence). Setting \(n = 10\) gives \(a_{12} = a_{11} + a_{10}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(a_{11} - a_{10}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(a_{11} + a_{10}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2a_{11} + a_{10}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(a_{11} + 2a_{10}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q54 - Determining integer coefficients p and q from a4 = 28</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>PARAGRAPH 2</strong></p><p>Let \(p, q\) be integers and let \(\alpha, \beta\) be the roots of the equation, \(x^2 - x - 1 = 0\), where \(\alpha \neq \beta\). For \(n = 0, 1, 2, \dots\), let \(a_n = p\alpha^n + q\beta^n\).</p><p><strong>FACT:</strong> If \(a\) and \(b\) are rational numbers and \(a + b\sqrt{5} = 0\), then \(a = 0 = b\).</p><p>If \(a_4 = 28\), then \(p + 2q =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(p, q \in \mathbb{Z}\), \(\alpha\) and \(\beta\) are the roots of \(x^2 - x - 1 = 0\), \(a_n = p\alpha^n + q\beta^n\), and \(a_4 = 28\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The roots of \(x^2 - x - 1 = 0\) are \(\frac{1 + \sqrt{5}}{2}\) and \(\frac{1 - \sqrt{5}}{2}\); without loss of generality, let \(\alpha = \frac{1 + \sqrt{5}}{2}\) and \(\beta = \frac{1 - \sqrt{5}}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(x^2 = x + 1\), higher powers of \(\alpha\) and \(\beta\) reduce linearly. Also, by the given fact, if \(a + b\sqrt{5} = 0\) with \(a, b \in \mathbb{Q}\), then \(a = b = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Successively reducing \(\alpha^n\) using \(\alpha^2 = \alpha + 1\): \[\alpha^3 = \alpha^2 + \alpha = 2\alpha + 1\] \[\alpha^4 = 2\alpha^2 + \alpha = 2(\alpha + 1) + \alpha = 3\alpha + 2\] Similarly, \(\beta^4 = 3\beta + 2\). Substituting into \(a_4 = p\alpha^4 + q\beta^4 = 28\): \[p(3\alpha + 2) + q(3\beta + 2) = 28 \implies 3(p\alpha + q\beta) + 2(p + q) = 28\] Substituting \(\alpha = \frac{1 + \sqrt{5}}{2}\) and \(\beta = \frac{1 - \sqrt{5}}{2}\): \[3\left(\frac{p + q}{2} + \frac{p - q}{2}\sqrt{5}\right) + 2(p + q) = 28\] Combining rational and irrational parts: \[\left(\frac{7}{2}(p + q) - 28\right) + \frac{3}{2}(p - q)\sqrt{5} = 0\] Since \(p, q \in \mathbb{Z}\), both \(\frac{7}{2}(p + q) - 28\) and \(\frac{3}{2}(p - q)\) are rational. Applying the given fact: \[\frac{3}{2}(p - q) = 0 \implies p = q\] \[\frac{7}{2}(p + q) - 28 = 0 \implies p + q = 8\] Hence \(p = 4\) and \(q = 4\). Therefore: \[p + 2q = 4 + 2(4) = 12\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(p = q = 4\): \(a_4 = 4(\alpha^4 + \beta^4) = 4[3(\alpha + \beta) + 4] = 4[3(1) + 4] = 28\). Thus, \(p + 2q = 12\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>21</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>14</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>7</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>12</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

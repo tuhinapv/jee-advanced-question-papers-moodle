@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION1_Q01 - Functions and continuity on union of intervals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = (0,1) \cup (1,2) \cup (3,4)\) and \(T = \{0,1,2,3\}\). Then which of the following statements is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The domain is \(S = (0,1) \cup (1,2) \cup (3,4)\), which is a union of three disjoint open intervals in \(\mathbb{R}\), and the codomain is the finite discrete set \(T = \{0,1,2,3\}\) with \(4\) elements.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function \(f: S \to T\) assigns to each \(x \in S\) a unique element \(f(x) \in T\). Continuity and differentiability on \(S\) are defined in the standard Euclidean topology on \(\mathbb{R}\). Since \(S\) is open, every point of \(S\) is an interior point.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A continuous function from a connected interval \(I \subseteq \mathbb{R}\) to a discrete set \(T\) must be constant on \(I\) (by the Intermediate Value Property).<br/>2. A strictly increasing function \(f: S \to T\) satisfies \(x_1 &lt; x_2 \implies f(x_1) &lt; f(x_2)\), so \(f\) must be injective.<br/>3. A constant function on an open interval is differentiable everywhere on that interval with derivative \(0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Total number of functions from \(S\) to \(T\):</em> Since \(S\) is an infinite set and \(T\) has \(4 \ge 2\) elements, for each \(x \in S\) there are \(4\) independent choices in \(T\). Hence, there are infinitely many (in fact, uncountably many) functions from \(S\) to \(T\).<br/>2. <em>Strictly increasing functions from \(S\) to \(T\):</em> Any strictly increasing function is injective, which requires \(|S| \le |T|\). Because \(S\) is infinite while \(|T| = 4\), no injective function (and hence no strictly increasing function) can exist from \(S\) to \(T\).<br/>3. <em>Number of continuous functions from \(S\) to \(T\):</em> The set \(S\) consists of three connected components: \((0,1)\), \((1,2)\), and \((3,4)\). Since \(T = \{0,1,2,3\}\) contains no non-trivial intervals, any continuous function \(f: S \to T\) must be constant on each connected component. Each of the \(3\) intervals can independently be mapped to any of the \(4\) elements of \(T\). Thus, the total number of continuous functions is \(4^3 = 64\), which is at most \(120\).<br/>4. <em>Differentiability of continuous functions:</em> Every continuous function \(f: S \to T\) is constant on each open interval \((0,1)\), \((1,2)\), and \((3,4)\). Therefore, \(f'(x) = 0\) at every \(x \in S\), so every continuous function from \(S\) to \(T\) is differentiable.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking each property: there are infinitely many functions from \(S\) to \(T\); there are \(0\) strictly increasing functions; there are \(64 \le 120\) continuous functions; and every continuous function is locally constant on open intervals and hence differentiable. Thus, the statements asserting infinitely many functions, at most \(120\) continuous functions, and differentiability of every continuous function are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There are infinitely many functions from \(S\) to \(T\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>There are infinitely many strictly increasing functions from \(S\) to \(T\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The number of continuous functions from \(S\) to \(T\) is at most \(120\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Every continuous function from \(S\) to \(T\) is differentiable</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>chapter:relations-and-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION1_Q02 - Common tangents to ellipse and parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(T_1\) and \(T_2\) be two distinct common tangents to the ellipse \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\) and the parabola \(P: y^2 = 12x\). Suppose that the tangent \(T_1\) touches \(P\) and \(E\) at the points \(A_1\) and \(A_2\), respectively and the tangent \(T_2\) touches \(P\) and \(E\) at the points \(A_4\) and \(A_3\), respectively. Then which of the following statements is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the ellipse \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\) and the parabola \(P: y^2 = 12x\). Two distinct common tangents \(T_1\) and \(T_2\) touch \(P\) at \(A_1, A_4\) and \(E\) at \(A_2, A_3\), respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard slope form of tangents to the parabola and ellipse, assuming non-vertical tangents of slope \(m \neq 0\). Without loss of generality, let \(T_1\) have positive slope and \(T_2\) have negative slope.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A tangent of slope \(m\) to the parabola \(y^2 = 4ax\) is \(y = mx + \frac{a}{m}\), with point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).<br/>2. A tangent of slope \(m\) to the ellipse \(\frac{x^2}{a_e^2} + \frac{y^2}{b_e^2} = 1\) is \(y = mx \pm \sqrt{a_e^2 m^2 + b_e^2}\).<br/>3. Area of a trapezium with parallel sides of lengths \(b_1, b_2\) and height \(h\) is \(\frac{1}{2}(b_1 + b_2)h\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(P: y^2 = 12x\), we have \(4a = 12 \implies a = 3\). A tangent of slope \(m\) to \(P\) is:<br/>\[y = mx + \frac{3}{m}\]<br/>2. For \(E: \frac{x^2}{6} + \frac{y^2}{3} = 1\), we have \(a_e^2 = 6\) and \(b_e^2 = 3\). A tangent of slope \(m\) to \(E\) is:<br/>\[y = mx \pm \sqrt{6m^2 + 3}\]<br/>3. Equating the \(y\)-intercepts for a common tangent:<br/>\[\frac{3}{m} = \pm \sqrt{6m^2 + 3} \implies \frac{9}{m^2} = 6m^2 + 3 \implies 2m^4 + m^2 - 3 = 0\]<br/>Factoring gives \((2m^2 + 3)(m^2 - 1) = 0\). Since \(m \in \mathbb{R}\), we obtain \(m = 1\) or \(m = -1\).<br/>4. Thus, the two common tangents are:<br/>\[T_1: y = x + 3 \quad (m = 1) \qquad \text{and} \qquad T_2: y = -x - 3 \quad (m = -1)\]<br/>5. Setting \(y = 0\) in both equations gives \(x = -3\). Hence, \(T_1\) and \(T_2\) intersect on the \(x\)-axis at \((-3, 0)\).<br/>6. Finding the points of contact:<br/>- For \(T_1\) (\(m = 1\)) on \(P\): \(A_1 = \left(\frac{3}{1^2}, \frac{6}{1}\right) = (3, 6)\).<br/>- For \(T_2\) (\(m = -1\)) on \(P\): \(A_4 = \left(\frac{3}{(-1)^2}, \frac{6}{-1}\right) = (3, -6)\).<br/>- For \(T_1\) (\(y = x + 3\)) on \(E\): \(x^2 + 2(x + 3)^2 = 6 \implies 3x^2 + 12x + 12 = 0 \implies (x + 2)^2 = 0 \implies x = -2, y = 1\), so \(A_2 = (-2, 1)\).<br/>- By symmetry, for \(T_2\) (\(y = -x - 3\)) on \(E\): \(A_3 = (-2, -1)\).<br/>7. The quadrilateral \(A_1 A_2 A_3 A_4\) is a trapezium with parallel vertical sides \(A_1 A_4\) (along \(x = 3\), length \(6 - (-6) = 12\)) and \(A_2 A_3\) (along \(x = -2\), length \(1 - (-1) = 2\)), and height \(3 - (-2) = 5\).<br/>Therefore, its area is:<br/>\[\text{Area} = \frac{1}{2}(12 + 2) \times 5 = 35 \text{ square units.}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(A_1, A_4\) lie on \(y^2 = 12x\) and \(A_2, A_3\) lie on \(\frac{x^2}{6} + \frac{y^2}{3} = 1\). The area of quadrilateral \(A_1A_2A_3A_4\) is \(35\) square units, and the tangents \(T_1\) and \(T_2\) meet the \(x\)-axis at \((-3, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The area of the quadrilateral \(A_1A_2A_3A_4\) is \(35\) square units</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The area of the quadrilateral \(A_1A_2A_3A_4\) is \(36\) square units</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The tangents \(T_1\) and \(T_2\) meet the \(x\)-axis at the point \((-3, 0)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The tangents \(T_1\) and \(T_2\) meet the \(x\)-axis at the point \((-6, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:ellipse-and-parabola</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION1_Q03 - Area partitioning of unit square by cubic curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [0,1] \to [0,1]\) be the function defined by \(f(x) = \frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\). Consider the square region \(S = [0,1] \times [0,1]\). Let \(G = \{(x, y) \in S : y > f(x)\}\) be called the green region and \(R = \{(x, y) \in S : y < f(x)\}\) be called the red region. Let \(L_h = \{(x, h) \in S : x \in [0,1]\}\) be the horizontal line drawn at a height \(h \in [0,1]\). Then which of the following statements is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\) on \([0,1]\), the unit square \(S = [0,1] \times [0,1]\) of total area \(1\), the green region \(G = \{(x, y) \in S : y &gt; f(x)\}\), the red region \(R = \{(x, y) \in S : y &lt; f(x)\}\), and the horizontal line \(L_h\) at height \(h \in [0,1]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\text{Area}(G_a)\) and \(\text{Area}(G_b)\) denote the areas of the green region above and below \(L_h\), respectively. Similarly, let \(\text{Area}(R_a)\) and \(\text{Area}(R_b)\) denote the areas of the red region above and below \(L_h\), respectively. All areas are non-negative and depend continuously on \(h\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\text{Area}(R) = \int_0^1 f(x)\,dx\) and \(\text{Area}(G) = 1 - \text{Area}(R)\).<br/>2. For any \(h \in [0,1]\), the area of \(S\) above \(L_h\) is \(1 - h\) and below \(L_h\) is \(h\):<br/>\[\text{Area}(G_a) + \text{Area}(R_a) = 1 - h, \qquad \text{Area}(G_b) + \text{Area}(R_b) = h\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute the area of \(R\):<br/>\[\text{Area}(R) = \int_0^1 \left(\frac{x^3}{3} - x^2 + \frac{5}{9}x + \frac{17}{36}\right) dx = \left[\frac{x^4}{12} - \frac{x^3}{3} + \frac{5x^2}{18} + \frac{17x}{36}\right]_0^1 = \frac{1}{12} - \frac{1}{3} + \frac{5}{18} + \frac{17}{36} = \frac{18}{36} = \frac{1}{2}\]<br/>Hence, \(\text{Area}(G) = 1 - \frac{1}{2} = \frac{1}{2}\).<br/>2. Find the range of \(f(x)\) on \([0,1]\):<br/>\[f'(x) = x^2 - 2x + \frac{5}{9} = \left(x - \frac{1}{3}\right)\left(x - \frac{5}{3}\right)\]<br/>Thus, \(f(x)\) increases on \(\left[0, \frac{1}{3}\right]\) and decreases on \(\left[\frac{1}{3}, 1\right]\). Evaluating at endpoints and the critical point:<br/>\[f(0) = \frac{17}{36}, \qquad f\left(\frac{1}{3}\right) = \frac{181}{324}, \qquad f(1) = \frac{13}{36}\]<br/>Note that \(\frac{1}{4} &lt; \frac{13}{36} \le f(x) \le \frac{181}{324} &lt; \frac{2}{3}\) for all \(x \in [0,1]\).<br/>3. Check \(\text{Area}(G_a) = \text{Area}(G_b)\): Since \(\text{Area}(G) = \frac{1}{2}\), this requires \(\text{Area}(G_a) = \frac{1}{4}\). However, for \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\), even at \(h = \frac{2}{3}\) (where \(f(x) &lt; \frac{2}{3}\) everywhere), the region above \(L_{2/3}\) lies entirely in \(G\) and has area \(1 - \frac{2}{3} = \frac{1}{3} &gt; \frac{1}{4}\). Since \(\text{Area}(G_a)\) decreases with \(h\), \(\text{Area}(G_a) \ge \frac{1}{3} &gt; \frac{1}{4}\) for all \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\). Thus, no such \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) exists.<br/>4. Check \(\text{Area}(R_a) = \text{Area}(R_b)\): Since \(\text{Area}(R) = \frac{1}{2}\), this requires \(\text{Area}(R_b) = \frac{1}{4}\). At \(h = \frac{1}{4}\), since \(f(x) &gt; \frac{1}{4}\) for all \(x \in [0,1]\), the entire strip \([0,1] \times \left[0, \frac{1}{4}\right]\) lies inside \(R\), giving \(\text{Area}(R_b) = \frac{1}{4} = \text{Area}(R_a)\). Thus, \(h = \frac{1}{4} \in \left[\frac{1}{4}, \frac{2}{3}\right]\) satisfies this condition.<br/>5. Check \(\text{Area}(G_a) = \text{Area}(R_b)\): Using \(\text{Area}(G_a) = 1 - h - \text{Area}(R_a)\), the condition becomes:<br/>\[1 - h - \text{Area}(R_a) = \text{Area}(R_b) \implies 1 - h = \text{Area}(R) = \frac{1}{2} \implies h = \frac{1}{2} \in \left[\frac{1}{4}, \frac{2}{3}\right]\]<br/>6. Check \(\text{Area}(R_a) = \text{Area}(G_b)\): Using \(\text{Area}(R_a) = 1 - h - \text{Area}(G_a)\), the condition becomes:<br/>\[1 - h - \text{Area}(G_a) = \text{Area}(G_b) \implies 1 - h = \text{Area}(G) = \frac{1}{2} \implies h = \frac{1}{2} \in \left[\frac{1}{4}, \frac{2}{3}\right]\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(h = \frac{1}{4}\), the red region above \(L_h\) equals the red region below \(L_h\). For \(h = \frac{1}{2}\), both the green region above equals the red region below, and the red region above equals the green region below. All these values lie in \(\left[\frac{1}{4}, \frac{2}{3}\right]\), whereas equal partitioning of the green region requires \(h = \frac{3}{4} \notin \left[\frac{1}{4}, \frac{2}{3}\right]\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the green region above the line \(L_h\) equals the area of the green region below the line \(L_h\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the red region above the line \(L_h\) equals the area of the red region below the line \(L_h\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the green region above the line \(L_h\) equals the area of the red region below the line \(L_h\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists an \(h \in \left[\frac{1}{4}, \frac{2}{3}\right]\) such that the area of the red region above the line \(L_h\) equals the area of the green region below the line \(L_h\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION2_Q04 - Limit using squeeze theorem and step function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : (0, 1) \to \mathbb{R}\) be the function defined as \(f(x) = \sqrt{n}\) if \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\) where \(n \in \mathbb{N}\). Let \(g : (0, 1) \to \mathbb{R}\) be a function such that \(\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\, dt &lt; g(x) &lt; 2\sqrt{x}\) for all \(x \in (0, 1)\). Then \(\lim_{x \to 0} f(x)g(x)\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \sqrt{n}\) for \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\), \(n \in \mathbb{N}\), and \(g(x)\) satisfies \(\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\, dt &lt; g(x) &lt; 2\sqrt{x}\) for all \(x \in (0, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the domain of \(f\) and \(g\) is \((0, 1)\), the limit \(\lim_{x \to 0} f(x)g(x)\) means the right-hand limit \(\lim_{x \to 0^+} f(x)g(x)\). Also \(f(x) &gt; 0\) for all \(x \in (0, 1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Squeeze Theorem for limits.<br/>2. Bounds on definite integrals: if \(m \le h(t) \le M\) on \([a, b]\), then \(m(b-a) \le \int_a^b h(t)\,dt \le M(b-a)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. First, find the asymptotic behavior of \(f(x)\) as \(x \to 0^+\). For \(x \in \left[\frac{1}{n+1}, \frac{1}{n}\right)\), we have:<br/>\[\frac{1}{n+1} \le x &lt; \frac{1}{n} \implies n &lt; \frac{1}{x} \le n+1 \implies \frac{1}{x} - 1 \le n &lt; \frac{1}{x}\]<br/>Taking square roots and multiplying by \(\sqrt{x}\):<br/>\[\sqrt{1 - x} \le \sqrt{n}\sqrt{x} &lt; 1 \implies \sqrt{1 - x} \le f(x)\sqrt{x} &lt; 1\]<br/>By the Squeeze Theorem, as \(x \to 0^+\), \(\lim_{x \to 0^+} f(x)\sqrt{x} = 1\).<br/>2. Next, bound the integral in the lower bound for \(g(x)\). For \(t \in [x^2, x]\) with \(x \in (0, 1)\), we have \(1 - t \ge 1 - x &gt; 0\), so \(\sqrt{1 - t} \ge \sqrt{1 - x}\). Thus:<br/>\\[\int_{x^2}^{x} \sqrt{\frac{1-t}{t}}\, dt \ge \sqrt{1 - x} \int_{x^2}^{x} t^{-1/2}\, dt = \sqrt{1 - x} \left[2\sqrt{t}\right]_{x^2}^{x} = 2\sqrt{1 - x}(\sqrt{x} - x)\]<br/>3. Combining this with the given inequality for \(g(x)\) and multiplying by \(f(x) &gt; 0\):<br/>\[2\sqrt{1 - x}(1 - \sqrt{x}) f(x)\sqrt{x} &lt; f(x)g(x) &lt; 2 f(x)\sqrt{x}\]<br/>4. Taking the limit as \(x \to 0^+\), we have \(\sqrt{1 - x}(1 - \sqrt{x}) \to 1\) and \(f(x)\sqrt{x} \to 1\). Therefore, both the lower bound and the upper bound converge to \(2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By the Squeeze Theorem, \(\lim_{x \to 0} f(x)g(x)\) exists and is equal to \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>does NOT exist</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>is equal to \(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>is equal to \(2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>is equal to \(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:limits-and-squeeze-theorem</text></tag>
+      <tag><text>chapter:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION2_Q05 - Shortest distance between cube face and main diagonals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(Q\) be the cube with the set of vertices \(\{(x_1, x_2, x_3) \in \mathbb{R}^3 : x_1, x_2, x_3 \in \{0, 1\}\}\). Let \(F\) be the set of all twelve lines containing the diagonals of the six faces of the cube \(Q\). Let \(S\) be the set of all four lines containing the main diagonals of the cube \(Q\); for instance, the line passing through the vertices \((0, 0, 0)\) and \((1, 1, 1)\) is in \(S\). For lines \(\ell_1\) and \(\ell_2\), let \(d(\ell_1, \ell_2)\) denote the shortest distance between them. Then the maximum value of \(d(\ell_1, \ell_2)\), as \(\ell_1\) varies over \(F\) and \(\ell_2\) varies over \(S\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(Q\) is the unit cube \([0,1]^3\) in \(\mathbb{R}^3\). \(F\) is the set of \(12\) lines containing face diagonals, and \(S\) is the set of \(4\) lines containing main diagonals.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry of the unit cube, all \(4\) main diagonals in \(S\) are equivalent. Without loss of generality, fix \(\ell_2 \in S\) to be the line through \(O(0,0,0)\) and \((1,1,1)\), which has direction vector \(\vec{v} = (1,1,1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The shortest distance between two skew lines \(\vec{r} = \vec{a}_1 + t\vec{u}\) and \(\vec{r} = \vec{a}_2 + s\vec{v}\) is:<br/>\[d = \frac{|(\vec{a}_1 - \vec{a}_2) \cdot (\vec{u} \times \vec{v})|}{|\vec{u} \times \vec{v}|}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Of the \(12\) face diagonals in \(F\), \(3\) pass through \((0,0,0)\) and \(3\) pass through \((1,1,1)\). For these \(6\) lines, \(\ell_1\) intersects \(\ell_2\), so \(d(\ell_1, \ell_2) = 0\).<br/>2. The remaining \(6\) face diagonals do not pass through \((0,0,0)\) or \((1,1,1)\), and by rotational symmetry around the main diagonal \(\ell_2\) and reflection symmetry across the center, all \(6\) are symmetrically equivalent. Consider the face diagonal \(\ell_1\) on the \(x_3 = 0\) face passing through \(A(1,0,0)\) and \(B(0,1,0)\).<br/>3. For \(\ell_1\), we have \(\vec{a}_1 = (1,0,0)\) and direction vector \(\vec{u} = (-1,1,0)\). For \(\ell_2\), we have \(\vec{a}_2 = (0,0,0)\) and direction vector \(\vec{v} = (1,1,1)\).<br/>4. Compute the cross product \(\vec{u} \times \vec{v}\):<br/>\[\vec{u} \times \vec{v} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ -1 &amp; 1 &amp; 0 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = (1, 1, -2)\]<br/>Its magnitude is \(|\vec{u} \times \vec{v}| = \sqrt{1^2 + 1^2 + (-2)^2} = \sqrt{6}\).<br/>5. Compute the scalar triple product:<br/>\[(\vec{a}_1 - \vec{a}_2) \cdot (\vec{u} \times \vec{v}) = (1,0,0) \cdot (1,1,-2) = 1\]<br/>6. Therefore, the shortest distance is:<br/>\[d(\ell_1, \ell_2) = \frac{1}{\sqrt{6}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every pair \((\ell_1, \ell_2) \in F \times S\) either intersects (distance \(0\)) or is symmetrically equivalent to the skew pair above (distance \(\frac{1}{\sqrt{6}}\)). Hence, the maximum value of \(d(\ell_1, \ell_2)\) is \(\frac{1}{\sqrt{6}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{6}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{8}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{12}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:skew-lines-and-shortest-distance</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION2_Q06 - Probability of lattice triangle with integer area</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X = \left\{ (x, y) \in \mathbb{Z} \times \mathbb{Z} : \frac{x^2}{8} + \frac{y^2}{20} &lt; 1 \text{ and } y^2 &lt; 5x \right\}\). Three distinct points \(P, Q\) and \(R\) are randomly chosen from \(X\). Then the probability that \(P, Q\) and \(R\) form a triangle whose area is a positive integer, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(X\) consists of all integer lattice points \((x, y) \in \mathbb{Z} \times \mathbb{Z}\) satisfying \(\frac{x^2}{8} + \frac{y^2}{20} &lt; 1\) and \(y^2 &lt; 5x\). Three distinct points \(P, Q, R\) are chosen uniformly at random from \(X\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A triangle formed by three lattice points \((x_1, y_1), (x_2, y_2), (x_3, y_3)\) has a positive integer area if and only if the points are non-collinear and twice the area, \(|(x_2 - x_1)(y_3 - y_1) - (y_2 - y_1)(x_3 - x_1)|\), is a positive even integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area of \(\triangle PQR\) is \(\frac{1}{2} |\det|\), where \(\det = (x_2 - x_1)(y_3 - y_1) - (y_2 - y_1)(x_3 - x_1)\).<br/>2. Number of ways to choose \(3\) points from \(n\) points is \(\binom{n}{3}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find all points in \(X\): Since \(y^2 \ge 0\) and \(y^2 &lt; 5x\), we must have \(x \ge 1\). Also \(\frac{x^2}{8} &lt; 1 \implies x \in \{1, 2\}\).<br/>- For \(x = 1\): \(y^2 &lt; 5 \implies y \in \{-2, -1, 0, 1, 2\}\) (\(5\) points). All satisfy \(\frac{1}{8} + \frac{y^2}{20} \le \frac{1}{8} + \frac{4}{20} &lt; 1\).<br/>- For \(x = 2\): \(y^2 &lt; 10\) and \(\frac{4}{8} + \frac{y^2}{20} &lt; 1 \implies y^2 &lt; 10 \implies y \in \{-3, -2, -1, 0, 1, 2, 3\}\) (\(7\) points).<br/>Thus, \(|X| = 5 + 7 = 12\), and the total number of ways to choose \(3\) distinct points is \(\binom{12}{3} = 220\).<br/>2. Since all points lie on the two vertical lines \(x = 1\) (let this set be \(L_1\), size \(5\)) and \(x = 2\) (let this set be \(L_2\), size \(7\)), three points are non-collinear if and only if they are not all on \(L_1\) and not all on \(L_2\).<br/>- Case 1: Two points on \(L_1\): \((1, y_1), (1, y_2)\) and one point on \(L_2\): \((2, y_3)\). The base length along \(x = 1\) is \(|y_1 - y_2|\) and the height is \(2 - 1 = 1\), so the area is \(\frac{1}{2}|y_1 - y_2|\). For this to be a positive integer, \(y_1\) and \(y_2\) must be distinct and have the same parity. In \(L_1 = \{-2, -1, 0, 1, 2\}\), there are \(3\) even \(y\)-values (\(-2, 0, 2\)) and \(2\) odd \(y\)-values (\(-1, 1\)). Number of pairs on \(L_1\) with the same parity is \(\binom{3}{2} + \binom{2}{2} = 3 + 1 = 4\). Multiplying by \(7\) choices on \(L_2\) gives \(4 \times 7 = 28\) triangles.<br/>- Case 2: Two points on \(L_2\): \((2, y_1), (2, y_2)\) and one point on \(L_1\): \((1, y_3)\). Similarly, the area is \(\frac{1}{2}|y_1 - y_2|\), which is a positive integer if and only if \(y_1\) and \(y_2\) have the same parity. In \(L_2 = \{-3, -2, -1, 0, 1, 2, 3\}\), there are \(3\) even \(y\)-values (\(-2, 0, 2\)) and \(4\) odd \(y\)-values (\(-3, -1, 1, 3\)). Number of pairs on \(L_2\) with the same parity is \(\binom{3}{2} + \binom{4}{2} = 3 + 6 = 9\). Multiplying by \(5\) choices on \(L_1\) gives \(9 \times 5 = 45\) triangles.<br/>3. Total number of favourable triangles is \(28 + 45 = 73\).<br/>4. Therefore, the required probability is \(\frac{73}{220}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Total combinations are \(\binom{12}{3} = 220\), and favourable triangles are \(28 + 45 = 73\). Since \(\gcd(73, 220) = 1\), the probability is \(\frac{73}{220}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{71}{220}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{73}{220}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{79}{220}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{83}{220}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:classical-probability-and-combinatorics</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION2_Q07 - Area of triangle formed by normal and focus of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point on the parabola \(y^2 = 4ax\), where \(a &gt; 0\). The normal to the parabola at \(P\) meets the \(x\)-axis at a point \(Q\). The area of the triangle \(PFQ\), where \(F\) is the focus of the parabola, is \(120\). If the slope \(m\) of the normal and \(a\) are both positive integers, then the pair \((a, m)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a parabola \(y^2 = 4ax\) with \(a &gt; 0\), a point \(P\) on it, and the normal at \(P\) with slope \(m\) meeting the \(x\)-axis at \(Q\). The focus is \(F(a, 0)\), the area of \(\triangle PFQ\) is \(120\), and both \(a\) and \(m\) are positive integers.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We parameterize \(P\) on \(y^2 = 4ax\) as \((at^2, 2at)\) for \(t \in \mathbb{R}\). Since the slope of the normal at \(P\) is \(m = -t\) and \(m &gt; 0\), we have \(t = -m &lt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The equation of the normal to \(y^2 = 4ax\) of slope \(m\) is \(y = mx - 2am - am^3\).<br/>2. The corresponding point of contact on the parabola is \(P(am^2, -2am)\).<br/>3. The area of a triangle with base \(FQ\) along the \(x\)-axis and vertex \(P(x_P, y_P)\) is \(\frac{1}{2} \cdot |FQ| \cdot |y_P|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Setting \(y = 0\) in the normal equation \(y = mx - 2am - am^3\) (with \(m \neq 0\)) gives the \(x\)-intercept:<br/>\[x_Q = 2a + am^2 = a(2 + m^2)\]<br/>So \(Q = (a(2 + m^2), 0)\).<br/>2. The focus is \(F(a, 0)\), so the base length \(FQ\) along the \(x\)-axis is:<br/>\[FQ = a(2 + m^2) - a = a(1 + m^2)\]<br/>3. The height of \(\triangle PFQ\) from \(P(am^2, -2am)\) to the \(x\)-axis is \(|y_P| = 2am\).<br/>4. Therefore, the area of \(\triangle PFQ\) is:<br/>\[\text{Area}(\triangle PFQ) = \frac{1}{2} \cdot a(1 + m^2) \cdot 2am = a^2 m (1 + m^2)\]<br/>5. Equating this to \(120\):<br/>\[a^2 m(1 + m^2) = 120\]<br/>Since \(a\) and \(m\) are positive integers, \(a^2\) must divide \(120 = 2^3 \times 3 \times 5\). The only square divisors of \(120\) are \(a^2 = 1\) (\(a = 1\)) and \(a^2 = 4\) (\(a = 2\)).<br/>- If \(a = 1\): \(m(1 + m^2) = 120\). For \(m = 4\), \(4(17) = 68 &lt; 120\); for \(m = 5\), \(5(26) = 130 &gt; 120\). No integer solution.<br/>- If \(a = 2\): \(m(1 + m^2) = \frac{120}{4} = 30\). Testing \(m = 3\) gives \(3(1 + 9) = 30\), which holds.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \((a, m) = (2, 3)\), we get \(P = (18, -12)\), \(F = (2, 0)\), and \(Q = (22, 0)\), so \(\text{Area}(\triangle PFQ) = \frac{1}{2}(22 - 2)(12) = 120\). Thus, \((a, m) = (2, 3)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2, 3)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((1, 3)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2, 4)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((3, 4)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:normal-to-parabola</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION3_Q08 - Real solutions of trigonometric inverse equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), for \(x \in \mathbb{R}\). Then the number of real solutions of the equation</p><p>\[\sqrt{1 + \cos(2x)} = \sqrt{2} \tan^{-1}(\tan x) \text{ in the set } \left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right) \cup \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\]</p><p>is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the number of real solutions to \(\sqrt{1 + \cos(2x)} = \sqrt{2}\tan^{-1}(\tan x)\) on the domain \(D = \left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right) \cup \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\), where \(\tan^{-1}(y) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We analyze each of the three open intervals of length \(\pi\) separately, using the principal branch of \(\tan^{-1}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(1 + \cos(2x) = 2\cos^2 x\), so \(\sqrt{1 + \cos(2x)} = \sqrt{2}|\cos x|\).<br/>2. For \(x \in \left(k\pi - \frac{\pi}{2}, k\pi + \frac{\pi}{2}\right)\) with \(k \in \mathbb{Z}\), \(\tan^{-1}(\tan x) = x - k\pi\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both sides by \(\sqrt{2}\), the equation becomes:<br/>\[|\cos x| = \tan^{-1}(\tan x)\]<br/>Since \(|\cos x| \ge 0\), any solution requires \(\tan^{-1}(\tan x) \ge 0\).<br/>1. On \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\): \(\tan^{-1}(\tan x) = x\) and \(|\cos x| = \cos x\). For \(x \in \left(-\frac{\pi}{2}, 0\right)\), \(x &lt; 0\) while \(\cos x &gt; 0\), so there is no solution. For \(x \in \left[0, \frac{\pi}{2}\right)\), let \(h(x) = \cos x - x\). Since \(h(0) = 1 &gt; 0\), \(\lim_{x \to \pi/2^-} h(x) = -\frac{\pi}{2} &lt; 0\), and \(h'(x) = -\sin x - 1 &lt; 0\), \(h(x)\) is strictly decreasing and continuous, so there is exactly \(1\) solution in \(\left(0, \frac{\pi}{2}\right)\).<br/>2. On \(\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)\): \(\tan^{-1}(\tan x) = x - \pi\). For \(x \in \left(\frac{\pi}{2}, \pi\right)\), \(x - \pi &lt; 0 \le |\cos x|\), so no solution. For \(x \in \left[\pi, \frac{3\pi}{2}\right)\), let \(t = x - \pi \in \left[0, \frac{\pi}{2}\right)\). Then \(|\cos x| = -\cos x = \cos(x - \pi) = \cos t\), and the equation becomes \(\cos t = t\), which has exactly \(1\) solution in \(\left(0, \frac{\pi}{2}\right)\).<br/>3. On \(\left(-\frac{3\pi}{2}, -\frac{\pi}{2}\right)\): \(\tan^{-1}(\tan x) = x + \pi\). For \(x \in \left(-\frac{3\pi}{2}, -\pi\right)\), \(x + \pi &lt; 0 \le |\cos x|\), so no solution. For \(x \in \left[-\pi, -\frac{\pi}{2}\right)\), let \(t = x + \pi \in \left[0, \frac{\pi}{2}\right)\). Then \(|\cos x| = -\cos x = \cos(x + \pi) = \cos t\), and the equation again becomes \(\cos t = t\), which has exactly \(1\) solution in \(\left(0, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Adding the solutions across the three disjoint intervals gives \(1 + 1 + 1 = 3\) real solutions.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:inverse-trigonometric-equations</text></tag>
+      <tag><text>chapter:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION3_Q09 - Maximum value of piecewise linear function from area</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n \ge 2\) be a natural number and \(f : [0, 1] \to \mathbb{R}\) be the function defined by</p><p>\[f(x) = \begin{cases} n(1 - 2nx) &amp; \text{if } 0 \le x \le \frac{1}{2n} \\ 2n(2nx - 1) &amp; \text{if } \frac{1}{2n} \le x \le \frac{3}{4n} \\ 4n(1 - nx) &amp; \text{if } \frac{3}{4n} \le x \le \frac{1}{n} \\ \frac{n}{n-1}(nx - 1) &amp; \text{if } \frac{1}{n} \le x \le 1 \end{cases}\]</p><p>If \(n\) is such that the area of the region bounded by the curves \(x = 0\), \(x = 1\), \(y = 0\) and \(y = f(x)\) is \(4\), then the maximum value of the function \(f\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a natural number \(n \ge 2\) and a piecewise linear function \(f : [0, 1] \to \mathbb{R}\) defined on four subintervals: \(\left[0, \frac{1}{2n}\right]\), \(\left[\frac{1}{2n}, \frac{3}{4n}\right]\), \(\left[\frac{3}{4n}, \frac{1}{n}\right]\), and \(\left[\frac{1}{n}, 1\right]\). The area bounded by \(x = 0, x = 1, y = 0,\) and \(y = f(x)\) is \(4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On each subinterval, \(f(x)\) is linear and non-negative, so the region under \(y = f(x)\) consists of four right triangles with bases along \(y = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of a triangle with base \(b\) and height \(h\) is \(\frac{1}{2}bh\). The maximum of a continuous piecewise linear function on \([0,1]\) occurs at one of the breakpoints or endpoints.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluate \(f(x)\) at the endpoints of each subinterval:<br/>- At \(x = 0\): \(f(0) = n\); at \(x = \frac{1}{2n}\): \(f\left(\frac{1}{2n}\right) = 0\).<br/>- At \(x = \frac{3}{4n}\): \(f\left(\frac{3}{4n}\right) = 2n\left(\frac{3}{2} - 1\right) = n\); at \(x = \frac{1}{n}\): \(f\left(\frac{1}{n}\right) = 0\).<br/>- At \(x = 1\): \(f(1) = \frac{n}{n-1}(n - 1) = n\).<br/>Since \(f(x) \ge 0\) everywhere and attains \(n\) at \(x = 0, \frac{3}{4n}, 1\), the maximum value of \(f\) is \(n\).<br/>2. Compute the area on each subinterval:<br/>- On \(\left[0, \frac{1}{2n}\right]\): \(\text{Area}_1 = \frac{1}{2} \cdot \frac{1}{2n} \cdot n = \frac{1}{4}\).<br/>- On \(\left[\frac{1}{2n}, \frac{3}{4n}\right]\): base is \(\frac{3}{4n} - \frac{1}{2n} = \frac{1}{4n}\), so \(\text{Area}_2 = \frac{1}{2} \cdot \frac{1}{4n} \cdot n = \frac{1}{8}\).<br/>- On \(\left[\frac{3}{4n}, \frac{1}{n}\right]\): base is \(\frac{1}{n} - \frac{3}{4n} = \frac{1}{4n}\), so \(\text{Area}_3 = \frac{1}{2} \cdot \frac{1}{4n} \cdot n = \frac{1}{8}\).<br/>- On \(\left[\frac{1}{n}, 1\right]\): base is \(1 - \frac{1}{n} = \frac{n-1}{n}\), so \(\text{Area}_4 = \frac{1}{2} \cdot \frac{n-1}{n} \cdot n = \frac{n-1}{2}\).<br/>3. Summing the areas and equating to \(4\):<br/>\[\text{Total Area} = \frac{1}{4} + \frac{1}{8} + \frac{1}{8} + \frac{n - 1}{2} = \frac{1}{2} + \frac{n - 1}{2} = \frac{n}{2} = 4 \implies n = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 8 \ge 2\), the total area is \(\frac{8}{2} = 4\), and the maximum value of \(f(x)\) is \(n = 8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION3_Q10 - Sum of series of decimal numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\overbrace{75 \cdots 57}^{r}\) denote the \((r + 2)\) digit number where the first and the last digits are \(7\) and the remaining \(r\) digits are \(5\). Consider the sum \(S = 77 + 757 + 7557 + \cdots + \overbrace{75 \cdots 57}^{98}\). If \(S = \frac{\overbrace{75 \cdots 57}^{99} + m}{n}\), where \(m\) and \(n\) are natural numbers less than \(3000\), then the value of \(m + n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(r \ge 0\), let \(T_r = \overbrace{75\cdots 57}^{r}\) be the \((r+2)\)-digit number starting and ending with \(7\), with \(r\) fives in between. We are given \(S = \sum_{r=0}^{98} T_r = \frac{T_{99} + m}{n}\), where \(m, n \in \mathbb{N}\) and \(m, n &lt; 3000\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We express \(T_r\) in base-\(10\) positional notation and sum the resulting geometric progressions.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of a finite geometric series is \(\sum_{k=0}^{N-1} ar^k = a\frac{r^N - 1}{r - 1}\) for \(r \neq 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Write \(T_r\) in terms of powers of \(10\):<br/>\[T_r = 7 \cdot 10^{r+1} + 5 \cdot \frac{10^{r+1} - 10}{9} + 7 = \frac{68 \cdot 10^{r+1} + 13}{9}\]<br/>Check for \(r = 0\): \(\frac{680 + 13}{9} = \frac{693}{9} = 77\); for \(r = 1\): \(\frac{6800 + 13}{9} = \frac{6813}{9} = 757\). Both match.<br/>2. Sum \(T_r\) from \(r = 0\) to \(r = 98\) (total \(99\) terms):<br/>\[S = \sum_{r=0}^{98} \frac{68 \cdot 10^{r+1} + 13}{9} = \frac{1}{9}\left(680 \cdot \frac{10^{99} - 1}{9} + 13 \cdot 99\right)\]<br/>3. Notice that \(T_{99} = \frac{68 \cdot 10^{100} + 13}{9} = \frac{680 \cdot 10^{99} + 13}{9}\). Thus, \(680 \cdot 10^{99} = 9T_{99} - 13\). Substituting this into the expression for \(S\):<br/>\[S = \frac{1}{9}\left(\frac{(9T_{99} - 13) - 680}{9} + 1287\right) = \frac{9T_{99} - 693 + 9 \cdot 1287}{81} = \frac{9T_{99} + 10890}{81}\]<br/>4. Dividing numerator and denominator by \(9\):<br/>\[S = \frac{T_{99} + 1210}{9}\]<br/>5. Comparing with \(S = \frac{T_{99} + m}{n}\) for natural numbers \(m, n &lt; 3000\):<br/>If \(n = 9k\) for \(k \ge 1\), then \(m = 1210k + (k - 1)T_{99}\), which exceeds \(3000\) for any \(k \ge 2\). Hence, the unique solution with \(m, n &lt; 3000\) is \(m = 1210\) and \(n = 9\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(m = 1210 &lt; 3000\) and \(n = 9 &lt; 3000\) are natural numbers. Therefore, \(m + n = 1210 + 9 = 1219\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1219</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:geometric-progression-and-series</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

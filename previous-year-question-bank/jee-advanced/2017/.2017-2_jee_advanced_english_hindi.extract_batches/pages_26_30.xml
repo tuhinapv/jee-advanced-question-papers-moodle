@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC1_Q41 - Number of 3x3 matrices with trace of M^T M equal to 5</text></name>
+    <questiontext format="html"><text><![CDATA[<p>How many \(3 \times 3\) matrices \(M\) with entries from \(\{0, 1, 2\}\) are there, for which the sum of the diagonal entries of \(M^T M\) is \(5\)?</p><hr/><p>\(\{0, 1, 2\}\) से प्रविष्टियों वाले ऐसे कितने \(3 \times 3\) आव्यूह \(M\) हैं, जिनके लिए \(M^T M\) के विकर्ण अवयवों का योग \(5\) है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = [m_{ij}]\) is a \(3 \times 3\) matrix with each entry \(m_{ij} \in \{0, 1, 2\}\), and the trace of \(M^T M\) is \(\mathrm{Tr}(M^T M) = 5\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(9\) entries of \(M\) can be chosen independently from \(\{0, 1, 2\}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \((j, j)\)-th diagonal entry of \(M^T M\) is \(\sum_{i=1}^3 m_{ij}^2\). Hence, the sum of all diagonal entries of \(M^T M\) is:
+\[\mathrm{Tr}(M^T M) = \sum_{i=1}^3 \sum_{j=1}^3 m_{ij}^2 = 5\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(m_{ij} \\in \{0, 1, 2\}\), each \(m_{ij}^2 \in \{0, 1, 4\}\). The sum of \(9\) terms from \(\{0, 1, 4\}\) equals \(5\) in only two ways:
+- <em>Case 1:</em> Five entries equal \(1\) (so \(m_{ij}^2 = 1\)) and four entries equal \(0\). The number of such matrices is:
+\[\binom{9}{5} = \frac{9 \times 8 \times 7 \times 6}{24} = 126\]
+- <em>Case 2:</em> One entry equals \(2\) (so \(m_{ij}^2 = 4\)), one entry equals \(1\) (so \(m_{ij}^2 = 1\)), and seven entries equal \(0\). The number of such matrices is:
+\[\frac{9!}{1!\,1!\,7!} = 9 \times 8 = 72\]
+Adding both cases gives the total number of matrices:
+\[126 + 72 = 198\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>No other combination of squares from \(\{0, 1, 4\}\) can sum to \(5\) (two \(4\)'s already give \(8 &gt; 5\)). Therefore, there are \(198\) such matrices.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(M = [m_{ij}]\) एक \(3 \times 3\) आव्यूह है जिसकी प्रत्येक प्रविष्टि \(m_{ij} \in \{0, 1, 2\}\) है, और \(M^T M\) का अनुरेख \(\mathrm{Tr}(M^T M) = 5\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(M\) की \(9\) प्रविष्टियाँ \(\{0, 1, 2\}\) से स्वतंत्र रूप से चुनी जा सकती हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(M^T M\) का \((j, j)\)-वाँ विकर्ण अवयव \(\sum_{i=1}^3 m_{ij}^2\) है। अतः, \(M^T M\) के सभी विकर्ण अवयवों का योग है:
+\[\mathrm{Tr}(M^T M) = \sum_{i=1}^3 \sum_{j=1}^3 m_{ij}^2 = 5\]</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(m_{ij} \in \{0, 1, 2\}\), प्रत्येक \(m_{ij}^2 \in \{0, 1, 4\}\) है। \(\{0, 1, 4\}\) से \(9\) पदों का योग केवल दो प्रकार से \(5\) हो सकता है:
+- <em>स्थिति 1:</em> पाँच प्रविष्टियाँ \(1\) के बराबर हों (अर्थात् \(m_{ij}^2 = 1\)) और चार प्रविष्टियाँ \(0\) के बराबर हों। ऐसे आव्यूहों की संख्या है:
+\[\binom{9}{5} = \frac{9 \times 8 \times 7 \times 6}{24} = 126\]
+- <em>स्थिति 2:</em> एक प्रविष्टि \(2\) के बराबर हो (अर्थात् \(m_{ij}^2 = 4\)), एक प्रविष्टि \(1\) के बराबर हो (अर्थात् \(m_{ij}^2 = 1\)), और सात प्रविष्टियाँ \(0\) के बराबर हों। ऐसे आव्यूहों की संख्या है:
+\[\frac{9!}{1!\,1!\,7!} = 9 \times 8 = 72\]
+दोनों स्थितियों को जोड़ने पर आव्यूहों की कुल संख्या प्राप्त होती है:
+\[126 + 72 = 198\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\{0, 1, 4\}\) के वर्गों का कोई अन्य संयोजन \(5\) के बराबर नहीं हो सकता (दो \(4\) पहले ही \(8 &gt; 5\) देते हैं)। अतः, ऐसे \(198\) आव्यूह हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>126</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>198</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>162</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>135</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:matrices</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC1_Q42 - Sum of counts of 5-element subsets with k odd numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{1, 2, 3, \dots, 9\}\). For \(k = 1, 2, \dots, 5\), let \(N_k\) be the number of subsets of \(S\), each containing five elements out of which exactly \(k\) are odd. Then \(N_1 + N_2 + N_3 + N_4 + N_5 =\)</p><hr/><p>मान लीजिए \(S = \{1, 2, 3, \dots, 9\}\) है। \(k = 1, 2, \dots, 5\) के लिए, मान लीजिए \(N_k\), \(S\) के उन उपसमुच्चयों की संख्या है, जिनमें से प्रत्येक में पाँच अवयव हैं जिनमें से ठीक \(k\) विषम हैं। तब \(N_1 + N_2 + N_3 + N_4 + N_5 =\) है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(S = \{1, 2, 3, \dots, 9\}\) contains \(9\) elements: \(5\) odd integers \(\{1, 3, 5, 7, 9\}\) and \(4\) even integers \(\{2, 4, 6, 8\}\). \(N_k\) denotes the number of \(5\)-element subsets of \(S\) having exactly \(k\) odd elements.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each \(5\)-element subset of \(S\) has between \(0\) and \(5\) odd elements.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total number of \(5\)-element subsets of a \(9\)-element set is \(\binom{9}{5}\). Since there are only \(4\) even integers in \(S\), it is impossible to form a \(5\)-element subset with \(0\) odd integers (\(N_0 = 0\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Every \(5\)-element subset of \(S\) must contain at least \(1\) odd integer, so:
+\[N_1 + N_2 + N_3 + N_4 + N_5 = \binom{9}{5} = \binom{9}{4}\]
+Computing \(\binom{9}{4}\):
+\[\binom{9}{4} = \frac{9 \times 8 \times 7 \times 6}{4 \times 3 \times 2 \times 1} = 126\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Verifying term by term: \(N_1 = \binom{5}{1}\binom{4}{4} = 5\), \(N_2 = \binom{5}{2}\binom{4}{3} = 40\), \(N_3 = \binom{5}{3}\binom{4}{2} = 60\), \(N_4 = \binom{5}{4}\binom{4}{1} = 20\), \(N_5 = \binom{5}{5}\binom{4}{0} = 1\), and \(5 + 40 + 60 + 20 + 1 = 126\). Therefore, the sum is \(126\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समुच्चय \(S = \{1, 2, 3, \dots, 9\}\) में \(9\) अवयव हैं: \(5\) विषम पूर्णांक \(\{1, 3, 5, 7, 9\}\) और \(4\) सम पूर्णांक \(\{2, 4, 6, 8\}\)। \(N_k\), \(S\) के उन \(5\)-अवयवी उपसमुच्चयों की संख्या को दर्शाता है जिनमें ठीक \(k\) विषम अवयव हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(S\) के प्रत्येक \(5\)-अवयवी उपसमुच्चय में \(0\) से \(5\) के बीच विषम अवयव होते हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(9\)-अवयवी समुच्चय के \(5\)-अवयवी उपसमुच्चयों की कुल संख्या \(\binom{9}{5}\) है। चूँकि \(S\) में केवल \(4\) सम पूर्णांक हैं, इसलिए \(0\) विषम पूर्णांकों वाला \(5\)-अवयवी उपसमुच्चय बनाना असंभव है (\(N_0 = 0\))।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(S\) के प्रत्येक \(5\)-अवयवी उपसमुच्चय में कम से कम \(1\) विषम पूर्णांक होना चाहिए, अतः:
+\[N_1 + N_2 + N_3 + N_4 + N_5 = \binom{9}{5} = \binom{9}{4}\]
+\(\binom{9}{4}\) की गणना करने पर:
+\[\binom{9}{4} = \frac{9 \times 8 \times 7 \times 6}{4 \times 3 \times 2 \times 1} = 126\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>पद-दर-पद जाँच करने पर: \(N_1 = \binom{5}{1}\binom{4}{4} = 5\), \(N_2 = \binom{5}{2}\binom{4}{3} = 40\), \(N_3 = \binom{5}{3}\binom{4}{2} = 60\), \(N_4 = \binom{5}{4}\binom{4}{1} = 20\), \(N_5 = \binom{5}{5}\binom{4}{0} = 1\), और \(5 + 40 + 60 + 20 + 1 = 126\)। अतः, योग \(126\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>210</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>252</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>125</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>126</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC1_Q43 - Probability that z is even in x + y + z = 10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three randomly chosen nonnegative integers \(x, y\) and \(z\) are found to satisfy the equation \(x + y + z = 10\). Then the probability that \(z\) is even, is</p><hr/><p>तीन यादृच्छिक रूप से चुने गए ऋणेतर पूर्णांक \(x, y\) और \(z\) समीकरण \(x + y + z = 10\) को संतुष्ट करते हुए पाए जाते हैं। तब \(z\) के सम होने की प्रायिकता है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x, y, z\) are nonnegative integers (\(x, y, z \ge 0\)) satisfying \(x + y + z = 10\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All nonnegative integer solutions \((x, y, z)\) to \(x + y + z = 10\) are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of nonnegative integer solutions to \(x_1 + x_2 + \dots + x_r = n\) is \(\binom{n + r - 1}{r - 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The total number of nonnegative integer solutions to \(x + y + z = 10\) is:
+\[n(S) = \binom{10 + 3 - 1}{3 - 1} = \binom{12}{2} = \frac{12 \times 11}{2} = 66\]
+For \(z\) to be even, \(z \in \{0, 2, 4, 6, 8, 10\}\). For each fixed \(z\), the number of nonnegative integer solutions to \(x + y = 10 - z\) is \(10 - z + 1 = 11 - z\).
+Summing over all allowed even values of \(z\):
+\[n(E) = 11 + 9 + 7 + 5 + 3 + 1 = 36\]
+Therefore, the required probability is:
+\[P(E) = \frac{n(E)}{n(S)} = \frac{36}{66} = \frac{6}{11}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For odd \(z \in \{1, 3, 5, 7, 9\}\), the number of solutions is \(10 + 8 + 6 + 4 + 2 = 30\), and \(36 + 30 = 66\), confirming the count. Thus, the probability that \(z\) is even is \(\frac{6}{11}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x, y, z\) ऋणेतर पूर्णांक (\(x, y, z \ge 0\)) हैं जो \(x + y + z = 10\) को संतुष्ट करते हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x + y + z = 10\) के सभी ऋणेतर पूर्णांक हल \((x, y, z)\) समप्रायिक हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(x_1 + x_2 + \dots + x_r = n\) के ऋणेतर पूर्णांक हलों की संख्या \(\binom{n + r - 1}{r - 1}\) होती है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x + y + z = 10\) के ऋणेतर पूर्णांक हलों की कुल संख्या है:
+\[n(S) = \binom{10 + 3 - 1}{3 - 1} = \binom{12}{2} = \frac{12 \times 11}{2} = 66\]
+\(z\) के सम होने के लिए, \(z \in \{0, 2, 4, 6, 8, 10\}\) होना चाहिए। प्रत्येक निश्चित \(z\) के लिए, \(x + y = 10 - z\) के ऋणेतर पूर्णांक हलों की संख्या \(10 - z + 1 = 11 - z\) है।
+\(z\) के सभी अनुमत सम मानों का योग करने पर:
+\[n(E) = 11 + 9 + 7 + 5 + 3 + 1 = 36\]
+अतः, अभीष्ट प्रायिकता है:
+\[P(E) = \frac{n(E)}{n(S)} = \frac{36}{66} = \frac{6}{11}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>विषम \(z \in \{1, 3, 5, 7, 9\}\) के लिए, हलों की संख्या \(10 + 8 + 6 + 4 + 2 = 30\) है, और \(36 + 30 = 66\), जो गणना की पुष्टि करता है। अतः, \(z\) के सम होने की प्रायिकता \(\frac{6}{11}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{36}{55}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{6}{11}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5}{11}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q44 - Derivative of integral with inverse sine integrand</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t) \, dt\), then</p><hr/><p>यदि \(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t) \, dt\) है, तो:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value of \(\sin^{-1}(t)\) is continuous on \([-1, 1]\) and takes values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Both \(\sin x\) and \(\sin(2x)\) lie in \([-1, 1]\) for all \(x \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton–Leibniz differentiation under the integral sign:
+\[g'(x) = \sin^{-1}(\sin 2x) \cdot \frac{d}{dx}(\sin 2x) - \sin^{-1}(\sin x) \cdot \frac{d}{dx}(\sin x) = 2\cos(2x)\sin^{-1}(\sin 2x) - \cos x\sin^{-1}(\sin x)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating at \(x = \frac{\pi}{2}\):
+Since \(\sin(\pi) = 0\), \(\sin^{-1}(0) = 0\); and since \(\cos\left(\frac{\pi}{2}\right) = 0\) while \(\sin^{-1}\left(\sin\frac{\pi}{2}\right) = \frac{\pi}{2}\):
+\[g'\left(\frac{\pi}{2}\right) = 2\cos(\pi)\sin^{-1}(0) - \cos\left(\frac{\pi}{2}\right)\sin^{-1}(1) = 2(-1)(0) - 0\left(\frac{\pi}{2}\right) = 0\]
+Evaluating at \(x = -\frac{\pi}{2}\):
+Since \(\sin(-\pi) = 0\), \(\sin^{-1}(0) = 0\); and since \(\cos\left(-\frac{\pi}{2}\right) = 0\) while \(\sin^{-1}\left(\sin\left(-\frac{\pi}{2}\right)\right) = -\frac{\pi}{2}\):
+\[g'\left(-\frac{\pi}{2}\right) = 2\cos(-\pi)\sin^{-1}(0) - \cos\left(-\frac{\pi}{2}\right)\sin^{-1}(-1) = 0\]
+None of the four original choices matches \(g'\left(\frac{\pi}{2}\right) = 0\) or \(g'\left(-\frac{\pi}{2}\right) = 0\). (An editorial choice has been appended because none of the original options is correct; in the source paper, all candidates were awarded full marks for this question.)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(g'(x)\) is well-defined at \(x = \pm\frac{\pi}{2}\) because the limits \(\sin x\) and \(\sin 2x\) remain within \([-1, 1]\) in every neighbourhood of \(\pm\frac{\pi}{2}\), and both \(g'\left(\frac{\pi}{2}\right)\) and \(g'\left(-\frac{\pi}{2}\right)\) equal \(0\). Hence, none of the original options is correct.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\sin^{-1}(t)\) का मुख्य मान \([-1, 1]\) पर संतत है और \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) में मान लेता है। सभी \(x \in \mathbb{R}\) के लिए \(\sin x\) और \(\sin(2x)\) दोनों \([-1, 1]\) में स्थित हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समाकलन चिह्न के अंतर्गत न्यूटन-लाइबनिट्ज़ अवकलन नियम से:
+\[g'(x) = \sin^{-1}(\sin 2x) \cdot \frac{d}{dx}(\sin 2x) - \sin^{-1}(\sin x) \cdot \frac{d}{dx}(\sin x) = 2\cos(2x)\sin^{-1}(\sin 2x) - \cos x\sin^{-1}(\sin x)\]</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x = \frac{\pi}{2}\) पर मान निकालने पर:
+चूँकि \(\sin(\pi) = 0\), \(\sin^{-1}(0) = 0\) है; और चूँकि \(\cos\left(\frac{\pi}{2}\right) = 0\) जबकि \(\sin^{-1}\left(\sin\frac{\pi}{2}\right) = \frac{\pi}{2}\) है:
+\[g'\left(\frac{\pi}{2}\right) = 2\cos(\pi)\sin^{-1}(0) - \cos\left(\frac{\pi}{2}\right)\sin^{-1}(1) = 2(-1)(0) - 0\left(\frac{\pi}{2}\right) = 0\]
+\(x = -\frac{\pi}{2}\) पर मान निकालने पर:
+चूँकि \(\sin(-\pi) = 0\), \(\sin^{-1}(0) = 0\) है; और चूँकि \(\cos\left(-\frac{\pi}{2}\right) = 0\) जबकि \(\sin^{-1}\left(\sin\left(-\frac{\pi}{2}\right)\right) = -\frac{\pi}{2}\) है:
+\[g'\left(-\frac{\pi}{2}\right) = 2\cos(-\pi)\sin^{-1}(0) - \cos\left(-\frac{\pi}{2}\right)\sin^{-1}(-1) = 0\]
+मूल चारों विकल्पों में से कोई भी \(g'\left(\frac{\pi}{2}\right) = 0\) या \(g'\left(-\frac{\pi}{2}\right) = 0\) से मेल नहीं खाता है। (एक संपादकीय विकल्प जोड़ा गया है क्योंकि मूल विकल्पों में से कोई भी सही नहीं है; मूल प्रश्नपत्र में इस प्रश्न के लिए सभी अभ्यर्थियों को पूर्ण अंक दिए गए थे।)</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(x = \pm\frac{\pi}{2}\) पर \(g'(x)\) सुपरिभाषित है क्योंकि \(\pm\frac{\pi}{2}\) के प्रत्येक प्रतिवेश में सीमाएँ \(\sin x\) और \(\sin 2x\), \([-1, 1]\) के भीतर रहती हैं, और \(g'\left(\frac{\pi}{2}\right)\) तथा \(g'\left(-\frac{\pi}{2}\right)\) दोनों का मान \(0\) है। अतः, मूल विकल्पों में से कोई भी सही नहीं है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = -2\pi\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = 2\pi\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = 2\pi\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = -2\pi\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>None of the original options is correct.<br/>मूल विकल्पों में से कोई भी सही नहीं है।</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag><tag><text>grading:unsupported</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q45 - Trigonometric relation between alpha and beta half-angles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be nonzero real numbers such that \(2(\cos \beta - \cos \alpha) + \cos \alpha \cos \beta = 1\). Then which of the following is/are true?</p><hr/><p>मान लीजिए \(\alpha\) और \(\beta\) अशून्य वास्तविक संख्याएँ इस प्रकार हैं कि \(2(\cos \beta - \cos \alpha) + \cos \alpha \cos \beta = 1\) है। तब निम्नलिखित में से कौन-सा/से सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \neq 0\) are real numbers satisfying \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) and \(t_2 = \tan\left(\frac{\beta}{2}\right)\) (assuming \(\alpha, \beta\) are not odd multiples of \(\pi\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the half-angle tangent identities \(\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}\) and \(\cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting into the given equation and multiplying by \((1 + t_1^2)(1 + t_2^2)\):
+\[2\left[(1 - t_2^2)(1 + t_1^2) - (1 - t_1^2)(1 + t_2^2)\right] + (1 - t_1^2)(1 - t_2^2) = (1 + t_1^2)(1 + t_2^2)\]
+Simplifying:
+\[4(t_1^2 - t_2^2) = 2(t_1^2 + t_2^2) \implies t_1^2 = 3t_2^2 \implies \tan\left(\frac{\alpha}{2}\right) = \pm\sqrt{3}\tan\left(\frac{\beta}{2}\right)\]
+Thus, for any given pair \((\alpha, \beta)\) satisfying the equation, either \(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) or \(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) holds, but neither holds universally for all solutions \((\alpha, \beta)\), and in the source paper all candidates were awarded full marks (+4) due to this ambiguity. A temporary manual-review placeholder choice has been appended because the answer is disputed/ambiguous.</p><p><strong>Step 5: Check and Final Answer</strong><br/>This question requires manual review to determine how the ambiguous sign condition should be scored.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\alpha, \beta \neq 0\) वास्तविक संख्याएँ हैं जो \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\) को संतुष्ट करती हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) और \(t_2 = \tan\left(\frac{\beta}{2}\right)\) (यह मानते हुए कि \(\alpha, \beta\), \(\pi\) के विषम गुणज नहीं हैं)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अर्ध-कोण स्पर्शज्या सर्वसमिकाओं \(\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}\) और \(\cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\) का उपयोग करने पर।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए समीकरण में मान रखने और \((1 + t_1^2)(1 + t_2^2)\) से गुणा करने पर:
+\[2\left[(1 - t_2^2)(1 + t_1^2) - (1 - t_1^2)(1 + t_2^2)\right] + (1 - t_1^2)(1 - t_2^2) = (1 + t_1^2)(1 + t_2^2)\]
+सरल करने पर:
+\[4(t_1^2 - t_2^2) = 2(t_1^2 + t_2^2) \implies t_1^2 = 3t_2^2 \implies \tan\left(\frac{\alpha}{2}\right) = \pm\sqrt{3}\tan\left(\frac{\beta}{2}\right)\]
+इस प्रकार, समीकरण को संतुष्ट करने वाले किसी भी युग्म \((\alpha, \beta)\) के लिए, या तो \(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) या \(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) सत्य होता है, लेकिन सभी हलों \((\alpha, \beta)\) के लिए दोनों में से कोई भी सार्वत्रिक रूप से सत्य नहीं है, और इस अस्पष्टता के कारण मूल प्रश्नपत्र में सभी अभ्यर्थियों को पूर्ण अंक (+4) दिए गए थे। उत्तर अस्पष्ट होने के कारण एक अस्थायी मैन्युअल समीक्षा विकल्प जोड़ा गया है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अस्पष्ट चिह्न शर्त के अंकन के लिए इस प्रश्न को मैन्युअल समीक्षा की आवश्यकता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) + \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) - \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.<br/>इस प्रश्न को मैन्युअल समीक्षा की आवश्यकता है; इसका पाठ, विकल्प या उत्तर अस्पष्ट हो सकता है।</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    <tag><text>grading:unsupported</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q46 - Properties of differentiable function satisfying f'(x) greater than 2f(x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f: \mathbb{R} \to \mathbb{R}\) is a differentiable function such that \(f'(x) &gt; 2f(x)\) for all \(x \in \mathbb{R}\), and \(f(0) = 1\), then</p><hr/><p>यदि \(f: \mathbb{R} \to \mathbb{R}\) एक अवकलनीय फलन इस प्रकार है कि सभी \(x \in \mathbb{R}\) के लिए \(f'(x) &gt; 2f(x)\), और \(f(0) = 1\) है, तो:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable with \(f'(x) &gt; 2f(x)\) for all \(x \in \mathbb{R}\), and \(f(0) = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We introduce the auxiliary function \(g(x) = e^{-2x}f(x)\), which is differentiable on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g'(x) &gt; 0\) for all \(x \in \mathbb{R}\), then \(g(x)\) is strictly increasing on \(\mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(g(x) = e^{-2x}f(x)\):
+\[g'(x) = e^{-2x}\left(f'(x) - 2f(x)\right) &gt; 0 \quad \forall\, x \in \mathbb{R}\]
+Since \(g(x)\) is strictly increasing, for all \(x \in (0, \infty)\):
+\[g(x) &gt; g(0) = e^0 f(0) = 1 \implies e^{-2x}f(x) &gt; 1 \implies f(x) &gt; e^{2x}\]
+Furthermore, since \(e^{2x} &gt; 0\) for all \(x \in (0, \infty)\), we have \(f(x) &gt; e^{2x} &gt; 0\), and therefore:
+\[f'(x) &gt; 2f(x) &gt; 2e^{2x} &gt; 0 \quad \forall\, x \in (0, \infty)\]
+Since \(f'(x) &gt; 0\) on \((0, \infty)\), \(f(x)\) is strictly increasing in \((0, \infty)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice also that \(f'(x) &gt; 2e^{2x} &gt; e^{2x}\) in \((0, \infty)\), so \(f'(x) &lt; e^{2x}\) is false. Therefore, \(f(x)\) is increasing in \((0, \infty)\) and \(f(x) &gt; e^{2x}\) in \((0, \infty)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) अवकलनीय है जहाँ सभी \(x \in \mathbb{R}\) के लिए \(f'(x) &gt; 2f(x)\), और \(f(0) = 1\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम एक सहायक फलन \(g(x) = e^{-2x}f(x)\) लेते हैं, जो \(\mathbb{R}\) पर अवकलनीय है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि सभी \(x \in \mathbb{R}\) के लिए \(g'(x) &gt; 0\) है, तो \(g(x)\), \(\mathbb{R}\) पर निरंतर वर्धमान है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(g(x) = e^{-2x}f(x)\) का अवकलन करने पर:
+\[g'(x) = e^{-2x}\left(f'(x) - 2f(x)\right) &gt; 0 \quad \forall\, x \in \mathbb{R}\]
+चूँकि \(g(x)\) निरंतर वर्धमान है, इसलिए सभी \(x \in (0, \infty)\) के लिए:
+\[g(x) &gt; g(0) = e^0 f(0) = 1 \implies e^{-2x}f(x) &gt; 1 \implies f(x) &gt; e^{2x}\]
+इसके अतिरिक्त, चूँकि सभी \(x \in (0, \infty)\) के लिए \(e^{2x} &gt; 0\) है, इसलिए \(f(x) &gt; e^{2x} &gt; 0\) है, और अतः:
+\[f'(x) &gt; 2f(x) &gt; 2e^{2x} &gt; 0 \quad \forall\, x \in (0, \infty)\]
+चूँकि \((0, \infty)\) पर \(f'(x) &gt; 0\) है, इसलिए \(f(x)\), \((0, \infty)\) में वर्धमान है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \((0, \infty)\) में \(f'(x) &gt; 2e^{2x} &gt; e^{2x}\) है, अतः \(f'(x) &lt; e^{2x}\) असत्य है। इसलिए, \(f(x)\), \((0, \infty)\) में वर्धमान है और \((0, \infty)\) में \(f(x) &gt; e^{2x}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) is increasing in \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is decreasing in \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x) &gt; e^{2x}\) in \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) &lt; e^{2x}\) in \((0, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q47 - Left-hand and right-hand limits at x = 1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \frac{1 - x(1 + |1 - x|)}{|1 - x|} \cos \left( \frac{1}{1 - x} \right)\) for \(x \neq 1\). Then</p><hr/><p>मान लीजिए \(x \neq 1\) के लिए \(f(x) = \frac{1 - x(1 + |1 - x|)}{|1 - x|} \cos \left( \frac{1}{1 - x} \right)\) है। तब:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{1 - x(1 + |1 - x|)}{|1 - x|} \cos\left(\frac{1}{1 - x}\right)\) for \(x \neq 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We evaluate the left-hand limit (\(x \to 1^-\), where \(1 - x &gt; 0\)) and the right-hand limit (\(x \to 1^+\), where \(1 - x &lt; 0\)) separately.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Squeeze Theorem, if \(|h(x)| \le |g(x)|\) and \(\lim g(x) = 0\), then \(\lim h(x) = 0\). Conversely, a product of a non-zero limit and an oscillating bounded function with no limit does not converge.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Left-hand limit (\(x \to 1^-\)):</em> Here \(|1 - x| = 1 - x\), so:
+\[f(x) = \frac{1 - x(1 + 1 - x)}{1 - x}\cos\left(\frac{1}{1 - x}\right) = \frac{1 - 2x + x^2}{1 - x}\cos\left(\frac{1}{1 - x}\right) = (1 - x)\cos\left(\frac{1}{1 - x}\right)\]
+Since \(|f(x)| \le |1 - x| \to 0\) as \(x \to 1^-\), we get \(\lim_{x \to 1^-} f(x) = 0\).
+2. <em>Right-hand limit (\(x \to 1^+\)):</em> Here \(|1 - x| = x - 1\), so:
+\[f(x) = \frac{1 - x(1 + x - 1)}{x - 1}\cos\left(\frac{1}{1 - x}\right) = \frac{1 - x^2}{x - 1}\cos\left(\frac{1}{1 - x}\right) = -(x + 1)\cos\left(\frac{1}{1 - x}\right)\]
+As \(x \to 1^+\), \(-(x + 1) \to -2\), whereas \(\cos\left(\frac{1}{1 - x}\right)\) oscillates between \(-1\) and \(1\) infinitely often. Therefore, \(\lim_{x \to 1^+} f(x)\) does not exist.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\lim_{x \to 1^-} f(x) = 0\) and \(\lim_{x \to 1^+} f(x)\) does not exist.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x \neq 1\) के लिए \(f(x) = \frac{1 - x(1 + |1 - x|)}{|1 - x|} \cos\left(\frac{1}{1 - x}\right)\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम बाएँ पक्ष की सीमा (\(x \to 1^-\), जहाँ \(1 - x &gt; 0\)) और दाएँ पक्ष की सीमा (\(x \to 1^+\), जहाँ \(1 - x &lt; 0\)) का अलग-अलग मूल्यांकन करते हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सैंडविच प्रमेय के अनुसार, यदि \(|h(x)| \le |g(x)|\) और \(\lim g(x) = 0\) हो, तो \(\lim h(x) = 0\) होता है। इसके विपरीत, एक अशून्य सीमा और बिना सीमा वाले दोलनी परिबद्ध फलन का गुणनफल अभिसरित नहीं होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <em>बाएँ पक्ष की सीमा (\(x \to 1^-\)):</em> यहाँ \(|1 - x| = 1 - x\) है, अतः:
+\[f(x) = \frac{1 - x(1 + 1 - x)}{1 - x}\cos\left(\frac{1}{1 - x}\right) = \frac{1 - 2x + x^2}{1 - x}\cos\left(\frac{1}{1 - x}\right) = (1 - x)\cos\left(\frac{1}{1 - x}\right)\]
+चूँकि \(x \to 1^-\) पर \(|f(x)| \le |1 - x| \to 0\) है, इसलिए \(\lim_{x \to 1^-} f(x) = 0\) प्राप्त होता है।
+2. <em>दाएँ पक्ष की सीमा (\(x \to 1^+\)):</em> यहाँ \(|1 - x| = x - 1\) है, अतः:
+\[f(x) = \frac{1 - x(1 + x - 1)}{x - 1}\cos\left(\frac{1}{1 - x}\right) = \frac{1 - x^2}{x - 1}\cos\left(\frac{1}{1 - x}\right) = -(x + 1)\cos\left(\frac{1}{1 - x}\right)\]
+जैसे-जैसे \(x \to 1^+\), \(-(x + 1) \to -2\), जबकि \(\cos\left(\frac{1}{1 - x}\right)\) अनंत बार \(-1\) और \(1\) के बीच दोलन करता है। अतः, \(\lim_{x \to 1^+} f(x)\) का अस्तित्व नहीं है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>इस प्रकार, \(\lim_{x \to 1^-} f(x) = 0\) और \(\lim_{x \to 1^+} f(x)\) का अस्तित्व नहीं है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\lim_{x \to 1^-} f(x) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\lim_{x \to 1^-} f(x)\) does not exist</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\lim_{x \to 1^+} f(x) = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\lim_{x \to 1^+} f(x)\) does not exist</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:limits-and-continuity</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q48 - Critical points and maximum of trigonometric determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(f(x) = \begin{vmatrix} \cos(2x) &amp; \cos(2x) &amp; \sin(2x) \\ -\cos x &amp; \cos x &amp; -\sin x \\ \sin x &amp; \sin x &amp; \cos x \end{vmatrix}\), then</p><hr/><p>यदि \(f(x) = \begin{vmatrix} \cos(2x) &amp; \cos(2x) &amp; \sin(2x) \\ -\cos x &amp; \cos x &amp; -\sin x \\ \sin x &amp; \sin x &amp; \cos x \end{vmatrix}\) है, तो:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is defined as the \(3 \times 3\) determinant \(\begin{vmatrix} \cos(2x) &amp; \cos(2x) &amp; \sin(2x) \\ -\cos x &amp; \cos x &amp; -\sin x \\ \sin x &amp; \sin x &amp; \cos x \end{vmatrix}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We simplify \(f(x)\) using elementary column operations before differentiating and analysing extrema in \((-\pi, \pi)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Adding or subtracting one column from another leaves a determinant unchanged. Also \(\cos(A + B) = \cos A\cos B - \sin A\sin B\) and \(2\cos A\cos B = \cos(A+B) + \cos(A-B)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying \(C_2 \to C_2 - C_1\):
+\[f(x) = \begin{vmatrix} \cos(2x) &amp; 0 &amp; \sin(2x) \\ -\cos x &amp; 2\cos x &amp; -\sin x \\ \sin x &amp; 0 &amp; \cos x \end{vmatrix}\]
+Expanding along the second column:
+\[f(x) = 2\cos x\left(\cos(2x)\cos x - \sin(2x)\sin x\right) = 2\cos x\cos(3x) = \cos(4x) + \cos(2x)\]
+1. <em>Maximum at \(x = 0\):</em> Since \(\cos(4x) \le 1\) and \(\cos(2x) \le 1\) for all \(x\), \(f(x) \le 2\), and equality holds at \(x = 0\) (\(f(0) = 1 + 1 = 2\)). Thus \(f(x)\) attains its maximum at \(x = 0\).
+2. <em>Roots of \(f'(x) = 0\) in \((-\pi, \pi)\):</em> Differentiating \(f(x)\):
+\[f'(x) = -4\sin(4x) - 2\sin(2x) = -2\sin(2x)\left(4\cos(2x) + 1\right) = 0\]
+In \((-\pi, \pi)\), \(\sin(2x) = 0\) gives \(3\) roots (\(x = -\frac{\pi}{2}, 0, \frac{\pi}{2}\)), and \(\cos(2x) = -\frac{1}{4}\) gives \(4\) additional roots (two in \((-\pi, 0)\) and two in \((0, \pi)\)). Thus \(f'(x) = 0\) has \(7\) roots (more than three points) in \((-\pi, \pi)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f'(x) = 0\) at more than three points in \((-\pi, \pi)\), and \(f(x)\) attains its maximum at \(x = 0\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f(x)\) को \(3 \times 3\) सारणिक \(\begin{vmatrix} \cos(2x) &amp; \cos(2x) &amp; \sin(2x) \\ -\cos x &amp; \cos x &amp; -\sin x \\ \sin x &amp; \sin x &amp; \cos x \end{vmatrix}\) के रूप में परिभाषित किया गया है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\((-\pi, \pi)\) में अवकलन और चरम मानों का विश्लेषण करने से पहले हम प्रारंभिक स्तंभ संक्रियाओं का उपयोग करके \(f(x)\) को सरल करते हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>एक स्तंभ को दूसरे स्तंभ में जोड़ने या घटाने से सारणिक का मान अपरिवर्तित रहता है। साथ ही \(\cos(A + B) = \cos A\cos B - \sin A\sin B\) और \(2\cos A\cos B = \cos(A+B) + \cos(A-B)\) है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(C_2 \to C_2 - C_1\) लागू करने पर:
+\[f(x) = \begin{vmatrix} \cos(2x) &amp; 0 &amp; \sin(2x) \\ -\cos x &amp; 2\cos x &amp; -\sin x \\ \sin x &amp; 0 &amp; \cos x \end{vmatrix}\]
+दूसरे स्तंभ के अनुदिश प्रसरण करने पर:
+\[f(x) = 2\cos x\left(\cos(2x)\cos x - \sin(2x)\sin x\right) = 2\cos x\cos(3x) = \cos(4x) + \cos(2x)\]
+1. <em>\(x = 0\) पर अधिकतम मान:</em> चूँकि सभी \(x\) के लिए \(\cos(4x) \le 1\) और \(\cos(2x) \le 1\) है, इसलिए \(f(x) \le 2\) है, तथा \(x = 0\) पर समता प्राप्त होती है (\(f(0) = 1 + 1 = 2\))। अतः \(f(x)\), \(x = 0\) पर अपना अधिकतम मान प्राप्त करता है।
+2. <em>\((-\pi, \pi)\) में \(f'(x) = 0\) के मूल:</em> \(f(x)\) का अवकलन करने पर:
+\[f'(x) = -4\sin(4x) - 2\sin(2x) = -2\sin(2x)\left(4\cos(2x) + 1\right) = 0\]
+\((-\pi, \pi)\) में, \(\sin(2x) = 0\) से \(3\) मूल (\(x = -\frac{\pi}{2}, 0, \frac{\pi}{2}\)) प्राप्त होते हैं, और \(\cos(2x) = -\frac{1}{4}\) से \(4\) अतिरिक्त मूल (दो \((-\pi, 0)\) में और दो \((0, \pi)\) में) प्राप्त होते हैं। अतः \((-\pi, \pi)\) में \(f'(x) = 0\) के \(7\) मूल (तीन से अधिक बिंदु) हैं।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः, \((-\pi, \pi)\) में तीन से अधिक बिंदुओं पर \(f'(x) = 0\) है, तथा \(f(x)\), \(x = 0\) पर अपना अधिकतम मान प्राप्त करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(x) = 0\) at exactly three points in \((-\pi, \pi)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f'(x) = 0\) at more than three points in \((-\pi, \pi)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x)\) attains its maximum at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) attains its minimum at \(x = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q49 - Line x = alpha bisecting area between y = x and y = x^3</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the line \(x = \alpha\) divides the area of region \(R = \{(x, y) \in \mathbb{R}^2 : x^3 \le y \le x, 0 \le x \le 1\}\) into two equal parts, then</p><hr/><p>यदि रेखा \(x = \alpha\) क्षेत्र \(R = \{(x, y) \in \mathbb{R}^2 : x^3 \le y \le x, 0 \le x \le 1\}\) के क्षेत्रफल को दो बराबर भागों में विभाजित करती है, तो:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Region \(R = \{(x, y) \in \mathbb{R}^2 : x^3 \le y \le x, 0 \le x \le 1\}\), and the vertical line \(x = \alpha\) (\(0 &lt; \alpha &lt; 1\)) bisects the area of \(R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \([0, 1]\), \(x \ge x^3\), so the vertical slice height at \(x\) is \(x - x^3 \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total area of \(R\) is \(A = \int_0^1 (x - x^3)\,dx\). Since \(x = \alpha\) bisects \(A\), we have \(\int_0^\alpha (x - x^3)\,dx = \frac{1}{2}A\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the total area \(A\):
+\[A = \int_0^1 (x - x^3)\,dx = \left[\frac{x^2}{2} - \frac{x^4}{4}\right]_0^1 = \frac{1}{2} - \frac{1}{4} = \frac{1}{4}\]
+Equating the area from \(0\) to \(\alpha\) to \(\frac{A}{2} = \frac{1}{8}\):
+\[\int_0^\alpha (x - x^3)\,dx = \frac{\alpha^2}{2} - \frac{\alpha^4}{4} = \frac{1}{8}\]
+Multiplying through by \(8\) and rearranging:
+\[4\alpha^2 - 2\alpha^4 = 1 \implies 2\alpha^4 - 4\alpha^2 + 1 = 0\]
+Solving this quadratic in \(\alpha^2\):
+\[\alpha^2 = \frac{4 \pm \sqrt{16 - 8}}{4} = 1 \pm \frac{1}{\sqrt{2}}\]
+Since \(0 &lt; \alpha &lt; 1\), we must have \(\alpha^2 &lt; 1\), so:
+\[\alpha^2 = 1 - \frac{1}{\sqrt{2}} \approx 1 - 0.7071 = 0.2929 &gt; \frac{1}{4}\]
+Taking square roots gives \(\frac{1}{2} &lt; \alpha &lt; 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\alpha = \frac{1}{2}\), \(2\left(\frac{1}{16}\right) - 4\left(\frac{1}{4}\right) + 1 = \frac{1}{8} &gt; 0\), while at \(\alpha = 1\), \(2 - 4 + 1 = -1 &lt; 0\), confirming the root lies in \(\left(\frac{1}{2}, 1\right)\). Therefore, \(\frac{1}{2} &lt; \alpha &lt; 1\) and \(2\alpha^4 - 4\alpha^2 + 1 = 0\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>क्षेत्र \(R = \{(x, y) \in \mathbb{R}^2 : x^3 \le y \le x, 0 \le x \le 1\}\) है, तथा ऊर्ध्वाधर रेखा \(x = \alpha\) (\(0 &lt; \alpha &lt; 1\)) क्षेत्र \(R\) के क्षेत्रफल को समद्विभाजित करती है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\([0, 1]\) पर \(x \ge x^3\) है, इसलिए \(x\) पर ऊर्ध्वाधर पट्टी की ऊँचाई \(x - x^3 \ge 0\) है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(R\) का कुल क्षेत्रफल \(A = \int_0^1 (x - x^3)\,dx\) है। चूँकि \(x = \alpha\), \(A\) को समद्विभाजित करता है, इसलिए \(\int_0^\alpha (x - x^3)\,dx = \frac{1}{2}A\) है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>कुल क्षेत्रफल \(A\) की गणना करने पर:
+\[A = \int_0^1 (x - x^3)\,dx = \left[\frac{x^2}{2} - \frac{x^4}{4}\right]_0^1 = \frac{1}{2} - \frac{1}{4} = \frac{1}{4}\]
+\(0\) से \(\alpha\) तक के क्षेत्रफल को \(\frac{A}{2} = \frac{1}{8}\) के बराबर रखने पर:
+\[\int_0^\alpha (x - x^3)\,dx = \frac{\alpha^2}{2} - \frac{\alpha^4}{4} = \frac{1}{8}\]
+\(8\) से गुणा करने और पुनर्व्यवस्थित करने पर:
+\[4\alpha^2 - 2\alpha^4 = 1 \implies 2\alpha^4 - 4\alpha^2 + 1 = 0\]
+\(\alpha^2\) में इस द्विघात समीकरण को हल करने पर:
+\[\alpha^2 = \frac{4 \pm \sqrt{16 - 8}}{4} = 1 \pm \frac{1}{\sqrt{2}}\]
+चूँकि \(0 &lt; \alpha &lt; 1\), इसलिए \(\alpha^2 &lt; 1\) होना चाहिए, अतः:
+\[\alpha^2 = 1 - \frac{1}{\sqrt{2}} \approx 1 - 0.7071 = 0.2929 &gt; \frac{1}{4}\]
+वर्गमूल लेने पर \(\frac{1}{2} &lt; \alpha &lt; 1\) प्राप्त होता है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\alpha = \frac{1}{2}\) पर \(2\left(\frac{1}{16}\right) - 4\left(\frac{1}{4}\right) + 1 = \frac{1}{8} &gt; 0\) है, जबकि \(\alpha = 1\) पर \(2 - 4 + 1 = -1 &lt; 0\) है, जो पुष्टि करता है कि मूल \(\left(\frac{1}{2}, 1\right)\) में स्थित है। अतः, \(\frac{1}{2} &lt; \alpha &lt; 1\) और \(2\alpha^4 - 4\alpha^2 + 1 = 0\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0 &lt; \alpha \le \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{1}{2} &lt; \alpha &lt; 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\alpha^4 - 4\alpha^2 + 1 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\alpha^4 + 4\alpha^2 - 1 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q50 - Upper and lower bounds of sum of definite integrals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(I = \sum_{k=1}^{98} \int_k^{k+1} \frac{k+1}{x(x+1)} \, dx\), then</p><hr/><p>यदि \(I = \sum_{k=1}^{98} \int_k^{k+1} \frac{k+1}{x(x+1)} \, dx\) है, तो:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I = \sum_{k=1}^{98} \int_k^{k+1} \frac{k+1}{x(x+1)}\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For each integer \(k \in \{1, 2, \dots, 98\}\) and \(x \in (k, k+1)\), we have \(k &lt; x &lt; k+1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(x) &lt; f(x) &lt; h(x)\) on \((a, b)\), then \(\int_a^b g(x)\,dx &lt; \int_a^b f(x)\,dx &lt; \int_a^b h(x)\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Upper bound:</em> For \(x \in (k, k+1)\), \(x &gt; k \implies x + 1 &gt; k + 1 \implies \frac{k+1}{x+1} &lt; 1\). Dividing by \(x &gt; 0\):
+\[\frac{k+1}{x(x+1)} &lt; \frac{1}{x}\]
+Integrating from \(k\) to \(k+1\) and summing over \(k = 1, \dots, 98\):
+\[I &lt; \sum_{k=1}^{98} \int_k^{k+1} \frac{1}{x}\,dx = \int_1^{99} \frac{1}{x}\,dx = \log_e 99\]
+2. <em>Lower bound:</em> For \(x \in (k, k+1)\), \(x &lt; k + 1 \implies \frac{k+1}{x} &gt; 1\). Dividing by \(x + 1 &gt; 0\):
+\[\frac{k+1}{x(x+1)} &gt; \frac{1}{x+1}\]
+Integrating from \(k\) to \(k+1\) and summing over \(k = 1, \dots, 98\):
+\[I &gt; \sum_{k=1}^{98} \int_k^{k+1} \frac{1}{x+1}\,dx = \int_1^{99} \frac{1}{x+1}\,dx = \log_e\left(\frac{100}{2}\right) = \log_e 50 &gt; 1 &gt; \frac{49}{50}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\log_e 50 &gt; \log_e e = 1 &gt; \frac{49}{50}\), we have \(\frac{49}{50} &lt; I &lt; \log_e 99\). Therefore, \(I &lt; \log_e 99\) and \(I &gt; \frac{49}{50}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(I = \sum_{k=1}^{98} \int_k^{k+1} \frac{k+1}{x(x+1)}\,dx\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रत्येक पूर्णांक \(k \in \{1, 2, \dots, 98\}\) और \(x \in (k, k+1)\) के लिए, \(k &lt; x &lt; k+1\) है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि \((a, b)\) पर \(g(x) &lt; f(x) &lt; h(x)\) है, तो \(\int_a^b g(x)\,dx &lt; \int_a^b f(x)\,dx &lt; \int_a^b h(x)\,dx\) होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <em>ऊपरी परिबंध:</em> \(x \in (k, k+1)\) के लिए, \(x &gt; k \implies x + 1 &gt; k + 1 \implies \frac{k+1}{x+1} &lt; 1\)। \(x &gt; 0\) से विभाजित करने पर:
+\[\frac{k+1}{x(x+1)} &lt; \frac{1}{x}\]
+\(k\) से \(k+1\) तक समाकलन करने और \(k = 1, \dots, 98\) पर योग करने पर:
+\[I &lt; \sum_{k=1}^{98} \int_k^{k+1} \frac{1}{x}\,dx = \int_1^{99} \frac{1}{x}\,dx = \log_e 99\]
+2. <em>निचला परिबंध:</em> \(x \in (k, k+1)\) के लिए, \(x &lt; k + 1 \implies \frac{k+1}{x} &gt; 1\)। \(x + 1 &gt; 0\) से विभाजित करने पर:
+\[\frac{k+1}{x(x+1)} &gt; \frac{1}{x+1}\]
+\(k\) से \(k+1\) तक समाकलन करने और \(k = 1, \dots, 98\) पर योग करने पर:
+\[I &gt; \sum_{k=1}^{98} \int_k^{k+1} \frac{1}{x+1}\,dx = \int_1^{99} \frac{1}{x+1}\,dx = \log_e\left(\frac{100}{2}\right) = \log_e 50 &gt; 1 &gt; \frac{49}{50}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\log_e 50 &gt; \log_e e = 1 &gt; \frac{49}{50}\) है, इसलिए \(\frac{49}{50} &lt; I &lt; \log_e 99\) है। अतः, \(I &lt; \log_e 99\) और \(I &gt; \frac{49}{50}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(I &gt; \log_e 99\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(I &lt; \log_e 99\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(I &lt; \frac{49}{50}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(I &gt; \frac{49}{50}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC3_Q51 - Magnitude of cross product of unit vectors along triangle sides</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 1</strong></p><p>Let \(O\) be the origin, and \(\overrightarrow{OX}\), \(\overrightarrow{OY}\), \(\overrightarrow{OZ}\) be three unit vectors in the directions of the sides \(\overrightarrow{QR}\), \(\overrightarrow{RP}\), \(\overrightarrow{PQ}\), respectively, of a triangle \(PQR\).</p><p>\(\left| \overrightarrow{OX} \times \overrightarrow{OY} \right| =\)</p><hr/><p><strong>अनुच्छेद 1</strong></p><p>मान लीजिए \(O\) मूल बिंदु है, तथा \(\overrightarrow{OX}\), \(\overrightarrow{OY}\), \(\overrightarrow{OZ}\) एक त्रिभुज \(PQR\) की भुजाओं क्रमशः \(\overrightarrow{QR}\), \(\overrightarrow{RP}\), \(\overrightarrow{PQ}\) की दिशाओं में तीन मात्रक सदिश हैं।</p><p>\(\left| \overrightarrow{OX} \times \overrightarrow{OY} \right| =\) है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\overrightarrow{OX}\) and \(\overrightarrow{OY}\) are unit vectors along the directed sides \(\overrightarrow{QR}\) and \(\overrightarrow{RP}\), respectively, of \(\triangle PQR\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The interior angles of \(\triangle PQR\) are \(P\), \(Q\), and \(R\), satisfying \(P + Q + R = \pi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For two unit vectors \(\hat{u}\) and \(\hat{v}\) with angle \(\theta\) between them, \(|\hat{u} \times \hat{v}| = \sin\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In \(\triangle PQR\), the directed sides \(\overrightarrow{QR}\) and \(\overrightarrow{RP}\) meet head-to-tail at \(R\), so the angle between their directions (when placed tail-to-tail) is the exterior angle \(\pi - R\).
+Therefore:
+\[\left| \overrightarrow{OX} \times \overrightarrow{OY} \right| = (1)(1)\sin(\pi - R) = \sin R\]
+Since \(P + Q + R = \pi\), we have \(R = \pi - (P + Q)\), so:
+\[\sin R = \sin\left(\pi - (P + Q)\right) = \sin(P + Q)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For an equilateral triangle (\(P = Q = R = 60^\circ\)), \(\sin(P + Q) = \sin 120^\circ = \frac{\sqrt{3}}{2}\), which matches \(|\overrightarrow{OX} \times \overrightarrow{OY}| = \sin 120^\circ\). Thus, \(\left| \overrightarrow{OX} \times \overrightarrow{OY} \right| = \sin(P + Q)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\overrightarrow{OX}\) और \(\overrightarrow{OY}\), \(\triangle PQR\) की दिष्ट भुजाओं क्रमशः \(\overrightarrow{QR}\) और \(\overrightarrow{RP}\) के अनुदिश मात्रक सदिश हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\triangle PQR\) के अंतःकोण \(P\), \(Q\), और \(R\) हैं, जो \(P + Q + R = \pi\) को संतुष्ट करते हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दो मात्रक सदिशों \(\hat{u}\) और \(\hat{v}\) के लिए, जिनके बीच का कोण \(\theta\) है, \(|\hat{u} \times \hat{v}| = \sin\theta\) होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\triangle PQR\) में, दिष्ट भुजाएँ \(\overrightarrow{QR}\) और \(\overrightarrow{RP}\) बिंदु \(R\) पर शीर्ष-से-पुच्छ मिलती हैं, इसलिए उनकी दिशाओं के बीच का कोण (जब उन्हें पुच्छ-से-पुच्छ रखा जाए) बहिष्कोण \(\pi - R\) है।
+अतः:
+\[\left| \overrightarrow{OX} \times \overrightarrow{OY} \right| = (1)(1)\sin(\pi - R) = \sin R\]
+चूँकि \(P + Q + R = \pi\), इसलिए \(R = \pi - (P + Q)\) है, अतः:
+\[\sin R = \sin\left(\pi - (P + Q)\right) = \sin(P + Q)\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>एक समबाहु त्रिभुज (\(P = Q = R = 60^\circ\)) के लिए, \(\sin(P + Q) = \sin 120^\circ = \frac{\sqrt{3}}{2}\), जो \(|\overrightarrow{OX} \times \overrightarrow{OY}| = \sin 120^\circ\) से मेल खाता है। अतः, \(\left| \overrightarrow{OX} \times \overrightarrow{OY} \right| = \sin(P + Q)\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sin(P + Q)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sin 2R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sin(P + R)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sin(Q + R)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC3_Q52 - Minimum value of sum of cosines in a triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 1</strong></p><p>Let \(O\) be the origin, and \(\overrightarrow{OX}\), \(\overrightarrow{OY}\), \(\overrightarrow{OZ}\) be three unit vectors in the directions of the sides \(\overrightarrow{QR}\), \(\overrightarrow{RP}\), \(\overrightarrow{PQ}\), respectively, of a triangle \(PQR\).</p><p>If the triangle \(PQR\) varies, then the minimum value of \(\cos(P + Q) + \cos(Q + R) + \cos(R + P)\) is</p><hr/><p><strong>अनुच्छेद 1</strong></p><p>मान लीजिए \(O\) मूल बिंदु है, तथा \(\overrightarrow{OX}\), \(\overrightarrow{OY}\), \(\overrightarrow{OZ}\) एक त्रिभुज \(PQR\) की भुजाओं क्रमशः \(\overrightarrow{QR}\), \(\overrightarrow{RP}\), \(\overrightarrow{PQ}\) की दिशाओं में तीन मात्रक सदिश हैं।</p><p>यदि त्रिभुज \(PQR\) परिवर्तित होता है, तो \(\cos(P + Q) + \cos(Q + R) + \cos(R + P)\) का न्यूनतम मान है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P, Q, R\) are the interior angles of \(\triangle PQR\), so \(P, Q, R &gt; 0\) and \(P + Q + R = \pi\). We want the minimum value of \(\cos(P + Q) + \cos(Q + R) + \cos(R + P)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using \(P + Q = \pi - R\), \(Q + R = \pi - P\), and \(R + P = \pi - Q\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In any triangle, \(\cos(\pi - \theta) = -\cos\theta\), and \(\cos P + \cos Q + \cos R \le \frac{3}{2}\) (which follows from Jensen's inequality or the identity \(\left|\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ}\right|^2 \ge 0\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the given expression:
+\[E = \cos(\pi - R) + \cos(\pi - P) + \cos(\pi - Q) = -(\cos P + \cos Q + \cos R)\]
+Note that:
+\[\left|\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ}\right|^2 = 3 + 2\left(\overrightarrow{OX}\cdot\overrightarrow{OY} + \overrightarrow{OY}\cdot\overrightarrow{OZ} + \overrightarrow{OZ}\cdot\overrightarrow{OX}\right) \ge 0\]
+Since the angle between \(\overrightarrow{OX}\) and \(\overrightarrow{OY}\) is \(\pi - R\) (and similarly \(\pi - P\) and \(\pi - Q\)), we have:
+\[3 + 2\left(-\cos R - \cos P - \cos Q\right) \ge 0 \implies -(\cos P + \cos Q + \cos R) \ge -\frac{3}{2}\]
+Equality holds when \(\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ} = \vec{0}\), i.e., when \(\triangle PQR\) is equilateral (\(P = Q = R = \frac{\pi}{3}\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(P = Q = R = 60^\circ\), \(\cos 120^\circ + \cos 120^\circ + \cos 120^\circ = -\frac{1}{2} - \frac{1}{2} - \frac{1}{2} = -\frac{3}{2}\). Therefore, the minimum value is \(-\frac{3}{2}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(P, Q, R\), \(\triangle PQR\) के अंतःकोण हैं, अतः \(P, Q, R &gt; 0\) और \(P + Q + R = \pi\) है। हमें \(\cos(P + Q) + \cos(Q + R) + \cos(R + P)\) का न्यूनतम मान ज्ञात करना है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(P + Q = \pi - R\), \(Q + R = \pi - P\), और \(R + P = \pi - Q\) का उपयोग करने पर।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>किसी भी त्रिभुज में, \(\cos(\pi - \theta) = -\cos\theta\), तथा \(\cos P + \cos Q + \cos R \le \frac{3}{2}\) होता है (जो जेनसेन की असमिका या सर्वसमिका \(\left|\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ}\right|^2 \ge 0\) से प्राप्त होता है)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए व्यंजक को पुनः लिखने पर:
+\[E = \cos(\pi - R) + \cos(\pi - P) + \cos(\pi - Q) = -(\cos P + \cos Q + \cos R)\]
+ध्यान दें कि:
+\[\left|\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ}\right|^2 = 3 + 2\left(\overrightarrow{OX}\cdot\overrightarrow{OY} + \overrightarrow{OY}\cdot\overrightarrow{OZ} + \overrightarrow{OZ}\cdot\overrightarrow{OX}\right) \ge 0\]
+चूँकि \(\overrightarrow{OX}\) और \(\overrightarrow{OY}\) के बीच का कोण \(\pi - R\) है (और इसी प्रकार \(\pi - P\) तथा \(\pi - Q\)), हमें प्राप्त होता है:
+\[3 + 2\left(-\cos R - \cos P - \cos Q\right) \ge 0 \implies -(\cos P + \cos Q + \cos R) \ge -\frac{3}{2}\]
+समता तब प्राप्त होती है जब \(\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ} = \vec{0}\) हो, अर्थात् जब \(\triangle PQR\) समबाहु (\(P = Q = R = \frac{\pi}{3}\)) हो।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(P = Q = R = 60^\circ\) पर, \(\cos 120^\circ + \cos 120^\circ + \cos 120^\circ = -\frac{1}{2} - \frac{1}{2} - \frac{1}{2} = -\frac{3}{2}\) है। अतः, न्यूनतम मान \(-\frac{3}{2}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{5}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{5}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

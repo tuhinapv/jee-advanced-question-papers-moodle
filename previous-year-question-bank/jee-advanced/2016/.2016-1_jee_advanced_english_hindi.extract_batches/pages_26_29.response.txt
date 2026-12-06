@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION2_Q45 - Area and trigonometric relations in a triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(XYZ\), let \(x, y, z\) be the lengths of sides opposite to the angles \(X, Y, Z\), respectively, and \(2s = x + y + z\). If \(\frac{s - x}{4} = \frac{s - y}{3} = \frac{s - z}{2}\) and area of incircle of the triangle \(XYZ\) is \(\frac{8\pi}{3}\), then</p><hr/><p>एक त्रिभुज \(XYZ\) में, कोणों \(X, Y, Z\) के सामने वाली भुजाओं की लंबाइयाँ क्रमशः \(x, y, z\) हैं, तथा \(2s = x + y + z\) है। यदि \(\frac{s - x}{4} = \frac{s - y}{3} = \frac{s - z}{2}\) और त्रिभुज \(XYZ\) के अंतःवृत्त का क्षेत्रफल \(\frac{8\pi}{3}\) है, तो</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle XYZ\), the side lengths opposite to angles \(X, Y, Z\) are \(x, y, z\), respectively, with semiperimeter \(s = \frac{x + y + z}{2}\). We are given \(\frac{s - x}{4} = \frac{s - y}{3} = \frac{s - z}{2}\) and the area of the incircle is \(\frac{8\pi}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the common ratio be \(k\), so \(\frac{s - x}{4} = \frac{s - y}{3} = \frac{s - z}{2} = k\), where \(k &gt; 0\) because \(s &gt; x, y, z\) in any non-degenerate triangle. Let \(\Delta\), \(r\), and \(R\) denote the area, inradius, and circumradius of \(\triangle XYZ\), respectively.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area of incircle \(= \pi r^2\), inradius \(r = \frac{\Delta}{s}\), Heron's formula \(\Delta = \sqrt{s(s - x)(s - y)(s - z)}\), circumradius \(R = \frac{xyz}{4\Delta}\), product identity \(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{r}{4R}\), and half-angle identity \(\cos^2\frac{Z}{2} = \frac{s(s - z)}{xy}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the given ratios, \(s - x = 4k\), \(s - y = 3k\), and \(s - z = 2k\). Adding these three equations gives \(3s - (x + y + z) = 9k\). Since \(x + y + z = 2s\), we obtain \(s = 9k\). Hence, \(x = 5k\), \(y = 6k\), and \(z = 7k\).<br/>Using Heron's formula, \(\Delta = \sqrt{9k \cdot 4k \cdot 3k \cdot 2k} = k^2\sqrt{216} = 6\sqrt{6}k^2\).<br/>The inradius is \(r = \frac{\Delta}{s} = \frac{6\sqrt{6}k^2}{9k} = \frac{2\sqrt{6}}{3}k\), so \(r^2 = \frac{8}{3}k^2\).<br/>From the incircle area, \(\pi r^2 = \frac{8\pi}{3} \implies r^2 = \frac{8}{3}\). Equating the two expressions gives \(k^2 = 1\), so \(k = 1\).<br/>Thus, \(x = 5\), \(y = 6\), \(z = 7\), \(s = 9\), and \(\Delta = 6\sqrt{6}\).<br/>Now evaluate the remaining quantities:<br/>1. Circumradius: \(R = \frac{xyz}{4\Delta} = \frac{5 \cdot 6 \cdot 7}{4 \cdot 6\sqrt{6}} = \frac{35}{4\sqrt{6}}\).<br/>2. Product of half-angle sines: \(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{r}{4R} = \frac{2\sqrt{2}/\sqrt{3}}{4 \cdot \frac{35}{4\sqrt{6}}} = \frac{2\sqrt{2} \cdot \sqrt{6}}{35\sqrt{3}} = \frac{4}{35}\).<br/>3. Since \(X + Y + Z = \pi\), \(\sin^2\left(\frac{X + Y}{2}\right) = \sin^2\left(\frac{\pi}{2} - \frac{Z}{2}\right) = \cos^2\frac{Z}{2} = \frac{s(s - z)}{xy} = \frac{9 \cdot 2}{5 \cdot 6} = \frac{3}{5}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking triangle inequality: \(5 + 6 &gt; 7\), so the triangle is valid. Therefore, the area of the triangle \(XYZ\) is \(6\sqrt{6}\), \(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{4}{35}\), and \(\sin^2\left(\frac{X + Y}{2}\right) = \frac{3}{5}\) (while the circumradius is \(\frac{35}{4\sqrt{6}}\), not \(\frac{35}{6\sqrt{6}}\)).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\triangle XYZ\) में कोणों \(X, Y, Z\) के सामने की भुजाएँ क्रमशः \(x, y, z\) हैं तथा अर्धपरिमाप \(s = \frac{x + y + z}{2}\) है। हमें \(\frac{s - x}{4} = \frac{s - y}{3} = \frac{s - z}{2}\) और अंतःवृत्त का क्षेत्रफल \(\frac{8\pi}{3}\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना उभयनिष्ठ अनुपात \(k\) है, अतः \(\frac{s - x}{4} = \frac{s - y}{3} = \frac{s - z}{2} = k\), जहाँ \(k &gt; 0\) है। माना \(\Delta\), \(r\) और \(R\) क्रमशः त्रिभुज का क्षेत्रफल, अंतःत्रिज्या और परित्रिज्या हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अंतःवृत्त का क्षेत्रफल \(= \pi r^2\), अंतःत्रिज्या \(r = \frac{\Delta}{s}\), हीरोन का सूत्र \(\Delta = \sqrt{s(s - x)(s - y)(s - z)}\), परित्रिज्या \(R = \frac{xyz}{4\Delta}\), सर्वसमिका \(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{r}{4R}\), तथा अर्ध-कोण सूत्र \(\cos^2\frac{Z}{2} = \frac{s(s - z)}{xy}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए अनुपातों से \(s - x = 4k\), \(s - y = 3k\), और \(s - z = 2k\)। तीनों समीकरणों को जोड़ने पर \(3s - (x + y + z) = 9k\)। चूँकि \(x + y + z = 2s\), इसलिए \(s = 9k\) प्राप्त होता है। अतः \(x = 5k\), \(y = 6k\), तथा \(z = 7k\)।<br/>हीरोन के सूत्र से, \(\Delta = \sqrt{9k \cdot 4k \cdot 3k \cdot 2k} = k^2\sqrt{216} = 6\sqrt{6}k^2\)।<br/>अंतःत्रिज्या \(r = \frac{\Delta}{s} = \frac{6\sqrt{6}k^2}{9k} = \frac{2\sqrt{6}}{3}k\), जिससे \(r^2 = \frac{8}{3}k^2\)।<br/>अंतःवृत्त के क्षेत्रफल से \(\pi r^2 = \frac{8\pi}{3} \implies r^2 = \frac{8}{3}\)। दोनों की तुलना करने पर \(k^2 = 1 \implies k = 1\)।<br/>अतः \(x = 5\), \(y = 6\), \(z = 7\), \(s = 9\), और \(\Delta = 6\sqrt{6}\)।<br/>अब शेष मानों की गणना करते हैं:<br/>1. परित्रिज्या: \(R = \frac{xyz}{4\Delta} = \frac{5 \cdot 6 \cdot 7}{4 \cdot 6\sqrt{6}} = \frac{35}{4\sqrt{6}}\)।<br/>2. अर्ध-कोण ज्या का गुणनफल: \(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{r}{4R} = \frac{2\sqrt{2}/\sqrt{3}}{4 \cdot \frac{35}{4\sqrt{6}}} = \frac{2\sqrt{2} \cdot \sqrt{6}}{35\sqrt{3}} = \frac{4}{35}\)।<br/>3. चूँकि \(X + Y + Z = \pi\), अतः \(\sin^2\left(\frac{X + Y}{2}\right) = \cos^2\frac{Z}{2} = \frac{s(s - z)}{xy} = \frac{9 \cdot 2}{5 \cdot 6} = \frac{3}{5}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>त्रिभुज असमिका \(5 + 6 &gt; 7\) संतुष्ट होती है। अतः त्रिभुज \(XYZ\) का क्षेत्रफल \(6\sqrt{6}\) है, \(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{4}{35}\) है, तथा \(\sin^2\left(\frac{X + Y}{2}\right) = \frac{3}{5}\) है (जबकि परित्रिज्या \(\frac{35}{4\sqrt{6}}\) है, न कि \(\frac{35}{6\sqrt{6}}\))।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>area of the triangle \(XYZ\) is \(6\sqrt{6}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>the radius of circumcircle of the triangle \(XYZ\) is \(\frac{35}{6}\sqrt{6}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\sin\frac{X}{2}\sin\frac{Y}{2}\sin\frac{Z}{2} = \frac{4}{35}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\sin^2\left(\frac{X + Y}{2}\right) = \frac{3}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:properties-of-triangles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION2_Q46 - Solution curve of differential equation and intersections</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A solution curve of the differential equation \((x^2 + xy + 4x + 2y + 4)\frac{dy}{dx} - y^2 = 0\), \(x &gt; 0\), passes through the point \((1, 3)\). Then the solution curve</p><hr/><p>अवकल समीकरण \((x^2 + xy + 4x + 2y + 4)\frac{dy}{dx} - y^2 = 0\), \(x &gt; 0\), का एक हल वक्र बिंदु \((1, 3)\) से गुजरता है। तब यह हल वक्र</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \((x^2 + xy + 4x + 2y + 4)\frac{dy}{dx} - y^2 = 0\) for \(x &gt; 0\), passing through \((1, 3)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x &gt; 0\), we have \(x + 2 &gt; 2 &gt; 0\). Because \(y = 0\) satisfies the differential equation with \(\frac{dy}{dx} = 0\) and the initial point has \(y = 3 &gt; 0\), by uniqueness of solutions on \(x &gt; 0\), \(y(x) &gt; 0\) along the solution curve.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factorization of the polynomial coefficient, reduction to a homogeneous differential equation via substitution \(t = x + 2\) and \(t = vy\), separation of variables, and monotonicity analysis for curve intersections.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor the coefficient of \(\frac{dy}{dx}\):<br/>\(x^2 + xy + 4x + 2y + 4 = (x + 2)^2 + y(x + 2) = (x + 2)(x + 2 + y)\).<br/>Rewriting the differential equation in terms of \(\frac{dx}{dy}\):<br/>\(\frac{dx}{dy} = \frac{(x + 2)(x + 2 + y)}{y^2}\).<br/>Let \(t = x + 2\), so \(\frac{dt}{dy} = \frac{t(t + y)}{y^2} = \left(\frac{t}{y}\right)^2 + \frac{t}{y}\).<br/>This is homogeneous. Put \(t = vy\), so \(\frac{dt}{dy} = v + y\frac{dv}{dy}\):<br/>\(v + y\frac{dv}{dy} = v^2 + v \implies y\frac{dv}{dy} = v^2 \implies \frac{dv}{v^2} = \frac{dy}{y}\).<br/>Integrating both sides (with \(y &gt; 0\)):<br/>\(-\frac{1}{v} = \ln y + C \implies -\frac{y}{x + 2} = \ln y + C\).<br/>Using the initial condition \((1, 3)\):<br/>\(-\frac{3}{1 + 2} = \ln 3 + C \implies C = -1 - \ln 3\).<br/>Thus, the solution curve is:<br/>\(-\frac{y}{x + 2} = \ln\left(\frac{y}{3}\right) - 1\), or \(x + 2 = \frac{y}{1 - \ln(y/3)}\).<br/>Now check intersections:<br/>1. With \(y = x + 2\): Substituting \(x + 2 = y\) gives \(1 = 1 - \ln(y/3) \implies \ln(y/3) = 0 \implies y = 3\), so \(x = 1\). Thus, it intersects \(y = x + 2\) at exactly one point \((1, 3)\).<br/>2. With \(y = (x + 2)^2\): Since \(x &gt; 0\), \(x + 2 &gt; 2\) and \(y &gt; 4\). Substituting \(x + 2 = \sqrt{y}\) gives \(\sqrt{y} + \ln(y/3) = 1\). For \(y &gt; 4\), \(\sqrt{y} &gt; 2\) and \(\ln(y/3) &gt; 0\), so \(\sqrt{y} + \ln(y/3) &gt; 2 &gt; 1\). Hence there is no intersection for \(x &gt; 0\).<br/>3. With \(y = (x + 3)^2\): Since \(x &gt; 0\), \(x + 3 &gt; 3\) and \(y &gt; 9\). For \(y &gt; 9\), \(\ln(y/3) &gt; \ln 3 &gt; 1\), so \(1 - \ln(y/3) &lt; 0\), whereas \(\frac{y}{x + 2} &gt; 0\). Thus, the two sides have opposite signs and there is no intersection.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \((1, 3)\), \(1 + 2 = \frac{3}{1 - \ln 1} = 3\), confirming the curve. Therefore, the solution curve intersects \(y = x + 2\) at exactly one point and does not intersect \(y = (x + 3)^2\) (nor \(y = (x + 2)^2\)).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अवकल समीकरण: \((x^2 + xy + 4x + 2y + 4)\frac{dy}{dx} - y^2 = 0\), \(x &gt; 0\) के लिए, जो बिंदु \((1, 3)\) से गुजरता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(x &gt; 0\), इसलिए \(x + 2 &gt; 2 &gt; 0\)। प्रारंभिक बिंदु पर \(y = 3 &gt; 0\) है और \(y = 0\) एक संतुलन हल है, अतः \(x &gt; 0\) पर हल वक्र के लिए \(y(x) &gt; 0\) रहेगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गुणनखंडन, प्रतिस्थापन \(t = x + 2\) तथा \(t = vy\) द्वारा समघातीय अवकल समीकरण में परिवर्तन, चरों का पृथक्करण, और वक्रों के प्रतिच्छेदन की जाँच।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\frac{dy}{dx}\) के गुणांक के गुणनखंड करने पर:<br/>\(x^2 + xy + 4x + 2y + 4 = (x + 2)^2 + y(x + 2) = (x + 2)(x + 2 + y)\)।<br/>अवकल समीकरण को \(\frac{dx}{dy}\) के रूप में लिखने पर:<br/>\(\frac{dx}{dy} = \frac{(x + 2)(x + 2 + y)}{y^2}\)।<br/>\(t = x + 2\) रखने पर, \(\frac{dt}{dy} = \left(\frac{t}{y}\right)^2 + \frac{t}{y}\)।<br/>यह समघातीय है। \(t = vy\) रखने पर, \(v + y\frac{dv}{dy} = v^2 + v \implies \frac{dv}{v^2} = \frac{dy}{y}\)।<br/>दोनों पक्षों का समाकलन करने पर (\(y &gt; 0\) के लिए):<br/>\(-\frac{1}{v} = \ln y + C \implies -\frac{y}{x + 2} = \ln y + C\)।<br/>बिंदु \((1, 3)\) रखने पर \(C = -1 - \ln 3\) प्राप्त होता है।<br/>अतः हल वक्र का समीकरण है: \(x + 2 = \frac{y}{1 - \ln(y/3)}\)।<br/>प्रतिच्छेदन की जाँच:<br/>1. \(y = x + 2\) के साथ: \(x + 2 = y\) रखने पर \(1 = 1 - \ln(y/3) \implies y = 3, x = 1\)। अतः यह \(y = x + 2\) को ठीक एक बिंदु \((1, 3)\) पर प्रतिच्छेद करता है।<br/>2. \(y = (x + 2)^2\) के साथ: \(x &gt; 0\) के लिए \(y &gt; 4\) और \(x + 2 = \sqrt{y}\), जिससे \(\sqrt{y} + \ln(y/3) = 1\)। परंतु \(y &gt; 4\) के लिए \(\sqrt{y} + \ln(y/3) &gt; 2 &gt; 1\), अतः कोई प्रतिच्छेदन नहीं है।<br/>3. \(y = (x + 3)^2\) के साथ: \(x &gt; 0\) के लिए \(y &gt; 9\), जिससे \(\ln(y/3) &gt; \ln 3 &gt; 1\) और \(1 - \ln(y/3) &lt; 0\), जबकि \(\frac{y}{x + 2} &gt; 0\)। दोनों पक्षों के चिह्न विपरीत हैं, अतः कोई प्रतिच्छेदन नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>बिंदु \((1, 3)\) समीकरण को संतुष्ट करता है। अतः हल वक्र \(y = x + 2\) को ठीक एक बिंदु पर प्रतिच्छेद करता है और \(y = (x + 3)^2\) को प्रतिच्छेद नहीं करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>intersects \(y = x + 2\) exactly at one point</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>intersects \(y = x + 2\) exactly at two points</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>intersects \(y = (x + 2)^2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>does NOT intersect \(y = (x + 3)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION2_Q47 - Derivatives and values of inverse composite functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\), \(g: \mathbb{R} \to \mathbb{R}\) and \(h: \mathbb{R} \to \mathbb{R}\) be differentiable functions such that \(f(x) = x^3 + 3x + 2\), \(g(f(x)) = x\) and \(h(g(g(x))) = x\) for all \(x \in \mathbb{R}\). Then</p><hr/><p>माना \(f: \mathbb{R} \to \mathbb{R}\), \(g: \mathbb{R} \to \mathbb{R}\) तथा \(h: \mathbb{R} \to \mathbb{R}\) अवकलनीय फलन हैं इस प्रकार कि सभी \(x \in \mathbb{R}\) के लिए \(f(x) = x^3 + 3x + 2\), \(g(f(x)) = x\) तथा \(h(g(g(x))) = x\) है। तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = x^3 + 3x + 2\), \(g(f(x)) = x\), and \(h(g(g(x))) = x\) for all \(x \in \mathbb{R}\), where \(f, g, h\) are differentiable.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f'(x) = 3x^2 + 3 &gt; 0\) for all \(x \in \mathbb{R}\) and \(\lim_{x \to \pm\infty} f(x) = \pm\infty\), \(f\) is strictly increasing and bijective on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inverse function property: \(g = f^{-1}\), so \(f(g(x)) = x\) and \(g'(y) = \frac{1}{f'(g(y))}\). Composite inverse: \(h(g(g(x))) = x \implies h = f \circ f\). Chain rule: \((f \circ f)'(x) = f'(f(x))f'(x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(g = f^{-1}\), replacing \(x\) by \(f(f(x))\) in \(h(g(g(x))) = x\) yields:<br/>\(h(g(g(f(f(x))))) = f(f(x)) \implies h(g(f(x))) = f(f(x)) \implies h(x) = f(f(x))\).<br/>Now compute each quantity:<br/>1. \(g'(2)\): Since \(f(0) = 2\), we have \(g(2) = 0\). Also \(f'(x) = 3x^2 + 3\), so \(f'(0) = 3\). Hence \(g'(2) = \frac{1}{f'(g(2))} = \frac{1}{f'(0)} = \frac{1}{3}\).<br/>2. \(h'(1)\): Using the chain rule, \(h'(x) = f'(f(x))f'(x)\). We have \(f(1) = 1^3 + 3(1) + 2 = 6\), \(f'(1) = 3(1)^2 + 3 = 6\), and \(f'(6) = 3(6)^2 + 3 = 111\). Thus, \(h'(1) = 111 \times 6 = 666\).<br/>3. \(h(0)\): \(h(0) = f(f(0)) = f(2) = 2^3 + 3(2) + 2 = 8 + 6 + 2 = 16\).<br/>4. \(h(g(3))\): Since \(h(x) = f(f(x))\) and \(f(g(3)) = 3\), we get \(h(g(3)) = f(f(g(3))) = f(3) = 3^3 + 3(3) + 2 = 27 + 9 + 2 = 38\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All derivatives and function values are verified using \(g = f^{-1}\) and \(h = f \circ f\). Therefore, \(h'(1) = 666\) and \(h(0) = 16\) are correct (while \(g'(2) = \frac{1}{3}\) and \(h(g(3)) = 38\)).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(f(x) = x^3 + 3x + 2\), \(g(f(x)) = x\), तथा \(h(g(g(x))) = x\) दिया गया है, जहाँ \(f, g, h\) अवकलनीय हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि सभी \(x \in \mathbb{R}\) के लिए \(f'(x) = 3x^2 + 3 &gt; 0\) है, इसलिए \(f\) निरंतर वर्धमान और एकैकी आच्छादक फलन है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>प्रतिलोम फलन का गुणधर्म: \(g = f^{-1}\), अतः \(f(g(x)) = x\) तथा \(g'(y) = \frac{1}{f'(g(y))}\)। संयुक्त प्रतिलोम से \(h = f \circ f\) तथा श्रृंखला नियम \((f \circ f)'(x) = f'(f(x))f'(x)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(h(g(g(x))) = x\) में \(x\) के स्थान पर \(f(f(x))\) रखने पर:<br/>\(h(g(g(f(f(x))))) = f(f(x)) \implies h(x) = f(f(x))\)।<br/>अब प्रत्येक मान की गणना करते हैं:<br/>1. \(g'(2)\): चूँकि \(f(0) = 2\), इसलिए \(g(2) = 0\)। तथा \(f'(0) = 3\), अतः \(g'(2) = \frac{1}{f'(0)} = \frac{1}{3}\)।<br/>2. \(h'(1)\): श्रृंखला नियम से \(h'(x) = f'(f(x))f'(x)\)। यहाँ \(f(1) = 6\), \(f'(1) = 6\), तथा \(f'(6) = 3(6)^2 + 3 = 111\)। अतः \(h'(1) = 111 \times 6 = 666\)।<br/>3. \(h(0)\): \(h(0) = f(f(0)) = f(2) = 2^3 + 3(2) + 2 = 16\)।<br/>4. \(h(g(3))\): \(h(g(3)) = f(f(g(3))) = f(3) = 3^3 + 3(3) + 2 = 38\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(h'(1) = 666\) और \(h(0) = 16\) सही हैं (जबकि \(g'(2) = \frac{1}{3}\) और \(h(g(3)) = 38\) हैं)।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'(2) = \frac{1}{15}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(h'(1) = 666\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(h(0) = 16\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(h(g(3)) = 36\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:differentiation</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION2_Q48 - Common tangent to circles and triangle areas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The circle \(C_1: x^2 + y^2 = 3\), with centre at \(O\), intersects the parabola \(x^2 = 2y\) at the point \(P\) in the first quadrant. Let the tangent to the circle \(C_1\) at \(P\) touches other two circles \(C_2\) and \(C_3\) at \(R_2\) and \(R_3\), respectively. Suppose \(C_2\) and \(C_3\) have equal radii \(2\sqrt{3}\) and centres \(Q_2\) and \(Q_3\), respectively. If \(Q_2\) and \(Q_3\) lie on the \(y\)-axis, then</p><hr/><p>वृत्त \(C_1: x^2 + y^2 = 3\), जिसका केंद्र \(O\) है, परवलय \(x^2 = 2y\) को प्रथम चतुर्थांश में बिंदु \(P\) पर प्रतिच्छेद करता है। माना बिंदु \(P\) पर वृत्त \(C_1\) की स्पर्श रेखा अन्य दो वृत्तों \(C_2\) तथा \(C_3\) को क्रमशः \(R_2\) तथा \(R_3\) पर स्पर्श करती है। मान लीजिए कि \(C_2\) और \(C_3\) की त्रिज्याएँ समान एवं \(2\sqrt{3}\) हैं तथा उनके केंद्र क्रमशः \(Q_2\) और \(Q_3\) हैं। यदि \(Q_2\) और \(Q_3\), \(y\)-अक्ष पर स्थित हैं, तो</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle \(C_1: x^2 + y^2 = 3\) with centre \(O(0, 0)\) and radius \(\sqrt{3}\). Parabola: \(x^2 = 2y\). \(P\) is their intersection in the first quadrant. Circles \(C_2\) and \(C_3\) have radii \(2\sqrt{3}\), centres \(Q_2, Q_3\) on the \(y\)-axis, and touch the tangent to \(C_1\) at \(P\) at points \(R_2, R_3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the first quadrant, \(x &gt; 0\) and \(y &gt; 0\). Let \(Q_2 = (0, y_2)\) and \(Q_3 = (0, y_3)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Tangent to \(x^2 + y^2 = a^2\) at \((x_1, y_1)\) is \(xx_1 + yy_1 = a^2\). Perpendicular distance from \((x_0, y_0)\) to \(ax + by + c = 0\) is \(\frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\). Area of a triangle is \(\frac{1}{2} \times \text{base} \times \text{height}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x^2 = 2y\) into \(x^2 + y^2 = 3\):<br/>\(y^2 + 2y - 3 = 0 \implies (y + 3)(y - 1) = 0\).<br/>Since \(P\) is in the first quadrant, \(y = 1\), so \(x = \sqrt{2}\). Thus \(P = (\sqrt{2}, 1)\).<br/>The tangent \(L\) to \(C_1\) at \(P(\sqrt{2}, 1)\) is \(\sqrt{2}x + y - 3 = 0\).<br/>Since \(C_2\) and \(C_3\) have radius \(2\sqrt{3}\) and centres \((0, y_i)\) on the \(y\)-axis touching \(L\):<br/>\(\frac{|y_i - 3|}{\sqrt{(\sqrt{2})^2 + 1^2}} = 2\sqrt{3} \implies \frac{|y_i - 3|}{\sqrt{3}} = 2\sqrt{3} \implies |y_i - 3| = 6\).<br/>This gives \(y_i = 9\) or \(y_i = -3\). So the centres are \((0, 9)\) and \((0, -3)\).<br/>1. Distance \(Q_2Q_3 = |9 - (-3)| = 12\).<br/>2. Since \(y_2 - 3 = 6 &gt; 0\) and \(y_3 - 3 = -6 &lt; 0\), \(Q_2\) and \(Q_3\) lie on opposite sides of \(L\). As \(Q_2R_2 \perp L\) and \(Q_3R_3 \perp L\) with \(Q_2R_2 = Q_3R_3 = 2\sqrt{3}\), by right-triangle geometry (projecting \(Q_2Q_3\) onto \(L\) and its normal):<br/>\(Q_2Q_3^2 = R_2R_3^2 + (2\sqrt{3} + 2\sqrt{3})^2 \implies 12^2 = R_2R_3^2 + 48 \implies R_2R_3^2 = 96 \implies R_2R_3 = 4\sqrt{6}\).<br/>3. Area of \(\triangle OR_2R_3\): Base is \(R_2R_3 = 4\sqrt{6}\) along \(L\), and the perpendicular distance from \(O(0,0)\) to \(L\) is \(OP = \sqrt{3}\). Thus, \(\text{Area}(\triangle OR_2R_3) = \frac{1}{2} \times 4\sqrt{6} \times \sqrt{3} = 2\sqrt{18} = 6\sqrt{2}\).<br/>4. Area of \(\triangle PQ_2Q_3\): Base is \(Q_2Q_3 = 12\) along the \(y\)-axis, and the height from \(P(\sqrt{2}, 1)\) to the \(y\)-axis is \(\sqrt{2}\). Thus, \(\text{Area}(\triangle PQ_2Q_3) = \frac{1}{2} \times 12 \times \sqrt{2} = 6\sqrt{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All geometric distances and areas are consistent. Hence, \(Q_2Q_3 = 12\), \(R_2R_3 = 4\sqrt{6}\), and the area of \(\triangle OR_2R_3\) is \(6\sqrt{2}\) (while the area of \(\triangle PQ_2Q_3\) is \(6\sqrt{2}\), not \(4\sqrt{2}\)).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त \(C_1: x^2 + y^2 = 3\) का केंद्र \(O(0, 0)\) और त्रिज्या \(\sqrt{3}\) है। परवलय \(x^2 = 2y\) इसे प्रथम चतुर्थांश में बिंदु \(P\) पर काटता है। वृत्त \(C_2\) और \(C_3\) की त्रिज्याएँ \(2\sqrt{3}\) हैं, केंद्र \(Q_2, Q_3\) \(y\)-अक्ष पर हैं, और ये \(P\) पर \(C_1\) की स्पर्श रेखा को \(R_2, R_3\) पर स्पर्श करते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रथम चतुर्थांश में \(x &gt; 0\) और \(y &gt; 0\)। माना \(Q_2 = (0, y_2)\) और \(Q_3 = (0, y_3)\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>वृत्त \(x^2 + y^2 = a^2\) के बिंदु \((x_1, y_1)\) पर स्पर्श रेखा \(xx_1 + yy_1 = a^2\) होती है। बिंदु से रेखा की लंबवत दूरी तथा त्रिभुज का क्षेत्रफल \(\frac{1}{2} \times \text{आधार} \times \text{ऊँचाई}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x^2 = 2y\) को \(x^2 + y^2 = 3\) में रखने पर \(y^2 + 2y - 3 = 0 \implies y = 1\) (प्रथम चतुर्थांश से) और \(x = \sqrt{2}\)। अतः \(P = (\sqrt{2}, 1)\)।<br/>\(P\) पर \(C_1\) की स्पर्श रेखा \(L\): \(\sqrt{2}x + y - 3 = 0\)।<br/>\(Q_2, Q_3\) से \(L\) की दूरी \(2\sqrt{3}\) है:<br/>\(\frac{|y_i - 3|}{\sqrt{2 + 1}} = 2\sqrt{3} \implies |y_i - 3| = 6 \implies y_i = 9\) या \(-3\)।<br/>1. दूरी \(Q_2Q_3 = |9 - (-3)| = 12\)।<br/>2. चूँकि \(Q_2\) और \(Q_3\) रेखा \(L\) के विपरीत ओर स्थित हैं, इसलिए:<br/>\(Q_2Q_3^2 = R_2R_3^2 + (2\sqrt{3} + 2\sqrt{3})^2 \implies 144 = R_2R_3^2 + 48 \implies R_2R_3 = 4\sqrt{6}\)।<br/>3. \(\triangle OR_2R_3\) का क्षेत्रफल: आधार \(R_2R_3 = 4\sqrt{6}\) तथा \(O\) से \(L\) पर लंब की लंबाई \(\sqrt{3}\) है। अतः क्षेत्रफल \(= \frac{1}{2} \times 4\sqrt{6} \times \sqrt{3} = 6\sqrt{2}\)।<br/>4. \(\triangle PQ_2Q_3\) का क्षेत्रफल: आधार \(Q_2Q_3 = 12\) तथा \(P\) से \(y\)-अक्ष की दूरी \(\sqrt{2}\) है। अतः क्षेत्रफल \(= \frac{1}{2} \times 12 \times \sqrt{2} = 6\sqrt{2}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(Q_2Q_3 = 12\), \(R_2R_3 = 4\sqrt{6}\), और \(\triangle OR_2R_3\) का क्षेत्रफल \(6\sqrt{2}\) सही हैं (जबकि \(\triangle PQ_2Q_3\) का क्षेत्रफल \(6\sqrt{2}\) है, न कि \(4\sqrt{2}\))।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(Q_2Q_3 = 12\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(R_2R_3 = 4\sqrt{6}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>area of the triangle \(OR_2R_3\) is \(6\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>area of the triangle \(PQ_2Q_3\) is \(4\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:circles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION2_Q49 - Locus of intersection of normal and parallel line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(RS\) be the diameter of the circle \(x^2 + y^2 = 1\), where \(S\) is the point \((1, 0)\). Let \(P\) be a variable point (other than \(R\) and \(S\)) on the circle and tangents to the circle at \(S\) and \(P\) meet at the point \(Q\). The normal to the circle at \(P\) intersects a line drawn through \(Q\) parallel to \(RS\) at point \(E\). Then the locus of \(E\) passes through the point(s)</p><hr/><p>माना वृत्त \(x^2 + y^2 = 1\) का व्यास \(RS\) है, जहाँ \(S\) बिंदु \((1, 0)\) है। माना \(P\) वृत्त पर (\(R\) और \(S\) के अतिरिक्त) एक चर बिंदु है तथा \(S\) और \(P\) पर वृत्त की स्पर्श रेखाएँ बिंदु \(Q\) पर मिलती हैं। \(P\) पर वृत्त का अभिलंब, \(Q\) से होकर \(RS\) के समानांतर खींची गई रेखा को बिंदु \(E\) पर प्रतिच्छेद करता है। तब \(E\) का बिंदुपथ किस बिंदु (किन बिंदुओं) से गुजरता है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle: \(x^2 + y^2 = 1\), diameter \(RS\) with \(S = (1, 0)\) and hence \(R = (-1, 0)\). \(P\) is a variable point on the circle other than \(R\) and \(S\). Tangents at \(S\) and \(P\) meet at \(Q\). The normal at \(P\) meets the line through \(Q\) parallel to \(RS\) at \(E\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P = (\cos\theta, \sin\theta)\) where \(\theta \in (0, 2\pi) \setminus \{\pi\}\), so \(\sin\theta \neq 0\) and \(\tan(\theta/2) \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Tangent to \(x^2 + y^2 = 1\) at \((\cos\theta, \sin\theta)\) is \(x\cos\theta + y\sin\theta = 1\). Normal at \(P\) passes through the centre \((0, 0)\), so its equation is \(y = x\tan\theta\). Half-angle identity: \(\tan\theta = \frac{2\tan(\theta/2)}{1 - \tan^2(\theta/2)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The tangent at \(S(1, 0)\) is \(x = 1\).<br/>The tangent at \(P(\cos\theta, \sin\theta)\) is \(x\cos\theta + y\sin\theta = 1\).<br/>Solving these two equations for \(Q\): \(x_Q = 1\), and \(y_Q = \frac{1 - \cos\theta}{\sin\theta} = \frac{2\sin^2(\theta/2)}{2\sin(\theta/2)\cos(\theta/2)} = \tan\frac{\theta}{2}\).<br/>Thus \(Q = \left(1, \tan\frac{\theta}{2}\right)\).<br/>Since \(RS\) lies along the \(x\)-axis, the line through \(Q\) parallel to \(RS\) is \(y = \tan\frac{\theta}{2}\).<br/>Let \(E = (h, k)\). Since \(E\) lies on \(y = \tan\frac{\theta}{2}\) and on the normal \(y = x\tan\theta\), we have:<br/>\(k = \tan\frac{\theta}{2}\) and \(k = h\tan\theta\).<br/>Using \(\tan\theta = \frac{2\tan(\theta/2)}{1 - \tan^2(\theta/2)} = \frac{2k}{1 - k^2}\):<br/>\(k = h \cdot \frac{2k}{1 - k^2}\).<br/>Since \(k = \tan\frac{\theta}{2} \neq 0\), dividing by \(k\) gives \(1 - k^2 = 2h\), so the locus of \(E(h, k)\) is \(y^2 = 1 - 2x\) (with \(y \neq 0\)).<br/>Check the candidate points:<br/>- For \(\left(\frac{1}{3}, \frac{1}{\sqrt{3}}\right)\): \(y^2 = \frac{1}{3}\) and \(1 - 2x = 1 - \frac{2}{3} = \frac{1}{3}\). Satisfied.<br/>- For \(\left(\frac{1}{3}, -\frac{1}{\sqrt{3}}\right)\): \(y^2 = \frac{1}{3}\) and \(1 - 2x = \frac{1}{3}\). Satisfied.<br/>- For \(\left(\frac{1}{4}, \pm\frac{1}{2}\right)\): \(y^2 = \frac{1}{4} \neq 1 - \frac{1}{2} = \frac{1}{2}\). Not satisfied.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The locus \(y^2 = 1 - 2x\) (\(y \neq 0\)) passes through \(\left(\frac{1}{3}, \frac{1}{\sqrt{3}}\right)\) and \(\left(\frac{1}{3}, -\frac{1}{\sqrt{3}}\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त \(x^2 + y^2 = 1\) का व्यास \(RS\) है, जहाँ \(S = (1, 0)\) तथा \(R = (-1, 0)\) है। \(P\) वृत्त पर (\(R\) और \(S\) के अतिरिक्त) एक चर बिंदु है। \(S\) और \(P\) पर स्पर्श रेखाएँ \(Q\) पर मिलती हैं। \(P\) पर अभिलंब, \(Q\) से होकर \(RS\) के समानांतर रेखा को \(E\) पर मिलता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(P = (\cos\theta, \sin\theta)\), जहाँ \(\theta \in (0, 2\pi) \setminus \{\pi\}\), ताकि \(\sin\theta \neq 0\) और \(\tan(\theta/2) \neq 0\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((\cos\theta, \sin\theta)\) पर स्पर्श रेखा \(x\cos\theta + y\sin\theta = 1\) तथा अभिलंब \(y = x\tan\theta\) है। अर्ध-कोण सूत्र \(\tan\theta = \frac{2\tan(\theta/2)}{1 - \tan^2(\theta/2)}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(S(1, 0)\) पर स्पर्श रेखा \(x = 1\) है।<br/>\(P\) पर स्पर्श रेखा \(x\cos\theta + y\sin\theta = 1\) है।<br/>इन दोनों का प्रतिच्छेदन बिंदु \(Q\) है: \(x_Q = 1\), \(y_Q = \frac{1 - \cos\theta}{\sin\theta} = \tan\frac{\theta}{2}\)।<br/>\(Q\) से \(RS\) (\(x\)-अक्ष) के समानांतर रेखा \(y = \tan\frac{\theta}{2}\) है।<br/>माना \(E = (h, k)\)। तब \(k = \tan\frac{\theta}{2}\) और \(k = h\tan\theta\)।<br/>\(\tan\theta = \frac{2k}{1 - k^2}\) रखने पर \(k = h \cdot \frac{2k}{1 - k^2}\)।<br/>चूँकि \(k \neq 0\), अतः \(1 - k^2 = 2h\), अर्थात बिंदुपथ \(y^2 = 1 - 2x\) (\(y \neq 0\)) है।<br/>बिंदुओं की जाँच:<br/>- \(\left(\frac{1}{3}, \frac{1}{\sqrt{3}}\right)\) और \(\left(\frac{1}{3}, -\frac{1}{\sqrt{3}}\right)\) के लिए \(y^2 = \frac{1}{3} = 1 - 2\left(\frac{1}{3}\right)\), जो सत्य है।<br/>- \(\left(\frac{1}{4}, \pm\frac{1}{2}\right)\) के लिए \(y^2 = \frac{1}{4} \neq \frac{1}{2}\), जो असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(E\) का बिंदुपथ \(\left(\frac{1}{3}, \frac{1}{\sqrt{3}}\right)\) और \(\left(\frac{1}{3}, -\frac{1}{\sqrt{3}}\right)\) से गुजरता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(\frac{1}{3}, \frac{1}{\sqrt{3}}\right)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left(\frac{1}{4}, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(\frac{1}{3}, -\frac{1}{\sqrt{3}}\right)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left(\frac{1}{4}, -\frac{1}{2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>chapter:circles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION3_Q50 - Number of real roots of determinant equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The total number of distinct \(x \in \mathbb{R}\) for which \(\begin{vmatrix} x &amp; x^2 &amp; 1+x^3 \\ 2x &amp; 4x^2 &amp; 1+8x^3 \\ 3x &amp; 9x^2 &amp; 1+27x^3 \end{vmatrix} = 10\) is</p><hr/><p>ऐसे भिन्न \(x \in \mathbb{R}\) की कुल संख्या जिनके लिए \(\begin{vmatrix} x &amp; x^2 &amp; 1+x^3 \\ 2x &amp; 4x^2 &amp; 1+8x^3 \\ 3x &amp; 9x^2 &amp; 1+27x^3 \end{vmatrix} = 10\) है, होगी</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the determinant equation \(\begin{vmatrix} x &amp; x^2 &amp; 1+x^3 \\ 2x &amp; 4x^2 &amp; 1+8x^3 \\ 3x &amp; 9x^2 &amp; 1+27x^3 \end{vmatrix} = 10\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We seek the total number of distinct real solutions \(x \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Linearity property of determinants (splitting a column that is a sum of two columns), factoring common factors from rows/columns, and the Vandermonde determinant \(\begin{vmatrix} 1 &amp; a &amp; a^2 \\ 1 &amp; b &amp; b^2 \\ 1 &amp; c &amp; c^2 \end{vmatrix} = (b - a)(c - a)(c - b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Split the determinant along the third column:<br/>\(\Delta(x) = \begin{vmatrix} x &amp; x^2 &amp; 1 \\ 2x &amp; 4x^2 &amp; 1 \\ 3x &amp; 9x^2 &amp; 1 \end{vmatrix} + \begin{vmatrix} x &amp; x^2 &amp; x^3 \\ 2x &amp; 4x^2 &amp; 8x^3 \\ 3x &amp; 9x^2 &amp; 27x^3 \end{vmatrix}\).<br/>In the first determinant, factor \(x\) from column 1 and \(x^2\) from column 2:<br/>\(x^3 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 4 &amp; 1 \\ 3 &amp; 9 &amp; 1 \end{vmatrix} = x^3 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 3 &amp; 0 \\ 2 &amp; 8 &amp; 0 \end{vmatrix} = x^3(8 - 6) = 2x^3\).<br/>In the second determinant, factor \(x\) from column 1, \(x^2\) from column 2, and \(x^3\) from column 3, then factor \(1, 2, 3\) from rows 1, 2, 3 respectively:<br/>\(6x^6 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 2 &amp; 4 \\ 1 &amp; 3 &amp; 9 \end{vmatrix} = 6x^6 (2 - 1)(3 - 1)(3 - 2) = 12x^6\).<br/>Thus, the equation becomes:<br/>\(12x^6 + 2x^3 = 10 \implies 6x^6 + x^3 - 5 = 0\).<br/>Let \(t = x^3\). Then \(6t^2 + t - 5 = 0 \implies (6t - 5)(t + 1) = 0\), which gives \(t = \frac{5}{6}\) or \(t = -1\).<br/>Since \(x \mapsto x^3\) is strictly increasing on \(\mathbb{R}\), each value of \(t\) yields exactly one real root: \(x = \left(\frac{5}{6}\right)^{1/3}\) and \(x = -1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(x = -1\), \(12(-1)^6 + 2(-1)^3 = 12 - 2 = 10\). For \(x^3 = \frac{5}{6}\), \(12\left(\frac{25}{36}\right) + 2\left(\frac{5}{6}\right) = \frac{25}{3} + \frac{5}{3} = 10\). Both are distinct real roots. Hence, the total number of distinct real values of \(x\) is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(x \in \mathbb{R}\) के लिए सारणिक समीकरण \(\begin{vmatrix} x &amp; x^2 &amp; 1+x^3 \\ 2x &amp; 4x^2 &amp; 1+8x^3 \\ 3x &amp; 9x^2 &amp; 1+27x^3 \end{vmatrix} = 10\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हमें भिन्न वास्तविक मूलों \(x \in \mathbb{R}\) की कुल संख्या ज्ञात करनी है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सारणिक के योग गुणधर्म से तीसरे स्तंभ को दो भागों में विभाजित करना, उभयनिष्ठ गुणनखंड बाहर लेना, तथा वांडरमोंड सारणिक का सूत्र।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>तीसरे स्तंभ के अनुदिश सारणिक को दो भागों में तोड़ने पर:<br/>\(\Delta(x) = \begin{vmatrix} x &amp; x^2 &amp; 1 \\ 2x &amp; 4x^2 &amp; 1 \\ 3x &amp; 9x^2 &amp; 1 \end{vmatrix} + \begin{vmatrix} x &amp; x^2 &amp; x^3 \\ 2x &amp; 4x^2 &amp; 8x^3 \\ 3x &amp; 9x^2 &amp; 27x^3 \end{vmatrix}\)।<br/>पहले सारणिक से \(x^3\) उभयनिष्ठ लेने पर:<br/>\(x^3 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 4 &amp; 1 \\ 3 &amp; 9 &amp; 1 \end{vmatrix} = 2x^3\)।<br/>दूसरे सारणिक से स्तंभों से \(x, x^2, x^3\) तथा पंक्तियों से \(1, 2, 3\) उभयनिष्ठ लेने पर:<br/>\(6x^6 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 2 &amp; 4 \\ 1 &amp; 3 &amp; 9 \end{vmatrix} = 6x^6(2 - 1)(3 - 1)(3 - 2) = 12x^6\)।<br/>अतः समीकरण \(12x^6 + 2x^3 = 10 \implies 6x^6 + x^3 - 5 = 0\) बनता है।<br/>\(t = x^3\) रखने पर \((6t - 5)(t + 1) = 0 \implies t = \frac{5}{6}\) या \(t = -1\)।<br/>चूँकि \(x^3\) प्रत्येक \(t \in \mathbb{R}\) के लिए अद्वितीय वास्तविक मान देता है, अतः \(x = \left(\frac{5}{6}\right)^{1/3}\) और \(x = -1\) दो भिन्न वास्तविक हल हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों मान समीकरण को संतुष्ट करते हैं। अतः भिन्न वास्तविक \(x\) की कुल संख्या \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION3_Q51 - Binomial coefficient of quadratic term in sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(m\) be the smallest positive integer such that the coefficient of \(x^2\) in the expansion of \((1+x)^2 + (1+x)^3 + \dots + (1+x)^{49} + (1+mx)^{50}\) is \((3n+1)\,{}^{51}C_3\) for some positive integer \(n\). Then the value of \(n\) is</p><hr/><p>माना \(m\) सबसे छोटा धनात्मक पूर्णांक है इस प्रकार कि \((1+x)^2 + (1+x)^3 + \dots + (1+x)^{49} + (1+mx)^{50}\) के प्रसार में \(x^2\) का गुणांक किसी धनात्मक पूर्णांक \(n\) के लिए \((3n+1)\,{}^{51}C_3\) है। तब \(n\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We consider the coefficient of \(x^2\) in \((1+x)^2 + (1+x)^3 + \dots + (1+x)^{49} + (1+mx)^{50}\), which equals \((3n+1)\,{}^{51}C_3\), where \(m\) is the smallest positive integer and \(n\) is a positive integer.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(m \in \mathbb{Z}^+\) and \(n \in \mathbb{Z}^+\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Binomial theorem: coefficient of \(x^2\) in \((1 + ax)^k\) is \({}^kC_2 a^2\). Hockey-stick identity: \(\sum_{k=r}^{N} {}^kC_r = {}^{N+1}C_{r+1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The coefficient of \(x^2\) in the given expression is:<br/>\({}^2C_2 + {}^3C_2 + \dots + {}^{49}C_2 + {}^{50}C_2 m^2\).<br/>By the hockey-stick identity, \(\sum_{k=2}^{49} {}^kC_2 = {}^{50}C_3\).<br/>Thus, \({}^{50}C_3 + {}^{50}C_2 m^2 = (3n + 1)\,{}^{51}C_3\).<br/>Note that \({}^{50}C_3 = \frac{48}{3}\,{}^{50}C_2 = 16\,{}^{50}C_2\) and \({}^{51}C_3 = \frac{51}{3}\,{}^{50}C_2 = 17\,{}^{50}C_2\).<br/>Dividing the entire equation by \({}^{50}C_2\):<br/>\(16 + m^2 = 17(3n + 1) \implies m^2 - 1 = 51n \implies (m - 1)(m + 1) = 3 \times 17 \times n\).<br/>Since \(17\) is prime, either \(m - 1\) or \(m + 1\) must be divisible by \(17\).<br/>For \(m = 1\), \(n = 0\) (not a positive integer).<br/>The next smallest possibility is \(m + 1 = 17 \implies m = 16\).<br/>For \(m = 16\), \((16 - 1)(16 + 1) = 15 \times 17 = 51 \times 5\), which gives \(n = 5\) (a positive integer).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(m = 16\) and \(n = 5\), \(16 + 16^2 = 272 = 17(16) = 17(3 \cdot 5 + 1)\). No smaller \(m \ge 1\) works. Therefore, \(n = 5\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\((1+x)^2 + (1+x)^3 + \dots + (1+x)^{49} + (1+mx)^{50}\) के प्रसार में \(x^2\) का गुणांक \((3n+1)\,{}^{51}C_3\) है, जहाँ \(m\) न्यूनतम धनात्मक पूर्णांक और \(n\) एक धनात्मक पूर्णांक है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(m \in \mathbb{Z}^+\) और \(n \in \mathbb{Z}^+\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>द्विपद प्रमेय से \((1+ax)^k\) में \(x^2\) का गुणांक \({}^kC_2 a^2\) होता है तथा संचय सर्वसमिका \(\sum_{k=r}^{N} {}^kC_r = {}^{N+1}C_{r+1}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए व्यंजक में \(x^2\) का गुणांक है:<br/>\({}^2C_2 + {}^3C_2 + \dots + {}^{49}C_2 + {}^{50}C_2 m^2 = {}^{50}C_3 + {}^{50}C_2 m^2\)।<br/>अतः \({}^{50}C_3 + {}^{50}C_2 m^2 = (3n + 1)\,{}^{51}C_3\)।<br/>चूँकि \({}^{50}C_3 = 16\,{}^{50}C_2\) तथा \({}^{51}C_3 = 17\,{}^{50}C_2\), दोनों पक्षों को \({}^{50}C_2\) से भाग देने पर:<br/>\(16 + m^2 = 17(3n + 1) \implies (m - 1)(m + 1) = 51n = 3 \times 17 \times n\)।<br/>\(17\) अभाज्य है, इसलिए \(m - 1\) या \(m + 1\) को \(17\) से विभाज्य होना होगा।<br/>\(m = 1\) पर \(n = 0\) (धनात्मक नहीं)। अगला न्यूनतम धनात्मक पूर्णांक \(m + 1 = 17 \implies m = 16\) है।<br/>\(m = 16\) रखने पर \(15 \times 17 = 51n \implies n = 5\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(m = 16\) और \(n = 5\) के लिए समीकरण संतुष्ट होता है। अतः \(n\) का मान \(5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION3_Q52 - Number of solutions of integral equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The total number of distinct \(x \in [0, 1]\) for which \(\int_{0}^{x} \frac{t^2}{1 + t^4} dt = 2x - 1\) is</p><hr/><p>ऐसे भिन्न \(x \in [0, 1]\) की कुल संख्या जिनके लिए \(\int_{0}^{x} \frac{t^2}{1 + t^4} dt = 2x - 1\) है, होगी</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(\int_{0}^{x} \frac{t^2}{1 + t^4} dt = 2x - 1\) for \(x \in [0, 1]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define the continuous and differentiable function \(f(x) = \int_{0}^{x} \frac{t^2}{1 + t^4} dt - 2x + 1\) on \([0, 1]\). Solutions correspond to roots of \(f(x) = 0\) in \([0, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First Fundamental Theorem of Calculus: \(\frac{d}{dx}\int_{0}^{x} g(t) dt = g(x)\), monotonicity test using the sign of \(f'(x)\), and the Intermediate Value Theorem.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) with respect to \(x\):<br/>\(f'(x) = \frac{x^2}{1 + x^4} - 2\).<br/>For all \(x \in [0, 1]\), we have \(0 \le x^2 \le 1\) and \(1 + x^4 \ge 1\), or more tightly by AM-GM, \(x^2 \le \frac{1 + x^4}{2}\), so \(0 \le \frac{x^2}{1 + x^4} \le \frac{1}{2}\).<br/>Therefore, \(f'(x) \le \frac{1}{2} - 2 = -\frac{3}{2} &lt; 0\) for all \(x \in [0, 1]\).<br/>Hence, \(f(x)\) is strictly decreasing on \([0, 1]\).<br/>Evaluate \(f(x)\) at the endpoints:<br/>\(f(0) = \int_{0}^{0} \frac{t^2}{1 + t^4} dt - 2(0) + 1 = 1 &gt; 0\).<br/>\(f(1) = \int_{0}^{1} \frac{t^2}{1 + t^4} dt - 2(1) + 1 = \int_{0}^{1} \frac{t^2}{1 + t^4} dt - 1\).<br/>Since \(\frac{t^2}{1 + t^4} \le \frac{1}{2}\) for \(t \in [0, 1]\), we have \(\int_{0}^{1} \frac{t^2}{1 + t^4} dt \le \frac{1}{2}\), which gives \(f(1) \le \frac{1}{2} - 1 = -\frac{1}{2} &lt; 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x)\) is continuous and strictly decreasing on \([0, 1]\) with \(f(0) &gt; 0\) and \(f(1) &lt; 0\), by the Intermediate Value Theorem there is exactly one root in \((0, 1)\). Thus, the total number of distinct \(x \in [0, 1]\) is \(1\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x \in [0, 1]\) के लिए समीकरण \(\int_{0}^{x} \frac{t^2}{1 + t^4} dt = 2x - 1\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अंतराल \([0, 1]\) पर एक सतत और अवकलनीय फलन \(f(x) = \int_{0}^{x} \frac{t^2}{1 + t^4} dt - 2x + 1\) परिभाषित करते हैं। दिए गए समीकरण के हल \(f(x) = 0\) के मूल होंगे।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कलन का प्रथम आधारभूत प्रमेय \(\frac{d}{dx}\int_{0}^{x} g(t) dt = g(x)\), \(f'(x)\) के चिह्न द्वारा एकदिष्टता परीक्षण, तथा मध्यवर्ती मान प्रमेय।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x\) के सापेक्ष \(f(x)\) का अवकलन करने पर:<br/>\(f'(x) = \frac{x^2}{1 + x^4} - 2\)।<br/>सभी \(x \in [0, 1]\) के लिए \(0 \le \frac{x^2}{1 + x^4} \le \frac{1}{2}\) है।<br/>अतः \(f'(x) \le \frac{1}{2} - 2 = -\frac{3}{2} &lt; 0\)। इसलिए \(f(x)\) अंतराल \([0, 1]\) में निरंतर ह्रासमान है।<br/>अंत बिंदुओं पर मान:<br/>\(f(0) = 0 - 0 + 1 = 1 &gt; 0\)।<br/>\(f(1) = \int_{0}^{1} \frac{t^2}{1 + t^4} dt - 1 \le \frac{1}{2} - 1 = -\frac{1}{2} &lt; 0\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(f(x)\) सतत एवं निरंतर ह्रासमान है तथा \(f(0) &gt; 0\) और \(f(1) &lt; 0\) है, अतः मध्यवर्ती मान प्रमेय से \((0, 1)\) में ठीक एक ही मूल होगा। इसलिए भिन्न \(x\) की कुल संख्या \(1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION3_Q53 - Limit of trigonometric expression near zero</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta \in \mathbb{R}\) be such that \(\lim_{x \to 0} \frac{x^2 \sin(\beta x)}{\alpha x - \sin x} = 1\). Then \(6(\alpha + \beta)\) equals</p><hr/><p>माना \(\alpha, \beta \in \mathbb{R}\) इस प्रकार हैं कि \(\lim_{x \to 0} \frac{x^2 \sin(\beta x)}{\alpha x - \sin x} = 1\) है। तब \(6(\alpha + \beta)\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in \mathbb{R}\) and \(\lim_{x \to 0} \frac{x^2 \sin(\beta x)}{\alpha x - \sin x} = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), both numerator and denominator approach \(0\), so we use Taylor series expansions around \(x = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maclaurin series for \(\sin u\): \(\sin u = u - \frac{u^3}{3!} + O(u^5)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expand the numerator and denominator near \(x = 0\):<br/>Numerator: \(x^2 \sin(\beta x) = x^2 \left(\beta x - \frac{\beta^3 x^3}{6} + O(x^5)\right) = \beta x^3 + O(x^5)\).<br/>Denominator: \(\alpha x - \sin x = \alpha x - \left(x - \frac{x^3}{6} + O(x^5)\right) = (\alpha - 1)x + \frac{x^3}{6} + O(x^5)\).<br/>If \(\alpha \neq 1\), then:<br/>\(\lim_{x \to 0} \frac{\beta x^3 + O(x^5)}{(\alpha - 1)x + \frac{x^3}{6} + O(x^5)} = \lim_{x \to 0} \frac{\beta x^2 + O(x^4)}{(\alpha - 1) + \frac{x^2}{6} + O(x^4)} = 0 \neq 1\).<br/>Hence, we must have \(\alpha - 1 = 0 \implies \alpha = 1\).<br/>Substituting \(\alpha = 1\) into the limit gives:<br/>\(\lim_{x \to 0} \frac{\beta x^3 + O(x^5)}{\frac{x^3}{6} + O(x^5)} = \frac{\beta}{1/6} = 6\beta\).<br/>Since the limit equals \(1\), we have \(6\beta = 1 \implies \beta = \frac{1}{6}\).<br/>Therefore, \(6(\alpha + \beta) = 6\left(1 + \frac{1}{6}\right) = 7\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(\alpha = 1\) and \(\beta = \frac{1}{6}\) back: \(\lim_{x \to 0} \frac{x^2 \sin(x/6)}{x - \sin x} = \lim_{x \to 0} \frac{x^3/6}{x^3/6} = 1\). Thus, \(6(\alpha + \beta) = 7\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\alpha, \beta \in \mathbb{R}\) तथा \(\lim_{x \to 0} \frac{x^2 \sin(\beta x)}{\alpha x - \sin x} = 1\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x \to 0\) पर अंश और हर दोनों शून्य की ओर अग्रसर होते हैं, अतः हम \(x = 0\) के परितः टेलर श्रेणी प्रसार का उपयोग करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>मैकॉलरिन श्रेणी: \(\sin u = u - \frac{u^3}{3!} + O(u^5)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अंश और हर का प्रसार करने पर:<br/>अंश: \(x^2 \sin(\beta x) = \beta x^3 + O(x^5)\)।<br/>हर: \(\alpha x - \sin x = (\alpha - 1)x + \frac{x^3}{6} + O(x^5)\)।<br/>यदि \(\alpha \neq 1\), तो सीमा का मान \(\frac{0}{\alpha - 1} = 0 \neq 1\) होगा।<br/>अतः \(\alpha - 1 = 0 \implies \alpha = 1\) होना आवश्यक है।<br/>\(\alpha = 1\) रखने पर सीमा \(\lim_{x \to 0} \frac{\beta x^3 + O(x^5)}{\frac{x^3}{6} + O(x^5)} = 6\beta\) प्राप्त होती है।<br/>दिए गए मान से \(6\beta = 1 \implies \beta = \frac{1}{6}\)।<br/>अतः \(6(\alpha + \beta) = 6\left(1 + \frac{1}{6}\right) = 7\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\alpha = 1, \beta = \frac{1}{6}\) रखने पर सीमा \(1\) आती है। अतः \(6(\alpha + \beta) = 7\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:limits</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2016_SECTION3_Q54 - Matrix equation with cube root of unity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z = \frac{-1 + \sqrt{3}i}{2}\), where \(i = \sqrt{-1}\), and \(r, s \in \{1, 2, 3\}\). Let \(P = \begin{bmatrix} (-z)^r &amp; z^{2s} \\ z^{2s} &amp; z^r \end{bmatrix}\) and \(I\) be the identity matrix of order \(2\). Then the total number of ordered pairs \((r, s)\) for which \(P^2 = -I\) is</p><hr/><p>माना \(z = \frac{-1 + \sqrt{3}i}{2}\), जहाँ \(i = \sqrt{-1}\), तथा \(r, s \in \{1, 2, 3\}\) हैं। माना \(P = \begin{bmatrix} (-z)^r &amp; z^{2s} \\ z^{2s} &amp; z^r \end{bmatrix}\) तथा \(I\) कोटि \(2\) का तत्समक आव्यूह है। तब ऐसे क्रमित युग्मों \((r, s)\) की कुल संख्या जिनके लिए \(P^2 = -I\) है, होगी</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z = \frac{-1 + \sqrt{3}i}{2}\), \(r, s \in \{1, 2, 3\}\), \(P = \begin{bmatrix} (-z)^r &amp; z^{2s} \\ z^{2s} &amp; z^r \end{bmatrix}\), and \(P^2 = -I = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{bmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that \(z = \omega\) is a non-real cube root of unity, so \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Matrix multiplication for \(2 \times 2\) matrices and properties of cube roots of unity: \(z^3 = 1\) and \(1 + z + z^2 = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(P^2\):<br/>\(P^2 = \begin{bmatrix} (-z)^r &amp; z^{2s} \\ z^{2s} &amp; z^r \end{bmatrix} \begin{bmatrix} (-z)^r &amp; z^{2s} \\ z^{2s} &amp; z^r \end{bmatrix} = \begin{bmatrix} z^{2r} + z^{4s} &amp; ((-1)^r + 1) z^{r + 2s} \\ ((-1)^r + 1) z^{r + 2s} &amp; z^{4s} + z^{2r} \end{bmatrix}\).<br/>Equating \(P^2 = -I\):<br/>1. Off-diagonal entries: \(((-1)^r + 1) z^{r + 2s} = 0\). Since \(z \neq 0\), we must have \((-1)^r + 1 = 0\), which requires \(r\) to be odd. Since \(r \in \{1, 2, 3\}\), \(r \in \{1, 3\}\).<br/>2. Diagonal entries: \(z^{2r} + z^{4s} = -1\). Since \(z^3 = 1\), we have \(z^{4s} = z^s\).<br/>Now test the allowed values of \(r\):<br/>- Case 1 (\(r = 1\)): \(z^2 + z^s = -1\). Since \(1 + z + z^2 = 0 \implies z^2 + z = -1\), this holds if and only if \(z^s = z\), so \(s = 1\) (among \(s \in \{1, 2, 3\}\)). Thus, \((1, 1)\) is a valid pair.<br/>- Case 2 (\(r = 3\)): \(z^6 + z^s = -1 \implies 1 + z^s = -1 \implies z^s = -2\), which has no solution because \(|z^s| = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \((r, s) = (1, 1)\), \(P = \begin{bmatrix} -z &amp; z^2 \\ z^2 &amp; z \end{bmatrix}\), and \(P^2 = \begin{bmatrix} z^2 + z^4 &amp; 0 \\ 0 &amp; z^4 + z^2 \end{bmatrix} = \begin{bmatrix} z^2 + z &amp; 0 \\ 0 &amp; z + z^2 \end{bmatrix} = -I\). Therefore, the total number of ordered pairs \((r, s)\) is \(1\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(z = \frac{-1 + \sqrt{3}i}{2}\), \(r, s \in \{1, 2, 3\}\), \(P = \begin{bmatrix} (-z)^r &amp; z^{2s} \\ z^{2s} &amp; z^r \end{bmatrix}\) तथा \(P^2 = -I\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(z = \omega\) इकाई का एक अवास्तविक घनमूल है, अतः \(z^3 = 1\) तथा \(1 + z + z^2 = 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>आव्यूह गुणन तथा इकाई के घनमूल के गुणधर्म: \(z^3 = 1\) एवं \(1 + z + z^2 = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(P^2\) की गणना करने पर:<br/>\(P^2 = \begin{bmatrix} z^{2r} + z^{4s} &amp; ((-1)^r + 1) z^{r + 2s} \\ ((-1)^r + 1) z^{r + 2s} &amp; z^{4s} + z^{2r} \end{bmatrix} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{bmatrix}\)।<br/>1. विकर्ण से बाहर के अवयवों की तुलना से: \(((-1)^r + 1) z^{r + 2s} = 0 \implies (-1)^r = -1\), अतः \(r\) विषम होना चाहिए, अर्थात \(r \in \{1, 3\}\)।<br/>2. विकर्ण अवयवों की तुलना से: \(z^{2r} + z^{4s} = -1\)। चूँकि \(z^3 = 1\), इसलिए \(z^{4s} = z^s\)।<br/>- स्थिति 1 (\(r = 1\)): \(z^2 + z^s = -1\)। चूँकि \(z^2 + z = -1\), अतः \(z^s = z \implies s = 1\)। क्रमित युग्म \((1, 1)\) मान्य है।<br/>- स्थिति 2 (\(r = 3\)): \(z^6 + z^s = -1 \implies 1 + z^s = -1 \implies z^s = -2\), जो असंभव है क्योंकि \(|z^s| = 1\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\((1, 1)\) समीकरण \(P^2 = -I\) को संतुष्ट करता है। अतः क्रमित युग्मों \((r, s)\) की कुल संख्या \(1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

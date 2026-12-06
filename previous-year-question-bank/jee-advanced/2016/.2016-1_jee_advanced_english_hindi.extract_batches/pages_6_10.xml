@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q07 - Beat frequency variation for moving car</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two loudspeakers \(M\) and \(N\) are located \(20\text{ m}\) apart and emit sound at frequencies \(118\text{ Hz}\) and \(121\text{ Hz}\), respectively. A car is initially at a point \(P\), \(1800\text{ m}\) away from the midpoint \(Q\) of the line \(MN\) and moves towards \(Q\) constantly at \(60\text{ km/hr}\) along the perpendicular bisector of \(MN\). It crosses \(Q\) and eventually reaches a point \(R\), \(1800\text{ m}\) away from \(Q\). Let \(\nu(t)\) represent the beat frequency measured by a person sitting in the car at time \(t\). Let \(\nu_P\), \(\nu_Q\) and \(\nu_R\) be the beat frequencies measured at locations \(P\), \(Q\) and \(R\), respectively. The speed of sound in air is \(330\text{ m s}^{-1}\). Which of the following statement(s) is(are) true regarding the sound heard by the person?</p>
+<hr/>
+<p>दो लाउडस्पीकर \(M\) और \(N\) एक-दूसरे से \(20\text{ m}\) की दूरी पर स्थित हैं और क्रमशः \(118\text{ Hz}\) तथा \(121\text{ Hz}\) आवृत्ति की ध्वनि उत्सर्जित करते हैं। एक कार प्रारंभ में बिंदु \(P\) पर है, जो रेखा \(MN\) के मध्य-बिंदु \(Q\) से \(1800\text{ m}\) दूर है और \(MN\) के लंब समद्विभाजक के अनुदिश \(60\text{ km/hr}\) की नियत चाल से \(Q\) की ओर गति करती है। यह \(Q\) को पार करती है और अंततः \(Q\) से \(1800\text{ m}\) दूर एक बिंदु \(R\) पर पहुँचती है। माना \(\nu(t)\) समय \(t\) पर कार में बैठे व्यक्ति द्वारा मापी गई विस्पंद आवृत्ति को दर्शाता है। माना \(\nu_P\), \(\nu_Q\) और \(\nu_R\) क्रमशः स्थानों \(P\), \(Q\) और \(R\) पर मापी गई विस्पंद आवृत्तियाँ हैं। वायु में ध्वनि की चाल \(330\text{ m s}^{-1}\) है। व्यक्ति द्वारा सुनी गई ध्वनि के संबंध में निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Distance between loudspeakers \(M\) and \(N\) is \(2d = 20\text{ m}\) (so \(d = 10\text{ m}\)). Source frequencies are \(f_1 = 118\text{ Hz}\) and \(f_2 = 121\text{ Hz}\). The car moves along the perpendicular bisector of \(MN\) from \(P\) (\(x = +1800\text{ m}\)) through \(Q\) (\(x = 0\)) to \(R\) (\(x = -1800\text{ m}\)) at constant speed \(u = 60\text{ km/hr} = \frac{50}{3}\text{ m s}^{-1}\). Speed of sound is \(v = 330\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x\) be the signed position of the car along the perpendicular bisector measured from \(Q\), with \(x > 0\) on the side of \(P\) and \(x < 0\) on the side of \(R\). Since the car moves from \(P\) to \(R\), \(\frac{dx}{dt} = -u\). Let \(\theta\) be the angle between the car's velocity vector and the line from either loudspeaker to the car, so \(\cos\theta = \frac{x}{\sqrt{x^2 + d^2}}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Doppler effect for a moving observer and stationary sources:
+\[f'_1 = f_1 \left(1 + \frac{u \cos\theta}{v}\right), \quad f'_2 = f_2 \left(1 + \frac{u \cos\theta}{v}\right)\]
+The beat frequency measured at time \(t\) is:
+\[\nu(t) = |f'_2 - f'_1| = (f_2 - f_1)\left(1 + \frac{u}{v}\cos\theta\right) = 3\left(1 + \frac{u}{v}\frac{x}{\sqrt{x^2 + d^2}}\right)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Relation between \(\nu_P\), \(\nu_Q\), and \(\nu_R\):</strong>
+At \(P\) (\(x = +1800\text{ m}\)) and \(R\) (\(x = -1800\text{ m}\)), \(\cos\theta_R = -\cos\theta_P\). Therefore:
+\[\nu_P = 3\left(1 + \frac{u}{v}\cos\theta_P\right), \quad \nu_R = 3\left(1 - \frac{u}{v}\cos\theta_P\right)\]
+Adding these gives \(\nu_P + \nu_R = 6\text{ Hz}\). At \(Q\) (\(x = 0\)), \(\cos\theta_Q = 0\), so \(\nu_Q = 3\text{ Hz}\). Hence, \(\nu_P + \nu_R = 2\nu_Q\).
+<br/>2. <strong>Rate of change of beat frequency:</strong>
+Differentiating \(\nu(t)\) with respect to \(t\):
+\[\frac{d\nu}{dt} = 3\frac{u}{v} \frac{d^2}{(x^2 + d^2)^{3/2}} \frac{dx}{dt} = -\frac{3 u^2 d^2}{v (x^2 + d^2)^{3/2}}\]
+The magnitude \(\left|\frac{d\nu}{dt}\right|\) is maximum when \(x = 0\), i.e., when the car passes through \(Q\).
+<br/>3. <strong>Shape of \(\nu(t)\) vs \(t\):</strong>
+Near \(P\) and \(R\), \(|x| \gg d\), so \(\frac{d\nu}{dt} \approx 0\) and the curve is nearly flat, with \(\nu_P > \nu_Q\) and \(\nu_R < \nu_Q\). As the car passes through \(Q\), the slope is steepest (an inflection point with maximum negative slope).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three conclusions are mutually consistent: \(\nu_P + \nu_R = 2\nu_Q\), the rate of change of beat frequency is maximum at \(Q\), and the \(\nu(t)\) versus \(t\) graph is flat near \(P\) and \(R\) with maximum steepness at \(Q\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>लाउडस्पीकर \(M\) और \(N\) के बीच की दूरी \(2d = 20\text{ m}\) (अतः \(d = 10\text{ m}\)) है। स्रोतों की आवृत्तियाँ \(f_1 = 118\text{ Hz}\) तथा \(f_2 = 121\text{ Hz}\) हैं। कार \(MN\) के लंब समद्विभाजक के अनुदिश \(P\) (\(x = +1800\text{ m}\)) से \(Q\) (\(x = 0\)) होते हुए \(R\) (\(x = -1800\text{ m}\)) तक नियत चाल \(u = 60\text{ km/hr} = \frac{50}{3}\text{ m s}^{-1}\) से चलती है। ध्वनि की चाल \(v = 330\text{ m s}^{-1}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(Q\) से मापी गई लंब समद्विभाजक के अनुदिश कार की चिह्नित स्थिति \(x\) है, जहाँ \(P\) की ओर \(x > 0\) तथा \(R\) की ओर \(x < 0\) है। चूँकि कार \(P\) से \(R\) की ओर जाती है, इसलिए \(\frac{dx}{dt} = -u\)। माना कार के वेग सदिश और किसी भी लाउडस्पीकर से कार को मिलाने वाली रेखा के बीच का कोण \(\theta\) है, अतः \(\cos\theta = \frac{x}{\sqrt{x^2 + d^2}}\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>स्थिर स्रोतों और गतिमान प्रेक्षक के लिए डॉप्लर प्रभाव से:
+\[f'_1 = f_1 \left(1 + \frac{u \cos\theta}{v}\right), \quad f'_2 = f_2 \left(1 + \frac{u \cos\theta}{v}\right)\]
+समय \(t\) पर मापी गई विस्पंद आवृत्ति है:
+\[\nu(t) = |f'_2 - f'_1| = (f_2 - f_1)\left(1 + \frac{u}{v}\cos\theta\right) = 3\left(1 + \frac{u}{v}\frac{x}{\sqrt{x^2 + d^2}}\right)\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. <strong>\(\nu_P\), \(\nu_Q\), और \(\nu_R\) के बीच संबंध:</strong>
+\(P\) (\(x = +1800\text{ m}\)) और \(R\) (\(x = -1800\text{ m}\)) पर, \(\cos\theta_R = -\cos\theta_P\) है। अतः:
+\[\nu_P = 3\left(1 + \frac{u}{v}\cos\theta_P\right), \quad \nu_R = 3\left(1 - \frac{u}{v}\cos\theta_P\right)\]
+इन्हें जोड़ने पर \(\nu_P + \nu_R = 6\text{ Hz}\) प्राप्त होता है। \(Q\) (\(x = 0\)) पर, \(\cos\theta_Q = 0\), अतः \(\nu_Q = 3\text{ Hz}\)। इसलिए \(\nu_P + \nu_R = 2\nu_Q\) है।
+<br/>2. <strong>विस्पंद आवृत्ति में परिवर्तन की दर:</strong>
+\(\nu(t)\) का \(t\) के सापेक्ष अवकलन करने पर:
+\[\frac{d\nu}{dt} = 3\frac{u}{v} \frac{d^2}{(x^2 + d^2)^{3/2}} \frac{dx}{dt} = -\frac{3 u^2 d^2}{v (x^2 + d^2)^{3/2}}\]
+परिमाण \(\left|\frac{d\nu}{dt}\right|\) तब अधिकतम होता है जब \(x = 0\), अर्थात् जब कार \(Q\) से गुजरती है।
+<br/>3. <strong>\(\nu(t)\) बनाम \(t\) का आकार:</strong>
+\(P\) और \(R\) के निकट \(|x| \gg d\) है, अतः \(\frac{d\nu}{dt} \approx 0\) और वक्र लगभग समतल होता है, जहाँ \(\nu_P > \nu_Q\) और \(\nu_R < \nu_Q\) है। जब कार \(Q\) से गुजरती है, तो ढलान सबसे अधिक तीव्र (अधिकतम ऋणात्मक ढलान वाला नति परिवर्तन बिंदु) होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>तीनों निष्कर्ष परस्पर संगत हैं: \(\nu_P + \nu_R = 2\nu_Q\), \(Q\) पर विस्पंद आवृत्ति में परिवर्तन की दर अधिकतम है, तथा \(\nu(t)\) बनाम \(t\) का ग्राफ \(P\) और \(R\) के निकट समतल और \(Q\) पर अधिकतम तीव्रता वाला है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\nu_P + \nu_R = 2\nu_Q\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The rate of change in beat frequency is maximum when the car passes through \(Q\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The plot below represents schematically the variation of beat frequency with time</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Beat frequency vs time graph with maximum slope at Q" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The plot below represents schematically the variation of beat frequency with time</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Beat frequency vs time graph with zero slope at Q" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q08 - Filament evaporation and radiation in incandescent bulb</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An incandescent bulb has a thin filament of tungsten that is heated to high temperature by passing an electric current. The hot filament emits black-body radiation. The filament is observed to break up at random locations after a sufficiently long time of operation due to non-uniform evaporation of tungsten from the filament. If the bulb is powered at constant voltage, which of the following statement(s) is(are) true?</p>
+<hr/>
+<p>एक तापदीप्त बल्ब में टंगस्टन का एक पतला तंतु होता है जिसे विद्युत धारा प्रवाहित करके उच्च तापमान तक गर्म किया जाता है। गर्म तंतु कृष्णिका विकिरण उत्सर्जित करता है। यह देखा गया है कि तंतु से टंगस्टन के असमान वाष्पीकरण के कारण पर्याप्त समय तक संचालन के बाद तंतु यादृच्छिक स्थानों पर टूट जाता है। यदि बल्ब को नियत वोल्टता पर चलाया जाता है, तो निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For a filament of length \(l\), resistivity \(\rho\), and local cross-sectional area \(A\), the resistance of an elemental section is \(dR = \frac{\rho\,dl}{A}\). Under constant applied voltage \(V\), the total power consumed is \(P = \frac{V^2}{R_{\text{total}}}\), while the same current \(I\) flows through all sections in series. According to Wien's displacement law and Planck's radiation law, a hotter black-body shifts its emission spectrum toward higher frequencies.</p>
+<p><strong>Step 2: Evaluation of Resistance and Power</strong><br/>As tungsten evaporates non-uniformly from the filament, the cross-sectional area \(A\) decreases with time, causing the resistance of small sections (and the total resistance \(R_{\text{total}}\)) to increase rather than decrease. Since the bulb is powered at constant voltage \(V\), an increase in \(R_{\text{total}}\) leads to a decrease in the electrical power \(P = \frac{V^2}{R_{\text{total}}}\) consumed towards the end of the bulb's life.</p>
+<p><strong>Step 3: Evaluation of Temperature Distribution and Radiation Spectrum</strong><br/>Because the same current \(I\) flows through every section, the local Joule heating per unit length \(\frac{dP}{dl} = I^2 \frac{\rho}{A}\) is greater in thinner sections (smaller \(A\)), whereas the radiating surface area per unit length is smaller. Consequently, thinner sections attain a higher steady-state temperature than thicker sections, making the temperature distribution over the filament non-uniform. Since the hotter thinner sections reach higher temperatures before breaking, the filament emits more light at a higher band of frequencies.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the filament emits more light at a higher band of frequencies before it breaks up, and it consumes less electrical power towards the end of the life of the bulb.</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>\(l\) लंबाई, \(\rho\) प्रतिरोधकता और स्थानीय अनुप्रस्थ काट क्षेत्रफल \(A\) वाले तंतु के एक अल्पांश खंड का प्रतिरोध \(dR = \frac{\rho\,dl}{A}\) होता है। नियत आरोपित वोल्टता \(V\) के अंतर्गत, कुल उपभुक्त शक्ति \(P = \frac{V^2}{R_{\text{total}}}\) होती है, जबकि श्रेणीक्रम में सभी खंडों से समान धारा \(I\) प्रवाहित होती है। वीन के विस्थापन नियम और प्लांक के विकिरण नियम के अनुसार, अधिक गर्म कृष्णिका का उत्सर्जन स्पेक्ट्रम उच्च आवृत्तियों की ओर विस्थापित होता है।</p>
+<p><strong>चरण 2: प्रतिरोध और शक्ति का मूल्यांकन</strong><br/>चूँकि तंतु से टंगस्टन का असमान वाष्पीकरण होता है, इसलिए समय के साथ अनुप्रस्थ काट क्षेत्रफल \(A\) घटता है, जिससे छोटे खंडों का प्रतिरोध (तथा कुल प्रतिरोध \(R_{\text{total}}\)) घटने के बजाय बढ़ता है। चूँकि बल्ब को नियत वोल्टता \(V\) पर चलाया जाता है, इसलिए \(R_{\text{total}}\) बढ़ने से बल्ब के जीवनकाल के अंत में उपभुक्त विद्युत शक्ति \(P = \frac{V^2}{R_{\text{total}}}\) कम हो जाती है।</p>
+<p><strong>चरण 3: तापमान वितरण और विकिरण स्पेक्ट्रम का मूल्यांकन</strong><br/>चूँकि प्रत्येक खंड से समान धारा \(I\) प्रवाहित होती है, इसलिए पतले खंडों (कम \(A\)) में प्रति इकाई लंबाई जूल तापन \(\frac{dP}{dl} = I^2 \frac{\rho}{A}\) अधिक होता है, जबकि विकिरण के लिए प्रति इकाई लंबाई पृष्ठीय क्षेत्रफल कम होता है। परिणामस्वरूप, पतले खंड मोटे खंडों की तुलना में अधिक स्थायी तापमान प्राप्त करते हैं, जिससे तंतु पर तापमान वितरण असमान हो जाता है। चूँकि गर्म पतले खंड टूटने से पहले उच्च तापमान तक पहुँचते हैं, इसलिए तंतु उच्च आवृत्ति बैंड में अधिक प्रकाश उत्सर्जित करता है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>अतः, तंतु टूटने से पहले उच्च आवृत्ति बैंड में अधिक प्रकाश उत्सर्जित करता है, तथा बल्ब के जीवनकाल के अंत में कम विद्युत शक्ति की खपत करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The temperature distribution over the filament is uniform</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The resistance over small sections of the filament decreases with time</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The filament emits more light at higher band of frequencies before it breaks up</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The filament consumes less electrical power towards the end of the life of the bulb</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q09 - Plano-convex lens refraction and surface reflection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A plano-convex lens is made of a material of refractive index \(n\). When a small object is placed \(30\text{ cm}\) away in front of the curved surface of the lens, an image of double the size of the object is produced. Due to reflection from the convex surface of the lens, another faint image is observed at a distance of \(10\text{ cm}\) away from the lens. Which of the following statement(s) is(are) true?</p>
+<hr/>
+<p>\(n\) अपवर्तनांक वाले पदार्थ से एक समतलोत्तल लेंस बना है। जब एक छोटी वस्तु को लेंस के वक्र पृष्ठ के सामने \(30\text{ cm}\) की दूरी पर रखा जाता है, तो वस्तु के आकार का दोगुना प्रतिबिंब बनता है। लेंस के उत्तल पृष्ठ से परावर्तन के कारण, लेंस से \(10\text{ cm}\) की दूरी पर एक अन्य धुँधला प्रतिबिंब दिखाई देता है। निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Object distance in front of the curved (convex) surface of the plano-convex lens is \(u = -30\text{ cm}\). Magnification of the refracted image is \(|m| = 2\). A faint reflected image from the convex surface is formed at a distance of \(10\text{ cm}\) from the lens.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the Cartesian sign convention with the pole at the lens and incident light traveling in the \(+x\) direction, \(u = -30\text{ cm}\). Reflection from a convex surface behaves as a convex mirror, which always forms a virtual, erect image behind the surface, so \(v_m = +10\text{ cm}\) and \(R > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mirror formula for reflection at the convex surface (focal length \(f_m = \frac{R}{2}\)):
+\[\frac{1}{v_m} + \frac{1}{u} = \frac{2}{R}\]
+2. Thin lens formula and magnification:
+\[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}, \quad m = \frac{v}{u}\]
+3. Lensmaker's formula for a plano-convex lens (\(R_1 = +R\), \(R_2 = \infty\)):
+\[\frac{1}{f} = \frac{n - 1}{R}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From reflection at the convex surface:
+\[\frac{1}{10} + \frac{1}{-30} = \frac{2}{R} \implies \frac{3 - 1}{30} = \frac{2}{R} \implies \frac{2}{30} = \frac{2}{R} \implies R = 30\text{ cm}\]
+Since it is a convex mirror reflection, the faint image is virtual and erect (not real).
+<br/>For refraction through the lens with a real inverted image (\(m = -2\)), we have \(v = -2u = +60\text{ cm}\):
+\[\frac{1}{f} = \frac{1}{60} - \frac{1}{-30} = \frac{1 + 2}{60} = \frac{1}{20} \implies f = 20\text{ cm}\]
+Substituting \(f = 20\text{ cm}\) and \(R = 30\text{ cm}\) into the lensmaker's formula:
+\[\frac{1}{20} = \frac{n - 1}{30} \implies n - 1 = 1.5 \implies n = 2.5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(R = 30\text{ cm}\) and \(n = 2.5\), the focal length is \(f = 20\text{ cm}\), and an object at \(30\text{ cm}\) forms a real image at \(60\text{ cm}\) with magnification \(m = -2\). Thus, the refractive index of the lens is \(2.5\) and the focal length of the lens is \(20\text{ cm}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समतलोत्तल लेंस के वक्र (उत्तल) पृष्ठ के सामने वस्तु की दूरी \(u = -30\text{ cm}\) है। अपवर्तित प्रतिबिंब का आवर्धन \(|m| = 2\) है। उत्तल पृष्ठ से परावर्तन के कारण एक धुँधला प्रतिबिंब लेंस से \(10\text{ cm}\) की दूरी पर बनता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कार्तीय चिह्न परिपाटी का उपयोग करते हुए, जहाँ ध्रुव लेंस पर है और आपतित प्रकाश \(+x\) दिशा में गमन करता है, \(u = -30\text{ cm}\) है। उत्तल पृष्ठ से परावर्तन एक उत्तल दर्पण की भाँति व्यवहार करता है, जो सदैव पृष्ठ के पीछे एक आभासी और सीधा प्रतिबिंब बनाता है, अतः \(v_m = +10\text{ cm}\) तथा \(R > 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. उत्तल पृष्ठ पर परावर्तन के लिए दर्पण सूत्र (फोकस दूरी \(f_m = \frac{R}{2}\)):
+\[\frac{1}{v_m} + \frac{1}{u} = \frac{2}{R}\]
+2. पतले लेंस का सूत्र और आवर्धन:
+\[\frac{1}{v} - \frac{1}{u} = \frac{1}{f}, \quad m = \frac{v}{u}\]
+3. समतलोत्तल लेंस के लिए लेंस निर्माता सूत्र (\(R_1 = +R\), \(R_2 = \infty\)):
+\[\frac{1}{f} = \frac{n - 1}{R}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>उत्तल पृष्ठ से परावर्तन से:
+\[\frac{1}{10} + \frac{1}{-30} = \frac{2}{R} \implies \frac{3 - 1}{30} = \frac{2}{R} \implies \frac{2}{30} = \frac{2}{R} \implies R = 30\text{ cm}\]
+चूँकि यह उत्तल दर्पण का परावर्तन है, इसलिए धुँधला प्रतिबिंब आभासी और सीधा (वास्तविक नहीं) है।
+<br/>वास्तविक उल्टे प्रतिबिंब (\(m = -2\)) के साथ लेंस से अपवर्तन के लिए, \(v = -2u = +60\text{ cm}\) है:
+\[\frac{1}{f} = \frac{1}{60} - \frac{1}{-30} = \frac{1 + 2}{60} = \frac{1}{20} \implies f = 20\text{ cm}\]
+लेंस निर्माता सूत्र में \(f = 20\text{ cm}\) और \(R = 30\text{ cm}\) रखने पर:
+\[\frac{1}{20} = \frac{n - 1}{30} \implies n - 1 = 1.5 \implies n = 2.5\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(R = 30\text{ cm}\) और \(n = 2.5\) के साथ, फोकस दूरी \(f = 20\text{ cm}\) है, तथा \(30\text{ cm}\) पर रखी वस्तु \(60\text{ cm}\) पर \(m = -2\) आवर्धन का वास्तविक प्रतिबिंब बनाती है। अतः लेंस का अपवर्तनांक \(2.5\) है तथा लेंस की फोकस दूरी \(20\text{ cm}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The refractive index of the lens is \(2.5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The radius of curvature of the convex surface is \(45\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The faint image is erect and real</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The focal length of the lens is \(20\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q10 - Dimensional analysis of electrostatic length scale</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A length-scale (\(l\)) depends on the permittivity (\(\varepsilon\)) of a dielectric material, Boltzmann constant (\(k_B\)), the absolute temperature (\(T\)), the number per unit volume (\(n\)) of certain charged particles, and the charge (\(q\)) carried by each of the particles. Which of the following expression(s) for \(l\) is(are) dimensionally correct?</p>
+<hr/>
+<p>एक लंबाई-पैमाना (\(l\)) किसी परावैद्युत पदार्थ के परावैद्युतांक (\(\varepsilon\)), बोल्ट्जमान नियतांक (\(k_B\)), परम ताप (\(T\)), कुछ आवेशित कणों के प्रति इकाई आयतन संख्या (\(n\)), तथा प्रत्येक कण पर उपस्थित आवेश (\(q\)) पर निर्भर करता है। \(l\) के लिए निम्नलिखित में से कौन-सा/से व्यंजक विमीय रूप से सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to check the dimensional correctness of candidate expressions for length \(l\) ([L]) in terms of permittivity \(\varepsilon\), Boltzmann constant \(k_B\), absolute temperature \(T\), number density \(n\), and charge \(q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \([E] = [\text{M L}^2\text{ T}^{-2}]\) denote the dimension of energy and \([L]\) denote the dimension of length.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. From electrostatic potential energy \(U = \frac{q^2}{4\pi \varepsilon r}\), we have:
+\[\left[\frac{q^2}{\varepsilon}\right] = [U \cdot r] = [E \cdot L]\]
+2. Thermal energy has the dimension of energy: \([k_B T] = [E]\).
+3. Combining these gives:
+\[\left[\frac{q^2}{\varepsilon k_B T}\right] = [L], \quad \left[\frac{\varepsilon k_B T}{q^2}\right] = [L^{-1}]\]
+4. Number per unit volume has dimensions: \([n] = [L^{-3}]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the dimensions of each expression:
+1. For \(\sqrt{\frac{nq^2}{\varepsilon k_B T}}\):
+\[\left[\sqrt{\frac{nq^2}{\varepsilon k_B T}}\right] = \sqrt{[L^{-3}][L]} = \sqrt{[L^{-2}]} = [L^{-1}]\]
+This does not have the dimension of length.
+<br/>2. For \(\sqrt{\frac{\varepsilon k_B T}{nq^2}}\):
+\[\left[\sqrt{\frac{\varepsilon k_B T}{nq^2}}\right] = \sqrt{\frac{[L^{-1}]}{[L^{-3}]}} = \sqrt{[L^2]} = [L]\]
+This has the dimension of length.
+<br/>3. For \(\sqrt{\frac{q^2}{\varepsilon n^{2/3} k_B T}}\):
+\[\left[\sqrt{\frac{q^2}{\varepsilon n^{2/3} k_B T}}\right] = \sqrt{\frac{[L]}{([L^{-3}])^{2/3}}} = \sqrt{\frac{[L]}{[L^{-2}]}} = [L^{3/2}]\]
+This does not have the dimension of length.
+<br/>4. For \(\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\):
+\[\left[\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\right] = \sqrt{\frac{[L]}{([L^{-3}])^{1/3}}} = \sqrt{\frac{[L]}{[L^{-1}]}} = \sqrt{[L^2]} = [L]\]
+This has the dimension of length.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only \(\sqrt{\frac{\varepsilon k_B T}{nq^2}}\) and \(\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\) have the dimension \([L]\) and are therefore dimensionally correct.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें परावैद्युतांक \(\varepsilon\), बोल्ट्जमान नियतांक \(k_B\), परम ताप \(T\), संख्या घनत्व \(n\) और आवेश \(q\) के पदों में लंबाई \(l\) ([L]) के लिए दिए गए व्यंजकों की विमीय सत्यता की जाँच करनी है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \([E] = [\text{M L}^2\text{ T}^{-2}]\) ऊर्जा की विमा को तथा \([L]\) लंबाई की विमा को दर्शाता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. स्थिरवैद्युत स्थितिज ऊर्जा \(U = \frac{q^2}{4\pi \varepsilon r}\) से हमें प्राप्त होता है:
+\[\left[\frac{q^2}{\varepsilon}\right] = [U \cdot r] = [E \cdot L]\]
+2. तापीय ऊर्जा की विमा ऊर्जा के समान है: \([k_B T] = [E]\)।
+3. इन्हें संयोजित करने पर:
+\[\left[\frac{q^2}{\varepsilon k_B T}\right] = [L], \quad \left[\frac{\varepsilon k_B T}{q^2}\right] = [L^{-1}]\]
+4. प्रति इकाई आयतन संख्या की विमा है: \([n] = [L^{-3}]\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>प्रत्येक व्यंजक की विमाओं का मूल्यांकन करने पर:
+1. \(\sqrt{\frac{nq^2}{\varepsilon k_B T}}\) के लिए:
+\[\left[\sqrt{\frac{nq^2}{\varepsilon k_B T}}\right] = \sqrt{[L^{-3}][L]} = \sqrt{[L^{-2}]} = [L^{-1}]\]
+इसकी विमा लंबाई की नहीं है।
+<br/>2. \(\sqrt{\frac{\varepsilon k_B T}{nq^2}}\) के लिए:
+\[\left[\sqrt{\frac{\varepsilon k_B T}{nq^2}}\right] = \sqrt{\frac{[L^{-1}]}{[L^{-3}]}} = \sqrt{[L^2]} = [L]\]
+इसकी विमा लंबाई की है।
+<br/>3. \(\sqrt{\frac{q^2}{\varepsilon n^{2/3} k_B T}}\) के लिए:
+\[\left[\sqrt{\frac{q^2}{\varepsilon n^{2/3} k_B T}}\right] = \sqrt{\frac{[L]}{([L^{-3}])^{2/3}}} = \sqrt{\frac{[L]}{[L^{-2}]}} = [L^{3/2}]\]
+इसकी विमा लंबाई की नहीं है।
+<br/>4. \(\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\) के लिए:
+\[\left[\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\right] = \sqrt{\frac{[L]}{([L^{-3}])^{1/3}}} = \sqrt{\frac{[L]}{[L^{-1}]}} = \sqrt{[L^2]} = [L]\]
+इसकी विमा लंबाई की है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>केवल \(\sqrt{\frac{\varepsilon k_B T}{nq^2}}\) तथा \(\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\) की विमा \([L]\) है और अतः ये विमीय रूप से सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{nq^2}{\varepsilon k_B T}\right)}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{\varepsilon k_B T}{nq^2}\right)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{q^2}{\varepsilon n^{2/3} k_B T}\right)}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{q^2}{\varepsilon n^{1/3} k_B T}\right)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q11 - Mutual induction and force between wire and triangular loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A conducting loop in the shape of a right angled isosceles triangle of height \(10\text{ cm}\) is kept such that the \(90^\circ\) vertex is very close to an infinitely long conducting wire (see the figure). The wire is electrically insulated from the loop. The hypotenuse of the triangle is parallel to the wire. The current in the triangular loop is in counterclockwise direction and increased at a constant rate of \(10\text{ A s}^{-1}\). Which of the following statement(s) is(are) true?</p>
+<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Right-angled isosceles triangular loop near an infinitely long conducting wire" /></p>
+<hr/>
+<p>\(10\text{ cm}\) ऊँचाई के समकोण समद्विबाहु त्रिभुज के आकार का एक चालक पाश इस प्रकार रखा गया है कि इसका \(90^\circ\) वाला शीर्ष एक अनंत लंबे चालक तार के बहुत निकट है (चित्र देखें)। तार पाश से विद्युत रूप से विलगित (insulated) है। त्रिभुज का कर्ण तार के समानांतर है। त्रिभुजाकार पाश में धारा वामावर्त दिशा में है और \(10\text{ A s}^{-1}\) की नियत दर से बढ़ रही है। निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>
+<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="अनंत लंबे चालक तार के निकट समकोण समद्विबाहु त्रिभुजाकार पाश" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Height of the right-angled isosceles triangular loop \(h = 10\text{ cm} = 0.1\text{ m}\). The \(90^\circ\) vertex is adjacent to an infinitely long straight conducting wire, and the hypotenuse is parallel to the wire. The current in the loop is counterclockwise and increases at \(\frac{dI_{\text{loop}}}{dt} = 10\text{ A s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x\) be the perpendicular distance from the wire (\(0 < x \le h\)). Since the apex angle is \(90^\circ\) and the triangle is isosceles, the two legs make \(45^\circ\) angles with the altitude, so the horizontal width of the triangle at distance \(x\) is \(w(x) = 2x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By reciprocity of mutual inductance, \(M_{12} = M_{21} = M\). If a current \(I\) flows in the straight wire, the magnetic field at distance \(x\) is \(B(x) = \frac{\mu_0 I}{2\pi x}\), and the flux through the triangular loop is:
+\[\Phi = \int_0^h B(x) w(x)\,dx\]
+The induced emf in the wire due to changing current in the loop is \(|e| = M \frac{dI_{\text{loop}}}{dt}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Magnitude of induced emf:</strong>
+\[\Phi = \int_0^h \frac{\mu_0 I}{2\pi x} (2x\,dx) = \frac{\mu_0 I}{\pi} \int_0^h dx = \frac{\mu_0 I h}{\pi}\]
+Thus, the mutual inductance is \(M = \frac{\Phi}{I} = \frac{\mu_0 h}{\pi}\).
+Substituting \(h = 0.1\text{ m}\) and \(\frac{dI_{\text{loop}}}{dt} = 10\text{ A s}^{-1}\):
+\[|e| = \frac{\mu_0 (0.1)}{\pi} \times 10 = \frac{\mu_0}{\pi}\text{ V}\]
+2. <strong>Rotation about the wire:</strong>
+If the loop is rotated about the wire at a constant angular speed, the distance \(x\) of every element of the loop from the wire remains unchanged, so \(M\) stays constant and no additional emf is induced.
+<br/>3. <strong>Direction of induced current and magnetic force:</strong>
+The counterclockwise current in the loop produces an outward magnetic field (out of the page) inside the loop, which is increasing. By Lenz's law, the induced current in the wire tends to produce an inward magnetic field (into the page) inside the loop below the wire, requiring the induced current in the wire to flow from left to right—the same direction as the current along the hypotenuse.
+Furthermore, by Lenz's law, the magnetic force opposes the increasing flux coupling. Since moving the loop away from the wire reduces the mutual inductance \(M\), there is a repulsive force between the wire and the loop.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the magnitude of induced emf in the wire is \(\frac{\mu_0}{\pi}\text{ V}\), and there is a repulsive force between the wire and the loop.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समकोण समद्विबाहु त्रिभुजाकार पाश की ऊँचाई \(h = 10\text{ cm} = 0.1\text{ m}\) है। \(90^\circ\) वाला शीर्ष एक अनंत लंबे सीधे चालक तार के निकट है, तथा कर्ण तार के समानांतर है। पाश में धारा वामावर्त दिशा में है और \(\frac{dI_{\text{loop}}}{dt} = 10\text{ A s}^{-1}\) की दर से बढ़ रही है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना तार से लंबवत दूरी \(x\) (\(0 < x \le h\)) है। चूँकि शीर्ष कोण \(90^\circ\) है और त्रिभुज समद्विबाहु है, दोनों भुजाएँ शीर्षलंब से \(45^\circ\) का कोण बनाती हैं, अतः दूरी \(x\) पर त्रिभुज की क्षैतिज चौड़ाई \(w(x) = 2x\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अन्योन्य प्रेरकत्व की पारस्परिकता से, \(M_{12} = M_{21} = M\)। यदि सीधे तार में धारा \(I\) प्रवाहित होती है, तो दूरी \(x\) पर चुंबकीय क्षेत्र \(B(x) = \frac{\mu_0 I}{2\pi x}\) है, तथा त्रिभुजाकार पाश से गुजरने वाला फ्लक्स है:
+\[\Phi = \int_0^h B(x) w(x)\,dx\]
+पाश में बदलती धारा के कारण तार में प्रेरित विद्युत वाहक बल \(|e| = M \frac{dI_{\text{loop}}}{dt}\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रेरित विद्युत वाहक बल का परिमाण:</strong>
+\[\Phi = \int_0^h \frac{\mu_0 I}{2\pi x} (2x\,dx) = \frac{\mu_0 I}{\pi} \int_0^h dx = \frac{\mu_0 I h}{\pi}\]
+अतः अन्योन्य प्रेरकत्व \(M = \frac{\Phi}{I} = \frac{\mu_0 h}{\pi}\) है।
+\(h = 0.1\text{ m}\) तथा \(\frac{dI_{\text{loop}}}{dt} = 10\text{ A s}^{-1}\) रखने पर:
+\[|e| = \frac{\mu_0 (0.1)}{\pi} \times 10 = \frac{\mu_0}{\pi}\text{ V}\]
+2. <strong>तार के परितः घूर्णन:</strong>
+यदि पाश को तार के परितः नियत कोणीय चाल से घुमाया जाता है, तो तार से पाश के प्रत्येक अल्पांश की दूरी \(x\) अपरिवर्तित रहती है, अतः \(M\) नियत रहता है और कोई अतिरिक्त विद्युत वाहक बल प्रेरित नहीं होता है।
+<br/>3. <strong>प्रेरित धारा की दिशा और चुंबकीय बल:</strong>
+पाश में वामावर्त धारा पाश के भीतर पृष्ठ से बाहर की ओर चुंबकीय क्षेत्र उत्पन्न करती है, जो बढ़ रहा है। लेंज़ के नियम के अनुसार, तार में प्रेरित धारा तार के नीचे पाश के भीतर पृष्ठ के अंदर की ओर चुंबकीय क्षेत्र उत्पन्न करने का प्रयास करती है, जिसके लिए तार में प्रेरित धारा को बाएँ से दाएँ प्रवाहित होना होगा—अर्थात् कर्ण के अनुदिश धारा की ही दिशा में।
+इसके अतिरिक्त, लेंज़ के नियम के अनुसार, चुंबकीय बल बढ़ते हुए फ्लक्स युग्मन का विरोध करता है। चूँकि पाश को तार से दूर ले जाने पर अन्योन्य प्रेरकत्व \(M\) घटता है, इसलिए तार और पाश के बीच प्रतिकर्षण बल लगता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः तार में प्रेरित विद्युत वाहक बल का परिमाण \(\frac{\mu_0}{\pi}\text{ V}\) है, तथा तार और पाश के बीच प्रतिकर्षण बल लगता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The magnitude of induced emf in the wire is \(\left(\frac{\mu_0}{\pi}\right)\text{ volt}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If the loop is rotated at a constant angular speed about the wire, an additional emf of \(\left(\frac{\mu_0}{\pi}\right)\text{ volt}\) is induced in the wire</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The induced current in the wire is in opposite direction to the current along the hypotenuse</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There is a repulsive force between the wire and the loop</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q12 - Kinematics, angular momentum, force and torque of particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The position vector \(\vec{r}\) of a particle of mass \(m\) is given by the following equation</p>
+<p>\[\vec{r}(t) = \alpha t^3 \hat{i} + \beta t^2 \hat{j},\]</p>
+<p>where \(\alpha = 10/3\text{ m s}^{-3}\), \(\beta = 5\text{ m s}^{-2}\) and \(m = 0.1\text{ kg}\). At \(t = 1\text{ s}\), which of the following statement(s) is(are) true about the particle?</p>
+<hr/>
+<p>\(m\) द्रव्यमान के एक कण का स्थिति सदिश \(\vec{r}\) निम्नलिखित समीकरण द्वारा दिया गया है</p>
+<p>\[\vec{r}(t) = \alpha t^3 \hat{i} + \beta t^2 \hat{j},\]</p>
+<p>जहाँ \(\alpha = 10/3\text{ m s}^{-3}\), \(\beta = 5\text{ m s}^{-2}\) तथा \(m = 0.1\text{ kg}\) है। \(t = 1\text{ s}\) पर, कण के बारे में निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vector \(\vec{r}(t) = \alpha t^3 \hat{i} + \beta t^2 \hat{j}\), with \(\alpha = \frac{10}{3}\text{ m s}^{-3}\), \(\beta = 5\text{ m s}^{-2}\), mass \(m = 0.1\text{ kg}\), and time \(t = 1\text{ s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use a standard right-handed Cartesian coordinate system \((\hat{i}, \hat{j}, \hat{k})\) where \(\hat{i} \times \hat{j} = \hat{k}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Velocity: \(\vec{v} = \frac{d\vec{r}}{dt}\)<br/>Acceleration: \(\vec{a} = \frac{d\vec{v}}{dt}\)<br/>Force: \(\vec{F} = m\vec{a}\)<br/>Angular momentum about the origin: \(\vec{L} = m(\vec{r} \times \vec{v})\)<br/>Torque about the origin: \(\vec{\tau} = \vec{r} \times \vec{F}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 1\text{ s}\), the position vector is:
+\[\vec{r}(1) = \frac{10}{3}(1)^3\hat{i} + 5(1)^2\hat{j} = \frac{10}{3}\hat{i} + 5\hat{j}\text{ m}\]
+1. <strong>Velocity:</strong>
+\[\vec{v}(t) = 3\alpha t^2 \hat{i} + 2\beta t \hat{j} \implies \vec{v}(1) = 3\left(\frac{10}{3}\right)(1)^2\hat{i} + 2(5)(1)\hat{j} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\]
+2. <strong>Angular momentum:</strong>
+\[\vec{L} = m(\vec{r} \times \vec{v}) = 0.1 \left[ \left(\frac{10}{3}\hat{i} + 5\hat{j}\right) \times (10\hat{i} + 10\hat{j}) \right] = 0.1 \left(\frac{100}{3} - 50\right)\hat{k} = 0.1 \left(-\frac{50}{3}\right)\hat{k} = -\frac{5}{3}\hat{k}\text{ N m s}\]
+3. <strong>Force:</strong>
+\[\vec{a}(t) = 6\alpha t \hat{i} + 2\beta \hat{j} \implies \vec{a}(1) = 6\left(\frac{10}{3}\right)(1)\hat{i} + 2(5)\hat{j} = (20\hat{i} + 10\hat{j})\text{ m s}^{-2}\]
+\[\vec{F} = m\vec{a} = 0.1(20\hat{i} + 10\hat{j}) = (2\hat{i} + \hat{j})\text{ N}\]
+4. <strong>Torque:</strong>
+\[\vec{\tau} = \vec{r} \times \vec{F} = \left(\frac{10}{3}\hat{i} + 5\hat{j}\right) \times (2\hat{i} + \hat{j}) = \left(\frac{10}{3} - 10\right)\hat{k} = -\frac{20}{3}\hat{k}\text{ N m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking via \(\vec{\tau} = \frac{d\vec{L}}{dt}\): since \(\vec{L}(t) = m(\alpha t^3\hat{i} + \beta t^2\hat{j}) \times (3\alpha t^2\hat{i} + 2\beta t\hat{j}) = -m\alpha\beta t^4\hat{k}\), we get \(\frac{d\vec{L}}{dt} = -4m\alpha\beta t^3\hat{k} = -4(0.1)(10/3)(5)(1)\hat{k} = -\frac{20}{3}\hat{k}\text{ N m}\), confirming the torque. Thus, \(\vec{v} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\), \(\vec{L} = -(5/3)\hat{k}\text{ N m s}\), and \(\vec{\tau} = -(20/3)\hat{k}\text{ N m}\) are true, while \(\vec{F} = (2\hat{i} + \hat{j})\text{ N}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>स्थिति सदिश \(\vec{r}(t) = \alpha t^3 \hat{i} + \beta t^2 \hat{j}\), जहाँ \(\alpha = \frac{10}{3}\text{ m s}^{-3}\), \(\beta = 5\text{ m s}^{-2}\), द्रव्यमान \(m = 0.1\text{ kg}\), तथा समय \(t = 1\text{ s}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम एक मानक दक्षिणावर्ती कार्तीय निर्देशांक तंत्र \((\hat{i}, \hat{j}, \hat{k})\) का उपयोग करते हैं जहाँ \(\hat{i} \times \hat{j} = \hat{k}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>वेग: \(\vec{v} = \frac{d\vec{r}}{dt}\)<br/>त्वरण: \(\vec{a} = \frac{d\vec{v}}{dt}\)<br/>बल: \(\vec{F} = m\vec{a}\)<br/>मूलबिंदु के परितः कोणीय संवेग: \(\vec{L} = m(\vec{r} \times \vec{v})\)<br/>मूलबिंदु के परितः बल आघूर्ण: \(\vec{\tau} = \vec{r} \times \vec{F}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(t = 1\text{ s}\) पर, स्थिति सदिश है:
+\[\vec{r}(1) = \frac{10}{3}(1)^3\hat{i} + 5(1)^2\hat{j} = \frac{10}{3}\hat{i} + 5\hat{j}\text{ m}\]
+1. <strong>वेग:</strong>
+\[\vec{v}(t) = 3\alpha t^2 \hat{i} + 2\beta t \hat{j} \implies \vec{v}(1) = 3\left(\frac{10}{3}\right)(1)^2\hat{i} + 2(5)(1)\hat{j} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\]
+2. <strong>कोणीय संवेग:</strong>
+\[\vec{L} = m(\vec{r} \times \vec{v}) = 0.1 \left[ \left(\frac{10}{3}\hat{i} + 5\hat{j}\right) \times (10\hat{i} + 10\hat{j}) \right] = 0.1 \left(\frac{100}{3} - 50\right)\hat{k} = 0.1 \left(-\frac{50}{3}\right)\hat{k} = -\frac{5}{3}\hat{k}\text{ N m s}\]
+3. <strong>बल:</strong>
+\[\vec{a}(t) = 6\alpha t \hat{i} + 2\beta \hat{j} \implies \vec{a}(1) = 6\left(\frac{10}{3}\right)(1)\hat{i} + 2(5)\hat{j} = (20\hat{i} + 10\hat{j})\text{ m s}^{-2}\]
+\[\vec{F} = m\vec{a} = 0.1(20\hat{i} + 10\hat{j}) = (2\hat{i} + \hat{j})\text{ N}\]
+4. <strong>बल आघूर्ण:</strong>
+\[\vec{\tau} = \vec{r} \times \vec{F} = \left(\frac{10}{3}\hat{i} + 5\hat{j}\right) \times (2\hat{i} + \hat{j}) = \left(\frac{10}{3} - 10\right)\hat{k} = -\frac{20}{3}\hat{k}\text{ N m}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\vec{\tau} = \frac{d\vec{L}}{dt}\) से जाँच करने पर: चूँकि \(\vec{L}(t) = m(\alpha t^3\hat{i} + \beta t^2\hat{j}) \times (3\alpha t^2\hat{i} + 2\beta t\hat{j}) = -m\alpha\beta t^4\hat{k}\), अतः \(\frac{d\vec{L}}{dt} = -4m\alpha\beta t^3\hat{k} = -4(0.1)(10/3)(5)(1)\hat{k} = -\frac{20}{3}\hat{k}\text{ N m}\) प्राप्त होता है, जो बल आघूर्ण की पुष्टि करता है। अतः \(\vec{v} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\), \(\vec{L} = -(5/3)\hat{k}\text{ N m s}\), और \(\vec{\tau} = -(20/3)\hat{k}\text{ N m}\) सत्य हैं, जबकि \(\vec{F} = (2\hat{i} + \hat{j})\text{ N}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The velocity \(\vec{v}\) is given by \(\vec{v} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The angular momentum \(\vec{L}\) with respect to the origin is given by \(\vec{L} = -(5/3)\hat{k}\text{ N m s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The force \(\vec{F}\) is given by \(\vec{F} = (\hat{i} + 2\hat{j})\text{ N}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The torque \(\vec{\tau}\) with respect to the origin is given by \(\vec{\tau} = -(20/3)\hat{k}\text{ N m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

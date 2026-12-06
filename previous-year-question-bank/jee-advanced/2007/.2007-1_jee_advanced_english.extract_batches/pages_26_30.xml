@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q57 - Periodicity of indefinite integral of sin squared x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>57. Let \(F(x)\) be an indefinite integral of \(\sin^2 x\).</p><p><strong>STATEMENT-1:</strong> The function \(F(x)\) satisfies \(F(x + \pi) = F(x)\) for all real \(x\).</p><p>because</p><p><strong>STATEMENT-2:</strong> \(\sin^2(x + \pi) = \sin^2 x\) for all real \(x\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>An indefinite integral of a periodic function is not necessarily periodic; it is periodic with period \(T\) if and only if the integral of the function over one full period \([0, T]\) is zero.</p><p><strong>Step 2: Evaluation</strong><br/>Computing the indefinite integral of \(\sin^2 x\):<br/>\[F(x) = \int \sin^2 x\,dx = \int \frac{1 - \cos 2x}{2}\,dx = \frac{x}{2} - \frac{\sin 2x}{4} + C\]<br/>Evaluating \(F(x + \pi) - F(x)\):<br/>\[F(x + \pi) - F(x) = \frac{x + \pi}{2} - \frac{\sin(2x + 2\pi)}{4} - \left(\frac{x}{2} - \frac{\sin 2x}{4}\right) = \frac{\pi}{2} \neq 0\]<br/>Thus, \(F(x + \pi) = F(x)\) is false. Meanwhile, \(\sin(x + \pi) = -\sin x\), so \(\sin^2(x + \pi) = (-\sin x)^2 = \sin^2 x\) is true for all real \(x\).</p><p><strong>Step 3: Final Conclusion</strong><br/>The first claim is false and the second claim is true.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Statement-1 is True, Statement-2 is False</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Statement-1 is False, Statement-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q58 - Sum of first n values of Vr</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(V_r\) denote the sum of the first \(r\) terms of an arithmetic progression (A.P.) whose first term is \(r\) and the common difference is \((2r - 1)\). Let</p><p>\[T_r = V_{r+1} - V_r - 2 \text{ and } Q_r = T_{r+1} - T_r \text{ for } r = 1, 2, \dots\]</p><p>58. The sum \(V_1 + V_2 + \dots + V_n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(V_r\) is the sum of the first \(r\) terms of an A.P. with first term \(a = r\) and common difference \(d = 2r - 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(r\) and \(n\) are positive integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of \(r\) terms of an A.P.: \(S_r = \frac{r}{2}[2a + (r - 1)d]\).<br/>Standard power sums: \(\sum_{r=1}^n r = \frac{n(n+1)}{2}\), \(\sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}\), \(\sum_{r=1}^n r^3 = \frac{n^2(n+1)^2}{4}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing \(V_r\):<br/>\[V_r = \frac{r}{2}\left[2r + (r - 1)(2r - 1)\right] = \frac{r}{2}\left(2r + 2r^2 - 3r + 1\right) = \frac{r}{2}\left(2r^2 - r + 1\right) = r^3 - \frac{r^2}{2} + \frac{r}{2}\]<br/>Summing from \(r = 1\) to \(n\):<br/>\[\sum_{r=1}^n V_r = \sum_{r=1}^n r^3 - \frac{1}{2}\sum_{r=1}^n r^2 + \frac{1}{2}\sum_{r=1}^n r\]<br/>\[= \frac{n^2(n+1)^2}{4} - \frac{n(n+1)(2n+1)}{12} + \frac{n(n+1)}{4}\]<br/>\[= \frac{n(n+1)}{12}\left[3n(n+1) - (2n+1) + 3\right] = \frac{1}{12}n(n+1)(3n^2 + n + 2)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), the formula gives \(\frac{1}{12}(1)(2)(6) = 1 = V_1\). For \(n = 2\), \(V_2 = 2 + 5 = 7\), so \(V_1 + V_2 = 8\), and the formula gives \(\frac{1}{12}(2)(3)(16) = 8\). Thus, the sum is \(\frac{1}{12}n(n+1)(3n^2 + n + 2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{12}n(n + 1)(3n^2 - n + 1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{12}n(n + 1)(3n^2 + n + 2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}n(2n^2 - n + 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{3}(2n^3 - 2n + 3)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q59 - Nature of integer Tr</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(V_r\) denote the sum of the first \(r\) terms of an arithmetic progression (A.P.) whose first term is \(r\) and the common difference is \((2r - 1)\). Let</p><p>\[T_r = V_{r+1} - V_r - 2 \text{ and } Q_r = T_{r+1} - T_r \text{ for } r = 1, 2, \dots\]</p><p>59. \(T_r\) is always</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(V_r = r^3 - \frac{r^2}{2} + \frac{r}{2}\) and \(T_r = V_{r+1} - V_r - 2\) for \(r = 1, 2, \dots\)</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(r\) is a positive integer (\(r \ge 1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Algebraic factorization of \(T_r\) into integer factors greater than \(1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(V_{r+1} - V_r\):<br/>\[V_{r+1} - V_r = \left[(r+1)^3 - r^3\right] - \frac{1}{2}\left[(r+1)^2 - r^2\right] + \frac{1}{2}\left[(r+1) - r\right]\]<br/>\[= (3r^2 + 3r + 1) - \frac{1}{2}(2r + 1) + \frac{1}{2} = 3r^2 + 2r + 1\]<br/>Subtracting \(2\):<br/>\[T_r = (3r^2 + 2r + 1) - 2 = 3r^2 + 2r - 1 = (3r - 1)(r + 1)\]<br/>For every integer \(r \ge 1\), we have \(3r - 1 \ge 2\) and \(r + 1 \ge 2\). Since \(T_r\) is the product of two integers each at least \(2\), \(T_r\) is always composite.</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(r = 1\), \(T_1 = 2 \times 2 = 4\) (even); for \(r = 2\), \(T_2 = 5 \times 3 = 15\) (odd). Thus \(T_r\) is neither always even nor always odd, and is always a composite number.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>an odd number</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>an even number</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>a prime number</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a composite number</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q60 - Arithmetic progression property of Qr</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(V_r\) denote the sum of the first \(r\) terms of an arithmetic progression (A.P.) whose first term is \(r\) and the common difference is \((2r - 1)\). Let</p><p>\[T_r = V_{r+1} - V_r - 2 \text{ and } Q_r = T_{r+1} - T_r \text{ for } r = 1, 2, \dots\]</p><p>60. Which one of the following is a correct statement?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(T_r = 3r^2 + 2r - 1\) and \(Q_r = T_{r+1} - T_r\) for \(r = 1, 2, \dots\)</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(r\) is a positive integer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A sequence \(Q_r\) is an A.P. with common difference \(d\) if \(Q_{r+1} - Q_r = d\) is constant for all \(r\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(Q_r\):<br/>\[Q_r = T_{r+1} - T_r = \left[3(r+1)^2 + 2(r+1) - 1\right] - \left[3r^2 + 2r - 1\right]\]<br/>\[= 3(2r + 1) + 2 = 6r + 5\]<br/>Then:<br/>\[Q_{r+1} - Q_r = \left[6(r+1) + 5\right] - (6r + 5) = 6\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The terms \(Q_1 = 11, Q_2 = 17, Q_3 = 23, \dots\) form an A.P. with common difference \(6\). Thus, \(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference \(6\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference \(5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference \(6\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference \(11\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q_1 = Q_2 = Q_3 = \dots\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q61 - Ratio of areas of triangles PQS and PQR</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the circle \(x^2 + y^2 = 9\) and the parabola \(y^2 = 8x\). They intersect at \(P\) and \(Q\) in the first and the fourth quadrants, respectively. Tangents to the circle at \(P\) and \(Q\) intersect the \(x\)-axis at \(R\) and tangents to the parabola at \(P\) and \(Q\) intersect the \(x\)-axis at \(S\).</p><p>61. The ratio of the areas of the triangles \(PQS\) and \(PQR\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle: \(x^2 + y^2 = 9\).<br/>Parabola: \(y^2 = 8x\).<br/>\(P\) (first quadrant) and \(Q\) (fourth quadrant) are their points of intersection. Tangents to the circle at \(P, Q\) meet the \(x\)-axis at \(R\); tangents to the parabola at \(P, Q\) meet the \(x\)-axis at \(S\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(\triangle PQS\) and \(\triangle PQR\) share the common base \(PQ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Tangent to \(x^2 + y^2 = r^2\) at \((x_1, y_1)\) is \(xx_1 + yy_1 = r^2\).<br/>Tangent to \(y^2 = 4ax\) at \((x_1, y_1)\) is \(yy_1 = 2a(x + x_1)\).<br/>Area of a triangle \(= \frac{1}{2} \times \text{base} \times \text{height}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Solving \(x^2 + 8x = 9 \implies x^2 + 8x - 9 = 0 \implies (x + 9)(x - 1) = 0\). Since \(x \ge 0\) on \(y^2 = 8x\), we get \(x = 1\) and \(y = \pm 2\sqrt{2}\). Thus, \(P = (1, 2\sqrt{2})\) and \(Q = (1, -2\sqrt{2})\).<br/>Tangent to the circle at \(P(1, 2\sqrt{2})\): \(x + 2\sqrt{2}y = 9\). Setting \(y = 0\) gives \(R = (9, 0)\).<br/>Tangent to the parabola at \(P(1, 2\sqrt{2})\): \(2\sqrt{2}y = 4(x + 1)\). Setting \(y = 0\) gives \(S = (-1, 0)\).<br/>The base \(PQ\) lies along the line \(x = 1\). The heights of \(\triangle PQS\) and \(\triangle PQR\) from \(S(-1, 0)\) and \(R(9, 0)\) to \(x = 1\) are \(|1 - (-1)| = 2\) and \(|9 - 1| = 8\), respectively.<br/>\[\frac{\text{Area}(\triangle PQS)}{\text{Area}(\triangle PQR)} = \frac{2}{8} = \frac{1}{4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The ratio of the areas of \(\triangle PQS\) and \(\triangle PQR\) is \(1 : 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 : \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 : 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 : 4\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 : 8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q62 - Circumradius of triangle PRS</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the circle \(x^2 + y^2 = 9\) and the parabola \(y^2 = 8x\). They intersect at \(P\) and \(Q\) in the first and the fourth quadrants, respectively. Tangents to the circle at \(P\) and \(Q\) intersect the \(x\)-axis at \(R\) and tangents to the parabola at \(P\) and \(Q\) intersect the \(x\)-axis at \(S\).</p><p>62. The radius of the circumcircle of the triangle \(PRS\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of \(\triangle PRS\) are \(P(1, 2\sqrt{2})\), \(R(9, 0)\), and \(S(-1, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean distance and circumradius formulas apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Circumradius of a triangle with side lengths \(a, b, c\) and area \(\Delta\):<br/>\[R_{\text{circ}} = \frac{abc}{4\Delta}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the side lengths of \(\triangle PRS\):<br/>\[RS = 9 - (-1) = 10\]<br/>\[PR = \sqrt{(9 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{64 + 8} = \sqrt{72} = 6\sqrt{2}\]<br/>\[PS = \sqrt{(1 - (-1))^2 + (2\sqrt{2} - 0)^2} = \sqrt{4 + 8} = \sqrt{12} = 2\sqrt{3}\]<br/>Compute the area \(\Delta\) of \(\triangle PRS\) with base \(RS = 10\) and height \(2\sqrt{2}\):<br/>\[\Delta = \frac{1}{2} \times 10 \times 2\sqrt{2} = 10\sqrt{2}\]<br/>Compute the circumradius:<br/>\[R_{\text{circ}} = \frac{(6\sqrt{2})(2\sqrt{3})(10)}{4(10\sqrt{2})} = \frac{120\sqrt{6}}{40\sqrt{2}} = 3\sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The circumradius \(3\sqrt{3} \approx 5.196 &gt; \frac{RS}{2} = 5\), which is geometrically valid. The radius of the circumcircle of \(\triangle PRS\) is \(3\sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MCQ_Q63 - Inradius of triangle PQR</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the circle \(x^2 + y^2 = 9\) and the parabola \(y^2 = 8x\). They intersect at \(P\) and \(Q\) in the first and the fourth quadrants, respectively. Tangents to the circle at \(P\) and \(Q\) intersect the \(x\)-axis at \(R\) and tangents to the parabola at \(P\) and \(Q\) intersect the \(x\)-axis at \(S\).</p><p>63. The radius of the incircle of the triangle \(PQR\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of \(\triangle PQR\) are \(P(1, 2\sqrt{2})\), \(Q(1, -2\sqrt{2})\), and \(R(9, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean distance and inradius formulas apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inradius \(r = \frac{\Delta}{s}\), where \(\Delta\) is the area and \(s = \frac{a + b + c}{2}\) is the semi-perimeter.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Side lengths of \(\triangle PQR\):<br/>\[PQ = 2\sqrt{2} - (-2\sqrt{2}) = 4\sqrt{2}\]<br/>\[PR = QR = \sqrt{(9 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{64 + 8} = 6\sqrt{2}\]<br/>Semi-perimeter:<br/>\[s = \frac{4\sqrt{2} + 6\sqrt{2} + 6\sqrt{2}}{2} = 8\sqrt{2}\]<br/>Area of \(\triangle PQR\) (base \(PQ = 4\sqrt{2}\) along \(x = 1\), height \(9 - 1 = 8\)):<br/>\[\Delta = \frac{1}{2} \times 4\sqrt{2} \times 8 = 16\sqrt{2}\]<br/>Inradius:<br/>\[r = \frac{16\sqrt{2}}{8\sqrt{2}} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The inradius \(2\) is positive and less than half the altitude \(8/2 = 4\). The radius of the incircle of \(\triangle PQR\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{8}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MATCHING_Q64 - Homogeneous linear equations and geometric loci</text></name>
+    <questiontext format="html"><text><![CDATA[<p>64. Consider the following linear equations</p><p>\[ax + by + cz = 0\]</p><p>\[bx + cy + az = 0\]</p><p>\[cx + ay + bz = 0\]</p><p>Match the conditions/expressions in Column I with statements in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</td><td>(p) the equations represent planes meeting only at a single point.</td></tr><tr><td>(B) \(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</td><td>(q) the equations represent the line \(x = y = z\).</td></tr><tr><td>(C) \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</td><td>(r) the equations represent identical planes.</td></tr><tr><td>(D) \(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</td><td>(s) the equations represent the whole of the three dimensional space.</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the homogeneous system \(ax + by + cz = 0\), \(bx + cy + az = 0\), \(cx + ay + bz = 0\).</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>The determinant of the coefficient matrix is:<br/>\[\Delta = \begin{vmatrix} a &amp; b &amp; c \\ b &amp; c &amp; a \\ c &amp; a &amp; b \end{vmatrix} = -(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)\]<br/>Also, \(a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]\), which is zero if and only if \(a = b = c\).</p><p><strong>Step 3: Step-by-Step Working</strong><br/>1. When \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\): we have \(a = b = c \neq 0\), so all three equations reduce to \(x + y + z = 0\), representing identical planes.<br/>2. When \(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\): we have \(\Delta = 0\) and \(a, b, c\) are not all equal; adding the equations shows any point with \(x = y = z\) satisfies all three, and the rank is \(2\), so the equations represent the line \(x = y = z\).<br/>3. When \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\): we have \(\Delta \neq 0\), so the system has only the trivial solution \((0, 0, 0)\), representing planes meeting only at a single point.<br/>4. When \(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\): we have \(a = b = c = 0\), so every \((x, y, z) \in \mathbb{R}^3\) satisfies all three equations, representing the whole of three-dimensional space.</p><p><strong>Step 4: Final Answer</strong><br/>The correct matches are: \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca \to \text{r}\); \(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca \to \text{q}\); \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca \to \text{p}\); \(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca \to \text{s}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>(A) \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</p>]]></text>
+      <answer><text>r</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(B) \(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</p>]]></text>
+      <answer><text>q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(C) \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</p>]]></text>
+      <answer><text>p</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(D) \(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MATCHING_Q65 - Functions matched with continuity and differentiability properties</text></name>
+    <questiontext format="html"><text><![CDATA[<p>65. In the following \([x]\) denotes the greatest integer less than or equal to \(x\).</p><p>Match the functions in Column I with the properties in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) \(x|x|\)</td><td>(p) continuous in \((-1, 1)\)</td></tr><tr><td>(B) \(\sqrt{|x|}\)</td><td>(q) differentiable in \((-1, 1)\)</td></tr><tr><td>(C) \(x + [x]\)</td><td>(r) strictly increasing in \((-1, 1)\)</td></tr><tr><td>(D) \(|x - 1| + |x + 1|\)</td><td>(s) not differentiable at least at one point in \((-1, 1)\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>We analyze continuity, differentiability, and monotonicity on the open interval \((-1, 1)\) by writing each function in piecewise form.</p><p><strong>Step 2: Step-by-Step Working</strong><br/>1. \(f(x) = x|x|\): For \(x \in (-1, 0)\), \(f(x) = -x^2\); for \(x \in [0, 1)\), \(f(x) = x^2\). It is continuous on \((-1, 1)\), its derivative \(f'(x) = 2|x|\) exists everywhere on \((-1, 1)\) (including \(f'(0) = 0\)), and since \(f'(x) &gt; 0\) for \(x \neq 0\), it is strictly increasing on \((-1, 1)\).<br/>2. \(f(x) = \sqrt{|x|}\): It is continuous on \((-1, 1)\), decreases on \((-1, 0)\) and increases on \((0, 1)\) (so not strictly increasing), and at \(x = 0\) the right-hand derivative \(\lim_{h \to 0^+} \frac{\sqrt{h}}{h} = +\infty\), so it is not differentiable at \(x = 0\).<br/>3. \(f(x) = x + [x]\): On \((-1, 0)\), \(f(x) = x - 1\); on \([0, 1)\), \(f(x) = x\). It has a jump discontinuity at \(x = 0\) (so it is neither continuous nor differentiable at \(x = 0\)), and since \(f(x) &lt; 0\) on \((-1, 0)\) and \(f(x) \ge 0\) on \([0, 1)\) with positive slope \(1\) on both subintervals, it is strictly increasing on \((-1, 1)\).<br/>4. \(f(x) = |x - 1| + |x + 1|\): For \(x \in (-1, 1)\), \(x - 1 &lt; 0\) and \(x + 1 &gt; 0\), so \(f(x) = (1 - x) + (x + 1) = 2\), a constant function. Hence it is continuous and differentiable on \((-1, 1)\), and not strictly increasing.</p><p><strong>Step 3: Final Answer</strong><br/>The correct matches are: \(x|x| \to \text{p, q, r}\); \(\sqrt{|x|} \to \text{p, s}\); \(x + [x] \to \text{r, s}\); \(|x - 1| + |x + 1| \to \text{p, q}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>(A) \(x|x|\)</p>]]></text>
+      <answer><text>p, q, r</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(B) \(\sqrt{|x|}\)</p>]]></text>
+      <answer><text>p, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(C) \(x + [x]\)</p>]]></text>
+      <answer><text>r, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(D) \(|x - 1| + |x + 1|\)</p>]]></text>
+      <answer><text>p, q</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_MATCHING_Q66 - Definite integrals matched with their values</text></name>
+    <questiontext format="html"><text><![CDATA[<p>66. Match the integrals in Column I with the values in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) \(\int_{-1}^{1} \frac{dx}{1 + x^2}\)</td><td>(p) \(\frac{1}{2} \log\left(\frac{2}{3}\right)\)</td></tr><tr><td>(B) \(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)</td><td>(q) \(2 \log\left(\frac{2}{3}\right)\)</td></tr><tr><td>(C) \(\int_{2}^{3} \frac{dx}{1 - x^2}\)</td><td>(r) \(\frac{\pi}{3}\)</td></tr><tr><td>(D) \(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</td><td>(s) \(\frac{\pi}{2}\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Relevant Formulae and Principles</strong><br/>Standard antiderivatives:<br/>\(\int \frac{dx}{1 + x^2} = \tan^{-1} x\), \(\int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x\), \(\int \frac{dx}{1 - x^2} = \frac{1}{2}\log\left|\frac{1 + x}{1 - x}\right|\), \(\int \frac{dx}{x\sqrt{x^2 - 1}} = \sec^{-1} x\) (for \(x &gt; 1\)).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>1. \(\int_{-1}^{1} \frac{dx}{1 + x^2} = \left[\tan^{-1} x\right]_{-1}^{1} = \frac{\pi}{4} - \left(-\frac{\pi}{4}\right) = \frac{\pi}{2}\).<br/>2. \(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}} = \left[\sin^{-1} x\right]_{0}^{1} = \frac{\pi}{2} - 0 = \frac{\pi}{2}\).<br/>3. \(\int_{2}^{3} \frac{dx}{1 - x^2} = \left[\frac{1}{2}\log\left|\frac{1 + x}{1 - x}\right|\right]_{2}^{3} = \frac{1}{2}\left(\log 2 - \log 3\right) = \frac{1}{2}\log\left(\frac{2}{3}\right)\).<br/>4. \(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}} = \left[\sec^{-1} x\right]_{1}^{2} = \frac{\pi}{3} - 0 = \frac{\pi}{3}\).</p><p><strong>Step 3: Final Answer</strong><br/>The correct matches are: \(\int_{-1}^{1} \frac{dx}{1 + x^2} \to \text{s}\); \(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}} \to \text{s}\); \(\int_{2}^{3} \frac{dx}{1 - x^2} \to \text{p}\); \(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}} \to \text{r}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>(A) \(\int_{-1}^{1} \frac{dx}{1 + x^2}\)</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(B) \(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(C) \(\int_{2}^{3} \frac{dx}{1 - x^2}\)</p>]]></text>
+      <answer><text>p</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(D) \(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</p>]]></text>
+      <answer><text>r</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q01 - Value of differentiable function at e</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f:[1,\infty)\rightarrow\mathbb{R}\) be a differentiable function such that \(f(1)=\frac{1}{3}\) and \(3\int_1^x f(t)\,dt=x f(x)-\frac{x^3}{3}\), \(x\in[1,\infty)\). Let \(e\) denote the base of the natural logarithm. Then the value of \(f(e)\) is</p>
+<hr/>
+<p>मान लीजिए \(f:[1,\infty)\rightarrow\mathbb{R}\) एक अवकलनीय फलन इस प्रकार है कि \(f(1)=\frac{1}{3}\) और \(3\int_1^x f(t)\,dt=x f(x)-\frac{x^3}{3}\), \(x\in[1,\infty)\) है। मान लीजिए \(e\) प्राकृतिक लघुगणक के आधार को दर्शाता है। तब \(f(e)\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a differentiable function \(f:[1,\infty)\rightarrow\mathbb{R}\) satisfying \(f(1)=\frac{1}{3}\) and the integral equation \(3\int_1^x f(t)\,dt=x f(x)-\frac{x^3}{3}\) for all \(x\in[1,\infty)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x\in[1,\infty)\), \(x>0\) throughout the domain, so division by \(x\) or powers of \(x\) is valid, and \(\log_e x\) is well-defined and real.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Fundamental Theorem of Calculus, \(\frac{d}{dx}\int_1^x f(t)\,dt = f(x)\). For a first-order linear differential equation \(\frac{dy}{dx}+P(x)y=Q(x)\), the integrating factor is \(\text{IF}=e^{\int P(x)\,dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides of the given equation with respect to \(x\):<br/>\[3f(x) = f(x) + x f'(x) - x^2\]<br/>Rearranging the terms gives:<br/>\[x f'(x) - 2f(x) = x^2 \implies f'(x) - \frac{2}{x}f(x) = x\]<br/>The integrating factor is:<br/>\[\text{IF} = e^{\int -\frac{2}{x}\,dx} = e^{-2\log_e x} = \frac{1}{x^2}\]<br/>Multiplying the differential equation by \(\frac{1}{x^2}\) yields:<br/>\[\frac{d}{dx}\left(\frac{f(x)}{x^2}\right) = \frac{1}{x}\]<br/>Integrating both sides with respect to \(x\):<br/>\[\frac{f(x)}{x^2} = \log_e x + C\]<br/>Using the initial condition \(f(1)=\frac{1}{3}\):<br/>\[\frac{1/3}{1^2} = \log_e 1 + C \implies C = \frac{1}{3}\]<br/>Thus, \(f(x) = x^2\left(\log_e x + \frac{1}{3}\right)\). Substituting \(x = e\):<br/>\[f(e) = e^2\left(\log_e e + \frac{1}{3}\right) = e^2\left(1 + \frac{1}{3}\right) = \frac{4e^2}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking at \(x=1\): \(f(1)=1^2(0+\frac{1}{3})=\frac{1}{3}\), and \(3\int_1^x t^2(\log_e t + \frac{1}{3})\,dt = x^3\log_e x = x f(x) - \frac{x^3}{3}\), which matches the given equation. Hence, the value of \(f(e)\) is \(\frac{4e^2}{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हमें एक अवकलनीय फलन \(f:[1,\infty)\rightarrow\mathbb{R}\) दिया गया है जो \(f(1)=\frac{1}{3}\) और सभी \(x\in[1,\infty)\) के लिए समाकल समीकरण \(3\int_1^x f(t)\,dt=x f(x)-\frac{x^3}{3}\) को संतुष्ट करता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>चूंकि \(x\in[1,\infty)\), पूरे प्रांत में \(x>0\) है, इसलिए \(x\) या \(x\) की घातों से भाग देना वैध है, और \(\log_e x\) सुपरिभाषित तथा वास्तविक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कलन के मूलभूत प्रमेय के अनुसार, \(\frac{d}{dx}\int_1^x f(t)\,dt = f(x)\) होता है। प्रथम-कोटि रैखिक अवकल समीकरण \(\frac{dy}{dx}+P(x)y=Q(x)\) के लिए समाकलन गुणक \(\text{IF}=e^{\int P(x)\,dx}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए समीकरण के दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर:<br/>\[3f(x) = f(x) + x f'(x) - x^2\]<br/>पदों को व्यवस्थित करने पर:<br/>\[x f'(x) - 2f(x) = x^2 \implies f'(x) - \frac{2}{x}f(x) = x\]<br/>समाकलन गुणक है:<br/>\[\text{IF} = e^{\int -\frac{2}{x}\,dx} = e^{-2\log_e x} = \frac{1}{x^2}\]<br/>अवकल समीकरण को \(\frac{1}{x^2}\) से गुणा करने पर:<br/>\[\frac{d}{dx}\left(\frac{f(x)}{x^2}\right) = \frac{1}{x}\]<br/>दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:<br/>\[\frac{f(x)}{x^2} = \log_e x + C\]<br/>प्रारंभिक शर्त \(f(1)=\frac{1}{3}\) का उपयोग करने पर:<br/>\[\frac{1/3}{1^2} = \log_e 1 + C \implies C = \frac{1}{3}\]<br/>अतः, \(f(x) = x^2\left(\log_e x + \frac{1}{3}\right)\) है। \(x = e\) रखने पर:<br/>\[f(e) = e^2\left(\log_e e + \frac{1}{3}\right) = e^2\left(1 + \frac{1}{3}\right) = \frac{4e^2}{3}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(x=1\) पर जांच करने पर \(f(1)=1^2(0+\frac{1}{3})=\frac{1}{3}\) प्राप्त होता है, और \(3\int_1^x t^2(\log_e t + \frac{1}{3})\,dt = x^3\log_e x = x f(x) - \frac{x^3}{3}\) दिए गए समीकरण से मेल खाता है। अतः, \(f(e)\) का मान \(\frac{4e^2}{3}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{e^2+4}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{\log_e 4+e}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4e^2}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{e^2-4}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q02 - Probability of stopping with head</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an experiment of tossing a coin repeatedly until the outcomes of two consecutive tosses are same. If the probability of a random toss resulting in head is \(\frac{1}{3}\), then the probability that the experiment stops with head is</p>
+<hr/>
+<p>एक सिक्के को तब तक बार-बार उछालने के प्रयोग पर विचार कीजिए जब तक कि दो क्रमागत उछालों के परिणाम समान न आ जाएं। यदि एक यादृच्छिक उछाल में चित आने की प्रायिकता \(\frac{1}{3}\) है, तो प्रयोग के चित पर समाप्त होने की प्रायिकता है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A biased coin is tossed repeatedly until two consecutive tosses yield the same outcome (either HH or TT). The probability of obtaining a head in a single toss is \(P(H) = \frac{1}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Tosses are independent. Therefore, the probability of obtaining a tail in a single toss is \(P(T) = 1 - \frac{1}{3} = \frac{2}{3}\). Let \(p_H\) be the probability that the experiment stops with head given that the previous toss was a head, and \(p_T\) be the probability that it stops with head given that the previous toss was a tail.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the law of total probability, the overall probability \(P\) of stopping with head is:<br/>\[P = P(H)p_H + P(T)p_T\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From state \(H\) (last outcome was head), if the next toss is head (probability \(\frac{1}{3}\)), the experiment stops with head; if the next toss is tail (probability \(\frac{2}{3}\)), we transition to state \(T\):<br/>\[p_H = \frac{1}{3}(1) + \frac{2}{3}p_T\]<br/>From state \(T\) (last outcome was tail), if the next toss is tail (probability \(\frac{2}{3}\)), the experiment stops with tail (probability \(0\) of stopping with head); if the next toss is head (probability \(\frac{1}{3}\)), we transition to state \(H\):<br/>\[p_T = \frac{1}{3}p_H + \frac{2}{3}(0) = \frac{1}{3}p_H\]<br/>Substituting \(p_T = \frac{1}{3}p_H\) into the first equation:<br/>\[p_H = \frac{1}{3} + \frac{2}{9}p_H \implies \frac{7}{9}p_H = \frac{1}{3} \implies p_H = \frac{3}{7}\]<br/>Then \(p_T = \frac{1}{3}\left(\frac{3}{7}\right) = \frac{1}{7}\).<br/>Now, computing the total probability \(P\):<br/>\[P = \frac{1}{3}p_H + \frac{2}{3}p_T = \frac{1}{3}\left(\frac{3}{7}\right) + \frac{2}{3}\left(\frac{1}{7}\right) = \frac{1}{7} + \frac{2}{21} = \frac{5}{21}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(0 < \frac{5}{21} < 1\), and since \(P(H) = \frac{1}{3} < P(T) = \frac{2}{3}\), the probability of stopping with head should be less than \(\frac{1}{2}\). Thus, the probability that the experiment stops with head is \(\frac{5}{21}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>एक अभिनत सिक्के को तब तक बार-बार उछाला जाता है जब तक कि दो क्रमागत उछालों में समान परिणाम (या तो HH या TT) न आ जाए। एक एकल उछाल में चित आने की प्रायिकता \(P(H) = \frac{1}{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>उछाल स्वतंत्र हैं। इसलिए, एक एकल उछाल में पट आने की प्रायिकता \(P(T) = 1 - \frac{1}{3} = \frac{2}{3}\) है। मान लीजिए \(p_H\) इस बात की प्रायिकता है कि प्रयोग चित पर समाप्त होता है जब पिछला उछाल चित था, और \(p_T\) इस बात की प्रायिकता है कि प्रयोग चित पर समाप्त होता है जब पिछला उछाल पट था।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>संपूर्ण प्रायिकता के नियम से, चित पर समाप्त होने की कुल प्रायिकता \(P\) है:<br/>\[P = P(H)p_H + P(T)p_T\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>स्थिति \(H\) (पिछला परिणाम चित) से, यदि अगला उछाल चित आता है (प्रायिकता \(\frac{1}{3}\)), तो प्रयोग चित पर समाप्त हो जाता है; यदि अगला उछाल पट आता है (प्रायिकता \(\frac{2}{3}\)), तो हम स्थिति \(T\) में चले जाते हैं:<br/>\[p_H = \frac{1}{3}(1) + \frac{2}{3}p_T\]<br/>स्थिति \(T\) (पिछला परिणाम पट) से, यदि अगला उछाल पट आता है (प्रायिकता \(\frac{2}{3}\)), तो प्रयोग पट पर समाप्त हो जाता है (चित पर समाप्त होने की प्रायिकता \(0\)); यदि अगला उछाल चित आता है (प्रायिकता \(\frac{1}{3}\)), तो हम स्थिति \(H\) में चले जाते हैं:<br/>\[p_T = \frac{1}{3}p_H + \frac{2}{3}(0) = \frac{1}{3}p_H\]<br/>पहले समीकरण में \(p_T = \frac{1}{3}p_H\) रखने पर:<br/>\[p_H = \frac{1}{3} + \frac{2}{9}p_H \implies \frac{7}{9}p_H = \frac{1}{3} \implies p_H = \frac{3}{7}\]<br/>तब \(p_T = \frac{1}{3}\left(\frac{3}{7}\right) = \frac{1}{7}\) प्राप्त होता है।<br/>अब, कुल प्रायिकता \(P\) की गणना करने पर:<br/>\[P = \frac{1}{3}p_H + \frac{2}{3}p_T = \frac{1}{3}\left(\frac{3}{7}\right) + \frac{2}{3}\left(\frac{1}{7}\right) = \frac{1}{7} + \frac{2}{21} = \frac{5}{21}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(0 < \frac{5}{21} < 1\), और चूंकि \(P(H) = \frac{1}{3} < P(T) = \frac{2}{3}\), इसलिए चित पर समाप्त होने की प्रायिकता \(\frac{1}{2}\) से कम होनी चाहिए। अतः, प्रयोग के चित पर समाप्त होने की प्रायिकता \(\frac{5}{21}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{21}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{4}{21}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{2}{7}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q03 - Sum of solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any \(y\in\mathbb{R}\), let \(\cot^{-1}(y)\in(0,\pi)\) and \(\tan^{-1}(y)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\). Then the sum of all the solutions of the equation \(\tan^{-1}\left(\frac{6y}{9-y^2}\right)+\cot^{-1}\left(\frac{9-y^2}{6y}\right)=\frac{2\pi}{3}\) for \(0<|y|<3\), is equal to</p>
+<hr/>
+<p>किसी भी \(y\in\mathbb{R}\) के लिए, मान लीजिए \(\cot^{-1}(y)\in(0,\pi)\) और \(\tan^{-1}(y)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\) है। तब \(0<|y|<3\) के लिए समीकरण \(\tan^{-1}\left(\frac{6y}{9-y^2}\right)+\cot^{-1}\left(\frac{9-y^2}{6y}\right)=\frac{2\pi}{3}\) के सभी हलों का योग बराबर है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\cot^{-1}(y)\in(0,\pi)\), \(\tan^{-1}(y)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\), and the equation \(\tan^{-1}\left(\frac{6y}{9-y^2}\right)+\cot^{-1}\left(\frac{9-y^2}{6y}\right)=\frac{2\pi}{3}\) for \(0<|y|<3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0<|y|<3\), we have \(9-y^2 > 0\). Let \(t = \frac{6y}{9-y^2}\). The sign of \(t\) is the same as the sign of \(y\). We consider two cases: \(y \in (0, 3)\) (so \(t > 0\)) and \(y \in (-3, 0)\) (so \(t < 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the principal value branches \(\cot^{-1}(\cdot)\in(0,\pi)\) and \(\tan^{-1}(\cdot)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\):<br/>- If \(t > 0\), \(\cot^{-1}\left(\frac{1}{t}\right) = \tan^{-1}(t)\).<br/>- If \(t < 0\), \(\cot^{-1}\left(\frac{1}{t}\right) = \pi + \tan^{-1}(t)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Case 1: \(0 < y < 3\) (\(t > 0\))</strong><br/>The equation becomes:<br/>\[2\tan^{-1}\left(\frac{6y}{9-y^2}\right) = \frac{2\pi}{3} \implies \tan^{-1}\left(\frac{6y}{9-y^2}\right) = \frac{\pi}{3}\]<br/>Taking \(\tan\) on both sides:<br/>\[\frac{6y}{9-y^2} = \sqrt{3} \implies \sqrt{3}y^2 + 6y - 9\sqrt{3} = 0 \implies y^2 + 2\sqrt{3}y - 9 = 0\]<br/>Solving the quadratic equation:<br/>\[y = \frac{-2\sqrt{3} \pm \sqrt{12 + 36}}{2} = -\sqrt{3} \pm 2\sqrt{3}\]<br/>Since \(0 < y < 3\), only \(y_1 = \sqrt{3}\) is valid.<br/><br/><strong>Case 2: \(-3 < y < 0\) (\(t < 0\))</strong><br/>The equation becomes:<br/>\[\tan^{-1}(t) + \pi + \tan^{-1}(t) = \frac{2\pi}{3} \implies 2\tan^{-1}(t) = -\frac{\pi}{3} \implies \tan^{-1}(t) = -\frac{\pi}{6}\]<br/>Taking \(\tan\) on both sides:<br/>\[\frac{6y}{9-y^2} = -\frac{1}{\sqrt{3}} \implies y^2 - 6\sqrt{3}y - 9 = 0\]<br/>Solving the quadratic equation:<br/>\[y = \frac{6\sqrt{3} \pm \sqrt{108 + 36}}{2} = 3\sqrt{3} \pm 6\]<br/>Since \(-3 < y < 0\) and \(3\sqrt{3} \approx 5.196\), only \(y_2 = 3\sqrt{3} - 6\) is valid (as \(3\sqrt{3}-6 \approx -0.804 \in (-3,0)\)).<br/><br/>Adding the valid solutions:<br/>\[y_1 + y_2 = \sqrt{3} + (3\sqrt{3} - 6) = 4\sqrt{3} - 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(y_1 = \sqrt{3} \in (0, 3)\) and \(y_2 = 3\sqrt{3}-6 \in (-3, 0)\) satisfy the domain condition \(0 < |y| < 3\). Hence, the sum of all the solutions is \(4\sqrt{3} - 6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हमें \(\cot^{-1}(y)\in(0,\pi)\), \(\tan^{-1}(y)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\), और \(0<|y|<3\) के लिए समीकरण \(\tan^{-1}\left(\frac{6y}{9-y^2}\right)+\cot^{-1}\left(\frac{9-y^2}{6y}\right)=\frac{2\pi}{3}\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>चूंकि \(0<|y|<3\), इसलिए \(9-y^2 > 0\) है। मान लीजिए \(t = \frac{6y}{9-y^2}\) है। \(t\) का चिह्न \(y\) के चिह्न के समान है। हम दो स्थितियों पर विचार करते हैं: \(y \in (0, 3)\) (ताकि \(t > 0\)) और \(y \in (-3, 0)\) (ताकि \(t < 0\))।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>मुख्य मान शाखाओं \(\cot^{-1}(\cdot)\in(0,\pi)\) और \(\tan^{-1}(\cdot)\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)\) के लिए:<br/>- यदि \(t > 0\), तो \(\cot^{-1}\left(\frac{1}{t}\right) = \tan^{-1}(t)\) होता है।<br/>- यदि \(t < 0\), तो \(\cot^{-1}\left(\frac{1}{t}\right) = \pi + \tan^{-1}(t)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>स्थिति 1: \(0 < y < 3\) (\(t > 0\))</strong><br/>समीकरण बन जाता है:<br/>\[2\tan^{-1}\left(\frac{6y}{9-y^2}\right) = \frac{2\pi}{3} \implies \tan^{-1}\left(\frac{6y}{9-y^2}\right) = \frac{\pi}{3}\]<br/>दोनों पक्षों का \(\tan\) लेने पर:<br/>\[\frac{6y}{9-y^2} = \sqrt{3} \implies \sqrt{3}y^2 + 6y - 9\sqrt{3} = 0 \implies y^2 + 2\sqrt{3}y - 9 = 0\]<br/>द्विघात समीकरण को हल करने पर:<br/>\[y = \frac{-2\sqrt{3} \pm \sqrt{12 + 36}}{2} = -\sqrt{3} \pm 2\sqrt{3}\]<br/>चूंकि \(0 < y < 3\), केवल \(y_1 = \sqrt{3}\) मान्य है।<br/><br/><strong>स्थिति 2: \(-3 < y < 0\) (\(t < 0\))</strong><br/>समीकरण बन जाता है:<br/>\[\tan^{-1}(t) + \pi + \tan^{-1}(t) = \frac{2\pi}{3} \implies 2\tan^{-1}(t) = -\frac{\pi}{3} \implies \tan^{-1}(t) = -\frac{\pi}{6}\]<br/>दोनों पक्षों का \(\tan\) लेने पर:<br/>\[\frac{6y}{9-y^2} = -\frac{1}{\sqrt{3}} \implies y^2 - 6\sqrt{3}y - 9 = 0\]<br/>द्विघात समीकरण को हल करने पर:<br/>\[y = \frac{6\sqrt{3} \pm \sqrt{108 + 36}}{2} = 3\sqrt{3} \pm 6\]<br/>चूंकि \(-3 < y < 0\) और \(3\sqrt{3} \approx 5.196\), केवल \(y_2 = 3\sqrt{3} - 6\) मान्य है (क्योंकि \(3\sqrt{3}-6 \approx -0.804 \in (-3,0)\))।<br/><br/>मान्य हलों को जोड़ने पर:<br/>\[y_1 + y_2 = \sqrt{3} + (3\sqrt{3} - 6) = 4\sqrt{3} - 6\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>दोनों मान \(y_1 = \sqrt{3} \in (0, 3)\) और \(y_2 = 3\sqrt{3}-6 \in (-3, 0)\) प्रांत की शर्त \(0 < |y| < 3\) को संतुष्ट करते हैं। अतः, सभी हलों का योग \(4\sqrt{3} - 6\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(2\sqrt{3}-3\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(3-2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\sqrt{3}-6\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(6-4\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION1_Q04 - Coplanarity and section formula for vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the position vectors of the points \(P, Q, R\) and \(S\) be \(\vec{a} = \hat{i} + 2\hat{j} - 5\hat{k}\), \(\vec{b} = 3\hat{i} + 6\hat{j} + 3\hat{k}\), \(\vec{c} = \frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\) and \(\vec{d} = 2\hat{i} + \hat{j} + \hat{k}\), respectively. Then which of the following statements is true?</p>
+<hr/>
+<p>मान लीजिए बिंदुओं \(P, Q, R\) और \(S\) के स्थिति सदिश क्रमशः \(\vec{a} = \hat{i} + 2\hat{j} - 5\hat{k}\), \(\vec{b} = 3\hat{i} + 6\hat{j} + 3\hat{k}\), \(\vec{c} = \frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\) और \(\vec{d} = 2\hat{i} + \hat{j} + \hat{k}\) हैं। तब निम्नलिखित में से कौन-सा कथन सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vectors of points \(P, Q, R, S\) are:<br/>\(\vec{a} = \hat{i} + 2\hat{j} - 5\hat{k}\), \(\vec{b} = 3\hat{i} + 6\hat{j} + 3\hat{k}\), \(\vec{c} = \frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\), and \(\vec{d} = 2\hat{i} + \hat{j} + \hat{k}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard Cartesian vector operations in \(\mathbb{R}^3\). If a point \(X\) with position vector \(\vec{x}\) divides \(PR\) internally in the ratio \(m:n\) (\(m,n > 0\)), then \(\vec{x} = \frac{m\vec{c} + n\vec{a}}{m+n}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Four points \(P, Q, R, S\) are coplanar if and only if \([\vec{b}-\vec{a}\ \ \vec{c}-\vec{a}\ \ \vec{d}-\vec{a}] = 0\).<br/>2. Section formula for internal division of \(PR\) in ratio \(m:n\): \(\vec{x} = \frac{m\vec{c}+n\vec{a}}{m+n}\).<br/>3. Cross product magnitude squared: \(|\vec{b}\times\vec{d}|^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(\vec{x} = \frac{\vec{b} + 2\vec{d}}{3}\):<br/>\[\vec{x} = \frac{(3\hat{i} + 6\hat{j} + 3\hat{k}) + 2(2\hat{i} + \hat{j} + \hat{k})}{3} = \frac{7\hat{i} + 8\hat{j} + 5\hat{k}}{3}\]<br/>Now check the point dividing \(PR\) internally in the ratio \(5:4\):<br/>\[\frac{5\vec{c} + 4\vec{a}}{5 + 4} = \frac{5\left(\frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\right) + 4(\hat{i} + 2\hat{j} - 5\hat{k})}{9} = \frac{(17+4)\hat{i} + (16+8)\hat{j} + (35-20)\hat{k}}{9} = \frac{21\hat{i} + 24\hat{j} + 15\hat{k}}{9} = \frac{7\hat{i} + 8\hat{j} + 5\hat{k}}{3}\]<br/>This matches \(\frac{\vec{b} + 2\vec{d}}{3}\) exactly.<br/><br/>We can also verify the other properties:<br/>- Coplanarity: \(\vec{b}-\vec{a} = (2, 4, 8)\), \(\vec{c}-\vec{a} = \left(\frac{12}{5}, \frac{6}{5}, 12\right)\), \(\vec{d}-\vec{a} = (1, -1, 6)\). Since \(\frac{5\vec{c}+4\vec{a}}{9} = \frac{\vec{b}+2\vec{d}}{3}\), we have \(5\vec{c} + 4\vec{a} - 3\vec{b} - 6\vec{d} = \vec{0}\) with sum of coefficients \(5+4-3-6=0\), proving that \(P, Q, R, S\) are coplanar.<br/>- Magnitude of \(\vec{b}\times\vec{d}\): \(\vec{b}\times\vec{d} = (6-3)\hat{i} - (3-6)\hat{j} + (3-12)\hat{k} = 3\hat{i} + 3\hat{j} - 9\hat{k}\), so \(|\vec{b}\times\vec{d}|^2 = 9 + 9 + 81 = 99 \neq 95\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every component of \(\frac{\vec{b}+2\vec{d}}{3}\) equals the corresponding component of \(\frac{5\vec{c}+4\vec{a}}{9}\). Therefore, \(\frac{\vec{b} + 2\vec{d}}{3}\) is the position vector of a point which divides \(PR\) internally in the ratio \(5 : 4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>बिंदुओं \(P, Q, R, S\) के स्थिति सदिश हैं:<br/>\(\vec{a} = \hat{i} + 2\hat{j} - 5\hat{k}\), \(\vec{b} = 3\hat{i} + 6\hat{j} + 3\hat{k}\), \(\vec{c} = \frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\), और \(\vec{d} = 2\hat{i} + \hat{j} + \hat{k}\)।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हम \(\mathbb{R}^3\) में मानक कार्तीय सदिश संक्रियाओं का उपयोग करते हैं। यदि स्थिति सदिश \(\vec{x}\) वाला बिंदु \(X\) रेखाखंड \(PR\) को \(m:n\) (\(m,n > 0\)) के अनुपात में अंतः विभाजित करता है, तो \(\vec{x} = \frac{m\vec{c} + n\vec{a}}{m+n}\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. चार बिंदु \(P, Q, R, S\) समतलीय होते हैं यदि और केवल यदि \([\vec{b}-\vec{a}\ \ \vec{c}-\vec{a}\ \ \vec{d}-\vec{a}] = 0\) हो।<br/>2. \(PR\) को \(m:n\) के अनुपात में अंतः विभाजित करने का सूत्र: \(\vec{x} = \frac{m\vec{c}+n\vec{a}}{m+n}\)।<br/>3. सदिश गुणनफल के परिमाण का वर्ग: \(|\vec{b}\times\vec{d}|^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सबसे पहले, \(\vec{x} = \frac{\vec{b} + 2\vec{d}}{3}\) की गणना करते हैं:<br/>\[\vec{x} = \frac{(3\hat{i} + 6\hat{j} + 3\hat{k}) + 2(2\hat{i} + \hat{j} + \hat{k})}{3} = \frac{7\hat{i} + 8\hat{j} + 5\hat{k}}{3}\]<br/>अब \(PR\) को \(5:4\) के अनुपात में अंतः विभाजित करने वाले बिंदु की जांच करते हैं:<br/>\[\frac{5\vec{c} + 4\vec{a}}{5 + 4} = \frac{5\left(\frac{17}{5}\hat{i} + \frac{16}{5}\hat{j} + 7\hat{k}\right) + 4(\hat{i} + 2\hat{j} - 5\hat{k})}{9} = \frac{(17+4)\hat{i} + (16+8)\hat{j} + (35-20)\hat{k}}{9} = \frac{21\hat{i} + 24\hat{j} + 15\hat{k}}{9} = \frac{7\hat{i} + 8\hat{j} + 5\hat{k}}{3}\]<br/>यह \(\frac{\vec{b} + 2\vec{d}}{3}\) से पूर्णतः मेल खाता है।<br/><br/>हम अन्य गुणों की भी जांच कर सकते हैं:<br/>- समतलीयता: चूंकि \(\frac{5\vec{c}+4\vec{a}}{9} = \frac{\vec{b}+2\vec{d}}{3}\), हमें \(5\vec{c} + 4\vec{a} - 3\vec{b} - 6\vec{d} = \vec{0}\) प्राप्त होता है जहाँ गुणांकों का योग \(5+4-3-6=0\) है, जो सिद्ध करता है कि \(P, Q, R, S\) समतलीय हैं।<br/>- \(\vec{b}\times\vec{d}\) का परिमाण: \(\vec{b}\times\vec{d} = (6-3)\hat{i} - (3-6)\hat{j} + (3-12)\hat{k} = 3\hat{i} + 3\hat{j} - 9\hat{k}\), इसलिए \(|\vec{b}\times\vec{d}|^2 = 9 + 9 + 81 = 99 \neq 95\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(\frac{\vec{b}+2\vec{d}}{3}\) का प्रत्येक घटक \(\frac{5\vec{c}+4\vec{a}}{9}\) के संगत घटक के बराबर है। अतः, \(\frac{\vec{b} + 2\vec{d}}{3}\) उस बिंदु का स्थिति सदिश है जो \(PR\) को \(5 : 4\) के अनुपात में अंतः विभाजित करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>The points \(P, Q, R\) and \(S\) are NOT coplanar</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\vec{b} + 2\vec{d}}{3}\) is the position vector of a point which divides \(PR\) internally in the ratio 5 : 4</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{\vec{b} + 2\vec{d}}{3}\) is the position vector of a point which divides \(PR\) externally in the ratio 5 : 4</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>The square of the magnitude of the vector \(\vec{b} \times \vec{d}\) is 95</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q05 - Properties of given three by three matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(M = (a_{ij})\), \(i, j \in \{1, 2, 3\}\), be the \(3 \times 3\) matrix such that \(a_{ij} = 1\) if \(j + 1\) is divisible by \(i\), otherwise \(a_{ij} = 0\). Then which of the following statements is(are) true?</p>
+<hr/>
+<p>मान लीजिए \(M = (a_{ij})\), \(i, j \in \{1, 2, 3\}\), एक \(3 \times 3\) आव्यूह इस प्रकार है कि \(a_{ij} = 1\) यदि \(j + 1\), \(i\) से विभाज्य है, अन्यथा \(a_{ij} = 0\) है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = (a_{ij})\) is a \(3 \times 3\) matrix with \(i, j \in \{1, 2, 3\}\) defined by \(a_{ij} = 1\) if \(i \mid (j+1)\), and \(a_{ij} = 0\) otherwise.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(i\) represents the row index and \(j\) represents the column index. Standard matrix multiplication and determinant rules over \(\mathbb{R}\) apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- A square matrix \(A\) is invertible if and only if \(\det(A) \neq 0\).<br/>- A nonzero vector \(X\) satisfying \(MX = \lambda X\) exists if and only if \(\lambda\) is an eigenvalue of \(M\), i.e., \(\det(M - \lambda I) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Constructing the matrix \(M\):<br/>- For \(i=1\): \(1\) divides \(2, 3, 4\), so \(a_{11}=1, a_{12}=1, a_{13}=1\).<br/>- For \(i=2\): \(2\) divides \(2\) and \(4\) (for \(j=1,3\)), not \(3\), so \(a_{21}=1, a_{22}=0, a_{23}=1\).<br/>- For \(i=3\): \(3\) divides \(3\) (for \(j=2\)), not \(2\) or \(4\), so \(a_{31}=0, a_{32}=1, a_{33}=0\).<br/>Thus:<br/>\[M = \begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\]<br/>Notice that the first row is the sum of the second and third rows (\(R_1 = R_2 + R_3\)). Therefore, \(\det(M) = 0\), which means \(M\) is not invertible, and the homogeneous system \(MX = \mathbf{0}\) has nontrivial solutions, so \(\{X \in \mathbb{R}^3 : MX = \mathbf{0}\} \neq \{\mathbf{0}\}\).<br/><br/>Next, find the characteristic polynomial \(\det(M - \lambda I)\):<br/>\[\det\begin{pmatrix} 1-\lambda & 1 & 1 \\ 1 & -\lambda & 1 \\ 0 & 1 & -\lambda \end{pmatrix} = (1-\lambda)(\lambda^2 - 1) - 1(-\lambda) + 1(1) = -\lambda^3 + \lambda^2 + 2\lambda = -\lambda(\lambda - 2)(\lambda + 1)\]<br/>The eigenvalues of \(M\) are \(\lambda = 0, -1, 2\).<br/>- Since \(\lambda = -1\) is an eigenvalue, there exists a nonzero column matrix \(\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}\) such that \(M\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} = \begin{pmatrix} -a_1 \\ -a_2 \\ -a_3 \end{pmatrix}\) (for example, \(\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix}\)).<br/>- Since \(\lambda = 2\) is an eigenvalue, \(\det(M - 2I) = 0\), so \(M - 2I\) is not invertible.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(\begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} = \begin{pmatrix} 0 \\ -1 \\ 1 \end{pmatrix} = -\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix}\) and \(\begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}\). Thus, the true statements are that there exists a nonzero column matrix satisfying \(MX = -X\) and that \(\{X \in \mathbb{R}^3 : MX = \mathbf{0}\} \neq \{\mathbf{0}\}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(M = (a_{ij})\) एक \(3 \times 3\) आव्यूह है जहाँ \(i, j \in \{1, 2, 3\}\) और \(a_{ij} = 1\) यदि \(i \mid (j+1)\), अन्यथा \(a_{ij} = 0\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>यहाँ \(i\) पंक्ति सूचकांक और \(j\) स्तंभ सूचकांक को दर्शाता है। \(\mathbb{R}\) पर मानक आव्यूह गुणन और सारणिक नियम लागू होते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>- एक वर्ग आव्यूह \(A\) व्युत्क्रमणीय होता है यदि और केवल यदि \(\det(A) \neq 0\) हो।<br/>- \(MX = \lambda X\) को संतुष्ट करने वाला एक शून्येतर सदिश \(X\) विद्यमान होता है यदि और केवल यदि \(\lambda\), \(M\) का एक अभिलक्षणिक मान (eigenvalue) हो, अर्थात \(\det(M - \lambda I) = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>आव्यूह \(M\) की रचना करने पर:<br/>- \(i=1\) के लिए: \(1\), \(2, 3, 4\) को विभाजित करता है, इसलिए \(a_{11}=1, a_{12}=1, a_{13}=1\)।<br/>- \(i=2\) के लिए: \(2\), \(2\) और \(4\) (\(j=1,3\) के लिए) को विभाजित करता है, \(3\) को नहीं, इसलिए \(a_{21}=1, a_{22}=0, a_{23}=1\)।<br/>- \(i=3\) के लिए: \(3\), \(3\) (\(j=2\) के लिए) को विभाजित करता है, \(2\) या \(4\) को नहीं, इसलिए \(a_{31}=0, a_{32}=1, a_{33}=0\)।<br/>अतः:<br/>\[M = \begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\]<br/>ध्यान दें कि पहली पंक्ति दूसरी और तीसरी पंक्ति का योग है (\(R_1 = R_2 + R_3\))। इसलिए, \(\det(M) = 0\), जिसका अर्थ है कि \(M\) व्युत्क्रमणीय नहीं है, और समघात निकाय \(MX = \mathbf{0}\) के अतुच्छ हल हैं, अतः \(\{X \in \mathbb{R}^3 : MX = \mathbf{0}\} \neq \{\mathbf{0}\}\)।<br/><br/>अगला, अभिलक्षणिक बहुपद \(\det(M - \lambda I)\) ज्ञात करते हैं:<br/>\[\det\begin{pmatrix} 1-\lambda & 1 & 1 \\ 1 & -\lambda & 1 \\ 0 & 1 & -\lambda \end{pmatrix} = (1-\lambda)(\lambda^2 - 1) - 1(-\lambda) + 1(1) = -\lambda^3 + \lambda^2 + 2\lambda = -\lambda(\lambda - 2)(\lambda + 1)\]<br/>\(M\) के अभिलक्षणिक मान \(\lambda = 0, -1, 2\) हैं।<br/>- चूंकि \(\lambda = -1\) एक अभिलक्षणिक मान है, इसलिए एक शून्येतर स्तंभ आव्यूह \(\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}\) का अस्तित्व है ताकि \(M\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} = \begin{pmatrix} -a_1 \\ -a_2 \\ -a_3 \end{pmatrix}\) (उदाहरण के लिए, \(\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix}\))।<br/>- चूंकि \(\lambda = 2\) एक अभिलक्षणिक मान है, इसलिए \(\det(M - 2I) = 0\), अतः \(M - 2I\) व्युत्क्रमणीय नहीं है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>जांच करने पर \(\begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix} = \begin{pmatrix} 0 \\ -1 \\ 1 \end{pmatrix} = -\begin{pmatrix} 0 \\ 1 \\ -1 \end{pmatrix}\) और \(\begin{pmatrix} 1 & 1 & 1 \\ 1 & 0 & 1 \\ 0 & 1 & 0 \end{pmatrix}\begin{pmatrix} 1 \\ 0 \\ -1 \end{pmatrix} = \begin{pmatrix} 0 \\ 0 \\ 0 \end{pmatrix}\) प्राप्त होता है। अतः, सत्य कथन ये हैं कि \(MX = -X\) को संतुष्ट करने वाला एक शून्येतर स्तंभ आव्यूह विद्यमान है और \(\{X \in \mathbb{R}^3 : MX = \mathbf{0}\} \neq \{\mathbf{0}\}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(M\) is invertible</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There exists a nonzero column matrix \(\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix}\) such that \(M\begin{pmatrix} a_1 \\ a_2 \\ a_3 \end{pmatrix} = \begin{pmatrix} -a_1 \\ -a_2 \\ -a_3 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The set \(\{X\in \mathbb{R}^3:MX = \mathbf{0}\} \neq \{\mathbf{0}\}\), where \(\mathbf{0} = \begin{pmatrix} 0\\ 0\\ 0 \end{pmatrix}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The matrix \((M - 2I)\) is invertible, where \(I\) is the \(3\times 3\) identity matrix</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q06 - Continuity differentiability and minimum of piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : (0, 1) \to \mathbb{R}\) be the function defined as \(f(x) = [4x]\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\), where \([x]\) denotes the greatest integer less than or equal to \(x\). Then which of the following statements is(are) true?</p>
+<hr/>
+<p>मान लीजिए \(f : (0, 1) \to \mathbb{R}\) एक फलन है जो \(f(x) = [4x]\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\) के रूप में परिभाषित है, जहाँ \([x]\), \(x\) से छोटे या बराबर महत्तम पूर्णांक को दर्शाता है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function is \(f : (0, 1) \to \mathbb{R}\) defined by \(f(x) = [4x]\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in (0, 1)\), \(4x \in (0, 4)\), so \([4x]\) takes integer values \(0, 1, 2, 3\) with potential jumps at \(x = \frac{1}{4}, \frac{1}{2}, \frac{3}{4}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- A function is continuous at \(c\) if \(\lim_{x\to c^-} f(x) = \lim_{x\to c^+} f(x) = f(c)\).<br/>- A continuous function is differentiable at \(c\) if \(f'(c^-) = f'(c^+)\).<br/>- Local extrema on an open interval occur at critical points where \(f'(x) = 0\) or at points of non-differentiability.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Writing \(f(x)\) piecewise on \((0, 1)\):<br/>\[f(x) = \begin{cases} 0, & 0 < x < \frac{1}{4} \\ \left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right), & \frac{1}{4} \le x < \frac{1}{2} \\ 2\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right), & \frac{1}{2} \le x < \frac{3}{4} \\ 3\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right), & \frac{3}{4} \le x < 1 \end{cases}\]<br/>1. <strong>At \(x = \frac{1}{4}\):</strong> \(f\left(\frac{1}{4}^-\right) = 0 = f\left(\frac{1}{4}^+\right) = f\left(\frac{1}{4}\right)\), so \(f\) is continuous. Also, \(f'\left(\frac{1}{4}^-\right) = 0\) and \(f'\left(\frac{1}{4}^+\right) = \left[2\left(x-\frac{1}{4}\right)\left(x-\frac{1}{2}\right) + \left(x-\frac{1}{4}\right)^2\right]_{x=1/4} = 0\), so \(f\) is differentiable at \(x = \frac{1}{4}\).<br/>2. <strong>At \(x = \frac{1}{2}\):</strong> \(f\left(\frac{1}{2}^-\right) = 0 = f\left(\frac{1}{2}^+\right) = f\left(\frac{1}{2}\right)\), so \(f\) is continuous. However, \(f'\left(\frac{1}{2}^-\right) = \left(\frac{1}{2} - \frac{1}{4}\right)^2 = \frac{1}{16}\), while \(f'\left(\frac{1}{2}^+\right) = 2\left(\frac{1}{2} - \frac{1}{4}\right)^2 = \frac{1}{8}\). Since \(\frac{1}{16} \neq \frac{1}{8}\), \(f\) is continuous but NOT differentiable at \(x = \frac{1}{2}\).<br/>3. <strong>At \(x = \frac{3}{4}\):</strong> \(f\left(\frac{3}{4}^-\right) = 2\left(\frac{1}{2}\right)^2\left(\frac{1}{4}\right) = \frac{1}{8}\), while \(f\left(\frac{3}{4}^+\right) = 3\left(\frac{1}{2}\right)^2\left(\frac{1}{4}\right) = \frac{3}{16}\). Thus \(f\) is discontinuous (and hence not differentiable) at \(x = \frac{3}{4}\).<br/><br/>Therefore, \(f\) is discontinuous at exactly one point (\(x = \frac{3}{4}\)), continuous but not differentiable at exactly one point (\(x = \frac{1}{2}\)), and not differentiable at exactly two points in \((0, 1)\).<br/><br/>4. <strong>Minimum value of \(f\):</strong><br/>For \(x \in \left(0, \frac{1}{4}\right)\), \(f(x) = 0\). For \(x \in \left[\frac{1}{2}, 1\right)\), \(f(x) \ge 0\). For \(x \in \left(\frac{1}{4}, \frac{1}{2}\right)\), \(f(x) < 0\). Setting \(f'(x) = 0\) on \(\left(\frac{1}{4}, \frac{1}{2}\right)\):<br/>\[\left(x - \frac{1}{4}\right)\left(3x - \frac{5}{4}\right) = 0 \implies x = \frac{5}{12}\]<br/>At \(x = \frac{5}{12}\):<br/>\[f\left(\frac{5}{12}\right) = \left(\frac{5}{12} - \frac{1}{4}\right)^2\left(\frac{5}{12} - \frac{1}{2}\right) = \left(\frac{1}{6}\right)^2\left(-\frac{1}{12}\right) = -\frac{1}{432} \neq -\frac{1}{512}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are that \(f\) is discontinuous at exactly one point in \((0, 1)\) and that there is exactly one point in \((0, 1)\) where \(f\) is continuous but not differentiable.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>फलन \(f : (0, 1) \to \mathbb{R}\) को \(f(x) = [4x]\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right)\) द्वारा परिभाषित किया गया है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(x \in (0, 1)\) के लिए \(4x \in (0, 4)\) है, इसलिए \([4x]\) पूर्णांक मान \(0, 1, 2, 3\) लेता है जिसमें संभावित विच्छिन्नता बिंदु \(x = \frac{1}{4}, \frac{1}{2}, \frac{3}{4}\) हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>- कोई फलन \(c\) पर संतत होता है यदि \(\lim_{x\to c^-} f(x) = \lim_{x\to c^+} f(x) = f(c)\) हो।<br/>- कोई संतत फलन \(c\) पर अवकलनीय होता है यदि \(f'(c^-) = f'(c^+)\) हो।<br/>- खुले अंतराल पर स्थानीय चरम मान क्रांतिक बिंदुओं (\(f'(x)=0\)) या अनवकलनीयता बिंदुओं पर प्राप्त होते हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\((0, 1)\) पर \(f(x)\) को खंडशः लिखने पर:<br/>\[f(x) = \begin{cases} 0, & 0 < x < \frac{1}{4} \\ \left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right), & \frac{1}{4} \le x < \frac{1}{2} \\ 2\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right), & \frac{1}{2} \le x < \frac{3}{4} \\ 3\left(x - \frac{1}{4}\right)^2\left(x - \frac{1}{2}\right), & \frac{3}{4} \le x < 1 \end{cases}\]<br/>1. <strong>\(x = \frac{1}{4}\) पर:</strong> \(f\left(\frac{1}{4}^-\right) = 0 = f\left(\frac{1}{4}^+\right) = f\left(\frac{1}{4}\right)\), इसलिए \(f\) संतत है। साथ ही, \(f'\left(\frac{1}{4}^-\right) = 0\) और \(f'\left(\frac{1}{4}^+\right) = \left[2\left(x-\frac{1}{4}\right)\left(x-\frac{1}{2}\right) + \left(x-\frac{1}{4}\right)^2\right]_{x=1/4} = 0\), इसलिए \(f\), \(x = \frac{1}{4}\) पर अवकलनीय है।<br/>2. <strong>\(x = \frac{1}{2}\) पर:</strong> \(f\left(\frac{1}{2}^-\right) = 0 = f\left(\frac{1}{2}^+\right) = f\left(\frac{1}{2}\right)\), इसलिए \(f\) संतत है। परंतु \(f'\left(\frac{1}{2}^-\right) = \left(\frac{1}{2} - \frac{1}{4}\right)^2 = \frac{1}{16}\), जबकि \(f'\left(\frac{1}{2}^+\right) = 2\left(\frac{1}{2} - \frac{1}{4}\right)^2 = \frac{1}{8}\)। चूंकि \(\frac{1}{16} \neq \frac{1}{8}\), \(f\), \(x = \frac{1}{2}\) पर संतत है लेकिन अवकलनीय नहीं है।<br/>3. <strong>\(x = \frac{3}{4}\) पर:</strong> \(f\left(\frac{3}{4}^-\right) = 2\left(\frac{1}{2}\right)^2\left(\frac{1}{4}\right) = \frac{1}{8}\), जबकि \(f\left(\frac{3}{4}^+\right) = 3\left(\frac{1}{2}\right)^2\left(\frac{1}{4}\right) = \frac{3}{16}\)। अतः \(f\), \(x = \frac{3}{4}\) पर असंतत (और इसलिए अनवकलनीय) है।<br/><br/>इस प्रकार, \(f\) ठीक एक बिंदु (\(x = \frac{3}{4}\)) पर असंतत है, ठीक एक बिंदु (\(x = \frac{1}{2}\)) पर संतत है परंतु अवकलनीय नहीं है, और \((0, 1)\) में ठीक दो बिंदुओं पर अवकलनीय नहीं है।<br/><br/>4. <strong>\(f\) का न्यूनतम मान:</strong><br/>\(x \in \left(0, \frac{1}{4}\right)\) के लिए \(f(x) = 0\) है। \(x \in \left[\frac{1}{2}, 1\right)\) के लिए \(f(x) \ge 0\) है। \(x \in \left(\frac{1}{4}, \frac{1}{2}\right)\) के लिए \(f(x) < 0\) है। \(\left(\frac{1}{4}, \frac{1}{2}\right)\) पर \(f'(x) = 0\) रखने पर:<br/>\[\left(x - \frac{1}{4}\right)\left(3x - \frac{5}{4}\right) = 0 \implies x = \frac{5}{12}\]<br/>\(x = \frac{5}{12}\) पर:<br/>\[f\left(\frac{5}{12}\right) = \left(\frac{5}{12} - \frac{1}{4}\right)^2\left(\frac{5}{12} - \frac{1}{2}\right) = \left(\frac{1}{6}\right)^2\left(-\frac{1}{12}\right) = -\frac{1}{432} \neq -\frac{1}{512}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>सत्य कथन यह हैं कि फलन \(f\), \((0, 1)\) में ठीक एक बिंदु पर असंतत है और \((0, 1)\) में ठीक एक बिंदु ऐसा है जिस पर फलन \(f\) संतत है परंतु अवकलनीय नहीं है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The function \(f\) is discontinuous exactly at one point in \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There is exactly one point in \((0, 1)\) at which the function \(f\) is continuous but NOT differentiable</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(f\) is NOT differentiable at more than three points in \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The minimum value of the function \(f\) is \(-\frac{1}{512}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION2_Q07 - Fixed points of strictly convex functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the set of all twice differentiable functions \(f\) from \(\mathbb{R}\) to \(\mathbb{R}\) such that \(\frac{d^2f}{dx^2}(x) > 0\) for all \(x \in (-1, 1)\). For \(f \in S\), let \(X_f\) be the number of points \(x \in (-1, 1)\) for which \(f(x) = x\). Then which of the following statements is(are) true?</p>
+<hr/>
+<p>मान लीजिए \(S\), \(\mathbb{R}\) से \(\mathbb{R}\) तक के उन सभी दो बार अवकलनीय फलनों \(f\) का समुच्चय है जिनके लिए सभी \(x \in (-1, 1)\) हेतु \(\frac{d^2f}{dx^2}(x) > 0\) है। \(f \in S\) के लिए, मान लीजिए \(X_f\) उन बिंदुओं \(x \in (-1, 1)\) की संख्या है जिनके लिए \(f(x) = x\) है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is the set of all twice differentiable functions \(f : \mathbb{R} \to \mathbb{R}\) satisfying \(f''(x) > 0\) for all \(x \in (-1, 1)\). \(X_f\) is the number of solutions to \(f(x) = x\) in \((-1, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define the auxiliary function \(g(x) = f(x) - x\) for \(x \in \mathbb{R}\). Then \(g\) is twice differentiable and \(g''(x) = f''(x) > 0\) on \((-1, 1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Rolle's Theorem, if a differentiable function has \(n\) distinct roots in an interval, its derivative has at least \(n-1\) roots in that interval, and its second derivative has at least \(n-2\) roots in that interval.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Upper bound on \(X_f\):</strong> Suppose \(X_f \ge 3\) for some \(f \in S\). Then \(g(x)\) has at least \(3\) roots in \((-1, 1)\). By Rolle's Theorem, \(g'(x)\) has at least \(2\) roots in \((-1, 1)\), and therefore \(g''(x)\) has at least \(1\) root in \((-1, 1)\). This contradicts \(g''(x) = f''(x) > 0\) for all \(x \in (-1, 1)\). Hence, \(X_f \le 2\) for every \(f \in S\).<br/>2. <strong>Existence of \(X_f = 0\):</strong> Consider \(f(x) = x^2 + 2\). Here \(f''(x) = 2 > 0\), so \(f \in S\). Since \(x^2 - x + 2 = \left(x - \frac{1}{2}\right)^2 + \frac{7}{4} > 0\) for all \(x \in \mathbb{R}\), we have \(X_f = 0\).<br/>3. <strong>Existence of \(X_f = 2\):</strong> Consider \(f(x) = x^2 + x - \frac{1}{4}\). Here \(f''(x) = 2 > 0\), so \(f \in S\). Solving \(f(x) = x\) gives \(x^2 = \frac{1}{4} \implies x = \pm \frac{1}{2} \in (-1, 1)\), so \(X_f = 2\).<br/>4. <strong>Existence of \(X_f = 1\):</strong> Consider \(f(x) = x^2 + x\). Here \(f''(x) = 2 > 0\), so \(f \in S\). Solving \(f(x) = x\) gives \(x^2 = 0 \implies x = 0 \in (-1, 1)\), so \(X_f = 1\). Thus, a function with \(X_f = 1\) does exist in \(S\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three cases \(X_f = 0, 1, 2\) are achievable with quadratic functions in \(S\), and \(X_f \le 2\) always holds. Therefore, the true statements are that there exists \(f \in S\) with \(X_f = 0\), for every \(f \in S\) we have \(X_f \le 2\), and there exists \(f \in S\) with \(X_f = 2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(S\) उन सभी दो बार अवकलनीय फलनों \(f : \mathbb{R} \to \mathbb{R}\) का समुच्चय है जो सभी \(x \in (-1, 1)\) के लिए \(f''(x) > 0\) को संतुष्ट करते हैं। \(X_f\), \((-1, 1)\) में \(f(x) = x\) के हलों की संख्या है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(x \in \mathbb{R}\) के लिए एक सहायक फलन \(g(x) = f(x) - x\) परिभाषित करें। तब \(g\) दो बार अवकलनीय है और \((-1, 1)\) पर \(g''(x) = f''(x) > 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>रोल के प्रमेय के अनुसार, यदि किसी अवकलनीय फलन के किसी अंतराल में \(n\) भिन्न मूल हैं, तो उसके प्रथम अवकलज के उस अंतराल में कम से कम \(n-1\) मूल होंगे, और उसके द्वितीय अवकलज के उस अंतराल में कम से कम \(n-2\) मूल होंगे।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <strong>\(X_f\) की ऊपरी सीमा:</strong> मान लीजिए किसी \(f \in S\) के लिए \(X_f \ge 3\) है। तब \((-1, 1)\) में \(g(x)\) के कम से कम \(3\) मूल होंगे। रोल के प्रमेय से, \((-1, 1)\) में \(g'(x)\) के कम से कम \(2\) मूल होंगे, और इसलिए \((-1, 1)\) में \(g''(x)\) का कम से कम \(1\) मूल होगा। यह सभी \(x \in (-1, 1)\) के लिए \(g''(x) = f''(x) > 0\) का विरोधाभास है। अतः, प्रत्येक \(f \in S\) के लिए \(X_f \le 2\) है।<br/>2. <strong>\(X_f = 0\) का अस्तित्व:</strong> \(f(x) = x^2 + 2\) पर विचार करें। यहाँ \(f''(x) = 2 > 0\), अतः \(f \in S\) है। चूंकि सभी \(x \in \mathbb{R}\) के लिए \(x^2 - x + 2 = \left(x - \frac{1}{2}\right)^2 + \frac{7}{4} > 0\) है, इसलिए \(X_f = 0\) है।<br/>3. <strong>\(X_f = 2\) का अस्तित्व:</strong> \(f(x) = x^2 + x - \frac{1}{4}\) पर विचार करें। यहाँ \(f''(x) = 2 > 0\), अतः \(f \in S\) है। \(f(x) = x\) हल करने पर \(x^2 = \frac{1}{4} \implies x = \pm \frac{1}{2} \in (-1, 1)\) प्राप्त होता है, इसलिए \(X_f = 2\) है।<br/>4. <strong>\(X_f = 1\) का अस्तित्व:</strong> \(f(x) = x^2 + x\) पर विचार करें। यहाँ \(f''(x) = 2 > 0\), अतः \(f \in S\) है। \(f(x) = x\) हल करने पर \(x^2 = 0 \implies x = 0 \in (-1, 1)\) प्राप्त होता है, इसलिए \(X_f = 1\) है। अतः \(S\) में \(X_f = 1\) वाला फलन विद्यमान है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(S\) में द्विघात फलनों द्वारा तीनों स्थितियाँ \(X_f = 0, 1, 2\) प्राप्त की जा सकती हैं, और सदैव \(X_f \le 2\) होता है। अतः, सत्य कथन ये हैं कि \(X_f = 0\) वाला एक फलन \(f \in S\) विद्यमान है, प्रत्येक \(f \in S\) के लिए \(X_f \le 2\) है, और \(X_f = 2\) वाला एक फलन \(f \in S\) विद्यमान है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>There exists a function \(f \in S\) such that \(X_f = 0\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>For every function \(f \in S\), we have \(X_f \leq 2\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>There exists a function \(f \in S\) such that \(X_f = 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>There does NOT exist any function \(f\) in \(S\) such that \(X_f = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q08 - Minimum value of definite integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in \mathbb{R}\), let \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Then the minimum value of the function</p>
+<p>\[f : \mathbb{R} \to \mathbb{R} \text{ defined by } f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt \text{ is}\]</p>
+<hr/>
+<p>\(x \in \mathbb{R}\) के लिए, मान लीजिए \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) है। तब फलन</p>
+<p>\[f : \mathbb{R} \to \mathbb{R} \text{ जो } f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt \text{ द्वारा परिभाषित है, का न्यूनतम मान है}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt\) for \(x \in \mathbb{R}\), where \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Note that \(x\) and \(\tan^{-1} x\) always have the same sign for \(x \neq 0\), and both are zero at \(x = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(t) > 0\) for all \(t \ge 0\) and \(u(x) \ge 0\) for all \(x \in \mathbb{R}\), then \(\int_0^{u(x)} g(t)\,dt \ge 0\), with equality if \(u(x) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For every \(x \in \mathbb{R}\), the upper limit of integration satisfies:<br/>\[x \tan^{-1} x \ge 0\]<br/>with equality if and only if \(x = 0\).<br/>For all \(t \ge 0\), the numerator \(e^{t - \cos t} > 0\) and the denominator \(1 + t^{2023} \ge 1 > 0\). Therefore, the integrand is strictly positive on \([0, \infty)\):<br/>\[\frac{e^{(t - \cos t)}}{1 + t^{2023}} > 0 \quad \forall t \ge 0\]<br/>Consequently, \(f(x) \ge 0\) for all \(x \in \mathbb{R}\). At \(x = 0\), the upper limit is \(0\), so:<br/>\[f(0) = \int_0^0 \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(x) \ge 0\) for all \(x \in \mathbb{R}\) and \(f(0) = 0\), the minimum value of \(f(x)\) is \(0\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(x \in \mathbb{R}\) के लिए \(f(x) = \int_{0}^{x \tan^{-1} x} \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt\), जहाँ \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>ध्यान दें कि \(x \neq 0\) के लिए \(x\) और \(\tan^{-1} x\) का चिह्न सदैव समान होता है, और \(x = 0\) पर दोनों शून्य होते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि सभी \(t \ge 0\) के लिए \(g(t) > 0\) हो और सभी \(x \in \mathbb{R}\) के लिए \(u(x) \ge 0\) हो, तो \(\int_0^{u(x)} g(t)\,dt \ge 0\) होता है, जहाँ समानता \(u(x) = 0\) पर प्राप्त होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रत्येक \(x \in \mathbb{R}\) के लिए, समाकलन की ऊपरी सीमा संतुष्ट करती है:<br/>\[x \tan^{-1} x \ge 0\]<br/>जहाँ समानता केवल और केवल \(x = 0\) पर होती है।<br/>सभी \(t \ge 0\) के लिए, अंश \(e^{t - \cos t} > 0\) और हर \(1 + t^{2023} \ge 1 > 0\) है। इसलिए, समाकल्य \([0, \infty)\) पर पूर्णतः धनात्मक है:<br/>\[\frac{e^{(t - \cos t)}}{1 + t^{2023}} > 0 \quad \forall t \ge 0\]<br/>परिणामस्वरूप, सभी \(x \in \mathbb{R}\) के लिए \(f(x) \ge 0\) है। \(x = 0\) पर ऊपरी सीमा \(0\) है, इसलिए:<br/>\[f(0) = \int_0^0 \frac{e^{(t - \cos t)}}{1 + t^{2023}}\,dt = 0\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि सभी \(x \in \mathbb{R}\) के लिए \(f(x) \ge 0\) है और \(f(0) = 0\) है, इसलिए \(f(x)\) का न्यूनतम मान \(0\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q09 - Maximum value of differential equation solution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in \mathbb{R}\), let \(y(x)\) be a solution of the differential equation</p>
+<p>\[(x^2 - 5)\frac{dy}{dx} - 2xy = -2x(x^2 - 5)^2 \text{ such that } y(2) = 7.\]</p>
+<p>Then the maximum value of the function \(y(x)\) is</p>
+<hr/>
+<p>\(x \in \mathbb{R}\) के लिए, मान लीजिए \(y(x)\) अवकल समीकरण</p>
+<p>\[(x^2 - 5)\frac{dy}{dx} - 2xy = -2x(x^2 - 5)^2 \text{ का एक हल इस प्रकार है कि } y(2) = 7 \text{ है।}\]</p>
+<p>तब फलन \(y(x)\) का अधिकतम मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \((x^2 - 5)\frac{dy}{dx} - 2xy = -2x(x^2 - 5)^2\) for \(x \in \mathbb{R}\), with the initial condition \(y(2) = 7\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Dividing by \((x^2 - 5)^2\) for \(x^2 \neq 5\) transforms the left-hand side into an exact derivative of a quotient.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the quotient rule of differentiation:<br/>\[\frac{d}{dx}\left(\frac{y}{x^2 - 5}\right) = \frac{(x^2 - 5)\frac{dy}{dx} - 2xy}{(x^2 - 5)^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing both sides of the differential equation by \((x^2 - 5)^2\):<br/>\[\frac{(x^2 - 5)\frac{dy}{dx} - 2xy}{(x^2 - 5)^2} = -2x \implies \frac{d}{dx}\left(\frac{y}{x^2 - 5}\right) = -2x\]<br/>Integrating both sides with respect to \(x\):<br/>\[\frac{y}{x^2 - 5} = -x^2 + C\]<br/>Using \(y(2) = 7\):<br/>\[\frac{7}{2^2 - 5} = -2^2 + C \implies -7 = -4 + C \implies C = -3\]<br/>Thus, for \(x \in \mathbb{R}\), the continuous solution is:<br/>\[y(x) = (x^2 - 5)(-x^2 - 3) = -x^4 + 2x^2 + 15\]<br/>Completing the square in \(x^2\):<br/>\[y(x) = -(x^2 - 1)^2 + 16\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \((x^2 - 1)^2 \ge 0\) for all \(x \in \mathbb{R}\), \(y(x) \le 16\), with equality attained at \(x = \pm 1\). Also \(y(2) = -(4-1)^2 + 16 = 7\). Hence, the maximum value of \(y(x)\) is \(16\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(x \in \mathbb{R}\) के लिए अवकल समीकरण \((x^2 - 5)\frac{dy}{dx} - 2xy = -2x(x^2 - 5)^2\) है, तथा प्रारंभिक शर्त \(y(2) = 7\) दी गई है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(x^2 \neq 5\) के लिए \((x^2 - 5)^2\) से भाग देने पर बायाँ पक्ष एक भागफल के यथार्थ अवकलज में परिवर्तित हो जाता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अवकलन के भागफल नियम से:<br/>\[\frac{d}{dx}\left(\frac{y}{x^2 - 5}\right) = \frac{(x^2 - 5)\frac{dy}{dx} - 2xy}{(x^2 - 5)^2}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अवकल समीकरण के दोनों पक्षों को \((x^2 - 5)^2\) से भाग देने पर:<br/>\[\frac{(x^2 - 5)\frac{dy}{dx} - 2xy}{(x^2 - 5)^2} = -2x \implies \frac{d}{dx}\left(\frac{y}{x^2 - 5}\right) = -2x\]<br/>दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:<br/>\[\frac{y}{x^2 - 5} = -x^2 + C\]<br/>\(y(2) = 7\) का उपयोग करने पर:<br/>\[\frac{7}{2^2 - 5} = -2^2 + C \implies -7 = -4 + C \implies C = -3\]<br/>अतः, \(x \in \mathbb{R}\) के लिए संतत हल है:<br/>\[y(x) = (x^2 - 5)(-x^2 - 3) = -x^4 + 2x^2 + 15\]<br/>\(x^2\) में पूर्ण वर्ग बनाने पर:<br/>\[y(x) = -(x^2 - 1)^2 + 16\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि सभी \(x \in \mathbb{R}\) के लिए \((x^2 - 1)^2 \ge 0\) है, इसलिए \(y(x) \le 16\) है, जहाँ समानता \(x = \pm 1\) पर प्राप्त होती है। साथ ही \(y(2) = -(4-1)^2 + 16 = 7\) है। अतः, \(y(x)\) का अधिकतम मान \(16\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q10 - Conditional probability of five digit multiples</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be the set of all five digit numbers formed using 1, 2, 2, 2, 4, 4, 0. For example, 22240 is in \(X\) while 02244 and 44422 are not in \(X\). Suppose that each element of \(X\) has an equal chance of being chosen. Let \(p\) be the conditional probability that an element chosen at random is a multiple of 20 given that it is a multiple of 5. Then the value of \(38p\) is equal to</p>
+<hr/>
+<p>मान लीजिए \(X\), अंकों 1, 2, 2, 2, 4, 4, 0 का उपयोग करके बनाई गई सभी पाँच अंकों की संख्याओं का समुच्चय है। उदाहरण के लिए, 22240, \(X\) में है जबकि 02244 और 44422, \(X\) में नहीं हैं। मान लीजिए कि \(X\) के प्रत्येक अवयव के चुने जाने की संभावना समान है। मान लीजिए \(p\) इस बात की सप्रतिबंध प्रायिकता है कि यादृच्छिक रूप से चुना गया एक अवयव 20 का गुणज है, यह दिया गया है कि वह 5 का गुणज है। तब \(38p\) का मान बराबर है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We form 5-digit numbers using the multiset of digits \(\{0, 1, 2, 2, 2, 4, 4\}\). Leading zeros are not allowed, and each digit can be used at most as many times as it appears in the multiset.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every element of \(X\) is equally likely. Let \(A\) be the event that the chosen number is a multiple of \(20\), and \(B\) be the event that it is a multiple of \(5\). Since every multiple of \(20\) is also a multiple of \(5\), \(A \subseteq B\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditional probability is given by:<br/>\[p = P(A \mid B) = \frac{|A \cap B|}{|B|} = \frac{|A|}{|B|}\]<br/>A number formed from these digits is a multiple of \(5\) if and only if its units digit is \(0\). A number ending in \(0\) is a multiple of \(20\) if and only if its tens digit is even (\(2\) or \(4\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, count \(|B|\) (5-digit numbers ending in \(0\)). The first \(4\) digits are chosen from the remaining \(6\) nonzero digits \(\{1, 2, 2, 2, 4, 4\}\). The possible multisets of \(4\) digits and their permutations are:<br/>- \(\{2, 2, 2, 4\}\): \(\frac{4!}{3!} = 4\)<br/>- \(\{2, 2, 2, 1\}\): \(\frac{4!}{3!} = 4\)<br/>- \(\{2, 2, 4, 4\}\): \(\frac{4!}{2!2!} = 6\)<br/>- \(\{2, 2, 4, 1\}\): \(\frac{4!}{2!} = 12\)<br/>- \(\{2, 4, 4, 1\}\): \(\frac{4!}{2!} = 12\)<br/>Total elements in \(B\): \(|B| = 4 + 4 + 6 + 12 + 12 = 38\).<br/><br/>Next, count the elements in \(B \setminus A\) (multiples of \(5\) that are NOT multiples of \(20\)). These must end in \(10\) (tens digit \(1\), units digit \(0\)). The first \(3\) digits are chosen from \(\{2, 2, 2, 4, 4\}\):<br/>- \(\{2, 2, 2\}\): \(1\)<br/>- \(\{2, 2, 4\}\): \(\frac{3!}{2!} = 3\)<br/>- \(\{2, 4, 4\}\): \(\frac{3!}{2!} = 3\)<br/>Total elements in \(B \setminus A\): \(1 + 3 + 3 = 7\).<br/>Therefore, \(|A| = |B| - |B \setminus A| = 38 - 7 = 31\).<br/>Thus, \(p = \frac{31}{38}\), and \(38p = 31\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|B| = 38\) matches the factor \(38\) in \(38p\), the calculation is consistent. Hence, \(38p = 31\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हम अंकों के बहुसमुच्चय \(\{0, 1, 2, 2, 2, 4, 4\}\) का उपयोग करके 5 अंकों की संख्याएँ बनाते हैं। प्रारंभ में शून्य की अनुमति नहीं है, और प्रत्येक अंक का उपयोग अधिकतम उतनी ही बार किया जा सकता है जितनी बार वह बहुसमुच्चय में आता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(X\) का प्रत्येक अवयव समप्रायिक है। मान लीजिए \(A\) वह घटना है कि चुनी गई संख्या \(20\) का गुणज है, और \(B\) वह घटना है कि वह \(5\) का गुणज है। चूंकि \(20\) का प्रत्येक गुणज \(5\) का भी गुणज होता है, इसलिए \(A \subseteq B\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सप्रतिबंध प्रायिकता इस प्रकार दी जाती है:<br/>\[p = P(A \mid B) = \frac{|A \cap B|}{|B|} = \frac{|A|}{|B|}\]<br/>इन अंकों से बनी कोई संख्या \(5\) का गुणज होती है यदि और केवल यदि उसका इकाई का अंक \(0\) हो। \(0\) पर समाप्त होने वाली संख्या \(20\) का गुणज होती है यदि और केवल यदि उसका दहाई का अंक सम (\(2\) या \(4\)) हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सबसे पहले, \(|B|\) (\(0\) पर समाप्त होने वाली 5 अंकों की संख्याएँ) की गणना करते हैं। पहले \(4\) अंक शेष \(6\) शून्येतर अंकों \(\{1, 2, 2, 2, 4, 4\}\) में से चुने जाते हैं। \(4\) अंकों के संभावित बहुसमुच्चय और उनके क्रमचय हैं:<br/>- \(\{2, 2, 2, 4\}\): \(\frac{4!}{3!} = 4\)<br/>- \(\{2, 2, 2, 1\}\): \(\frac{4!}{3!} = 4\)<br/>- \(\{2, 2, 4, 4\}\): \(\frac{4!}{2!2!} = 6\)<br/>- \(\{2, 2, 4, 1\}\): \(\frac{4!}{2!} = 12\)<br/>- \(\{2, 4, 4, 1\}\): \(\frac{4!}{2!} = 12\)<br/>\(B\) में कुल अवयव: \(|B| = 4 + 4 + 6 + 12 + 12 = 38\)।<br/><br/>अगला, \(B \setminus A\) (\(5\) के वे गुणज जो \(20\) के गुणज नहीं हैं) में अवयवों की गणना करते हैं। इन्हें \(10\) पर समाप्त होना चाहिए (दहाई का अंक \(1\), इकाई का अंक \(0\))। पहले \(3\) अंक \(\{2, 2, 2, 4, 4\}\) में से चुने जाते हैं:<br/>- \(\{2, 2, 2\}\): \(1\)<br/>- \(\{2, 2, 4\}\): \(\frac{3!}{2!} = 3\)<br/>- \(\{2, 4, 4\}\): \(\frac{3!}{2!} = 3\)<br/>\(B \setminus A\) में कुल अवयव: \(1 + 3 + 3 = 7\)।<br/>अतः, \(|A| = |B| - |B \setminus A| = 38 - 7 = 31\)।<br/>इस प्रकार, \(p = \frac{31}{38}\), और \(38p = 31\) है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि \(|B| = 38\), \(38p\) में गुणक \(38\) से मेल खाता है, इसलिए गणना सुसंगत है। अतः, \(38p = 31\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>31</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q11 - Maximum product of distances from octagon vertices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A_1, A_2, A_3, \ldots, A_8\) be the vertices of a regular octagon that lie on a circle of radius 2. Let \(P\) be a point on the circle and let \(PA_i\) denote the distance between the points \(P\) and \(A_i\) for \(i = 1, 2, \ldots, 8\). If \(P\) varies over the circle, then the maximum value of the product \(PA_1 \cdot PA_2 \cdots PA_8\), is</p>
+<hr/>
+<p>मान लीजिए \(A_1, A_2, A_3, \ldots, A_8\) त्रिज्या 2 के एक वृत्त पर स्थित एक सम अष्टभुज के शीर्ष हैं। मान लीजिए \(P\) वृत्त पर एक बिंदु है और \(i = 1, 2, \ldots, 8\) के लिए \(PA_i\) बिंदुओं \(P\) और \(A_i\) के बीच की दूरी को दर्शाता है। यदि \(P\) वृत्त पर विचरण करता है, तो गुणनफल \(PA_1 \cdot PA_2 \cdots PA_8\) का अधिकतम मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A_1, A_2, \ldots, A_8\) are the vertices of a regular octagon inscribed in a circle of radius \(R = 2\). \(P\) is a point on the circle, and we want the maximum value of \(\prod_{i=1}^8 PA_i\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Place the circle in the complex plane centered at the origin, so \(|z| = 2\) for any point on the circle. Without loss of generality, let the vertices \(A_1, \ldots, A_8\) correspond to the \(8\) roots of \(z^8 - 2^8 = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(z_1, z_2, \ldots, z_8\) are the roots of \(z^8 - 2^8 = 0\), then:<br/>\[\prod_{k=1}^8 (z - z_k) = z^8 - 2^8\]<br/>The distance \(PA_k\) is \(|z - z_k|\), where \(z = 2e^{i\theta}\) (\(\theta \in [0, 2\pi)\)) represents \(P\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the modulus of the polynomial identity:<br/>\[\prod_{k=1}^8 PA_k = \prod_{k=1}^8 |z - z_k| = |z^8 - 2^8|\]<br/>Substituting \(z = 2e^{i\theta}\):<br/>\[|z^8 - 2^8| = |2^8 e^{i8\theta} - 2^8| = 2^8 |e^{i8\theta} - 1|\]<br/>By the triangle inequality (or noting \(|e^{i8\theta} - 1| = 2|\sin(4\theta)|\)):<br/>\[|e^{i8\theta} - 1| \le |e^{i8\theta}| + 1 = 2\]<br/>Equality holds when \(e^{i8\theta} = -1\) (for instance, \(\theta = \frac{\pi}{8}\), i.e., \(P\) is the midpoint of an arc \(A_k A_{k+1}\)).<br/>Thus, the maximum value of the product is:<br/>\[2^8 \times 2 = 2^9 = 512\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\theta = \frac{\pi}{8}\), \(4\theta = \frac{\pi}{2}\), so \(2|\sin(4\theta)| = 2\), giving \(2^8 \times 2 = 512\). Hence, the maximum value of the product is \(512\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(A_1, A_2, \ldots, A_8\) त्रिज्या \(R = 2\) के एक वृत्त के अंतर्गत बने सम अष्टभुज के शीर्ष हैं। \(P\) वृत्त पर एक बिंदु है, और हमें \(\prod_{i=1}^8 PA_i\) का अधिकतम मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>वृत्त को मूल बिंदु पर केंद्रित सम्मिश्र तल में रखें, ताकि वृत्त पर किसी भी बिंदु के लिए \(|z| = 2\) हो। व्यापकता में बिना किसी हानि के, मान लीजिए शीर्ष \(A_1, \ldots, A_8\) समीकरण \(z^8 - 2^8 = 0\) के \(8\) मूलों के संगत हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि \(z_1, z_2, \ldots, z_8\) समीकरण \(z^8 - 2^8 = 0\) के मूल हैं, तो:<br/>\[\prod_{k=1}^8 (z - z_k) = z^8 - 2^8\]<br/>दूरी \(PA_k\) का मान \(|z - z_k|\) है, जहाँ \(z = 2e^{i\theta}\) (\(\theta \in [0, 2\pi)\)) बिंदु \(P\) को दर्शाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>बहुपद सर्वसमिका का मापांक लेने पर:<br/>\[\prod_{k=1}^8 PA_k = \prod_{k=1}^8 |z - z_k| = |z^8 - 2^8|\]<br/>\(z = 2e^{i\theta}\) रखने पर:<br/>\[|z^8 - 2^8| = |2^8 e^{i8\theta} - 2^8| = 2^8 |e^{i8\theta} - 1|\]<br/>त्रिभुज असमिका से (या यह ध्यान देते हुए कि \(|e^{i8\theta} - 1| = 2|\sin(4\theta)|\)):<br/>\[|e^{i8\theta} - 1| \le |e^{i8\theta}| + 1 = 2\]<br/>समानता तब प्राप्त होती है जब \(e^{i8\theta} = -1\) हो (उदाहरण के लिए, \(\theta = \frac{\pi}{8}\), अर्थात \(P\) किसी चाप \(A_k A_{k+1}\) का मध्यबिंदु हो)।<br/>अतः, गुणनफल का अधिकतम मान है:<br/>\[2^8 \times 2 = 2^9 = 512\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(\theta = \frac{\pi}{8}\) के लिए, \(4\theta = \frac{\pi}{2}\), जिससे \(2|\sin(4\theta)| = 2\) और \(2^8 \times 2 = 512\) प्राप्त होता है। अतः, गुणनफल का अधिकतम मान \(512\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>512</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2023_SECTION3_Q12 - Number of invertible matrices in set</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(R = \left\{ \begin{pmatrix} a & 3 & b \\ c & 2 & d \\ 0 & 5 & 0 \end{pmatrix} : a, b, c, d \in \{0, 3, 5, 7, 11, 13, 17, 19\} \right\}\). Then the number of invertible matrices in \(R\) is</p>
+<hr/>
+<p>मान लीजिए \(R = \left\{ \begin{pmatrix} a & 3 & b \\ c & 2 & d \\ 0 & 5 & 0 \end{pmatrix} : a, b, c, d \in \{0, 3, 5, 7, 11, 13, 17, 19\} \right\}\) है। तब \(R\) में व्युत्क्रमणीय आव्यूहों की संख्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(R\) consists of \(3 \times 3\) matrices \(A = \begin{pmatrix} a & 3 & b \\ c & 2 & d \\ 0 & 5 & 0 \end{pmatrix}\) where \(a, b, c, d \in S = \{0, 3, 5, 7, 11, 13, 17, 19\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that \(|S| = 8\), consisting of \(0\) and \(7\) distinct prime numbers. Since \(a, b, c, d\) are chosen independently from \(S\), there are \(8^4 = 4096\) matrices in \(R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A matrix \(A\) is invertible if and only if \(\det(A) \neq 0\). Expanding along the third row:<br/>\[\det(A) = -5(ad - bc)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(A\) is singular (not invertible) if and only if \(ad = bc\). We count the number of \(4\)-tuples \((a, b, c, d) \in S^4\) with \(ad = bc\):<br/><br/><strong>Case 1: \(ad = bc = 0\)</strong><br/>For \(ad = 0\), at least one of \(a\) or \(d\) must be \(0\). The number of such pairs \((a, d)\) is \(8^2 - 7^2 = 64 - 49 = 15\). Similarly, there are \(15\) pairs \((b, c)\) with \(bc = 0\). Thus, the number of \(4\)-tuples in Case 1 is:<br/>\[15 \times 15 = 225\]<br/><br/><strong>Case 2: \(ad = bc \neq 0\)</strong><br/>Here \(a, b, c, d \in S \setminus \{0\}\), which consists of \(7\) distinct primes. By unique prime factorization, \(ad = bc\) implies \(\{a, d\} = \{b, c\}\) as multisets:<br/>- If \(a = d\) (\(7\) choices), then \(b = c = a\) (\(1\) choice), giving \(7\) tuples.<br/>- If \(a \neq d\) (\(7 \times 6 = 42\) ordered pairs), then \((b, c)\) can be \((a, d)\) or \((d, a)\) (\(2\) choices), giving \(42 \times 2 = 84\) tuples.<br/>Thus, the number of \(4\)-tuples in Case 2 is \(7 + 84 = 91\).<br/><br/>Total number of singular matrices in \(R\) is \(225 + 91 = 316\).<br/>Therefore, the number of invertible matrices in \(R\) is:<br/>\[4096 - 316 = 3780\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Total tuples \(= 4096\), singular tuples \(= 316\), invertible tuples \(= 3780\). Hence, the number of invertible matrices in \(R\) is \(3780\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(R\) में \(3 \times 3\) आव्यूह \(A = \begin{pmatrix} a & 3 & b \\ c & 2 & d \\ 0 & 5 & 0 \end{pmatrix}\) सम्मिलित हैं जहाँ \(a, b, c, d \in S = \{0, 3, 5, 7, 11, 13, 17, 19\}\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>ध्यान दें कि \(|S| = 8\) है, जिसमें \(0\) और \(7\) भिन्न अभाज्य संख्याएँ हैं। चूंकि \(a, b, c, d\) को \(S\) से स्वतंत्र रूप से चुना जाता है, इसलिए \(R\) में \(8^4 = 4096\) आव्यूह हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>एक आव्यूह \(A\) व्युत्क्रमणीय होता है यदि और केवल यदि \(\det(A) \neq 0\) हो। तीसरी पंक्ति के अनुदिश प्रसार करने पर:<br/>\[\det(A) = -5(ad - bc)\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(A\) अव्युत्क्रमणीय होता है यदि और केवल यदि \(ad = bc\) हो। हम \(ad = bc\) वाले \(4\)-ट्यूपल \((a, b, c, d) \in S^4\) की संख्या गिनते हैं:<br/><br/><strong>स्थिति 1: \(ad = bc = 0\)</strong><br/>\(ad = 0\) के लिए, \(a\) या \(d\) में से कम से कम एक को \(0\) होना चाहिए। ऐसे युग्मों \((a, d)\) की संख्या \(8^2 - 7^2 = 64 - 49 = 15\) है। इसी प्रकार, \(bc = 0\) वाले \(15\) युग्म \((b, c)\) हैं। अतः, स्थिति 1 में \(4\)-ट्यूपलों की संख्या है:<br/>\[15 \times 15 = 225\]<br/><br/><strong>स्थिति 2: \(ad = bc \neq 0\)</strong><br/>यहाँ \(a, b, c, d \in S \setminus \{0\}\), जिसमें \(7\) भिन्न अभाज्य संख्याएँ हैं। अद्वितीय अभाज्य गुणनखंडन से, \(ad = bc\) का अर्थ है कि बहुसमुच्चय के रूप में \(\{a, d\} = \{b, c\}\) है:<br/>- यदि \(a = d\) (\(7\) विकल्प), तो \(b = c = a\) (\(1\) विकल्प), जिससे \(7\) ट्यूपल प्राप्त होते हैं।<br/>- यदि \(a \neq d\) (\(7 \times 6 = 42\) क्रमित युग्म), तो \((b, c)\) का मान \((a, d)\) या \((d, a)\) हो सकता है (\(2\) विकल्प), जिससे \(42 \times 2 = 84\) ट्यूपल प्राप्त होते हैं।<br/>अतः, स्थिति 2 में \(4\)-ट्यूपलों की संख्या \(7 + 84 = 91\) है।<br/><br/>\(R\) में अव्युत्क्रमणीय आव्यूहों की कुल संख्या \(225 + 91 = 316\) है।<br/>अतः, \(R\) में व्युत्क्रमणीय आव्यूहों की संख्या है:<br/>\[4096 - 316 = 3780\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>कुल ट्यूपल \(= 4096\), अव्युत्क्रमणीय ट्यूपल \(= 316\), व्युत्क्रमणीय ट्यूपल \(= 3780\)। अतः, \(R\) में व्युत्क्रमणीय आव्यूहों की संख्या \(3780\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3780</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

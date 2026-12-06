@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q10 - Number of functions satisfying composite condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{N}\) denote the set of all positive integers. Consider the sets</p>
+\[A = \{1, 2, 3, 4, 5 \} \text{ and } B = \{1, 2, 3, 4, 5, 6, 7 \}.\]
+<p>Let \(S\) be the set of all functions \(f: A \to B\) such that \(f(2) \neq 2\) and \(f(4) \neq 4\). Consider the set</p>
+\[T = \left\{f \in S: \text{ there exists a function } g: B \to \mathbb{N} \text{ such that } g(f(x)) = 2^x \text{ for all } x \in A \right\}.\]
+<p>Then the number of elements in the set \(T\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(A = \{1, 2, 3, 4, 5\}\) and \(B = \{1, 2, 3, 4, 5, 6, 7\}\). Set \(S\) consists of functions \(f: A \to B\) with \(f(2) \neq 2\) and \(f(4) \neq 4\). Set \(T\) consists of \(f \in S\) for which there exists \(g: B \to \mathbb{N}\) satisfying \(g(f(x)) = 2^x\) for all \(x \in A\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard set theory and function composition rules apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Injectivity criterion: if \(g \circ f\) is one-to-one on \(A\), then \(f\) must be one-to-one (injective) on \(A\).<br/>2. Principle of Inclusion-Exclusion for counting injective functions with restricted positions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(h(x) = 2^x\) takes distinct values for distinct \(x \in A\), \(g(f(x)) = 2^x\) implies that \(f\) must be injective. Conversely, if \(f: A \to B\) is injective, we can define \(g(f(x)) = 2^x\) for each \(x \in A\) and assign any positive integer to elements of \(B \setminus f(A)\). Thus, \(T\) is the set of all injective functions \(f: A \to B\) satisfying \(f(2) \neq 2\) and \(f(4) \neq 4\).<br/>- Total number of injective functions from \(A\) (5 elements) to \(B\) (7 elements):<br/>\[N_{\text{total}} = 7 \times 6 \times 5 \times 4 \times 3 = 2520\]<br/>- Number of injective functions with \(f(2) = 2\):<br/>\[N_1 = 6 \times 5 \times 4 \times 3 = 360\]<br/>- Number of injective functions with \(f(4) = 4\):<br/>\[N_2 = 6 \times 5 \times 4 \times 3 = 360\]<br/>- Number of injective functions with both \(f(2) = 2\) and \(f(4) = 4\):<br/>\[N_{12} = 5 \times 4 \times 3 = 60\]<br/>By Inclusion-Exclusion:<br/>\[|T| = N_{\text{total}} - N_1 - N_2 + N_{12} = 2520 - 360 - 360 + 60 = 1860\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, choosing \(f(2)\) and \(f(4)\): if \(f(2) = 4\), \(f(4)\) has \(6\) choices (excluding \(4\)), giving \(1 \times 6 \times (5 \times 4 \times 3) = 360\); if \(f(2) \in \{1, 3, 5, 6, 7\}\) (\(5\) choices), \(f(4)\) has \(5\) choices (excluding \(4\) and \(f(2)\)), giving \(5 \times 5 \times 60 = 1500\). Total \(= 360 + 1500 = 1860\). Therefore, the number of elements in \(T\) is \(1860\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1860</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q11 - Mean of absolute difference of selected books</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A bookshelf contains \(6\) distinct books of Mathematics and \(5\) distinct books of Physics. From these \(11\) books, \(6\) books are chosen at random. Let \(X\) be the absolute value of the difference between the number of Mathematics books chosen and the number of Physics books chosen. If \(\alpha\) is the mean of the random variable \(X\), then the value of \(77\alpha\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(6\) distinct Mathematics books and \(5\) distinct Physics books (\(11\) books total), from which \(6\) books are chosen at random. \(X = |M - P|\), where \(M\) is the number of Mathematics books chosen and \(P = 6 - M\) is the number of Physics books chosen. \(\alpha = E[X]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(\binom{11}{6}\) selections are equally likely. Since there are only \(5\) Physics books, \(P \le 5\), so \(M \in \{1, 2, 3, 4, 5, 6\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Hypergeometric probability: \(P(M = k) = \frac{\binom{6}{k}\binom{5}{6-k}}{\binom{11}{6}}\).<br/>2. Expected value (mean): \(\alpha = E[X] = \sum_{k=1}^6 |k - (6 - k)| P(M = k) = \sum_{k=1}^6 |2k - 6| P(M = k)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the total number of ways:<br/>\[\binom{11}{6} = \frac{11 \times 10 \times 9 \times 8 \times 7}{5 \times 4 \times 3 \times 2 \times 1} = 462\]<br/>Now compute \(|2k - 6| \binom{6}{k}\binom{5}{6-k}\) for \(k = 1, 2, 3, 4, 5, 6\):<br/>- For \(k = 1\) (\(P = 5, X = 4\)): \(4 \times \binom{6}{1}\binom{5}{5} = 4 \times 6 \times 1 = 24\).<br/>- For \(k = 2\) (\(P = 4, X = 2\)): \(2 \times \binom{6}{2}\binom{5}{4} = 2 \times 15 \times 5 = 150\).<br/>- For \(k = 3\) (\(P = 3, X = 0\)): \(0 \times \binom{6}{3}\binom{5}{3} = 0\).<br/>- For \(k = 4\) (\(P = 2, X = 2\)): \(2 \times \binom{6}{4}\binom{5}{2} = 2 \times 15 \times 10 = 300\).<br/>- For \(k = 5\) (\(P = 1, X = 4\)): \(4 \times \binom{6}{5}\binom{5}{1} = 4 \times 6 \times 5 = 120\).<br/>- For \(k = 6\) (\(P = 0, X = 6\)): \(6 \times \binom{6}{6}\binom{5}{0} = 6 \times 1 \times 1 = 6\).<br/>Summing these products:<br/>\[\sum_{k=1}^6 |2k - 6| \binom{6}{k}\binom{5}{6-k} = 24 + 150 + 0 + 300 + 120 + 6 = 600\]<br/>Thus:<br/>\[\alpha = \frac{600}{462} = \frac{100}{77} \implies 77\alpha = 100\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check the sum of ways: \(6 + 75 + 200 + 150 + 30 + 1 = 462 = \binom{11}{6}\). Hence \(77\alpha = 100\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>100</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q12 - Finding two observations from mean and variance</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a data consisting of \(10\) observations \(x_{1}, x_{2}, \ldots, x_{10}\), whose mean is \(5\) and variance is \(7\). If the mean and the variance of the first \(8\) observations \(x_{1}, x_{2}, \ldots, x_{8}\) are \(4\) and \(3.5\), respectively, and \(x_{9} &lt; x_{10}\), then the value of \(3x_{9} + 2x_{10}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(10\) observations \(x_1, \dots, x_{10}\): mean \(\bar{x}_{10} = 5\), variance \(\sigma_{10}^2 = 7\). For the first \(8\) observations \(x_1, \dots, x_8\): mean \(\bar{x}_8 = 4\), variance \(\sigma_8^2 = 3.5\). Also \(x_9 &lt; x_{10}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Population variance formula \(\sigma^2 = \frac{1}{n}\sum_{i=1}^n x_i^2 - \bar{x}^2\) is used.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of observations: \(\sum_{i=1}^n x_i = n\bar{x}\).<br/>2. Sum of squares: \(\sum_{i=1}^n x_i^2 = n(\sigma^2 + \bar{x}^2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the means:<br/>\[\sum_{i=1}^{10} x_i = 10 \times 5 = 50, \quad \sum_{i=1}^8 x_i = 8 \times 4 = 32\]<br/>Subtracting gives:<br/>\[x_9 + x_{10} = 50 - 32 = 18\]<br/>From the variances:<br/>\[\sum_{i=1}^{10} x_i^2 = 10(7 + 5^2) = 10 \times 32 = 320\]<br/>\[\sum_{i=1}^8 x_i^2 = 8(3.5 + 4^2) = 8 \times 19.5 = 156\]<br/>Subtracting gives:<br/>\[x_9^2 + x_{10}^2 = 320 - 156 = 164\]<br/>Using \((x_9 + x_{10})^2 = x_9^2 + x_{10}^2 + 2x_9 x_{10}\):<br/>\[18^2 = 164 + 2x_9 x_{10} \implies 324 - 164 = 2x_9 x_{10} \implies x_9 x_{10} = 80\]<br/>Thus \(x_9\) and \(x_{10}\) are the roots of \(t^2 - 18t + 80 = 0 \implies (t - 8)(t - 10) = 0\).<br/>Since \(x_9 &lt; x_{10}\), we have \(x_9 = 8\) and \(x_{10} = 10\).<br/>Therefore:<br/>\[3x_9 + 2x_{10} = 3(8) + 2(10) = 24 + 20 = 44\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(8 + 10 = 18\) and \(8^2 + 10^2 = 64 + 100 = 164\). Both match. Thus, \(3x_9 + 2x_{10} = 44\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>44</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q13 - Distance between intersection points of hyperbola and parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipse \(E\) given by \(\frac{x^2}{18} + \frac{y^2}{12} = 1\). Let \(H\) be the hyperbola whose eccentricity is the reciprocal of the eccentricity of \(E\) and whose foci are the same as that of \(E\). Let \(P\) and \(Q\) be the points of intersection of \(H\) and the parabola \(\sqrt{5}\,y = x^2\) in the first quadrant. Let \(d\) be the distance between \(P\) and \(Q\).</p>
+<p>If \(a\) and \(b\) are the integers such that \(d^2 = a + b\sqrt{5}\), then the value of \(a - b\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse \(E: \frac{x^2}{18} + \frac{y^2}{12} = 1\). Hyperbola \(H\) has eccentricity \(e_H = \frac{1}{e_E}\) and the same foci as \(E\). \(P\) and \(Q\) are the intersection points of \(H\) and the parabola \(\sqrt{5}\,y = x^2\) in the first quadrant (\(x &gt; 0, y &gt; 0\)). \(d = PQ\) and \(d^2 = a + b\sqrt{5}\) with \(a, b \in \mathbb{Z}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(E\) and \(H\) are centered at the origin with their transverse/major axes along the \(x\)-axis, since the foci of \(E\) lie on the \(x\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For ellipse \(\frac{x^2}{a_E^2} + \frac{y^2}{b_E^2} = 1\) (\(a_E &gt; b_E\)): \(e_E^2 = 1 - \frac{b_E^2}{a_E^2}\), foci \((\pm c, 0)\) where \(c = a_E e_E\).<br/>2. For hyperbola \(\frac{x^2}{a_H^2} - \frac{y^2}{b_H^2} = 1\): \(c = a_H e_H\) and \(b_H^2 = c^2 - a_H^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For ellipse \(E\): \(a_E^2 = 18\), \(b_E^2 = 12\), so:<br/>\[c^2 = a_E^2 - b_E^2 = 18 - 12 = 6 \implies c = \sqrt{6}\]<br/>\[e_E = \frac{c}{a_E} = \frac{\sqrt{6}}{\sqrt{18}} = \frac{1}{\sqrt{3}}\]<br/>For hyperbola \(H\): \(e_H = \frac{1}{e_E} = \sqrt{3}\) and \(c = \sqrt{6}\). Thus:<br/>\[a_H = \frac{c}{e_H} = \frac{\sqrt{6}}{\sqrt{3}} = \sqrt{2} \implies a_H^2 = 2\]<br/>\[b_H^2 = c^2 - a_H^2 = 6 - 2 = 4\]<br/>So the equation of \(H\) is:<br/>\[\frac{x^2}{2} - \frac{y^2}{4} = 1 \implies 2x^2 - y^2 = 4\]<br/>Substituting \(x^2 = \sqrt{5}\,y\) from the parabola:<br/>\[2\sqrt{5}\,y - y^2 = 4 \implies y^2 - 2\sqrt{5}\,y + 4 = 0\]<br/>Solving for \(y\):<br/>\[y = \frac{2\sqrt{5} \pm \sqrt{20 - 16}}{2} = \sqrt{5} \pm 1\]<br/>Both \(y_1 = \sqrt{5} - 1 &gt; 0\) and \(y_2 = \sqrt{5} + 1 &gt; 0\), yielding two points \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) in the first quadrant with \(x_1 = \sqrt{\sqrt{5}\,y_1}\) and \(x_2 = \sqrt{\sqrt{5}\,y_2}\).<br/>Now compute \(d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2\):<br/>\[(y_2 - y_1)^2 = \big((\sqrt{5} + 1) - (\sqrt{5} - 1)\big)^2 = 2^2 = 4\]<br/>\[(x_2 - x_1)^2 = x_1^2 + x_2^2 - 2x_1 x_2 = \sqrt{5}(y_1 + y_2) - 2\sqrt{5}\sqrt{y_1 y_2}\]<br/>Here \(y_1 + y_2 = 2\sqrt{5}\) and \(y_1 y_2 = (\sqrt{5} - 1)(\sqrt{5} + 1) = 4\), so \(\sqrt{y_1 y_2} = 2\).<br/>\[(x_2 - x_1)^2 = \sqrt{5}(2\sqrt{5}) - 2\sqrt{5}(2) = 10 - 4\sqrt{5}\]<br/>Therefore:<br/>\[d^2 = (10 - 4\sqrt{5}) + 4 = 14 - 4\sqrt{5}\]<br/>Comparing with \(d^2 = a + b\sqrt{5}\), we get \(a = 14\) and \(b = -4\), so:<br/>\[a - b = 14 - (-4) = 18\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check \(d^2 = 14 - 4\sqrt{5} \approx 14 - 8.944 = 5.056 &gt; 0\). All steps are consistent, so \(a - b = 18\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q14 - Counting points of discontinuity of piecewise functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a real number \(\alpha\), let \([\alpha]\) denote the greatest integer less than or equal to \(\alpha\). For a finite set \(S\), let \(|S|\) denote the number of elements in the set \(S\).</p>
+<p>Consider the functions \(f: (-3, 3) \to (-\infty, \infty)\) and \(g: (-3, 3) \to (-\infty, \infty)\) defined by</p>
+\[f(x) = [x^3] \log_e(1 + \sin^2(\pi(x - [x])))\]
+<p>and</p>
+\[g(x) = x^3 \sin^2(\pi \log_e(1 + x - [x])).\]
+<p>Let</p>
+\[A = \{x \in (-3, 3) : f \text{ is discontinuous at } x\}\]
+<p>and</p>
+\[B = \{x \in (-3, 3) : g \text{ is discontinuous at } x\}.\]
+<p>Then the value of \(|A| + 2|B| - |A \cap B|\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = [x^3] \log_e(1 + \sin^2(\pi(x - [x])))\) and \(g(x) = x^3 \sin^2(\pi \log_e(1 + x - [x]))\) on \((-3, 3)\). \(A\) and \(B\) are the sets of points of discontinuity of \(f\) and \(g\) in \((-3, 3)\), respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\([\alpha]\) is the floor function, which is discontinuous at every integer \(\alpha \in \mathbb{Z}\). Note that \(x - [x] \in [0, 1)\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A product \(h_1(x) h_2(x)\) is continuous at \(x_0\) if both factors are continuous, or if one factor is continuous and vanishes at \(x_0\) while the other is bounded in a neighborhood of \(x_0\).<br/>2. If \(h_1\) has a jump discontinuity at \(x_0\) and \(h_2\) is continuous with \(h_2(x_0) \neq 0\), then \(h_1 h_2\) is discontinuous at \(x_0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Analysis of \(f(x)\):</strong><br/>- <em>At integers \(n \in \{-2, -1, 0, 1, 2\}\):</em> As \(x \to n^+\), \(x - [x] \to 0^+\), so \(\sin^2(\pi(x - [x])) \to 0\). As \(x \to n^-\), \(x - [x] \to 1^-\), so \(\pi(x - [x]) \to \pi^-\) and \(\sin^2(\pi(x - [x])) \to \sin^2\pi = 0\). Thus \(\lim_{x \to n} \log_e(1 + \sin^2(\pi(x - [x]))) = 0\). Since \([x^3]\) is bounded near \(n\), \(\lim_{x \to n} f(x) = 0 = f(n)\). Hence \(f\) is continuous at all integers in \((-3, 3)\).<br/>- <em>At non-integers \(x \in (-3, 3) \setminus \mathbb{Z}\):</em> Here \(x - [x] \in (0, 1)\), so \(\sin^2(\pi(x - [x])) &gt; 0\) and \(\log_e(1 + \sin^2(\pi(x - [x]))) &gt; 0\) is continuous. Meanwhile, \([x^3]\) is discontinuous precisely when \(x^3 \in \mathbb{Z}\). For \(x \in (-3, 3)\), \(x^3 \in (-27, 27)\), which contains \(53\) integers (\(-26, -25, \dots, 26\)). Excluding the \(5\) integers \(x \in \{-2, -1, 0, 1, 2\}\) (for which \(x^3 \in \{-8, -1, 0, 1, 8\}\)), there are \(53 - 5 = 48\) non-integer points where \(x^3 \in \mathbb{Z}\). Thus \(|A| = 48\).<br/><br/><strong>Analysis of \(g(x)\):</strong><br/>- <em>At non-integers \(x \in (-3, 3) \setminus \mathbb{Z}\):</em> Both \(x - [x]\) and \(x^3\) are continuous, and \(1 + x - [x] \in (1, 2)\), so \(g\) is continuous at every non-integer.<br/>- <em>At integers \(n \in \{-2, -1, 0, 1, 2\}\):</em> We have \(g(n) = n^3 \sin^2(\pi \log_e 1) = 0\), and \(\lim_{x \to n^+} g(x) = n^3 \sin^2(0) = 0\). However, as \(x \to n^-\), \(x - [x] \to 1^-\), so:<br/>\[\lim_{x \to n^-} g(x) = n^3 \sin^2(\pi \log_e 2)\]<br/>Since \(0 &lt; \log_e 2 &lt; 1\), \(\sin^2(\pi \log_e 2) \neq 0\). Thus \(\lim_{x \to n^-} g(x) = g(n) = 0\) if and only if \(n = 0\). Hence \(g\) is discontinuous at \(B = \{-2, -1, 1, 2\}\), giving \(|B| = 4\).<br/><br/>Since \(A\) consists solely of non-integers and \(B\) consists solely of integers, \(A \cap B = \emptyset\), so \(|A \cap B| = 0\).<br/>Therefore:<br/>\[|A| + 2|B| - |A \cap B| = 48 + 2(4) - 0 = 56\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Double-checking the integer count in \((-27, 27)\): \(26 - (-26) + 1 = 53\), minus \(5\) integer cube roots gives \(48\). Adding \(2(4) = 8\) gives \(56\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>56</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q15 - Number of intersection points of exponential trigonometric curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the curve \(C_1\) given by</p>
+\[y = e^{-x} \quad \text{for } x \in [0, 10\pi],\]
+<p>and the curve \(C_2\) given by</p>
+\[y = e^{-x} (\sin x + \cos x) \quad \text{for } x \in [0, 10\pi].\]
+<p>Let \(n\) be the total number of points of intersection of the curves \(C_1\) and \(C_2\).</p>
+<p>Suppose that \(\alpha_{1},\alpha_{2},\ldots ,\alpha_{n}\in [0,10\pi ]\) are the \(x\)-coordinates of the points of intersection of the curves \(C_1\) and \(C_2\) such that</p>
+\[\alpha_{1} &lt; \alpha_{2} &lt; \dots &lt; \alpha_{n}.\]
+<p>The value of \(n\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Curves \(C_1: y = e^{-x}\) and \(C_2: y = e^{-x}(\sin x + \cos x)\) are defined on \(x \in [0, 10\pi]\). \(n\) is the total number of intersection points in \([0, 10\pi]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{-x} &gt; 0\) for all \(x \in \mathbb{R}\), we can divide the intersection equation by \(e^{-x}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Trigonometric equation: \(\sin x + \cos x = 1 \iff \sin\left(x + \frac{\pi}{4}\right) = \frac{1}{\sqrt{2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating \(y\) for \(C_1\) and \(C_2\):<br/>\[e^{-x} = e^{-x}(\sin x + \cos x) \implies \sin x + \cos x = 1\]<br/>Using \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\):<br/>\[\sin\left(x + \frac{\pi}{4}\right) = \frac{1}{\sqrt{2}}\]<br/>The general solutions are:<br/>\[x + \frac{\pi}{4} = 2k\pi + \frac{\pi}{4} \implies x = 2k\pi \quad (k \in \mathbb{Z})\]<br/>or<br/>\[x + \frac{\pi}{4} = 2k\pi + \frac{3\pi}{4} \implies x = 2k\pi + \frac{\pi}{2} \quad (k \in \mathbb{Z})\]<br/>Listing all solutions in \([0, 10\pi]\):<br/>- From \(x = 2k\pi\): \(0, 2\pi, 4\pi, 6\pi, 8\pi, 10\pi\) (\(6\) solutions).<br/>- From \(x = 2k\pi + \frac{\pi}{2}\): \(\frac{\pi}{2}, \frac{5\pi}{2}, \frac{9\pi}{2}, \frac{13\pi}{2}, \frac{17\pi}{2}\) (\(5\) solutions).<br/>Total number of intersection points is \(n = 6 + 5 = 11\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each \(2\pi\) interval \([2k\pi, 2(k+1)\pi)\) for \(k = 0, 1, 2, 3, 4\) contains \(2\) solutions (\(2k\pi\) and \(2k\pi + \frac{\pi}{2}\)), giving \(10\) solutions, plus the endpoint \(10\pi\), making \(11\) solutions in total. Thus, \(n = 11\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>11</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q16 - Area enclosed between exponential trigonometric curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the curve \(C_1\) given by</p>
+\[y = e^{-x} \quad \text{for } x \in [0, 10\pi],\]
+<p>and the curve \(C_2\) given by</p>
+\[y = e^{-x} (\sin x + \cos x) \quad \text{for } x \in [0, 10\pi].\]
+<p>Let \(n\) be the total number of points of intersection of the curves \(C_1\) and \(C_2\).</p>
+<p>Suppose that \(\alpha_{1},\alpha_{2},\ldots ,\alpha_{n}\in [0,10\pi ]\) are the \(x\)-coordinates of the points of intersection of the curves \(C_1\) and \(C_2\) such that</p>
+\[\alpha_{1} &lt; \alpha_{2} &lt; \dots &lt; \alpha_{n}.\]
+<p>Let \(\beta\) be the area of the region enclosed between the curves \(C_1, C_2\), and the lines \(x = \alpha_1\) and \(x = \alpha_4\). Then the value of</p>
+\[-\frac{1}{\pi} \log_{e} \left(\beta - 2e^{-\frac{\pi}{2}}\right)\]
+<p>is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The first four \(x\)-coordinates of intersection of \(C_1: y = e^{-x}\) and \(C_2: y = e^{-x}(\sin x + \cos x)\) are \(\alpha_1 = 0\), \(\alpha_2 = \frac{\pi}{2}\), \(\alpha_3 = 2\pi\), and \(\alpha_4 = \frac{5\pi}{2}\). \(\beta\) is the area enclosed between \(C_1\) and \(C_2\) from \(x = \alpha_1\) to \(x = \alpha_4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Area is given by \(\beta = \int_{\alpha_1}^{\alpha_4} e^{-x} |\sin x + \cos x - 1|\,dx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Notice that \(\frac{d}{dx}(e^{-x}\cos x) = -e^{-x}(\sin x + \cos x)\). Therefore:<br/>\[\int e^{-x}(\sin x + \cos x - 1)\,dx = e^{-x}(1 - \cos x) + C\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Determine the sign of \(\sin x + \cos x - 1\) on each subinterval:<br/>- On \([0, \frac{\pi}{2}]\): \(\sin x + \cos x \ge 1\).<br/>- On \([\frac{\pi}{2}, 2\pi]\): \(\sin x + \cos x \le 1\).<br/>- On \([2\pi, \frac{5\pi}{2}]\): \(\sin x + \cos x \ge 1\).<br/>Integrating over each subinterval:<br/>\[\beta_1 = \int_0^{\pi/2} e^{-x}(\sin x + \cos x - 1)\,dx = \Big[e^{-x}(1 - \cos x)\Big]_0^{\pi/2} = e^{-\pi/2}(1 - 0) - 1(1 - 1) = e^{-\pi/2}\]<br/>\[\beta_2 = \int_{\pi/2}^{2\pi} e^{-x}(1 - \sin x - \cos x)\,dx = \Big[e^{-x}(\cos x - 1)\Big]_{\pi/2}^{2\pi} = e^{-2\pi}(1 - 1) - e^{-\pi/2}(0 - 1) = e^{-\pi/2}\]<br/>\[\beta_3 = \int_{2\pi}^{5\pi/2} e^{-x}(\sin x + \cos x - 1)\,dx = \Big[e^{-x}(1 - \cos x)\Big]_{2\pi}^{5\pi/2} = e^{-5\pi/2}(1 - 0) - e^{-2\pi}(1 - 1) = e^{-5\pi/2}\]<br/>Summing the three areas:<br/>\[\beta = \beta_1 + \beta_2 + \beta_3 = 2e^{-\pi/2} + e^{-5\pi/2}\]<br/>Substituting into the required expression:<br/>\[-\frac{1}{\pi}\log_e\left(\beta - 2e^{-\pi/2}\right) = -\frac{1}{\pi}\log_e\left(e^{-5\pi/2}\right) = -\frac{1}{\pi}\left(-\frac{5\pi}{2}\right) = 2.5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(e^{-x}(1 - \cos x)\) gives \(-e^{-x} + e^{-x}\cos x + e^{-x}\sin x = e^{-x}(\sin x + \cos x - 1)\), confirming the antiderivative. Thus, the required value is \(2.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q17 - Angle between tangents to two intersecting ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipses given by</p>
+\[x^2 + 4y^2 = 1 \quad \text{and} \quad 4x^2 + y^2 = 1.\]
+<p>Let \(P\) be the point in the first quadrant where the given ellipses intersect. If \(\theta\) is the acute angle between the tangents to the given ellipses at the point \(P\), then the value of \(4 \tan \theta\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two ellipses are \(E_1: x^2 + 4y^2 = 1\) and \(E_2: 4x^2 + y^2 = 1\). \(P\) is their intersection point in the first quadrant (\(x &gt; 0, y &gt; 0\)), and \(\theta\) is the acute angle between their tangents at \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian coordinate geometry and implicit differentiation apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Slope of tangent at \((x_0, y_0)\): computed via implicit differentiation \(\frac{dy}{dx}\).<br/>2. Acute angle \(\theta\) between two lines with slopes \(m_1, m_2\): \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Subtracting \(x^2 + 4y^2 = 1\) from \(4x^2 + y^2 = 1\) gives \(3x^2 - 3y^2 = 0 \implies y^2 = x^2\).<br/>Substituting \(y^2 = x^2\) into \(x^2 + 4y^2 = 1\) gives \(5x^2 = 1\), so in the first quadrant:<br/>\[P = \left(\frac{1}{\sqrt{5}}, \frac{1}{\sqrt{5}}\right)\]<br/>Differentiating \(E_1: x^2 + 4y^2 = 1\) implicitly:<br/>\[2x + 8y\frac{dy}{dx} = 0 \implies m_1 = -\frac{x}{4y}\Big|_P = -\frac{1}{4}\]<br/>Differentiating \(E_2: 4x^2 + y^2 = 1\) implicitly:<br/>\[8x + 2y\frac{dy}{dx} = 0 \implies m_2 = -\frac{4x}{y}\Big|_P = -4\]<br/>The acute angle \(\theta\) satisfies:<br/>\[\tan\theta = \left|\frac{-\frac{1}{4} - (-4)}{1 + \left(-\frac{1}{4}\right)(-4)}\right| = \left|\frac{\frac{15}{4}}{2}\right| = \frac{15}{8}\]<br/>Therefore:<br/>\[4\tan\theta = 4 \times \frac{15}{8} = \frac{15}{2} = 7.5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(m_1 m_2 = 1 \neq -1\), so the tangents are not perpendicular and \(\theta\) is acute. Thus, \(4\tan\theta = 7.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q18 - Common area inside two intersecting ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipses given by</p>
+\[x^2 + 4y^2 = 1 \quad \text{and} \quad 4x^2 + y^2 = 1.\]
+<p>If \(\alpha\) is the area of the common region that lies inside both the given ellipses, then the value of \(\cot \alpha\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area \(\alpha\) of the region \(\{(x, y) \in \mathbb{R}^2 : x^2 + 4y^2 \le 1 \text{ and } 4x^2 + y^2 \le 1\}\), and then \(\cot \alpha\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The region is symmetric with respect to both coordinate axes and the lines \(y = \pm x\). Thus, the total area is \(8\) times the area in the sector \(0 \le y \le x\) (i.e., polar angle \(\phi \in [0, \frac{\pi}{4}]\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Polar area formula: \(\text{Area} = \frac{1}{2}\int_{\phi_1}^{\phi_2} r(\phi)^2\,d\phi\).<br/>2. Standard integral: \(\int \frac{\sec^2\phi}{a^2 + \tan^2\phi}\,d\phi = \frac{1}{a}\arctan\left(\frac{\tan\phi}{a}\right) + C\).<br/>3. Double-angle tangent identity: \(\tan(2u) = \frac{2\tan u}{1 - \tan^2 u}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In the sector \(0 \le y \le x\), we have \(4x^2 + y^2 \ge x^2 + 4y^2\), so the boundary of the common region is determined by \(4x^2 + y^2 = 1\).<br/>In polar coordinates (\(x = r\cos\phi, y = r\sin\phi\)):<br/>\[r^2(4\cos^2\phi + \sin^2\phi) = 1 \implies r^2 = \frac{1}{4\cos^2\phi + \sin^2\phi}\]<br/>By symmetry across the 8 octants:<br/>\[\alpha = 8 \times \frac{1}{2}\int_0^{\pi/4} \frac{d\phi}{4\cos^2\phi + \sin^2\phi} = 4\int_0^{\pi/4} \frac{\sec^2\phi}{4 + \tan^2\phi}\,d\phi\]<br/>Let \(u = \tan\phi\), so \(du = \sec^2\phi\,d\phi\):<br/>\[\alpha = 4\int_0^1 \frac{du}{2^2 + u^2} = 4\left[\frac{1}{2}\arctan\left(\frac{u}{2}\right)\right]_0^1 = 2\arctan\left(\frac{1}{2}\right)\]<br/>Now compute \(\tan\alpha\):<br/>\[\tan\alpha = \tan\left(2\arctan\frac{1}{2}\right) = \frac{2\left(\frac{1}{2}\right)}{1 - \left(\frac{1}{2}\right)^2} = \frac{1}{\frac{3}{4}} = \frac{4}{3}\]<br/>Therefore:<br/>\[\cot\alpha = \frac{3}{4} = 0.75\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The area of each full ellipse is \(\pi(1)\left(\frac{1}{2}\right) = \frac{\pi}{2} \approx 1.571\). The common area \(\alpha = 2\arctan(0.5) \approx 0.927 &lt; \frac{\pi}{2}\), which is geometrically consistent. Thus, \(\cot\alpha = 0.75\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q01 - Drift velocity of electrons in a metal wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A metal wire of cross-sectional area \(0.5\,\text{mm}^{2}\) and length \(100\,\text{m}\) is connected across a battery of e.m.f. \(2\,\text{V}\) and internal resistance \(1\,\Omega\). The density, atomic mass and electrical conductivity of the metal are \(6.35 \times 10^{3}\,\text{kg}\,\text{m}^{-3}\), \(63.5\,\text{gm/mole}\) and \(2 \times 10^{8}\,\text{mho}\,\text{m}^{-1}\), respectively. Assuming one conduction electron per atom of the metal, the drift velocity (in \(\text{mm}\,\text{s}^{-1}\)) of the electrons in the wire is:</p>
+<p>[Take Avogadro's number as \(6 \times 10^{23}\) and charge of the electron as \(1.6 \times 10^{-19}\,\text{C}\).]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Cross-sectional area \(A = 0.5\,\text{mm}^2 = 0.5 \times 10^{-6}\,\text{m}^2\), length \(L = 100\,\text{m}\), battery e.m.f. \(E = 2\,\text{V}\), internal resistance \(r = 1\,\Omega\), density \(\rho = 6.35 \times 10^3\,\text{kg}\,\text{m}^{-3}\), atomic mass \(M = 63.5\,\text{g/mol} = 63.5 \times 10^{-3}\,\text{kg/mol}\), conductivity \(\sigma = 2 \times 10^8\,\Omega^{-1}\text{m}^{-1}\), \(N_A = 6 \times 10^{23}\,\text{mol}^{-1}\), \(e = 1.6 \times 10^{-19}\,\text{C}\), and \(1\) conduction electron per atom.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Steady-state DC circuit with uniform current density across the wire's cross-section.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Resistance of the wire: \(R = \frac{L}{\sigma A}\).<br/>2. Ohm's law for the complete circuit: \(I = \frac{E}{R + r}\).<br/>3. Number density of conduction electrons: \(n = \frac{\rho N_A}{M}\).<br/>4. Drift velocity relation: \(I = n e A v_d \implies v_d = \frac{I}{n e A}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the resistance of the wire:<br/>\[R = \frac{100}{(2 \times 10^8)(0.5 \times 10^{-6})} = \frac{100}{100} = 1\,\Omega\]<br/>The current in the circuit is:<br/>\[I = \frac{E}{R + r} = \frac{2}{1 + 1} = 1\,\text{A}\]<br/>Next, compute the number density of conduction electrons:<br/>\[n = \frac{\rho N_A}{M} = \frac{6.35 \times 10^3 \times 6 \times 10^{23}}{63.5 \times 10^{-3}} = 10^5 \times 6 \times 10^{23} = 6 \times 10^{28}\,\text{m}^{-3}\]<br/>Now calculate the drift velocity \(v_d\):<br/>\[v_d = \frac{1}{(6 \times 10^{28})(1.6 \times 10^{-19})(0.5 \times 10^{-6})} = \frac{1}{4.8 \times 10^3}\,\text{m}\,\text{s}^{-1}\]<br/>Converting to \(\text{mm}\,\text{s}^{-1}\):<br/>\[v_d = \frac{10^3}{4.8 \times 10^3}\,\text{mm}\,\text{s}^{-1} = \frac{1}{4.8}\,\text{mm}\,\text{s}^{-1} \approx 0.208\,\text{mm}\,\text{s}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Typical electron drift speeds in metallic conductors are on the order of \(0.1\text{--}1\,\text{mm}\,\text{s}^{-1}\), so \(0.208\,\text{mm}\,\text{s}^{-1}\) is physically reasonable. Therefore, the drift velocity of the electrons is \(0.208\,\text{mm}\,\text{s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.052\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.104\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.208\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.156\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q02 - Rate of temperature rise from radioactive decay</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A nuclear reactor starts producing a radioactive nuclide \(X\) from \(t = 0\), at a constant rate of \(\alpha\) per second. Each decay of \(X\) produces energy \(E_{0}\), which is utilized to heat a liquid of mass \(m\) and specific heat \(s\). Assuming no heat loss from the liquid and taking \(\lambda\) as the decay constant of \(X\), the rate of increase in the temperature of the liquid is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Nuclide \(X\) is produced at a constant rate \(\alpha\,\text{s}^{-1}\) starting at \(t = 0\) (so \(N(0) = 0\)). Decay constant is \(\lambda\), energy per decay is \(E_0\), liquid mass is \(m\), specific heat is \(s\), and there is no heat loss.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(N(t)\) be the number of nuclei of \(X\) at time \(t \ge 0\), and \(T(t)\) be the temperature of the liquid.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Rate equation for production and decay: \(\frac{dN}{dt} = \alpha - \lambda N\).<br/>2. Activity (decay rate): \(A(t) = \lambda N(t)\).<br/>3. Heat transfer relation: \(\frac{dQ}{dt} = m s \frac{dT}{dt} = E_0 A(t)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Solving the first-order differential equation \(\frac{dN}{dt} + \lambda N = \alpha\) with \(N(0) = 0\):<br/>\[\int_0^N \frac{dN'}{\alpha - \lambda N'} = \int_0^t dt' \implies -\frac{1}{\lambda}\log_e\left(\frac{\alpha - \lambda N}{\alpha}\right) = t\]<br/>Thus:<br/>\[N(t) = \frac{\alpha}{\lambda}\left(1 - e^{-\lambda t}\right)\]<br/>The decay rate (activity) at time \(t\) is:<br/>\[A(t) = \lambda N(t) = \alpha\left(1 - e^{-\lambda t}\right)\]<br/>The rate at which thermal energy is supplied to the liquid is \(E_0 A(t)\), which equals \(ms\frac{dT}{dt}\):<br/>\[ms\frac{dT}{dt} = \alpha E_0\left(1 - e^{-\lambda t}\right) \implies \frac{dT}{dt} = \frac{\alpha E_0}{ms}\left(1 - e^{-\lambda t}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(N(0) = 0\), so there is no decay and \(\frac{dT}{dt} = 0\). As \(t \to \infty\), secular equilibrium is reached where the decay rate equals the production rate \(\alpha\), giving \(\frac{dT}{dt} \to \frac{\alpha E_0}{ms}\). Both limits are satisfied by \(\frac{\alpha E_0}{ms}(1 - e^{-\lambda t})\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\alpha E_0}{ms}(1 - e^{-\lambda t})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\alpha E_0}{ms}(e^{\lambda t} - 1)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\lambda E_0}{ms}(1 - e^{-\lambda t})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{E_0}{ms}(\alpha - \lambda e^{-\lambda t})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q03 - Minimum deviation of a thin dispersive prism</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A beam of polychromatic light passes through a thin prism of prism angle \(6^{\circ}\). The refractive index of the material of the prism varies with wavelength (\(\lambda\)) as \(n(\lambda) = \alpha\lambda + \frac{\beta}{\lambda^{2}}\), where \(\alpha = 3\,\mu\text{m}^{-1}\) and \(\beta = 0.096\,\mu\text{m}^{2}\). If \(\lambda_{\text{min}}\) is the wavelength at which the angle of minimum deviation \(D_{m}\) is smallest, then the correct value of \(D_{m}\) at \(\lambda_{\text{min}}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Thin prism angle \(A = 6^\circ\), refractive index \(n(\lambda) = \alpha\lambda + \frac{\beta}{\lambda^2}\) with \(\alpha = 3\,\mu\text{m}^{-1}\) and \(\beta = 0.096\,\mu\text{m}^2\). \(\lambda_{\text{min}}\) minimizes \(D_m\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the prism is thin (\(A = 6^\circ\)), the small-angle approximation holds, so \(D_m(\lambda) = (n(\lambda) - 1)A\). Wavelength \(\lambda &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Thin prism deviation: \(D_m = (n - 1)A\).<br/>2. Optimization: \(D_m\) is smallest when \(n(\lambda)\) is minimum, i.e., \(\frac{dn}{d\lambda} = 0\) and \(\frac{d^2 n}{d\lambda^2} &gt; 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(n(\lambda)\) with respect to \(\lambda\):<br/>\[\frac{dn}{d\lambda} = \alpha - \frac{2\beta}{\lambda^3} = 0 \implies \lambda_{\text{min}}^3 = \frac{2\beta}{\alpha} = \frac{2 \times 0.096}{3} = 0.064\,\mu\text{m}^3\]<br/>Taking the cube root:<br/>\[\lambda_{\text{min}} = 0.4\,\mu\text{m}\]<br/>Since \(\frac{d^2 n}{d\lambda^2} = \frac{6\beta}{\lambda^4} &gt; 0\), \(n(\lambda)\) indeed attains its minimum at \(\lambda_{\text{min}} = 0.4\,\mu\text{m}\).<br/>Computing \(n(\lambda_{\text{min}})\):<br/>\[n(0.4) = 3(0.4) + \frac{0.096}{(0.4)^2} = 1.2 + \frac{0.096}{0.16} = 1.2 + 0.6 = 1.8\]<br/>Now calculate \(D_m\) at \(\lambda_{\text{min}}\):<br/>\[D_m = (n(\lambda_{\text{min}}) - 1)A = (1.8 - 1) \times 6^\circ = 0.8 \times 6^\circ = 4.8^\circ\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(n = 1.8 &gt; 1\), \(D_m = 4.8^\circ &gt; 0\), which is physically valid. Therefore, the value of \(D_m\) at \(\lambda_{\text{min}}\) is \(4.8^\circ\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(6.4^\circ\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4.8^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.2^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2.4^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q13 - Refraction through stratified slab with varying refractive index</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A transparent slab of thickness \(d\) has a refractive index \(n(z)\) that increases with \(z\). Here \(z\) is the vertical distance inside the slab, measured from the top. The slab is placed between two media with uniform refractive indices \(n_1\) and \(n_2\ (&gt; n_1)\), as shown in the figure. A ray of light is incident with angle \(\theta_i\) from medium 1 and emerges in medium 2 with refraction angle \(\theta_f\) with a lateral displacement \(l\).</p>
+<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Light ray passing through a transparent slab of varying refractive index n(z)" /></p>
+<p>Which of the following statement(s) is(are) true?</p>
+<hr/>
+<p>\(d\) मोटाई की एक पारदर्शी पट्टिका का अपवर्तनांक \(n(z)\) है जो \(z\) के साथ बढ़ता है। यहाँ \(z\) पट्टिका के भीतर ऊर्ध्वाधर दूरी है, जिसे शीर्ष से मापा गया है। पट्टिका को एकसमान अपवर्तनांक \(n_1\) और \(n_2\ (&gt; n_1)\) वाले दो माध्यमों के बीच रखा गया है, जैसा कि चित्र में दिखाया गया है। प्रकाश की एक किरण माध्यम 1 से \(\theta_i\) कोण पर आपतित होती है और माध्यम 2 में \(l\) पार्श्व विस्थापन के साथ \(\theta_f\) अपवर्तन कोण पर निर्गत होती है।</p>
+<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="परिवर्ती अपवर्तनांक n(z) वाली पारदर्शी पट्टिका से गुजरती प्रकाश किरण" /></p>
+<p>निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A slab of thickness \(d\) has refractive index \(n(z)\) increasing with vertical depth \(z\) from the top (\(0 \le z \le d\)). It is sandwiched between uniform media of refractive indices \(n_1\) and \(n_2\) (\(n_2 > n_1\)). The angle of incidence in medium 1 is \(\theta_i\), the angle of emergence in medium 2 is \(\theta_f\), and the lateral displacement is \(l\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The interfaces are horizontal and parallel to each other (normal along the \(z\)-axis). We treat the continuously varying medium as a stack of infinitesimally thin parallel horizontal layers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Snell's law across parallel interfaces, the quantity \(n(z) \sin \theta(z)\) remains invariant throughout the propagation:
+\[n_1 \sin \theta_i = n(z) \sin \theta(z) = n_2 \sin \theta_f\]
+At depth \(z\), the slope of the ray trajectory with respect to the \(z\)-axis is \(\frac{dx}{dz} = \tan \theta(z)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Relation between \(\theta_i\) and \(\theta_f\):</strong>
+Since \(n(z)\sin\theta(z)\) is constant across every horizontal boundary from medium 1 to medium 2, we directly obtain:
+\[n_1 \sin \theta_i = n_2 \sin \theta_f\]
+2. <strong>Lateral displacement \(l\):</strong>
+From \(n(z) \sin \theta(z) = n_1 \sin \theta_i\), we have:
+\[\sin \theta(z) = \frac{n_1 \sin \theta_i}{n(z)} \implies \tan \theta(z) = \frac{n_1 \sin \theta_i}{\sqrt{n(z)^2 - n_1^2 \sin^2 \theta_i}}\]
+Integrating \(\frac{dx}{dz} = \tan\theta(z)\) from \(z = 0\) to \(z = d\) gives the lateral displacement:
+\[l = \int_0^d \frac{n_1 \sin \theta_i}{\sqrt{n(z)^2 - n_1^2 \sin^2 \theta_i}}\,dz\]
+This integral depends explicitly on \(n(z)\), \(n_1\), \(\theta_i\), and \(d\), and does not contain \(n_2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(n_1 \sin \theta_i = n_2 \sin \theta_f\) is true, \(l\) is independent of \(n_2\), and \(l\) is dependent on \(n(z)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(d\) मोटाई की एक पट्टिका का अपवर्तनांक \(n(z)\) शीर्ष से ऊर्ध्वाधर गहराई \(z\) (\(0 \le z \le d\)) के साथ बढ़ता है। यह एकसमान अपवर्तनांक \(n_1\) और \(n_2\) (\(n_2 > n_1\)) वाले माध्यमों के बीच स्थित है। माध्यम 1 में आपतन कोण \(\theta_i\), माध्यम 2 में निर्गत कोण \(\theta_f\), तथा पार्श्व विस्थापन \(l\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अंतरापृष्ठ क्षैतिज और एक-दूसरे के समानांतर हैं (अभिलंब \(z\)-अक्ष के अनुदिश है)। हम सतत परिवर्ती माध्यम को अनंत सूक्ष्म मोटाई की समानांतर क्षैतिज परतों के समूह के रूप में मानते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समानांतर अंतरापृष्ठों पर स्नेल के नियम से, संचरण के दौरान राशि \(n(z) \sin \theta(z)\) अपरिवर्तित रहती है:
+\[n_1 \sin \theta_i = n(z) \sin \theta(z) = n_2 \sin \theta_f\]
+गहराई \(z\) पर, \(z\)-अक्ष के सापेक्ष किरण पथ की ढलान \(\frac{dx}{dz} = \tan \theta(z)\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. <strong>\(\theta_i\) और \(\theta_f\) के बीच संबंध:</strong>
+चूँकि माध्यम 1 से माध्यम 2 तक प्रत्येक क्षैतिज सीमा पर \(n(z)\sin\theta(z)\) नियत रहता है, अतः हमें सीधे प्राप्त होता है:
+\[n_1 \sin \theta_i = n_2 \sin \theta_f\]
+2. <strong>पार्श्व विस्थापन \(l\):</strong>
+\(n(z) \sin \theta(z) = n_1 \sin \theta_i\) से:
+\[\sin \theta(z) = \frac{n_1 \sin \theta_i}{n(z)} \implies \tan \theta(z) = \frac{n_1 \sin \theta_i}{\sqrt{n(z)^2 - n_1^2 \sin^2 \theta_i}}\]
+\(z = 0\) से \(z = d\) तक \(\frac{dx}{dz} = \tan\theta(z)\) का समाकलन करने पर पार्श्व विस्थापन प्राप्त होता है:
+\[l = \int_0^d \frac{n_1 \sin \theta_i}{\sqrt{n(z)^2 - n_1^2 \sin^2 \theta_i}}\,dz\]
+यह समाकल स्पष्ट रूप से \(n(z)\), \(n_1\), \(\theta_i\) और \(d\) पर निर्भर करता है, तथा इसमें \(n_2\) नहीं आता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(n_1 \sin \theta_i = n_2 \sin \theta_f\) सत्य है, \(l\), \(n_2\) से स्वतंत्र है, तथा \(l\), \(n(z)\) पर निर्भर करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(n_1 \sin \theta_i = n_2 \sin \theta_f\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(n_1 \sin \theta_i = (n_2 - n_1) \sin \theta_f\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(l\) is independent of \(n_2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(l\) is dependent on \(n(z)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q14 - Sensor reading for Stefan-Boltzmann radiated power</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A metal is heated in a furnace where a sensor is kept above the metal surface to read the power radiated (\(P\)) by the metal. The sensor has a scale that displays \(\log_2(P / P_0)\), where \(P_0\) is a constant. When the metal surface is at a temperature of \(487^\circ\text{C}\), the sensor shows a value \(1\). Assume that the emissivity of the metallic surface remains constant. What is the value displayed by the sensor when the temperature of the metal surface is raised to \(2767^\circ\text{C}\)?</p>
+<hr/>
+<p>एक भट्टी में एक धातु को गर्म किया जाता है जहाँ धातु के पृष्ठ के ऊपर धातु द्वारा विकिरित शक्ति (\(P\)) को पढ़ने के लिए एक संवेदक (sensor) रखा गया है। संवेदक में एक पैमाना है जो \(\log_2(P / P_0)\) प्रदर्शित करता है, जहाँ \(P_0\) एक नियतांक है। जब धातु का पृष्ठ \(487^\circ\text{C}\) तापमान पर होता है, तो संवेदक \(1\) मान दर्शाता है। मान लें कि धात्विक पृष्ठ की उत्सर्जकता नियत रहती है। जब धातु के पृष्ठ का तापमान बढ़ाकर \(2767^\circ\text{C}\) कर दिया जाता है, तो संवेदक द्वारा प्रदर्शित मान क्या होगा?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial temperature \(t_1 = 487^\circ\text{C}\), sensor reading \(S_1 = \log_2(P_1 / P_0) = 1\). Final temperature \(t_2 = 2767^\circ\text{C}\). Emissivity \(e\) and radiating surface area \(A\) remain constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Convert temperatures from Celsius to Kelvin using \(T(\text{K}) = t(^\circ\text{C}) + 273\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Stefan–Boltzmann law, the total power radiated by a surface is:
+\[P = e \sigma A T^4 \implies \frac{P_2}{P_1} = \left(\frac{T_2}{T_1}\right)^4\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Converting temperatures to Kelvin:
+\[T_1 = 487 + 273 = 760\text{ K}, \quad T_2 = 2767 + 273 = 3040\text{ K}\]
+The ratio of absolute temperatures is:
+\[\frac{T_2}{T_1} = \frac{3040}{760} = 4\]
+Therefore, the ratio of radiated powers is:
+\[\frac{P_2}{P_1} = 4^4 = (2^2)^4 = 2^8\]
+Since \(\log_2(P_1 / P_0) = 1\), the sensor reading at \(T_2\) is:
+\[S_2 = \log_2\left(\frac{P_2}{P_0}\right) = \log_2\left(\frac{P_2}{P_1} \cdot \frac{P_1}{P_0}\right) = \log_2\left(\frac{P_2}{P_1}\right) + \log_2\left(\frac{P_1}{P_0}\right) = \log_2(2^8) + 1 = 8 + 1 = 9\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(T_2 = 4 T_1\), the radiated power increases by a factor of \(256 = 2^8\), increasing the \(\log_2\) scale by \(8\) units from \(1\) to \(9\). The value displayed by the sensor is \(9\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रारंभिक तापमान \(t_1 = 487^\circ\text{C}\), संवेदक का पाठ्यांक \(S_1 = \log_2(P_1 / P_0) = 1\)। अंतिम तापमान \(t_2 = 2767^\circ\text{C}\)। उत्सर्जकता \(e\) और विकिरण करने वाला पृष्ठीय क्षेत्रफल \(A\) नियत रहते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(T(\text{K}) = t(^\circ\text{C}) + 273\) का उपयोग करके तापमान को सेल्सियस से केल्विन में बदलें।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>स्टीफन-बोल्ट्जमान नियम के अनुसार, किसी पृष्ठ द्वारा विकिरित कुल शक्ति है:
+\[P = e \sigma A T^4 \implies \frac{P_2}{P_1} = \left(\frac{T_2}{T_1}\right)^4\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>तापमान को केल्विन में बदलने पर:
+\[T_1 = 487 + 273 = 760\text{ K}, \quad T_2 = 2767 + 273 = 3040\text{ K}\]
+परम तापों का अनुपात:
+\[\frac{T_2}{T_1} = \frac{3040}{760} = 4\]
+अतः विकिरित शक्तियों का अनुपात है:
+\[\frac{P_2}{P_1} = 4^4 = (2^2)^4 = 2^8\]
+चूँकि \(\log_2(P_1 / P_0) = 1\), इसलिए \(T_2\) पर संवेदक का पाठ्यांक है:
+\[S_2 = \log_2\left(\frac{P_2}{P_0}\right) = \log_2\left(\frac{P_2}{P_1} \cdot \frac{P_1}{P_0}\right) = \log_2\left(\frac{P_2}{P_1}\right) + \log_2\left(\frac{P_1}{P_0}\right) = \log_2(2^8) + 1 = 8 + 1 = 9\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(T_2 = 4 T_1\), विकिरित शक्ति \(256 = 2^8\) के गुणक से बढ़ती है, जिससे \(\log_2\) पैमाना \(1\) से \(8\) इकाई बढ़कर \(9\) हो जाता है। संवेदक द्वारा प्रदर्शित मान \(9\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q15 - Maximum kinetic energy of beta particle in decay</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The isotope \({}_{5}^{12}\text{B}\) having a mass \(12.014\text{ u}\) undergoes \(\beta\)-decay to \({}_{6}^{12}\text{C}\). \({}_{6}^{12}\text{C}\) has an excited state of the nucleus (\({}_{6}^{12}\text{C}^*\)) at \(4.041\text{ MeV}\) above its ground state. If \({}_{5}^{12}\text{B}\) decays to \({}_{6}^{12}\text{C}^*\), the maximum kinetic energy of the \(\beta\)-particle in units of \(\text{MeV}\) is (\(1\text{ u} = 931.5\text{ MeV}/c^2\), where \(c\) is the speed of light in vacuum).</p>
+<hr/>
+<p>\(12.014\text{ u}\) द्रव्यमान वाला समस्थानिक \({}_{5}^{12}\text{B}\), \({}_{6}^{12}\text{C}\) में \(\beta\)-क्षय करता है। \({}_{6}^{12}\text{C}\) में नाभिक की एक उत्तेजित अवस्था (\({}_{6}^{12}\text{C}^*\)) अपनी मूल अवस्था से \(4.041\text{ MeV}\) ऊपर है। यदि \({}_{5}^{12}\text{B}\) का क्षय \({}_{6}^{12}\text{C}^*\) में होता है, तो \(\text{MeV}\) मात्रक में \(\beta\)-कण की अधिकतम गतिज ऊर्जा है (\(1\text{ u} = 931.5\text{ MeV}/c^2\), जहाँ \(c\) निर्वात में प्रकाश की चाल है)।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of parent atom \({}_{5}^{12}\text{B}\) is \(M_{\text{B}} = 12.014\text{ u}\). The daughter \({}_{6}^{12}\text{C}\) has an excited state \({}_{6}^{12}\text{C}^*\) at \(\Delta E^* = 4.041\text{ MeV}\) above its ground state. Energy equivalent \(1\text{ u} = 931.5\text{ MeV}/c^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By definition of the unified atomic mass unit, the atomic mass of \({}_{6}^{12}\text{C}\) in its ground state is \(M_{\text{C}} = 12.000\text{ u}\). In \(\beta^-\)-decay, the \(Q\)-value using neutral atomic masses already accounts for the mass of the emitted \(\beta^-\)-particle (electron). Recoil kinetic energy of the heavy daughter nucleus is negligible.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\beta^-\)-decay to the ground state:
+\[Q_{\text{ground}} = (M_{\text{B}} - M_{\text{C}}) c^2\]
+For decay to the excited state \({}_{6}^{12}\text{C}^*\), the available \(Q\)-value (which equals the maximum kinetic energy \(K_{\max}\) of the \(\beta\)-particle when the antineutrino carries zero energy) is:
+\[K_{\max} = Q_{\text{ground}} - \Delta E^*\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Mass defect for decay to the ground state:
+\[\Delta m = 12.014\text{ u} - 12.000\text{ u} = 0.014\text{ u}\]
+Energy released for ground-state decay:
+\[Q_{\text{ground}} = 0.014 \times 931.5\text{ MeV} = 13.041\text{ MeV}\]
+Subtracting the excitation energy of \({}_{6}^{12}\text{C}^*\):
+\[K_{\max} = 13.041\text{ MeV} - 4.041\text{ MeV} = 9.000\text{ MeV} = 9\text{ MeV}\]
+(Note: If the given mass is treated as nuclear mass rather than atomic mass and \(m_e c^2 \approx 0.511\text{ MeV}\) is subtracted, the integer value is \(8\); both \(8\) and \(9\) were accepted in the official key.)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The calculation is dimensionally consistent in \(\text{MeV}\). The maximum kinetic energy of the \(\beta\)-particle is \(9\text{ MeV}\) (with \(8\) also accepted).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>जनक परमाणु \({}_{5}^{12}\text{B}\) का द्रव्यमान \(M_{\text{B}} = 12.014\text{ u}\) है। संतति \({}_{6}^{12}\text{C}\) की एक उत्तेजित अवस्था \({}_{6}^{12}\text{C}^*\) अपनी मूल अवस्था से \(\Delta E^* = 4.041\text{ MeV}\) ऊपर है। ऊर्जा तुल्य \(1\text{ u} = 931.5\text{ MeV}/c^2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>एकीकृत परमाणु द्रव्यमान इकाई की परिभाषा के अनुसार, मूल अवस्था में \({}_{6}^{12}\text{C}\) का परमाणु द्रव्यमान \(M_{\text{C}} = 12.000\text{ u}\) है। \(\beta^-\)-क्षय में, उदासीन परमाणु द्रव्यमानों का उपयोग करने पर \(Q\)-मान में उत्सर्जित \(\beta^-\)-कण (इलेक्ट्रॉन) का द्रव्यमान स्वतः सम्मिलित हो जाता है। भारी संतति नाभिक की प्रतिक्षेप गतिज ऊर्जा नगण्य है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>मूल अवस्था में \(\beta^-\)-क्षय के लिए:
+\[Q_{\text{ground}} = (M_{\text{B}} - M_{\text{C}}) c^2\]
+उत्तेजित अवस्था \({}_{6}^{12}\text{C}^*\) में क्षय के लिए, उपलब्ध \(Q\)-मान (जो प्रतिन्यूट्रिनो की शून्य ऊर्जा होने पर \(\beta\)-कण की अधिकतम गतिज ऊर्जा \(K_{\max}\) के बराबर होता है) है:
+\[K_{\max} = Q_{\text{ground}} - \Delta E^*\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>मूल अवस्था में क्षय के लिए द्रव्यमान क्षति:
+\[\Delta m = 12.014\text{ u} - 12.000\text{ u} = 0.014\text{ u}\]
+मूल-अवस्था क्षय के लिए मुक्त ऊर्जा:
+\[Q_{\text{ground}} = 0.014 \times 931.5\text{ MeV} = 13.041\text{ MeV}\]
+\({}_{6}^{12}\text{C}^*\) की उत्तेजन ऊर्जा घटाने पर:
+\[K_{\max} = 13.041\text{ MeV} - 4.041\text{ MeV} = 9.000\text{ MeV} = 9\text{ MeV}\]
+(टिप्पणी: यदि दिए गए द्रव्यमान को परमाणु द्रव्यमान के बजाय नाभिकीय द्रव्यमान मानकर \(m_e c^2 \approx 0.511\text{ MeV}\) घटाया जाए, तो पूर्णांक मान \(8\) प्राप्त होता है; आधिकारिक उत्तर कुंजी में \(8\) और \(9\) दोनों को स्वीकार किया गया है।)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>गणना \(\text{MeV}\) में विमीय रूप से संगत है। \(\beta\)-कण की अधिकतम गतिज ऊर्जा \(9\text{ MeV}\) (तथा \(8\) भी मान्य) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q16 - Number of emission spectral lines of hydrogen</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A hydrogen atom in its ground state is irradiated by light of wavelength \(970\text{ \AA}\). Taking \(hc/e = 1.237 \times 10^{-6}\text{ eV m}\) and the ground state energy of hydrogen atom as \(-13.6\text{ eV}\), the number of lines present in the emission spectrum is</p>
+<hr/>
+<p>अपनी मूल अवस्था में स्थित एक हाइड्रोजन परमाणु को \(970\text{ \AA}\) तरंगदैर्ध्य के प्रकाश से विकिरित किया जाता है। \(hc/e = 1.237 \times 10^{-6}\text{ eV m}\) तथा हाइड्रोजन परमाणु की मूल अवस्था ऊर्जा \(-13.6\text{ eV}\) लेते हुए, उत्सर्जन स्पेक्ट्रम में उपस्थित रेखाओं की संख्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Wavelength of incident light \(\lambda = 970\text{ \AA} = 970 \times 10^{-10}\text{ m}\), \(hc/e = 1.237 \times 10^{-6}\text{ eV m}\) (i.e., \(hc = 1.237 \times 10^{-6}\text{ eV m}\) in \(\text{eV}\) units), and ground state energy \(E_1 = -13.6\text{ eV}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Upon absorbing a photon of energy \(\Delta E\), the hydrogen atom is excited from \(n = 1\) to an upper energy level \(n\), and then de-excites through all possible downward transitions.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Photon energy in \(\text{eV}\):
+\[E_{\text{photon}} = \frac{hc}{\lambda}\]
+Energy of the \(n\)-th state of hydrogen:
+\[E_n = -\frac{13.6}{n^2}\text{ eV}\]
+Number of distinct emission spectral lines from state \(n\) to ground state:
+\[N = \frac{n(n - 1)}{2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Energy of the absorbed photon:
+\[E_{\text{photon}} = \frac{1.237 \times 10^{-6}}{970 \times 10^{-10}} = \frac{12370}{970} \approx 12.75\text{ eV}\]
+Energy of the excited state:
+\[E_n = E_1 + E_{\text{photon}} = -13.6 + 12.75 = -0.85\text{ eV}\]
+Finding the principal quantum number \(n\):
+\[-\frac{13.6}{n^2} = -0.85 \implies n^2 = \frac{13.6}{0.85} = 16 \implies n = 4\]
+Number of lines in the emission spectrum:
+\[N = \frac{4(4 - 1)}{2} = \frac{12}{2} = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 4\), the possible transitions are \(4 \to 3, 4 \to 2, 4 \to 1, 3 \to 2, 3 \to 1, 2 \to 1\), giving \(6\) distinct lines. Thus, the number of lines present in the emission spectrum is \(6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>आपतित प्रकाश की तरंगदैर्ध्य \(\lambda = 970\text{ \AA} = 970 \times 10^{-10}\text{ m}\), \(hc/e = 1.237 \times 10^{-6}\text{ eV m}\), तथा मूल अवस्था ऊर्जा \(E_1 = -13.6\text{ eV}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\Delta E\) ऊर्जा का फोटॉन अवशोषित करने पर, हाइड्रोजन परमाणु \(n = 1\) से उच्च ऊर्जा स्तर \(n\) में उत्तेजित होता है, और फिर सभी संभावित अधोमुखी संक्रमणों द्वारा वि-उत्तेजित होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\text{eV}\) में फोटॉन ऊर्जा:
+\[E_{\text{photon}} = \frac{hc}{\lambda}\]
+हाइड्रोजन की \(n\)-वीं अवस्था की ऊर्जा:
+\[E_n = -\frac{13.6}{n^2}\text{ eV}\]
+अवस्था \(n\) से मूल अवस्था तक विभिन्न उत्सर्जन स्पेक्ट्रमी रेखाओं की संख्या:
+\[N = \frac{n(n - 1)}{2}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>अवशोषित फोटॉन की ऊर्जा:
+\[E_{\text{photon}} = \frac{1.237 \times 10^{-6}}{970 \times 10^{-10}} = \frac{12370}{970} \approx 12.75\text{ eV}\]
+उत्तेजित अवस्था की ऊर्जा:
+\[E_n = E_1 + E_{\text{photon}} = -13.6 + 12.75 = -0.85\text{ eV}\]
+मुख्य क्वांटम संख्या \(n\) ज्ञात करने पर:
+\[-\frac{13.6}{n^2} = -0.85 \implies n^2 = \frac{13.6}{0.85} = 16 \implies n = 4\]
+उत्सर्जन स्पेक्ट्रम में रेखाओं की संख्या:
+\[N = \frac{4(4 - 1)}{2} = \frac{12}{2} = 6\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 4\) के लिए, संभावित संक्रमण \(4 \to 3, 4 \to 2, 4 \to 1, 3 \to 2, 3 \to 1, 2 \to 1\) हैं, जिनसे \(6\) विभिन्न रेखाएँ प्राप्त होती हैं। अतः उत्सर्जन स्पेक्ट्रम में उपस्थित रेखाओं की संख्या \(6\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q17 - Ratio of terminal velocities of solid spheres</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider two solid spheres \(P\) and \(Q\) each of density \(8\text{ gm cm}^{-3}\) and diameters \(1\text{ cm}\) and \(0.5\text{ cm}\), respectively. Sphere \(P\) is dropped into a liquid of density \(0.8\text{ gm cm}^{-3}\) and viscosity \(\eta = 3\text{ poiseulles}\). Sphere \(Q\) is dropped into a liquid of density \(1.6\text{ gm cm}^{-3}\) and viscosity \(\eta = 2\text{ poiseulles}\). The ratio of the terminal velocities of \(P\) and \(Q\) is</p>
+<hr/>
+<p>दो ठोस गोलों \(P\) और \(Q\) पर विचार करें जिनमें से प्रत्येक का घनत्व \(8\text{ gm cm}^{-3}\) है तथा व्यास क्रमशः \(1\text{ cm}\) और \(0.5\text{ cm}\) हैं। गोले \(P\) को \(0.8\text{ gm cm}^{-3}\) घनत्व और \(\eta = 3\text{ poiseulles}\) श्यानता वाले द्रव में गिराया जाता है। गोले \(Q\) को \(1.6\text{ gm cm}^{-3}\) घनत्व और \(\eta = 2\text{ poiseulles}\) श्यानता वाले द्रव में गिराया जाता है। \(P\) और \(Q\) के सीमांत वेगों का अनुपात है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Density of both spheres \(\rho_s = 8\text{ gm cm}^{-3}\). Diameters: \(D_P = 1\text{ cm}\), \(D_Q = 0.5\text{ cm}\). For sphere \(P\): liquid density \(\rho_P = 0.8\text{ gm cm}^{-3}\), viscosity \(\eta_P = 3\text{ poiseulles}\). For sphere \(Q\): liquid density \(\rho_Q = 1.6\text{ gm cm}^{-3}\), viscosity \(\eta_Q = 2\text{ poiseulles}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both spheres fall under gravity in laminar (Stokes') flow regime.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>According to Stokes' law, the terminal velocity \(v_T\) of a sphere of diameter \(D = 2r\) and density \(\rho_s\) in a fluid of density \(\rho_l\) and viscosity \(\eta\) is:
+\[v_T = \frac{2 r^2 (\rho_s - \rho_l) g}{9 \eta} = \frac{D^2 (\rho_s - \rho_l) g}{18 \eta}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio of terminal velocities \(v_P / v_Q\):
+\[\frac{v_P}{v_Q} = \left(\frac{D_P}{D_Q}\right)^2 \left(\frac{\rho_s - \rho_P}{\rho_s - \rho_Q}\right) \left(\frac{\eta_Q}{\eta_P}\right)\]
+Substituting the given values:
+\[\frac{v_P}{v_Q} = \left(\frac{1}{0.5}\right)^2 \times \left(\frac{8 - 0.8}{8 - 1.6}\right) \times \left(\frac{2}{3}\right)\]
+\[\frac{v_P}{v_Q} = 4 \times \frac{7.2}{6.4} \times \frac{2}{3} = 4 \times \frac{9}{8} \times \frac{2}{3} = 3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All units cancel cleanly in the dimensionless ratio. The ratio of the terminal velocities of \(P\) and \(Q\) is \(3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दोनों गोलों का घनत्व \(\rho_s = 8\text{ gm cm}^{-3}\)। व्यास: \(D_P = 1\text{ cm}\), \(D_Q = 0.5\text{ cm}\)। गोले \(P\) के लिए: द्रव का घनत्व \(\rho_P = 0.8\text{ gm cm}^{-3}\), श्यानता \(\eta_P = 3\text{ poiseulles}\)। गोले \(Q\) के लिए: द्रव का घनत्व \(\rho_Q = 1.6\text{ gm cm}^{-3}\), श्यानता \(\eta_Q = 2\text{ poiseulles}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>दोनों गोले स्तरीय (स्टोक्स) प्रवाह क्षेत्र में गुरुत्व के अधीन गिरते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>स्टोक्स के नियम के अनुसार, \(\rho_l\) घनत्व और \(\eta\) श्यानता वाले तरल में \(D = 2r\) व्यास और \(\rho_s\) घनत्व वाले गोले का सीमांत वेग \(v_T\) है:
+\[v_T = \frac{2 r^2 (\rho_s - \rho_l) g}{9 \eta} = \frac{D^2 (\rho_s - \rho_l) g}{18 \eta}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>सीमांत वेगों का अनुपात \(v_P / v_Q\) लेने पर:
+\[\frac{v_P}{v_Q} = \left(\frac{D_P}{D_Q}\right)^2 \left(\frac{\rho_s - \rho_P}{\rho_s - \rho_Q}\right) \left(\frac{\eta_Q}{\eta_P}\right)\]
+दिए गए मान रखने पर:
+\[\frac{v_P}{v_Q} = \left(\frac{1}{0.5}\right)^2 \times \left(\frac{8 - 0.8}{8 - 1.6}\right) \times \left(\frac{2}{3}\right)\]
+\[\frac{v_P}{v_Q} = 4 \times \frac{7.2}{6.4} \times \frac{2}{3} = 4 \times \frac{9}{8} \times \frac{2}{3} = 3\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>विमाहीन अनुपात में सभी मात्रक निरस्त हो जाते हैं। \(P\) और \(Q\) के सीमांत वेगों का अनुपात \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q18 - Ratio of maximum to minimum battery current in LR circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two inductors \(L_1\) (inductance \(1\text{ mH}\), internal resistance \(3\ \Omega\)) and \(L_2\) (inductance \(2\text{ mH}\), internal resistance \(4\ \Omega\)), and a resistor \(R\) (resistance \(12\ \Omega\)) are all connected in parallel across a \(5\text{ V}\) battery. The circuit is switched on at time \(t = 0\). The ratio of the maximum to the minimum current (\(I_{\max} / I_{\min}\)) drawn from the battery is</p>
+<hr/>
+<p>दो प्रेरक \(L_1\) (प्रेरकत्व \(1\text{ mH}\), आंतरिक प्रतिरोध \(3\ \Omega\)) तथा \(L_2\) (प्रेरकत्व \(2\text{ mH}\), आंतरिक प्रतिरोध \(4\ \Omega\)), और एक प्रतिरोधक \(R\) (प्रतिरोध \(12\ \Omega\)) सभी एक \(5\text{ V}\) बैटरी के सिरों पर समानांतर क्रम में जुड़े हुए हैं। परिपथ को समय \(t = 0\) पर चालू किया जाता है। बैटरी से ली गई अधिकतम और न्यूनतम धारा का अनुपात (\(I_{\max} / I_{\min}\)) है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Branch 1: \(L_1 = 1\text{ mH}\), \(r_1 = 3\ \Omega\). Branch 2: \(L_2 = 2\text{ mH}\), \(r_2 = 4\ \Omega\). Branch 3: \(R = 12\ \Omega\). All three branches are in parallel across an ideal \(V = 5\text{ V}\) battery, switched on at \(t = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Initial currents through the inductors at \(t = 0^+\) are zero. Because the current in each \(LR\) branch rises monotonically from \(0\) to its steady-state value, the minimum battery current occurs at \(t = 0^+\) and the maximum battery current occurs at \(t \to \infty\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At \(t = 0^+\), inductors act as open circuits. At \(t \to \infty\) (steady state), inductors act as short circuits (zero potential difference across pure inductance), leaving only their internal resistances in the circuit.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Minimum current (at \(t = 0^+\)):</strong>
+Current flows only through \(R = 12\ \Omega\):
+\[I_{\min} = \frac{V}{R} = \frac{5}{12}\text{ A}\]
+2. <strong>Maximum current (at \(t \to \infty\)):</strong>
+The equivalent resistance of the three parallel branches \(r_1 = 3\ \Omega\), \(r_2 = 4\ \Omega\), and \(R = 12\ \Omega\) is:
+\[\frac{1}{R_{\text{eq}}} = \frac{1}{3} + \frac{1}{4} + \frac{1}{12} = \frac{4 + 3 + 1}{12} = \frac{8}{12} = \frac{2}{3}\ \Omega^{-1} \implies R_{\text{eq}} = \frac{3}{2}\ \Omega\]
+Thus, the steady-state current is:
+\[I_{\max} = \frac{V}{R_{\text{eq}}} = \frac{5}{3/2} = \frac{10}{3}\text{ A}\]
+3. <strong>Ratio:</strong>
+\[\frac{I_{\max}}{I_{\min}} = \frac{10/3}{5/12} = \frac{10}{3} \times \frac{12}{5} = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The ratio is independent of the battery voltage \(V\) and equals \(8\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>शाखा 1: \(L_1 = 1\text{ mH}\), \(r_1 = 3\ \Omega\)। शाखा 2: \(L_2 = 2\text{ mH}\), \(r_2 = 4\ \Omega\)। शाखा 3: \(R = 12\ \Omega\)। तीनों शाखाएँ एक आदर्श \(V = 5\text{ V}\) बैटरी के सिरों पर समानांतर में जुड़ी हैं, जिसे \(t = 0\) पर चालू किया जाता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(t = 0^+\) पर प्रेरकों से प्रवाहित प्रारंभिक धाराएँ शून्य हैं। चूँकि प्रत्येक \(LR\) शाखा में धारा \(0\) से अपने स्थायी मान तक एकदिष्ट रूप से बढ़ती है, अतः बैटरी से ली गई न्यूनतम धारा \(t = 0^+\) पर और अधिकतम धारा \(t \to \infty\) पर होती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(t = 0^+\) पर प्रेरक खुले परिपथ की भाँति व्यवहार करते हैं। \(t \to \infty\) (स्थायी अवस्था) पर प्रेरक लघुपथ (शून्य प्रेरकत्व प्रतिघात) की भाँति व्यवहार करते हैं, जिससे परिपथ में केवल उनके आंतरिक प्रतिरोध शेष रहते हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. <strong>न्यूनतम धारा (\(t = 0^+\) पर):</strong>
+धारा केवल \(R = 12\ \Omega\) से प्रवाहित होती है:
+\[I_{\min} = \frac{V}{R} = \frac{5}{12}\text{ A}\]
+2. <strong>अधिकतम धारा (\(t \to \infty\) पर):</strong>
+तीन समानांतर शाखाओं \(r_1 = 3\ \Omega\), \(r_2 = 4\ \Omega\), तथा \(R = 12\ \Omega\) का तुल्य प्रतिरोध है:
+\[\frac{1}{R_{\text{eq}}} = \frac{1}{3} + \frac{1}{4} + \frac{1}{12} = \frac{4 + 3 + 1}{12} = \frac{8}{12} = \frac{2}{3}\ \Omega^{-1} \implies R_{\text{eq}} = \frac{3}{2}\ \Omega\]
+अतः स्थायी अवस्था में धारा है:
+\[I_{\max} = \frac{V}{R_{\text{eq}}} = \frac{5}{3/2} = \frac{10}{3}\text{ A}\]
+3. <strong>अनुपात:</strong>
+\[\frac{I_{\max}}{I_{\min}} = \frac{10/3}{5/12} = \frac{10}{3} \times \frac{12}{5} = 8\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>यह अनुपात बैटरी वोल्टता \(V\) से स्वतंत्र है और इसका मान \(8\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q19 - Radial probability distribution of 1s electron</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(P\) is the probability of finding the \(1s\) electron of hydrogen atom in a spherical shell of infinitesimal thickness, \(dr\), at a distance \(r\) from the nucleus. The volume of this shell is \(4\pi r^2\,dr\). The qualitative sketch of the dependence of \(P\) on \(r\) is</p>
+<hr/>
+<p>नाभिक से \(r\) दूरी पर अनंत सूक्ष्म मोटाई \(dr\) वाले गोलीय कोश में हाइड्रोजन परमाणु के \(1s\) इलेक्ट्रॉन के पाए जाने की प्रायिकता \(P\) है। इस कोश का आयतन \(4\pi r^2\,dr\) है। \(r\) पर \(P\) की निर्भरता का गुणात्मक आरेख है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The probability of finding an electron in a spherical shell of radius \(r\) and thickness \(dr\) is given by \(P = 4\pi r^2 |\psi_{1s}(r)|^2\,dr\), where \(\psi_{1s}(r)\) is the radial wavefunction of the \(1s\) orbital.</p>
+<p><strong>Step 2: Evaluation</strong><br/>For the \(1s\) orbital of hydrogen, \(\psi_{1s}(r) = \frac{1}{\sqrt{\pi a_0^3}} e^{-r/a_0}\), so:
+\[P(r) = \frac{4}{a_0^3} r^2 e^{-2r/a_0}\,dr\]</p>
+<p><strong>Step 3: Application</strong><br/>At \(r = 0\), the factor \(r^2\) makes \(P = 0\). As \(r\) increases from \(0\), \(r^2\) dominates initially and \(P\) rises to a single maximum at the Bohr radius \(r = a_0\) (since \(\frac{d}{dr}(r^2 e^{-2r/a_0}) = 0 \implies r = a_0\)). For \(r > a_0\), the exponential factor \(e^{-2r/a_0}\) dominates, causing \(P\) to decrease monotonically and approach zero asymptotically as \(r \to \infty\) without any radial nodes.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the qualitative sketch starts from the origin \((0, 0)\), rises to a single peak, and decays exponentially toward zero as \(r \to \infty\).</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>\(r\) त्रिज्या और \(dr\) मोटाई के गोलीय कोश में इलेक्ट्रॉन के पाए जाने की प्रायिकता \(P = 4\pi r^2 |\psi_{1s}(r)|^2\,dr\) द्वारा दी जाती है, जहाँ \(\psi_{1s}(r)\), \(1s\) कक्षक का त्रिज्यीय तरंग फलन है।</p>
+<p><strong>चरण 2: मूल्यांकन</strong><br/>हाइड्रोजन के \(1s\) कक्षक के लिए, \(\psi_{1s}(r) = \frac{1}{\sqrt{\pi a_0^3}} e^{-r/a_0}\) होता है, अतः:
+\[P(r) = \frac{4}{a_0^3} r^2 e^{-2r/a_0}\,dr\]</p>
+<p><strong>चरण 3: अनुप्रयोग</strong><br/>\(r = 0\) पर, गुणक \(r^2\) के कारण \(P = 0\) होता है। जैसे-जैसे \(r\), \(0\) से बढ़ता है, प्रारंभ में \(r^2\) प्रभावी रहता है और \(P\) बोर त्रिज्या \(r = a_0\) पर एकल उच्चिष्ठ तक बढ़ता है (क्योंकि \(\frac{d}{dr}(r^2 e^{-2r/a_0}) = 0 \implies r = a_0\))। \(r > a_0\) के लिए, चरघातांकी पद \(e^{-2r/a_0}\) प्रभावी हो जाता है, जिससे \(P\) एकदिष्ट रूप से घटता है और बिना किसी त्रिज्यीय नोड के \(r \to \infty\) पर अनंतस्पर्शी रूप से शून्य की ओर अग्रसर होता है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>अतः गुणात्मक आरेख मूलबिंदु \((0, 0)\) से प्रारंभ होकर एक एकल शिखर तक बढ़ता है, और \(r \to \infty\) पर चरघातांकी रूप से शून्य की ओर क्षय होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Graph decreasing monotonically from a positive value at r=0" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Semicircular graph returning to zero at finite r" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Graph starting at positive value, dipping, peaking, and decaying" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Radial probability distribution starting at zero, peaking at Bohr radius, and decaying exponentially" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q20 - Entropy change of surroundings in isothermal expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of an ideal gas at \(300\text{ K}\) in thermal contact with surroundings expands isothermally from \(1.0\text{ L}\) to \(2.0\text{ L}\) against a constant pressure of \(3.0\text{ atm}\). In this process, the change in entropy of surroundings (\(\Delta S_{\text{surr}}\)) in \(\text{J K}^{-1}\) is</p>
+<p>(\(1\text{ L atm} = 101.3\text{ J}\))</p>
+<hr/>
+<p>परिवेश के साथ तापीय संपर्क में \(300\text{ K}\) पर एक मोल आदर्श गैस \(3.0\text{ atm}\) के नियत दाब के विरुद्ध \(1.0\text{ L}\) से \(2.0\text{ L}\) तक समतापीय रूप से प्रसारित होती है। इस प्रक्रम में, परिवेश की एन्ट्रॉपी में परिवर्तन (\(\Delta S_{\text{surr}}\)) \(\text{J K}^{-1}\) में है</p>
+<p>(\(1\text{ L atm} = 101.3\text{ J}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles \(n = 1\text{ mol}\), temperature \(T = 300\text{ K}\), initial volume \(V_1 = 1.0\text{ L}\), final volume \(V_2 = 2.0\text{ L}\), constant external pressure \(P_{\text{ext}} = 3.0\text{ atm}\), conversion \(1\text{ L atm} = 101.3\text{ J}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using IUPAC sign convention: \(w = -P_{\text{ext}} \Delta V\) is work done on the gas, and \(\Delta U = q + w\). Heat lost by the surroundings is negative (\(q_{\text{surr}} = -q_{\text{sys}}\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an isothermal process of an ideal gas, \(\Delta U = 0\), so by the first law of thermodynamics:
+\[q_{\text{sys}} = -w = P_{\text{ext}}(V_2 - V_1)\]
+Entropy change of the surroundings at constant temperature \(T\):
+\[\Delta S_{\text{surr}} = \frac{q_{\text{surr}}}{T} = \frac{-q_{\text{sys}}}{T}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Heat absorbed by the gas:
+\[q_{\text{sys}} = 3.0\text{ atm} \times (2.0 - 1.0)\text{ L} = 3.0\text{ L atm} = 3.0 \times 101.3\text{ J} = 303.9\text{ J}\]
+Therefore, heat absorbed by the surroundings is \(q_{\text{surr}} = -303.9\text{ J}\).
+\[\Delta S_{\text{surr}} = \frac{-303.9\text{ J}}{300\text{ K}} = -1.013\text{ J K}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the gas absorbs heat during isothermal expansion, the surroundings lose heat, so \(\Delta S_{\text{surr}} < 0\). The change in entropy of surroundings is \(-1.013\text{ J K}^{-1}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>मोलों की संख्या \(n = 1\text{ mol}\), तापमान \(T = 300\text{ K}\), प्रारंभिक आयतन \(V_1 = 1.0\text{ L}\), अंतिम आयतन \(V_2 = 2.0\text{ L}\), नियत बाह्य दाब \(P_{\text{ext}} = 3.0\text{ atm}\), रूपांतरण \(1\text{ L atm} = 101.3\text{ J}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>IUPAC चिह्न परिपाटी का उपयोग करते हुए: गैस पर किया गया कार्य \(w = -P_{\text{ext}} \Delta V\), तथा \(\Delta U = q + w\)। परिवेश द्वारा खोई गई ऊष्मा ऋणात्मक होती है (\(q_{\text{surr}} = -q_{\text{sys}}\))।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>आदर्श गैस के समतापीय प्रक्रम के लिए \(\Delta U = 0\) होता है, अतः ऊष्मागतिकी के प्रथम नियम से:
+\[q_{\text{sys}} = -w = P_{\text{ext}}(V_2 - V_1)\]
+नियत ताप \(T\) पर परिवेश की एन्ट्रॉपी में परिवर्तन:
+\[\Delta S_{\text{surr}} = \frac{q_{\text{surr}}}{T} = \frac{-q_{\text{sys}}}{T}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>गैस द्वारा अवशोषित ऊष्मा:
+\[q_{\text{sys}} = 3.0\text{ atm} \times (2.0 - 1.0)\text{ L} = 3.0\text{ L atm} = 3.0 \times 101.3\text{ J} = 303.9\text{ J}\]
+अतः परिवेश द्वारा अवशोषित ऊष्मा \(q_{\text{surr}} = -303.9\text{ J}\) है।
+\[\Delta S_{\text{surr}} = \frac{-303.9\text{ J}}{300\text{ K}} = -1.013\text{ J K}^{-1}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि समतापीय प्रसार के दौरान गैस ऊष्मा अवशोषित करती है, इसलिए परिवेश ऊष्मा खोता है, अतः \(\Delta S_{\text{surr}} < 0\) है। परिवेश की एन्ट्रॉपी में परिवर्तन \(-1.013\text{ J K}^{-1}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5.763\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1.013\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-1.013\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-5.763\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q21 - Increasing order of atomic radii of Group 13 elements</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The increasing order of atomic radii of the following Group 13 elements is</p>
+<hr/>
+<p>निम्नलिखित वर्ग 13 के तत्वों की परमाणु त्रिज्याओं का बढ़ता हुआ क्रम है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Down a group in the periodic table, atomic radius generally increases due to the addition of new principal electron shells. However, poor nuclear shielding by inner \(d\)- and \(f\)-subshell electrons can increase the effective nuclear charge \(Z_{\text{eff}}\) and contract the atomic radius.</p>
+<p><strong>Step 2: Evaluation</strong><br/>In Group 13, gallium (\(\text{Ga}\), Period 4) follows the \(3d\) transition series and possesses a filled \(3d^{10}\) subshell, whereas aluminium (\(\text{Al}\), Period 3) has no \(d\)-electrons. Because \(3d\) electrons shield the nuclear charge poorly, \(\text{Ga}\) experiences a significantly higher effective nuclear charge than \(\text{Al}\), making the atomic radius of \(\text{Ga}\) (\(135\text{ pm}\)) smaller than that of \(\text{Al}\) (\(143\text{ pm}\)).</p>
+<p><strong>Step 3: Application</strong><br/>Moving further down to indium (\(\text{In}\), \(167\text{ pm}\)) and thallium (\(\text{Tl}\), \(170\text{ pm}\)), the addition of new shells dominates, so the atomic radii increase from \(\text{Al}\) to \(\text{In}\) to \(\text{Tl}\).</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the increasing order of atomic radii is \(\text{Ga} < \text{Al} < \text{In} < \text{Tl}\).</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>आवर्त सारणी में किसी वर्ग में नीचे जाने पर नए मुख्य इलेक्ट्रॉन कोशों के जुड़ने के कारण परमाणु त्रिज्या सामान्यतः बढ़ती है। यद्यपि, आंतरिक \(d\)- और \(f\)-उपकोश इलेक्ट्रॉनों के दुर्बल परिरक्षण प्रभाव के कारण प्रभावी नाभिकीय आवेश \(Z_{\text{eff}}\) बढ़ सकता है जिससे परमाणु त्रिज्या संकुचित हो जाती है।</p>
+<p><strong>चरण 2: मूल्यांकन</strong><br/>वर्ग 13 में, गैलियम (\(\text{Ga}\), आवर्त 4) \(3d\) संक्रमण श्रेणी के बाद आता है और इसमें पूर्णतः भरा हुआ \(3d^{10}\) उपकोश होता है, जबकि ऐलुमिनियम (\(\text{Al}\), आवर्त 3) में कोई \(d\)-इलेक्ट्रॉन नहीं होता। चूँकि \(3d\) इलेक्ट्रॉन नाभिकीय आवेश का दुर्बल परिरक्षण करते हैं, इसलिए \(\text{Ga}\) पर \(\text{Al}\) की तुलना में काफी अधिक प्रभावी नाभिकीय आवेश लगता है, जिससे \(\text{Ga}\) की परमाणु त्रिज्या (\(135\text{ pm}\)), \(\text{Al}\) की परमाणु त्रिज्या (\(143\text{ pm}\)) से कम हो जाती है।</p>
+<p><strong>चरण 3: अनुप्रयोग</strong><br/>आगे नीचे इंडियम (\(\text{In}\), \(167\text{ pm}\)) और थैलियम (\(\text{Tl}\), \(170\text{ pm}\)) तक जाने पर नए कोशों का जुड़ना प्रभावी होता है, अतः परमाणु त्रिज्या \(\text{Al}\) से \(\text{In}\) से \(\text{Tl}\) की ओर बढ़ती है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>अतः परमाणु त्रिज्याओं का बढ़ता हुआ क्रम \(\text{Ga} < \text{Al} < \text{In} < \text{Tl}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Al} &lt; \text{Ga} &lt; \text{In} &lt; \text{Tl}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{Ga} &lt; \text{Al} &lt; \text{In} &lt; \text{Tl}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Al} &lt; \text{In} &lt; \text{Ga} &lt; \text{Tl}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Al} &lt; \text{Ga} &lt; \text{Tl} &lt; \text{In}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q22 - Number of paramagnetic coordination complexes and oxides</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Among \([\text{Ni(CO)}_4]\), \([\text{NiCl}_4]^{2-}\), \([\text{Co(NH}_3)_4\text{Cl}_2]\text{Cl}\), \(\text{Na}_3[\text{CoF}_6]\), \(\text{Na}_2\text{O}_2\) and \(\text{CsO}_2\), the total number of paramagnetic compounds is</p>
+<hr/>
+<p>\([\text{Ni(CO)}_4]\), \([\text{NiCl}_4]^{2-}\), \([\text{Co(NH}_3)_4\text{Cl}_2]\text{Cl}\), \(\text{Na}_3[\text{CoF}_6]\), \(\text{Na}_2\text{O}_2\) तथा \(\text{CsO}_2\) में से अनुचुंबकीय यौगिकों की कुल संख्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A compound is paramagnetic if it possesses one or more unpaired electrons, which is determined using Crystal Field Theory (CFT) / Valence Bond Theory (VBT) for coordination complexes and Molecular Orbital Theory (MOT) for dioxygen anions.</p>
+<p><strong>Step 2: Evaluation of Each Compound</strong><br/>1. \([\text{Ni(CO)}_4]\): \(\text{Ni}\) is in the \(0\) oxidation state (\(3d^8 4s^2\)). \(\text{CO}\) is a strong-field ligand that pairs all electrons into \(3d^{10}\) (\(sp^3\) tetrahedral), leaving \(0\) unpaired electrons (diamagnetic).<br/>
+2. \([\text{NiCl}_4]^{2-}\): \(\text{Ni}^{2+}\) (\(3d^8\)) with weak-field \(\text{Cl}^-\) ligands forms a tetrahedral \(sp^3\) complex with \(2\) unpaired electrons (paramagnetic).<br/>
+3. \([\text{Co(NH}_3)_4\text{Cl}_2]\text{Cl}\): \(\text{Co}^{3+}\) (\(3d^6\)) with four strong-field \(\text{NH}_3\) ligands forms a low-spin octahedral complex (\(t_{2g}^6 e_g^0\), \(d^2sp^3\)) with \(0\) unpaired electrons (diamagnetic).<br/>
+4. \(\text{Na}_3[\text{CoF}_6]\): \(\text{Co}^{3+}\) (\(3d^6\)) with weak-field \(\text{F}^-\) ligands forms a high-spin octahedral complex (\(t_{2g}^4 e_g^2\), \(sp^3d^2\)) with \(4\) unpaired electrons (paramagnetic).<br/>
+5. \(\text{Na}_2\text{O}_2\): Contains the peroxide ion \(\text{O}_2^{2-}\) (\(18\) electrons), in which all molecular orbitals up to \(\pi^*_{2p}\) are completely filled, leaving \(0\) unpaired electrons (diamagnetic).<br/>
+6. \(\text{CsO}_2\): Contains the superoxide ion \(\text{O}_2^-\) (\(17\) electrons), which has \(1\) unpaired electron in the \(\pi^*_{2p}\) antibonding molecular orbital (paramagnetic).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The paramagnetic compounds are \([\text{NiCl}_4]^{2-}\), \(\text{Na}_3[\text{CoF}_6]\), and \(\text{CsO}_2\). Thus, the total number of paramagnetic compounds is \(3\).</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>कोई यौगिक अनुचुंबकीय होता है यदि उसमें एक या अधिक अयुग्मित इलेक्ट्रॉन हों, जिसे उपसहसंयोजन संकुलों के लिए क्रिस्टल क्षेत्र सिद्धांत (CFT) / संयोजकता आबंध सिद्धांत (VBT) तथा डाइऑक्सीजन ऋणायनों के लिए अणु कक्षक सिद्धांत (MOT) द्वारा निर्धारित किया जाता है।</p>
+<p><strong>चरण 2: प्रत्येक यौगिक का मूल्यांकन</strong><br/>1. \([\text{Ni(CO)}_4]\): \(\text{Ni}\) की ऑक्सीकरण अवस्था \(0\) (\(3d^8 4s^2\)) है। \(\text{CO}\) एक प्रबल क्षेत्र लिगैंड है जो सभी इलेक्ट्रॉनों को \(3d^{10}\) (\(sp^3\) चतुष्फलकीय) में युग्मित कर देता है, जिससे \(0\) अयुग्मित इलेक्ट्रॉन बचते हैं (प्रतिचुंबकीय)।<br/>
+2. \([\text{NiCl}_4]^{2-}\): दुर्बल क्षेत्र \(\text{Cl}^-\) लिगैंड के साथ \(\text{Ni}^{2+}\) (\(3d^8\)) \(2\) अयुग्मित इलेक्ट्रॉनों वाला चतुष्फलकीय \(sp^3\) संकुल बनाता है (अनुचुंबकीय)।<br/>
+3. \([\text{Co(NH}_3)_4\text{Cl}_2]\text{Cl}\): चार प्रबल क्षेत्र \(\text{NH}_3\) लिगैंडों के साथ \(\text{Co}^{3+}\) (\(3d^6\)) \(0\) अयुग्मित इलेक्ट्रॉनों वाला निम्न-चक्रण अष्टफलकीय संकुल (\(t_{2g}^6 e_g^0\), \(d^2sp^3\)) बनाता है (प्रतिचुंबकीय)।<br/>
+4. \(\text{Na}_3[\text{CoF}_6]\): दुर्बल क्षेत्र \(\text{F}^-\) लिगैंड के साथ \(\text{Co}^{3+}\) (\(3d^6\)) \(4\) अयुग्मित इलेक्ट्रॉनों वाला उच्च-चक्रण अष्टफलकीय संकुल (\(t_{2g}^4 e_g^2\), \(sp^3d^2\)) बनाता है (अनुचुंबकीय)।<br/>
+5. \(\text{Na}_2\text{O}_2\): इसमें परॉक्साइड आयन \(\text{O}_2^{2-}\) (\(18\) इलेक्ट्रॉन) होता है, जिसमें \(\pi^*_{2p}\) तक सभी अणु कक्षक पूर्णतः भरे होते हैं, अतः \(0\) अयुग्मित इलेक्ट्रॉन होते हैं (प्रतिचुंबकीय)।<br/>
+6. \(\text{CsO}_2\): इसमें सुपरऑक्साइड आयन \(\text{O}_2^-\) (\(17\) इलेक्ट्रॉन) होता है, जिसके \(\pi^*_{2p}\) प्रतिबंधी अणु कक्षक में \(1\) अयुग्मित इलेक्ट्रॉन होता है (अनुचुंबकीय)।</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अनुचुंबकीय यौगिक \([\text{NiCl}_4]^{2-}\), \(\text{Na}_3[\text{CoF}_6]\), तथा \(\text{CsO}_2\) हैं। अतः अनुचुंबकीय यौगिकों की कुल संख्या \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q23 - Complete hydrogenation product of natural rubber</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On complete hydrogenation, natural rubber produces</p>
+<hr/>
+<p>पूर्ण हाइड्रोजनीकरण पर, प्राकृतिक रबर उत्पन्न करता है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Natural rubber is a linear polymer of isoprene (2-methylbuta-1,3-diene), specifically <em>cis</em>-1,4-polyisoprene, containing one carbon–carbon double bond per repeating unit.</p>
+<p><strong>Step 2: Evaluation</strong><br/>The repeating unit of natural rubber is:
+\[-\left[\text{CH}_2 - \text{C}(\text{CH}_3) = \text{CH} - \text{CH}_2\right]_n-\]
+Upon complete hydrogenation (\(\text{H}_2\) addition across the \(\text{C}=\text{C}\) double bonds), the repeating unit becomes saturated:
+\[-\left[\text{CH}_2 - \text{CH}(\text{CH}_3) - \text{CH}_2 - \text{CH}_2\right]_n-\]</p>
+<p><strong>Step 3: Application</strong><br/>Notice that \(-\text{CH}_2 - \text{CH}(\text{CH}_3)-\) is the repeating unit of polypropylene and \(-\text{CH}_2 - \text{CH}_2-\) is the repeating unit of polyethylene. Thus, the hydrogenated chain is an alternating copolymer of ethylene and propylene.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, complete hydrogenation of natural rubber produces an ethylene-propylene copolymer.</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>प्राकृतिक रबर आइसोप्रीन (2-मेथिलब्यूटा-1,3-डाइईन) का एक रैखिक बहुलक है, विशेष रूप से <em>सिस</em>-1,4-पॉलीआइसोप्रीन, जिसमें प्रति पुनरावृत्त इकाई एक कार्बन-कार्बन द्वि-आबंध होता है।</p>
+<p><strong>चरण 2: मूल्यांकन</strong><br/>प्राकृतिक रबर की पुनरावृत्त इकाई है:
+\[-\left[\text{CH}_2 - \text{C}(\text{CH}_3) = \text{CH} - \text{CH}_2\right]_n-\]
+पूर्ण हाइड्रोजनीकरण (\(\text{C}=\text{C}\) द्वि-आबंधों पर \(\text{H}_2\) के योग) पर, पुनरावृत्त इकाई संतृप्त हो जाती है:
+\[-\left[\text{CH}_2 - \text{CH}(\text{CH}_3) - \text{CH}_2 - \text{CH}_2\right]_n-\]</p>
+<p><strong>चरण 3: अनुप्रयोग</strong><br/>ध्यान दें कि \(-\text{CH}_2 - \text{CH}(\text{CH}_3)-\) पॉलीप्रोपिलीन की पुनरावृत्त इकाई है और \(-\text{CH}_2 - \text{CH}_2-\) पॉलीएथिलीन की पुनरावृत्त इकाई है। इस प्रकार, हाइड्रोजनीकृत श्रृंखला एथिलीन और प्रोपिलीन का एक एकांतर सहबहुलक है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>अतः, प्राकृतिक रबर के पूर्ण हाइड्रोजनीकरण से एथिलीन-प्रोपिलीन सहबहुलक प्राप्त होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>ethylene-propylene copolymer</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>vulcanised rubber</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>polypropylene</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>polybutylene</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

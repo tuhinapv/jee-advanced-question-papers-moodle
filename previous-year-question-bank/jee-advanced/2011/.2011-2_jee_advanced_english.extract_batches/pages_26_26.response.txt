@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIV_Q60 - Intervals for complex numbers, domain, determinant, and monotonicity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the statements given in the first list with the intervals or union of intervals given in the second list.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Complex Number Expression</strong><br/>For \(|z| = 1\) and \(z \neq \pm 1\), write \(z = e^{i\theta}\) where \(\theta \in (0, 2\pi) \setminus \{\pi\}\). Then:<br/>\(\frac{2iz}{1 - z^2} = \frac{2ie^{i\theta}}{1 - e^{2i\theta}} = \frac{2i}{e^{-i\theta} - e^{i\theta}} = \frac{2i}{-2i\sin\theta} = -\frac{1}{\sin\theta}\).<br/>Since \(\sin\theta \in [-1, 0) \cup (0, 1]\), the real part \(-\frac{1}{\sin\theta}\) takes all values in \((-\infty, -1] \cup [1, \infty)\).</p>
+<p><strong>Step 2: Domain of the Inverse Sine Function</strong><br/>For \(f(x) = \sin^{-1}\left(\frac{8(3)^{x-2}}{1 - 3^{2(x-1)}}\right)\), let \(t = 3^{x-1} > 0\). Then the argument is \(\frac{\frac{8}{3}t}{1 - t^2}\), which is defined and lies in \([-1, 1]\) when \(t \neq 1\) and \(\left|\frac{8t}{3(1 - t^2)}\right| \leq 1\), i.e., \(8t \leq 3|1 - t^2|\).<br/>For \(0 < t < 1\): \(8t \leq 3 - 3t^2 \implies 3t^2 + 8t - 3 \leq 0 \implies (3t - 1)(t + 3) \leq 0 \implies 0 < t \leq \frac{1}{3}\), giving \(3^{x-1} \leq 3^{-1} \implies x \leq 0\).<br/>For \(t > 1\): \(8t \leq 3t^2 - 3 \implies 3t^2 - 8t - 3 \geq 0 \implies (3t + 1)(t - 3) \geq 0 \implies t \geq 3\), giving \(3^{x-1} \geq 3^1 \implies x \geq 2\).<br/>Hence, the domain is \((-\infty, 0] \cup [2, \infty)\).</p>
+<p><strong>Step 3: Range of the Determinant Function</strong><br/>In \(f(\theta) = \begin{vmatrix} 1 & \tan\theta & 1 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix}\), adding the third row to the first row gives \(\begin{vmatrix} 0 & 0 & 2 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix} = 2(\tan^2\theta + 1) = 2\sec^2\theta\).<br/>For \(0 \leq \theta < \frac{\pi}{2}\), \(\sec^2\theta \in [1, \infty)\), so \(f(\theta) \in [2, \infty)\).</p>
+<p><strong>Step 4: Interval of Increase</strong><br/>For \(f(x) = x^{3/2}(3x - 10) = 3x^{5/2} - 10x^{3/2}\) with \(x \geq 0\), differentiating gives:<br/>\(f'(x) = \frac{15}{2}x^{3/2} - 15x^{1/2} = \frac{15}{2}x^{1/2}(x - 2)\).<br/>For \(x \geq 0\), \(f'(x) \geq 0\) when \(x \geq 2\), so \(f(x)\) is increasing in \([2, \infty)\).</p>]]></text></generalfeedback>
+    <defaultgrade>8.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>The set \(\left\{ \operatorname{Re} \left( \frac{2iz}{1 - z^2} \right) : z \text{ is a complex number, } |z| = 1, z \neq \pm 1 \right\}\)</p>]]></text>
+      <answer><text>(-∞, -1] ∪ [1, ∞)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The domain of the function \(f(x) = \sin^{-1} \left( \frac{8(3)^{x-2}}{1 - 3^{2(x-1)}} \right)\) is</p>]]></text>
+      <answer><text>(-∞, 0] ∪ [2, ∞)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>If \(f(\theta) = \begin{vmatrix} 1 & \tan \theta & 1 \\ -\tan \theta & 1 & \tan \theta \\ -1 & -\tan \theta & 1 \end{vmatrix}\), then the set \(\left\{ f(\theta) : 0 \leq \theta < \frac{\pi}{2} \right\}\) is</p>]]></text>
+      <answer><text>[2, ∞)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>If \(f(x) = x^{3/2}(3x - 10)\), \(x \geq 0\), then \(f(x)\) is increasing in</p>]]></text>
+      <answer><text>[2, ∞)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text></text>
+      <answer><text>(-∞, -1) ∪ (1, ∞)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text></text>
+      <answer><text>(-∞, 0) ∪ (0, ∞)</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

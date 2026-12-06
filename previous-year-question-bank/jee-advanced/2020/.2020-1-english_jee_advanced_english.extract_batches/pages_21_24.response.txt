@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION1_Q04 - Eccentricity of ellipse orthogonal to parabola at latus rectum</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(a, b\) and \(\lambda\) be positive real numbers. Suppose \(P\) is an end point of the latus rectum of the parabola \(y^2 = 4\lambda x\), and suppose the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) passes through the point \(P\). If the tangents to the parabola and the ellipse at the point \(P\) are perpendicular to each other, then the eccentricity of the ellipse is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, \lambda &gt; 0\). Point \(P\) is an end point of the latus rectum of the parabola \(y^2 = 4\lambda x\), and \(P\) lies on the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\). The tangents to the parabola and ellipse at \(P\) are perpendicular.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry about the \(x\)-axis, we may take \(P\) in the first quadrant, so \(P = (\lambda, 2\lambda)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Slope of tangent to \(y^2 = 4\lambda x\) at \((x_1, y_1)\) is \(m_1 = \frac{2\lambda}{y_1}\).<br/>2. Slope of tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(m_2 = -\frac{b^2 x_1}{a^2 y_1}\).<br/>3. Perpendicularity condition: \(m_1 m_2 = -1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(P(\lambda, 2\lambda)\):<br/>\[m_1 = \frac{2\lambda}{2\lambda} = 1\]<br/>\[m_2 = -\frac{b^2 \lambda}{a^2 (2\lambda)} = -\frac{b^2}{2a^2}\]<br/>Since the tangents are perpendicular:<br/>\[m_1 m_2 = -1 \implies (1)\left(-\frac{b^2}{2a^2}\right) = -1 \implies \frac{b^2}{a^2} = 2 \implies b^2 = 2a^2\]<br/>Since \(b &gt; a\), the major axis is along the \(y\)-axis, and the eccentricity of the ellipse is:<br/>\[e = \sqrt{1 - \frac{a^2}{b^2}} = \sqrt{1 - \frac{1}{2}} = \frac{1}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; e &lt; 1\), the result is valid for an ellipse. Thus, the eccentricity of the ellipse is \(\frac{1}{\sqrt{2}}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION1_Q05 - Probability of equal real roots from biased coin tosses</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(C_1\) and \(C_2\) be two biased coins such that the probabilities of getting head in a single toss are \(\frac{2}{3}\) and \(\frac{1}{3}\), respectively. Suppose \(\alpha\) is the number of heads that appear when \(C_1\) is tossed twice, independently, and suppose \(\beta\) is the number of heads that appear when \(C_2\) is tossed twice, independently. Then the probability that the roots of the quadratic polynomial \(x^2 - \alpha x + \beta\) are real and equal, is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Coin \(C_1\): \(P(H) = \frac{2}{3}\), \(P(T) = \frac{1}{3}\), tossed twice independently, \(\alpha \in \{0, 1, 2\}\) is the number of heads. Coin \(C_2\): \(P(H) = \frac{1}{3}\), \(P(T) = \frac{2}{3}\), tossed twice independently, \(\beta \in \{0, 1, 2\}\) is the number of heads.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Tosses of \(C_1\) and \(C_2\) are mutually independent, so \(\alpha\) and \(\beta\) are independent binomial random variables.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The quadratic polynomial \(x^2 - \alpha x + \beta\) has real and equal roots if and only if its discriminant is zero:<br/>\[\Delta = \alpha^2 - 4\beta = 0 \implies \alpha^2 = 4\beta\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Finding all pairs \((\alpha, \beta) \in \{0, 1, 2\}^2\) satisfying \(\alpha^2 = 4\beta\):<br/>- For \(\alpha = 0\): \(\beta = 0\).<br/>- For \(\alpha = 1\): \(\beta = \frac{1}{4}\) (not an integer, impossible).<br/>- For \(\alpha = 2\): \(\beta = 1\).<br/>2. Computing the probabilities:<br/>\[P(\alpha = 0) = \left(\frac{1}{3}\right)^2 = \frac{1}{9}, \qquad P(\alpha = 2) = \left(\frac{2}{3}\right)^2 = \frac{4}{9}\]<br/>\[P(\beta = 0) = \left(\frac{2}{3}\right)^2 = \frac{4}{9}, \qquad P(\beta = 1) = \binom{2}{1}\left(\frac{1}{3}\right)\left(\frac{2}{3}\right) = \frac{4}{9}\]<br/>3. Total probability:<br/>\[P(\alpha^2 = 4\beta) = P(\alpha = 0)P(\beta = 0) + P(\alpha = 2)P(\beta = 1) = \frac{1}{9}\cdot\frac{4}{9} + \frac{4}{9}\cdot\frac{4}{9} = \frac{4 + 16}{81} = \frac{20}{81}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability lies in \((0, 1)\). Thus, the required probability is \(\frac{20}{81}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{40}{81}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{20}{81}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION1_Q06 - Area of maximum-perimeter rectangle under sine curve</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider all rectangles lying in the region</p><p>\[\left\{(x, y) \in \mathbb{R} \times \mathbb{R} : 0 \leq x \leq \frac{\pi}{2} \text{ and } 0 \leq y \leq 2 \sin(2x)\right\}\]</p><p>and having one side on the \(x\)-axis. The area of the rectangle which has the maximum perimeter among all such rectangles, is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is bounded by \(0 \le x \le \frac{\pi}{2}\) and \(0 \le y \le 2\sin(2x)\). Each rectangle has one side on the \(x\)-axis and lies entirely inside the region.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(y = 2\sin(2x)\) is symmetric about \(x = \frac{\pi}{4}\) on \(\left[0, \frac{\pi}{2}\right]\), the maximum-perimeter rectangle is symmetric about \(x = \frac{\pi}{4}\) with base endpoints \(\frac{\pi}{4} - t\) and \(\frac{\pi}{4} + t\), where \(0 &lt; t &lt; \frac{\pi}{4}\), and its upper vertices touch the curve.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Width of rectangle \(= 2t\). Height of rectangle \(= 2\sin\left(2\left(\frac{\pi}{4} - t\right)\right) = 2\cos(2t)\). Perimeter \(P(t) = 2(\text{width} + \text{height})\). Area \(A = \text{width} \times \text{height}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Expressing perimeter as a function of \(t\):<br/>\[P(t) = 2(2t + 2\cos(2t)) = 4t + 4\cos(2t)\]<br/>2. Maximizing \(P(t)\):<br/>\[P'(t) = 4 - 8\sin(2t) = 0 \implies \sin(2t) = \frac{1}{2}\]<br/>Since \(0 &lt; 2t &lt; \frac{\pi}{2}\), we get \(2t = \frac{\pi}{6}\), so \(t = \frac{\pi}{12}\).<br/>Checking the second derivative: \(P''(t) = -16\cos(2t) &lt; 0\) at \(2t = \frac{\pi}{6}\), confirming a maximum.<br/>3. Computing the area at \(t = \frac{\pi}{12}\):<br/>\[\text{Width} = 2t = \frac{\pi}{6}, \qquad \text{Height} = 2\cos\left(\frac{\pi}{6}\right) = 2\left(\frac{\sqrt{3}}{2}\right) = \sqrt{3}\]<br/>\[A = \frac{\pi}{6} \times \sqrt{3} = \frac{\pi}{2\sqrt{3}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = \frac{\pi}{12}\), both width and height are positive and lie within the region. Thus, the area of the maximum-perimeter rectangle is \(\frac{\pi}{2\sqrt{3}}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\pi}{2\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\pi\sqrt{3}}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION2_Q07 - Differentiability of product function fg at x equals 1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let the function \(f: \mathbb{R} \to \mathbb{R}\) be defined by \(f(x) = x^3 - x^2 + (x - 1)\sin x\) and let \(g: \mathbb{R} \to \mathbb{R}\) be an arbitrary function. Let \(fg: \mathbb{R} \to \mathbb{R}\) be the product function defined by \((fg)(x) = f(x)g(x)\). Then which of the following statements is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For a product function \((fg)(x) = f(x)g(x)\) where \(f(1) = 0\), the differentiability of \(fg\) at \(x = 1\) is determined by the existence of the limit \(\lim_{x \to 1} \frac{f(x)g(x) - 0}{x - 1}\).</p><p><strong>Step 2: Evaluation</strong><br/>Factoring \(f(x)\):<br/>\[f(x) = x^2(x - 1) + (x - 1)\sin x = (x - 1)(x^2 + \sin x)\]<br/>Thus \(f(1) = 0\) and \((fg)(1) = 0\). The difference quotient for \(fg\) at \(x = 1\) is:<br/>\[\frac{(fg)(x) - (fg)(1)}{x - 1} = (x^2 + \sin x)g(x)\]<br/>Taking the limit as \(x \to 1\):<br/>\[\lim_{x \to 1} \frac{(fg)(x) - (fg)(1)}{x - 1} = (1 + \sin 1)\lim_{x \to 1} g(x)\]<br/>Since \(1 + \sin 1 \neq 0\), \(fg\) is differentiable at \(x = 1\) if and only if \(\lim_{x \to 1} g(x)\) exists and is finite.</p><p><strong>Step 3: Application</strong><br/>- If \(g\) is continuous at \(x = 1\), then \(\lim_{x \to 1} g(x) = g(1)\) exists and is finite, so \(fg\) is differentiable at \(x = 1\).<br/>- If \(g\) is differentiable at \(x = 1\), then \(g\) is necessarily continuous at \(x = 1\), so \(fg\) is differentiable at \(x = 1\).<br/>- Conversely, \(fg\) being differentiable at \(x = 1\) only requires \(\lim_{x \to 1} g(x)\) to exist; \(g(1)\) need not equal this limit (removable discontinuity), so \(g\) need not be continuous at \(x = 1\). Furthermore, even if \(g\) is continuous at \(x = 1\) (for instance, \(g(x) = |x - 1|\)), \(g\) need not be differentiable at \(x = 1\).</p><p><strong>Step 4: Final Conclusion</strong><br/>If \(g\) is continuous at \(x = 1\), then \(fg\) is differentiable at \(x = 1\), and if \(g\) is differentiable at \(x = 1\), then \(fg\) is differentiable at \(x = 1\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g\) is continuous at \(x = 1\), then \(fg\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If \(fg\) is differentiable at \(x = 1\), then \(g\) is continuous at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g\) is differentiable at \(x = 1\), then \(fg\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If \(fg\) is differentiable at \(x = 1\), then \(g\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION2_Q08 - Invertible 3x3 real matrix with M inverse equals adj(adj M)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(M\) be a \(3 \times 3\) invertible matrix with real entries and let \(I\) denote the \(3 \times 3\) identity matrix. If \(M^{-1} = \operatorname{adj}(\operatorname{adj} M)\), then which of the following statements is/are ALWAYS TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M\) is a \(3 \times 3\) invertible matrix with real entries, \(I\) is the \(3 \times 3\) identity matrix, and \(M^{-1} = \operatorname{adj}(\operatorname{adj} M)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(M\) has real entries, \(\det M \in \mathbb{R} \setminus \{0\}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(n \times n\) invertible matrix \(M\):<br/>1. \(\operatorname{adj}(\operatorname{adj} M) = (\det M)^{n - 2} M\). For \(n = 3\), \(\operatorname{adj}(\operatorname{adj} M) = (\det M) M\).<br/>2. \(\operatorname{adj} M = (\det M) M^{-1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substituting \(\operatorname{adj}(\operatorname{adj} M) = (\det M) M\) into \(M^{-1} = \operatorname{adj}(\operatorname{adj} M)\):<br/>\[M^{-1} = (\det M) M \implies M^2 = \frac{1}{\det M} I\]<br/>2. Taking the determinant of both sides (for a \(3 \times 3\) matrix, \(\det(kI) = k^3\)):<br/>\[(\det M)^2 = \left(\frac{1}{\det M}\right)^3 \det I = \frac{1}{(\det M)^3} \implies (\det M)^5 = 1\]<br/>Since \(\det M\) is real, \(\det M = 1\).<br/>3. Substituting \(\det M = 1\) back gives \(M^2 = I\).<br/>4. Also, since \(\det M = 1\), \(\operatorname{adj} M = (\det M) M^{-1} = M^{-1}\), so:<br/>\[(\operatorname{adj} M)^2 = (M^{-1})^2 = (M^2)^{-1} = I^{-1} = I\]<br/>5. Counterexample to \(M = I\): \(M = \operatorname{diag}(1, -1, -1)\) satisfies \(\det M = 1\) and \(M^2 = I\), hence \(M^{-1} = \operatorname{adj}(\operatorname{adj} M)\), yet \(M \neq I\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The statements that are always true are \(\det M = 1\), \(M^2 = I\), and \((\operatorname{adj} M)^2 = I\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(M = I\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\det M = 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(M^2 = I\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\((\operatorname{adj} M)^2 = I\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION2_Q09 - Modulus bounds on complex numbers satisfying |z^2 + z + 1| = 1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) be the set of all complex numbers \(z\) satisfying \(|z^2 + z + 1| = 1\). Then which of the following statements is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \{z \in \mathbb{C} : |z^2 + z + 1| = 1\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard triangle inequality \(|u + v| \le |u| + |v|\) and reverse triangle inequality \(|u - v| \ge ||u| - |v||\) hold for all \(u, v \in \mathbb{C}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Completing the square: \(z^2 + z + 1 = \left(z + \frac{1}{2}\right)^2 + \frac{3}{4}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Lower bound on \(\left|z + \frac{1}{2}\right|\):<br/>Using the triangle inequality on \(1 = \left|\left(z + \frac{1}{2}\right)^2 + \frac{3}{4}\right|\):<br/>\[1 \le \left|z + \frac{1}{2}\right|^2 + \frac{3}{4} \implies \left|z + \frac{1}{2}\right|^2 \ge \frac{1}{4} \implies \left|z + \frac{1}{2}\right| \ge \frac{1}{2}\]<br/>for all \(z \in S\). (Equality holds at \(z = 0\) and \(z = -1\).)<br/>2. Upper bound on \(|z|\):<br/>Using the reverse triangle inequality on \(1 = |z^2 + z + 1|\):<br/>\[|z|^2 - |z + 1| \le |z^2 + z + 1| = 1 \implies |z|^2 \le 1 + |z + 1| \le 1 + |z| + 1 = |z| + 2\]<br/>Thus \(|z|^2 - |z| - 2 \le 0 \implies (|z| - 2)(|z| + 1) \le 0\). Since \(|z| \ge 0\), this implies \(|z| \le 2\) for all \(z \in S\).<br/>3. Cardinality of \(S\):<br/>Setting \(w = z + \frac{1}{2}\), the equation \(\left|w^2 + \frac{3}{4}\right| = 1\) is satisfied whenever \(w^2 = e^{i\theta} - \frac{3}{4}\) for any \(\theta \in [0, 2\pi)\), which yields infinitely many complex numbers \(z \in S\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For all \(z \in S\), \(|z| \le 2\) and \(\left|z + \frac{1}{2}\right| \ge \frac{1}{2}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left|z + \frac{1}{2}\right| \leq \frac{1}{2}\) for all \(z \in S\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|z| \leq 2\) for all \(z \in S\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left|z + \frac{1}{2}\right| \geq \frac{1}{2}\) for all \(z \in S\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The set \(S\) has exactly four elements</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION2_Q10 - Half-angle tangent identity in a right-angled triangle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(x, y\) and \(z\) be positive real numbers. Suppose \(x, y\) and \(z\) are the lengths of the sides of a triangle opposite to its angles \(X, Y\) and \(Z\), respectively. If</p><p>\[\tan \frac{X}{2} + \tan \frac{Z}{2} = \frac{2y}{x + y + z},\]</p><p>then which of the following statements is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x, y, z &gt; 0\) are the side lengths of a triangle opposite to angles \(X, Y, Z\), respectively, satisfying \(\tan\frac{X}{2} + \tan\frac{Z}{2} = \frac{2y}{x + y + z}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(s = \frac{x + y + z}{2}\) be the semiperimeter and \(\Delta = \sqrt{s(s-x)(s-y)(s-z)}\) be the area of the triangle. Also \(X + Y + Z = \pi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Half-angle tangent formulas: \(\tan\frac{X}{2} = \frac{\Delta}{s(s - x)}\), \(\tan\frac{Z}{2} = \frac{\Delta}{s(s - z)}\), and \(\cot\frac{Y}{2} = \frac{s(s - y)}{\Delta}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Adding \(\tan\frac{X}{2}\) and \(\tan\frac{Z}{2}\):<br/>\[\tan\frac{X}{2} + \tan\frac{Z}{2} = \frac{\Delta}{s}\left(\frac{1}{s - x} + \frac{1}{s - z}\right) = \frac{\Delta}{s}\cdot\frac{2s - x - z}{(s - x)(s - z)}\]<br/>Since \(2s - x - z = y\) and \(\frac{\Delta^2}{(s - x)(s - z)} = s(s - y)\):<br/>\[\tan\frac{X}{2} + \tan\frac{Z}{2} = \frac{y}{s}\cdot\frac{\Delta}{(s - x)(s - z)} = \frac{y}{s}\cdot\frac{s(s - y)}{\Delta} = \frac{y}{s}\cot\frac{Y}{2}\]<br/>2. Equating to the given right-hand side \(\frac{2y}{x + y + z} = \frac{y}{s}\):<br/>\[\frac{y}{s}\cot\frac{Y}{2} = \frac{y}{s} \implies \cot\frac{Y}{2} = 1 \implies \frac{Y}{2} = \frac{\pi}{4} \implies Y = \frac{\pi}{2}\]<br/>3. Since \(X + Y + Z = \pi\) and \(Y = \frac{\pi}{2}\), we have \(X + Z = \frac{\pi}{2} = Y\).<br/>4. Because the triangle is right-angled at \(Y\), \(y^2 = x^2 + z^2\) (so \(x^2 + z^2 - y^2 = 0 \neq xz\)), \(\sin X = \frac{x}{y}\), and \(\cos X = \frac{z}{y}\). Therefore:<br/>\[\tan\frac{X}{2} = \frac{1 - \cos X}{\sin X} = \frac{1 - \frac{z}{y}}{\frac{x}{y}} = \frac{y - z}{x} = \frac{y^2 - z^2}{x(y + z)} = \frac{x^2}{x(y + z)} = \frac{x}{y + z}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(Y = X + Z\) and \(\tan\frac{X}{2} = \frac{x}{y + z}\) hold.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(2Y = X + Z\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(Y = X + Z\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\tan \frac{X}{2} = \frac{x}{y + z}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(x^2 + z^2 - y^2 = xz\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION2_Q11 - Acute angle bisector of two intersecting lines in 3D</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(L_1\) and \(L_2\) be the following straight lines.</p><p>\[L_1: \frac{x-1}{1} = \frac{y}{-1} = \frac{z-1}{3} \quad \text{and} \quad L_2: \frac{x-1}{-3} = \frac{y}{-1} = \frac{z-1}{1}.\]</p><p>Suppose the straight line</p><p>\[L: \frac{x-\alpha}{l} = \frac{y-1}{m} = \frac{z-\gamma}{-2}\]</p><p>lies in the plane containing \(L_1\) and \(L_2\), and passes through the point of intersection of \(L_1\) and \(L_2\). If the line \(L\) bisects the acute angle between the lines \(L_1\) and \(L_2\), then which of the following statements is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L_1: \frac{x-1}{1} = \frac{y}{-1} = \frac{z-1}{3}\) and line \(L_2: \frac{x-1}{-3} = \frac{y}{-1} = \frac{z-1}{1}\). Line \(L: \frac{x-\alpha}{l} = \frac{y-1}{m} = \frac{z-\gamma}{-2}\) passes through the intersection of \(L_1\) and \(L_2\) and bisects their acute angle.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>If \(\vec{d}_1\) and \(\vec{d}_2\) are equal-magnitude direction vectors of \(L_1\) and \(L_2\) with \(\vec{d}_1 \cdot \vec{d}_2 &gt; 0\), then \(\vec{d}_1 + \vec{d}_2\) points along the acute angle bisector.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Both \(L_1\) and \(L_2\) pass through \(P(1, 0, 1)\), so \(P\) is their point of intersection. Direction vectors are \(\vec{d}_1 = (1, -1, 3)\) and \(\vec{d}_2 = (-3, -1, 1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Checking magnitudes and dot product:<br/>\[|\vec{d}_1| = \sqrt{1^2 + (-1)^2 + 3^2} = \sqrt{11}, \qquad |\vec{d}_2| = \sqrt{(-3)^2 + (-1)^2 + 1^2} = \sqrt{11}\]<br/>\[\vec{d}_1 \cdot \vec{d}_2 = (1)(-3) + (-1)(-1) + (3)(1) = -3 + 1 + 3 = 1 &gt; 0\]<br/>Since \(\vec{d}_1 \cdot \vec{d}_2 &gt; 0\), the acute angle bisector has direction:<br/>\[\vec{d} = \vec{d}_1 + \vec{d}_2 = (-2, -2, 4) = -2(1, 1, -2)\]<br/>2. Matching the \(z\)-direction ratio \(-2\) in \(L\) gives \((l, m, -2) = (1, 1, -2)\), so \(l = 1\) and \(m = 1\), giving \(l + m = 2\).<br/>3. Since \(L\) passes through \(P(1, 0, 1)\):<br/>\[\frac{1 - \alpha}{1} = \frac{0 - 1}{1} = \frac{1 - \gamma}{-2} \implies 1 - \alpha = -1 \text{ and } 1 - \gamma = 2\]<br/>Thus \(\alpha = 2\) and \(\gamma = -1\), so \(\alpha - \gamma = 2 - (-1) = 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking that \((\alpha, 1, \gamma) = (2, 1, -1)\) lies on \(L\) through \((1, 0, 1)\): \((2, 1, -1) - (1, 0, 1) = (1, 1, -2)\), which is parallel to \(\vec{d}\). Thus, \(\alpha - \gamma = 3\) and \(l + m = 2\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\alpha - \gamma = 3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(l + m = 2\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\alpha - \gamma = 1\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(l + m = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION2_Q12 - Definite integral inequalities using trigonometric bounds</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following inequalities is/are TRUE?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For all \(x \in (0, 1]\), the standard Taylor series inequalities hold: \(\cos x &gt; 1 - \frac{x^2}{2}\) and \(\sin x &gt; x - \frac{x^3}{6}\), while \(\cos x \le 1\).</p><p><strong>Step 2: Evaluation</strong><br/>1. Using \(\cos x \ge 1 - \frac{x^2}{2}\) on \([0, 1]\):<br/>\[\int_0^1 x \cos x\, dx \ge \int_0^1 \left(x - \frac{x^3}{2}\right) dx = \left[\frac{x^2}{2} - \frac{x^4}{8}\right]_0^1 = \frac{1}{2} - \frac{1}{8} = \frac{3}{8}\]<br/>2. Using \(\sin x \ge x - \frac{x^3}{6}\) on \([0, 1]\):<br/>\[\int_0^1 x \sin x\, dx \ge \int_0^1 \left(x^2 - \frac{x^4}{6}\right) dx = \left[\frac{x^3}{3} - \frac{x^5}{30}\right]_0^1 = \frac{1}{3} - \frac{1}{30} = \frac{9}{30} = \frac{3}{10}\]<br/>3. Using \(\cos x \le 1\) on \([0, 1]\) (with strict inequality on \((0, 1]\)):<br/>\[\int_0^1 x^2 \cos x\, dx &lt; \int_0^1 x^2\, dx = \frac{1}{3} &lt; \frac{1}{2}\]<br/>4. Using \(\sin x \ge x - \frac{x^3}{6}\) on \([0, 1]\):<br/>\[\int_0^1 x^2 \sin x\, dx \ge \int_0^1 \left(x^3 - \frac{x^5}{6}\right) dx = \left[\frac{x^4}{4} - \frac{x^6}{36}\right]_0^1 = \frac{1}{4} - \frac{1}{36} = \frac{8}{36} = \frac{2}{9}\]</p><p><strong>Step 3: Final Conclusion</strong><br/>The true inequalities are \(\int_0^1 x \cos x\, dx \ge \frac{3}{8}\), \(\int_0^1 x \sin x\, dx \ge \frac{3}{10}\), and \(\int_0^1 x^2 \sin x\, dx \ge \frac{2}{9}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\int_0^1 x \cos x \, dx \geq \frac{3}{8}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\int_0^1 x \sin x \, dx \geq \frac{3}{10}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\int_0^1 x^2 \cos x \, dx \geq \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\int_0^1 x^2 \sin x \, dx \geq \frac{2}{9}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q13 - Minimum and maximum logarithmic values via AM-GM</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(m\) be the minimum possible value of \(\log_3(3^{y_1} + 3^{y_2} + 3^{y_3})\), where \(y_1, y_2, y_3\) are real numbers for which \(y_1 + y_2 + y_3 = 9\). Let \(M\) be the maximum possible value of \((\log_3 x_1 + \log_3 x_2 + \log_3 x_3)\), where \(x_1, x_2, x_3\) are positive real numbers for which \(x_1 + x_2 + x_3 = 9\). Then the value of \(\log_2(m^3) + \log_3(M^2)\) is _____</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y_1, y_2, y_3 \in \mathbb{R}\) with \(y_1 + y_2 + y_3 = 9\); \(m = \min \log_3(3^{y_1} + 3^{y_2} + 3^{y_3})\). \(x_1, x_2, x_3 &gt; 0\) with \(x_1 + x_2 + x_3 = 9\); \(M = \max (\log_3 x_1 + \log_3 x_2 + \log_3 x_3)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For positive real numbers, the AM-GM inequality holds, and \(\log_3(\cdot)\) is strictly increasing on \((0, \infty)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>AM-GM inequality for three positive numbers \(a, b, c\): \(\frac{a + b + c}{3} \ge (abc)^{1/3}\), with equality when \(a = b = c\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Finding \(m\): Applying AM-GM to \(3^{y_1}, 3^{y_2}, 3^{y_3} &gt; 0\):<br/>\[\frac{3^{y_1} + 3^{y_2} + 3^{y_3}}{3} \ge (3^{y_1 + y_2 + y_3})^{1/3} = (3^9)^{1/3} = 3^3\]<br/>\[3^{y_1} + 3^{y_2} + 3^{y_3} \ge 3^4 \implies \log_3(3^{y_1} + 3^{y_2} + 3^{y_3}) \ge 4\]<br/>Equality holds when \(y_1 = y_2 = y_3 = 3\), so \(m = 4\).<br/>2. Finding \(M\): Applying AM-GM to \(x_1, x_2, x_3 &gt; 0\):<br/>\[x_1 x_2 x_3 \le \left(\frac{x_1 + x_2 + x_3}{3}\right)^3 = \left(\frac{9}{3}\right)^3 = 3^3\]<br/>\[\log_3 x_1 + \log_3 x_2 + \log_3 x_3 = \log_3(x_1 x_2 x_3) \le \log_3(3^3) = 3\]<br/>Equality holds when \(x_1 = x_2 = x_3 = 3\), so \(M = 3\).<br/>3. Computing the target expression:<br/>\[\log_2(m^3) + \log_3(M^2) = \log_2(4^3) + \log_3(3^2) = \log_2(2^6) + 2 = 6 + 2 = 8\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both extrema are attained at equal variable values. Thus, the required value is \(8\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q14 - Number of positive integers c matching AP and GP sums</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(a_1, a_2, a_3, \ldots\) be a sequence of positive integers in arithmetic progression with common difference \(2\). Also, let \(b_1, b_2, b_3, \ldots\) be a sequence of positive integers in geometric progression with common ratio \(2\). If \(a_1 = b_1 = c\), then the number of all possible values of \(c\), for which the equality</p><p>\[2(a_1 + a_2 + \cdots + a_n) = b_1 + b_2 + \cdots + b_n\]</p><p>holds for some positive integer \(n\), is _____</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_k = c + 2(k - 1)\) (AP with \(d = 2\)), \(b_k = c \cdot 2^{k - 1}\) (GP with \(r = 2\)), where \(c, n \in \mathbb{Z}^+\) and \(2\sum_{k=1}^n a_k = \sum_{k=1}^n b_k\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(c\) and \(n\) must be positive integers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of \(n\) terms of AP: \(S_A = \frac{n}{2}[2c + 2(n - 1)] = n(c + n - 1)\).<br/>Sum of \(n\) terms of GP: \(S_B = c(2^n - 1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(S_A\) and \(S_B\) into \(2S_A = S_B\):<br/>\[2n(c + n - 1) = c(2^n - 1) \implies c(2^n - 2n - 1) = 2n(n - 1)\]<br/>For \(n = 1\) and \(n = 2\), \(2^n - 2n - 1 \le 0\) while \(2n(n - 1) \ge 0\), giving no positive integer \(c\). For \(n \ge 3\), \(2^n - 2n - 1 &gt; 0\), so:<br/>\[c = \frac{2n(n - 1)}{2^n - 2n - 1}\]<br/>Testing \(n \ge 3\):<br/>- \(n = 3\): \(c = \frac{2(3)(2)}{8 - 6 - 1} = \frac{12}{1} = 12\) (valid positive integer).<br/>- \(n = 4\): \(c = \frac{24}{7}\) (not an integer).<br/>- \(n = 5\): \(c = \frac{40}{21}\) (not an integer).<br/>- \(n = 6\): \(c = \frac{60}{51}\) (not an integer).<br/>- For all \(n \ge 7\), \(2^n - 2n - 1 &gt; 2n(n - 1)\) (since at \(n = 7\), \(128 - 15 = 113 &gt; 84\), and the exponential grows faster than the quadratic), so \(0 &lt; c &lt; 1\), which cannot be an integer.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(n = 3, c = 12\): \(2(12 + 14 + 16) = 84\) and \(12 + 24 + 48 = 84\). Only \(c = 12\) works, so the number of possible values of \(c\) is \(1\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q15 - Length of interval where trigonometric function is nonnegative</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: [0, 2] \longrightarrow \mathbb{R}\) be the function defined by</p><p>\[f(x) = (3 - \sin(2\pi x)) \sin\left(\pi x - \frac{\pi}{4}\right) - \sin\left(3\pi x + \frac{\pi}{4}\right).\]</p><p>If \(\alpha, \beta \in [0, 2]\) are such that \(\{x \in [0, 2] : f(x) \ge 0\} = [\alpha, \beta]\), then the value of \(\beta - \alpha\) is _____</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = (3 - \sin(2\pi x))\sin\left(\pi x - \frac{\pi}{4}\right) - \sin\left(3\pi x + \frac{\pi}{4}\right)\) for \(x \in [0, 2]\), and \(\{x \in [0, 2] : f(x) \ge 0\} = [\alpha, \beta]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Substitute \(\theta = \pi x - \frac{\pi}{4}\) to express all trigonometric terms in \(\theta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(2\pi x = 2\theta + \frac{\pi}{2}\), so \(\sin(2\pi x) = \cos(2\theta) = 1 - 2\sin^2\theta\).<br/>\(3\pi x + \frac{\pi}{4} = 3\theta + \pi\), so \(\sin\left(3\pi x + \frac{\pi}{4}\right) = -\sin(3\theta) = -(3\sin\theta - 4\sin^3\theta)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting \(f(x)\) in terms of \(\theta\):<br/>\[f(x) = (3 - \cos 2\theta)\sin\theta + \sin 3\theta\]<br/>\[= (2 + 2\sin^2\theta)\sin\theta + 3\sin\theta - 4\sin^3\theta\]<br/>\[= 5\sin\theta - 2\sin^3\theta = \sin\theta(5 - 2\sin^2\theta)\]<br/>Since \(5 - 2\sin^2\theta \ge 3 &gt; 0\) for all \(\theta \in \mathbb{R}\), we have:<br/>\[f(x) \ge 0 \iff \sin\theta \ge 0 \iff \sin\left(\pi x - \frac{\pi}{4}\right) \ge 0\]<br/>For \(x \in [0, 2]\), \(\pi x - \frac{\pi}{4} \in \left[-\frac{\pi}{4}, \frac{7\pi}{4}\right]\). On this interval, \(\sin\theta \ge 0\) if and only if:<br/>\[0 \le \pi x - \frac{\pi}{4} \le \pi \iff \frac{1}{4} \le x \le \frac{5}{4}\]<br/>Thus \(\alpha = \frac{1}{4}\) and \(\beta = \frac{5}{4}\), giving \(\beta - \alpha = \frac{5}{4} - \frac{1}{4} = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = \frac{1}{4}\) and \(x = \frac{5}{4}\), \(\theta = 0\) and \(\theta = \pi\), so \(f(x) = 0\). Thus, \(\beta - \alpha = 1\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q16 - Squared cross product magnitude of triangle side vectors</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a triangle \(PQR\), let \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\) and \(\vec{c} = \overrightarrow{PQ}\). If</p><p>\[|\vec{a}| = 3, \qquad |\vec{b}| = 4 \quad \text{and} \quad \frac{\vec{a} \cdot (\vec{c} - \vec{b})}{\vec{c} \cdot (\vec{a} - \vec{b})} = \frac{|\vec{a}|}{|\vec{a}| + |\vec{b}|},\]</p><p>then the value of \(|\vec{a} \times \vec{b}|^2\) is _____</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\), \(\vec{c} = \overrightarrow{PQ}\), with \(|\vec{a}| = 3\), \(|\vec{b}| = 4\), and \(\frac{\vec{a} \cdot (\vec{c} - \vec{b})}{\vec{c} \cdot (\vec{a} - \vec{b})} = \frac{|\vec{a}|}{|\vec{a}| + |\vec{b}|}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the three vectors form the closed triangle \(PQR\) head-to-tail, \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\), so \(\vec{c} = -(\vec{a} + \vec{b})\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substituting \(\vec{c} = -(\vec{a} + \vec{b})\) into the numerator and denominator:<br/>\[\vec{a} \cdot (\vec{c} - \vec{b}) = \vec{a} \cdot (-\vec{a} - 2\vec{b}) = -|\vec{a}|^2 - 2\vec{a}\cdot\vec{b} = -9 - 2\vec{a}\cdot\vec{b}\]<br/>\[\vec{c} \cdot (\vec{a} - \vec{b}) = -(\vec{a} + \vec{b}) \cdot (\vec{a} - \vec{b}) = -(|\vec{a}|^2 - |\vec{b}|^2) = -(9 - 16) = 7\]<br/>2. Equating to \(\frac{|\vec{a}|}{|\vec{a}| + |\vec{b}|} = \frac{3}{3 + 4} = \frac{3}{7}\):<br/>\[\frac{-9 - 2\vec{a}\cdot\vec{b}}{7} = \frac{3}{7} \implies -9 - 2\vec{a}\cdot\vec{b} = 3 \implies 2\vec{a}\cdot\vec{b} = -12 \implies \vec{a}\cdot\vec{b} = -6\]<br/>3. Computing \(|\vec{a} \times \vec{b}|^2\):<br/>\[|\vec{a} \times \vec{b}|^2 = (3)^2 (4)^2 - (-6)^2 = 144 - 36 = 108\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|\vec{a}\cdot\vec{b}| = 6 \le |\vec{a}||\vec{b}| = 12\), the angle between \(\vec{a}\) and \(\vec{b}\) is \(120^\circ\) (so \(\angle R = 60^\circ\)). Thus, \(|\vec{a} \times \vec{b}|^2 = 108\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>108</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q17 - Minimum distinct real roots of first and second derivatives</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For a polynomial \(g(x)\) with real coefficients, let \(m_g\) denote the number of distinct real roots of \(g(x)\). Suppose \(S\) is the set of polynomials with real coefficients defined by</p><p>\[S = \{(x^2 - 1)^2(a_0 + a_1x + a_2x^2 + a_3x^3) : a_0, a_1, a_2, a_3 \in \mathbb{R}\}.\]</p><p>For a polynomial \(f\), let \(f'\) and \(f''\) denote its first and second order derivatives, respectively. Then the minimum possible value of \((m_{f'} + m_{f''})\), where \(f \in S\), is _____</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \{(x^2 - 1)^2(a_0 + a_1x + a_2x^2 + a_3x^3) : a_0, a_1, a_2, a_3 \in \mathbb{R}\}\), and \(m_g\) is the number of distinct real roots of \(g(x)\). We seek \(\min_{f \in S} (m_{f'} + m_{f''})\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>If \(f \equiv 0\), then every real number is a root of \(f'\) and \(f''\) (infinite roots), so the minimum occurs for a nonzero polynomial \(f \in S\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Rolle's theorem, between any two distinct real roots of a differentiable function \(h(x)\), there exists at least one real root of \(h'(x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Every nonzero \(f \in S\) has \(x = -1\) and \(x = 1\) as roots of multiplicity at least \(2\), which implies:<br/>\[f(-1) = f(1) = 0 \quad \text{and} \quad f'(-1) = f'(1) = 0\]<br/>2. Applying Rolle's theorem to \(f(x)\) on \([-1, 1]\), there exists at least one \(c \in (-1, 1)\) such that \(f'(c) = 0\). Thus \(f'(x)\) has at least \(3\) distinct real roots (\(-1, c, 1\)), so \(m_{f'} \ge 3\).<br/>3. Applying Rolle's theorem to \(f'(x)\) on \([-1, c]\) and \([c, 1]\), there exist \(d_1 \in (-1, c)\) and \(d_2 \in (c, 1)\) such that \(f''(d_1) = f''(d_2) = 0\). Thus \(f''(x)\) has at least \(2\) distinct real roots, so \(m_{f''} \ge 2\).<br/>4. Hence, \(m_{f'} + m_{f''} \ge 3 + 2 = 5\).<br/>5. To show that \(5\) is achievable, take \(a_0 = 1\) and \(a_1 = a_2 = a_3 = 0\), so \(f(x) = (x^2 - 1)^2\):<br/>\[f'(x) = 4x(x^2 - 1) \implies m_{f'} = 3 \text{ (roots } -1, 0, 1\text{)}\]<br/>\[f''(x) = 4(3x^2 - 1) \implies m_{f''} = 2 \text{ (roots } \pm \frac{1}{\sqrt{3}}\text{)}\]<br/>For this \(f\), \(m_{f'} + m_{f''} = 3 + 2 = 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both the lower bound \(5\) and an explicit polynomial attaining \(5\) have been established. Thus, the minimum possible value is \(5\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q18 - Exponent a for nonzero finite right-hand limit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(e\) denote the base of the natural logarithm. The value of the real number \(a\) for which the right hand limit</p><p>\[\lim_{x \to 0^+} \frac{(1 - x)^{\frac{1}{x}} - e^{-1}}{x^a}\]</p><p>is equal to a nonzero real number, is _____</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\lim_{x \to 0^+} \frac{(1 - x)^{\frac{1}{x}} - e^{-1}}{x^a} = L\), where \(L \in \mathbb{R} \setminus \{0\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in (0, 1)\), \((1 - x)^{\frac{1}{x}} = \exp\left(\frac{\ln(1 - x)}{x}\right)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Maclaurin series expansions as \(x \to 0^+\):<br/>\[\ln(1 - x) = -x - \frac{x^2}{2} - \frac{x^3}{3} - \cdots\]<br/>\[e^u = 1 + u + \frac{u^2}{2!} + \cdots\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Expanding the exponent:<br/>\[\frac{\ln(1 - x)}{x} = -1 - \frac{x}{2} - \frac{x^2}{3} - \cdots\]<br/>2. Expanding \((1 - x)^{\frac{1}{x}}\):<br/>\[(1 - x)^{\frac{1}{x}} = e^{-1} \cdot \exp\left(-\frac{x}{2} - \frac{x^2}{3} - \cdots\right) = e^{-1}\left(1 - \frac{x}{2} + O(x^2)\right) = e^{-1} - \frac{e^{-1}}{2}x + O(x^2)\]<br/>3. Substituting into the limit:<br/>\[\lim_{x \to 0^+} \frac{(1 - x)^{\frac{1}{x}} - e^{-1}}{x^a} = \lim_{x \to 0^+} \frac{-\frac{1}{2e}x + O(x^2)}{x^a}\]<br/>For this limit to be a finite nonzero real number, the leading power \(x^1\) in the numerator must cancel with \(x^a\), which requires \(a = 1\) (yielding the limit \(-\frac{1}{2e} \neq 0\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(a &lt; 1\), the limit is \(0\); if \(a &gt; 1\), the limit diverges to \(-\infty\). Thus, \(a = 1\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

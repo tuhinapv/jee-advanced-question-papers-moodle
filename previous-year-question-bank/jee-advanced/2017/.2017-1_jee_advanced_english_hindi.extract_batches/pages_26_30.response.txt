@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q42 - Possible values of real part of complex number</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, x\) and \(y\) be real numbers such that \(a - b = 1\) and \(y \neq 0\). If the complex number \(z = x + iy\) satisfies \(\text{Im}\left(\frac{az+b}{z+1}\right) = y\), then which of the following is(are) possible value(s) of \(x\)?</p><hr/><p>माना कि \(a, b, x\) और \(y\) वास्तविक संख्याएँ (real numbers) इस प्रकार हैं कि \(a - b = 1\) और \(y \neq 0\)। यदि सम्मिश्र संख्या (complex number) \(z = x + iy\) समीकरण \(\text{Im}\left(\frac{az+b}{z+1}\right) = y\) को संतुष्ट करती है, तो निम्नलिखित में से \(x\) का/के कौन सा/से मान संभव है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(a, b, x, y \in \mathbb{R}\), \(a - b = 1\), \(y \neq 0\), and \(z = x + iy\). The complex number satisfies \(\text{Im}\left(\frac{az+b}{z+1}\right) = y\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y \neq 0\), the denominator \(z + 1 = (x + 1) + iy\) is non-zero, so \((x + 1)^2 + y^2 > 0\). Also, since \(a\) and \(b\) are real, \(\text{Im}(a) = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any complex number \(w = u + iv\) with \(u, v \in \mathbb{R}\), \(\text{Im}(w) = v\). Also, \(\frac{1}{p + iq} = \frac{p - iq}{p^2 + q^2}\) for real \(p, q\) not both zero.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the expression inside the imaginary part using \(a - b = 1\) (so \(b - a = -1\)):
+\[\frac{az + b}{z + 1} = \frac{a(z + 1) + (b - a)}{z + 1} = a - \frac{1}{z + 1}\]
+Substitute \(z = x + iy\):
+\[a - \frac{1}{(x + 1) + iy} = a - \frac{(x + 1) - iy}{(x + 1)^2 + y^2}\]
+Taking the imaginary part (and noting \(a \in \mathbb{R}\)):
+\[\text{Im}\left(\frac{az + b}{z + 1}\right) = \frac{y}{(x + 1)^2 + y^2}\]
+Equating this to \(y\):
+\[\frac{y}{(x + 1)^2 + y^2} = y\]
+Since \(y \neq 0\), we divide both sides by \(y\):
+\[(x + 1)^2 + y^2 = 1 \implies (x + 1)^2 = 1 - y^2\]
+Taking the square root on both sides:
+\[x + 1 = \pm\sqrt{1 - y^2} \implies x = -1 \pm \sqrt{1 - y^2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For real \(x\), we require \(1 - y^2 \ge 0\), i.e., \(0 < |y| \le 1\), under which both \(-1 + \sqrt{1 - y^2}\) and \(-1 - \sqrt{1 - y^2}\) are real and satisfy the given equation. Thus, the possible values of \(x\) are \(-1 + \sqrt{1 - y^2}\) and \(-1 - \sqrt{1 - y^2}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दिया गया है कि \(a, b, x, y \in \mathbb{R}\), \(a - b = 1\), \(y \neq 0\), और \(z = x + iy\)। सम्मिश्र संख्या समीकरण \(\text{Im}\left(\frac{az+b}{z+1}\right) = y\) को संतुष्ट करती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(y \neq 0\), इसलिए हर \(z + 1 = (x + 1) + iy\) शून्येतर है, अतः \((x + 1)^2 + y^2 > 0\)। साथ ही, चूँकि \(a\) और \(b\) वास्तविक हैं, \(\text{Im}(a) = 0\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>किसी भी सम्मिश्र संख्या \(w = u + iv\) (जहाँ \(u, v \in \mathbb{R}\)) के लिए, \(\text{Im}(w) = v\) होता है। इसके अतिरिक्त, वास्तविक \(p, q\) (दोनों एक साथ शून्य न हों) के लिए \(\frac{1}{p + iq} = \frac{p - iq}{p^2 + q^2}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(a - b = 1\) (अर्थात \(b - a = -1\)) का उपयोग करके काल्पनिक भाग के अंदर के व्यंजक को पुनः लिखने पर:
+\[\frac{az + b}{z + 1} = \frac{a(z + 1) + (b - a)}{z + 1} = a - \frac{1}{z + 1}\]
+\(z = x + iy\) रखने पर:
+\[a - \frac{1}{(x + 1) + iy} = a - \frac{(x + 1) - iy}{(x + 1)^2 + y^2}\]
+काल्पनिक भाग लेने पर (तथा \(a \in \mathbb{R}\) होने से):
+\[\text{Im}\left(\frac{az + b}{z + 1}\right) = \frac{y}{(x + 1)^2 + y^2}\]
+इसे \(y\) के बराबर रखने पर:
+\[\frac{y}{(x + 1)^2 + y^2} = y\]
+चूँकि \(y \neq 0\), दोनों पक्षों को \(y\) से भाग देने पर:
+\[(x + 1)^2 + y^2 = 1 \implies (x + 1)^2 = 1 - y^2\]
+दोनों पक्षों का वर्गमूल लेने पर:
+\[x + 1 = \pm\sqrt{1 - y^2} \implies x = -1 \pm \sqrt{1 - y^2}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>वास्तविक \(x\) के लिए \(1 - y^2 \ge 0\) अर्थात \(0 < |y| \le 1\) आवश्यक है, जिसके अंतर्गत \(-1 + \sqrt{1 - y^2}\) और \(-1 - \sqrt{1 - y^2}\) दोनों वास्तविक हैं और दिए गए समीकरण को संतुष्ट करते हैं। अतः \(x\) के संभावित मान \(-1 + \sqrt{1 - y^2}\) और \(-1 - \sqrt{1 - y^2}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-1 + \sqrt{1 - y^2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-1 - \sqrt{1 - y^2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(1 + \sqrt{1 + y^2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(1 - \sqrt{1 + y^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q43 - Conditional probability of two events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) and \(Y\) be two events such that \(P(X) = \frac{1}{3}\), \(P(X|Y) = \frac{1}{2}\) and \(P(Y|X) = \frac{2}{5}\). Then</p><hr/><p>माना कि \(X\) और \(Y\) दो घटनाएँ (events) इस प्रकार हैं कि \(P(X) = \frac{1}{3}\), \(P(X|Y) = \frac{1}{2}\) और \(P(Y|X) = \frac{2}{5}\)। तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two events \(X\) and \(Y\) with probabilities \(P(X) = \frac{1}{3}\), \(P(X|Y) = \frac{1}{2}\), and \(P(Y|X) = \frac{2}{5}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the conditional probabilities \(P(X|Y)\) and \(P(Y|X)\) are defined, both \(P(X) > 0\) and \(P(Y) > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conditional probability: \(P(A|B) = \frac{P(A \cap B)}{P(B)}\).<br/>2. Complement rule for conditional probability: \(P(A'|B) = 1 - P(A|B)\).<br/>3. Addition theorem of probability: \(P(X \cup Y) = P(X) + P(Y) - P(X \cap Y)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find \(P(X \cap Y)\) using \(P(Y|X)\):
+\[P(X \cap Y) = P(Y|X) \cdot P(X) = \frac{2}{5} \times \frac{1}{3} = \frac{2}{15}\]
+Next, find \(P(Y)\) using \(P(X|Y)\):
+\[P(Y) = \frac{P(X \cap Y)}{P(X|Y)} = \frac{2/15}{1/2} = \frac{4}{15}\]
+Now, find \(P(X'|Y)\):
+\[P(X'|Y) = 1 - P(X|Y) = 1 - \frac{1}{2} = \frac{1}{2}\]
+Finally, find \(P(X \cup Y)\):
+\[P(X \cup Y) = P(X) + P(Y) - P(X \cap Y) = \frac{1}{3} + \frac{4}{15} - \frac{2}{15} = \frac{5 + 4 - 2}{15} = \frac{7}{15}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All probabilities lie in \([0, 1]\) and satisfy \(P(X \cap Y) \le \min(P(X), P(Y))\). Therefore, the correct relations are \(P(Y) = \frac{4}{15}\) and \(P(X'|Y) = \frac{1}{2}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दो घटनाएँ \(X\) और \(Y\) दी गई हैं जिनकी प्रायिकताएँ \(P(X) = \frac{1}{3}\), \(P(X|Y) = \frac{1}{2}\), और \(P(Y|X) = \frac{2}{5}\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि सप्रतिबंध प्रायिकताएँ \(P(X|Y)\) और \(P(Y|X)\) परिभाषित हैं, इसलिए \(P(X) > 0\) और \(P(Y) > 0\) दोनों सत्य हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. सप्रतिबंध प्रायिकता: \(P(A|B) = \frac{P(A \cap B)}{P(B)}\)।<br/>2. सप्रतिबंध प्रायिकता के लिए पूरक नियम: \(P(A'|B) = 1 - P(A|B)\)।<br/>3. प्रायिकता का योग नियम: \(P(X \cup Y) = P(X) + P(Y) - P(X \cap Y)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, \(P(Y|X)\) का उपयोग करके \(P(X \cap Y)\) ज्ञात करते हैं:
+\[P(X \cap Y) = P(Y|X) \cdot P(X) = \frac{2}{5} \times \frac{1}{3} = \frac{2}{15}\]
+इसके बाद, \(P(X|Y)\) का उपयोग करके \(P(Y)\) ज्ञात करते हैं:
+\[P(Y) = \frac{P(X \cap Y)}{P(X|Y)} = \frac{2/15}{1/2} = \frac{4}{15}\]
+अब, \(P(X'|Y)\) ज्ञात करते हैं:
+\[P(X'|Y) = 1 - P(X|Y) = 1 - \frac{1}{2} = \frac{1}{2}\]
+अंत में, \(P(X \cup Y)\) ज्ञात करते हैं:
+\[P(X \cup Y) = P(X) + P(Y) - P(X \cap Y) = \frac{1}{3} + \frac{4}{15} - \frac{2}{15} = \frac{5 + 4 - 2}{15} = \frac{7}{15}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी प्रायिकताएँ \([0, 1]\) में स्थित हैं और \(P(X \cap Y) \le \min(P(X), P(Y))\) को संतुष्ट करती हैं। अतः सही संबंध \(P(Y) = \frac{4}{15}\) और \(P(X'|Y) = \frac{1}{2}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(Y) = \frac{4}{15}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(X'|Y) = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P(X \cap Y) = \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P(X \cup Y) = \frac{2}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q44 - Common points of circle and axes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For how many values of \(p\), the circle \(x^2 + y^2 + 2x + 4y - p = 0\) and the coordinate axes have exactly three common points?</p><hr/><p>\(p\) के कितने मानों के लिए, वृत्त (circle) \(x^2 + y^2 + 2x + 4y - p = 0\) तथा निर्देशांक अक्षों (coordinate axes) के ठीक तीन उभयनिष्ठ बिंदु (common points) हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the circle is \(x^2 + y^2 + 2x + 4y - p = 0\). We need the number of real values of \(p\) for which the circle and the coordinate axes (\(x = 0\) and \(y = 0\)) have exactly \(3\) common points.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the equation to represent a real circle (not a point or imaginary circle), its radius squared must be positive: \(r^2 = 1^2 + 2^2 + p = 5 + p > 0 \implies p > -5\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Intersection with the \(x\)-axis (\(y = 0\)) gives \(x^2 + 2x - p = 0\), with discriminant \(\Delta_x = 4 + 4p = 4(1 + p)\).<br/>2. Intersection with the \(y\)-axis (\(x = 0\)) gives \(y^2 + 4y - p = 0\), with discriminant \(\Delta_y = 16 + 4p = 4(4 + p)\).<br/>3. If the circle passes through the origin \((0, 0)\), the origin is counted once even though it lies on both axes.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Case 1: The circle passes through the origin \((0, 0)\).</strong><br/>Substituting \((0, 0)\) into the circle equation gives \(-p = 0 \implies p = 0\).<br/>At \(p = 0\), the \(x\)-intercepts are given by \(x^2 + 2x = 0 \implies x = 0, -2\), and the \(y\)-intercepts are given by \(y^2 + 4y = 0 \implies y = 0, -4\).<br/>The distinct common points are \((0, 0), (-2, 0), (0, -4)\), which are exactly \(3\) points. Thus, \(p = 0\) is valid.<br/><strong>Case 2: The circle does not pass through the origin (\(p \neq 0\)).</strong><br/>Here, the common points on the \(x\)-axis and \(y\)-axis are completely distinct. To get a total of \(3\) common points, the circle must touch one axis (\(1\) point, \(\Delta = 0\)) and intersect the other axis at \(2\) distinct points (\(\Delta > 0\)).<br/>Subcase 2a: Tangent to the \(x\)-axis (\(\Delta_x = 0\)) and cuts the \(y\)-axis (\(\Delta_y > 0\)):
+\[\Delta_x = 4(1 + p) = 0 \implies p = -1\]
+At \(p = -1\), \(\Delta_y = 4(4 - 1) = 12 > 0\), so it cuts the \(y\)-axis at \(2\) distinct points. Total common points \(= 1 + 2 = 3\). Thus, \(p = -1\) is valid.<br/>Subcase 2b: Tangent to the \(y\)-axis (\(\Delta_y = 0\)) and cuts the \(x\)-axis (\(\Delta_x > 0\)):
+\[\Delta_y = 4(4 + p) = 0 \implies p = -4\]
+At \(p = -4\), \(\Delta_x = 4(1 - 4) = -12 < 0\), so it does not intersect the \(x\)-axis. Total common points \(= 1 \neq 3\). Thus, \(p = -4\) is not valid.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(p = 0\) and \(p = -1\) satisfy \(p > -5\) (giving real circles with radii \(\sqrt{5}\) and \(2\), respectively). Hence, there are \(2\) such values of \(p\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त का समीकरण \(x^2 + y^2 + 2x + 4y - p = 0\) है। हमें \(p\) के उन वास्तविक मानों की संख्या ज्ञात करनी है जिनके लिए वृत्त और निर्देशांक अक्षों (\(x = 0\) और \(y = 0\)) के ठीक \(3\) उभयनिष्ठ बिंदु हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>समीकरण के एक वास्तविक वृत्त को निरूपित करने के लिए त्रिज्या का वर्ग धनात्मक होना चाहिए: \(r^2 = 1^2 + 2^2 + p = 5 + p > 0 \implies p > -5\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x\)-अक्ष (\(y = 0\)) के साथ प्रतिच्छेदन से \(x^2 + 2x - p = 0\) प्राप्त होता है, जिसका विविक्तकर \(\Delta_x = 4 + 4p = 4(1 + p)\) है।<br/>2. \(y\)-अक्ष (\(x = 0\)) के साथ प्रतिच्छेदन से \(y^2 + 4y - p = 0\) प्राप्त होता है, जिसका विविक्तकर \(\Delta_y = 16 + 4p = 4(4 + p)\) है।<br/>3. यदि वृत्त मूलबिंदु \((0, 0)\) से होकर जाता है, तो मूलबिंदु को केवल एक बार गिना जाता है यद्यपि वह दोनों अक्षों पर स्थित है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>स्थिति 1: वृत्त मूलबिंदु \((0, 0)\) से होकर जाता है।</strong><br/>वृत्त के समीकरण में \((0, 0)\) रखने पर \(-p = 0 \implies p = 0\) प्राप्त होता है।<br/>\(p = 0\) पर, \(x\)-अंतःखंड \(x^2 + 2x = 0 \implies x = 0, -2\) और \(y\)-अंतःखंड \(y^2 + 4y = 0 \implies y = 0, -4\) हैं।<br/>भिन्न उभयनिष्ठ बिंदु \((0, 0), (-2, 0), (0, -4)\) हैं, जो ठीक \(3\) बिंदु हैं। अतः \(p = 0\) मान्य है।<br/><strong>स्थिति 2: वृत्त मूलबिंदु से होकर नहीं जाता (\(p \neq 0\))।</strong><br/>यहाँ \(x\)-अक्ष और \(y\)-अक्ष पर स्थित उभयनिष्ठ बिंदु पूर्णतः भिन्न हैं। कुल \(3\) उभयनिष्ठ बिंदु प्राप्त करने के लिए, वृत्त को एक अक्ष को स्पर्श करना होगा (\(1\) बिंदु, \(\Delta = 0\)) और दूसरे अक्ष को \(2\) भिन्न बिंदुओं पर काटना होगा (\(\Delta > 0\))।<br/>उपस्थिति 2a: \(x\)-अक्ष को स्पर्श करे (\(\Delta_x = 0\)) और \(y\)-अक्ष को काटे (\(\Delta_y > 0\)):
+\[\Delta_x = 4(1 + p) = 0 \implies p = -1\]
+\(p = -1\) पर, \(\Delta_y = 4(4 - 1) = 12 > 0\), अतः यह \(y\)-अक्ष को \(2\) भिन्न बिंदुओं पर काटता है। कुल उभयनिष्ठ बिंदु \(= 1 + 2 = 3\)। अतः \(p = -1\) मान्य है।<br/>उपस्थिति 2b: \(y\)-अक्ष को स्पर्श करे (\(\Delta_y = 0\)) और \(x\)-अक्ष को काटे (\(\Delta_x > 0\)):
+\[\Delta_y = 4(4 + p) = 0 \implies p = -4\]
+\(p = -4\) पर, \(\Delta_x = 4(1 - 4) = -12 < 0\), अतः यह \(x\)-अक्ष को नहीं काटता। कुल उभयनिष्ठ बिंदु \(= 1 \neq 3\)। अतः \(p = -4\) अमान्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(p = 0\) और \(p = -1\) दोनों \(p > -5\) को संतुष्ट करते हैं (क्रमशः \(\sqrt{5}\) और \(2\) त्रिज्या के वास्तविक वृत्त देते हैं)। अतः \(p\) के ऐसे \(2\) मान हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q45 - Limit of definite integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \rightarrow \mathbb{R}\) be a differentiable function such that \(f(0) = 0\), \(f\left(\frac{\pi}{2}\right) = 3\) and \(f'(0) = 1\). If
+\[g(x) = \int_x^{\frac{\pi}{2}} [f'(t) \csc t - \cot t \csc t f(t)] \, dt\]
+for \(x \in (0, \frac{\pi}{2}]\), then \(\lim_{x \rightarrow 0} g(x) =\)</p><hr/><p>माना कि \(f: \mathbb{R} \rightarrow \mathbb{R}\) एक अवकलनीय फलन (differentiable function) इस प्रकार है कि \(f(0) = 0\), \(f\left(\frac{\pi}{2}\right) = 3\) और \(f'(0) = 1\)। यदि \(x \in (0, \frac{\pi}{2}]\) के लिए
+\[g(x) = \int_x^{\frac{\pi}{2}} [f'(t) \csc t - \cot t \csc t f(t)] \, dt\]
+है, तो \(\lim_{x \rightarrow 0} g(x) =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a differentiable function \(f: \mathbb{R} \to \mathbb{R}\) with \(f(0) = 0\), \(f\left(\frac{\pi}{2}\right) = 3\), and \(f'(0) = 1\). Also, \(g(x) = \int_x^{\frac{\pi}{2}} [f'(t) \csc t - \cot t \csc t f(t)] \, dt\) for \(x \in \left(0, \frac{\pi}{2}\right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(t \in \left(0, \frac{\pi}{2}\right]\), \(\sin t > 0\), so \(\csc t\) and \(\cot t\) are well-defined and continuous.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule of differentiation: \(\frac{d}{dt}[f(t) \csc t] = f'(t) \csc t - f(t) \csc t \cot t\).<br/>2. Fundamental Theorem of Calculus: \(\int_a^b F'(t)\,dt = F(b) - F(a)\).<br/>3. Definition of derivative at \(0\): \(f'(0) = \lim_{x \to 0} \frac{f(x) - f(0)}{x - 0}\), and standard limit \(\lim_{x \to 0} \frac{\sin x}{x} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Observe that the integrand is the exact derivative of \(f(t) \csc t\):
+\[\frac{d}{dt}\left[f(t) \csc t\right] = f'(t) \csc t - \cot t \csc t \, f(t)\]
+Therefore, evaluating the definite integral:
+\[g(x) = \Big[ f(t) \csc t \Big]_x^{\frac{\pi}{2}} = f\left(\frac{\pi}{2}\right) \csc\left(\frac{\pi}{2}\right) - f(x) \csc x = 3(1) - \frac{f(x)}{\sin x}\]
+Now take the limit as \(x \to 0\) (with \(x > 0\) in the domain):
+\[\lim_{x \to 0} g(x) = 3 - \lim_{x \to 0} \frac{f(x)}{\sin x} = 3 - \lim_{x \to 0} \left( \frac{f(x) - f(0)}{x} \cdot \frac{x}{\sin x} \right)\]
+Using \(f'(0) = 1\) and \(\lim_{x \to 0} \frac{x}{\sin x} = 1\):
+\[\lim_{x \to 0} g(x) = 3 - (1 \times 1) = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both limits exist and are finite, so the product of limits applies validly. The final value is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक अवकलनीय फलन \(f: \mathbb{R} \to \mathbb{R}\) दिया गया है जहाँ \(f(0) = 0\), \(f\left(\frac{\pi}{2}\right) = 3\), और \(f'(0) = 1\) है। साथ ही, \(x \in \left(0, \frac{\pi}{2}\right]\) के लिए \(g(x) = \int_x^{\frac{\pi}{2}} [f'(t) \csc t - \cot t \csc t f(t)] \, dt\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(t \in \left(0, \frac{\pi}{2}\right]\) के लिए \(\sin t > 0\) है, अतः \(\csc t\) और \(\cot t\) सुपरिभाषित और संतत हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. अवकलन का गुणनफल नियम: \(\frac{d}{dt}[f(t) \csc t] = f'(t) \csc t - f(t) \csc t \cot t\)।<br/>2. कलन का मूलभूत प्रमेय: \(\int_a^b F'(t)\,dt = F(b) - F(a)\)<br/>3. \(0\) पर अवकलज की परिभाषा: \(f'(0) = \lim_{x \to 0} \frac{f(x) - f(0)}{x - 0}\), और मानक सीमा \(\lim_{x \to 0} \frac{\sin x}{x} = 1\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>ध्यान दें कि समाकल्य \(f(t) \csc t\) का ठीक अवकलज है:
+\[\frac{d}{dt}\left[f(t) \csc t\right] = f'(t) \csc t - \cot t \csc t \, f(t)\]
+अतः निश्चित समाकल का मान निकालने पर:
+\[g(x) = \Big[ f(t) \csc t \Big]_x^{\frac{\pi}{2}} = f\left(\frac{\pi}{2}\right) \csc\left(\frac{\pi}{2}\right) - f(x) \csc x = 3(1) - \frac{f(x)}{\sin x}\]
+अब \(x \to 0\) (प्रांत में \(x > 0\) के साथ) पर सीमा लेने पर:
+\[\lim_{x \to 0} g(x) = 3 - \lim_{x \to 0} \frac{f(x)}{\sin x} = 3 - \lim_{x \to 0} \left( \frac{f(x) - f(0)}{x} \cdot \frac{x}{\sin x} \right)\]
+\(f'(0) = 1\) और \(\lim_{x \to 0} \frac{x}{\sin x} = 1\) का उपयोग करने पर:
+\[\lim_{x \to 0} g(x) = 3 - (1 \times 1) = 2\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों सीमाएँ अस्तित्व में हैं और परिमित हैं, अतः सीमाओं का गुणनफल नियम वैध है। अंतिम उत्तर \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q46 - System of linear equations with infinitely many solutions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a real number \(\alpha\), if the system
+\[\begin{bmatrix} 1 & \alpha & \alpha^2 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}\]
+of linear equations, has infinitely many solutions, then \(1 + \alpha + \alpha^2 =\)</p><hr/><p>एक वास्तविक संख्या \(\alpha\) के लिए, यदि रैखिक समीकरण निकाय (system of linear equations)
+\[\begin{bmatrix} 1 & \alpha & \alpha^2 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}\]
+के अनंत हल (infinitely many solutions) हैं, तो \(1 + \alpha + \alpha^2 =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a system of three linear equations in \(x, y, z\) with a real parameter \(\alpha\):
+\[x + \alpha y + \alpha^2 z = 1\]
+\[\alpha x + y + \alpha z = -1\]
+\[\alpha^2 x + \alpha y + z = 1\]
+The system has infinitely many solutions.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\alpha\) is a real number. For a non-homogeneous system \(AX = B\) to have infinitely many solutions, the determinant of the coefficient matrix \(A\) must be zero (\(\det(A) = 0\)), and the system must be consistent.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A system \(AX = B\) has infinitely many solutions only if \(\Delta = \det(A) = 0\) and \(\Delta_x = \Delta_y = \Delta_z = 0\) (or directly checking consistency of the equations after finding \(\alpha\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the determinant \(\Delta\) of the coefficient matrix:
+\[\Delta = \begin{vmatrix} 1 & \alpha & \alpha^2 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{vmatrix}\]
+Applying the row operation \(R_1 \to R_1 - \alpha R_2\):
+\[\Delta = \begin{vmatrix} 1 - \alpha^2 & 0 & 0 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{vmatrix} = (1 - \alpha^2)(1 - \alpha^2) = (1 - \alpha^2)^2\]
+Setting \(\Delta = 0\) gives \((1 - \alpha^2)^2 = 0 \implies \alpha = 1\) or \(\alpha = -1\).<br/>Now check consistency for each value of \(\alpha\):<br/>- For \(\alpha = 1\): The first two equations become \(x + y + z = 1\) and \(x + y + z = -1\), which are contradictory (no solution).<br/>- For \(\alpha = -1\): The three equations become:
+\[x - y + z = 1\]
+\[-x + y - z = -1 \implies x - y + z = 1\]
+\[x - y + z = 1\]
+All three equations represent the same plane \(x - y + z = 1\), so the system has infinitely many solutions.<br/>Thus, \(\alpha = -1\). Substituting \(\alpha = -1\) into \(1 + \alpha + \alpha^2\):
+\[1 + (-1) + (-1)^2 = 1 - 1 + 1 = 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(\alpha = -1\), the rank of \(A\) and the rank of the augmented matrix \([A|B]\) are both \(1 < 3\), confirming infinitely many solutions. The final value of \(1 + \alpha + \alpha^2\) is \(1\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वास्तविक प्राचल \(\alpha\) के साथ \(x, y, z\) में तीन रैखिक समीकरणों का निकाय दिया गया है:
+\[x + \alpha y + \alpha^2 z = 1\]
+\[\alpha x + y + \alpha z = -1\]
+\[\alpha^2 x + \alpha y + z = 1\]
+इस निकाय के अनंत हल हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\alpha\) एक वास्तविक संख्या है। एक असमघाती निकाय \(AX = B\) के अनंत हल होने के लिए, गुणांक आव्यूह \(A\) का सारणिक शून्य होना चाहिए (\(\det(A) = 0\)) और निकाय संगत (consistent) होना चाहिए।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>निकाय \(AX = B\) के अनंत हल तभी संभव हैं जब \(\Delta = \det(A) = 0\) हो और \(\alpha\) के उन मानों के लिए समीकरण परस्पर संगत हों।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>गुणांक आव्यूह का सारणिक \(\Delta\) ज्ञात करने पर:
+\[\Delta = \begin{vmatrix} 1 & \alpha & \alpha^2 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{vmatrix}\]
+पंक्ति संक्रिया \(R_1 \to R_1 - \alpha R_2\) लगाने पर:
+\[\Delta = \begin{vmatrix} 1 - \alpha^2 & 0 & 0 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{vmatrix} = (1 - \alpha^2)(1 - \alpha^2) = (1 - \alpha^2)^2\]
+\(\Delta = 0\) रखने पर \((1 - \alpha^2)^2 = 0 \implies \alpha = 1\) या \(\alpha = -1\)।<br/>अब \(\alpha\) के प्रत्येक मान के लिए संगतता की जाँच करने पर:<br/>- \(\alpha = 1\) के लिए: पहले दो समीकरण \(x + y + z = 1\) और \(x + y + z = -1\) बनते हैं, जो परस्पर विरोधी हैं (कोई हल नहीं)।<br/>- \(\alpha = -1\) के लिए: तीनों समीकरण बनते हैं:
+\[x - y + z = 1\]
+\[-x + y - z = -1 \implies x - y + z = 1\]
+\[x - y + z = 1\]
+तीनों समीकरण एक ही समतल \(x - y + z = 1\) को निरूपित करते हैं, अतः निकाय के अनंत हल हैं।<br/>इसलिए, \(\alpha = -1\)। इसे \(1 + \alpha + \alpha^2\) में रखने पर:
+\[1 + (-1) + (-1)^2 = 1 - 1 + 1 = 1\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\alpha = -1\) पर \(A\) की कोटि और संवर्धित आव्यूह \([A|B]\) की कोटि दोनों \(1 < 3\) हैं, जो अनंत हलों की पुष्टि करता है। अतः \(1 + \alpha + \alpha^2\) का अंतिम मान \(1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q47 - Permutations of words with repetition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Words of length \(10\) are formed using the letters A, B, C, D, E, F, G, H, I, J. Let \(x\) be the number of such words where no letter is repeated; and let \(y\) be the number of such words where exactly one letter is repeated twice and no other letter is repeated. Then, \(\frac{y}{9x} =\)</p><hr/><p>अक्षरों A, B, C, D, E, F, G, H, I, J का उपयोग करके \(10\) लंबाई के शब्द बनाए जाते हैं। माना कि ऐसे शब्दों की संख्या \(x\) है जिनमें किसी भी अक्षर की पुनरावृत्ति नहीं होती है; तथा ऐसे शब्दों की संख्या \(y\) है जिनमें ठीक एक अक्षर दो बार आता है और किसी अन्य अक्षर की पुनरावृत्ति नहीं होती है। तब \(\frac{y}{9x} =\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(10\) distinct letters: A, B, C, D, E, F, G, H, I, J. Words of length \(10\) are formed.<br/>- \(x\) = number of \(10\)-letter words with no letter repeated.<br/>- \(y\) = number of \(10\)-letter words where exactly one letter is repeated twice (appears \(2\) times) and no other letter is repeated.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(10\) positions in a word are filled using the given \(10\) letters, and any arrangement of letters counts as a word (not necessarily meaningful).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Number of permutations of \(n\) distinct objects taken all at a time is \(n!\).<br/>2. Number of permutations of \(n\) objects where one object appears \(2\) times and the rest are distinct is \(\frac{n!}{2!}\).<br/>3. Number of ways to choose \(r\) objects from \(n\) distinct objects is \(\binom{n}{r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x\): All \(10\) letters are used without repetition, so:
+\[x = 10!\]
+For \(y\): To form a \(10\)-letter word where one letter appears twice and \(8\) other letters appear once each (leaving \(1\) letter unused):<br/>1. Choose the letter that is repeated twice: \(\binom{10}{1} = 10\) ways.<br/>2. Choose \(8\) distinct letters from the remaining \(9\) letters to appear once each: \(\binom{9}{8} = 9\) ways.<br/>3. Arrange these \(10\) letters (with one letter appearing twice and \(8\) appearing once): \(\frac{10!}{2!}\) ways.<br/>Multiplying these together:
+\[y = \binom{10}{1} \times \binom{9}{8} \times \frac{10!}{2!} = 10 \times 9 \times \frac{10!}{2} = 45 \times 10! = 45x\]
+Now compute \(\frac{y}{9x}\):
+\[\frac{y}{9x} = \frac{45x}{9x} = 5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In \(y\), the total number of letters used in each word is \(2 + 8(1) = 10\), and the number of distinct letters used is \(1 + 8 = 9 < 10\), which is consistent. Thus, \(\frac{y}{9x} = 5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमारे पास \(10\) भिन्न अक्षर A, B, C, D, E, F, G, H, I, J हैं। \(10\) लंबाई के शब्द बनाए जाते हैं।<br/>- \(x\) = ऐसे \(10\)-अक्षरों वाले शब्दों की संख्या जिनमें किसी अक्षर की पुनरावृत्ति नहीं होती।<br/>- \(y\) = ऐसे \(10\)-अक्षरों वाले शब्दों की संख्या जिनमें ठीक एक अक्षर दो बार आता है और किसी अन्य अक्षर की पुनरावृत्ति नहीं होती।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>शब्द के सभी \(10\) स्थान दिए गए \(10\) अक्षरों का उपयोग करके भरे जाते हैं, और अक्षरों का कोई भी विन्यास एक शब्द माना जाता है (अर्थपूर्ण होना आवश्यक नहीं है)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(n\) भिन्न वस्तुओं को एक साथ लेकर बनाए गए क्रमचयों की संख्या \(n!\) होती है।<br/>2. \(n\) वस्तुओं के क्रमचयों की संख्या जिनमें एक वस्तु \(2\) बार आती है और शेष भिन्न हैं, \(\frac{n!}{2!}\) होती है।<br/>3. \(n\) भिन्न वस्तुओं में से \(r\) वस्तुओं को चुनने के तरीकों की संख्या \(\binom{n}{r}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x\) के लिए: सभी \(10\) अक्षरों का उपयोग बिना पुनरावृत्ति के किया जाता है, अतः:
+\[x = 10!\]
+\(y\) के लिए: ऐसा \(10\)-अक्षरों वाला शब्द बनाने के लिए जिसमें एक अक्षर दो बार आए और \(8\) अन्य अक्षर एक-एक बार आएँ (तथा \(1\) अक्षर अप्रयुक्त रहे):<br/>1. वह अक्षर चुनें जो दो बार आता है: \(\binom{10}{1} = 10\) तरीके।<br/>2. शेष \(9\) अक्षरों में से \(8\) भिन्न अक्षर चुनें जो एक-एक बार आएँ: \(\binom{9}{8} = 9\) तरीके।<br/>3. इन \(10\) अक्षरों को व्यवस्थित करें (जहाँ एक अक्षर दो बार और \(8\) अक्षर एक-एक बार हैं): \(\frac{10!}{2!}\) तरीके।<br/>इनका गुणनफल करने पर:
+\[y = \binom{10}{1} \times \binom{9}{8} \times \frac{10!}{2!} = 10 \times 9 \times \frac{10!}{2} = 45 \times 10! = 45x\]
+अब \(\frac{y}{9x}\) की गणना करने पर:
+\[\frac{y}{9x} = \frac{45x}{9x} = 5\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(y\) में, प्रत्येक शब्द में प्रयुक्त कुल अक्षरों की संख्या \(2 + 8(1) = 10\) है, और प्रयुक्त भिन्न अक्षरों की संख्या \(1 + 8 = 9 < 10\) है, जो संगत है। अतः \(\frac{y}{9x} = 5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q48 - Smallest side of right triangle in AP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The sides of a right angled triangle are in arithmetic progression. If the triangle has area \(24\), then what is the length of its smallest side?</p><hr/><p>एक समकोण त्रिभुज (right angled triangle) की भुजाएँ समान्तर श्रेणी (arithmetic progression) में हैं। यदि त्रिभुज का क्षेत्रफल \(24\) है, तो इसकी सबसे छोटी भुजा की लंबाई क्या है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three sides of a right-angled triangle are in arithmetic progression (AP), and the area of the triangle is \(24\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the three sides in increasing order be \(a - d\), \(a\), and \(a + d\), where \(a > 0\) and \(d > 0\). Since \(a + d\) is the largest side, it must be the hypotenuse of the right-angled triangle, while \(a - d\) and \(a\) are the two perpendicular legs.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Pythagorean theorem: \((\text{leg}_1)^2 + (\text{leg}_2)^2 = (\text{hypotenuse})^2\).<br/>2. Area of a right-angled triangle: \(\text{Area} = \frac{1}{2} \times \text{base} \times \text{height}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the Pythagorean theorem:
+\[(a - d)^2 + a^2 = (a + d)^2\]
+\[a^2 = (a + d)^2 - (a - d)^2 = 4ad\]
+Since \(a > 0\), dividing by \(a\) gives:
+\[a = 4d\]
+Thus, the three sides of the triangle in terms of \(d\) are \(3d\), \(4d\), and \(5d\).<br/>Using the given area of the triangle:
+\[\frac{1}{2} \times (3d) \times (4d) = 24 \implies 6d^2 = 24 \implies d^2 = 4\]
+Since \(d > 0\), we get \(d = 2\).<br/>Therefore, the length of the smallest side is:
+\[a - d = 3d = 3(2) = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The sides are \(6, 8, 10\), which form an AP with common difference \(2\), satisfy \(6^2 + 8^2 = 36 + 64 = 100 = 10^2\), and give area \(\frac{1}{2} \times 6 \times 8 = 24\). The length of the smallest side is \(6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक समकोण त्रिभुज की तीन भुजाएँ समान्तर श्रेणी (AP) में हैं, और त्रिभुज का क्षेत्रफल \(24\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना कि बढ़ते क्रम में तीन भुजाएँ \(a - d\), \(a\), और \(a + d\) हैं, जहाँ \(a > 0\) और \(d > 0\) है। चूँकि \(a + d\) सबसे बड़ी भुजा है, अतः यह समकोण त्रिभुज का कर्ण होगी, जबकि \(a - d\) और \(a\) दो लंबवत भुजाएँ हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. पाइथागोरस प्रमेय: \((\text{भुजा}_1)^2 + (\text{भुजा}_2)^2 = (\text{कर्ण})^2\)।<br/>2. समकोण त्रिभुज का क्षेत्रफल: \(\text{क्षेत्रफल} = \frac{1}{2} \times \text{आधार} \times \text{ऊँचाई}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>पाइथागोरस प्रमेय लगाने पर:
+\[(a - d)^2 + a^2 = (a + d)^2\]
+\[a^2 = (a + d)^2 - (a - d)^2 = 4ad\]
+चूँकि \(a > 0\), \(a\) से भाग देने पर:
+\[a = 4d\]
+अतः \(d\) के पदों में त्रिभुज की तीन भुजाएँ \(3d\), \(4d\), और \(5d\) हैं।<br/>त्रिभुज के दिए गए क्षेत्रफल का उपयोग करने पर:
+\[\frac{1}{2} \times (3d) \times (4d) = 24 \implies 6d^2 = 24 \implies d^2 = 4\]
+चूँकि \(d > 0\), हमें \(d = 2\) प्राप्त होता है।<br/>इसलिए, सबसे छोटी भुजा की लंबाई है:
+\[a - d = 3d = 3(2) = 6\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>भुजाएँ \(6, 8, 10\) हैं, जो सार्व अंतर \(2\) के साथ समान्तर श्रेणी बनाती हैं, \(6^2 + 8^2 = 36 + 64 = 100 = 10^2\) को संतुष्ट करती हैं, और क्षेत्रफल \(\frac{1}{2} \times 6 \times 8 = 24\) देती हैं। सबसे छोटी भुजा की लंबाई \(6\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q49 - Matching conic tangent at (-1, 1)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Answer the following by appropriately matching the information given in the three columns of the following table.</p>
+<p>Columns 1, 2 and 3 contain conics, equations of tangents to the conics and points of contact, respectively.</p>
+<table>
+  <thead>
+    <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+    <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+  </tbody>
+</table>
+<p>For \(a = \sqrt{2}\), if a tangent is drawn to a suitable conic (Column 1) at the point of contact \((-1, 1)\), then which of the following options is the only CORRECT combination for obtaining its equation?</p><hr/>
+<p>निम्नलिखित तालिका के तीन स्तंभों में दी गई जानकारी का उपयुक्त मिलान करके उत्तर दें।</p>
+<p>स्तंभ 1, 2 और 3 में क्रमशः शांकव (conics), शांकवों की स्पर्श रेखाओं के समीकरण और स्पर्श बिंदु (points of contact) दिए गए हैं।</p>
+<table>
+  <thead>
+    <tr><th>स्तंभ 1</th><th>स्तंभ 2</th><th>स्तंभ 3</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+    <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+  </tbody>
+</table>
+<p>\(a = \sqrt{2}\) के लिए, यदि किसी उपयुक्त शांकव (स्तंभ 1) पर स्पर्श बिंदु \((-1, 1)\) पर एक स्पर्श रेखा खींची जाती है, तो इसका समीकरण प्राप्त करने के लिए निम्नलिखित में से कौन सा विकल्प एकमात्र सही संयोजन है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a = \sqrt{2}\) and the point of contact \((-1, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The point of contact \((-1, 1)\) must lie on the conic, and the tangent equation and point of contact formula must be mutually consistent for the same slope \(m\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the circle \(x^2 + y^2 = a^2\), the tangent of slope \(m\) is \(y = mx \pm a\sqrt{m^2 + 1}\), and for \(y = mx + a\sqrt{m^2 + 1}\), the point of contact is \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = -1, y = 1\), and \(a = \sqrt{2}\) into the circle \(x^2 + y^2 = a^2\):
+\[(-1)^2 + 1^2 = 1 + 1 = 2 = (\sqrt{2})^2\]
+So \((-1, 1)\) lies on the circle \(x^2 + y^2 = a^2\) (labeled (I)).<br/>The equation of the tangent to \(x^2 + y^2 = 2\) at \((-1, 1)\) is:
+\[x(-1) + y(1) = 2 \implies y = x + 2\]
+Thus, the slope of the tangent is \(m = 1\).<br/>Checking the tangent formula \(y = mx + a\sqrt{m^2 + 1}\) (labeled (ii)) with \(a = \sqrt{2}\) and \(m = 1\):
+\[y = (1)x + \sqrt{2}\sqrt{1^2 + 1} = x + 2\]
+Checking the point of contact formula \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\) (labeled (Q)) with \(a = \sqrt{2}\) and \(m = 1\):
+\[\left(\frac{-(1)\sqrt{2}}{\sqrt{1^2 + 1}}, \frac{\sqrt{2}}{\sqrt{1^2 + 1}}\right) = (-1, 1)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three conditions match consistently for the circle \(x^2 + y^2 = a^2\), tangent \(y = mx + a\sqrt{m^2 + 1}\), and point of contact \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\). Thus, the correct combination is (I) (ii) (Q).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(a = \sqrt{2}\) और स्पर्श बिंदु \((-1, 1)\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>स्पर्श बिंदु \((-1, 1)\) शांकव पर स्थित होना चाहिए, तथा स्पर्श रेखा का समीकरण और स्पर्श बिंदु का सूत्र समान प्रवणता \(m\) के लिए परस्पर संगत होने चाहिए।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>वृत्त \(x^2 + y^2 = a^2\) के लिए, प्रवणता \(m\) वाली स्पर्श रेखा \(y = mx \pm a\sqrt{m^2 + 1}\) होती है, और \(y = mx + a\sqrt{m^2 + 1}\) के लिए स्पर्श बिंदु \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>वृत्त \(x^2 + y^2 = a^2\) में \(x = -1, y = 1\), और \(a = \sqrt{2}\) रखने पर:
+\[(-1)^2 + 1^2 = 1 + 1 = 2 = (\sqrt{2})^2\]
+अतः \((-1, 1)\) वृत्त \(x^2 + y^2 = a^2\) (जिसे (I) से दर्शाया गया है) पर स्थित है।<br/>\(x^2 + y^2 = 2\) के बिंदु \((-1, 1)\) पर स्पर्श रेखा का समीकरण है:
+\[x(-1) + y(1) = 2 \implies y = x + 2\]
+अतः स्पर्श रेखा की प्रवणता \(m = 1\) है।<br/>\(a = \sqrt{2}\) और \(m = 1\) के साथ स्पर्श रेखा के सूत्र \(y = mx + a\sqrt{m^2 + 1}\) (जिसे (ii) से दर्शाया गया है) की जाँच करने पर:
+\[y = (1)x + \sqrt{2}\sqrt{1^2 + 1} = x + 2\]
+\(a = \sqrt{2}\) और \(m = 1\) के साथ स्पर्श बिंदु के सूत्र \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\) (जिसे (Q) से दर्शाया गया है) की जाँच करने पर:
+\[\left(\frac{-(1)\sqrt{2}}{\sqrt{1^2 + 1}}, \frac{\sqrt{2}}{\sqrt{1^2 + 1}}\right) = (-1, 1)\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>वृत्त \(x^2 + y^2 = a^2\), स्पर्श रेखा \(y = mx + a\sqrt{m^2 + 1}\), और स्पर्श बिंदु \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\) के लिए तीनों शर्तें संगत हैं। अतः सही संयोजन (I) (ii) (Q) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (i) (P)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(I) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (i) (P)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q50 - Matching conic tangent y = x + 8 at (8, 16)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Answer the following by appropriately matching the information given in the three columns of the following table.</p>
+<p>Columns 1, 2 and 3 contain conics, equations of tangents to the conics and points of contact, respectively.</p>
+<table>
+  <thead>
+    <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+    <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+  </tbody>
+</table>
+<p>If a tangent to a suitable conic (Column 1) is found to be \(y = x + 8\) and its point of contact is \((8, 16)\), then which of the following options is the only CORRECT combination?</p><hr/>
+<p>निम्नलिखित तालिका के तीन स्तंभों में दी गई जानकारी का उपयुक्त मिलान करके उत्तर दें।</p>
+<p>स्तंभ 1, 2 और 3 में क्रमशः शांकव (conics), शांकवों की स्पर्श रेखाओं के समीकरण और स्पर्श बिंदु (points of contact) दिए गए हैं।</p>
+<table>
+  <thead>
+    <tr><th>स्तंभ 1</th><th>स्तंभ 2</th><th>स्तंभ 3</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+    <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+  </tbody>
+</table>
+<p>यदि किसी उपयुक्त शांकव (स्तंभ 1) की एक स्पर्श रेखा \(y = x + 8\) पाई जाती है और इसका स्पर्श बिंदु \((8, 16)\) है, तो निम्नलिखित में से कौन सा विकल्प एकमात्र सही संयोजन है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The tangent equation is \(y = x + 8\) (slope \(m = 1\)) and the point of contact is \((8, 16)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The point \((8, 16)\) has both coordinates positive, and the tangent \(y = x + 8\) has slope \(m = 1\) and \(y\)-intercept \(8\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the parabola \(y^2 = 4ax\), the tangent of slope \(m\) is \(y = mx + \frac{a}{m}\) (or \(my = m^2x + a\)), and its point of contact is \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing \(y = x + 8\) with \(my = m^2x + a\) (labeled (i)), we get \(m = 1\) and \(a = 8\).<br/>Check if \((8, 16)\) lies on the parabola \(y^2 = 4ax\) (labeled (III)) with \(a = 8\):
+\[16^2 = 256, \quad 4(8)(8) = 256\]
+Thus, \((8, 16)\) lies on \(y^2 = 32x\).<br/>Check the point of contact formula \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) (labeled (P)) with \(a = 8\) and \(m = 1\):
+\[\left(\frac{8}{1^2}, \frac{2(8)}{1}\right) = (8, 16)\]
+Also check the tangent to \(y^2 = 32x\) at \((8, 16)\): \(16y = 16(x + 8) \implies y = x + 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The parabola \(y^2 = 4ax\), tangent \(my = m^2x + a\), and point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) all match consistently. Thus, the correct combination is (III) (i) (P).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>स्पर्श रेखा का समीकरण \(y = x + 8\) (प्रवणता \(m = 1\)) है और स्पर्श बिंदु \((8, 16)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>बिंदु \((8, 16)\) के दोनों निर्देशांक धनात्मक हैं, तथा स्पर्श रेखा \(y = x + 8\) की प्रवणता \(m = 1\) और \(y\)-अंतःखंड \(8\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>परवलय \(y^2 = 4ax\) के लिए, प्रवणता \(m\) वाली स्पर्श रेखा \(y = mx + \frac{a}{m}\) (या \(my = m^2x + a\)) होती है, और इसका स्पर्श बिंदु \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(y = x + 8\) की तुलना \(my = m^2x + a\) (जिसे (i) से दर्शाया गया है) से करने पर \(m = 1\) और \(a = 8\) प्राप्त होता है।<br/>जाँच करें कि क्या \((8, 16)\) परवलय \(y^2 = 4ax\) (जिसे (III) से दर्शाया गया है) पर \(a = 8\) के लिए स्थित है:
+\[16^2 = 256, \quad 4(8)(8) = 256\]
+अतः \((8, 16)\) परवलय \(y^2 = 32x\) पर स्थित है।<br/>\(a = 8\) और \(m = 1\) के साथ स्पर्श बिंदु के सूत्र \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) (जिसे (P) से दर्शाया गया है) की जाँच करने पर:
+\[\left(\frac{8}{1^2}, \frac{2(8)}{1}\right) = (8, 16)\]
+\(y^2 = 32x\) के बिंदु \((8, 16)\) पर स्पर्श रेखा की जाँच: \(16y = 16(x + 8) \implies y = x + 8\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>परवलय \(y^2 = 4ax\), स्पर्श रेखा \(my = m^2x + a\), और स्पर्श बिंदु \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) सभी परस्पर संगत हैं। अतः सही संयोजन (III) (i) (P) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iv) (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(III) (i) (P)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (ii) (Q)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q51 - Matching conic tangent at (sqrt(3), 1/2)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Answer the following by appropriately matching the information given in the three columns of the following table.</p>
+<p>Columns 1, 2 and 3 contain conics, equations of tangents to the conics and points of contact, respectively.</p>
+<table>
+  <thead>
+    <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+    <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+  </tbody>
+</table>
+<p>The tangent to a suitable conic (Column 1) at \(\left(\sqrt{3}, \frac{1}{2}\right)\) is found to be \(\sqrt{3}x + 2y = 4\), then which of the following options is the only CORRECT combination?</p><hr/>
+<p>निम्नलिखित तालिका के तीन स्तंभों में दी गई जानकारी का उपयुक्त मिलान करके उत्तर दें।</p>
+<p>स्तंभ 1, 2 और 3 में क्रमशः शांकव (conics), शांकवों की स्पर्श रेखाओं के समीकरण और स्पर्श बिंदु (points of contact) दिए गए हैं।</p>
+<table>
+  <thead>
+    <tr><th>स्तंभ 1</th><th>स्तंभ 2</th><th>स्तंभ 3</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+    <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+    <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+  </tbody>
+</table>
+<p>किसी उपयुक्त शांकव (स्तंभ 1) पर \(\left(\sqrt{3}, \frac{1}{2}\right)\) पर स्पर्श रेखा \(\sqrt{3}x + 2y = 4\) पाई जाती है, तो निम्नलिखित में से कौन सा विकल्प एकमात्र सही संयोजन है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The point of contact is \(\left(\sqrt{3}, \frac{1}{2}\right)\) and the tangent equation is \(\sqrt{3}x + 2y = 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the tangent equation in slope-intercept form: \(y = -\frac{\sqrt{3}}{2}x + 2\), so the slope is \(m = -\frac{\sqrt{3}}{2}\) and the \(y\)-intercept is \(c = 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{1} = 1\) (equivalently \(x^2 + a^2y^2 = a^2\)), the tangent with slope \(m\) and positive \(y\)-intercept is \(y = mx + \sqrt{a^2m^2 + 1}\), and its point of contact is \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Check the ellipse \(x^2 + a^2y^2 = a^2\) (labeled (II)) by substituting \(\left(\sqrt{3}, \frac{1}{2}\right)\):
+\[(\sqrt{3})^2 + a^2\left(\frac{1}{2}\right)^2 = a^2 \implies 3 + \frac{a^2}{4} = a^2 \implies \frac{3a^2}{4} = 3 \implies a^2 = 4\]
+With \(a^2 = 4\) and \(m = -\frac{\sqrt{3}}{2}\), check the tangent formula \(y = mx + \sqrt{a^2m^2 + 1}\) (labeled (iv)):
+\[\sqrt{a^2m^2 + 1} = \sqrt{4\left(\frac{3}{4}\right) + 1} = \sqrt{3 + 1} = 2\]
+So the tangent is \(y = -\frac{\sqrt{3}}{2}x + 2 \implies \sqrt{3}x + 2y = 4\), which matches.<br/>Check the point of contact formula \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\) (labeled (R)) with \(a^2 = 4\) and \(m = -\frac{\sqrt{3}}{2}\):
+\[\left(\frac{-4(-\sqrt{3}/2)}{2}, \frac{1}{2}\right) = \left(\sqrt{3}, \frac{1}{2}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The ellipse \(x^2 + a^2y^2 = a^2\), tangent \(y = mx + \sqrt{a^2m^2 + 1}\), and point of contact \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\) all match consistently. Thus, the correct combination is (II) (iv) (R).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>स्पर्श बिंदु \(\left(\sqrt{3}, \frac{1}{2}\right)\) है और स्पर्श रेखा का समीकरण \(\sqrt{3}x + 2y = 4\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>स्पर्श रेखा के समीकरण को प्रवणता-अंतःखंड रूप में लिखने पर \(y = -\frac{\sqrt{3}}{2}x + 2\) प्राप्त होता है, अतः प्रवणता \(m = -\frac{\sqrt{3}}{2}\) और \(y\)-अंतःखंड \(c = 2\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>दीर्घवृत्त \(\frac{x^2}{a^2} + \frac{y^2}{1} = 1\) (अर्थात \(x^2 + a^2y^2 = a^2\)) के लिए, प्रवणता \(m\) और धनात्मक \(y\)-अंतःखंड वाली स्पर्श रेखा \(y = mx + \sqrt{a^2m^2 + 1}\) होती है, और इसका स्पर्श बिंदु \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दीर्घवृत्त \(x^2 + a^2y^2 = a^2\) (जिसे (II) से दर्शाया गया है) में \(\left(\sqrt{3}, \frac{1}{2}\right)\) रखने पर:
+\[(\sqrt{3})^2 + a^2\left(\frac{1}{2}\right)^2 = a^2 \implies 3 + \frac{a^2}{4} = a^2 \implies \frac{3a^2}{4} = 3 \implies a^2 = 4\]
+\(a^2 = 4\) और \(m = -\frac{\sqrt{3}}{2}\) के साथ स्पर्श रेखा के सूत्र \(y = mx + \sqrt{a^2m^2 + 1}\) (जिसे (iv) से दर्शाया गया है) की जाँच करने पर:
+\[\sqrt{a^2m^2 + 1} = \sqrt{4\left(\frac{3}{4}\right) + 1} = \sqrt{3 + 1} = 2\]
+अतः स्पर्श रेखा \(y = -\frac{\sqrt{3}}{2}x + 2 \implies \sqrt{3}x + 2y = 4\) है, जो मेल खाती है।<br/>\(a^2 = 4\) और \(m = -\frac{\sqrt{3}}{2}\) के साथ स्पर्श बिंदु के सूत्र \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\) (जिसे (R) से दर्शाया गया है) की जाँच करने पर:
+\[\left(\frac{-4(-\sqrt{3}/2)}{2}, \frac{1}{2}\right) = \left(\sqrt{3}, \frac{1}{2}\right)\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दीर्घवृत्त \(x^2 + a^2y^2 = a^2\), स्पर्श रेखा \(y = mx + \sqrt{a^2m^2 + 1}\), और स्पर्श बिंदु \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\) सभी परस्पर संगत हैं। अतः सही संयोजन (II) (iv) (R) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (iii) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (iv) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iii) (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(II) (iv) (R)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

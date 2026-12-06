@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2011_SECTIONIV_Q45 - Magnetic moment of loop inside current-carrying tube</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A long circular tube of length \(10\text{ m}\) and radius \(0.3\text{ m}\) carries a current \(I\) along its curved surface as shown. A wire-loop of resistance \(0.005\text{ ohm}\) and of radius \(0.1\text{ m}\) is placed inside the tube with its axis coinciding with the axis of the tube. The current varies as \(I = I_0\cos(300t)\) where \(I_0\) is constant. If the magnetic moment of the loop is \(N\mu_0 I_0\sin(300t)\), then \(N\) is</p><p><img src="@@PLUGINFILE@@/img-31.jpeg" alt="Long circular tube carrying surface current I with coaxial inner wire loop" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of tube: \(l = 10\text{ m}\).<br/>Radius of tube: \(R = 0.3\text{ m}\).<br/>Radius of inner wire-loop: \(r = 0.1\text{ m}\).<br/>Resistance of loop: \(R_{\text{loop}} = 0.005\;\Omega\).<br/>Surface current: \(I = I_0\cos(300t)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The tube is long (\(l \gg R\)), so the magnetic field inside it is uniform and axial, given by the solenoid formula with current per unit length \(I/l\). Magnitude of the magnetic moment is evaluated.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic field inside the tube: \(B = \mu_0 \frac{I}{l}\).<br/>2. Magnetic flux through the inner loop: \(\Phi = B \cdot \pi r^2\).<br/>3. Induced EMF and current: \(\mathcal{E} = -\frac{d\Phi}{dt}\), \(i = \frac{\mathcal{E}}{R_{\text{loop}}}\).<br/>4. Magnetic moment of the loop: \(M = i \cdot \pi r^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Magnetic flux through the inner loop:<br/>\[\Phi = \left(\frac{\mu_0 I_0 \cos(300t)}{10}\right) \pi (0.1)^2 = \pi \times 10^{-3} \mu_0 I_0 \cos(300t)\]<br/>2. Magnitude of induced EMF:<br/>\[|\mathcal{E}| = \left|-\frac{d\Phi}{dt}\right| = 300\pi \times 10^{-3} \mu_0 I_0 \sin(300t) = 0.3\pi \mu_0 I_0 \sin(300t)\]<br/>3. Induced current in the loop:<br/>\[i = \frac{0.3\pi \mu_0 I_0 \sin(300t)}{0.005} = 60\pi \mu_0 I_0 \sin(300t)\]<br/>4. Magnetic moment of the loop:<br/>\[M = i \cdot \pi r^2 = \left(60\pi \mu_0 I_0 \sin(300t)\right) \cdot \pi (0.1)^2 = 0.6\pi^2 \mu_0 I_0 \sin(300t)\]<br/>Using \(\pi^2 \approx 10\):<br/>\[M \approx 6 \mu_0 I_0 \sin(300t)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(M = N\mu_0 I_0 \sin(300t)\), we obtain \(N = 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2011_SECTIONIV_Q46 - Moment of inertia of four spheres at square corners</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Four solid spheres each of diameter \(\sqrt{5}\text{ cm}\) and mass \(0.5\text{ kg}\) are placed with their centers at the corners of a square of side \(4\text{ cm}\). The moment of inertia of the system about the diagonal of the square is \(N \times 10^{-4}\text{ kg-m}^2\), then \(N\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of each solid sphere: \(M = 0.5\text{ kg}\).<br/>Diameter of each sphere: \(D = \sqrt{5}\text{ cm} \implies R = \frac{\sqrt{5}}{2}\text{ cm} = \frac{\sqrt{5}}{2} \times 10^{-2}\text{ m}\).<br/>Side of the square: \(a = 4\text{ cm} = 4 \times 10^{-2}\text{ m}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two spheres have their centers lying directly on the chosen diagonal, while the other two spheres have their centers at a perpendicular distance \(h = \frac{a}{\sqrt{2}}\) from the diagonal.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a solid sphere about its own diameter: \(I_{\text{cm}} = \frac{2}{5}MR^2\).<br/>2. Parallel-axis theorem: \(I = I_{\text{cm}} + Mh^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For the two spheres centered on the diagonal (\(h = 0\)):<br/>\[I_1 = 2\left(\frac{2}{5}MR^2\right) = \frac{4}{5}MR^2\]<br/>2. For the two spheres off the diagonal (\(h = \frac{a}{\sqrt{2}}\)):<br/>\[I_2 = 2\left(\frac{2}{5}MR^2 + M\left(\frac{a}{\sqrt{2}}\right)^2\right) = \frac{4}{5}MR^2 + Ma^2\]<br/>3. Total moment of inertia about the diagonal:<br/>\[I_{\text{total}} = I_1 + I_2 = \frac{8}{5}MR^2 + Ma^2\]<br/>4. Substitute \(M = 0.5\text{ kg}\), \(R^2 = \frac{5}{4} \times 10^{-4}\text{ m}^2\), and \(a^2 = 16 \times 10^{-4}\text{ m}^2\):<br/>\[I_{\text{total}} = \frac{8}{5}(0.5)\left(\frac{5}{4} \times 10^{-4}\right) + (0.5)(16 \times 10^{-4}) = 1 \times 10^{-4} + 8 \times 10^{-4} = 9 \times 10^{-4}\text{ kg-m}^2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(N \times 10^{-4}\text{ kg-m}^2\), we get \(N = 9\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q47 - Exponential and logarithmic simultaneous equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \((x_0, y_0)\) be the solution of the following equations</p><p>\[(2x)^{\ln 2} = (3y)^{\ln 3}\]</p><p>\[3^{\ln x} = 2^{\ln y}.\]</p><p>Then \(x_0\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>System of equations: \((2x)^{\ln 2} = (3y)^{\ln 3}\) and \(3^{\ln x} = 2^{\ln y}\), with solution \((x_0, y_0)\) where \(x_0, y_0 &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Natural logarithms are well-defined for \(x, y &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Logarithm power rule: \(\ln(a^b) = b\ln a\), and product rule: \(\ln(ab) = \ln a + \ln b\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Take the natural logarithm of the second equation:<br/>\[\ln x \cdot \ln 3 = \ln y \cdot \ln 2 \implies \ln y = \frac{\ln 3}{\ln 2}\ln x\]<br/>2. Take the natural logarithm of the first equation:<br/>\[\ln 2 (\ln 2 + \ln x) = \ln 3 (\ln 3 + \ln y)\]<br/>3. Substitute \(\ln y = \frac{\ln 3}{\ln 2}\ln x\):<br/>\[(\ln 2)^2 + (\ln 2)\ln x = (\ln 3)^2 + \frac{(\ln 3)^2}{\ln 2}\ln x\]<br/>4. Group terms containing \(\ln x\):<br/>\[\ln x \left(\frac{(\ln 2)^2 - (\ln 3)^2}{\ln 2}\right) = (\ln 3)^2 - (\ln 2)^2\]<br/>5. Since \((\ln 3)^2 - (\ln 2)^2 \neq 0\), divide both sides by \((\ln 3)^2 - (\ln 2)^2\):<br/>\[-\frac{\ln x}{\ln 2} = 1 \implies \ln x = -\ln 2 = \ln\left(\frac{1}{2}\right) \implies x_0 = \frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(x_0 = \frac{1}{2}\), then \(2x_0 = 1\) so \((2x_0)^{\ln 2} = 1\), which gives \(3y_0 = 1 \implies y_0 = \frac{1}{3}\). Checking the second equation: \(3^{\ln(1/2)} = 3^{-\ln 2} = 2^{-\ln 3} = 2^{\ln(1/3)}\). Both equations hold. Thus, \(x_0 = \frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q48 - Definite integral using substitution and King property</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\displaystyle\int_{\sqrt{\ln 2}}^{\sqrt{\ln 3}} \frac{x \sin x^2}{\sin x^2 + \sin(\ln 6 - x^2)} \, dx\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Definite integral: \(I = \displaystyle\int_{\sqrt{\ln 2}}^{\sqrt{\ln 3}} \frac{x \sin x^2}{\sin x^2 + \sin(\ln 6 - x^2)} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand is continuous on \([\sqrt{\ln 2}, \sqrt{\ln 3}]\) because \(x^2 \in [\ln 2, \ln 3] \subset (0, \pi)\), where \(\sin x^2 &gt; 0\) and \(\sin(\ln 6 - x^2) &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Substitution \(t = x^2\), \(dt = 2x\,dx\).<br/>2. Symmetry property of definite integrals: \(\int_a^b f(t)\,dt = \int_a^b f(a + b - t)\,dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substitute \(t = x^2\) (\(x\,dx = \frac{1}{2}\,dt\)). As \(x\) goes from \(\sqrt{\ln 2}\) to \(\sqrt{\ln 3}\), \(t\) goes from \(\ln 2\) to \(\ln 3\):<br/>\[I = \frac{1}{2} \int_{\ln 2}^{\ln 3} \frac{\sin t}{\sin t + \sin(\ln 6 - t)}\, dt\]<br/>2. Note that \(\ln 2 + \ln 3 = \ln 6\). Applying the property \(\int_a^b f(t)\,dt = \int_a^b f(a+b-t)\,dt\) by replacing \(t\) with \(\ln 6 - t\):<br/>\[I = \frac{1}{2} \int_{\ln 2}^{\ln 3} \frac{\sin(\ln 6 - t)}{\sin(\ln 6 - t) + \sin t}\, dt\]<br/>3. Add the two expressions for \(I\):<br/>\[2I = \frac{1}{2} \int_{\ln 2}^{\ln 3} \frac{\sin t + \sin(\ln 6 - t)}{\sin t + \sin(\ln 6 - t)}\, dt = \frac{1}{2} \int_{\ln 2}^{\ln 3} 1\, dt = \frac{1}{2}(\ln 3 - \ln 2) = \frac{1}{2}\ln\frac{3}{2}\]<br/>4. Divide by 2:<br/>\[I = \frac{1}{4}\ln\frac{3}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The integrand is strictly positive and less than \(x\), so \(I &gt; 0\). The value of the integral is \(\frac{1}{4}\ln\frac{3}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{4}\ln\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}\ln\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\ln\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{6}\ln\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q49 - Vector in plane of a and b with given projection on c</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + \hat{k}\) and \(\vec{c} = \hat{i} - \hat{j} - \hat{k}\) be three vectors. A vector \(\vec{v}\) in the plane of \(\vec{a}\) and \(\vec{b}\), whose projection on \(\vec{c}\) is \(\frac{1}{\sqrt{3}}\), is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a} = \hat{i} + \hat{j} + \hat{k}\), \(\vec{b} = \hat{i} - \hat{j} + \hat{k}\), \(\vec{c} = \hat{i} - \hat{j} - \hat{k}\).<br/>Vector \(\vec{v}\) lies in the plane of \(\vec{a}\) and \(\vec{b}\), and its scalar projection on \(\vec{c}\) is \(\frac{1}{\sqrt{3}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any vector in the plane of two non-collinear vectors \(\vec{a}\) and \(\vec{b}\) can be written as a linear combination \(\vec{v} = \lambda\vec{a} + \mu\vec{b}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Scalar projection of \(\vec{v}\) on \(\vec{c}\) is \(\frac{\vec{v} \cdot \vec{c}}{|\vec{c}|}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Express \(\vec{v}\) in terms of \(\lambda\) and \(\mu\):<br/>\[\vec{v} = \lambda(\hat{i} + \hat{j} + \hat{k}) + \mu(\hat{i} - \hat{j} + \hat{k}) = (\lambda + \mu)\hat{i} + (\lambda - \mu)\hat{j} + (\lambda + \mu)\hat{k}\]<br/>Notice that the \(\hat{i}\) and \(\hat{k}\) components of \(\vec{v}\) must be equal.<br/>2. Compute the projection of \(\vec{v}\) on \(\vec{c}\):<br/>\[|\vec{c}| = \sqrt{1^2 + (-1)^2 + (-1)^2} = \sqrt{3}\]<br/>\[\frac{\vec{v}\cdot\vec{c}}{|\vec{c}|} = \frac{(\lambda + \mu)(1) + (\lambda - \mu)(-1) + (\lambda + \mu)(-1)}{\sqrt{3}} = \frac{\mu - \lambda}{\sqrt{3}}\]<br/>3. Equating this to \(\frac{1}{\sqrt{3}}\) gives \(\mu - \lambda = 1 \implies \lambda - \mu = -1\).<br/>4. With \(\lambda + \mu = 3\) (for example, \(\lambda = 1, \mu = 2\)), we get:<br/>\[\vec{v} = 3\hat{i} - \hat{j} + 3\hat{k}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(\vec{v} = 3\hat{i} - \hat{j} + 3\hat{k} = \vec{a} + 2\vec{b}\), its projection on \(\vec{c}\) is \(\frac{3 + 1 - 3}{\sqrt{3}} = \frac{1}{\sqrt{3}}\). Thus, the required vector is \(3\hat{i} - \hat{j} + 3\hat{k}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{i} - 3\hat{j} + 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-3\hat{i} - 3\hat{j} - \hat{k}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\hat{i} - \hat{j} + 3\hat{k}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{i} + 3\hat{j} - 3\hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q50 - Equivalence of trigonometric solution sets P and Q</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P = \{\theta : \sin \theta - \cos \theta = \sqrt{2} \cos \theta\}\) and \(Q = \{\theta : \sin \theta + \cos \theta = \sqrt{2} \sin \theta\}\) be two sets. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Set \(P = \{\theta : \sin\theta - \cos\theta = \sqrt{2}\cos\theta\}\).<br/>Set \(Q = \{\theta : \sin\theta + \cos\theta = \sqrt{2}\sin\theta\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two sets \(P\) and \(Q\) are equal if and only if their defining equations are algebraically equivalent for all real \(\theta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Multiplying both sides of an equation by a non-zero constant \((\sqrt{2} - 1)\) preserves the solution set.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Rewrite the defining equation of \(P\):<br/>\[\sin\theta = (\sqrt{2} + 1)\cos\theta\]<br/>2. Multiply both sides by the non-zero constant \((\sqrt{2} - 1)\):<br/>\[(\sqrt{2} - 1)\sin\theta = (\sqrt{2} - 1)(\sqrt{2} + 1)\cos\theta\]<br/>3. Since \((\sqrt{2} - 1)(\sqrt{2} + 1) = 2 - 1 = 1\):<br/>\[\sqrt{2}\sin\theta - \sin\theta = \cos\theta \iff \sin\theta + \cos\theta = \sqrt{2}\sin\theta\]<br/>This is precisely the defining equation of \(Q\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because every transformation is reversible, \(P\) and \(Q\) have the exact same solution set, so \(P = Q\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P \subset Q\) and \(Q - P \neq \emptyset\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q \not\subset P\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P \not\subset Q\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P = Q\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q51 - Dividing area under parabola by vertical line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the straight line \(x = b\) divide the area enclosed by \(y = (1 - x)^2\), \(y = 0\), and \(x = 0\) into two parts \(R_1\) (\(0 \leq x \leq b\)) and \(R_2\) (\(b \leq x \leq 1\)) such that \(R_1 - R_2 = \frac{1}{4}\). Then \(b\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Curve: \(y = (1 - x)^2\), bounded by \(y = 0\) and \(x = 0\) (and \(x = 1\) where \(y = 0\)).<br/>The line \(x = b\) (\(0 &lt; b &lt; 1\)) divides the area into \(R_1\) on \([0, b]\) and \(R_2\) on \([b, 1]\), with \(R_1 - R_2 = \frac{1}{4}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \((1 - x)^2 \ge 0\) on \([0, 1]\), the areas are given directly by definite integrals.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total area: \(R_1 + R_2 = \int_0^1 (1 - x)^2\, dx\).<br/>Right-hand area: \(R_2 = \int_b^1 (1 - x)^2\, dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute total area:<br/>\[R_1 + R_2 = \left[-\frac{(1 - x)^3}{3}\right]_0^1 = 0 - \left(-\frac{1}{3}\right) = \frac{1}{3}\]<br/>2. Combine with \(R_1 - R_2 = \frac{1}{4}\) by subtracting the two equations:<br/>\[2R_2 = \frac{1}{3} - \frac{1}{4} = \frac{1}{12} \implies R_2 = \frac{1}{24}\]<br/>3. Evaluate \(R_2\) in terms of \(b\):<br/>\[R_2 = \int_b^1 (1 - x)^2\, dx = \left[-\frac{(1 - x)^3}{3}\right]_b^1 = \frac{(1 - b)^3}{3}\]<br/>4. Equate and solve for \(b\):<br/>\['\frac{(1 - b)^3}{3} = \frac{1}{24} \implies (1 - b)^3 = \frac{1}{8} \implies 1 - b = \frac{1}{2} \implies b = \frac{1}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Wait—let us remove any stray quote mark in mental check: when \(b = \frac{1}{2}\), \(R_2 = \frac{1}{24}\) and \(R_1 = \frac{1}{3} - \frac{1}{24} = \frac{7}{24}\), so \(R_1 - R_2 = \frac{6}{24} = \frac{1}{4}\). Thus, \(b = \frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q52 - Recurrence relation from quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be the roots of \(x^2 - 6x - 2 = 0\), with \(\alpha &gt; \beta\). If \(a_n = \alpha^n - \beta^n\) for \(n \geq 1\), then the value of \(\frac{a_{10} - 2a_8}{2a_9}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are roots of \(x^2 - 6x - 2 = 0\) with \(\alpha &gt; \beta\), and \(a_n = \alpha^n - \beta^n\) for \(n \ge 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\alpha &gt; \beta\), \(a_9 = \alpha^9 - \beta^9 \neq 0\), so division by \(2a_9\) is valid.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Both \(\alpha\) and \(\beta\) satisfy the quadratic equation \(x^2 - 6x - 2 = 0\), which gives \(x^2 - 2 = 6x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Multiply \(x^2 - 2 = 6x\) by \(x^8\) for \(x = \alpha\) and \(x = \beta\):<br/>\[\alpha^{10} - 2\alpha^8 = 6\alpha^9\]<br/>\[\beta^{10} - 2\beta^8 = 6\beta^9\]<br/>2. Subtract the second equation from the first:<br/>\[(\alpha^{10} - \beta^{10}) - 2(\alpha^8 - \beta^8) = 6(\alpha^9 - \beta^9)\]<br/>\[a_{10} - 2a_8 = 6a_9\]<br/>3. Divide both sides by \(2a_9\):<br/>\[\frac{a_{10} - 2a_8}{2a_9} = \frac{6a_9}{2a_9} = 3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using Newton's sums / linear recurrence \(a_{n+2} - 6a_{n+1} - 2a_n = 0\) directly gives \(a_{10} - 2a_8 = 6a_9\), so the ratio is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONI_Q53 - Equation of line inclined at 60 degrees intersecting x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight line \(L\) through the point \((3, -2)\) is inclined at an angle \(60^\circ\) to the line \(\sqrt{3}x + y = 1\). If \(L\) also intersects the \(x\)-axis, then the equation of \(L\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L\) passes through \((3, -2)\), makes an angle of \(60^\circ\) with \(\sqrt{3}x + y = 1\), and intersects the \(x\)-axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line that intersects the \(x\)-axis cannot be parallel to the \(x\)-axis (i.e., its slope cannot be \(0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Slope of \(\sqrt{3}x + y = 1\) is \(m_1 = -\sqrt{3} = \tan 120^\circ\).<br/>2. A line inclined at \(60^\circ\) to a line of inclination \(120^\circ\) has inclination \(120^\circ \pm 60^\circ\).<br/>3. Point-slope form: \(y - y_1 = m(x - x_1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. The possible inclinations of \(L\) with the positive \(x\)-axis are \(120^\circ + 60^\circ = 180^\circ\) (horizontal, slope \(0\)) or \(120^\circ - 60^\circ = 60^\circ\) (slope \(\sqrt{3}\)).<br/>2. Since \(L\) intersects the \(x\)-axis, it cannot be horizontal (\(y = -2\)), so its slope must be \(m = \tan 60^\circ = \sqrt{3}\).<br/>3. Using point-slope form through \((3, -2)\):<br/>\[y - (-2) = \sqrt{3}(x - 3) \implies y + 2 = \sqrt{3}x - 3\sqrt{3}\]<br/>\[y - \sqrt{3}x + 2 + 3\sqrt{3} = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \((3, -2)\): \(-2 - 3\sqrt{3} + 2 + 3\sqrt{3} = 0\), and setting \(y = 0\) gives \(x = 3 - \frac{2}{\sqrt{3}}\), so it intersects the \(x\)-axis. The equation of \(L\) is \(y - \sqrt{3}x + 2 + 3\sqrt{3} = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y + \sqrt{3}x + 2 - 3\sqrt{3} = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(y - \sqrt{3}x + 2 + 3\sqrt{3} = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3}y - x + 3 + 2\sqrt{3} = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3}y + x - 3 + 2\sqrt{3} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q54 - Coplanar and perpendicular vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The vector(s) which is/are coplanar with vectors \(\hat{i} + \hat{j} + 2\hat{k}\) and \(\hat{i} + 2\hat{j} + \hat{k}\), and perpendicular to the vector \(\hat{i} + \hat{j} + \hat{k}\) is/are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(\vec{a} = \hat{i} + \hat{j} + 2\hat{k}\), \(\vec{b} = \hat{i} + 2\hat{j} + \hat{k}\), and \(\vec{c} = \hat{i} + \hat{j} + \hat{k}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A vector \(\vec{v}\) coplanar with \(\vec{a}\) and \(\vec{b}\) can be expressed as \(\vec{v} = \lambda\vec{a} + \mu\vec{b}\) for scalars \(\lambda, \mu \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Perpendicularity condition: \(\vec{v} \cdot \vec{c} = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute \(\vec{a} \cdot \vec{c}\) and \(\vec{b} \cdot \vec{c}\):<br/>\[\vec{a} \cdot \vec{c} = 1 + 1 + 2 = 4, \qquad \vec{b} \cdot \vec{c} = 1 + 2 + 1 = 4\]<br/>2. Apply \(\vec{v} \cdot \vec{c} = 0\):<br/>\[\lambda(4) + \mu(4) = 0 \implies \mu = -\lambda\]<br/>3. Substitute \(\mu = -\lambda\) into \(\vec{v}\):<br/>\[\vec{v} = \lambda(\vec{a} - \vec{b}) = \lambda\left[(\hat{i} + \hat{j} + 2\hat{k}) - (\hat{i} + 2\hat{j} + \hat{k})\right] = \lambda(-\hat{j} + \hat{k})\]<br/>4. Choosing \(\lambda = -1\) gives \(\hat{j} - \hat{k}\), and choosing \(\lambda = +1\) gives \(-\hat{j} + \hat{k}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\hat{j} - \hat{k}\) and \(-\hat{j} + \hat{k}\) are scalar multiples of \(\vec{a} - \vec{b}\) and satisfy \((\pm(\hat{j} - \hat{k}))\cdot(\hat{i} + \hat{j} + \hat{k}) = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\hat{j} - \hat{k}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(-\hat{i} + \hat{j}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\hat{i} - \hat{j}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-\hat{j} + \hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q55 - Skew-symmetric 3x3 matrix expression (marks to all)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(M\) and \(N\) be two \(3 \times 3\) non-singular skew-symmetric matrices such that \(MN = NM\). If \(P^T\) denotes the transpose of \(P\), then \(M^2 N^2 (M^T N)^{-1} (MN^{-1})^T\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For any skew-symmetric matrix \(M\) of odd order \(n\), \(\det(M) = \det(M^T) = \det(-M) = (-1)^n \det(M) = -\det(M)\), which implies \(\det(M) = 0\).</p><p><strong>Step 2: Evaluation</strong><br/>Because \(M\) and \(N\) are specified as \(3 \times 3\) skew-symmetric matrices, both must be singular (\(\det(M) = \det(N) = 0\)), so they cannot be non-singular and their inverses \(M^{-1}\) and \(N^{-1}\) do not exist. Note that if \(M\) and \(N\) were instead even-order non-singular skew-symmetric matrices satisfying \(MN = NM\), then \(M^T = -M\), \(N^T = -N\), and \((M^T N)^{-1} (MN^{-1})^T = (-MN)^{-1}(-N^{-1})(-M) = -N^{-1} M^{-1} N^{-1} M = -N^{-2} M^{-1} M = -N^{-2}\)... more precisely, \(M^2 N^2 (-N^{-1} M^{-1})(-N^{-1})(-M) = -M^2 N (M^{-1} N^{-1} M) = -M^2 N (N^{-1}) = -M^2\).</p><p><strong>Step 3: Application</strong><br/>Since the premise of \(3 \times 3\) non-singular skew-symmetric matrices is mathematically impossible, the examination body awarded full marks to all candidates ("MARKS TO ALL").</p><p><strong>Step 4: Final Conclusion</strong><br/>Every response is awarded full credit in accordance with the official "MARKS TO ALL" scheme for this question.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(M^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-N^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-M^2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(MN\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q56 - Hyperbola and ellipse with reciprocal eccentricities</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the eccentricity of the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) be reciprocal to that of the ellipse \(x^2 + 4y^2 = 4\). If the hyperbola passes through a focus of the ellipse, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse: \(x^2 + 4y^2 = 4 \iff \frac{x^2}{4} + \frac{y^2}{1} = 1\).<br/>Hyperbola: \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), with eccentricity \(e_h = \frac{1}{e_e}\), passing through a focus of the ellipse.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both conics are in standard form centered at the origin with major/transverse axes along the \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For the ellipse \(\frac{x^2}{a_e^2} + \frac{y^2}{b_e^2} = 1\) (\(a_e &gt; b_e\)): \(e_e = \sqrt{1 - \frac{b_e^2}{a_e^2}}\), and foci are \((\pm a_e e_e, 0)\).<br/>2. For the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\): \(b^2 = a^2(e_h^2 - 1)\), and foci are \((\pm a e_h, 0)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For the ellipse, \(a_e = 2\) and \(b_e = 1\):<br/>\[e_e = \sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2}\]<br/>Its foci are \((\pm 2 \cdot \frac{\sqrt{3}}{2}, 0) = (\pm \sqrt{3}, 0)\).<br/>2. Eccentricity of the hyperbola:<br/>\[e_h = \frac{1}{e_e} = \frac{2}{\sqrt{3}}\]<br/>3. Since the hyperbola passes through \((\pm \sqrt{3}, 0)\):<br/>\[\frac{(\sqrt{3})^2}{a^2} - 0 = 1 \implies a^2 = 3 \implies a = \sqrt{3}\]<br/>4. Compute \(b^2\) for the hyperbola:<br/>\[b^2 = a^2(e_h^2 - 1) = 3\left(\frac{4}{3} - 1\right) = 1\]<br/>5. Equation of the hyperbola:<br/>\[\frac{x^2}{3} - \frac{y^2}{1} = 1 \iff x^2 - 3y^2 = 3\]<br/>6. Foci of the hyperbola:<br/>\[(\pm a e_h, 0) = \left(\pm \sqrt{3} \cdot \frac{2}{\sqrt{3}}, 0\right) = (\pm 2, 0)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>A focus of the hyperbola is \((2, 0)\) and the equation of the hyperbola is \(x^2 - 3y^2 = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the equation of the hyperbola is \(\frac{x^2}{3} - \frac{y^2}{2} = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>a focus of the hyperbola is \((2, 0)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>the eccentricity of the hyperbola is \(\sqrt{\frac{5}{3}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the equation of the hyperbola is \(x^2 - 3y^2 = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

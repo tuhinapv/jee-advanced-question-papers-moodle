@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION3_Q11 - Positive integer in complex number set</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A = \left\{ \frac{1967 + 1686i \sin \theta}{7 - 3i \cos \theta} : \theta \in \mathbb{R} \right\}\). If \(A\) contains exactly one positive integer \(n\), then the value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the set of complex numbers \(A = \left\{ \frac{1967 + 1686i \sin \theta}{7 - 3i \cos \theta} : \theta \in \mathbb{R} \right\}\), and it contains a unique positive integer \(n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(n\) is a positive integer, it is a real number with \(\operatorname{Im}(n) = 0\) and \(\operatorname{Re}(n) &gt; 0\). We rationalize the denominator by multiplying numerator and denominator by the complex conjugate \(7 + 3i\cos\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a complex number \(z = \frac{a + ib}{c - id}\) with \(a, b, c, d \in \mathbb{R}\) and \(c^2 + d^2 \neq 0\):<br/>\[z = \frac{(ac - bd) + i(ad + bc)}{c^2 + d^2}\]<br/>\(z\) is real if and only if \(ad + bc = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Notice that \(1967 = 7 \times 281\) and \(1686 = 3 \times 562 = 3 \times 2 \times 281 = 6 \times 281\). Thus:<br/>\[z(\theta) = \frac{281(7 + 6i \sin\theta)}{7 - 3i\cos\theta} = 281 \cdot \frac{(7 + 6i\sin\theta)(7 + 3i\cos\theta)}{49 + 9\cos^2\theta}\]<br/>2. Expanding the numerator:<br/>\[(7 + 6i\sin\theta)(7 + 3i\cos\theta) = (49 - 18\sin\theta\cos\theta) + i(21\cos\theta + 42\sin\theta)\]<br/>3. For \(z(\theta)\) to be a real number, its imaginary part must vanish:<br/>\[21\cos\theta + 42\sin\theta = 0 \implies \cos\theta = -2\sin\theta \implies \tan\theta = -\frac{1}{2}\]<br/>4. When \(\tan\theta = -\frac{1}{2}\), we have \(\sin^2\theta = \frac{1}{5}\), \(\cos^2\theta = \frac{4}{5}\), and \(\sin\theta\cos\theta = \frac{\tan\theta}{1 + \tan^2\theta} = \frac{-1/2}{5/4} = -\frac{2}{5}\).<br/>5. Substituting these values into the real part of \(z(\theta)\):<br/>\[n = 281 \cdot \frac{49 - 18\left(-\frac{2}{5}\right)}{49 + 9\left(\frac{4}{5}\right)} = 281 \cdot \frac{49 + \frac{36}{5}}{49 + \frac{36}{5}} = 281\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\tan\theta = -\frac{1}{2}\), the imaginary part is zero and the real part simplifies to \(281\), which is a positive integer. Thus, \(n = 281\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>281</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:algebra-of-complex-numbers</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION3_Q12 - Volume of parallelepiped from unit vectors on plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the plane \(\sqrt{3}x + 2y + 3z = 16\) and let \(S = \left\{ \alpha \hat{i} + \beta \hat{j} + \gamma \hat{k} : \alpha^2 + \beta^2 + \gamma^2 = 1 \text{ and the distance of } (\alpha, \beta, \gamma) \text{ from the plane } P \text{ is } \frac{7}{2} \right\}\). Let \(\vec{u}, \vec{v}\) and \(\vec{w}\) be three distinct vectors in \(S\) such that \(|\vec{u} - \vec{v}| = |\vec{v} - \vec{w}| = |\vec{w} - \vec{u}|\). Let \(V\) be the volume of the parallelepiped determined by vectors \(\vec{u}, \vec{v}\) and \(\vec{w}\). Then the value of \(\frac{80}{\sqrt{3}} V\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The plane \(P\) has equation \(\sqrt{3}x + 2y + 3z = 16\). Every vector \(\vec{r} \in S\) is a unit vector (\(|\vec{r}| = 1\)) whose terminal point is at distance \(\frac{7}{2}\) from \(P\). The three distinct vectors \(\vec{u}, \vec{v}, \vec{w} \in S\) satisfy \(|\vec{u} - \vec{v}| = |\vec{v} - \vec{w}| = |\vec{w} - \vec{u}|\), and \(V\) is the volume of the parallelepiped spanned by \(\vec{u}, \vec{v}, \vec{w}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\hat{n}\) be the unit normal vector to \(P\) pointing from the origin toward \(P\). We use a rotated orthonormal coordinate system whose third axis is aligned with \(\hat{n}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The distance of a point \(\vec{r}\) from the plane \(\vec{r} \cdot \hat{n} = d\) is \(|\vec{r} \cdot \hat{n} - d|\).<br/>2. The volume of the parallelepiped determined by \(\vec{u}, \vec{v}, \vec{w}\) is \(V = |[\vec{u}\ \vec{v}\ \vec{w}]|\).<br/>3. An equilateral triangle inscribed in a circle of radius \(R\) has side length \(\sqrt{3}R\) and area \(\frac{3\sqrt{3}}{4}R^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. The normal vector to \(P\) is \(\vec{N} = (\sqrt{3}, 2, 3)\), with magnitude \(|\vec{N}| = \sqrt{3 + 4 + 9} = 4\). Thus, the unit normal is \(\hat{n} = \frac{1}{4}(\sqrt{3}, 2, 3)\) and the distance of the origin from \(P\) is \(\frac{16}{4} = 4\).<br/>2. For any \(\vec{r} \in S\), we have \(|\vec{r}| = 1\), so \(|\vec{r} \cdot \hat{n}| \le 1\). The distance from \(P\) is:<br/>\[|\vec{r} \cdot \hat{n} - 4| = \frac{7}{2} \implies 4 - \vec{r} \cdot \hat{n} = \frac{7}{2} \implies \vec{r} \cdot \hat{n} = \frac{1}{2}\]<br/>3. Geometrically, \(S\) is the circle on the unit sphere lying in the plane \(\vec{r} \cdot \hat{n} = \frac{1}{2}\), at height \(h = \frac{1}{2}\) from the origin along \(\hat{n}\). The radius of this circle is:<br/>\[R = \sqrt{1^2 - \left(\frac{1}{2}\right)^2} = \frac{\sqrt{3}}{2}\]<br/>4. Since \(|\vec{u} - \vec{v}| = |\vec{v} - \vec{w}| = |\vec{w} - \vec{u}|\), the terminal points of \(\vec{u}, \vec{v}, \vec{w}\) form an equilateral triangle inscribed in the circle \(S\) of radius \(R = \frac{\sqrt{3}}{2}\).<br/>5. The volume \(V\) of the parallelepiped is \(6\) times the volume of the tetrahedron with apex at the origin and base formed by the equilateral triangle:<br/>\[V = 6 \times \left(\frac{1}{3} \times \text{Area of base} \times h\right) = 2 \times \left(\frac{3\sqrt{3}}{4} R^2\right) \times \frac{1}{2} = \frac{3\sqrt{3}}{4} \left(\frac{3}{4}\right) = \frac{9\sqrt{3}}{16}\]<br/>6. Therefore:<br/>\[\frac{80}{\sqrt{3}} V = \frac{80}{\sqrt{3}} \times \frac{9\sqrt{3}}{16} = 5 \times 9 = 45\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the dimensions and bounds, \(V = \frac{9\sqrt{3}}{16} \approx 0.974 &lt; 1\), which is consistent with three unit vectors. Multiplying by \(\frac{80}{\sqrt{3}}\) gives the integer \(45\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>45</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:scalar-triple-product-and-planes</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION3_Q13 - Binomial coefficients equality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a\) and \(b\) be two nonzero real numbers. If the coefficient of \(x^5\) in the expansion of \(\left( ax^2 + \frac{70}{27bx} \right)^4\) is equal to the coefficient of \(x^{-5}\) in the expansion of \(\left( ax - \frac{1}{bx^2} \right)^7\), then the value of \(2b\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have two nonzero real numbers \(a\) and \(b\). The coefficient of \(x^5\) in \(\left( ax^2 + \frac{70}{27bx} \right)^4\) equals the coefficient of \(x^{-5}\) in \(\left( ax - \frac{1}{bx^2} \right)^7\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a \neq 0\) and \(b \neq 0\), all binomial terms are well-defined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The general term in the binomial expansion of \((A + B)^n\) is \(T_{r+1} = \binom{n}{r} A^{n-r} B^r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. In the first expansion \(\left( ax^2 + \frac{70}{27bx} \right)^4\), the general term is:<br/>\[T_{r+1} = \binom{4}{r} (ax^2)^{4-r} \left(\frac{70}{27bx}\right)^r = \binom{4}{r} a^{4-r} \left(\frac{70}{27b}\right)^r x^{8 - 3r}\]<br/>Setting the exponent of \(x\) to \(5\):<br/>\[8 - 3r = 5 \implies r = 1\]<br/>Thus, the coefficient of \(x^5\) is:<br/>\[\binom{4}{1} a^3 \left(\frac{70}{27b}\right) = \frac{280 a^3}{27b}\]<br/>2. In the second expansion \(\left( ax - \frac{1}{bx^2} \right)^7\), the general term is:<br/>\[T'_{k+1} = \binom{7}{k} (ax)^{7-k} \left(-\frac{1}{bx^2}\right)^k = \binom{7}{k} a^{7-k} \left(-\frac{1}{b}\right)^k x^{7 - 3k}\]<br/>Setting the exponent of \(x\) to \(-5\):<br/>\[7 - 3k = -5 \implies 3k = 12 \implies k = 4\]<br/>Thus, the coefficient of \(x^{-5}\) is:<br/>\['\binom{7}{4} a^3 \left(-\frac{1}{b}\right)^4 = \frac{35 a^3}{b^4}\]<br/>3. Equating the two coefficients and canceling \(a^3 \neq 0\):<br/>\[\frac{280 a^3}{27b} = \frac{35 a^3}{b^4} \implies \frac{8}{27} = \frac{1}{b^3} \implies b^3 = \frac{27}{8}\]<br/>Since \(b\) is a real number, \(b = \frac{3}{2}\), which gives \(2b = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(b = \frac{3}{2}\) gives \(\frac{280}{27 \cdot (3/2)} = \frac{560}{81}\) and \(\frac{35}{(3/2)^4} = \frac{35 \cdot 16}{81} = \frac{560}{81}\). Hence, \(2b = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:general-term-in-binomial-expansion</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION4_Q14 - Consistency of system of linear equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha, \beta\) and \(\gamma\) be real numbers. Consider the following system of linear equations</p><p>\[\begin{aligned} x + 2y + z &amp;= 7 \\ x + \alpha z &amp;= 11 \\ 2x - 3y + \beta z &amp;= \gamma \end{aligned}\]</p><p>Match each entry in List-I to the correct entries in List-II.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) If \(\beta = \frac{1}{2}(7\alpha - 3)\) and \(\gamma = 28\), then the system has</td><td>(1) a unique solution</td></tr><tr><td>(Q) If \(\beta = \frac{1}{2}(7\alpha - 3)\) and \(\gamma \neq 28\), then the system has</td><td>(2) no solution</td></tr><tr><td>(R) If \(\beta \neq \frac{1}{2}(7\alpha - 3)\) where \(\alpha = 1\) and \(\gamma \neq 28\), then the system has</td><td>(3) infinitely many solutions</td></tr><tr><td>(S) If \(\beta \neq \frac{1}{2}(7\alpha - 3)\) where \(\alpha = 1\) and \(\gamma = 28\), then the system has</td><td>(4) \(x = 11, y = -2\) and \(z = 0\) as a solution</td></tr><tr><td></td><td>(5) \(x = -15, y = 4\) and \(z = 0\) as a solution</td></tr></tbody></table><p>The correct option is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have a system of three linear equations in \(x, y, z\) with real parameters \(\alpha, \beta, \gamma\):<br/>\(x + 2y + z = 7\), \(x + \alpha z = 11\), and \(2x - 3y + \beta z = \gamma\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We analyze the coefficient matrix \(A\) and the augmented matrix \([A \mid B]\) using determinants and Gaussian elimination.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a \(3 \times 3\) linear system \(AX = B\):<br/>1. If \(\det(A) \neq 0\), the system has a unique solution.<br/>2. If \(\det(A) = 0\), the system has either infinitely many solutions or no solution, depending on whether the equations are consistent.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute the determinant of the coefficient matrix \(A\):<br/>\[\det(A) = \begin{vmatrix} 1 &amp; 2 &amp; 1 \\ 1 &amp; 0 &amp; \alpha \\ 2 &amp; -3 &amp; \beta \end{vmatrix} = 1(0 + 3\alpha) - 2(\beta - 2\alpha) + 1(-3 - 0) = 7\alpha - 2\beta - 3\]<br/>Thus, \(\det(A) = 0 \iff \beta = \frac{1}{2}(7\alpha - 3)\).<br/>2. Eliminate \(y\) from the first and third equations by taking \(3(\text{Eq. 1}) + 2(\text{Eq. 3})\):<br/>\[3(x + 2y + z) + 2(2x - 3y + \beta z) = 21 + 2\gamma \implies 7x + (3 + 2\beta)z = 21 + 2\gamma\]<br/>3. Compare this with \(7(\text{Eq. 2})\): \(7x + 7\alpha z = 77\).<br/>- When \(\beta = \frac{1}{2}(7\alpha - 3)\), we have \(3 + 2\beta = 7\alpha\), so the left-hand sides are identical: \(7x + 7\alpha z = 21 + 2\gamma\) and \(7x + 7\alpha z = 77\).<br/>  - If \(\gamma = 28\), then \(21 + 2(28) = 77\), so the equations are consistent and linearly dependent, yielding infinitely many solutions.<br/>  - If \(\gamma \neq 28\), then \(21 + 2\gamma \neq 77\), creating a contradiction, so the system has no solution.<br/>- When \(\beta \neq \frac{1}{2}(7\alpha - 3)\), we have \(\det(A) \neq 0\), so the system has a unique solution regardless of \(\alpha\) and \(\gamma\).<br/>  - In particular, when \(\alpha = 1\) and \(\gamma = 28\) with \(\beta \neq 2\), substituting \((x, y, z) = (11, -2, 0)\) into all three equations gives:<br/>    \(11 + 2(-2) + 0 = 7\), \(11 + 1(0) = 11\), and \(2(11) - 3(-2) + \beta(0) = 28\).<br/>    Hence, \(x = 11, y = -2, z = 0\) is the unique solution.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Summarizing the matches: \(\beta = \frac{1}{2}(7\alpha - 3)\) with \(\gamma = 28\) gives infinitely many solutions; \(\beta = \frac{1}{2}(7\alpha - 3)\) with \(\gamma \neq 28\) gives no solution; \(\beta \neq \frac{1}{2}(7\alpha - 3)\) with \(\alpha = 1\) and \(\gamma \neq 28\) gives a unique solution; and \(\beta \neq \frac{1}{2}(7\alpha - 3)\) with \(\alpha = 1\) and \(\gamma = 28\) has \(x = 11, y = -2, z = 0\) as a solution.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (3) (Q) \(\to\) (2) (R) \(\to\) (1) (S) \(\to\) (4)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (3) (Q) \(\to\) (2) (R) \(\to\) (5) (S) \(\to\) (4)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (1) (R) \(\to\) (4) (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (1) (R) \(\to\) (1) (S) \(\to\) (3)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:system-of-linear-equations</text></tag>
+      <tag><text>chapter:matrices-and-determinants</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION4_Q15 - Mean, median, and mean deviations of frequency distribution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the given data with frequency distribution</p><p>\[\begin{array}{ccccccc} x_i &amp; 3 &amp; 8 &amp; 11 &amp; 10 &amp; 5 &amp; 4 \\ f_i &amp; 5 &amp; 2 &amp; 3 &amp; 2 &amp; 4 &amp; 4 \end{array}\]</p><p>Match each entry in List-I to the correct entries in List-II.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) The mean of the above data is</td><td>(1) \(2.5\)</td></tr><tr><td>(Q) The median of the above data is</td><td>(2) \(5\)</td></tr><tr><td>(R) The mean deviation about the mean of the above data is</td><td>(3) \(6\)</td></tr><tr><td>(S) The mean deviation about the median of the above data is</td><td>(4) \(2.7\)</td></tr><tr><td></td><td>(5) \(2.4\)</td></tr></tbody></table><p>The correct option is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given values \(x_i \in \{3, 8, 11, 10, 5, 4\}\) with corresponding frequencies \(f_i \in \{5, 2, 3, 2, 4, 4\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>To compute the median, we first arrange the \(x_i\) values in ascending order along with their cumulative frequencies.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Total frequency \(N = \sum f_i\).<br/>2. Mean \(\bar{x} = \frac{1}{N}\sum f_i x_i\).<br/>3. For even \(N\), the median \(M\) is the average of the \(\left(\frac{N}{2}\right)\)-th and \(\left(\frac{N}{2} + 1\right)\)-th ordered observations.<br/>4. Mean deviation about \(a\) is \(\text{MD}(a) = \frac{1}{N}\sum f_i |x_i - a|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Sort the data in ascending order of \(x_i\):<br/>- \(x_i = 3, f_i = 5\) (cumulative frequency \(5\))<br/>- \(x_i = 4, f_i = 4\) (cumulative frequency \(9\))<br/>- \(x_i = 5, f_i = 4\) (cumulative frequency \(13\))<br/>- \(x_i = 8, f_i = 2\) (cumulative frequency \(15\))<br/>- \(x_i = 10, f_i = 2\) (cumulative frequency \(17\))<br/>- \(x_i = 11, f_i = 3\) (cumulative frequency \(20\))<br/>Total frequency \(N = 5 + 4 + 4 + 2 + 2 + 3 = 20\).<br/>2. Compute the mean \(\bar{x}\):<br/>\[\sum f_i x_i = 5(3) + 4(4) + 4(5) + 2(8) + 2(10) + 3(11) = 15 + 16 + 20 + 16 + 20 + 33 = 120\]<br/>\[\bar{x} = \frac{120}{20} = 6\]<br/>3. Compute the median \(M\): Since \(N = 20\), \(M\) is the average of the \(10\)-th and \(11\)-th observations. From the cumulative frequencies, both the \(10\)-th and \(11\)-th observations are \(5\). Thus, \(M = \frac{5 + 5}{2} = 5\).<br/>4. Compute the mean deviation about the mean \(\bar{x} = 6\):<br/>\[\sum f_i |x_i - 6| = 5|3 - 6| + 4|4 - 6| + 4|5 - 6| + 2|8 - 6| + 2|10 - 6| + 3|11 - 6| = 15 + 8 + 4 + 4 + 8 + 15 = 54\]<br/>\[\text{MD}(\bar{x}) = \frac{54}{20} = 2.7\]<br/>5. Compute the mean deviation about the median \(M = 5\):<br/>\[\sum f_i |x_i - 5| = 5|3 - 5| + 4|4 - 5| + 4|5 - 5| + 2|8 - 5| + 2|10 - 5| + 3|11 - 5| = 10 + 4 + 0 + 6 + 10 + 18 = 48\]<br/>\[\text{MD}(M) = \frac{48}{20} = 2.4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>As expected, \(\text{MD}(M) = 2.4 \le \text{MD}(\bar{x}) = 2.7\). Thus, the mean is \(6\), the median is \(5\), the mean deviation about the mean is \(2.7\), and the mean deviation about the median is \(2.4\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (3) (Q) \(\to\) (2) (R) \(\to\) (4) (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (3) (Q) \(\to\) (2) (R) \(\to\) (1) (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (3) (R) \(\to\) (4) (S) \(\to\) (1)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (3) (Q) \(\to\) (3) (R) \(\to\) (5) (S) \(\to\) (5)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:measures-of-central-tendency-and-dispersion</text></tag>
+      <tag><text>chapter:statistics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION4_Q16 - Plane containing line at maximum distance from another line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\ell_1\) and \(\ell_2\) be the lines \(\vec{r}_1 = \lambda(\hat{i} + \hat{j} + \hat{k})\) and \(\vec{r}_2 = (\hat{j} - \hat{k}) + \mu(\hat{i} + \hat{k})\), respectively. Let \(X\) be the set of all the planes \(H\) that contain the line \(\ell_1\). For a plane \(H\), let \(d(H)\) denote the smallest possible distance between the points of \(\ell_2\) and \(H\). Let \(H_0\) be a plane in \(X\) for which \(d(H_0)\) is the maximum value of \(d(H)\) as \(H\) varies over all planes in \(X\).</p><p>Match each entry in List-I to the correct entries in List-II.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) The value of \(d(H_0)\) is</td><td>(1) \(\sqrt{3}\)</td></tr><tr><td>(Q) The distance of the point \((0,1,2)\) from \(H_0\) is</td><td>(2) \(\frac{1}{\sqrt{3}}\)</td></tr><tr><td>(R) The distance of origin from \(H_0\) is</td><td>(3) \(0\)</td></tr><tr><td>(S) The distance of origin from the point of intersection of planes \(y = z\), \(x = 1\) and \(H_0\) is</td><td>(4) \(\sqrt{2}\)</td></tr><tr><td></td><td>(5) \(\frac{1}{\sqrt{2}}\)</td></tr></tbody></table><p>The correct option is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(\ell_1\) passes through the origin \((0,0,0)\) with direction \(\vec{d}_1 = (1,1,1)\). Line \(\ell_2\) passes through \(A(0,1,-1)\) with direction \(\vec{d}_2 = (1,0,1)\). \(X\) is the family of all planes \(H\) containing \(\ell_1\), \(d(H)\) is the minimum distance from \(\ell_2\) to \(H\), and \(H_0 \in X\) maximizes \(d(H)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>If \(\ell_2\) intersects a plane \(H\), then \(d(H) = 0\). For \(d(H) &gt; 0\), \(\ell_2\) must be parallel to \(H\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A plane containing \(\ell_1\) passes through \((0,0,0)\) and has normal vector \(\vec{n} = (a,b,c)\) satisfying \(\vec{n} \cdot \vec{d}_1 = 0\).<br/>2. A plane parallel to \(\ell_2\) has normal vector \(\vec{n}\) satisfying \(\vec{n} \cdot \vec{d}_2 = 0\).<br/>3. The distance from a point \((x_0, y_0, z_0)\) to the plane \(ax + by + cz + d = 0\) is \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(H_0\) contains \(\ell_1\) and is parallel to \(\ell_2\) (to achieve \(d(H_0) &gt; 0\)), its normal vector \(\vec{n}\) is perpendicular to both \(\vec{d}_1 = (1,1,1)\) and \(\vec{d}_2 = (1,0,1)\):<br/>\[\vec{n} = \vec{d}_1 \times \vec{d}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 1 &amp; 1 \\ 1 &amp; 0 &amp; 1 \end{vmatrix} = (1, 0, -1)\]<br/>Since \(H_0\) passes through the origin \((0,0,0)\), the equation of \(H_0\) is:<br/>\[x - z = 0\]<br/>2. Compute \(d(H_0)\): Since \(\ell_2\) is parallel to \(H_0\), every point on \(\ell_2\) is at the same distance from \(H_0\). Using the point \(A(0, 1, -1)\) on \(\ell_2\):<br/>\[d(H_0) = \frac{|0 - (-1)|}{\sqrt{1^2 + 0^2 + (-1)^2}} = \frac{1}{\sqrt{2}}\]<br/>3. Distance of the point \((0, 1, 2)\) from \(H_0\) (\(x - z = 0\)):<br/>\[\text{Distance} = \frac{|0 - 2|}{\sqrt{1^2 + (-1)^2}} = \frac{2}{\sqrt{2}} = \sqrt{2}\]<br/>4. Distance of the origin \((0, 0, 0)\) from \(H_0\) (\(x - z = 0\)):<br/>Since \((0,0,0)\) lies on \(\ell_1 \subset H_0\), the distance is \(0\).<br/>5. Point of intersection of \(y = z\), \(x = 1\), and \(H_0\) (\(x - z = 0\)):<br/>From \(x = 1\) and \(x - z = 0\), we get \(z = 1\). From \(y = z\), we get \(y = 1\). Thus, the intersection point is \((1, 1, 1)\), and its distance from the origin is:<br/>\[\sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Matching each quantity: \(d(H_0) = \frac{1}{\sqrt{2}}\); distance of \((0,1,2)\) from \(H_0\) is \(\sqrt{2}\); distance of the origin from \(H_0\) is \(0\); and distance of the origin from the intersection point \((1,1,1)\) is \(\sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (4) (R) \(\to\) (5) (S) \(\to\) (1)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (5) (Q) \(\to\) (4) (R) \(\to\) (3) (S) \(\to\) (1)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (1) (R) \(\to\) (3) (S) \(\to\) (2)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (5) (Q) \(\to\) (1) (R) \(\to\) (4) (S) \(\to\) (2)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:planes-and-lines-in-3d</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2023_SECTION4_Q17 - Complex number equation with non-zero imaginary part</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(z\) be a complex number satisfying \(|z|^3 + 2z^2 + 4\overline{z} - 8 = 0\), where \(\overline{z}\) denotes the complex conjugate of \(z\). Let the imaginary part of \(z\) be nonzero.</p><p>Match each entry in List-I to the correct entries in List-II.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) \(|z|^2\) is equal to</td><td>(1) \(12\)</td></tr><tr><td>(Q) \(|z - \overline{z}|^2\) is equal to</td><td>(2) \(4\)</td></tr><tr><td>(R) \(|z|^2 + |z + \overline{z}|^2\) is equal to</td><td>(3) \(8\)</td></tr><tr><td>(S) \(|z + 1|^2\) is equal to</td><td>(4) \(10\)</td></tr><tr><td></td><td>(5) \(7\)</td></tr></tbody></table><p>The correct option is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a complex number \(z\) with \(\operatorname{Im}(z) \neq 0\) satisfying \(|z|^3 + 2z^2 + 4\overline{z} - 8 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(z = x + iy\) where \(x, y \in \mathbb{R}\) and \(y \neq 0\). Let \(r = |z| = \sqrt{x^2 + y^2} &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(z^2 = (x^2 - y^2) + 2ixy\) and \(\overline{z} = x - iy\).<br/>2. A complex number equals \(0\) if and only if both its real and imaginary parts are \(0\).<br/>3. \(z + \overline{z} = 2x\) and \(z - \overline{z} = 2iy\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substitute \(z = x + iy\) and \(|z| = r\) into the equation:<br/>\[r^3 + 2(x^2 - y^2 + 2ixy) + 4(x - iy) - 8 = 0\]<br/>2. Equate the imaginary part to zero:<br/>\[4xy - 4y = 0 \implies 4y(x - 1) = 0\]<br/>Since \(y \neq 0\), we must have \(x = 1\).<br/>3. Equate the real part to zero with \(x = 1\):<br/>\[r^3 + 2(1 - y^2) + 4(1) - 8 = 0 \implies r^3 - 2y^2 - 2 = 0\]<br/>4. Since \(r^2 = x^2 + y^2 = 1 + y^2\), we have \(y^2 = r^2 - 1\). Substituting this into the real-part equation:<br/>\[r^3 - 2(r^2 - 1) - 2 = 0 \implies r^3 - 2r^2 = 0 \implies r^2(r - 2) = 0\]<br/>Since \(r &gt; 0\), we obtain \(r = 2\), and thus \(y^2 = 2^2 - 1 = 3\) (so \(z = 1 \pm i\sqrt{3}\)).<br/>5. Now evaluate each expression:<br/>- \(|z|^2 = r^2 = 4\).<br/>- \(|z - \overline{z}|^2 = |2iy|^2 = 4y^2 = 4(3) = 12\).<br/>- \(|z|^2 + |z + \overline{z}|^2 = 4 + (2x)^2 = 4 + 2^2 = 8\).<br/>- \(|z + 1|^2 = (x + 1)^2 + y^2 = (1 + 1)^2 + 3 = 4 + 3 = 7\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(z = 1 + i\sqrt{3}\): \(|z|^3 + 2z^2 + 4\overline{z} - 8 = 8 + 2(-2 + 2i\sqrt{3}) + 4(1 - i\sqrt{3}) - 8 = 8 - 4 + 4i\sqrt{3} + 4 - 4i\sqrt{3} - 8 = 0\). Thus, the values are \(4\), \(12\), \(8\), and \(7\), respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (1) (Q) \(\to\) (3) (R) \(\to\) (5) (S) \(\to\) (4)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (1) (R) \(\to\) (3) (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (4) (R) \(\to\) (5) (S) \(\to\) (1)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(P) \(\to\) (2) (Q) \(\to\) (3) (R) \(\to\) (5) (S) \(\to\) (4)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:modulus-and-conjugate-of-complex-numbers</text></tag>
+      <tag><text>chapter:complex-numbers-and-quadratic-equations</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2012_SECTIONIII_Q18 - Moment of inertia ratio of lamina with circular cavity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A lamina is made by removing a small disc of diameter \(2R\) from a bigger disc of uniform mass density and radius \(2R\), as shown in the figure. The moment of inertia of this lamina about axes passing through \(O\) and \(P\) is \(I_O\) and \(I_P\), respectively. Both these axes are perpendicular to the plane of the lamina. The ratio \(\frac{I_P}{I_O}\) to the nearest integer is</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Disc of radius 2R centred at O with a disc of diameter 2R removed and point P at distance 2R from O" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the bigger disc: \(R_1 = 2R\), centred at \(O\).<br/>Diameter of the removed smaller disc: \(2R\), so its radius is \(R_2 = R\).<br/>The removed disc touches the circumference of the bigger disc and passes through \(O\), so its centre \(C\) is at a distance \(R\) from \(O\) along the vertical axis.<br/>Point \(P\) lies on the circumference of the bigger disc at a distance \(2R\) from \(O\) along the horizontal axis (perpendicular to \(OC\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\sigma\) be the uniform areal mass density of the lamina. By superposition, the lamina is treated as a complete disc of radius \(2R\) and mass \(M = \sigma \pi (2R)^2 = 4\sigma\pi R^2\), minus a disc of radius \(R\) and mass \(m = \sigma \pi R^2 = \frac{M}{4}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a uniform disc of mass \(m_d\) and radius \(r_d\) about an axis through its centre perpendicular to its plane: \(I_{\text{cm}} = \frac{1}{2} m_d r_d^2\).<br/>2. Parallel axis theorem: \(I = I_{\text{cm}} + m_d d^2\), where \(d\) is the perpendicular distance between the centre of mass and the parallel axis.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>About axis through \(O\):</strong><br/>Moment of inertia of the complete bigger disc about \(O\):<br/>\[I_{1,O} = \frac{1}{2} M (2R)^2 = 2MR^2\]<br/>Moment of inertia of the removed smaller disc about \(O\) (distance \(d_O = R\)):<br/>\[I_{2,O} = \frac{1}{2} m R^2 + m R^2 = \frac{3}{2} m R^2 = \frac{3}{2}\left(\frac{M}{4}\right)R^2 = \frac{3}{8}MR^2\]<br/>Thus, for the lamina:<br/>\[I_O = I_{1,O} - I_{2,O} = 2MR^2 - \frac{3}{8}MR^2 = \frac{13}{8}MR^2\]<br/>2. <strong>About axis through \(P\):</strong><br/>Distance of \(P\) from \(O\) is \(2R\).<br/>Moment of inertia of the complete bigger disc about \(P\):<br/>\[I_{1,P} = \frac{1}{2}M(2R)^2 + M(2R)^2 = 2MR^2 + 4MR^2 = 6MR^2\]<br/>Since \(OC = R\) is perpendicular to \(OP = 2R\), the distance of \(P\) from the centre \(C\) of the removed disc is \(d_P = \sqrt{(2R)^2 + R^2} = \sqrt{5}R\).<br/>Moment of inertia of the removed smaller disc about \(P\):<br/>\[I_{2,P} = \frac{1}{2}mR^2 + m(\sqrt{5}R)^2 = \frac{11}{2}mR^2 = \frac{11}{2}\left(\frac{M}{4}\right)R^2 = \frac{11}{8}MR^2\]<br/>Thus, for the lamina:<br/>\[I_P = I_{1,P} - I_{2,P} = 6MR^2 - \frac{11}{8}MR^2 = \frac{37}{8}MR^2\]<br/>3. <strong>Ratio:</strong><br/>\[\frac{I_P}{I_O} = \frac{37/8}{13/8} = \frac{37}{13} \approx 2.846\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(I_P\) and \(I_O\) are positive and \(I_P &gt; I_O\) because \(P\) is farther from the bulk of the mass. Rounding \(2.846\) to the nearest integer gives \(3\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2012_SECTIONIII_Q19 - Mutual inductance of circular and tilted square loop</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular wire loop of radius \(R\) is placed in the \(x\)-\(y\) plane centered at the origin \(O\). A square loop of side \(a\) (\(a \ll R\)) having two turns is placed with its center at \(z = \sqrt{3} R\) along the axis of the circular wire loop, as shown in figure. The plane of the square loop makes an angle of \(45^\circ\) with respect to the \(z\)-axis. If the mutual inductance between the loops is given by \(\frac{\mu_0 a^2}{2^{p/2} R}\), then the value of \(p\) is</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Circular loop of radius R in x-y plane and tilted square loop of side a at z = sqrt(3)R" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the circular loop in the \(x\)-\(y\) plane: \(R\).<br/>Side of the square loop: \(a\) (\(a \ll R\)), with \(N = 2\) turns.<br/>Position of the centre of the square loop: \(z = \sqrt{3}R\) on the \(z\)-axis.<br/>Angle between the plane of the square loop and the \(z\)-axis (and also between its area normal and the \(z\)-axis): \(\theta = 45^\circ\).<br/>Given mutual inductance: \(M = \frac{\mu_0 a^2}{2^{p/2} R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(a \ll R\), the magnetic field produced by a current \(I\) in the circular loop is essentially uniform over the small area \(A = a^2\) of the square loop, equal to its axial value at \(z = \sqrt{3}R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Axial magnetic field of a circular loop of radius \(R\) carrying current \(I\) at distance \(z\) from its centre:<br/>\[B = \frac{\mu_0 I R^2}{2(R^2 + z^2)^{3/2}}\]<br/>directed along the \(z\)-axis.<br/>2. Total magnetic flux linking the \(N\)-turn square loop: \(\Phi = N B A \cos\theta\).<br/>3. Mutual inductance: \(M = \frac{\Phi}{I}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(z = \sqrt{3}R\), the magnetic field due to current \(I\) in the circular loop is:<br/>\[B = \frac{\mu_0 I R^2}{2\left(R^2 + (\sqrt{3}R)^2\right)^{3/2}} = \frac{\mu_0 I R^2}{2(4R^2)^{3/2}} = \frac{\mu_0 I R^2}{2(8R^3)} = \frac{\mu_0 I}{16R}\]<br/>The total magnetic flux through the \(2\)-turn square loop of area \(A = a^2\) whose normal makes \(45^\circ\) with the \(z\)-axis is:<br/>\[\Phi = 2 \left(\frac{\mu_0 I}{16R}\right) a^2 \cos 45^\circ = \frac{\mu_0 I a^2}{8R} \cdot \frac{1}{\sqrt{2}} = \frac{\mu_0 I a^2}{2^3 \cdot 2^{1/2} R} = \frac{\mu_0 I a^2}{2^{7/2} R}\]<br/>Dividing by \(I\) gives the mutual inductance:<br/>\[M = \frac{\mu_0 a^2}{2^{7/2} R}\]<br/>Comparing with \(\frac{\mu_0 a^2}{2^{p/2} R}\), we find \(p = 7\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The units of \(\frac{\mu_0 a^2}{R}\) are \(\text{H/m} \cdot \text{m} = \text{H}\) (Henry), which is correct for mutual inductance. Thus, the value of \(p\) is \(7\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2012_SECTIONIII_Q20 - de Broglie wavelength of proton at closest approach</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A proton is fired from very far away towards a nucleus with charge \(Q = 120 e\), where \(e\) is the electronic charge. It makes a closest approach of \(10\text{ fm}\) to the nucleus. The de Broglie wavelength (in units of \(\text{fm}\)) of the proton at its start is: (take the proton mass, \(m_p = (5/3) \times 10^{-27}\text{ kg}\); \(h/e = 4.2 \times 10^{-15}\text{ J}\cdot\text{s/C}\); \(\frac{1}{4\pi\varepsilon_0} = 9 \times 10^9\text{ m/F}\); \(1\text{ fm} = 10^{-15}\text{ m}\))</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Nuclear charge: \(Q = 120e\).<br/>Proton charge: \(e\); proton mass: \(m_p = \frac{5}{3} \times 10^{-27}\text{ kg}\).<br/>Distance of closest approach: \(r_0 = 10\text{ fm} = 10 \times 10^{-15}\text{ m}\).<br/>Constants: \(\frac{h}{e} = 4.2 \times 10^{-15}\text{ J}\cdot\text{s/C}\), \(\frac{1}{4\pi\varepsilon_0} = 9 \times 10^9\text{ m/F}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The nucleus is assumed to be stationary (much heavier than the proton). Electrostatic potential energy is zero at infinite separation. Only conservative electrostatic forces act.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. By conservation of mechanical energy, the initial kinetic energy \(K = \frac{p^2}{2m_p}\) at infinity equals the electrostatic potential energy at the distance of closest approach \(r_0\):<br/>\[\frac{p^2}{2m_p} = \frac{1}{4\pi\varepsilon_0}\frac{Qe}{r_0}\]<br/>2. de Broglie wavelength of the proton at the start:<br/>\[\lambda = \frac{h}{p}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(Q = 120e\) into the energy conservation equation:<br/>\[\frac{p^2}{2m_p} = \frac{1}{4\pi\varepsilon_0}\frac{120 e^2}{r_0}\]<br/>Solving for \(\frac{p}{e}\):<br/>\[\left(\frac{p}{e}\right)^2 = 2 m_p \left(\frac{1}{4\pi\varepsilon_0}\right) \frac{120}{r_0}\]<br/>Substituting the given numerical values:<br/>\[\left(\frac{p}{e}\right)^2 = 2 \left(\frac{5}{3} \times 10^{-27}\right) (9 \times 10^9) \left(\frac{120}{10 \times 10^{-15}}\right)\]<br/>\[\left(\frac{p}{e}\right)^2 = \left(\frac{10}{3} \times 10^{-27}\right) (9 \times 10^9) (12 \times 10^{15}) = 30 \times 12 \times 10^{-3} = 0.36\text{ (kg}\cdot\text{m/s/C)}^2\]<br/>Taking the square root:<br/>\[\frac{p}{e} = 0.6\]<br/>Now, calculate the de Broglie wavelength:<br/>\[\lambda = \frac{h}{p} = \frac{h/e}{p/e} = \frac{4.2 \times 10^{-15}}{0.6} = 7 \times 10^{-15}\text{ m} = 7\text{ fm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \(\frac{\text{J}\cdot\text{s/C}}{\sqrt{\text{kg}\cdot(\text{m/F})/\text{m}}} = \text{m}\). The de Broglie wavelength of the proton at its start is \(7\text{ fm}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2012_CHEMISTRY_SECTIONI_Q21 - Hybridisation of carbon atoms in allene</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In allene \((\mathrm{C}_3\mathrm{H}_4)\), the type(s) of hybridisation of the carbon atoms is (are)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The hybridisation of a carbon atom is determined by its steric number (number of \(\sigma\) bonds plus lone pairs): steric number \(4 \to sp^3\), \(3 \to sp^2\), and \(2 \to sp\).</p><p><strong>Step 2: Evaluation</strong><br/>Allene \((\mathrm{C}_3\mathrm{H}_4)\) is propadiene, whose structural formula is \(\mathrm{H_2C=C=CH_2}\).</p><p><strong>Step 3: Application</strong><br/>1. Each terminal carbon atom forms \(3\) \(\sigma\) bonds (two with hydrogen atoms and one with the central carbon atom) and \(1\) \(\pi\) bond, giving a steric number of \(3\). Thus, both terminal carbons are \(sp^2\) hybridised.<br/>2. The central carbon atom forms \(2\) \(\sigma\) bonds (one with each terminal carbon) and \(2\) \(\pi\) bonds, giving a steric number of \(2\). Thus, the central carbon is \(sp\) hybridised.</p><p><strong>Step 4: Final Conclusion</strong><br/>The types of hybridisation of the carbon atoms in allene are \(sp\) and \(sp^2\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(sp\) and \(sp^3\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(sp\) and \(sp^2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>only \(sp^2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(sp^2\) and \(sp^3\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2012_CHEMISTRY_SECTIONI_Q22 - van der Waals constant a from PV vs 1/V plot</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For one mole of a van der Waals gas when \(b = 0\) and \(T = 300\text{ K}\), the \(PV\) vs. \(1/V\) plot is shown below. The value of the van der Waals constant \(a\) \((\text{atm}\cdot\text{liter}^2\text{ mol}^{-2})\) is</p><p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Plot of PV vs 1/V showing linear decrease from 24.6 at 0 to 21.6 at 2.0 and 20.1 at 3.0" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles: \(n = 1\text{ mol}\).<br/>van der Waals parameter \(b = 0\); temperature \(T = 300\text{ K}\).<br/>From the graph of \(PV\) (in \(\text{liter}\cdot\text{atm}\cdot\text{mol}^{-1}\)) versus \(\frac{1}{V}\) (in \(\text{mol}\cdot\text{liter}^{-1}\)):<br/>At \(\frac{1}{V} = 2.0\text{ mol/L}\), \(PV = 21.6\text{ L}\cdot\text{atm/mol}\).<br/>At \(\frac{1}{V} = 3.0\text{ mol/L}\), \(PV = 20.1\text{ L}\cdot\text{atm/mol}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The gas obeys the van der Waals equation of state with \(n = 1\) and \(b = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The van der Waals equation for \(1\) mole of gas is:<br/>\[\left(P + \frac{a}{V^2}\right)(V - b) = RT\]<br/>Setting \(b = 0\):<br/>\[\left(P + \frac{a}{V^2}\right)V = RT \implies PV = RT - a\left(\frac{1}{V}\right)\]<br/>This is a linear equation \(y = c + mx\) with \(y = PV\), \(x = \frac{1}{V}\), \(y\)-intercept \(RT\), and slope \(-a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the slope of the line using the two given points \((2.0, 21.6)\) and \((3.0, 20.1)\):<br/>\[\text{Slope} = -a = \frac{20.1 - 21.6}{3.0 - 2.0} = \frac{-1.5}{1.0} = -1.5\text{ atm}\cdot\text{L}^2\cdot\text{mol}^{-2}\]<br/>Therefore:<<br/>\[a = 1.5\text{ atm}\cdot\text{L}^2\cdot\text{mol}^{-2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the \(y\)-intercept at \(\frac{1}{V} = 0\): \(RT = 21.6 + 1.5(2.0) = 24.6\text{ L}\cdot\text{atm/mol}\), which matches the value \(24.6\) shown on the vertical axis. Thus, the value of \(a\) is \(1.5\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(1.0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(4.5\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(1.5\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(3.0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q23 - Optically active products from complete ozonolysis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of optically active products obtained from the <strong>complete</strong> ozonolysis of the given compound is</p><p>\[\mathrm{CH_3-CH=CH-CH(H)-CH=CH-C(CH_3)-CH=CH-CH_3}\]</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given polyunsaturated compound has three \(\mathrm{C=C}\) double bonds: \(\mathrm{CH_3-CH=CH-CH_2-CH=CH-CH(CH_3)-CH=CH-CH_3}\) (or with the respective substituents at the bridging carbons as shown in the structure). Complete ozonolysis cleaves every \(\mathrm{C=C}\) double bond into carbonyl groups (\(\mathrm{C=O}\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Complete ozonolysis (reductive workup) converts each \(\mathrm{=CH-R}\) unit into an aldehyde \(\mathrm{-CH=O}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A molecule is optically active if it is chiral (lacks an internal plane or centre of symmetry), which for saturated carbon centres requires a carbon atom bonded to four different groups.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Cleaving all three \(\mathrm{C=C}\) double bonds yields:<br/>1. \(\mathrm{CH_3CHO}\) (acetaldehyde) from the terminal \(\mathrm{CH_3-CH=}\) groups — achiral.<br/>2. \(\mathrm{OHC-CH_2-CHO}\) (malondialdehyde) from the \(\mathrm{=CH-CH_2-CH=}\) fragment — achiral.<br/>3. \(\mathrm{OHC-CH(CH_3)-CHO}\) (2-methylmalondialdehyde) from the \(\mathrm{=CH-CH(CH_3)-CH=}\) fragment. In this product, the central carbon is bonded to \(-\mathrm{H}\), \(-\mathrm{CH_3}\), \(-\mathrm{CHO}\), and \(-\mathrm{CHO}\). Since two of the four groups are identical (\(-\mathrm{CHO}\)), it is not a chiral centre and the molecule has a plane of symmetry.</p><p><strong>Step 5: Check and Final Answer</strong><br/>None of the ozonolysis products is chiral. Therefore, the number of optically active products obtained is \(0\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(1\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(4\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q24 - Empirical formula from ccp unit cell</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A compound \(\mathrm{M}_p\mathrm{X}_q\) has cubic close packing (ccp) arrangement of \(\mathrm{X}\). Its unit cell structure is shown below. The empirical formula of the compound is</p><p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Unit cell with X at corners and face centres and M at body centre and 4 edge centres" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In the given unit cell diagram:<br/>- Atoms of \(\mathrm{X}\) (circles) occupy all \(8\) corners and all \(6\) face centres of the cube (ccp/fcc lattice).<br/>- Atoms of \(\mathrm{M}\) (squares) occupy \(1\) body centre and \(4\) edge centres (the four edges parallel to one axis, or two on top and two on bottom edges as shown).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard unit-cell sharing contributions in a cubic lattice: corner atom \(= \frac{1}{8}\), face-centred atom \(= \frac{1}{2}\), edge-centred atom \(= \frac{1}{4}\), body-centred atom \(= 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total number of atoms per unit cell:<br/>\[Z = \sum (\text{number of sites}) \times (\text{contribution per site})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Number of \(\mathrm{X}\) atoms per unit cell:<br/>\[N_{\mathrm{X}} = \left(8 \times \frac{1}{8}\right) + \left(6 \times \frac{1}{2}\right) = 1 + 3 = 4\]<br/>2. Number of \(\mathrm{M}\) atoms per unit cell:<br/>\[N_{\mathrm{M}} = (1 \times 1) + \left(4 \times \frac{1}{4}\right) = 1 + 1 = 2\]<br/>3. Ratio of \(\mathrm{M}\) to \(\mathrm{X}\):<br/>\[N_{\mathrm{M}} : N_{\mathrm{X}} = 2 : 4 = 1 : 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Reducing \(2:4\) to the simplest whole-number ratio gives \(1:2\). Thus, the empirical formula of the compound is \(\mathrm{MX}_2\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{MX}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\mathrm{MX}_2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{M}_2\mathrm{X}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{M}_5\mathrm{X}_{14}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q25 - Number of aldol reactions in acetaldehyde and formaldehyde</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of aldol reaction(s) that occurs in the given transformation is</p><p>\[\mathrm{CH_3CHO + 4HCHO \xrightarrow{\text{conc. aq. NaOH}} HO-CH_2-C(CH_2OH)_2-CH_2OH}\]</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In the presence of concentrated aqueous \(\mathrm{NaOH}\), acetaldehyde (\(\mathrm{CH_3CHO}\)) reacts with excess formaldehyde (\(\mathrm{HCHO}\)) via successive crossed-aldol reactions at its \(\alpha\)-carbon until all \(\alpha\)-hydrogens are replaced by \(-\mathrm{CH_2OH}\) groups, followed by a crossed Cannizzaro reaction.</p><p><strong>Step 2: Evaluation</strong><br/>Acetaldehyde (\(\mathrm{CH_3CHO}\)) has \(3\) \(\alpha\)-hydrogens on its methyl group, whereas formaldehyde (\(\mathrm{HCHO}\)) has no \(\alpha\)-hydrogens. In basic medium, the enolate of \(\mathrm{CH_3CHO}\) attacks \(\mathrm{HCHO}\) (which is more electrophilic).</p><p><strong>Step 3: Application</strong><br/>1. First aldol reaction: \(\mathrm{CH_3CHO + HCHO \xrightarrow{OH^-} HOCH_2-CH_2CHO}\)<br/>2. Second aldol reaction: \(\mathrm{HOCH_2-CH_2CHO + HCHO \xrightarrow{OH^-} (HOCH_2)_2CH-CHO}\)<br/>3. Third aldol reaction: \(\mathrm{(HOCH_2)_2CH-CHO + HCHO \xrightarrow{OH^-} (HOCH_2)_3C-CHO}\)<br/>After the third aldol addition, no \(\alpha\)-hydrogen remains. The fourth molecule of \(\mathrm{HCHO}\) then participates in a crossed Cannizzaro reaction (not an aldol reaction) to reduce the \(-\mathrm{CHO}\) group to \(-\mathrm{CH_2OH}\), yielding pentaerythritol, \(\mathrm{C(CH_2OH)_4}\) (and formate ion).</p><p><strong>Step 4: Final Conclusion</strong><br/>The number of aldol reactions that occur in this transformation is \(3\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(1\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(3\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(4\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q26 - Colour of light absorbed by aqueous CuSO4</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The colour of light absorbed by an aqueous solution of \(\mathrm{CuSO}_4\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The observed colour of a transition metal complex in solution is the complementary colour to the wavelength band of visible light absorbed during \(d\)-\(d\) electronic transitions.</p><p><strong>Step 2: Evaluation</strong><br/>An aqueous solution of \(\mathrm{CuSO}_4\) contains the hexaaquacopper(II) complex ion, \([\mathrm{Cu(H_2O)}_6]^{2+}\), which appears blue (or cyan-blue) to the eye.</p><p><strong>Step 3: Application</strong><br/>On the colour wheel, the complementary colour of blue is orange-red (around \(600\text{--}700\text{ nm}\)).</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, an aqueous solution of \(\mathrm{CuSO}_4\) absorbs orange-red light.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>orange-red</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>blue-green</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>yellow</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>violet</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q27 - Presence of carboxyl functional group</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The carboxyl functional group \((-\mathrm{COOH})\) is present in</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A carboxylic acid contains the carboxyl functional group \(-\mathrm{COOH}\). Some organic compounds are named "acid" due to their acidic hydrogen atoms (phenolic \(-\mathrm{OH}\), enolic \(-\mathrm{OH}\), or imide \(-\mathrm{NH}-\)), even when they lack a \(-\mathrm{COOH}\) group.</p><p><strong>Step 2: Evaluation of Each Compound</strong><br/>1. <strong>Picric acid:</strong> \(2,4,6\)-trinitrophenol. Its acidity is due to the phenolic \(-\mathrm{OH}\) group activated by three \(-\mathrm{NO}_2\) groups; it has no \(-\mathrm{COOH}\) group.<br/>2. <strong>Barbituric acid:</strong> Pyrimidine-\(2,4,6(1H,3H,5H)\)-trione. Its acidity arises from enolisable \(\alpha\)-hydrogens / imide protons; it has no \(-\mathrm{COOH}\) group.<br/>3. <strong>Ascorbic acid:</strong> Vitamin C, a cyclic lactone with enediol \(-\mathrm{OH}\) groups; it has no \(-\mathrm{COOH}\) group.<br/>4. <strong>Aspirin:</strong> Acetylsalicylic acid (\(2\)-acetoxybenzoic acid), which has a \(-\mathrm{COOH}\) group and an \(-\mathrm{OCOCH}_3\) ester group attached to a benzene ring.</p><p><strong>Step 3: Final Conclusion</strong><br/>Among the given compounds, the carboxyl functional group \((-\mathrm{COOH})\) is present in aspirin.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>picric acid</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>barbituric acid</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>ascorbic acid</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>aspirin</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q28 - Kinetic energy of electron in second Bohr orbit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The kinetic energy of an electron in the second Bohr orbit of a hydrogen atom is [\(a_0\) is Bohr radius]</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Hydrogen atom (\(Z = 1\)), electron in the second Bohr orbit (\(n = 2\)).<br/>Bohr radius (radius of the first orbit, \(n = 1\)): \(a_0\).<br/>Electron mass: \(m\); Planck's constant: \(h\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The electron moves in a circular Bohr orbit of radius \(r_n = n^2 a_0\) with quantized angular momentum \(m v_n r_n = \frac{n h}{2\pi}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Radius of the \(n\)-th Bohr orbit in hydrogen: \(r_n = n^2 a_0\).<br/>2. Bohr's quantization condition: \(m v_n r_n = \frac{n h}{2\pi}\).<br/>3. Kinetic energy: \(\mathrm{KE} = \frac{1}{2} m v_n^2 = \frac{(m v_n)^2}{2m}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the second Bohr orbit (\(n = 2\)):<br/>\[r_2 = 2^2 a_0 = 4a_0\]<br/>From Bohr's angular momentum quantization:<br/>\[m v_2 r_2 = \frac{2h}{2\pi} = \frac{h}{\pi}\]<br/>\[m v_2 = \frac{h}{\pi r_2} = \frac{h}{4\pi a_0}\]<br/>Substituting \(m v_2\) into the kinetic energy expression:<br/>\begin{align*} \mathrm{KE} &= \frac{(m v_2)^2}{2m} \\ &= \frac{1}{2m}\left(\frac{h}{4\pi a_0}\right)^2 \\ &= \frac{h^2}{32\pi^2 m a_0^2} \end{align*}</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\frac{h^2}{m a_0^2}\) has dimensions \(\frac{(\text{J}\cdot\text{s})^2}{\text{kg}\cdot\text{m}^2} = \frac{\text{kg}^2\cdot\text{m}^4/\text{s}^2}{\text{kg}\cdot\text{m}^2} = \text{J}\), which is energy. Thus, the kinetic energy is \(\frac{h^2}{32\pi^2 m a_0^2}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{h^2}{4\pi^2 m a_0^2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{h^2}{16\pi^2 m a_0^2}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{h^2}{32\pi^2 m a_0^2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{h^2}{64\pi^2 m a_0^2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q29 - Decreasing order of oxidation state of nitrogen</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which ordering of compounds is according to the decreasing order of the oxidation state of nitrogen?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The four nitrogen-containing species are \(\mathrm{HNO}_3\), \(\mathrm{NO}\), \(\mathrm{N}_2\), and \(\mathrm{NH}_4\mathrm{Cl}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard oxidation number rules: \(\mathrm{H} = +1\) (with nonmetals), \(\mathrm{O} = -2\), \(\mathrm{Cl} = -1\) (in chloride), and elements in their standard elemental form have oxidation state \(0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of oxidation states of all atoms in a neutral compound equals \(0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(x\) be the oxidation state of nitrogen in each species:<br/>1. In \(\mathrm{HNO}_3\): \(+1 + x + 3(-2) = 0 \implies x = +5\).<br/>2. In \(\mathrm{NO}\): \(x + (-2) = 0 \implies x = +2\).<br/>3. In \(\mathrm{N}_2\): elemental form, so \(x = 0\).<br/>4. In \(\mathrm{NH}_4\mathrm{Cl}\) (containing \(\mathrm{NH}_4^+\)): \(x + 4(+1) = +1 \implies x = -3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Ordering from highest to lowest oxidation state (\(+5 &gt; +2 &gt; 0 &gt; -3\)) gives \(\mathrm{HNO}_3, \mathrm{NO}, \mathrm{N}_2, \mathrm{NH}_4\mathrm{Cl}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{HNO}_3, \mathrm{NO}, \mathrm{NH}_4\mathrm{Cl}, \mathrm{N}_2\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\mathrm{HNO}_3, \mathrm{NO}, \mathrm{N}_2, \mathrm{NH}_4\mathrm{Cl}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{HNO}_3, \mathrm{NH}_4\mathrm{Cl}, \mathrm{NO}, \mathrm{N}_2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{NO}, \mathrm{HNO}_3, \mathrm{NH}_4\mathrm{Cl}, \mathrm{N}_2\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONI_Q30 - IUPAC name of cobalt coordination complex</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>As per IUPAC nomenclature, the name of the complex \([\mathrm{Co}(\mathrm{H}_2\mathrm{O})_4(\mathrm{NH}_3)_2]\mathrm{Cl}_3\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In IUPAC nomenclature of coordination compounds, ligands are named in alphabetical order (ignoring multiplicative prefixes like "di-" and "tetra-"), followed by the central metal atom with its oxidation state in Roman numerals, and then the counter-ion.</p><p><strong>Step 2: Evaluation</strong><br/>1. The ligands in the coordination sphere are \(\mathrm{NH}_3\) (ammine, spelled with two 'm's) and \(\mathrm{H}_2\mathrm{O}\) (aqua).<br/>2. Alphabetically, "ammine" comes before "aqua".<br/>3. There are \(2\) ammine ligands ("diammine") and \(4\) aqua ligands ("tetraaqua").<br/>4. Both \(\mathrm{NH}_3\) and \(\mathrm{H}_2\mathrm{O}\) are neutral ligands, and there are three \(\mathrm{Cl}^-\) counter-ions, so the oxidation state of cobalt is \(+3\), written as "(III)".</p><p><strong>Step 3: Final Conclusion</strong><br/>Combining these parts gives the IUPAC name: Diamminetetraaquacobalt (III) chloride.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tetraaquadiaminecobalt (III) chloride</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Tetraaquadiamminecobalt (III) chloride</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Diaminetetraaquacobalt (III) chloride</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>Diamminetetraaquacobalt (III) chloride</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONII_Q31 - Separation of binary mixtures by differential extraction</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Identify the binary mixture(s) that can be separated into individual compounds, by differential extraction, as shown in the given scheme.</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Differential extraction scheme using aqueous NaOH and aqueous NaHCO3" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Differential extraction separates two organic compounds when one reacts with an aqueous base to form a water-soluble salt (entering the aqueous layer) while the other does not react and remains in the organic layer. In the given scheme, the mixture can be separated using either aqueous \(\mathrm{NaOH}\) or aqueous \(\mathrm{NaHCO}_3\).</p><p><strong>Step 2: Evaluation of Reactivity with Bases</strong><br/>- Carboxylic acids (\(\mathrm{C_6H_5COOH}\), \(\mathrm{C_6H_5CH_2COOH}\)) are strong enough acids to react with both \(\mathrm{NaOH}\) and \(\mathrm{NaHCO}_3\) to form water-soluble sodium carboxylate salts.<br/>- Phenols (\(\mathrm{C_6H_5OH}\)) react with \(\mathrm{NaOH}\), but are too weakly acidic to react with \(\mathrm{NaHCO}_3\).<br/>- Alcohols (\(\mathrm{C_6H_5CH_2OH}\)) are neutral and do not react with either \(\mathrm{NaOH}\) or \(\mathrm{NaHCO}_3\).</p><p><strong>Step 3: Application to Each Mixture</strong><br/>1. \(\mathrm{C_6H_5OH}\) and \(\mathrm{C_6H_5COOH}\): Both react with \(\mathrm{NaOH}\), so they cannot be separated by \(\mathrm{NaOH}\).<br/>2. \(\mathrm{C_6H_5COOH}\) and \(\mathrm{C_6H_5CH_2OH}\): \(\mathrm{C_6H_5COOH}\) dissolves in both \(\mathrm{NaOH}\) and \(\mathrm{NaHCO}_3\), while \(\mathrm{C_6H_5CH_2OH}\) stays in the organic phase in both cases. Thus, they can be separated by either reagent.<br/>3. \(\mathrm{C_6H_5CH_2OH}\) and \(\mathrm{C_6H_5OH}\): Neither reacts with \(\mathrm{NaHCO}_3\), so they cannot be separated by \(\mathrm{NaHCO}_3\).<br/>4. \(\mathrm{C_6H_5CH_2OH}\) and \(\mathrm{C_6H_5CH_2COOH}\): \(\mathrm{C_6H_5CH_2COOH}\) dissolves in both \(\mathrm{NaOH}\) and \(\mathrm{NaHCO}_3\), while \(\mathrm{C_6H_5CH_2OH}\) stays in the organic phase in both cases. Thus, they can be separated by either reagent.</p><p><strong>Step 4: Final Conclusion</strong><br/>The binary mixtures that can be separated by both \(\mathrm{NaOH}\) and \(\mathrm{NaHCO}_3\) are \(\mathrm{C_6H_5COOH} + \mathrm{C_6H_5CH_2OH}\) and \(\mathrm{C_6H_5CH_2OH} + \mathrm{C_6H_5CH_2COOH}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{C_6H_5OH}\) and \(\mathrm{C_6H_5COOH}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\mathrm{C_6H_5COOH}\) and \(\mathrm{C_6H_5CH_2OH}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\mathrm{C_6H_5CH_2OH}\) and \(\mathrm{C_6H_5OH}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\mathrm{C_6H_5CH_2OH}\) and \(\mathrm{C_6H_5CH_2COOH}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONII_Q32 - Reasons for stability of lyophobic colloidal particles</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Choose the correct reason(s) for the stability of the <strong>lyophobic</strong> colloidal particles.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Lyophobic (solvent-hating) colloids have little affinity for the dispersion medium and are stabilised primarily by electrostatic repulsion between identically charged colloidal particles.</p><p><strong>Step 2: Evaluation</strong><br/>1. Colloidal particles acquire a net electric charge by preferential adsorption of common ions from the surrounding solution onto their surface.<br/>2. This charged surface (fixed layer) attracts counter-ions to form a diffused layer of opposite charge, creating an electrical double layer (Helmholtz electrical double layer). The potential difference between the fixed layer and the diffused layer (zeta potential) prevents particles from approaching each other closely and coagulating.<br/>3. Extensive solvation (preferential adsorption of solvent) stabilises lyophilic colloids, not lyophobic colloids. Attraction between oppositely charged particles would lead to coagulation, not stability.</p><p><strong>Step 3: Final Conclusion</strong><br/>The stability of lyophobic colloidal particles is due to preferential adsorption of ions on their surface from the solution and the potential difference between the fixed layer and the diffused layer of opposite charges around the colloidal particles.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>Preferential adsorption of ions on their surface from the solution</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Preferential adsorption of solvent on their surface from the solution</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>Attraction between different particles having opposite charges on their surface</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>Potential difference between the fixed layer and the diffused layer of opposite charges around the colloidal particles</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2012_SECTIONII_Q33 - Antiaromatic molecules unstable at room temperature</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following molecules, in pure form, is (are) <strong>unstable</strong> at room temperature?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to Hückel's rule, cyclic, planar, fully conjugated systems with \((4n + 2)\,\pi\) electrons are aromatic (exceptionally stable), whereas those with \(4n\,\pi\) electrons are antiaromatic (exceptionally unstable and prone to rapid dimerisation or polymerisation at room temperature).</p><p><strong>Step 2: Evaluation of Each Structure</strong><br/>1. <strong>\(1,3\)-Cyclohexadiene:</strong> Contains an \(sp^3\)-hybridised \(-\mathrm{CH}_2-\) group, so it is non-aromatic and a stable isolable liquid at room temperature.<br/>2. <strong>Cyclobutadiene:</strong> Cyclic, planar, fully conjugated with \(4\,\pi\) electrons (\(4n\) with \(n = 1\)). It is antiaromatic and extremely unstable at room temperature, rapidly dimerising.<br/>3. <strong>Cyclopentadienone:</strong> Cyclic, planar, fully conjugated with \(4\,\pi\) electrons in the ring (and a cross-conjugated carbonyl group whose dipolar resonance contributor places a positive charge in the ring, giving a \(4\,\pi\)-electron antiaromatic cyclopentadienyl-like character). It is antiaromatic/unstable at room temperature and rapidly dimerises via a Diels-Alder reaction.<br/>4. <strong>Tropone (cycloheptatrienone):</strong> Has a dipolar resonance contributor with an aromatic \(6\,\pi\)-electron tropylium ring and \(-\mathrm{O}^-\). It is aromatic/stabilised and stable at room temperature.</p><p><strong>Step 3: Final Conclusion</strong><br/>In pure form, cyclobutadiene and cyclopentadienone are unstable at room temperature.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="1,3-Cyclohexadiene" /></p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="Cyclobutadiene" /></p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Cyclopentadienone" /></p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Tropone" /></p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

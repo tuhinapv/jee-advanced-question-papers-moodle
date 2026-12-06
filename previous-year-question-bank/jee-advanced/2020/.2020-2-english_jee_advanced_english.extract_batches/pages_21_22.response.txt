@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q13 - Non-consecutive factory visits in 15 days</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An engineer is required to visit a factory for exactly four days during the first \(15\) days of every month and it is mandatory that no two visits take place on consecutive days. Then the number of all possible ways in which such visits to the factory can be made by the engineer during \(1\text{–}15\) June \(2021\) is ____</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total available days: \(n = 15\) (days \(1\) through \(15\)).<br/>Number of visit days to select: \(r = 4\).<br/>Constraint: No two selected days can be consecutive.</p><p><strong>Step 2: Assumptions and Method</strong><br/>If \(4\) visit days are chosen, there remain \(15 - 4 = 11\) non-visit days. Placing the \(4\) visit days into the \(12\) gaps (before the first non-visit day, between consecutive non-visit days, and after the last non-visit day) ensures that no two visit days are adjacent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Number of ways to choose \(r\) non-consecutive items from \(n\) linearly arranged items:<br/>\[\binom{n - r + 1}{r}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(n = 15\) and \(r = 4\):<br/>\[\binom{15 - 4 + 1}{4} = \binom{12}{4} = \frac{12 \times 11 \times 10 \times 9}{4 \times 3 \times 2 \times 1} = 11 \times 5 \times 9 = 495\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each selection corresponds bijectively to a \(4\)-tuple \((d_1, d_2, d_3, d_4)\) with \(1 \le d_1 &lt; d_2 - 1 &lt; d_3 - 2 &lt; d_4 - 3 \le 12\). The number of all possible ways is \(495\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>495</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q14 - Distributing 6 persons into 4 hotel rooms</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a hotel, four rooms are available. Six persons are to be accommodated in these four rooms in such a way that each of these rooms contains at least one person and at most two persons. Then the number of all possible ways in which this can be done is ____</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of distinct rooms: \(4\).<br/>Number of distinct persons: \(6\).<br/>Each room must contain at least \(1\) person and at most \(2\) persons.</p><p><strong>Step 2: Occupancy Partition</strong><br/>The only way to partition \(6\) into \(4\) integers each equal to \(1\) or \(2\) is:<br/>\[6 = 2 + 2 + 1 + 1\]<br/>Thus, two rooms receive \(2\) persons each and the remaining two rooms receive \(1\) person each.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Multiply the number of ways to select which rooms get \(2\) persons by the multinomial coefficient for assigning \(6\) distinct persons into the four labeled room capacities \((2, 2, 1, 1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Number of ways to choose \(2\) rooms (out of \(4\)) to hold \(2\) persons each:<br/>\[\binom{4}{2} = 6\]<br/>2. For a fixed choice of room capacities \((2, 2, 1, 1)\), the number of ways to assign \(6\) distinct persons is:<br/>\[\frac{6!}{2!\,2!\,1!\,1!} = \frac{720}{4} = 180\]<br/>3. Total number of ways:<br/>\[6 \times 180 = 1080\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, partitioning \(6\) persons into unlabeled groups of sizes \(2, 2, 1, 1\) gives \(\frac{6!}{(2!)^2 (1!)^2 \cdot 2! \cdot 2!} = 45\), and assigning those \(4\) distinct groups to \(4\) distinct rooms gives \(45 \times 4! = 45 \times 24 = 1080\). The number of all possible ways is \(1080\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1080</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q15 - Probability of odd perfect square before prime sum on dice</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two fair dice, each with faces numbered \(1, 2, 3, 4, 5\) and \(6\), are rolled together and the sum of the numbers on the faces is observed. This process is repeated till the sum is either a prime number or a perfect square. Suppose the sum turns out to be a perfect square before it turns out to be a prime number. If \(p\) is the probability that this perfect square is an odd number, then the value of \(14p\) is ____</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two fair \(6\)-sided dice are rolled repeatedly until the sum \(S \in \{2, 3, \dots, 12\}\) is either a prime number or a perfect square. We are given that a perfect square occurs before a prime number, and \(p\) is the conditional probability that this perfect square is odd.</p><p><strong>Step 2: Counting Outcomes for Primes and Perfect Squares</strong><br/>There are \(36\) equally likely outcomes on each roll.<br/>- Perfect square sums in \(\{2, \dots, 12\}\) are \(4\) and \(9\):<br/>  - \(S = 4\): \((1,3), (2,2), (3,1) \implies 3\) outcomes (even).<br/>  - \(S = 9\): \((3,6), (4,5), (5,4), (6,3) \implies 4\) outcomes (odd).<br/>  Total perfect square outcomes: \(3 + 4 = 7\).<br/>- Prime sums in \(\{2, \dots, 12\}\) are \(2, 3, 5, 7, 11\) (disjoint from \(\{4, 9\}\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Because the trials are independent and identically distributed, on the stopping roll where \(S \in \{4, 9\}\) (given that the process stops at a perfect square before a prime), the conditional probability depends only on the relative probabilities of \(S = 9\) and \(S = 4\):<br/>\[p = \frac{P(S = 9)}{P(S = 4) + P(S = 9)}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(P(S = 9) = \frac{4}{36}\) and \(P(S = 4) = \frac{3}{36}\):<br/>\[p = \frac{4/36}{3/36 + 4/36} = \frac{4}{7}\]<br/>Multiply by \(14\):<br/>\[14p = 14 \times \frac{4}{7} = 8\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 &lt; p = \frac{4}{7} &lt; 1\), the probability is valid and \(14p\) is an exact integer. The value of \(14p\) is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q16 - Summation of f(k over 40) using symmetry identity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the function \(f\colon [0, 1] \to \mathbb{R}\) be defined by</p><p>\[f(x) = \frac{4^x}{4^x + 2}.\]</p><p>Then the value of</p><p>\[f\left(\frac{1}{40}\right) + f\left(\frac{2}{40}\right) + f\left(\frac{3}{40}\right) + \dots + f\left(\frac{39}{40}\right) - f\left(\frac{1}{2}\right)\]</p><p>is ____</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{4^x}{4^x + 2}\) for \(x \in [0, 1]\). We need to evaluate \(\sum_{k=1}^{39} f\left(\frac{k}{40}\right) - f\left(\frac{1}{2}\right)\).</p><p><strong>Step 2: Symmetry Property of \(f(x)\)</strong><br/>Compute \(f(1 - x)\):<br/>\[f(1 - x) = \frac{4^{1-x}}{4^{1-x} + 2} = \frac{\frac{4}{4^x}}{\frac{4}{4^x} + 2} = \frac{4}{4 + 2 \cdot 4^x} = \frac{2}{2 + 4^x}\]<br/>Adding \(f(x)\) and \(f(1 - x)\):<br/>\[f(x) + f(1 - x) = \frac{4^x}{4^x + 2} + \frac{2}{4^x + 2} = \frac{4^x + 2}{4^x + 2} = 1\]</p><p><strong>Step 3: Pairing the Terms in the Sum</strong><br/>In the sum \(\sum_{k=1}^{39} f\left(\frac{k}{40}\right)\), pair \(k\) with \(40 - k\) for \(k = 1, 2, \dots, 19\):<br/>\[\sum_{k=1}^{39} f\left(\frac{k}{40}\right) = \sum_{k=1}^{19} \left[f\left(\frac{k}{40}\right) + f\left(1 - \frac{k}{40}\right)\right] + f\left(\frac{20}{40}\right) = 19(1) + f\left(\frac{1}{2}\right)\]<br/>Subtracting \(f\left(\frac{1}{2}\right)\):<br/>\[\sum_{k=1}^{39} f\left(\frac{k}{40}\right) - f\left(\frac{1}{2}\right) = 19 + f\left(\frac{1}{2}\right) - f\left(\frac{1}{2}\right) = 19\]</p><p><strong>Step 4: Check and Final Answer</strong><br/>Note that \(f\left(\frac{1}{2}\right) = \frac{4^{1/2}}{4^{1/2} + 2} = \frac{2}{4} = \frac{1}{2}\), and the remaining \(19\) pairs each sum to \(1\). The value is \(19\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>19</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q17 - Finding f(0) from definite integral of f prime plus F times cos x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\colon \mathbb{R} \to \mathbb{R}\) be a differentiable function such that its derivative \(f'\) is continuous and \(f(\pi) = -6\). If \(F\colon [0, \pi] \to \mathbb{R}\) is defined by \(F(x) = \int_0^x f(t)\,dt\), and if</p><p>\[\int_0^\pi (f'(x) + F(x))\cos x\,dx = 2,\]</p><p>then the value of \(f(0)\) is ____</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is differentiable with continuous derivative \(f'\), \(f(\pi) = -6\), \(F(x) = \int_0^x f(t)\,dt\) (so \(F(0) = 0\) and \(F'(x) = f(x)\) by the Fundamental Theorem of Calculus), and \(\int_0^\pi (f'(x) + F(x))\cos x\,dx = 2\).</p><p><strong>Step 2: Integration by Parts</strong><br/>Split the integral into two parts:<br/>\[I = \int_0^\pi f'(x)\cos x\,dx + \int_0^\pi F(x)\cos x\,dx\]<br/>1. For the first integral, integrate by parts with \(u = \cos x\) and \(dv = f'(x)\,dx\):<br/>\begin{aligned}
+\int_0^\pi f'(x)\cos x\,dx &= \Big[f(x)\cos x\Big]_0^\pi - \int_0^\pi f(x)(-\sin x)\,dx \\
+&= f(\pi)(-1) - f(0)(1) + \int_0^\pi f(x)\sin x\,dx \\
+&= -f(\pi) - f(0) + \int_0^\pi f(x)\sin x\,dx
+\end{aligned}<br/>2. For the second integral, integrate by parts with \(u = F(x)\) and \(dv = \cos x\,dx\):<br/>\begin{aligned}
+\int_0^\pi F(x)\cos x\,dx &= \Big[F(x)\sin x\Big]_0^\pi - \int_0^\pi F'(x)\sin x\,dx \\
+&= 0 - \int_0^\pi f(x)\sin x\,dx
+\end{aligned}</p><p><strong>Step 3: Step-by-Step Working</strong><br/>Adding the two results, the remaining integral \(\int_0^\pi f(x)\sin x\,dx\) cancels out:<br/>\[I = -f(\pi) - f(0) = 2\]<br/>Substitute \(f(\pi) = -6\):<br/>\[-(-6) - f(0) = 2 \implies 6 - f(0) = 2 \implies f(0) = 4\]</p><p><strong>Step 4: Check and Final Answer</strong><br/>The cancellation holds for any continuous \(f'\), and \(6 - 4 = 2\) satisfies the given equation. The value of \(f(0)\) is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2020_SECTION3_Q18 - Sum of local minimum points of trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the function \(f\colon (0, \pi) \to \mathbb{R}\) be defined by</p><p>\[f(\theta) = (\sin\theta + \cos\theta)^2 + (\sin\theta - \cos\theta)^4.\]</p><p>Suppose the function \(f\) has a local minimum at \(\theta\) precisely when \(\theta \in \{\lambda_1\pi, \dots, \lambda_r\pi\}\), where \(0 &lt; \lambda_1 &lt; \dots &lt; \lambda_r &lt; 1\). Then the value of \(\lambda_1 + \dots + \lambda_r\) is ____</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(\theta) = (\sin\theta + \cos\theta)^2 + (\sin\theta - \cos\theta)^4\) on \(\theta \in (0, \pi)\). The local minima of \(f\) occur at \(\theta \in \{\lambda_1\pi, \dots, \lambda_r\pi\}\) with \(0 &lt; \lambda_1 &lt; \dots &lt; \lambda_r &lt; 1\).</p><p><strong>Step 2: Substitution and Simplification</strong><br/>Let \(t = \sin 2\theta\). Since \(\theta \in (0, \pi)\), \(2\theta \in (0, 2\pi)\), so \(t \in [-1, 1]\).<br/>Using \((\sin\theta + \cos\theta)^2 = 1 + \sin 2\theta = 1 + t\) and \((\sin\theta - \cos\theta)^2 = 1 - \sin 2\theta = 1 - t\):<br/>\[f(\theta) = g(t) = 1 + t + (1 - t)^2 = t^2 - t + 2 = \left(t - \frac{1}{2}\right)^2 + \frac{7}{4}\]</p><p><strong>Step 3: Finding All Local Minima on \((0, \pi)\)</strong><br/>Differentiate \(f(\theta)\) with respect to \(\theta\):<br/>\[f'(\theta) = g'(t)\frac{dt}{d\theta} = (2t - 1)(2\cos 2\theta) = 2(2\sin 2\theta - 1)\cos 2\theta\]<br/>Setting \(f'(\theta) = 0\) on \(\theta \in (0, \pi)\) gives two sets of critical points:<br/>1. \(\sin 2\theta = \frac{1}{2} \implies 2\theta = \frac{\pi}{6}, \frac{5\pi}{6} \implies \theta = \frac{\pi}{12}, \frac{5\pi}{12}\).<br/>Since \(g(t) = \left(t - \frac{1}{2}\right)^2 + \frac{7}{4}\) attains its strict global minimum at \(t = \frac{1}{2}\), and \(t = \sin 2\theta\) crosses \(\frac{1}{2}\) with nonzero derivative at both \(\theta = \frac{\pi}{12}\) and \(\theta = \frac{5\pi}{12}\), both points are local minima of \(f(\theta)\).<br/>2. \(\cos 2\theta = 0 \implies 2\theta = \frac{\pi}{2}, \frac{3\pi}{2} \implies \theta = \frac{\pi}{4}, \frac{3\pi}{4}\).<br/>- At \(\theta = \frac{\pi}{4}\), \(t = 1\) is a local maximum of \(\sin 2\theta\), and since \(g'(1) = 2(1) - 1 = +1 &gt; 0\), \(f(\theta)\) attains a local maximum at \(\theta = \frac{\pi}{4}\).<br/>- At \(\theta = \frac{3\pi}{4}\), \(t = -1\) is a local minimum of \(\sin 2\theta\), and since \(g'(-1) = 2(-1) - 1 = -3 &lt; 0\), \(f(\theta)\) also attains a local maximum at \(\theta = \frac{3\pi}{4}\).</p><p><strong>Step 4: Step-by-Step Working for the Sum</strong><br/>Thus, the local minima occur precisely at \(\theta = \frac{1}{12}\pi\) and \(\theta = \frac{5}{12}\pi\), so \(r = 2\), \(\lambda_1 = \frac{1}{12}\), and \(\lambda_2 = \frac{5}{12}\).<br/>\[\lambda_1 + \lambda_2 = \frac{1}{12} + \frac{5}{12} = \frac{6}{12} = 0.5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\frac{\pi}{12}\) and \(\frac{5\pi}{12}\) lie in \((0, \pi)\) and give the global minimum value \(\frac{7}{4}\). The value of \(\lambda_1 + \dots + \lambda_r\) is \(0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q01 - Radius of nitrogen and oxygen nuclei</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The electrostatic energy of \(Z\) protons uniformly distributed throughout a spherical nucleus of radius \(R\) is given by</p>
+\[E = \frac{3}{5} \frac{Z(Z-1)e^2}{4\pi\varepsilon_0 R}\]
+<p>The measured masses of the neutron, \({}_{1}^{1}\text{H}\), \({}_{7}^{15}\text{N}\) and \({}_{8}^{15}\text{O}\) are \(1.008665\text{ u}\), \(1.007825\text{ u}\), \(15.000109\text{ u}\) and \(15.003065\text{ u}\), respectively. Given that the radii of both the \({}_{7}^{15}\text{N}\) and \({}_{8}^{15}\text{O}\) nuclei are same, \(1\text{ u} = 931.5\text{ MeV}/c^2\) (\(c\) is the speed of light) and \(e^2/(4\pi\varepsilon_0) = 1.44\text{ MeV fm}\). Assuming that the difference between the binding energies of \({}_{7}^{15}\text{N}\) and \({}_{8}^{15}\text{O}\) is purely due to the electrostatic energy, the radius of either of the nuclei is</p>
+<p>(\(1\text{ fm} = 10^{-15}\text{ m}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of a neutron, \(m_n = 1.008665\text{ u}\); mass of a hydrogen atom \({}_{1}^{1}\text{H}\), \(m_H = 1.007825\text{ u}\); mass of \({}_{7}^{15}\text{N}\), \(m_N = 15.000109\text{ u}\); mass of \({}_{8}^{15}\text{O}\), \(m_O = 15.003065\text{ u}\). Both nuclei have the same radius \(R\). Conversion factor: \(1\text{ u} = 931.5\text{ MeV}/c^2\), and \(\frac{e^2}{4\pi\varepsilon_0} = 1.44\text{ MeV}\cdot\text{fm}\). The difference in binding energies is purely due to electrostatic repulsion energy.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Atomic masses include the masses of the orbital electrons, which cancel out when computing the nuclear binding energy using \({}_{1}^{1}\text{H}\) atomic mass in place of the bare proton mass (neglecting electronic binding energy differences). Since \({}_{8}^{15}\text{O}\) has more protons than \({}_{7}^{15}\text{N}\), its electrostatic repulsion energy is higher, so its nuclear binding energy is lower.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The binding energy of a nucleus \({}_{Z}^{A}\text{X}\) with \(N = A - Z\) neutrons is:
+\[\text{BE} = \left[ Z m_H + (A - Z) m_n - m({}_{Z}^{A}\text{X}) \right] c^2\]
+The difference in electrostatic energy between \({}_{8}^{15}\text{O}\) (\(Z = 8\)) and \({}_{7}^{15}\text{N}\) (\(Z = 7\)) is:
+\[\Delta E_C = E_O - E_N = \frac{3}{5} \frac{e^2}{4\pi\varepsilon_0 R} \left[ 8(7) - 7(6) \right]\]
+Equating \(\text{BE}({}_{7}^{15}\text{N}) - \text{BE}({}_{8}^{15}\text{O}) = \Delta E_C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the binding energy difference:
+\[\text{BE}({}_{7}^{15}\text{N}) - \text{BE}({}_{8}^{15}\text{O}) = \left[ (7 m_H + 8 m_n - m_N) - (8 m_H + 7 m_n - m_O) \right] c^2\]
+\[= \left[ (m_O - m_N) + (m_n - m_H) \right] c^2\]
+Substitute the given masses:
+\[m_O - m_N = 15.003065 - 15.000109 = 0.002956\text{ u}\]
+\[m_n - m_H = 1.008665 - 1.007825 = 0.000840\text{ u}\]
+\[\Delta m = 0.002956 + 0.000840 = 0.003796\text{ u}\]
+Convert this mass difference to energy:
+\[\Delta\text{BE} = 0.003796 \times 931.5\text{ MeV} \approx 3.536\text{ MeV}\]
+Now, compute the electrostatic energy difference:
+\[\Delta E_C = \frac{3}{5} \times \frac{1.44\text{ MeV}\cdot\text{fm}}{R} \times (56 - 42) = \frac{3}{5} \times \frac{1.44 \times 14}{R}\text{ MeV}\cdot\text{fm} = \frac{12.096}{R}\text{ MeV}\cdot\text{fm}\]
+Equating \(\Delta E_C = \Delta\text{BE}\):
+\[\frac{12.096}{R} = 3.536 \implies R = \frac{12.096}{3.536}\text{ fm} \approx 3.421\text{ fm}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the empirical nuclear radius formula \(R = R_0 A^{1/3}\) with \(R_0 \approx 1.25\text{ fm}\) and \(A = 15\), we get \(R \approx 1.25 \times 15^{1/3} \approx 3.08\text{ fm}\), which confirms that \(3.42\text{ fm}\) is physically reasonable for a light mirror nucleus pair. Thus, the radius of either nucleus is \(3.42\text{ fm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(2.85\text{ fm}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(3.03\text{ fm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3.42\text{ fm}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(3.80\text{ fm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:nuclei</text></tag>
+      <tag><text>chapter:nuclei</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q02 - Safe operation time for radioactive laboratory</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An accident in a nuclear laboratory resulted in deposition of a certain amount of radioactive material of half-life \(18\text{ days}\) inside the laboratory. Tests revealed that the radiation was \(64\) times more than the permissible level required for safe operation of the laboratory. What is the minimum number of days after which the laboratory can be considered safe for use?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Half-life of the radioactive material, \(T_{1/2} = 18\text{ days}\). Initial radiation activity (or level) is \(A_0 = 64 A_{\text{safe}}\), where \(A_{\text{safe}}\) is the maximum permissible radiation level for safe operation.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Radioactive decay follows a first-order exponential decay law with constant half-life \(T_{1/2}\), and the radiation level is directly proportional to the activity of the deposited radioactive sample.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>After \(n\) half-lives, the activity \(A\) remaining is related to the initial activity \(A_0\) by:
+\[A = A_0 \left(\frac{1}{2}\right)^n\]
+where the elapsed time is \(t = n T_{1/2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the laboratory to be safe for use, the radiation level must drop to \(A = A_{\text{safe}}\). Given \(A_0 = 64 A_{\text{safe}}\), we have:
+\[\frac{A}{A_0} = \frac{1}{64} = \left(\frac{1}{2}\right)^6\]
+Comparing with \(\left(\frac{1}{2}\right)^n\), we get the number of half-lives:
+\[n = 6\]
+Therefore, the minimum required time is:
+\[t = n T_{1/2} = 6 \times 18\text{ days} = 108\text{ days}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>After \(5\) half-lives (\(90\text{ days}\)), the level is \(64/32 = 2\) times the safe limit, which is still unsafe. After \(6\) half-lives (\(108\text{ days}\)), the level reaches \(64/64 = 1\) times the safe limit. Thus, the minimum number of days is \(108\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(64\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(90\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(108\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(120\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:radioactivity</text></tag>
+      <tag><text>chapter:nuclei</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q03 - Heat supplied in two-step thermodynamic process</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A gas is enclosed in a cylinder with a movable frictionless piston. Its initial thermodynamic state at pressure \(P_i = 10^5\text{ Pa}\) and volume \(V_i = 10^{-3}\text{ m}^3\) changes to a final state at \(P_f = (1/32) \times 10^5\text{ Pa}\) and \(V_f = 8 \times 10^{-3}\text{ m}^3\) in an adiabatic quasi-static process, such that \(P^3 V^5 = \text{constant}\). Consider another thermodynamic process that brings the system from the same initial state to the same final state in two steps: an isobaric expansion at \(P_i\) followed by an isochoric (isovolumetric) process at volume \(V_f\). The amount of heat supplied to the system in the two-step process is approximately</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial state: \(P_i = 10^5\text{ Pa}\), \(V_i = 10^{-3}\text{ m}^3\). Final state: \(P_f = \frac{1}{32} \times 10^5\text{ Pa}\), \(V_f = 8 \times 10^{-3}\text{ m}^3\). For the adiabatic quasi-static process connecting these states, \(P^3 V^5 = \text{constant}\). The alternative two-step process consists of an isobaric expansion at \(P_i\) from \(V_i\) to \(V_f\), followed by an isochoric process at \(V_f\) from \(P_i\) to \(P_f\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The gas behaves as an ideal gas. Heat supplied to the system (\(Q > 0\)) and work done by the system (\(W > 0\)) follow the standard thermodynamic sign convention \(\Delta U = Q - W\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a quasi-static adiabatic process of an ideal gas, \(P V^\gamma = \text{constant}\). Raising \(P^3 V^5 = \text{constant}\) to the power \(1/3\) gives \(P V^{5/3} = \text{constant}\), so the adiabatic index is \(\gamma = \frac{5}{3}\).
+For an ideal gas with \(\gamma = \frac{5}{3}\), the degrees of freedom are \(f = \frac{2}{\gamma - 1} = 3\) (monoatomic gas), giving molar heat capacities \(C_V = \frac{3}{2} R\) and \(C_P = \frac{5}{2} R\).
+By the First Law of Thermodynamics, \(Q = \Delta U + W\), where:
+\[\Delta U = n C_V (T_f - T_i) = \frac{3}{2}(P_f V_f - P_i V_i)\]
+and in the two-step process, work is done only during the isobaric expansion:
+\[W = P_i (V_f - V_i)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the change in internal energy \(\Delta U\) between the initial and final states:
+\[P_i V_i = (10^5\text{ Pa})(10^{-3}\text{ m}^3) = 100\text{ J}\]
+\[P_f V_f = \left(\frac{1}{32} \times 10^5\text{ Pa}\right)(8 \times 10^{-3}\text{ m}^3) = \frac{8}{32} \times 100\text{ J} = 25\text{ J}\]
+\[\Delta U = \frac{3}{2}(25\text{ J} - 100\text{ J}) = \frac{3}{2}(-75\text{ J}) = -112.5\text{ J}\]
+Compute the work done during the isobaric expansion (the isochoric step has zero work):
+\[W = P_i (V_f - V_i) = 10^5\text{ Pa} \times (8 \times 10^{-3} - 10^{-3})\text{ m}^3 = 10^5 \times 7 \times 10^{-3}\text{ J} = 700\text{ J}\]
+Therefore, the total heat supplied to the system is:
+\[Q = \Delta U + W = -112.5\text{ J} + 700\text{ J} = 587.5\text{ J} \approx 588\text{ J}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, adding the heat in each step directly: \(Q_1 = \frac{5}{2} P_i (V_f - V_i) = 1750\text{ J}\) and \(Q_2 = \frac{3}{2} V_f (P_f - P_i) = -1162.5\text{ J}\), giving \(Q = 1750 - 1162.5 = 587.5\text{ J}\). Rounding to the nearest integer gives \(588\text{ J}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(112\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(294\text{ J}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(588\text{ J}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(813\text{ J}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:thermodynamic-processes</text></tag>
+      <tag><text>chapter:thermodynamics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q04 - Thermal expansion of composite conducting wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The ends Q and R of two thin wires, PQ and RS, are soldered (joined) together. Initially each of the wires has a length of \(1\text{ m}\) at \(10\ ^\circ\text{C}\). Now the end P is maintained at \(10\ ^\circ\text{C}\), while the end S is heated and maintained at \(400\ ^\circ\text{C}\). The system is thermally insulated from its surroundings. If the thermal conductivity of wire PQ is twice that of the wire RS and the coefficient of linear thermal expansion of PQ is \(1.2 \times 10^{-5}\text{ K}^{-1}\), the change in length of the wire PQ is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial length of each wire at \(T_0 = 10\ ^\circ\text{C}\) is \(L = 1\text{ m}\). End P is at \(T_P = 10\ ^\circ\text{C}\) and end S is at \(T_S = 400\ ^\circ\text{C}\). The system is thermally insulated from the surroundings. The thermal conductivity of PQ is \(k_{PQ} = 2 k_{RS}\). The coefficient of linear thermal expansion of PQ is \(\alpha_{PQ} = 1.2 \times 10^{-5}\text{ K}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wires are thin and have the same uniform cross-sectional area \(A\) (as implied by a standard composite rod/wire problem). The system reaches steady state, so the heat current is constant throughout both wires. Small thermal expansion is neglected when computing the steady-state temperature profile.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In steady-state heat conduction in series without lateral heat loss, the heat current \(H\) is the same through both wires:
+\[H = \frac{k_{PQ} A (T_J - T_P)}{L} = \frac{k_{RS} A (T_S - T_J)}{L}\]
+where \(T_J\) is the temperature at the soldered junction QR.
+Since the temperature varies linearly along wire PQ from \(T_P\) at \(x = 0\) to \(T_J\) at \(x = L\), the total change in length is obtained by integrating the local expansion:
+\[\Delta L = \int_0^L \alpha_{PQ} \left[ T(x) - T_0 \right] dx = \alpha_{PQ} L \left( T_{\text{avg}} - T_0 \right)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the junction temperature \(T_J\). Substituting \(k_{PQ} = 2 k_{RS}\) and equal lengths \(L\) and areas \(A\):
+\[2 k_{RS} (T_J - 10) = k_{RS} (400 - T_J)\]
+\[2 T_J - 20 = 400 - T_J \implies 3 T_J = 420 \implies T_J = 140\ ^\circ\text{C}\]
+Along wire PQ, the temperature varies linearly from \(10\ ^\circ\text{C}\) to \(140\ ^\circ\text{C}\), so the average temperature of PQ is:
+\[T_{\text{avg}} = \frac{10 + 140}{2} = 75\ ^\circ\text{C}\]
+The average temperature rise above the initial temperature \(T_0 = 10\ ^\circ\text{C}\) is:
+\[\Delta T_{\text{avg}} = 75\ ^\circ\text{C} - 10\ ^\circ\text{C} = 65\ ^\circ\text{C} = 65\text{ K}\]
+Now compute the change in length of wire PQ:
+\[\Delta L = \alpha_{PQ} L \Delta T_{\text{avg}} = (1.2 \times 10^{-5}\text{ K}^{-1})(1\text{ m})(65\text{ K}) = 7.8 \times 10^{-4}\text{ m} = 0.78\text{ mm}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the temperature difference across PQ (\(130\ ^\circ\text{C}\)) is half the temperature difference across RS (\(260\ ^\circ\text{C}\)) because PQ has twice the thermal conductivity and therefore half the thermal resistance. The expansion \(0.78\text{ mm}\) is small compared to \(1\text{ m}\), validating the small-expansion assumption. Thus, the change in length of wire PQ is \(0.78\text{ mm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.78\text{ mm}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(0.90\text{ mm}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(1.56\text{ mm}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(2.34\text{ mm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:heat-conduction</text></tag>
+      <tag><text>chapter:thermal-properties-of-matter</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q05 - Image coordinates from lens and tilted mirror</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small object is placed \(50\text{ cm}\) to the left of a thin convex lens of focal length \(30\text{ cm}\). A convex spherical mirror of radius of curvature \(100\text{ cm}\) is placed to the right of the lens at a distance of \(50\text{ cm}\). The mirror is tilted such that the axis of the mirror is at an angle \(\theta = 30^{\circ}\) to the axis of the lens, as shown in the figure.</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" /></p>
+<p>If the origin of the coordinate system is taken to be at the centre of the lens, the coordinates (in \(\text{cm}\)) of the point \((x, y)\) at which the image is formed are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Origin at the optical centre of the thin convex lens: \((0, 0)\). Focal length of the convex lens: \(f_L = +30\text{ cm}\). Object position: \((-50, 0)\text{ cm}\), so object distance \(u_L = -50\text{ cm}\). Pole of the convex spherical mirror: \(P = (50, 0)\text{ cm}\). Radius of curvature of the convex mirror: \(R = +100\text{ cm}\), giving focal length \(f_M = +50\text{ cm}\). The axis of the mirror is tilted downward at an angle \(\theta = 30^\circ\) below the \(+x\) axis, with centre of curvature at \((50 + 50\sqrt{3}, -50)\text{ cm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Cartesian sign convention is used for the lens (light travels from left to right along \(+x\)) and for the mirror (distances measured from the pole along the direction of incident light are positive behind the mirror and negative in front of the mirror). The paraxial mirror formula is applied along the chief ray incident at the pole.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Thin lens formula:
+\[\frac{1}{v_L} - \frac{1}{u_L} = \frac{1}{f_L}\]
+Mirror formula:
+\[\frac{1}{v_M} + \frac{1}{u_M} = \frac{1}{f_M}\]
+where \(f_M = \frac{R}{2}\). By the law of reflection, when a mirror is rotated by angle \(\theta\), the reflected chief ray rotates by \(2\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the image formed by the convex lens alone:
+\[\frac{1}{v_L} - \frac{1}{-50} = \frac{1}{30} \implies \frac{1}{v_L} = \frac{1}{30} - \frac{1}{50} = \frac{5 - 3}{150} = \frac{1}{75} \implies v_L = +75\text{ cm}\]
+Thus, the intermediate image \(I_1\) would form at \((75, 0)\text{ cm}\), which acts as a virtual object for the convex mirror located at \(P = (50, 0)\text{ cm}\).
+The distance of this virtual object behind the pole of the mirror is:
+\[u_M = +25\text{ cm}\]
+Using the mirror formula with \(f_M = +50\text{ cm}\):
+\[\frac{1}{v_M} + \frac{1}{25} = \frac{1}{50} \implies \frac{1}{v_M} = \frac{1}{50} - \frac{1}{25} = -\frac{1}{50} \implies v_M = -50\text{ cm}\]
+The negative sign indicates that the final real image \(I_2\) is formed at a distance of \(50\text{ cm}\) in front of the mirror along the reflected chief ray.
+The incident chief ray travels along the \(+x\) axis and strikes the pole \(P(50, 0)\), where the normal (mirror axis) is tilted at \(\theta = 30^\circ\) below the \(+x\) axis. Thus, the reflected chief ray is directed at an angle of \(2\theta = 60^\circ\) above the \(-x\) axis (i.e., \(120^\circ\) from the \(+x\) axis).
+The coordinates of the final image \(I_2\) are:
+\[x = 50 + 50\cos 120^\circ = 50 - 50\left(\frac{1}{2}\right) = 25\text{ cm}\]
+\[y = 0 + 50\sin 120^\circ = 50\left(\frac{\sqrt{3}}{2}\right) = 25\sqrt{3}\text{ cm}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The distance from the pole \(P(50, 0)\) to \((25, 25\sqrt{3})\) is \(\sqrt{(-25)^2 + (25\sqrt{3})^2} = \sqrt{625 + 1875} = \sqrt{2500} = 50\text{ cm}\), matching \(|v_M| = 50\text{ cm}\). Thus, the coordinates of the image are \((25, 25\sqrt{3})\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\((0, 0)\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\((50 - 25\sqrt{3}, 25)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((25, 25\sqrt{3})\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\((125/3, 25/\sqrt{3})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>chapter:ray-optics-and-optical-instruments</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q06 - Vernier caliper readings with different scales</text></name>
+    <questiontext format="html"><text><![CDATA[<p>There are two Vernier calipers both of which have \(1\text{ cm}\) divided into \(10\) equal divisions on the main scale. The Vernier scale of one of the calipers (\(C_1\)) has \(10\) equal divisions that correspond to \(9\) main scale divisions. The Vernier scale of the other caliper (\(C_2\)) has \(10\) equal divisions that correspond to \(11\) main scale divisions. The readings of the two calipers are shown in the figure. The measured values (in \(\text{cm}\)) by calipers \(C_1\) and \(C_2\), respectively, are</p>
+<p><img src="@@PLUGINFILE@@/img-1.jpeg" /></p>
+<p><img src="@@PLUGINFILE@@/img-2.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>On both main scales, \(1\text{ cm}\) is divided into \(10\) equal divisions, so \(1\text{ MSD} = 0.1\text{ cm}\).
+For caliper \(C_1\): \(10\text{ VSD} = 9\text{ MSD}\).
+For caliper \(C_2\): \(10\text{ VSD} = 11\text{ MSD}\).
+In the diagram for \(C_1\), the zero of the Vernier scale lies between \(2.8\text{ cm}\) and \(2.9\text{ cm}\), and the \(7^{\text{th}}\) Vernier division coincides with the \(3.5\text{ cm}\) mark on the main scale.
+In the diagram for \(C_2\), the zero of the Vernier scale lies between \(2.8\text{ cm}\) and \(2.9\text{ cm}\), and the \(7^{\text{th}}\) Vernier division coincides with the \(3.6\text{ cm}\) mark on the main scale.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Neither caliper has any zero error. When \(1\text{ VSD} &lt; 1\text{ MSD}\) (standard Vernier, \(C_1\)), the Vernier reading is added to the main scale reading just to the left of the Vernier zero. When \(1\text{ VSD} &gt; 1\text{ MSD}\) (\(C_2\)), the position of the Vernier zero is found by subtracting the length of \(n\) Vernier divisions from the coinciding main scale mark.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(C_1\):
+\[\text{LC}_1 = 1\text{ MSD} - 1\text{ VSD}, \quad \text{Reading}_1 = \text{MSR} + n \times \text{LC}_1\]
+For \(C_2\):
+\[\text{Reading}_2 = \text{Coinciding main scale mark} - n \times (1\text{ VSD})\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For caliper \(C_1\):
+\[1\text{ VSD}_1 = \frac{9}{10}\text{ MSD} = 0.09\text{ cm}\]
+\[\text{LC}_1 = 0.1\text{ cm} - 0.09\text{ cm} = 0.01\text{ cm}\]
+The main scale reading just to the left of the Vernier zero is \(2.8\text{ cm}\), and the \(7^{\text{th}}\) Vernier division coincides with a main scale mark:
+\[\text{Reading}_1 = 2.8\text{ cm} + 7 \times 0.01\text{ cm} = 2.87\text{ cm}\]
+For caliper \(C_2\):
+\[1\text{ VSD}_2 = \frac{11}{10}\text{ MSD} = 0.11\text{ cm}\]
+The \(7^{\text{th}}\) Vernier division coincides with the \(3.6\text{ cm}\) mark on the main scale:
+\[\text{Reading}_2 = 3.6\text{ cm} - 7 \times 0.11\text{ cm} = 3.6\text{ cm} - 0.77\text{ cm} = 2.83\text{ cm}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In \(C_2\), the \(0\) mark is between \(2.8\text{ cm}\) and \(2.9\text{ cm}\), and \(2.83\text{ cm}\) lies in this interval. In \(C_1\), \(2.87\text{ cm}\) also lies between \(2.8\text{ cm}\) and \(2.9\text{ cm}\) and matches the visual position closer to \(2.9\text{ cm}\). Thus, the measured values by \(C_1\) and \(C_2\) are \(2.87\text{ cm}\) and \(2.83\text{ cm}\), respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(2.85\) and \(2.82\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2.87\) and \(2.83\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(2.87\) and \(2.86\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(2.87\) and \(2.87\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:vernier-calipers</text></tag>
+      <tag><text>chapter:units-and-measurements</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION2_Q07 - Rolling discs assembly angular momentum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two thin circular discs of mass \(m\) and \(4m\), having radii of \(a\) and \(2a\), respectively, are rigidly fixed by a massless, rigid rod of length \(l = \sqrt{24} a\) through their centers. This assembly is laid on a firm and flat surface, and set rolling without slipping on the surface so that the angular speed about the axis of the rod is \(\omega\). The angular momentum of the entire assembly about the point 'O' is \(\vec{L}\) (see the figure). Which of the following statement(s) is(are) true?</p>
+<p><img src="@@PLUGINFILE@@/img-3.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Manual Review Note (Disputed Key &amp; Conditional Marking Scheme)</strong><br/>The added choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary placeholder, not part of the source paper. This question requires manual review for two reasons: (1) the source answer key lists two different valid answer sets ("(A) OR (A) and (C)") due to ambiguity in whether \(\omega\) refers to the spin angular speed relative to the precessing frame or the axial component of total angular velocity, and (2) Section 2 uses a conditional partial-credit scheme (+4 for all correct, +1 per correct option if no incorrect option is chosen, 0 if none, -2 otherwise) that native Moodle multichoice cannot express faithfully.</p>
+<p><strong>Step 2: Given Data and Conditions</strong><br/>Disc 1 has mass \(m\) and radius \(a\); Disc 2 has mass \(4m\) and radius \(2a\). They are joined by a massless rigid rod of length \(l = \sqrt{24} a\) through their centres. The assembly rolls without slipping on a flat horizontal surface with angular speed \(\omega\) about the rod axis.</p>
+<p><strong>Step 3: Assumptions and Sign Conventions</strong><br/>Let the rod make an angle \(\theta\) with the horizontal surface. By similar triangles, the distance from point O to the centre of the smaller disc is \(l\), and to the centre of the larger disc is \(2l\). Since the radii are perpendicular to the rod, \(\tan\theta = \frac{a}{l} = \frac{1}{\sqrt{24}}\), giving \(\sin\theta = \frac{1}{5}\) and \(\cos\theta = \frac{\sqrt{24}}{5}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The line of contact of both discs with the ground passes through O, so the instantaneous axis of rotation (IAOR) lies along this horizontal contact line. Let \(\Omega\) be the angular speed of the centre of mass about the \(z\)-axis.
+For rolling without slipping, the speed of the centre of the smaller disc is \(v_1 = \Omega (l \cos\theta)\). Also, with spin angular speed \(\omega\) about the rod axis, the total angular velocity is horizontal, so \(\Omega - \omega \sin\theta = 0\) (in magnitude), giving:
+\[\Omega = \omega \sin\theta = \frac{\omega}{5}\]
+The centre of mass is at a distance \(r_{\text{cm}} = \frac{m l + 4m (2l)}{5m} = \frac{9l}{5}\) from O along the rod. Its speed is \(v_{\text{cm}} = \Omega r_{\text{cm}} \cos\theta = \frac{9 \times 24}{125} a\omega\), giving the magnitude of the angular momentum of the centre of mass about O as \(L_{\text{cm}} = 5m r_{\text{cm}} v_{\text{cm}} = \frac{81 \times 24}{25} m a^2 \omega \neq 81 m a^2 \omega\).
+The moment of inertia of the assembly about the rod axis is:
+\[I_{\text{rod}} = \frac{1}{2} m a^2 + \frac{1}{2} (4m)(2a)^2 = \frac{17}{2} m a^2\]
+If only the axial component \(I_{\text{rod}}\omega\) is considered, its magnitude is \(\frac{17}{2} m a^2 \omega\); however, the total angular momentum about the centre of mass also includes a perpendicular component from the precession \(\Omega\), which yields \(\left|\vec{L}_{\text{about cm}}\right| \neq \frac{17}{2} m a^2 \omega\) when the full 3D rigid-body rotation is included.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Under the spin-rate interpretation, the centre of mass rotates about the \(z\)-axis with angular speed \(\omega/5\). Because of the dual source key and conditional marking rule, this question is flagged for manual review.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The center of mass of the assembly rotates about the \(z\)-axis with an angular speed of \(\omega / 5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The magnitude of angular momentum of center of mass of the assembly about the point O is \(81 m a^2 \omega\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The magnitude of angular momentum of the assembly about its center of mass is \(17 m a^2 \omega / 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The magnitude of the \(z\)-component of \(\vec{L}\) is \(55 m a^2 \omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:rolling-motion</text></tag>
+      <tag><text>chapter:system-of-particles-and-rotational-motion</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+</quiz>

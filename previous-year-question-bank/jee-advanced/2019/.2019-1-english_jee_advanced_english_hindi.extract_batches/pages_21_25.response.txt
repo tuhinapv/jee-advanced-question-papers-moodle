@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION1_Q04 - Area bounded by hyperbola and parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) : xy \le 8,\ 1 \le y \le x^2\}\) is</p><hr/><p>क्षेत्र \(\{(x, y) : xy \le 8,\ 1 \le y \le x^2\}\) का क्षेत्रफल है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is defined by \(xy \le 8\) and \(1 \le y \le x^2\) (considering the bounded region in the first quadrant where \(x &gt; 0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the first quadrant (\(x &gt; 0, y &gt; 0\)), the boundary curves are \(y = 1\), \(y = x^2\), and \(y = \frac{8}{x}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area between upper curve \(y_{\text{upper}}(x)\) and lower curve \(y_{\text{lower}}(x)\) from \(x = a\) to \(x = b\) is \(\int_a^b (y_{\text{upper}} - y_{\text{lower}})\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the points of intersection in the first quadrant:<br/>- \(y = 1\) and \(y = x^2\) intersect at \((1, 1)\).<br/>- \(y = x^2\) and \(xy = 8\) intersect when \(x^3 = 8 \implies x = 2\), at \((2, 4)\).<br/>- \(y = 1\) and \(xy = 8\) intersect at \((8, 1)\).<br/>Integrating with respect to \(x\):<br/>\[\text{Area} = \int_1^2 (x^2 - 1)\,dx + \int_2^8 \left(\frac{8}{x} - 1\right)\,dx\]<br/>\[= \left[\frac{x^3}{3} - x\right]_1^2 + \left[8\log_e x - x\right]_2^8\]<br/>\[= \left(\frac{8}{3} - 2 - \frac{1}{3} + 1\right) + (8\log_e 8 - 8 - 8\log_e 2 + 2)\]<br/>\[= \frac{4}{3} + 24\log_e 2 - 8\log_e 2 - 6 = 16\log_e 2 - \frac{14}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(16\log_e 2 \approx 11.09\) and \(\frac{14}{3} \approx 4.67\), the area is positive (\(\approx 6.42\)). Thus, the area of the region is \(16\log_e 2 - \frac{14}{3}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>क्षेत्र \(xy \le 8\) तथा \(1 \le y \le x^2\) द्वारा परिभाषित है (प्रथम चतुर्थांश में परिबद्ध क्षेत्र \(x &gt; 0\) पर विचार करते हुए)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रथम चतुर्थांश (\(x &gt; 0, y &gt; 0\)) में परिसीमा वक्र \(y = 1\), \(y = x^2\), तथा \(y = \frac{8}{x}\) हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(x = a\) से \(x = b\) तक ऊपरी वक्र \(y_{\text{upper}}(x)\) और निचले वक्र \(y_{\text{lower}}(x)\) के बीच का क्षेत्रफल \(\int_a^b (y_{\text{upper}} - y_{\text{lower}})\,dx\) है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रथम चतुर्थांश में प्रतिच्छेदन बिंदु ज्ञात करने पर:<br/>- \(y = 1\) और \(y = x^2\) बिंदु \((1, 1)\) पर मिलते हैं।<br/>- \(y = x^2\) और \(xy = 8\) बिंदु \((2, 4)\) पर मिलते हैं।<br/>- \(y = 1\) और \(xy = 8\) बिंदु \((8, 1)\) पर मिलते हैं।<br/>\(x\) के सापेक्ष समाकलन करने पर:<br/>\[\text{क्षेत्रफल} = \int_1^2 (x^2 - 1)\,dx + \int_2^8 \left(\frac{8}{x} - 1\right)\,dx\]<br/>\[= \left[\frac{x^3}{3} - x\right]_1^2 + \left[8\log_e x - x\right]_2^8 = \frac{4}{3} + 16\log_e 2 - 6 = 16\log_e 2 - \frac{14}{3}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>क्षेत्रफल धनात्मक (\(\approx 6.42\)) है। अतः क्षेत्र का क्षेत्रफल \(16\log_e 2 - \frac{14}{3}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(16 \log_e 2 - \frac{14}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(8 \log_e 2 - \frac{14}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(16 \log_e 2 - 6\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(8 \log_e 2 - \frac{7}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q05 - Fibonacci and Lucas sequence sums</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be the roots of \(x^2 - x - 1 = 0\), with \(\alpha &gt; \beta\). For all positive integers \(n\), define</p><p>\[a_n = \frac{\alpha^n - \beta^n}{\alpha - \beta}, \quad n \ge 1,\]</p><p>\[b_1 = 1 \text{ and } b_n = a_{n-1} + a_{n+1}, \quad n \ge 2.\]</p><p>Then which of the following options is/are correct?</p><hr/><p>माना \(\alpha\) और \(\beta\) समीकरण \(x^2 - x - 1 = 0\) के मूल हैं, जहाँ \(\alpha &gt; \beta\) है। सभी धनात्मक पूर्णांकों \(n\) के लिए, परिभाषित करें</p><p>\[a_n = \frac{\alpha^n - \beta^n}{\alpha - \beta}, \quad n \ge 1,\]</p><p>\[b_1 = 1 \text{ तथा } b_n = a_{n-1} + a_{n+1}, \quad n \ge 2.\]</p><p>तब निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta\) are roots of \(x^2 - x - 1 = 0\) with \(\alpha &gt; \beta\), so \(\alpha + \beta = 1\) and \(\alpha\beta = -1\). Also \(a_n = \frac{\alpha^n - \beta^n}{\alpha - \beta}\) for \(n \ge 1\), \(b_1 = 1\), and \(b_n = a_{n-1} + a_{n+1}\) for \(n \ge 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\alpha^2 = \alpha + 1\) and \(\beta^2 = \beta + 1\), multiplying by \(\alpha^n\) and \(\beta^n\) gives the recurrence \(a_{n+2} = a_{n+1} + a_n\) with \(a_1 = 1, a_2 = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Recurrence relation: \(a_k = a_{k+2} - a_{k+1}\).<br/>2. Infinite geometric series: \(\sum_{n=1}^\infty r^n = \frac{r}{1 - r}\) for \(|r| &lt; 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Sum of first \(n\) terms of \(a_k\):<br/>\[\sum_{k=1}^n a_k = \sum_{k=1}^n (a_{k+2} - a_{k+1}) = a_{n+2} - a_2 = a_{n+2} - 1\]<br/>2. Infinite series for \(a_n\): Since \(|\alpha/10| &lt; 1\) and \(|\beta/10| &lt; 1\):<br/>\[\sum_{n=1}^\infty \frac{a_n}{10^n} = \frac{1}{\alpha - \beta}\left(\frac{\alpha/10}{1 - \alpha/10} - \frac{\beta/10}{1 - \beta/10}\right) = \frac{1}{\alpha - \beta}\left(\frac{\alpha}{10 - \alpha} - \frac{\beta}{10 - \beta}\right) = \frac{10}{100 - 10(\alpha+\beta) + \alpha\beta} = \frac{10}{89}\]<br/>3. Formula for \(b_n\): For \(n = 1\), \(\alpha^1 + \beta^1 = 1 = b_1\). Since \(\alpha\beta = -1\), we have \(\alpha^{-1} = -\beta\) and \(\beta^{-1} = -\alpha\), so \(\alpha + \alpha^{-1} = \alpha - \beta\) and \(\beta + \beta^{-1} = -(\alpha - \beta)\). For \(n \ge 2\):<br/>\[b_n = a_{n-1} + a_{n+1} = \frac{\alpha^n(\alpha^{-1} + \alpha) - \beta^n(\beta^{-1} + \beta)}{\alpha - \beta} = \alpha^n + \beta^n\]<br/>4. Infinite series for \(b_n\):<br/>\[\sum_{n=1}^\infty \frac{b_n}{10^n} = \frac{\alpha}{10 - \alpha} + \frac{\beta}{10 - \beta} = \frac{10(\alpha + \beta) - 2\alpha\beta}{100 - 10(\alpha + \beta) + \alpha\beta} = \frac{10 - 2(-1)}{89} = \frac{12}{89} \neq \frac{8}{89}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(a_1 + a_2 + \dots + a_n = a_{n+2} - 1\), \(\sum_{n=1}^\infty \frac{a_n}{10^n} = \frac{10}{89}\), and \(b_n = \alpha^n + \beta^n\) for all \(n \ge 1\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\alpha, \beta\) समीकरण \(x^2 - x - 1 = 0\) के मूल हैं जहाँ \(\alpha &gt; \beta\), अतः \(\alpha + \beta = 1\) और \(\alpha\beta = -1\)। साथ ही \(a_n = \frac{\alpha^n - \beta^n}{\alpha - \beta}\), \(b_1 = 1\), और \(b_n = a_{n-1} + a_{n+1}\) (\(n \ge 2\))।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\alpha^2 = \alpha + 1\) और \(\beta^2 = \beta + 1\), इसलिए \(a_{n+2} = a_{n+1} + a_n\) जहाँ \(a_1 = 1, a_2 = 1\)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. पुनरावृत्ति संबंध: \(a_k = a_{k+2} - a_{k+1}\)।<br/>2. अनंत गुणोत्तर श्रेणी: \(|r| &lt; 1\) के लिए \(\sum_{n=1}^\infty r^n = \frac{r}{1 - r}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(a_k\) के प्रथम \(n\) पदों का योग:<br/>\[\sum_{k=1}^n a_k = \sum_{k=1}^n (a_{k+2} - a_{k+1}) = a_{n+2} - a_2 = a_{n+2} - 1\]<br/>2. \(a_n\) की अनंत श्रेणी:<br/>\[\sum_{n=1}^\infty \frac{a_n}{10^n} = \frac{1}{\alpha - \beta}\left(\frac{\alpha}{10 - \alpha} - \frac{\beta}{10 - \beta}\right) = \frac{10}{100 - 10(1) + (-1)} = \frac{10}{89}\]<br/>3. \(b_n\) का सूत्र: \(n = 1\) के लिए \(\alpha + \beta = 1 = b_1\)। चूँकि \(\alpha^{-1} = -\beta\) और \(\beta^{-1} = -\alpha\), \(n \ge 2\) के लिए:<br/>\[b_n = \frac{\alpha^n(\alpha - \beta) - \beta^n(\beta - \alpha)}{\alpha - \beta} = \alpha^n + \beta^n\]<br/>4. \(b_n\) की अनंत श्रेणी:<br/>\[\sum_{n=1}^\infty \frac{b_n}{10^n} = \frac{\alpha}{10 - \alpha} + \frac{\beta}{10 - \beta} = \frac{10(1) - 2(-1)}{89} = \frac{12}{89} \neq \frac{8}{89}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(a_1 + a_2 + \dots + a_n = a_{n+2} - 1\), \(\sum_{n=1}^\infty \frac{a_n}{10^n} = \frac{10}{89}\), तथा सभी \(n \ge 1\) के लिए \(b_n = \alpha^n + \beta^n\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(a_1 + a_2 + a_3 + \dots + a_n = a_{n+2} - 1\) for all \(n \ge 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\sum_{n = 1}^{\infty}\frac{a_n}{10^n} = \frac{10}{89}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(b_n = \alpha^n + \beta^n\) for all \(n \ge 1\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\sum_{n = 1}^{\infty}\frac{b_n}{10^n} = \frac{8}{89}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q06 - Properties of matrix and its adjoint</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[M = \begin{bmatrix} 0 &amp; 1 &amp; a \\ 1 &amp; 2 &amp; 3 \\ 3 &amp; b &amp; 1 \end{bmatrix} \quad \text{and} \quad \operatorname{adj} M = \begin{bmatrix} -1 &amp; 1 &amp; -1 \\ 8 &amp; -6 &amp; 2 \\ -5 &amp; 3 &amp; -1 \end{bmatrix}\]</p><p>where \(a\) and \(b\) are real numbers. Which of the following options is/are correct?</p><hr/><p>माना</p><p>\[M = \begin{bmatrix} 0 &amp; 1 &amp; a \\ 1 &amp; 2 &amp; 3 \\ 3 &amp; b &amp; 1 \end{bmatrix} \quad \text{तथा} \quad \operatorname{adj} M = \begin{bmatrix} -1 &amp; 1 &amp; -1 \\ 8 &amp; -6 &amp; 2 \\ -5 &amp; 3 &amp; -1 \end{bmatrix}\]</p><p>जहाँ \(a\) और \(b\) वास्तविक संख्याएँ हैं। निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Matrices \(M\) and \(\operatorname{adj} M\) are given with unknown real parameters \(a, b\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any \(3 \times 3\) matrix \(M\), \(M(\operatorname{adj} M) = (\det M)I_3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \((\operatorname{adj} M)^{-1} = \frac{M}{\det M}\) and \(\operatorname{adj}(M^{-1}) = \frac{M}{\det M}\).<br/>2. \(\det(\operatorname{adj} A) = (\det A)^{n-1}\) for an \(n \times n\) matrix \(A\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing \(M(\operatorname{adj} M) = (\det M)I_3\):<br/>- \((1,2)\) entry: \(0(1) + 1(-6) + a(3) = 0 \implies 3a - 6 = 0 \implies a = 2\).<br/>- \((1,1)\) entry: \(0(-1) + 1(8) + a(-5) = 8 - 10 = -2 \implies \det M = -2\).<br/>- \((3,1)\) entry: \(3(-1) + b(8) + 1(-5) = 0 \implies 8b - 8 = 0 \implies b = 1\).<br/>Now checking each property:<br/>1. \(a + b = 2 + 1 = 3\).<br/>2. Since \(\det M = -2\):<br/>\[(\operatorname{adj} M)^{-1} + \operatorname{adj}(M^{-1}) = \frac{M}{\det M} + \frac{M}{\det M} = \frac{2M}{-2} = -M\]<br/>3. \(\det(\operatorname{adj} M^2) = (\det M^2)^{3-1} = (\det M)^4 = (-2)^4 = 16 \neq 81\).<br/>4. Solving \(M \begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix}\):<br/>\[\begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = \frac{1}{\det M}(\operatorname{adj} M)\begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} = -\frac{1}{2}\begin{bmatrix} -1 &amp; 1 &amp; -1 \\ 8 &amp; -6 &amp; 2 \\ -5 &amp; 3 &amp; -1 \end{bmatrix}\begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} = -\frac{1}{2}\begin{bmatrix} -2 \\ 2 \\ -2 \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}\]<br/>Thus \(\alpha - \beta + \gamma = 1 - (-1) + 1 = 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(a + b = 3\), \((\operatorname{adj} M)^{-1} + \operatorname{adj} M^{-1} = -M\), and \(\alpha - \beta + \gamma = 3\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वास्तविक प्राचलों \(a, b\) के साथ आव्यूह \(M\) और \(\operatorname{adj} M\) दिए गए हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>किसी भी \(3 \times 3\) आव्यूह \(M\) के लिए \(M(\operatorname{adj} M) = (\det M)I_3\) होता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \((\operatorname{adj} M)^{-1} = \frac{M}{\det M}\) और \(\operatorname{adj}(M^{-1}) = \frac{M}{\det M}\)।<br/>2. \(n \times n\) आव्यूह \(A\) के लिए \(\det(\operatorname{adj} A) = (\det A)^{n-1}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(M(\operatorname{adj} M) = (\det M)I_3\) की गणना करने पर:<br/>- \((1,2)\) अवयव: \(3a - 6 = 0 \implies a = 2\)।<br/>- \((1,1)\) अवयव: \(8 - 5(2) = -2 \implies \det M = -2\)।<br/>- \((3,1)\) अवयव: \(8b - 8 = 0 \implies b = 1\)।<br/>अब प्रत्येक गुण की जाँच:<br/>1. \(a + b = 2 + 1 = 3\)।<br/>2. \((\operatorname{adj} M)^{-1} + \operatorname{adj}(M^{-1}) = \frac{M}{-2} + \frac{M}{-2} = -M\)।<br/>3. \(\det(\operatorname{adj} M^2) = (\det M)^4 = (-2)^4 = 16 \neq 81\)।<br/>4. \(\begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = -\frac{1}{2}(\operatorname{adj} M)\begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}\), अतः \(\alpha - \beta + \gamma = 1 - (-1) + 1 = 3\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(a + b = 3\), \((\operatorname{adj} M)^{-1} + \operatorname{adj} M^{-1} = -M\), तथा \(\alpha - \beta + \gamma = 3\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(a + b = 3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\((\operatorname{adj} M)^{-1} + \operatorname{adj} M^{-1} = -M\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(\det(\operatorname{adj} M^2) = 81\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(M\begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix}\), then \(\alpha - \beta + \gamma = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q07 - Bayes theorem with three bags</text></name>
+    <questiontext format="html"><text><![CDATA[<p>There are three bags \(B_1, B_2\) and \(B_3\). The bag \(B_1\) contains \(5\) red and \(5\) green balls, \(B_2\) contains \(3\) red and \(5\) green balls, and \(B_3\) contains \(5\) red and \(3\) green balls. Bags \(B_1, B_2\) and \(B_3\) have probabilities \(\frac{3}{10}\), \(\frac{3}{10}\) and \(\frac{4}{10}\) respectively of being chosen. A bag is selected at random and a ball is chosen at random from the bag. Then which of the following options is/are correct?</p><hr/><p>तीन थैले \(B_1, B_2\) और \(B_3\) हैं। थैले \(B_1\) में \(5\) लाल और \(5\) हरी गेंदें, \(B_2\) में \(3\) लाल और \(5\) हरी गेंदें, तथा \(B_3\) में \(5\) लाल और \(3\) हरी गेंदें हैं। थैलों \(B_1, B_2\) और \(B_3\) के चुने जाने की प्रायिकताएँ क्रमशः \(\frac{3}{10}\), \(\frac{3}{10}\) और \(\frac{4}{10}\) हैं। यादृच्छिक रूप से एक थैला चुना जाता है और उसमें से एक गेंद निकाली जाती है। तब निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(B_1) = \frac{3}{10}\), \(P(B_2) = \frac{3}{10}\), \(P(B_3) = \frac{4}{10}\).<br/>Bag \(B_1\): \(5\text{R}, 5\text{G}\) (\(10\) total); Bag \(B_2\): \(3\text{R}, 5\text{G}\) (\(8\) total); Bag \(B_3\): \(5\text{R}, 3\text{G}\) (\(8\) total).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(G\) be the event that the chosen ball is green.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Law of total probability: \(P(G) = \sum_{i=1}^3 P(B_i)P(G \mid B_i)\).<br/>2. Bayes' theorem: \(P(B_3 \mid G) = \frac{P(B_3)P(G \mid B_3)}{P(G)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Conditional probabilities:<br/>\[P(G \mid B_1) = \frac{5}{10} = \frac{1}{2}, \quad P(G \mid B_2) = \frac{5}{8}, \quad P(G \mid B_3) = \frac{3}{8}\]<br/>2. Joint probability \(P(B_3 \cap G)\):<br/>\[P(B_3 \cap G) = P(B_3)P(G \mid B_3) = \frac{4}{10} \times \frac{3}{8} = \frac{12}{80} = \frac{3}{20} \neq \frac{3}{10}\]<br/>3. Total probability \(P(G)\):<br/>\[P(G) = \frac{3}{10}\cdot\frac{1}{2} + \frac{3}{10}\cdot\frac{5}{8} + \frac{4}{10}\cdot\frac{3}{8} = \frac{12 + 15 + 12}{80} = \frac{39}{80}\]<br/>4. Posterior probability \(P(B_3 \mid G)\):<br/>\[P(B_3 \mid G) = \frac{12/80}{39/80} = \frac{12}{39} = \frac{4}{13} \neq \frac{5}{13}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the conditional probability \(P(G \mid B_3) = \frac{3}{8}\) and the total probability \(P(G) = \frac{39}{80}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(P(B_1) = \frac{3}{10}\), \(P(B_2) = \frac{3}{10}\), \(P(B_3) = \frac{4}{10}\)।<br/>थैला \(B_1\): \(5\text{R}, 5\text{G}\); थैला \(B_2\): \(3\text{R}, 5\text{G}\); थैला \(B_3\): \(5\text{R}, 3\text{G}\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(G\) चुनी गई गेंद के हरा होने की घटना है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. संपूर्ण प्रायिकता प्रमेय: \(P(G) = \sum_{i=1}^3 P(B_i)P(G \mid B_i)\)।<br/>2. बेज़ प्रमेय: \(P(B_3 \mid G) = \frac{P(B_3)P(G \mid B_3)}{P(G)}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(P(G \mid B_1) = \frac{1}{2}\), \(P(G \mid B_2) = \frac{5}{8}\), \(P(G \mid B_3) = \frac{3}{8}\)।<br/>2. \(P(B_3 \cap G) = \frac{4}{10} \times \frac{3}{8} = \frac{3}{20} \neq \frac{3}{10}\)।<br/>3. \(P(G) = \frac{3}{10}\cdot\frac{1}{2} + \frac{3}{10}\cdot\frac{5}{8} + \frac{4}{10}\cdot\frac{3}{8} = \frac{39}{80}\)।<br/>4. \(P(B_3 \mid G) = \frac{12/80}{39/80} = \frac{4}{13} \neq \frac{5}{13}\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(P(G \mid B_3) = \frac{3}{8}\) और \(P(G) = \frac{39}{80}\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Probability that the chosen ball is green, given that the selected bag is \(B_3\), equals \(\frac{3}{8}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Probability that the chosen ball is green equals \(\frac{39}{80}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Probability that the selected bag is \(B_3\), given that the chosen ball is green, equals \(\frac{5}{13}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Probability that the selected bag is \(B_3\) and the chosen ball is green equals \(\frac{3}{10}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q08 - Geometry of non-right-angled triangle PQR</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a non-right-angled triangle \(\Delta PQR\), let \(p, q, r\) denote the lengths of the sides opposite to the angles at \(P, Q, R\) respectively. The median from \(R\) meets the side \(PQ\) at \(S\), the perpendicular from \(P\) meets the side \(QR\) at \(E\), and \(RS\) and \(PE\) intersect at \(O\). If \(p = \sqrt{3}\), \(q = 1\), and the radius of the circumcircle of the \(\Delta PQR\) equals \(1\), then which of the following options is/are correct?</p><hr/><p>एक गैर-समकोण त्रिभुज \(\Delta PQR\) में, माना \(p, q, r\) क्रमशः \(P, Q, R\) पर कोणों के सामने की भुजाओं की लंबाइयाँ हैं। \(R\) से माध्यिका भुजा \(PQ\) को \(S\) पर मिलती है, \(P\) से लंब भुजा \(QR\) को \(E\) पर मिलता है, तथा \(RS\) और \(PE\) बिंदु \(O\) पर प्रतिच्छेद करते हैं। यदि \(p = \sqrt{3}\), \(q = 1\), और \(\Delta PQR\) के परिवृत्त की त्रिज्या \(1\) के बराबर है, तो निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In non-right-angled \(\Delta PQR\), \(p = \sqrt{3}\), \(q = 1\), and circumradius \(R_c = 1\). \(RS\) is the median to \(PQ\), \(PE \perp QR\), and \(O = RS \cap PE\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the sine rule, \(\frac{p}{\sin P} = \frac{q}{\sin Q} = 2R_c = 2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Median length: \(RS = \frac{1}{2}\sqrt{2p^2 + 2q^2 - r^2}\).<br/>2. Inradius: \(r_{\text{in}} = \frac{\Delta}{s}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Angles of \(\Delta PQR\): \(\sin P = \frac{\sqrt{3}}{2} \implies P = 60^\circ\text{ or }120^\circ\), and \(\sin Q = \frac{1}{2} \implies Q = 30^\circ\text{ or }150^\circ\). Since \(P + Q &lt; 180^\circ\) and the triangle is not right-angled (\(P = 60^\circ, Q = 30^\circ \implies R = 90^\circ\) is excluded), we must have \(P = 120^\circ\), \(Q = 30^\circ\), \(R = 30^\circ\). Thus \(r = q = 1\).<br/>2. Length of median \(RS\):<br/>\[RS = \frac{1}{2}\sqrt{2(\sqrt{3})^2 + 2(1)^2 - 1^2} = \frac{\sqrt{7}}{2}\]<br/>3. Since \(PQ = PR = 1\), the altitude \(PE\) from \(P\) to \(QR\) is also the median to \(QR\). Therefore, \(O\) is the centroid of \(\Delta PQR\), dividing \(PE\) in the ratio \(2 : 1\). In \(\Delta PQE\), \(PE = PQ\sin 30^\circ = \frac{1}{2}\), so:<br/>\[OE = \frac{1}{3}PE = \frac{1}{6}\]<br/>4. Area of \(\Delta PQR\): \(\Delta = \frac{1}{2}(1)(1)\sin 120^\circ = \frac{\sqrt{3}}{4}\). Since \(S\) and \(E\) are midpoints of \(PQ\) and \(QR\), \(\text{Area}(\Delta SPE) = \frac{1}{4}\Delta = \frac{\sqrt{3}}{16}\), and since \(OE = \frac{1}{3}PE\):<br/>\[\text{Area}(\Delta SOE) = \frac{1}{3}\text{Area}(\Delta SPE) = \frac{\sqrt{3}}{48} \neq \frac{\sqrt{3}}{12}\]<br/>5. Inradius of \(\Delta PQR\): With semiperimeter \(s = \frac{2 + \sqrt{3}}{2}\):<br/>\[r_{\text{in}} = \frac{\Delta}{s} = \frac{\sqrt{3}/4}{(2 + \sqrt{3})/2} = \frac{\sqrt{3}}{2(2 + \sqrt{3})} = \frac{\sqrt{3}}{2}(2 - \sqrt{3})\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(RS = \frac{\sqrt{7}}{2}\), \(OE = \frac{1}{6}\), and the inradius is \(\frac{\sqrt{3}}{2}(2 - \sqrt{3})\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>गैर-समकोण \(\Delta PQR\) में \(p = \sqrt{3}\), \(q = 1\), तथा परित्रिज्या \(R_c = 1\) है। \(RS\) भुजा \(PQ\) की माध्यिका है, \(PE \perp QR\), और \(O = RS \cap PE\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ज्या नियम से, \(\frac{p}{\sin P} = \frac{q}{\sin Q} = 2R_c = 2\)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. माध्यिका की लंबाई: \(RS = \frac{1}{2}\sqrt{2p^2 + 2q^2 - r^2}\)।<br/>2. अंतःत्रिज्या: \(r_{\text{in}} = \frac{\Delta}{s}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. कोण: \(\sin P = \frac{\sqrt{3}}{2}\), \(\sin Q = \frac{1}{2}\)। चूँकि त्रिभुज समकोण नहीं है, \(P = 120^\circ, Q = 30^\circ, R = 30^\circ\), अतः \(r = q = 1\)।<br/>2. \(RS = \frac{1}{2}\sqrt{2(3) + 2(1) - 1} = \frac{\sqrt{7}}{2}\)।<br/>3. चूँकि \(PQ = PR = 1\), लंब \(PE\) भी माध्यिका है, अतः \(O\) केंद्रक है। \(PE = 1\sin 30^\circ = \frac{1}{2} \implies OE = \frac{1}{3}PE = \frac{1}{6}\)।<br/>4. \(\Delta = \frac{\sqrt{3}}{4} \implies \text{Area}(\Delta SOE) = \frac{1}{12}\Delta = \frac{\sqrt{3}}{48} \neq \frac{\sqrt{3}}{12}\)।<br/>5. \(s = \frac{2 + \sqrt{3}}{2} \implies r_{\text{in}} = \frac{\sqrt{3}/4}{(2+\sqrt{3})/2} = \frac{\sqrt{3}}{2}(2 - \sqrt{3})\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(RS = \frac{\sqrt{7}}{2}\), \(OE = \frac{1}{6}\), और अंतःत्रिज्या \(\frac{\sqrt{3}}{2}(2 - \sqrt{3})\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Length of \(RS = \frac{\sqrt{7}}{2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>Area of \(\Delta SOE = \frac{\sqrt{3}}{12}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Length of \(OE = \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Radius of incircle of \(\Delta PQR = \frac{\sqrt{3}}{2}(2 - \sqrt{3})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q09 - Nested sequence of ellipses and rectangles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Define the collections \(\{E_1, E_2, E_3, \dots\}\) of ellipses and \(\{R_1, R_2, R_3, \dots\}\) of rectangles as follows:</p><p>\(E_1: \frac{x^2}{9} + \frac{y^2}{4} = 1;\)</p><p>\(R_1\): rectangle of largest area, with sides parallel to the axes, inscribed in \(E_1\);</p><p>\(E_n\): ellipse \(\frac{x^2}{a_n^2} + \frac{y^2}{b_n^2} = 1\) of largest area inscribed in \(R_{n-1}\), \(n &gt; 1\);</p><p>\(R_n\): rectangle of largest area, with sides parallel to the axes, inscribed in \(E_n\), \(n &gt; 1\).</p><p>Then which of the following options is/are correct?</p><hr/><p>दीर्घवृत्तों के संग्रह \(\{E_1, E_2, E_3, \dots\}\) और आयतों के संग्रह \(\{R_1, R_2, R_3, \dots\}\) को निम्न प्रकार परिभाषित किया जाता है:</p><p>\(E_1: \frac{x^2}{9} + \frac{y^2}{4} = 1;\)</p><p>\(R_1\): \(E_1\) के भीतर उत्कीर्णित, अक्षों के समानांतर भुजाओं वाला अधिकतम क्षेत्रफल का आयत;</p><p>\(E_n\): \(R_{n-1}\) के भीतर उत्कीर्णित अधिकतम क्षेत्रफल का दीर्घवृत्त \(\frac{x^2}{a_n^2} + \frac{y^2}{b_n^2} = 1\), \(n &gt; 1\);</p><p>\(R_n\): \(E_n\) के भीतर उत्कीर्णित, अक्षों के समानांतर भुजाओं वाला अधिकतम क्षेत्रफल का आयत, \(n &gt; 1\)।</p><p>तब निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E_1\) has semi-axes \(a_1 = 3, b_1 = 2\). Each \(R_n\) is the maximum-area axis-aligned rectangle in \(E_n\), and \(E_{n+1}\) is the maximum-area ellipse in \(R_n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For an ellipse \(\frac{x^2}{a_n^2} + \frac{y^2}{b_n^2} = 1\), an inscribed axis-aligned rectangle with vertices \((\pm a_n\cos\theta, \pm b_n\sin\theta)\) has area \(4a_n b_n \cos\theta \sin\theta = 2a_n b_n \sin(2\theta)\), maximized at \(\theta = \frac{\pi}{4}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(R_n\) has half-dimensions \(\frac{a_n}{\sqrt{2}}\) and \(\frac{b_n}{\sqrt{2}}\), so \(\text{Area}(R_n) = 2a_n b_n\).<br/>2. The largest ellipse \(E_{n+1}\) inscribed in \(R_n\) has semi-axes \(a_{n+1} = \frac{a_n}{\sqrt{2}}\) and \(b_{n+1} = \frac{b_n}{\sqrt{2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Eccentricity: Since \(\frac{b_{n+1}}{a_{n+1}} = \frac{b_n}{a_n}\), every ellipse \(E_n\) has the same eccentricity \(e = \sqrt{1 - \frac{4}{9}} = \frac{\sqrt{5}}{3}\).<br/>2. Sum of areas of \(R_n\): \(\text{Area}(R_1) = 2(3)(2) = 12\), and \(\text{Area}(R_n) = \frac{12}{2^{n-1}}\). Thus:<br/>\[\sum_{n=1}^N \text{Area}(R_n) &lt; \sum_{n=1}^\infty \frac{12}{2^{n-1}} = \frac{12}{1 - 1/2} = 24\]<br/>3. For \(E_9\): \(a_9 = \frac{3}{(\sqrt{2})^8} = \frac{3}{16}\) and \(b_9 = \frac{2}{(\sqrt{2})^8} = \frac{1}{8}\).<br/>- Length of latus rectum of \(E_9\): \(\frac{2b_9^2}{a_9} = \frac{2(1/64)}{3/16} = \frac{1}{6}\).<br/>- Distance of focus from centre in \(E_9\): \(c_9 = \sqrt{a_9^2 - b_9^2} = \sqrt{\frac{9}{256} - \frac{4}{256}} = \frac{\sqrt{5}}{16} \neq \frac{\sqrt{5}}{32}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\sum_{n=1}^N (\text{area of } R_n) &lt; 24\) for all \(N \ge 1\), and the length of the latus rectum of \(E_9\) is \(\frac{1}{6}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(E_1\) के अर्ध-अक्ष \(a_1 = 3, b_1 = 2\) हैं। प्रत्येक \(R_n\), \(E_n\) में अधिकतम क्षेत्रफल का आयत है और \(E_{n+1}\), \(R_n\) में अधिकतम क्षेत्रफल का दीर्घवृत्त है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(E_n\) में उत्कीर्णित अधिकतम क्षेत्रफल वाले आयत \(R_n\) की अर्ध-भुजाएँ \(\frac{a_n}{\sqrt{2}}\) और \(\frac{b_n}{\sqrt{2}}\) होती हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\text{Area}(R_n) = 2a_n b_n\)।<br/>2. \(a_{n+1} = \frac{a_n}{\sqrt{2}}\), \(b_{n+1} = \frac{b_n}{\sqrt{2}}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. उत्केंद्रता: \(\frac{b_n}{a_n}\) सभी \(n\) के लिए समान है, अतः सभी \(E_n\) की उत्केंद्रता समान है।<br/>2. \(\text{Area}(R_n) = \frac{12}{2^{n-1}}\), अतः \(\sum_{n=1}^N \text{Area}(R_n) &lt; \sum_{n=1}^\infty \frac{12}{2^{n-1}} = 24\)।<br/>3. \(E_9\) के लिए: \(a_9 = \frac{3}{16}\), \(b_9 = \frac{1}{8}\)। नाभिलंब की लंबाई \(= \frac{2b_9^2}{a_9} = \frac{1}{6}\) तथा केंद्र से नाभि की दूरी \(= \sqrt{a_9^2 - b_9^2} = \frac{\sqrt{5}}{16} \neq \frac{\sqrt{5}}{32}\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः प्रत्येक धनात्मक पूर्णांक \(N\) के लिए \(\sum_{n=1}^N (\text{area of } R_n) &lt; 24\) तथा \(E_9\) के नाभिलंब की लंबाई \(\frac{1}{6}\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The eccentricities of \(E_{18}\) and \(E_{19}\) are NOT equal</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\sum_{n = 1}^{N}(\text{area of } R_n) &lt; 24\), for each positive integer \(N\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The length of latus rectum of \(E_9\) is \(\frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The distance of a focus from the centre in \(E_9\) is \(\frac{\sqrt{5}}{32}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q10 - Continuity differentiability and range of piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be given by</p><p>\[f(x) = \begin{cases} x^5 + 5x^4 + 10x^3 + 10x^2 + 3x + 1, &amp; x &lt; 0; \\ x^2 - x + 1, &amp; 0 \le x &lt; 1; \\ \frac{2}{3}x^3 - 4x^2 + 7x - \frac{8}{3}, &amp; 1 \le x &lt; 3; \\ (x - 2)\log_e(x - 2) - x + \frac{10}{3}, &amp; x \ge 3. \end{cases}\]</p><p>Then which of the following options is/are correct?</p><hr/><p>माना \(f : \mathbb{R} \to \mathbb{R}\) निम्न प्रकार दिया गया है</p><p>\[f(x) = \begin{cases} x^5 + 5x^4 + 10x^3 + 10x^2 + 3x + 1, &amp; x &lt; 0; \\ x^2 - x + 1, &amp; 0 \le x &lt; 1; \\ \frac{2}{3}x^3 - 4x^2 + 7x - \frac{8}{3}, &amp; 1 \le x &lt; 3; \\ (x - 2)\log_e(x - 2) - x + \frac{10}{3}, &amp; x \ge 3. \end{cases}\]</p><p>तब निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A piecewise function \(f : \mathbb{R} \to \mathbb{R}\) is defined on \((-\infty, 0)\), \([0, 1)\), \([1, 3)\), and \([3, \infty)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We analyze monotonicity, continuity, and differentiability of \(f\) and \(f'\) on each interval and at the junction points \(x = 0, 1, 3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Intermediate Value Theorem for continuous functions; first and second derivative tests for local extrema of \(f'\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. On \((-\infty, 0)\): \(f(x) = (x + 1)^5 - 2x \implies f'(x) = 5(x + 1)^4 - 2\). At \(x = -1\), \(f'(-1) = -2 &lt; 0\), so \(f\) is not increasing on \((-\infty, 0)\).<br/>2. Continuity of \(f\):<br/>- At \(x = 0\): \(f(0^-) = 1 = f(0^+)\).<br/>- At \(x = 1\): \(f(1^-) = 1\) and \(f(1^+) = \frac{2}{3} - 4 + 7 - \frac{8}{3} = 1\).<br/>- At \(x = 3\): \(f(3^-) = 18 - 36 + 21 - \frac{8}{3} = \frac{1}{3}\) and \(f(3^+) = 0 - 3 + \frac{10}{3} = \frac{1}{3}\).<br/>Thus \(f\) is continuous on \(\mathbb{R}\). Since \(\lim_{x \to -\infty} f(x) = -\infty\) and \(\lim_{x \to +\infty} f(x) = +\infty\), by the Intermediate Value Theorem \(f\) is onto.<br/>3. Behaviour of \(f'\) near \(x = 1\):<br/>- For \(0 &lt; x &lt; 1\): \(f'(x) = 2x - 1\) and \(f''(x) = 2 &gt; 0\) (\(f'\) is increasing, with \(f'(1^-) = 1\)).<br/>- For \(1 &lt; x &lt; 3\): \(f'(x) = 2x^2 - 8x + 7\) and \(f''(x) = 4x - 8\), so \(f'(1^+) = 1\) and \(f''(1^+) = -4 &lt; 0\) (\(f'\) is decreasing on \((1, 2)\)).<br/>Hence \(f'\) is continuous at \(x = 1\), has a local maximum at \(x = 1\), and is not differentiable at \(x = 1\) because \(f''(1^-) = 2 \neq -4 = f''(1^+)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'\) has a local maximum at \(x = 1\), \(f\) is onto, and \(f'\) is not differentiable at \(x = 1\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>खंडशः फलन \(f : \mathbb{R} \to \mathbb{R}\) अंतरालों \((-\infty, 0)\), \([0, 1)\), \([1, 3)\), और \([3, \infty)\) पर परिभाषित है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम प्रत्येक अंतराल तथा संधि बिंदुओं \(x = 0, 1, 3\) पर \(f\) और \(f'\) की एकदिष्टता, सांतत्य और अवकलनीयता का विश्लेषण करते हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>संतत फलनों के लिए मध्यवर्ती मान प्रमेय; \(f'\) के स्थानीय चरम मानों के लिए प्रथम व द्वितीय अवकलज परीक्षण।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \((-\infty, 0)\) पर: \(f'(x) = 5(x + 1)^4 - 2\)। \(x = -1\) पर \(f'(-1) = -2 &lt; 0\), अतः \(f\) वर्धमान नहीं है।<br/>2. \(f\) का सांतत्य: \(x = 0, 1, 3\) पर बायीं और दायीं सीमाएँ बराबर हैं (\(1, 1, \frac{1}{3}\))। चूँकि \(\lim_{x \to -\infty} f(x) = -\infty\) और \(\lim_{x \to +\infty} f(x) = +\infty\), \(f\) आच्छादक है।<br/>3. \(x = 1\) के निकट \(f'\): \(0 &lt; x &lt; 1\) के लिए \(f''(x) = 2 &gt; 0\) और \(1 &lt; x &lt; 2\) के लिए \(f''(x) = 4x - 8 &lt; 0\), जहाँ \(f'(1^-) = f'(1^+) = 1\)। अतः \(x = 1\) पर \(f'\) का स्थानीय उच्चिष्ठ है तथा \(f''(1^-) \neq f''(1^+)\) के कारण \(f'\), \(x = 1\) पर अवकलनीय नहीं है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(f'\) का \(x = 1\) पर स्थानीय उच्चिष्ठ है, \(f\) आच्छादक है, और \(f'\), \(x = 1\) पर अवकलनीय नहीं है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(f\) is increasing on \((-\infty, 0)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f'\) has a local maximum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f\) is onto</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f'\) is NOT differentiable at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q11 - Tractrix differential equation in first quadrant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\Gamma\) denote a curve \(y = y(x)\) which is in the first quadrant and let the point \((1, 0)\) lie on it. Let the tangent to \(\Gamma\) at a point \(P\) intersect the \(y\)-axis at \(Y_P\). If \(PY_P\) has length \(1\) for each point \(P\) on \(\Gamma\), then which of the following options is/are correct?</p><hr/><p>माना \(\Gamma\) एक वक्र \(y = y(x)\) को निरूपित करता है जो प्रथम चतुर्थांश में है और बिंदु \((1, 0)\) इस पर स्थित है। माना \(\Gamma\) के किसी बिंदु \(P\) पर स्पर्श रेखा \(y\)-अक्ष को \(Y_P\) पर प्रतिच्छेद करती है। यदि \(\Gamma\) पर प्रत्येक बिंदु \(P\) के लिए \(PY_P\) की लंबाई \(1\) है, तो निम्नलिखित में से कौन-सा/से विकल्प सही है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Curve \(\Gamma: y = y(x)\) lies in the first quadrant (\(x &gt; 0, y &gt; 0\)), passes through \((1, 0)\), and the tangent segment \(PY_P\) from \(P(x, y)\) to the \(y\)-axis has length \(1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(P\) is in the first quadrant and \((1, 0)\) is on \(\Gamma\), as \(x\) decreases from \(1\) into \((0, 1)\), \(y\) increases from \(0\) to positive values, so \(y' &lt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of tangent at \(P(x, y)\): \(Y - y = y'(X - x)\). Setting \(X = 0\) gives \(Y_P = (0, y - x y')\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the distance formula \(PY_P = 1\):<br/>\[(x - 0)^2 + (y - (y - x y'))^2 = 1 \implies x^2 + x^2(y')^2 = 1 \implies x^2(y')^2 = 1 - x^2\]<br/>Since \(x &gt; 0\) and \(y' &lt; 0\):<br/>\[xy' = -\sqrt{1 - x^2} \implies xy' + \sqrt{1 - x^2} = 0\]<br/>Integrating \(\frac{dy}{dx} = -\frac{\sqrt{1 - x^2}}{x}\) using the substitution \(x = \sin\theta\) (\(\theta \in (0, \pi/2]\)):<br/>\[y = -\int \frac{\cos^2\theta}{\sin\theta}\,d\theta = \int (\sin\theta - \csc\theta)\,d\theta = -\cos\theta + \log_e|\csc\theta + \cot\theta| + C\]<br/>Substituting \(\cos\theta = \sqrt{1 - x^2}\) and \(\csc\theta + \cot\theta = \frac{1 + \sqrt{1 - x^2}}{x}\):<br/>\[y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2} + C\]<br/>Using \(y(1) = 0\) gives \(0 = \log_e(1) - 0 + C \implies C = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(xy' + \sqrt{1 - x^2} = 0\) and \(y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वक्र \(\Gamma: y = y(x)\) प्रथम चतुर्थांश में स्थित है, \((1, 0)\) से गुजरता है, और \(P(x, y)\) से \(y\)-अक्ष तक स्पर्श रेखा खंड \(PY_P\) की लंबाई \(1\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(P\) प्रथम चतुर्थांश में है और \((1, 0)\) वक्र पर है, \(x\) के \(1\) से घटने पर \(y\) बढ़ता है, अतः \(y' &lt; 0\)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(P(x, y)\) पर स्पर्श रेखा: \(Y - y = y'(X - x)\), अतः \(Y_P = (0, y - x y')\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दूरी \(PY_P = 1\) से:<br/>\[x^2 + x^2(y')^2 = 1 \implies xy' = -\sqrt{1 - x^2} \implies xy' + \sqrt{1 - x^2} = 0\]<br/>\(x = \sin\theta\) प्रतिस्थापन से समाकलन करने पर:<br/>\[y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2} + C\]<br/>\(y(1) = 0\) रखने पर \(C = 0\) प्राप्त होता है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2}\) तथा \(xy' + \sqrt{1 - x^2} = 0\) सही हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(xy' + \sqrt{1 - x^2} = 0\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(y = -\log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) + \sqrt{1 - x^2}\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>\(xy' - \sqrt{1 - x^2} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

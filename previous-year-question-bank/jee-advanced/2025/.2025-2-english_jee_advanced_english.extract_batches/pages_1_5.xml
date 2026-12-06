@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q01 - Limit of a rational exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(x_0\) be the real number such that \(e^{x_0} + x_0 = 0\). For a given real number \(\alpha\), define</p><p>\[g(x) = \frac{3xe^x + 3x - \alpha e^x - \alpha x}{3(e^x + 1)}\]</p><p>for all real numbers \(x\).</p><p>Then which one of the following statements is TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a real number \(x_0\) satisfying \(e^{x_0} + x_0 = 0\), and the function \(g(x) = \frac{3xe^x + 3x - \alpha e^x - \alpha x}{3(e^x + 1)}\) for all \(x \in \mathbb{R}\), where \(\alpha\) is a real parameter. We need to evaluate \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right|\) for \(\alpha = 2\) and \(\alpha = 3\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(e^{x_0} > 0\), the relation \(e^{x_0} + x_0 = 0\) implies \(e^{x_0} = -x_0\) and \(e^{x_0} + 1 > 1 \neq 0\). Thus \(g(x)\) is infinitely differentiable everywhere on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(x_0) + e^{x_0} = 0\), then the limit \(\lim_{x \to x_0} \frac{g(x) + e^{x_0}}{x - x_0}\) is the definition of the derivative \(g'(x_0)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, simplify \(g(x)\):<br/>\[g(x) = \frac{3x(e^x + 1) - \alpha(e^x + x)}{3(e^x + 1)} = x - \frac{\alpha(e^x + x)}{3(e^x + 1)}\]<br/>Evaluate at \(x = x_0\) using \(e^{x_0} + x_0 = 0\):<br/>\[g(x_0) = x_0 - \frac{\alpha(0)}{3(e^{x_0} + 1)} = x_0 = -e^{x_0}\]<br/>Hence \(g(x_0) + e^{x_0} = 0\) for every real \(\alpha\). Differentiating \(g(x)\) with respect to \(x\) gives:<br/>\[g'(x) = 1 - \frac{\alpha}{3} \cdot \frac{(e^x + 1)^2 - (e^x + x)e^x}{(e^x + 1)^2}\]<br/>Substituting \(x = x_0\) and using \(e^{x_0} + x_0 = 0\):<br/>\[g'(x_0) = 1 - \frac{\alpha}{3} \cdot \frac{(e^{x_0} + 1)^2 - 0}{(e^{x_0} + 1)^2} = 1 - \frac{\alpha}{3}\]<br/>Therefore, \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = |g'(x_0)| = \left|1 - \frac{\alpha}{3}\right|\).<br/>For \(\alpha = 2\), the limit equals \(\left|1 - \frac{2}{3}\right| = \frac{1}{3}\).<br/>For \(\alpha = 3\), the limit equals \(\left|1 - \frac{3}{3}\right| = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The derivative exists and is finite at \(x_0\) because \(e^{x_0} + 1 \neq 0\). Thus, for \(\alpha = 3\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For \(\alpha = 2\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For \(\alpha = 2\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>For \(\alpha = 3\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For \(\alpha = 3\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = \frac{2}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:limits-and-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q02 - Area bounded by hyperbola and lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Then the area of the region</p><p>\[\left\{ (x, y) \in \mathbb{R} \times \mathbb{R} : x > 0,\ y > \frac{1}{x},\ 5x - 4y - 1 > 0,\ 4x + 4y - 17 < 0 \right\}\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is defined in the first quadrant (\(x > 0\)) by the inequalities \(y > \frac{1}{x}\), \(y < \frac{5x - 1}{4}\), and \(y < \frac{17 - 4x}{4}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All bounding curves lie in the first quadrant for the relevant domain. We integrate with respect to \(x\) by taking the upper boundary minus the lower boundary.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area between two continuous curves \(y = f(x)\) and \(y = g(x)\) with \(f(x) \ge g(x)\) on \([a, b]\) is \(\int_a^b (f(x) - g(x))\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection of the boundary curves:<br/>1. Intersection of \(y = \frac{5x - 1}{4}\) and \(y = \frac{17 - 4x}{4}\):<br/>\[5x - 1 = 17 - 4x \implies 9x = 18 \implies x = 2,\ y = \frac{9}{4}\]<br/>2. Intersection of \(y = \frac{1}{x}\) and \(y = \frac{5x - 1}{4}\) for \(x > 0\):<br/>\[5x^2 - x - 4 = 0 \implies (5x + 4)(x - 1) = 0 \implies x = 1,\ y = 1\]<br/>3. Intersection of \(y = \frac{1}{x}\) and \(y = \frac{17 - 4x}{4}\) for \(x > 0\):<br/>\[4x^2 - 17x + 4 = 0 \implies (4x - 1)(x - 4) = 0 \implies x = 4 \text{ or } x = \frac{1}{4}\]<br/>At \(x = \frac{1}{4}, y = 4\), the condition \(5x - 4y - 1 > 0\) fails; at \(x = 4, y = \frac{1}{4}\), all inequalities hold at the boundary.<br/>Thus the region spans \(x \in [1, 4]\), with lower boundary \(y = \frac{1}{x}\), upper boundary \(y = \frac{5x - 1}{4}\) on \([1, 2]\), and upper boundary \(y = \frac{17 - 4x}{4}\) on \([2, 4]\).<br/>Compute the area \(A\):<br/>\[A = \int_1^2 \left(\frac{5x - 1}{4} - \frac{1}{x}\right)dx + \int_2^4 \left(\frac{17 - 4x}{4} - \frac{1}{x}\right)dx\]<br/>\[A = \left[\frac{5x^2}{8} - \frac{x}{4}\right]_1^2 + \left[\frac{17x}{4} - \frac{x^2}{2}\right]_2^4 - \int_1^4 \frac{1}{x}\,dx\]<br/>\[A = \left(\frac{20}{8} - \frac{2}{4} - \frac{5}{8} + \frac{1}{4}\right) + \left(17 - 8 - \frac{17}{2} + 2\right) - \log_e 4\]<br/>\[A = \frac{13}{8} + \frac{5}{2} - \log_e 4 = \frac{33}{8} - \log_e 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{33}{8} = 4.125\) and \(\log_e 4 \approx 1.386\), the area is positive. Therefore, the area of the region is \(\frac{33}{8} - \log_e 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{16} - \log_e 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{33}{8} - \log_e 4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{57}{8} - \log_e 4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{2} - \log_e 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q03 - Real solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The total number of real solutions of the equation</p><p>\[\theta = \tan^{-1}(2 \tan \theta) - \frac{1}{2} \sin^{-1} \left( \frac{6 \tan \theta}{9 + \tan^2 \theta} \right)\]</p><p>is</p><p>(Here, the inverse trigonometric functions \(\sin^{-1} x\) and \(\tan^{-1} x\) assume values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), respectively.)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(\theta = \tan^{-1}(2 \tan \theta) - \frac{1}{2} \sin^{-1} \left( \frac{6 \tan \theta}{9 + \tan^2 \theta} \right)\), with \(\sin^{-1} x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\tan^{-1} x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\tan^{-1}(2\tan\theta) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) and \(\frac{1}{2}\sin^{-1}\left(\frac{6\tan\theta}{9+\tan^2\theta}\right) \in \left[-\frac{\pi}{4}, \frac{\pi}{4}\right]\), any solution must satisfy \(\theta \in \left(-\frac{3\pi}{4}, \frac{3\pi}{4}\right)\) and \(\theta \neq \pm \frac{\pi}{2}\) so that \(\tan\theta\) is defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Let \(t = \tan\theta\). Using \(\frac{6t}{9 + t^2} = \frac{2(t/3)}{1 + (t/3)^2}\), we have:<br/>\[\frac{1}{2}\sin^{-1}\left(\frac{2(t/3)}{1 + (t/3)^2}\right) = \begin{cases} \tan^{-1}(t/3) & \text{if } |t| \le 3 \\ \frac{\pi}{2} - \tan^{-1}(t/3) & \text{if } t > 3 \\ -\frac{\pi}{2} - \tan^{-1}(t/3) & \text{if } t < -3 \end{cases}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(\theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), so \(\theta = \tan^{-1}(t)\).<br/>If \(|t| \le 3\), the equation becomes \(\tan^{-1}(t) = \tan^{-1}(2t) - \tan^{-1}(t/3)\). Since \(2t \cdot \frac{t}{3} = \frac{2t^2}{3} > -1\), this simplifies to:<br/>\[t = \frac{2t - t/3}{1 + 2t^2/3} = \frac{5t}{3 + 2t^2}\]<br/>This yields \(t = 0\) (giving \(\theta = 0\)) or \(3 + 2t^2 = 5 \implies t = \pm 1\) (giving \(\theta = \pm \frac{\pi}{4}\)). All three satisfy \(|t| \le 3\).<br/>If \(t > 3\), the equation becomes \(\tan^{-1}(t) = \tan^{-1}(2t) - \frac{\pi}{2} + \tan^{-1}(t/3)\). Since \(2t \cdot \frac{t}{3} > 6 > 1\), we have \(\tan^{-1}(2t) + \tan^{-1}(t/3) = \pi + \tan^{-1}\left(\frac{7t}{3 - 2t^2}\right)\), so \(\tan^{-1}(t) = \frac{\pi}{2} + \tan^{-1}\left(\frac{7t}{3 - 2t^2}\right)\). Taking the tangent of both sides gives \(t = \frac{2t^2 - 3}{7t} \implies 5t^2 = -3\), which has no real solution. By oddness of both sides, there is no solution for \(t < -3\) in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).<br/>Case 2: \(\theta \in \left(\frac{\pi}{2}, \frac{3\pi}{4}\right)\). Here \(t = \tan\theta < -1\), so \(\tan^{-1}(2t) < 0\) and \(-\frac{1}{2}\sin^{-1}\left(\frac{6t}{9+t^2}\right) \le \frac{\pi}{4}\). Hence the right-hand side is strictly less than \(\frac{\pi}{4}\), whereas \(\theta > \frac{\pi}{2}\), giving no solution.<br/>Case 3: \(\theta \in \left(-\frac{3\pi}{4}, -\frac{\pi}{2}\right)\). By oddness, the right-hand side is strictly greater than \(-\frac{\pi}{4}\), whereas \(\theta < -\frac{\pi}{2}\), giving no solution.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Direct substitution confirms \(\theta = -\frac{\pi}{4}, 0, \frac{\pi}{4}\) all satisfy the equation. Thus, the total number of real solutions is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q04 - Locus of intersection and tangent to hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) denote the locus of the point of intersection of the pair of lines</p><p>\[4x - 3y = 12\alpha,\]</p><p>\[4\alpha x + 3\alpha y = 12,\]</p><p>where \(\alpha\) varies over the set of non-zero real numbers. Let \(T\) be the tangent to \(S\) passing through the points \((p, 0)\) and \((0, q)\), \(q > 0\), and parallel to the line \(4x - \frac{3}{\sqrt{2}}y = 0\).</p><p>Then the value of \(pq\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The pair of lines is \(4x - 3y = 12\alpha\) and \(4\alpha x + 3\alpha y = 12\) with \(\alpha \in \mathbb{R} \setminus \{0\}\). The tangent \(T\) to the locus \(S\) has intercepts \(p\) and \(q > 0\) on the \(x\)- and \(y\)-axes, respectively, and is parallel to \(4x - \frac{3}{\sqrt{2}}y = 0\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(\alpha \neq 0\), we may divide the second line equation by \(\alpha\) and eliminate \(\alpha\) to obtain the Cartesian equation of the locus \(S\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A tangent of slope \(m\) to the standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) has the equation \(y = mx \pm \sqrt{a^2 m^2 - b^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the second equation, \(4x + 3y = \frac{12}{\alpha}\). Multiplying this with \(4x - 3y = 12\alpha\) eliminates \(\alpha\):<br/>\[(4x - 3y)(4x + 3y) = 144 \implies 16x^2 - 9y^2 = 144 \implies \frac{x^2}{9} - \frac{y^2}{16} = 1\]<br/>Here \(a^2 = 9\) and \(b^2 = 16\).<br/>The line \(4x - \frac{3}{\sqrt{2}}y = 0\) has slope \(m = \frac{4\sqrt{2}}{3}\). Since \(T\) is parallel to this line, \(T\) has slope \(m = \frac{4\sqrt{2}}{3}\).<br/>Using the tangent formula:<br/>\[y = \frac{4\sqrt{2}}{3}x \pm \sqrt{9\left(\frac{32}{9}\right) - 16} = \frac{4\sqrt{2}}{3}x \pm 4\]<br/>Since \(T\) passes through \((0, q)\) with \(q > 0\), the \(y\)-intercept is \(q = 4\), so \(T\) is given by:<br/>\[y = \frac{4\sqrt{2}}{3}x + 4\]<br/>Substituting \((p, 0)\) into \(T\):<br/>\[0 = \frac{4\sqrt{2}}{3}p + 4 \implies p = -\frac{3}{\sqrt{2}}\]<br/>Thus:<br/>\[pq = \left(-\frac{3}{\sqrt{2}}\right)(4) = -6\sqrt{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The condition \(a^2 m^2 - b^2 = 32 - 16 = 16 > 0\) confirms the tangent is real. Therefore, the value of \(pq\) is \(-6\sqrt{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-6\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-3\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-9\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-12\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:hyperbola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q05 - Eigenvalues and determinant of similar matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\) and \(P = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\). Let \(Q = \begin{pmatrix} x & y \\ z & 4 \end{pmatrix}\) for some non-zero real numbers \(x, y,\) and \(z\), for which there is a \(2 \times 2\) matrix \(R\) with all entries being non-zero real numbers, such that \(QR = RP\).</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\), \(P = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\), \(Q = \begin{pmatrix} x & y \\ z & 4 \end{pmatrix}\) with \(x, y, z \neq 0\), and a \(2 \times 2\) matrix \(R\) with all entries non-zero such that \(QR = RP\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Let the columns of \(R\) be \(v_1\) and \(v_2\). Since all entries of \(R\) are non-zero, both \(v_1\) and \(v_2\) are non-zero vectors.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(Qv = \lambda v\) for a non-zero vector \(v\), then \(\lambda\) is an eigenvalue of \(Q\), so \(\det(Q - \lambda I) = 0\). For a \(2 \times 2\) matrix with eigenvalues \(\lambda_1, \lambda_2\), \(\operatorname{tr}(Q) = \lambda_1 + \lambda_2\) and \(\det(Q) = \lambda_1 \lambda_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The matrix equation \(QR = RP\) gives:<br/>\[Q v_1 = 2 v_1 \quad \text{and} \quad Q v_2 = 3 v_2\]<br/>Since \(v_1, v_2 \neq \mathbf{0}\), \(2\) and \(3\) are the eigenvalues of \(Q\).<br/>Therefore, \(\det(Q - 2I) = 0\) and \(\det(Q - 3I) = 0\) (so \(\det(Q - 3I)\) is not \(15\)).<br/>Next, using the trace and determinant of \(Q\):<br/>\[\operatorname{tr}(Q) = x + 4 = 2 + 3 = 5 \implies x = 1\]<br/>\[\det(Q) = 4x - yz = 2 \times 3 = 6 \implies 4(1) - yz = 6 \implies yz = -2\]<br/>Finally, the eigenvalues of \(Q - 6I\) are \(2 - 6 = -4\) and \(3 - 6 = -3\), so:<br/>\[\det(Q - 6I) = (-4)(-3) = 12\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking that \(R\) can have all non-zero entries: eigenvectors for \(2\) and \(3\) satisfy \(-a + yc = 0\) and \(-2b + yd = 0\), which admit non-zero entries since \(y \neq 0\). Thus, the true statements are that the determinant of \(Q - 2I\) is zero and the determinant of \(Q - 6I\) is \(12\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The determinant of \(Q - 2I\) is zero</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The determinant of \(Q - 6I\) is \(12\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The determinant of \(Q - 3I\) is \(15\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(yz = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q06 - Locus of midpoints of parabolic chords</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) denote the locus of the mid-points of those chords of the parabola \(y^2 = x\), such that the area of the region enclosed between the parabola and the chord is \(\frac{4}{3}\). Let \(\mathcal{R}\) denote the region lying in the first quadrant, enclosed by the parabola \(y^2 = x\), the curve \(S\), and the lines \(x = 1\) and \(x = 4\).</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = x\). Chords of this parabola enclose an area of \(\frac{4}{3}\) with the parabola, and \(S\) is the locus of their mid-points. Region \(\mathcal{R}\) lies in the first quadrant, bounded by \(y^2 = x\), \(S\), \(x = 1\), and \(x = 4\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Parametrize two distinct points on \(y^2 = x\) as \((t_1^2, t_1)\) and \((t_2^2, t_2)\) with \(t_1 < t_2\). Let \((h, k)\) be the mid-point of the chord joining them.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The mid-point coordinates are \(h = \frac{t_1^2 + t_2^2}{2}\) and \(k = \frac{t_1 + t_2}{2}\). The area enclosed between \(x = y^2\) and the chord \(x = (t_1 + t_2)y - t_1 t_2\) is \(\int_{t_1}^{t_2} \left((t_1 + t_2)y - t_1 t_2 - y^2\right)dy = \frac{(t_2 - t_1)^3}{6}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Setting the enclosed area equal to \(\frac{4}{3}\):<br/>\[\frac{(t_2 - t_1)^3}{6} = \frac{4}{3} \implies (t_2 - t_1)^3 = 8 \implies t_2 - t_1 = 2\]<br/>Express \(h\) in terms of \(k\) and \(t_2 - t_1\):<br/>\[h = \frac{t_1^2 + t_2^2}{2} = \frac{(t_1 + t_2)^2 + (t_2 - t_1)^2}{4} = k^2 + \frac{4}{4} = k^2 + 1\]<br/>Thus the locus \(S\) has equation \(x = y^2 + 1\), or \(y^2 = x - 1\).<br/>Testing the candidate points: \((4, \sqrt{3})\) satisfies \(4 = (\sqrt{3})^2 + 1\), so \((4, \sqrt{3}) \in S\). However, \((5, \sqrt{2})\) gives \((\sqrt{2})^2 + 1 = 3 \neq 5\), so \((5, \sqrt{2}) \notin S\).<br/>In the first quadrant for \(x \in [1, 4]\), the parabola gives \(y = \sqrt{x}\) and \(S\) gives \(y = \sqrt{x - 1}\), with \(\sqrt{x} > \sqrt{x - 1}\). Therefore, the area of \(\mathcal{R}\) is:<br/>\[^\text{Area}(\mathcal{R}) = \int_1^4 \left(\sqrt{x} - \sqrt{x - 1}\right)dx = \left[\frac{2}{3}x^{3/2} - \frac{2}{3}(x - 1)^{3/2}\right]_1^4\]<br/>\[^\text{Area}(\mathcal{R}) = \left(\frac{16}{3} - \frac{2}{3}(3\sqrt{3})\right) - \left(\frac{2}{3} - 0\right) = \frac{14}{3} - 2\sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{14}{3} - 2\sqrt{3} \approx 4.667 - 3.464 = 1.203 > 0\), the area is valid. Thus, \((4, \sqrt{3}) \in S\) and the area of \(\mathcal{R}\) is \(\frac{14}{3} - 2\sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((4, \sqrt{3}) \in S\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((5, \sqrt{2}) \in S\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Area of \(\mathcal{R}\) is \(\frac{14}{3} - 2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Area of \(\mathcal{R}\) is \(\frac{14}{3} - \sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:parabola</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q07 - Ellipse and auxiliary circle geometry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) be two distinct points on the ellipse</p><p>\[\frac{x^2}{9} + \frac{y^2}{4} = 1\]</p><p>such that \(y_1 > 0\), and \(y_2 > 0\). Let \(C\) denote the circle \(x^2 + y^2 = 9\), and \(M\) be the point \((3, 0)\).</p><p>Suppose the line \(x = x_1\) intersects \(C\) at \(R\), and the line \(x = x_2\) intersects \(C\) at \(S\), such that the \(y\)-coordinates of \(R\) and \(S\) are positive. Let \(\angle ROM = \frac{\pi}{6}\) and \(\angle SOM = \frac{\pi}{3}\), where \(O\) denotes the origin \((0, 0)\). Let \(|XY|\) denote the length of the line segment \(XY\).</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) and its auxiliary circle \(C\) is \(x^2 + y^2 = 9\). Points \(R\) and \(S\) lie on \(C\) in the first quadrant with \(\angle ROM = \frac{\pi}{6}\) and \(\angle SOM = \frac{\pi}{3}\), where \(M = (3, 0)\) and \(O = (0, 0)\). Points \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) lie on the ellipse with \(y_1, y_2 > 0\) and share the \(x\)-coordinates of \(R\) and \(S\), respectively.</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(R\) and \(S\) are on the circle of radius \(3\) in the first quadrant, their angles with the positive \(x\)-axis give the eccentric angles \(\frac{\pi}{6}\) and \(\frac{\pi}{3}\) for \(P\) and \(Q\) on the ellipse with semi-axes \(a = 3\) and \(b = 2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A point on \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with eccentric angle \(\theta\) has coordinates \((a\cos\theta, b\sin\theta)\), while the corresponding point on the auxiliary circle is \((a\cos\theta, a\sin\theta)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the coordinates of \(R, P, S, Q\):<br/>\[R = \left(3\cos\frac{\pi}{6}, 3\sin\frac{\pi}{6}\right) = \left(\frac{3\sqrt{3}}{2}, \frac{3}{2}\right), \quad P = \left(3\cos\frac{\pi}{6}, 2\sin\frac{\pi}{6}\right) = \left(\frac{3\sqrt{3}}{2}, 1\right)\]<br/>\[S = \left(3\cos\frac{\pi}{3}, 3\sin\frac{\pi}{3}\right) = \left(\frac{3}{2}, \frac{3\sqrt{3}}{2}\right), \quad Q = \left(3\cos\frac{\pi}{3}, 2\sin\frac{\pi}{3}\right) = \left(\frac{3}{2}, \sqrt{3}\right)\]<br/>Find the equation of the line joining \(P\) and \(Q\):<br/>\[\text{Slope } = \frac{\sqrt{3} - 1}{\frac{3}{2} - \frac{3\sqrt{3}}{2}} = -\frac{2}{3}\]<br/>\[y - 1 = -\frac{2}{3}\left(x - \frac{3\sqrt{3}}{2}\right) \implies 3y - 3 = -2x + 3\sqrt{3} \implies 2x + 3y = 3(1 + \sqrt{3})\]<br/>Now evaluate the segment lengths with \(N_1 = (x_1, 0)\) and \(N_2 = (x_2, 0)\):<br/>\[|N_2Q| = y_2 = \sqrt{3}, \quad |N_2S| = y_S = \frac{3\sqrt{3}}{2} \implies 3|N_2Q| = 3\sqrt{3} = 2|N_2S|\]<br/>\[|N_1P| = y_1 = 1, \quad |N_1R| = y_R = \frac{3}{2} \implies 9|N_1P| = 9 \neq 6 = 4|N_1R|\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(P\) and \(Q\) satisfy \(2x + 3y = 3(1 + \sqrt{3})\), and the ratio of ordinates on the ellipse and auxiliary circle is \(b : a = 2 : 3\), giving \(3|N_2Q| = 2|N_2S|\). Thus, the true statements are that the line joining \(P\) and \(Q\) is \(2x + 3y = 3(1 + \sqrt{3})\) and \(3|N_2Q| = 2|N_2S|\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The equation of the line joining \(P\) and \(Q\) is \(2x + 3y = 3(1 + \sqrt{3})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The equation of the line joining \(P\) and \(Q\) is \(2x + y = 3(1 + \sqrt{3})\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(N_2 = (x_2, 0)\), then \(3|N_2Q| = 2|N_2S|\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(N_1 = (x_1, 0)\), then \(9|N_1P| = 4|N_1R|\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ellipse</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q08 - Local extrema of a trigonometric ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by</p><p>\[f(x) = \begin{cases} \frac{6x + \sin x}{2x + \sin x} & \text{if } x \neq 0, \\ \frac{7}{3} & \text{if } x = 0. \end{cases}\]</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f: \mathbb{R} \to \mathbb{R}\) is given by \(f(x) = \frac{6x + \sin x}{2x + \sin x}\) for \(x \neq 0\) and \(f(0) = \frac{7}{3}\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(\frac{d}{dx}(2x + \sin x) = 2 + \cos x > 0\), \(2x + \sin x = 0\) only at \(x = 0\). Moreover, \(\lim_{x \to 0} f(x) = \frac{6 + 1}{2 + 1} = \frac{7}{3} = f(0)\), so \(f\) is continuous on \(\mathbb{R}\), differentiable on \(\mathbb{R} \setminus \{0\}\), and even.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rewrite \(f(x) = 1 + \frac{4x}{2x + \sin x}\) for \(x \neq 0\). A critical point occurs where \(f'(x) = 0\), and the sign change of \(f'(x)\) determines local maxima (\(+\) to \(-\)) and local minima (\(-\) to \(+\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\) for \(x \neq 0\):<br/>\[f'(x) = \frac{4\left[(2x + \sin x) - x(2 + \cos x)\right]}{(2x + \sin x)^2} = \frac{4(\sin x - x\cos x)}{(2x + \sin x)^2}\]<br/>Near \(x = 0^+\), \(\sin x - x\cos x = \frac{x^3}{3} + O(x^5) > 0\), so \(f'(x) > 0\) for small \(x > 0\). Since \(f\) is even, \(f'(x) < 0\) for small \(x < 0\). Hence \(x = 0\) is a point of local minima.<br/>For \(x > 0\), \(f'(x) = 0 \iff \tan x = x\). Let \(g(x) = \sin x - x\cos x\); then \(g'(x) = x\sin x\).<br/>In each interval \((n\pi, n\pi + \frac{\pi}{2})\) for \(n \in \mathbb{N}\), \(\tan x = x\) has a unique root \(c_n\):<br/>- For odd \(n\), \(c_n \in ((2k+1)\pi, (2k+1)\pi + \frac{\pi}{2})\), where \(\sin c_n < 0\), so \(g'(c_n) < 0\). Thus \(f'(x)\) changes from \(+\) to \(-\), giving a local maxima.<br/>- For even \(n\), \(c_n \in (2k\pi, 2k\pi + \frac{\pi}{2})\), where \(\sin c_n > 0\), so \(g'(c_n) > 0\). Thus \(f'(x)\) changes from \(-\) to \(+\), giving a local minima.<br/>In \([\pi, 6\pi]\), the odd-\(n\) roots are \(c_1 \in (\pi, \frac{3\pi}{2})\), \(c_3 \in (3\pi, \frac{7\pi}{2})\), and \(c_5 \in (5\pi, \frac{11\pi}{2})\), so there are \(3\) points of local maxima.<br/>In \([2\pi, 4\pi]\), the only even-\(n\) root is \(c_2 \in (2\pi, \frac{5\pi}{2})\) (since \(c_4 > 4\pi\)), so there is \(1\) point of local minima.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(x = 0\) is a point of local minima, the number of points of local maxima in \([\pi, 6\pi]\) is \(3\), and the number of points of local minima in \([2\pi, 4\pi]\) is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The point \(x = 0\) is a point of local maxima of \(f\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The point \(x = 0\) is a point of local minima of \(f\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Number of points of local maxima of \(f\) in the interval \([\pi, 6\pi]\) is \(3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Number of points of local minima of \(f\) in the interval \([2\pi, 4\pi]\) is \(1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q09 - Homogeneous first-order differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y(x)\) be the solution of the differential equation</p><p>\[x^2 \frac{dy}{dx} + xy = x^2 + y^2, \quad x > \frac{1}{e},\]</p><p>satisfying \(y(1) = 0\). Then the value of \(2\frac{(y(e))^2}{y(e^2)}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the differential equation \(x^2 \frac{dy}{dx} + xy = x^2 + y^2\) for \(x > \frac{1}{e}\), with initial condition \(y(1) = 0\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(x > \frac{1}{e} > 0\), we can divide by \(x^2\) and recognize the equation as a homogeneous first-order differential equation in \(v = \frac{y}{x}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>With \(y = vx\), we have \(\frac{dy}{dx} = v + x\frac{dv}{dx}\), which reduces a homogeneous equation to a separable equation.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Divide by \(x^2\) and substitute \(y = vx\):<br/>\[v + x\frac{dv}{dx} + v = 1 + v^2 \implies x\frac{dv}{dx} = (v - 1)^2\]<br/>Separate variables and integrate:<br/>\[\int \frac{dv}{(v - 1)^2} = \int \frac{dx}{x} \implies -\frac{1}{v - 1} = \log_e x + C\]<br/>Using \(y(1) = 0\), we have \(v(1) = 0\), so:<br/>\[-\frac{1}{0 - 1} = 0 + C \implies C = 1\]<br/>Thus:<br/>\[v - 1 = -\frac{1}{1 + \log_e x} \implies v = \frac{\log_e x}{1 + \log_e x}\]<br/>Note that \(x > \frac{1}{e} \implies 1 + \log_e x > 0\), so the denominator is never zero. Hence:<br/>\[y(x) = \frac{x \log_e x}{1 + \log_e x}\]<br/>Evaluate at \(x = e\) and \(x = e^2\):<br/>\[y(e) = \frac{e \cdot 1}{1 + 1} = \frac{e}{2}, \quad y(e^2) = \frac{e^2 \cdot 2}{1 + 2} = \frac{2e^2}{3}\]<br/>Therefore:<br/>\[2\frac{(y(e))^2}{y(e^2)} = 2 \cdot \frac{e^2 / 4}{2e^2 / 3} = \frac{3}{4} = 0.75\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(y(1) = 0\) and differentiating \(y(x)\) confirms it satisfies the differential equation. The final answer is \(0.75\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q10 - Largest coefficient in a binomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a_0, a_1, \ldots, a_{23}\) be real numbers such that</p><p>\[\left(1 + \frac{2}{5} x\right)^{23} = \sum_{i=0}^{23} a_i x^i\]</p><p>for every real number \(x\). Let \(a_r\) be the largest among the numbers \(a_j\) for \(0 \leq j \leq 23\). Then the value of \(r\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(\left(1 + \frac{2}{5}x\right)^{23} = \sum_{i=0}^{23} a_i x^i\), and \(a_r\) is the largest coefficient among \(a_0, a_1, \ldots, a_{23}\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Each coefficient \(a_i\) is positive, so we can compare consecutive coefficients using their ratio \(\frac{a_i}{a_{i-1}}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Binomial Theorem, \(a_i = \binom{23}{i}\left(\frac{2}{5}\right)^i\) for \(0 \le i \le 23\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the ratio of consecutive coefficients for \(1 \le i \le 23\):<br/>\[\frac{a_i}{a_{i-1}} = \frac{\binom{23}{i}\left(\frac{2}{5}\right)^i}{\binom{23}{i-1}\left(\frac{2}{5}\right)^{i-1}} = \frac{24 - i}{i} \cdot \frac{2}{5}\]<br/>Find when \(a_i \ge a_{i-1}\):<br/>\[\frac{2(24 - i)}{5i} \ge 1 \iff 48 - 2i \ge 5i \iff 7i \le 48 \iff i \le \frac{48}{7} = 6\frac{6}{7}\]<br/>Thus \(a_i > a_{i-1}\) for \(i = 1, 2, 3, 4, 5, 6\), and \(a_i < a_{i-1}\) for \(i \ge 7\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The sequence \(a_i\) increases strictly up to \(i = 6\) and decreases strictly thereafter, so \(a_6\) is the unique maximum. Therefore, \(r = 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:binomial-theorem</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q11 - Conditional probability of defective bulb</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A factory has a total of three manufacturing units, \(M_1\), \(M_2\), and \(M_3\), which produce bulbs independent of each other. The units \(M_1\), \(M_2\), and \(M_3\) produce bulbs in the proportions of \(2:2:1\), respectively. It is known that \(20\%\) of the bulbs produced in the factory are defective. It is also known that, of all the bulbs produced by \(M_1\), \(15\%\) are defective. Suppose that, if a randomly chosen bulb produced in the factory is found to be defective, the probability that it was produced by \(M_2\) is \(\frac{2}{5}\).</p><p>If a bulb is chosen randomly from the bulbs produced by \(M_3\), then the probability that it is defective is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Units \(M_1, M_2, M_3\) produce bulbs in the ratio \(2:2:1\). Let \(D\) be the event that a bulb is defective. We are given \(P(D) = 0.20\), \(P(D \mid M_1) = 0.15\), and \(P(M_2 \mid D) = \frac{2}{5} = 0.4\).</p><p><strong>Step 2: Model and Conventions</strong><br/>The events \(M_1, M_2, M_3\) partition the sample space of all bulbs produced in the factory, with prior probabilities \(P(M_1) = \frac{2}{5} = 0.4\), \(P(M_2) = \frac{2}{5} = 0.4\), and \(P(M_3) = \frac{1}{5} = 0.2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Total Probability, \(P(D) = P(M_1 \cap D) + P(M_2 \cap D) + P(M_3 \cap D)\), and by conditional probability, \(P(A \cap B) = P(A)P(B \mid A)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the joint probabilities:<br/>\[P(M_1 \cap D) = P(M_1)P(D \mid M_1) = 0.4 \times 0.15 = 0.06\]<br/>\[P(M_2 \cap D) = P(D)P(M_2 \mid D) = 0.20 \times 0.4 = 0.08\]<br/>Use the Law of Total Probability to find \(P(M_3 \cap D)\):<br/>\[0.20 = 0.06 + 0.08 + P(M_3 \cap D) \implies P(M_3 \cap D) = 0.06\]<br/>Now find the required conditional probability \(P(D \mid M_3)\):<br/>\[P(D \mid M_3) = \frac{P(M_3 \cap D)}{P(M_3)} = \frac{0.06}{0.2} = 0.3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The probability \(0.3\) lies in \([0, 1]\), and \(0.4(0.15) + 0.4(0.20) + 0.2(0.30) = 0.06 + 0.08 + 0.06 = 0.20\). Thus, the required probability is \(0.3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.3</text>
+      <tolerance>0.03</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q12 - Coplanarity condition for linear combinations of vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the vectors</p><p>\[\vec{x} = \hat{\imath} + 2\hat{\jmath} + 3\hat{k}, \quad \vec{y} = 2\hat{\imath} + 3\hat{\jmath} + \hat{k}, \quad \text{and} \quad \vec{z} = 3\hat{\imath} + \hat{\jmath} + 2\hat{k}.\]</p><p>For two distinct positive real numbers \(\alpha\) and \(\beta\), define</p><p>\[\vec{X} = \alpha \vec{x} + \beta \vec{y} - \vec{z}, \quad \vec{Y} = \alpha \vec{y} + \beta \vec{z} - \vec{x}, \quad \text{and} \quad \vec{Z} = \alpha \vec{z} + \beta \vec{x} - \vec{y}.\]</p><p>If the vectors \(\vec{X}, \vec{Y}\), and \(\vec{Z}\) lie in a plane, then the value of \(\alpha + \beta - 3\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{x} = \hat{\imath} + 2\hat{\jmath} + 3\hat{k}\), \(\vec{y} = 2\hat{\imath} + 3\hat{\jmath} + \hat{k}\), \(\vec{z} = 3\hat{\imath} + \hat{\jmath} + 2\hat{k}\), and distinct positive real numbers \(\alpha, \beta\) such that \(\vec{X}, \vec{Y}, \vec{Z}\) are coplanar.</p><p><strong>Step 2: Model and Conventions</strong><br/>First check whether \(\vec{x}, \vec{y}, \vec{z}\) are linearly independent by computing their scalar triple product \([\vec{x}\ \vec{y}\ \vec{z}]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(\vec{x}, \vec{y}, \vec{z}\) are linearly independent, then three linear combinations \(\vec{X}, \vec{Y}, \vec{Z}\) are coplanar if and only if the determinant of the coefficient matrix is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \([\vec{x}\ \vec{y}\ \vec{z}]\):<br/>\[\begin{vmatrix} 1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 1 & 2 \end{vmatrix} = 1(6 - 1) - 2(4 - 3) + 3(2 - 9) = 5 - 2 - 21 = -18 \neq 0\]<br/>Thus \(\vec{x}, \vec{y}, \vec{z}\) are linearly independent. Coplanarity of \(\vec{X}, \vec{Y}, \vec{Z}\) requires:<br/>\[\begin{vmatrix} \alpha & \beta & -1 \\ -1 & \alpha & \beta \\ \beta & -1 & \alpha \end{vmatrix} = 0\]<br/>Expanding the determinant:<br/>\[\alpha(\alpha^2 + \beta) - \beta(-\alpha - \beta^2) - 1(1 - \alpha\beta) = \alpha^3 + \beta^3 - 1 + 3\alpha\beta = 0\]<br/>Factoring using \(a^3 + b^3 + c^3 - 3abc = (a + b + c)\cdot \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]\) with \(a = \alpha, b = \beta, c = -1\):<br/>\[\frac{1}{2}(\alpha + \beta - 1)\left[(\alpha - \beta)^2 + (\beta + 1)^2 + (\alpha + 1)^2\right] = 0\]<br/>Since \(\alpha\) and \(\beta\) are distinct positive real numbers, \((\alpha - \beta)^2 + (\beta + 1)^2 + (\alpha + 1)^2 > 0\). Hence:<br/>\[\alpha + \beta - 1 = 0 \implies \alpha + \beta = 1\]<br/>Therefore, \(\alpha + \beta - 3 = 1 - 3 = -2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(\alpha + \beta = 1\), \(\vec{X} + \vec{Y} + \vec{Z} = (\alpha + \beta - 1)(\vec{x} + \vec{y} + \vec{z}) = \mathbf{0}\), confirming coplanarity. Thus, the value of \(\alpha + \beta - 3\) is \(-2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

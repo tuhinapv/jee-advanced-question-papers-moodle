@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q06 - Twice differentiable function from functional limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: (0, \pi) \to \mathbb{R}\) be a twice differentiable function such that</p><p>\[\lim_{t \to x} \frac{f(x) \sin t - f(t) \sin x}{t - x} = \sin^2 x \quad \text{for all } x \in (0, \pi).\]</p><p>If \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\), then which of the following statement(s) is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: (0, \pi) \to \mathbb{R}\) is twice differentiable, \(\lim_{t \to x} \frac{f(x) \sin t - f(t) \sin x}{t - x} = \sin^2 x\) for all \(x \in (0, \pi)\), and \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(x \in (0, \pi)\), \(\sin x > 0\), so division by \(\sin^2 x\) is valid.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating numerator and denominator with respect to \(t\) (L'Hôpital's rule / definition of derivative) and using the quotient rule \(\frac{d}{dx}\left(\frac{f(x)}{\sin x}\right) = \frac{f'(x)\sin x - f(x)\cos x}{\sin^2 x}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the limit as \(t \to x\):<br/>\[f(x)\cos x - f'(x)\sin x = \sin^2 x\]<br/>Dividing by \(\sin^2 x\):<br/>\[\frac{f'(x)\sin x - f(x)\cos x}{\sin^2 x} = -1 \implies \frac{d}{dx}\left(\frac{f(x)}{\sin x}\right) = -1\]<br/>Integrating with respect to \(x\):<br/>\[\frac{f(x)}{\sin x} = -x + C\]<br/>Using \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\) and \(\sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\):<br/>\[\frac{-\pi/12}{1/2} = -\frac{\pi}{6} + C \implies -\frac{\pi}{6} = -\frac{\pi}{6} + C \implies C = 0\]<br/>Hence, \(f(x) = -x\sin x\) for all \(x \in (0, \pi)\).<br/><br/>Checking each statement:<br/>1. \(f\left(\frac{\pi}{4}\right) = -\frac{\pi}{4}\sin\left(\frac{\pi}{4}\right) = -\frac{\pi}{4\sqrt{2}} \neq \frac{\pi}{4\sqrt{2}}\).<br/>2. Let \(h(x) = \sin x - x + \frac{x^3}{6}\). Then \(h(0) = 0\), \(h'(x) = \cos x - 1 + \frac{x^2}{2}\) with \(h'(0) = 0\), and \(h''(x) = x - \sin x > 0\) for all \(x > 0\). Thus \(h(x) > 0\) for all \(x \in (0, \pi)\), so \(\sin x > x - \frac{x^3}{6}\), which multiplies by \(-x < 0\) to give \(f(x) = -x\sin x < \frac{x^4}{6} - x^2\) for all \(x \in (0, \pi)\).<br/>3. Differentiating \(f(x) = -x\sin x\) gives \(f'(x) = -\sin x - x\cos x\). Since \(f'(\pi/2) = -1 < 0\) and \(\lim_{x \to \pi^-} f'(x) = \pi > 0\), by the Intermediate Value Theorem there exists \(\alpha \in (\pi/2, \pi) \subset (0, \pi)\) such that \(f'(\alpha) = 0\).<br/>4. Differentiating again gives \(f''(x) = -2\cos x + x\sin x\). At \(x = \frac{\pi}{2}\), \(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = \frac{\pi}{2} + \left(-\frac{\pi}{2}\right) = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are \(f(x) < \frac{x^4}{6} - x^2\) for all \(x \in (0, \pi)\), there exists \(\alpha \in (0, \pi)\) such that \(f'(\alpha) = 0\), and \(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f\left(\frac{\pi}{4}\right) = \frac{\pi}{4\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) < \frac{x^4}{6} - x^2\) for all \(x \in (0, \pi)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists \(\alpha \in (0, \pi)\) such that \(f'(\alpha) = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q07 - Definite integral via rational substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the integral</p><p>\[\int_{0}^{\frac{1}{2}} \frac{1 + \sqrt{3}}{((x + 1)^2 (1 - x)^6)^{\frac{1}{4}}}\,dx\]</p><p>is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Definite integral \(I = \int_{0}^{1/2} \frac{1 + \sqrt{3}}{((x + 1)^2 (1 - x)^6)^{1/4}}\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([0, 1/2]\), both \(1 + x > 0\) and \(1 - x > 0\), so \(((x+1)^2(1-x)^6)^{1/4} = (1+x)^{1/2}(1-x)^{3/2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the substitution \(t = \frac{1 + x}{1 - x}\), we have \(dt = \frac{2}{(1 - x)^2}\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the integrand as:<br/>\[I = (1 + \sqrt{3})\int_{0}^{1/2} \frac{1}{\sqrt{\frac{1 + x}{1 - x}}}\cdot \frac{dx}{(1 - x)^2}\]<br/>Substitute \(t = \frac{1 + x}{1 - x}\), so \(\frac{dx}{(1 - x)^2} = \frac{1}{2}\,dt\). At \(x = 0\), \(t = 1\); at \(x = \frac{1}{2}\), \(t = \frac{3/2}{1/2} = 3\).<br/>\[I = \frac{1 + \sqrt{3}}{2}\int_{1}^{3} t^{-1/2}\,dt = (1 + \sqrt{3})\left[\sqrt{t}\right]_{1}^{3} = (1 + \sqrt{3})(\sqrt{3} - 1) = 3 - 1 = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand is positive on \([0, 1/2]\), \(I > 0\). The value of the integral is \(2.00\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q08 - Maximum determinant of 3x3 matrix with entries in -1, 0, 1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a matrix of order \(3 \times 3\) such that all the entries in \(P\) are from the set \(\{-1, 0, 1\}\). Then, the maximum possible value of the determinant of \(P\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P\) is a \(3 \times 3\) matrix with every entry \(p_{ij} \in \{-1, 0, 1\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We seek \(\max \det(P)\) over all \(3^9\) such matrices.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Hadamard's inequality, \(|\det(P)| \le \|R_1\|\,\|R_2\|\,\|R_3\|\), where \(R_i\) are the rows of \(P\). Moreover, the determinant expansion of a \(3 \times 3\) matrix has \(6\) signed products of \(3\) entries.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since each entry satisfies \(|p_{ij}| \le 1\), each row has Euclidean norm \(\|R_i\| \le \sqrt{1^2 + 1^2 + 1^2} = \sqrt{3}\). Thus:<br/>\[\det(P) \le (\sqrt{3})^3 = 3\sqrt{3} \approx 5.196 \implies \det(P) \le 5\]<br/>To check whether \(\det(P) = 5\) is attainable, note that if any entry is \(0\), at least \(2\) of the \(6\) permutation terms in \(\det(P)\) vanish, leaving at most \(4\) terms of \(\pm 1\), so \(\det(P) \le 4\). If all \(9\) entries are \(\pm 1\), then all \(6\) terms in \(\det(P)\) are \(\pm 1\); the sum of \(6\) odd integers is always even, so \(\det(P) \neq 5\) and \(\det(P) \le 4\).<br/>Finally, the value \(4\) is achieved by:<br/>\[P = \begin{bmatrix} 1 & 1 & 1 \\ 1 & -1 & 1 \\ 1 & 1 & -1 \end{bmatrix} \implies \det(P) = 1(1 - 1) - 1(-1 - 1) + 1(1 + 1) = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both the upper bound \(\det(P) \le 4\) and an explicit matrix with \(\det(P) = 4\) are established. The maximum possible value of \(\det(P)\) is \(4.00\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q09 - Counting one-one and onto functions between finite sets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be a set with exactly \(5\) elements and \(Y\) be a set with exactly \(7\) elements. If \(\alpha\) is the number of one-one functions from \(X\) to \(Y\) and \(\beta\) is the number of onto functions from \(Y\) to \(X\), then the value of \(\frac{1}{5!}(\beta - \alpha)\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|X| = 5\), \(|Y| = 7\). \(\alpha\) is the number of injective (one-one) functions \(X \to Y\), and \(\beta\) is the number of surjective (onto) functions \(Y \to X\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(X\) and \(Y\) consist of distinct elements.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of injective functions from a \(5\)-element set to a \(7\)-element set is \({}^7P_5 = \frac{7!}{(7 - 5)!}\). The number of surjective functions from a \(7\)-element set onto a \(5\)-element set is \(5! \, S(7, 5)\), where \(S(7, 5)\) is the Stirling number of the second kind (number of partitions of \(7\) distinct elements into \(5\) non-empty subsets).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(\frac{\alpha}{5!}\):<br/>\[\alpha = {}^7P_5 = 7 \times 6 \times 5! \implies \frac{\alpha}{5!} = 42\]<br/>Next, compute \(\frac{\beta}{5!} = S(7, 5)\) by counting partitions of \(7\) distinct elements into \(5\) non-empty subsets. The only possible integer partitions of \(7\) into \(5\) positive parts are:<br/>- \(3 + 1 + 1 + 1 + 1\): \(\binom{7}{3} = 35\) ways.<br/>- \(2 + 2 + 1 + 1 + 1\): \(\frac{1}{2!}\binom{7}{2}\binom{5}{2} = \frac{21 \times 10}{2} = 105\) ways.<br/>Thus, \(\frac{\beta}{5!} = 35 + 105 = 140\).<br/>Therefore:<br/>\[\frac{1}{5!}(\beta - \alpha) = 140 - 42 = 98\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking via Inclusion-Exclusion: \(\beta = 5^7 - 5\cdot 4^7 + 10\cdot 3^7 - 10\cdot 2^7 + 5\cdot 1^7 = 78125 - 81920 + 21870 - 1280 + 5 = 16800\), and \(16800 / 120 = 140\). Thus, \(\frac{1}{5!}(\beta - \alpha) = 98.00\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>98.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q10 - Limit at minus infinity for separable differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be a differentiable function with \(f(0) = 0\). If \(y = f(x)\) satisfies the differential equation</p><p>\[\frac{dy}{dx} = (2 + 5y)(5y - 2),\]</p><p>then the value of \(\lim_{x \to -\infty} f(x)\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable, \(f(0) = 0\), and \(\frac{dy}{dx} = (2 + 5y)(5y - 2) = 25y^2 - 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y(0) = 0 \in (-2/5, 2/5)\) and \(y = \pm \frac{2}{5}\) are equilibrium solutions, by uniqueness of solutions \(y(x) \in (-2/5, 2/5)\) for all \(x \in \mathbb{R}\), so \(2 - 5y > 0\) and \(2 + 5y > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Separating variables and using partial fractions: \(\frac{1}{25y^2 - 4} = \frac{1}{4}\left(\frac{1}{5y - 2} - \frac{1}{5y + 2}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Separating variables:<br/>\[\frac{dy}{25y^2 - 4} = dx \implies \frac{1}{4}\left(\frac{1}{5y - 2} - \frac{1}{5y + 2}\right)dy = dx\]<br/>Integrating both sides:<br/>\[\frac{1}{20}\ln\left(\frac{2 - 5y}{2 + 5y}\right) = x + C\]<br/>Using \(y(0) = 0\) gives \(C = \frac{1}{20}\ln(1) = 0\). Solving for \(y\):<br/>\[\frac{2 - 5y}{2 + 5y} = e^{20x} \implies 2 - 5y = (2 + 5y)e^{20x} \implies y = f(x) = \frac{2}{5}\left(\frac{1 - e^{20x}}{1 + e^{20x}}\right)\]<br/>Taking the limit as \(x \to -\infty\), since \(e^{20x} \to 0\):<br/>\[\lim_{x \to -\infty} f(x) = \frac{2}{5}\left(\frac{1 - 0}{1 + 0}\right) = \frac{2}{5} = 0.40\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(\frac{dy}{dx} < 0\) everywhere on \((-2/5, 2/5)\), so as \(x \to -\infty\), \(y\) increases monotonically toward the upper equilibrium \(\frac{2}{5} = 0.40\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.40</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q11 - Functional differential equation for exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be a differentiable function with \(f(0) = 1\) and satisfying the equation</p><p>\[f(x + y) = f(x)f'(y) + f'(x)f(y) \quad \text{for all } x, y \in \mathbb{R}.\]</p><p>Then, the value of \(\log_e(f(4))\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable, \(f(0) = 1\), and \(f(x + y) = f(x)f'(y) + f'(x)f(y)\) for all \(x, y \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The functional equation holds identically for all real \(x\) and \(y\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substituting \(y = 0\) reduces the functional equation to a first-order linear differential equation in \(x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, set \(x = 0\) and \(y = 0\):<br/>\[f(0) = 2f(0)f'(0) \implies 1 = 2(1)f'(0) \implies f'(0) = \frac{1}{2}\]<br/>Next, set \(y = 0\) for arbitrary \(x \in \mathbb{R}\):<br/>\[f(x) = f(x)f'(0) + f'(x)f(0) = \frac{1}{2}f(x) + f'(x) \implies f'(x) = \frac{1}{2}f(x)\]<br/>Solving \(\frac{f'(x)}{f(x)} = \frac{1}{2}\) with \(f(0) = 1\) gives:<br/>\[f(x) = e^{x/2}\]<br/>Therefore, \(f(4) = e^{4/2} = e^2\), and:<br/>\[\log_e(f(4)) = \log_e(e^2) = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(x) = e^{x/2}\) back into the original equation gives \(e^{x/2}\left(\frac{1}{2}e^{y/2}\right) + \left(\frac{1}{2}e^{x/2}\right)e^{y/2} = e^{(x+y)/2} = f(x+y)\). Thus, \(\log_e(f(4)) = 2.00\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q12 - Image of a point in coordinate and inclined planes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be a point in the first octant, whose image \(Q\) in the plane \(x + y = 3\) (that is, the line segment \(PQ\) is perpendicular to the plane \(x + y = 3\) and the mid-point of \(PQ\) lies in the plane \(x + y = 3\)) lies on the \(z\)-axis. Let the distance of \(P\) from the \(x\)-axis be \(5\). If \(R\) is the image of \(P\) in the \(xy\)-plane, then the length of \(PR\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(x, y, z)\) lies in the first octant (\(x > 0, y > 0, z > 0\)). Its reflection \(Q\) in the plane \(x + y = 3\) lies on the \(z\)-axis, so \(Q = (0, 0, c)\). The distance of \(P\) from the \(x\)-axis is \(5\), and \(R\) is the reflection of \(P\) in the \(xy\)-plane.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The reflection of \((x, y, z)\) in the \(xy\)-plane (\(z = 0\)) is \((x, y, -z)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The image \(Q(x', y', z')\) of \(P(x, y, z)\) in the plane \(ax + by + cz + d = 0\) satisfies \(\frac{x' - x}{a} = \frac{y' - y}{b} = \frac{z' - z}{c} = -\frac{2(ax + by + cz + d)}{a^2 + b^2 + c^2}\). The distance of \(P(x, y, z)\) from the \(x\)-axis is \(\sqrt{y^2 + z^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the plane \(x + y - 3 = 0\) with \(Q = (0, 0, c)\):<br/>\[\frac{0 - x}{1} = \frac{0 - y}{1} = \frac{c - z}{0} = -\frac{2(x + y - 3)}{1^2 + 1^2} = -(x + y - 3)\]<br/>From the first two ratios, \(-x = -y \implies x = y\), and \(-x = -(2x - 3) \implies x = 3\), so \(y = 3\).<br/>Using the distance of \(P(3, 3, z)\) from the \(x\)-axis:<br/>\[\sqrt{y^2 + z^2} = 5 \implies 3^2 + z^2 = 25 \implies z^2 = 16 \implies z = 4 \quad (z > 0)\]<br/>Since \(R\) is the image of \(P(3, 3, 4)\) in the \(xy\)-plane, \(R = (3, 3, -4)\).<br/>Therefore, the length of \(PR\) is:<br/>\[PR = |4 - (-4)| = 8\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: midpoint of \(P(3, 3, 4)\) and \(Q(0, 0, 4)\) is \((1.5, 1.5, 4)\), which satisfies \(x + y = 3\), and \(PQ\) is parallel to \((1, 1, 0)\). Thus, \(PR = 8.00\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q13 - Vector cross product magnitude in unit cube</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the cube in the first octant with sides \(OP\), \(OQ\) and \(OR\) of length \(1\), along the \(x\)-axis, \(y\)-axis and \(z\)-axis, respectively, where \(O(0,0,0)\) is the origin. Let \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\) be the centre of the cube and \(T\) be the vertex of the cube opposite to the origin \(O\) such that \(S\) lies on the diagonal \(OT\). If \(\vec{p} = \overrightarrow{SP}\), \(\vec{q} = \overrightarrow{SQ}\), \(\vec{r} = \overrightarrow{SR}\) and \(\vec{t} = \overrightarrow{ST}\), then the value of</p><p>\[\left| (\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t}) \right|\]</p><p>is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of the unit cube: \(O(0,0,0)\), \(P(1,0,0)\), \(Q(0,1,0)\), \(R(0,0,1)\), \(T(1,1,1)\), and centre \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard right-handed Cartesian coordinate system \((\hat{i}, \hat{j}, \hat{k})\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\overrightarrow{AB} = \vec{B} - \vec{A}\), and the cross product is computed via determinants.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Write the four vectors:<br/>\[\vec{p} = \frac{1}{2}(\hat{i} - \hat{j} - \hat{k}), \quad \vec{q} = \frac{1}{2}(-\hat{i} + \hat{j} - \hat{k}), \quad \vec{r} = \frac{1}{2}(-\hat{i} - \hat{j} + \hat{k}), \quad \vec{t} = \frac{1}{2}(\hat{i} + \hat{j} + \hat{k})\]<br/>Compute \(\vec{p} \times \vec{q}\):<br/>\[\vec{p} \times \vec{q} = \frac{1}{4}\begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & -1 & -1 \\ -1 & 1 & -1 \end{vmatrix} = \frac{1}{4}(2\hat{i} + 2\hat{j}) = \frac{1}{2}(\hat{i} + \hat{j})\]<br/>Compute \(\vec{r} \times \vec{t}\):<br/>\[\vec{r} \times \vec{t} = \frac{1}{4}\begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ -1 & -1 & 1 \\ 1 & 1 & 1 \end{vmatrix} = \frac{1}{4}(-2\hat{i} + 2\hat{j}) = \frac{1}{2}(-\hat{i} + \hat{j})\]<br/>Now take their cross product:<br/>\[(\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t}) = \frac{1}{4}(\hat{i} + \hat{j}) \times (-\hat{i} + \hat{j}) = \frac{1}{4}(2\hat{k}) = \frac{1}{2}\hat{k}\]<br/>Taking the magnitude:<br/>\[\left|(\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t})\right| = \frac{1}{2} = 0.50\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(\vec{p}\times\vec{q}\) and \(\vec{r}\times\vec{t}\) are orthogonal vectors in the \(xy\)-plane, each of magnitude \(\frac{1}{\sqrt{2}}\), so the magnitude of their cross product is \(\frac{1}{\sqrt{2}} \times \frac{1}{\sqrt{2}} = 0.50\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.50</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q14 - Weighted sum of squares of binomial coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[X = \left({}^{10}C_1\right)^2 + 2\left({}^{10}C_2\right)^2 + 3\left({}^{10}C_3\right)^2 + \cdots + 10\left({}^{10}C_{10}\right)^2,\]</p><p>where \({}^{10}C_r\), \(r \in \{1, 2, \dots, 10\}\) denote binomial coefficients. Then, the value of \(\frac{1}{1430}X\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(X = \sum_{r=1}^{10} r \left({}^{10}C_r\right)^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard binomial coefficients \({}^nC_r = \binom{n}{r}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Symmetry of binomial coefficients: \({}^nC_r = {}^nC_{n-r}\), and Vandermonde's identity: \(\sum_{r=0}^{n} \left({}^nC_r\right)^2 = {}^{2n}C_n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Writing \(X = \sum_{r=0}^{10} r\left({}^{10}C_r\right)^2\) and reversing the index \(r \to 10 - r\):<br/>\[X = \sum_{r=0}^{10} (10 - r)\left({}^{10}C_{10-r}\right)^2 = 10\sum_{r=0}^{10}\left({}^{10}C_r\right)^2 - X\]<br/>Thus:<br/>\[2X = 10\cdot {}^{20}C_{10} \implies X = 5\cdot {}^{20}C_{10}\]<br/>Now compute \(\frac{X}{1430}\):<br/>\[\frac{X}{1430} = \frac{5}{1430}{}^{20}C_{10} = \frac{1}{286}{}^{20}C_{10}\]<br/>Since \({}^{20}C_{10} = 184756\) and \(286 = 2 \times 11 \times 13\):<br/>\[\frac{184756}{286} = 646\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(646 \times 286 = 184756 = {}^{20}C_{10}\). Thus, \(\frac{1}{1430}X = 646.00\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>646.00</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION3_Q15 - Domain and range of logarithmic and inverse sine functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E_1 = \left\{x \in \mathbb{R} : x \neq 1 \text{ and } \frac{x}{x-1} > 0\right\}\) and \(E_2 = \left\{x \in E_1 : \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right) \text{ is a real number}\right\}\). (Here, the inverse trigonometric function \(\sin^{-1} x\) assumes values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).)</p><p>Let \(f: E_1 \to \mathbb{R}\) be the function defined by \(f(x) = \log_e\left(\frac{x}{x-1}\right)\) and \(g: E_2 \to \mathbb{R}\) be the function defined by \(g(x) = \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right)\).</p><table><thead><tr><th>LIST-I</th><th>LIST-II</th></tr></thead><tbody><tr><td>P. The range of \(f\) is</td><td>1. \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\)</td></tr><tr><td>Q. The range of \(g\) contains</td><td>2. \((0, 1)\)</td></tr><tr><td>R. The domain of \(f\) contains</td><td>3. \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</td></tr><tr><td>S. The domain of \(g\) is</td><td>4. \((-\infty, 0) \cup (0, \infty)\)</td></tr><tr><td></td><td>5. \(\left(-\infty, \frac{e}{e-1}\right]\)</td></tr><tr><td></td><td>6. \((-\infty, 0) \cup \left(\frac{1}{2}, \frac{e}{e-1}\right]\)</td></tr></tbody></table><p>The correct option is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \log_e\left(\frac{x}{x-1}\right)\) on \(E_1 = \{x \neq 1 : \frac{x}{x-1} > 0\}\), and \(g(x) = \sin^{-1}(f(x))\) on \(E_2 = \{x \in E_1 : -1 \le f(x) \le 1\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\sin^{-1}(u)\) is defined for \(u \in [-1, 1]\) and takes values in \([-\pi/2, \pi/2]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{x}{x-1} = 1 + \frac{1}{x-1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Domain and Range of \(f\):</strong> \(\frac{x}{x-1} > 0 \iff x \in (-\infty, 0) \cup (1, \infty) = E_1\).<br/>- For \(x \in (-\infty, 0)\), \(\frac{x}{x-1} = 1 + \frac{1}{x-1}\) takes all values in \((0, 1)\), so \(f(x) \in (-\infty, 0)\).<br/>- For \(x \in (1, \infty)\), \(\frac{x}{x-1}\) takes all values in \((1, \infty)\), so \(f(x) \in (0, \infty)\).<br/>Hence, the range of \(f\) is \((-\infty, 0) \cup (0, \infty)\) (\(P \to 4\)).<br/><br/>2. <strong>Domain of \(g\):</strong> Requiring \(-1 \le \log_e\left(\frac{x}{x-1}\right) \le 1\) gives \(\frac{1}{e} \le \frac{x}{x-1} \le e\).<br/>- On \((-\infty, 0)\), \(\frac{x}{x-1} < 1 < e\) always, and \(\frac{x}{x-1} \ge \frac{1}{e} \iff ex \le x - 1 \iff x \le \frac{1}{1-e}\).<br/>- On \((1, \infty)\), \(\frac{x}{x-1} > 1 > \frac{1}{e}\) always, and \(\frac{x}{x-1} \le e \iff x \le ex - e \iff x \ge \frac{e}{e-1}\).<br/>Thus, the domain of \(g\) is \(E_2 = \left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\) (\(S \to 1\)).<br/><br/>3. <strong>Range of \(g\) and Subset Check for Domain of \(f\):</strong> Since \(f(E_2) = [-1, 0) \cup (0, 1]\), the range of \(g\) is \([-\pi/2, 0) \cup (0, \pi/2]\), which contains \((0, 1)\) (\(Q \to 2\)). Also, \(E_1 = (-\infty, 0) \cup (1, \infty)\) contains \(E_2\) (\(R \to 1\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct matching is \(P \to 4\); \(Q \to 2\); \(R \to 1\); and \(S \to 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P \to 4\); \(Q \to 2\); \(R \to 1\); \(S \to 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(P \to 3\); \(Q \to 3\); \(R \to 6\); \(S \to 5\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(P \to 4\); \(Q \to 2\); \(R \to 1\); \(S \to 6\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(P \to 4\); \(Q \to 3\); \(R \to 6\); \(S \to 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

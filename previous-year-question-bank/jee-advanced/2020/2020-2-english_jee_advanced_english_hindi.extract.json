@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2020-2-english.pdf",
+  "source_sha256": "667aa908e281ddeaa0d2ed2515ff22cd13203350cc938fbb0b36f9614580ed64",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english",
+      "hindi"
+    ],
+    "standards": "jee_advanced",
+    "tags": "year:2020",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "94995b9c513d57da3d7c5fa12d4cf529063e9e0bc140621e1ebb93c59af87fdc",
+    "category_path": "$module$/top/previous-year-question-bank/previous-year-question-bank/jee-advanced/2020/2020-2-english/english_hindi",
+    "grading_profile_markdown_sha256": "4ecf563955ba0e57bd059e5f8f2ae9f439a429eb7bc4d2507110c53bd976b1b2"
+  },
+  "output_file": "2020-2-english_jee_advanced_english_hindi.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_20",
+    "pages_21_22"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 9,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 13,
+      "error": null,
+      "attempt_count": 2,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 11,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Flagged a placeholder answer choice as unsupported for grading; source content or key needs review.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_16_20",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 20,
+      "response_file": "pages_16_20.response.txt",
+      "questions_file": "pages_16_20.xml",
+      "question_count": 15,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key.",
+        "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+      ]
+    },
+    {
+      "id": "pages_21_22",
+      "status": "completed",
+      "page_start": 21,
+      "page_end": 22,
+      "response_file": "pages_21_22.response.txt",
+      "questions_file": "pages_21_22.xml",
+      "question_count": 6,
+      "error": null,
+      "attempt_count": 1,
+      "manual_corrections": [
+        "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key."
+      ]
+    }
+  ],
+  "final_sha256": "28b3802d62c1843b7a4399ba31e65b4c1df5cfb62cd2ce203cb83bd5c82ff9f6",
+  "manual_corrections": [
+    {
+      "original_final_sha256": "4c2df902139aac65f630732323bc1cc0a7b6c04af8acf547424778ca10a99b31",
+      "description": "Flagged extracted grading and answer keys for review; the Markdown grading profile is not a reviewed machine-readable key."
+    },
+    {
+      "original_final_sha256": "4d4c46d304ea48fc1cf972f223bf5b40c91122151bf0180d43c0b639fc6e38a5",
+      "description": "Flagged a placeholder answer choice as unsupported for grading; source content or key needs review."
+    },
+    {
+      "original_final_sha256": "6472c9f92b43d5ca8406d9c4277f657a584d59a8b459b4781e0754c0bb1ceddf",
+      "description": "Applied the official conditional multiple-response scheme to ordinary four-choice questions; retained unreviewed keys and flagged both variants of malformed choices."
+    }
+  ]
+}

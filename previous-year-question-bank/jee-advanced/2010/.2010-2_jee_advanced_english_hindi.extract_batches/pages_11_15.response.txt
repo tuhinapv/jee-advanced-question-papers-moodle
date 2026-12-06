@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONII_Q30 - Determinant of adjoint matrices equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(k\) be a positive real number and let</p><p>\[A = \begin{bmatrix} 2k-1 &amp; 2\sqrt{k} &amp; 2\sqrt{k} \\ 2\sqrt{k} &amp; 1 &amp; -2k \\ -2\sqrt{k} &amp; 2k &amp; -1 \end{bmatrix} \text{ and } B = \begin{bmatrix} 0 &amp; 2k-1 &amp; \sqrt{k} \\ 1-2k &amp; 0 &amp; 2\sqrt{k} \\ -\sqrt{k} &amp; -2\sqrt{k} &amp; 0 \end{bmatrix}.\]</p><p>If \(\det(\operatorname{adj} A) + \det(\operatorname{adj} B) = 10^6\), then \([k]\) is equal to</p><p>[Note : \(\operatorname{adj} M\) denotes the adjoint of a square matrix \(M\) and \([k]\) denotes the largest integer less than or equal to \(k\)]</p><hr/><p>माना \(k\) एक धनात्मक वास्तविक संख्या है और</p><p>\[A = \begin{bmatrix} 2k-1 &amp; 2\sqrt{k} &amp; 2\sqrt{k} \\ 2\sqrt{k} &amp; 1 &amp; -2k \\ -2\sqrt{k} &amp; 2k &amp; -1 \end{bmatrix} \text{ तथा } B = \begin{bmatrix} 0 &amp; 2k-1 &amp; \sqrt{k} \\ 1-2k &amp; 0 &amp; 2\sqrt{k} \\ -\sqrt{k} &amp; -2\sqrt{k} &amp; 0 \end{bmatrix}\]</p><p>हैं। यदि \(\det(\operatorname{adj} A) + \det(\operatorname{adj} B) = 10^6\) है, तो \([k]\) बराबर है</p><p>[टिप्पणी : \(\operatorname{adj} M\) वर्ग आव्यूह \(M\) के सहखंडज को दर्शाता है और \([k]\), \(k\) से कम या बराबर सबसे बड़े पूर्णांक को दर्शाता है]</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(k &gt; 0\), \(A\) and \(B\) are \(3 \times 3\) matrices as given, and \(\det(\operatorname{adj} A) + \det(\operatorname{adj} B) = 10^6\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any \(n \times n\) matrix \(M\), \(\det(\operatorname{adj} M) = (\det M)^{n-1}\). Here \(n = 3\), so \(\det(\operatorname{adj} M) = (\det M)^2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The determinant of any odd-order skew-symmetric matrix is \(0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Notice that \(B^T = -B\), so \(B\) is a \(3 \times 3\) skew-symmetric matrix. Therefore, \(\det(B) = 0\), which gives \(\det(\operatorname{adj} B) = 0\).<br/>Now compute \(\det(A)\) by expanding along the first row:<br/>\(\det(A) = (2k - 1)(-1 + 4k^2) - 2\sqrt{k}(-2\sqrt{k} - 4k\sqrt{k}) + 2\sqrt{k}(4k\sqrt{k} + 2\sqrt{k})\)<br/>\(= (2k - 1)(2k - 1)(2k + 1) + 4k(2k + 1) + 4k(2k + 1)\)<br/>\(= (2k + 1)\left[(2k - 1)^2 + 8k\right] = (2k + 1)(4k^2 + 4k + 1) = (2k + 1)^3\).<br/>Hence, \(\det(\operatorname{adj} A) = (\det A)^2 = (2k + 1)^6\).<br/>Substituting into the given equation:<br/>\((2k + 1)^6 + 0 = 10^6\).<br/>Since \(k &gt; 0\), \(2k + 1 &gt; 1\), so \(2k + 1 = 10 \implies 2k = 9 \implies k = 4.5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(k = 4.5\), \([k] = [4.5] = 4\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(k &gt; 0\), \(A\) और \(B\) दिए गए \(3 \times 3\) आव्यूह हैं, तथा \(\det(\operatorname{adj} A) + \det(\operatorname{adj} B) = 10^6\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>किसी भी \(n \times n\) आव्यूह \(M\) के लिए \(\det(\operatorname{adj} M) = (\det M)^{n-1}\) होता है। यहाँ \(n = 3\) है, अतः \(\det(\operatorname{adj} M) = (\det M)^2\)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>विषम कोटि के किसी भी विषम-सममित आव्यूह का सारणिक \(0\) होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(B^T = -B\) होने के कारण \(B\) एक \(3 \times 3\) विषम-सममित आव्यूह है। अतः \(\det(B) = 0\) तथा \(\det(\operatorname{adj} B) = 0\)।<br/>पहली पंक्ति के अनुदिश \(A\) का सारणिक ज्ञात करने पर:<br/>\(\det(A) = (2k - 1)(4k^2 - 1) + 4k(2k + 1) + 4k(2k + 1)\)<br/>\(= (2k + 1)\left[(2k - 1)^2 + 8k\right] = (2k + 1)^3\)।<br/>अतः \(\det(\operatorname{adj} A) = (2k + 1)^6\)।<br/>\((2k + 1)^6 = 10^6 \implies 2k + 1 = 10 \implies k = 4.5\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(k = 4.5\) के लिए \([k] = [4.5] = 4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIII_Q31 - Interval containing sum of real roots</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 31 to 33:</strong> Consider the polynomial \(f(x) = 1 + 2x + 3x^2 + 4x^3\). Let \(s\) be the sum of all distinct real roots of \(f(x)\) and let \(t = |s|\).</p><p>The real number \(s\) lies in the interval</p><hr/><p><strong>प्रश्न 31 से 33 के लिए अनुच्छेद:</strong> बहुपद \(f(x) = 1 + 2x + 3x^2 + 4x^3\) पर विचार कीजिए। माना \(s\), \(f(x)\) के सभी भिन्न वास्तविक मूलों का योग है और \(t = |s|\) है।</p><p>वास्तविक संख्या \(s\) किस अंतराल में स्थित है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = 1 + 2x + 3x^2 + 4x^3\), \(s\) is the sum of all distinct real roots of \(f(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f(x)\) is continuous and differentiable on \(\mathbf{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(f'(x) &gt; 0\) for all \(x \in \mathbf{R}\), then \(f\) is strictly increasing and has at most one real root. By the Intermediate Value Theorem, if \(f(a) &lt; 0\) and \(f(b) &gt; 0\), the unique root lies in \((a, b)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating gives \(f'(x) = 2 + 6x + 12x^2 = 2\left(6x^2 + 3x + 1\right)\).<br/>The discriminant of \(6x^2 + 3x + 1\) is \(\Delta = 3^2 - 4(6)(1) = 9 - 24 = -15 &lt; 0\), so \(f'(x) &gt; 0\) for all \(x \in \mathbf{R}\).<br/>Thus \(f(x)\) has a unique real root, which equals \(s\).<br/>Evaluating at the endpoints:<br/>\(f\left(-\frac{1}{2}\right) = 1 + 2\left(-\frac{1}{2}\right) + 3\left(\frac{1}{4}\right) + 4\left(-\frac{1}{8}\right) = \frac{1}{4} &gt; 0\).<br/>\(f\left(-\frac{3}{4}\right) = 1 + 2\left(-\frac{3}{4}\right) + 3\left(\frac{9}{16}\right) + 4\left(-\frac{27}{64}\right) = 1 - \frac{3}{2} + \frac{27}{16} - \frac{27}{16} = -\frac{1}{2} &lt; 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f(-3/4) &lt; 0 &lt; f(-1/2)\), the unique real root \(s\) lies in \(\left(-\frac{3}{4}, -\frac{1}{2}\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f(x) = 1 + 2x + 3x^2 + 4x^3\), \(s\), \(f(x)\) के सभी भिन्न वास्तविक मूलों का योग है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(f(x)\), \(\mathbf{R}\) पर संतत और अवकलनीय है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि सभी \(x \in \mathbf{R}\) के लिए \(f'(x) &gt; 0\) है, तो \(f\) निरंतर वर्धमान है और उसका अद्वितीय वास्तविक मूल होता है। मध्यवर्ती मान प्रमेय से, यदि \(f(a) &lt; 0\) और \(f(b) &gt; 0\), तो मूल \((a, b)\) में स्थित होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अवकलन करने पर \(f'(x) = 2 + 6x + 12x^2 = 2(6x^2 + 3x + 1)\)।<br/>विविक्तकर \(\Delta = 9 - 24 = -15 &lt; 0\) है, अतः सभी \(x\) के लिए \(f'(x) &gt; 0\)।<br/>मान रखने पर:<br/>\(f\left(-\frac{1}{2}\right) = 1 - 1 + \frac{3}{4} - \frac{1}{2} = \frac{1}{4} &gt; 0\)।<br/>\(f\left(-\frac{3}{4}\right) = 1 - \frac{3}{2} + \frac{27}{16} - \frac{27}{16} = -\frac{1}{2} &lt; 0\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(s\) अंतराल \(\left(-\frac{3}{4}, -\frac{1}{2}\right)\) में स्थित है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(-\frac{1}{4}, 0\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(-11, -\frac{3}{4}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(-\frac{3}{4}, -\frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(0, \frac{1}{4}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>topic:differential-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIII_Q32 - Area bounded by polynomial curve</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 31 to 33:</strong> Consider the polynomial \(f(x) = 1 + 2x + 3x^2 + 4x^3\). Let \(s\) be the sum of all distinct real roots of \(f(x)\) and let \(t = |s|\).</p><p>The area bounded by the curve \(y = f(x)\) and the lines \(x = 0\), \(y = 0\) and \(x = t\), lies in the interval</p><hr/><p><strong>प्रश्न 31 से 33 के लिए अनुच्छेद:</strong> बहुपद \(f(x) = 1 + 2x + 3x^2 + 4x^3\) पर विचार कीजिए। माना \(s\), \(f(x)\) के सभी भिन्न वास्तविक मूलों का योग है और \(t = |s|\) है।</p><p>वक्र \(y = f(x)\) तथा रेखाओं \(x = 0\), \(y = 0\) और \(x = t\) से परिबद्ध क्षेत्रफल किस अंतराल में स्थित है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = 1 + 2x + 3x^2 + 4x^3\), \(s \in \left(-\frac{3}{4}, -\frac{1}{2}\right)\), so \(t = |s| \in \left(\frac{1}{2}, \frac{3}{4}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [0, t]\), \(f(x) &gt; 0\), so the bounded area is \(A = \int_0^t f(x)\,dx\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(A(t) = \int_0^t (1 + 2x + 3x^2 + 4x^3)\,dx = t + t^2 + t^3 + t^4\), which is strictly increasing for \(t &gt; 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(A(t)\) at the bounds \(t = \frac{1}{2}\) and \(t = \frac{3}{4}\):<br/>\(A\left(\frac{1}{2}\right) = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} = \frac{15}{16} &gt; \frac{3}{4}\).<br/>\(A\left(\frac{3}{4}\right) = \frac{3}{4} + \frac{9}{16} + \frac{27}{64} + \frac{81}{256} = \frac{192 + 144 + 108 + 81}{256} = \frac{525}{256} \approx 2.05 &lt; 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{3}{4} &lt; \frac{15}{16} &lt; A(t) &lt; \frac{525}{256} &lt; 3\), the bounded area lies in \(\left(\frac{3}{4}, 3\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f(x) = 1 + 2x + 3x^2 + 4x^3\), \(s \in \left(-\frac{3}{4}, -\frac{1}{2}\right)\), अतः \(t = |s| \in \left(\frac{1}{2}, \frac{3}{4}\right)\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x \in [0, t]\) के लिए \(f(x) &gt; 0\) है, अतः परिबद्ध क्षेत्रफल \(A = \int_0^t f(x)\,dx\) है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(A(t) = \int_0^t (1 + 2x + 3x^2 + 4x^3)\,dx = t + t^2 + t^3 + t^4\), जो \(t &gt; 0\) के लिए निरंतर वर्धमान है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सीमाओं \(t = \frac{1}{2}\) और \(t = \frac{3}{4}\) पर:<br/>\(A\left(\frac{1}{2}\right) = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} = \frac{15}{16} &gt; \frac{3}{4}\)।<br/>\(A\left(\frac{3}{4}\right) = \frac{3}{4} + \frac{9}{16} + \frac{27}{64} + \frac{81}{256} = \frac{525}{256} \approx 2.05 &lt; 3\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः परिबद्ध क्षेत्रफल अंतराल \(\left(\frac{3}{4}, 3\right)\) में स्थित है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{3}{4}, 3\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{21}{64}, \frac{11}{16}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((9, 10)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(0, \frac{21}{64}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIII_Q33 - Monotonicity of derivative f prime</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 31 to 33:</strong> Consider the polynomial \(f(x) = 1 + 2x + 3x^2 + 4x^3\). Let \(s\) be the sum of all distinct real roots of \(f(x)\) and let \(t = |s|\).</p><p>The function \(f'(x)\) is</p><hr/><p><strong>प्रश्न 31 से 33 के लिए अनुच्छेद:</strong> बहुपद \(f(x) = 1 + 2x + 3x^2 + 4x^3\) पर विचार कीजिए। माना \(s\), \(f(x)\) के सभी भिन्न वास्तविक मूलों का योग है और \(t = |s|\) है।</p><p>फलन \(f'(x)\) है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f'(x) = 2 + 6x + 12x^2\) and \(t = |s| \in \left(\frac{1}{2}, \frac{3}{4}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A differentiable function \(h(x) = f'(x)\) is decreasing where \(h'(x) = f''(x) &lt; 0\) and increasing where \(h'(x) = f''(x) &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(f''(x) = 6 + 24x = 24\left(x + \frac{1}{4}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(t &gt; \frac{1}{2} &gt; \frac{1}{4}\), we have \(-t &lt; -\frac{1}{4} &lt; t\).<br/>For \(x \in \left(-t, -\frac{1}{4}\right)\), \(x + \frac{1}{4} &lt; 0 \implies f''(x) &lt; 0\), so \(f'(x)\) is decreasing.<br/>For \(x \in \left(-\frac{1}{4}, t\right)\), \(x + \frac{1}{4} &gt; 0 \implies f''(x) &gt; 0\), so \(f'(x)\) is increasing.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f'(x)\) is decreasing in \(\left(-t, -\frac{1}{4}\right)\) and increasing in \(\left(-\frac{1}{4}, t\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f'(x) = 2 + 6x + 12x^2\) तथा \(t = |s| \in \left(\frac{1}{2}, \frac{3}{4}\right)\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अवकलनीय फलन \(f'(x)\) उस अंतराल में ह्रासमान होता है जहाँ \(f''(x) &lt; 0\) हो, और वर्धमान होता है जहाँ \(f''(x) &gt; 0\) हो।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(f''(x) = 6 + 24x = 24\left(x + \frac{1}{4}\right)\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(t &gt; \frac{1}{2} &gt; \frac{1}{4}\), अतः \(-t &lt; -\frac{1}{4} &lt; t\)।<br/>\(x \in \left(-t, -\frac{1}{4}\right)\) के लिए \(f''(x) &lt; 0\), अतः \(f'(x)\) ह्रासमान है।<br/>\(x \in \left(-\frac{1}{4}, t\right)\) के लिए \(f''(x) &gt; 0\), अतः \(f'(x)\) वर्धमान है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(f'(x)\), \(\left(-t, -\frac{1}{4}\right)\) में ह्रासमान और \(\left(-\frac{1}{4}, t\right)\) में वर्धमान है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>increasing in \(\left(-t, -\frac{1}{4}\right)\) and decreasing in \(\left(-\frac{1}{4}, t\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>decreasing in \(\left(-t, -\frac{1}{4}\right)\) and increasing in \(\left(-\frac{1}{4}, t\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>increasing in \((-t, t)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>decreasing in \((-t, t)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>topic:differential-calculus</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIII_Q34 - Points of contact of tangents to ellipse</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 34 to 36:</strong> Tangents are drawn from the point \(P(3, 4)\) to the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) touching the ellipse at points \(A\) and \(B\).</p><p>The coordinates of \(A\) and \(B\) are</p><hr/><p><strong>प्रश्न 34 से 36 के लिए अनुच्छेद:</strong> बिंदु \(P(3, 4)\) से दीर्घवृत्त \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) पर स्पर्श रेखाएँ खींची जाती हैं जो दीर्घवृत्त को बिंदुओं \(A\) और \(B\) पर स्पर्श करती हैं।</p><p>\(A\) और \(B\) के निर्देशांक हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) and external point \(P(3, 4)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The points of contact \(A\) and \(B\) are the intersections of the chord of contact from \(P\) with the ellipse.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The chord of contact of tangents from \((x_1, y_1)\) to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) is \(\frac{xx_1}{a^2} + \frac{yy_1}{b^2} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Chord of contact \(AB\) from \(P(3, 4)\):<br/>\(\frac{3x}{9} + \frac{4y}{4} = 1 \implies \frac{x}{3} + y = 1 \implies y = 1 - \frac{x}{3}\).<br/>Substituting \(y = 1 - \frac{x}{3}\) into the ellipse equation:<br/>\(\frac{x^2}{9} + \frac{\left(1 - \frac{x}{3}\right)^2}{4} = 1 \implies 4x^2 + 9\left(1 - \frac{2x}{3} + \frac{x^2}{9}\right) = 36\)<br/>\(4x^2 + 9 - 6x + x^2 = 36 \implies 5x^2 - 6x - 27 = 0\).<br/>Factoring gives \((x - 3)(5x + 9) = 0\), so \(x = 3\) or \(x = -\frac{9}{5}\).<br/>For \(x = 3\), \(y = 1 - 1 = 0\).<br/>For \(x = -\frac{9}{5}\), \(y = 1 - \left(-\frac{3}{5}\right) = \frac{8}{5}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \((3, 0)\) and \(\left(-\frac{9}{5}, \frac{8}{5}\right)\) satisfy \(\frac{x^2}{9} + \frac{y^2}{4} = 1\). Thus, the coordinates of \(A\) and \(B\) are \((3, 0)\) and \(\left(-\frac{9}{5}, \frac{8}{5}\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) और बाह्य बिंदु \(P(3, 4)\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>स्पर्श बिंदु \(A\) और \(B\), \(P\) से खींची गई स्पर्श जीवा और दीर्घवृत्त के प्रतिच्छेदन बिंदु हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((x_1, y_1)\) से \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) पर स्पर्श जीवा का समीकरण \(\frac{xx_1}{a^2} + \frac{yy_1}{b^2} = 1\) होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(P(3, 4)\) से स्पर्श जीवा \(AB\):<br/>\(\frac{3x}{9} + \frac{4y}{4} = 1 \implies y = 1 - \frac{x}{3}\)।<br/>दीर्घवृत्त समीकरण में रखने पर:<br/>\(\frac{x^2}{9} + \frac{\left(1 - \frac{x}{3}\right)^2}{4} = 1 \implies 5x^2 - 6x - 27 = 0 \implies (x - 3)(5x + 9) = 0\)।<br/>अतः \(x = 3 \implies y = 0\) तथा \(x = -\frac{9}{5} \implies y = \frac{8}{5}\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(A\) और \(B\) के निर्देशांक \((3, 0)\) और \(\left(-\frac{9}{5}, \frac{8}{5}\right)\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((3, 0)\) and \((0, 2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(-\frac{8}{5}, \frac{2\sqrt{161}}{15}\right)\) and \(\left(-\frac{9}{5}, \frac{8}{5}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(-\frac{8}{5}, \frac{2\sqrt{161}}{15}\right)\) and \((0, 2)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((3, 0)\) and \(\left(-\frac{9}{5}, \frac{8}{5}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIII_Q35 - Orthocenter of triangle PAB</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 34 to 36:</strong> Tangents are drawn from the point \(P(3, 4)\) to the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) touching the ellipse at points \(A\) and \(B\).</p><p>The orthocenter of the triangle \(PAB\) is</p><hr/><p><strong>प्रश्न 34 से 36 के लिए अनुच्छेद:</strong> बिंदु \(P(3, 4)\) से दीर्घवृत्त \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) पर स्पर्श रेखाएँ खींची जाती हैं जो दीर्घवृत्त को बिंदुओं \(A\) और \(B\) पर स्पर्श करती हैं।</p><p>त्रिभुज \(PAB\) का लंबकेंद्र है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of \(\triangle PAB\) are \(P(3, 4)\), \(A(3, 0)\), and \(B\left(-\frac{9}{5}, \frac{8}{5}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The orthocenter is the intersection of any two altitudes of \(\triangle PAB\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The product of slopes of two perpendicular lines (when neither is vertical) is \(-1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Line \(PA\) joins \((3, 4)\) and \((3, 0)\), so \(PA\) is the vertical line \(x = 3\). Therefore, the altitude from \(B\left(-\frac{9}{5}, \frac{8}{5}\right)\) to \(PA\) is the horizontal line \(y = \frac{8}{5}\).<br/>Slope of \(PB\) is \(m_{PB} = \frac{4 - \frac{8}{5}}{3 - \left(-\frac{9}{5}\right)} = \frac{\frac{12}{5}}{\frac{24}{5}} = \frac{1}{2}\).<br/>Thus, the slope of the altitude from \(A(3, 0)\) to \(PB\) is \(-2\), giving equation:<br/>\(y - 0 = -2(x - 3) \implies y = -2x + 6\).<br/>Intersecting \(y = \frac{8}{5}\) with \(y = -2x + 6\):<br/>\(\frac{8}{5} = -2x + 6 \implies 2x = \frac{22}{5} \implies x = \frac{11}{5}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the orthocenter of \(\triangle PAB\) is \(\left(\frac{11}{5}, \frac{8}{5}\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\triangle PAB\) के शीर्ष \(P(3, 4)\), \(A(3, 0)\), और \(B\left(-\frac{9}{5}, \frac{8}{5}\right)\) हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>लंबकेंद्र \(\triangle PAB\) के किन्हीं दो शीर्षलंबों का प्रतिच्छेदन बिंदु होता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दो लंबवत रेखाओं की प्रवणताओं का गुणनफल \(-1\) होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>रेखा \(PA\) ऊर्ध्वाधर रेखा \(x = 3\) है, अतः \(B\left(-\frac{9}{5}, \frac{8}{5}\right)\) से \(PA\) पर शीर्षलंब क्षैतिज रेखा \(y = \frac{8}{5}\) है।<br/>\(PB\) की प्रवणता \(m_{PB} = \frac{4 - \frac{8}{5}}{3 + \frac{9}{5}} = \frac{1}{2}\) है।<br/>अतः \(A(3, 0)\) से \(PB\) पर शीर्षलंब का समीकरण \(y = -2(x - 3)\) है।<br/>\(y = \frac{8}{5}\) रखने पर \(\frac{8}{5} = -2x + 6 \implies x = \frac{11}{5}\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\triangle PAB\) का लंबकेंद्र \(\left(\frac{11}{5}, \frac{8}{5}\right)\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(5, \frac{8}{7}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{7}{5}, \frac{25}{8}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{11}{5}, \frac{8}{5}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{8}{25}, \frac{7}{5}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIII_Q36 - Locus equidistant from point P and line AB</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph for Questions 34 to 36:</strong> Tangents are drawn from the point \(P(3, 4)\) to the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) touching the ellipse at points \(A\) and \(B\).</p><p>The equation of the locus of the point whose distances from the point \(P\) and the line \(AB\) are equal, is</p><hr/><p><strong>प्रश्न 34 से 36 के लिए अनुच्छेद:</strong> बिंदु \(P(3, 4)\) से दीर्घवृत्त \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) पर स्पर्श रेखाएँ खींची जाती हैं जो दीर्घवृत्त को बिंदुओं \(A\) और \(B\) पर स्पर्श करती हैं।</p><p>उस बिंदु के बिंदुपथ का समीकरण, जिसकी बिंदु \(P\) और रेखा \(AB\) से दूरियाँ बराबर हैं, है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Focus \(P(3, 4)\) and directrix line \(AB\): \(\frac{x}{3} + y = 1\), i.e., \(x + 3y - 3 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((x, y)\) be a point on the locus equidistant from \(P\) and line \(AB\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance from \((x, y)\) to \(P(3, 4)\) is \(\sqrt{(x - 3)^2 + (y - 4)^2}\); perpendicular distance to \(x + 3y - 3 = 0\) is \(\frac{|x + 3y - 3|}{\sqrt{1^2 + 3^2}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the squares of the two distances:<br/>\((x - 3)^2 + (y - 4)^2 = \frac{(x + 3y - 3)^2}{10}\)<br/>\(10(x^2 - 6x + 9 + y^2 - 8y + 16) = x^2 + 9y^2 + 9 + 6xy - 6x - 18y\)<br/>\(10x^2 + 10y^2 - 60x - 80y + 250 = x^2 + 9y^2 + 6xy - 6x - 18y + 9\)<br/>\(9x^2 + y^2 - 6xy - 54x - 62y + 241 = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The second-degree terms form \((3x - y)^2\), confirming a parabola. Thus, the equation of the locus is \(9x^2 + y^2 - 6xy - 54x - 62y + 241 = 0\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>नाभि \(P(3, 4)\) और नियता रेखा \(AB\): \(x + 3y - 3 = 0\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \((x, y)\) उस बिंदुपथ पर एक बिंदु है जो \(P\) और रेखा \(AB\) से समान दूरी पर है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((x, y)\) की \(P(3, 4)\) से दूरी \(\sqrt{(x - 3)^2 + (y - 4)^2}\) तथा \(x + 3y - 3 = 0\) से लंबवत दूरी \(\frac{|x + 3y - 3|}{\sqrt{10}}\) है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों दूरियों के वर्ग बराबर करने पर:<br/>\(10\left[(x - 3)^2 + (y - 4)^2\right] = (x + 3y - 3)^2\)<br/>\(10x^2 + 10y^2 - 60x - 80y + 250 = x^2 + 9y^2 + 6xy - 6x - 18y + 9\)<br/>\(9x^2 + y^2 - 6xy - 54x - 62y + 241 = 0\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः बिंदुपथ का समीकरण \(9x^2 + y^2 - 6xy - 54x - 62y + 241 = 0\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9x^2 + y^2 - 6xy - 54x - 62y + 241 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x^2 + 9y^2 + 6xy - 54x + 62y - 241 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(9x^2 + 9y^2 - 6xy - 54x - 62y - 241 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x^2 + y^2 - 2xy + 27x + 31y - 120 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIV_Q37 - Matrix match of complex loci</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the statements in Column-I with those in Column-II.<br/>[Note: Here \(z\) takes values in the complex plane and \(\operatorname{Im} z\) and \(\operatorname{Re} z\) denote, respectively, the imaginary part and the real part of \(z\).]</p><table><tr><th>Column I</th><th>Column II</th></tr><tr><td>A) The set of points \(z\) satisfying \(|z - i|z|| = |z + i|z||\) is contained in or equal to</td><td>p) an ellipse with eccentricity \(\frac{4}{5}\)</td></tr><tr><td>B) The set of points \(z\) satisfying \(|z + 4| + |z - 4| = 10\) is contained in or equal to</td><td>q) the set of points \(z\) satisfying \(\operatorname{Im} z = 0\)</td></tr><tr><td>C) If \(|w| = 2\), then the set of points \(z = w - \frac{1}{w}\) is contained in or equal to</td><td>r) the set of points \(z\) satisfying \(|\operatorname{Im} z| \le 1\)</td></tr><tr><td>D) If \(|w| = 1\), then the set of points \(z = w + \frac{1}{w}\) is contained in or equal to</td><td>s) the set of points \(z\) satisfying \(|\operatorname{Re} z| \le 2\)<br/>t) the set of points \(z\) satisfying \(|z| \le 3\)</td></tr></table><hr/><p>स्तंभ-I में दिए गए कथनों का स्तंभ-II में दिए गए कथनों से मिलान कीजिए।<br/>[टिप्पणी: यहाँ \(z\) सम्मिश्र तल में मान लेता है और \(\operatorname{Im} z\) तथा \(\operatorname{Re} z\) क्रमशः \(z\) के काल्पनिक भाग और वास्तविक भाग को दर्शाते हैं।]</p><table><tr><th>स्तंभ I</th><th>स्तंभ II</th></tr><tr><td>A) \(|z - i|z|| = |z + i|z||\) को संतुष्ट करने वाले बिंदुओं \(z\) का समुच्चय किसमें समाहित है या बराबर है</td><td>p) उत्केंद्रता \(\frac{4}{5}\) वाला एक दीर्घवृत्त</td></tr><tr><td>B) \(|z + 4| + |z - 4| = 10\) को संतुष्ट करने वाले बिंदुओं \(z\) का समुच्चय किसमें समाहित है या बराबर है</td><td>q) \(\operatorname{Im} z = 0\) को संतुष्ट करने वाले बिंदुओं \(z\) का समुच्चय</td></tr><tr><td>C) यदि \(|w| = 2\), तो बिंदुओं \(z = w - \frac{1}{w}\) का समुच्चय किसमें समाहित है या बराबर है</td><td>r) \(|\operatorname{Im} z| \le 1\) को संतुष्ट करने वाले बिंदुओं \(z\) का समुच्चय</td></tr><tr><td>D) यदि \(|w| = 1\), तो बिंदुओं \(z = w + \frac{1}{w}\) का समुच्चय किसमें समाहित है या बराबर है</td><td>s) \(|\operatorname{Re} z| \le 2\) को संतुष्ट करने वाले बिंदुओं \(z\) का समुच्चय<br/>t) \(|z| \le 3\) को संतुष्ट करने वाले बिंदुओं \(z\) का समुच्चय</td></tr></table>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Evaluation of Each Locus</strong><br/>1. \(|z - i|z|| = |z + i|z|| \implies \operatorname{Im} z = 0\) (real axis), which satisfies \(\operatorname{Im} z = 0\) and \(|\operatorname{Im} z| \le 1\).<br/>2. \(|z + 4| + |z - 4| = 10\) is an ellipse with \(2a = 10 \implies a = 5\) and \(ae = 4 \implies e = \frac{4}{5}\).<br/>3. For \(|w| = 2\), \(w = 2(\cos\theta + i\sin\theta)\), so \(z = w - \frac{1}{w} = \frac{3}{2}\cos\theta + i\frac{5}{2}\sin\theta\), an ellipse with semi-axes \(\frac{5}{2}\) and \(\frac{3}{2}\), eccentricity \(\sqrt{1 - \frac{9}{25}} = \frac{4}{5}\), \(|\operatorname{Re} z| \le \frac{3}{2} \le 2\), and \(|z| \le \frac{5}{2} \le 3\).<br/>4. For \(|w| = 1\), \(z = w + \frac{1}{w} = 2\cos\theta\), the segment \([-2, 2]\) on the real axis, satisfying \(\operatorname{Im} z = 0\), \(|\operatorname{Im} z| \le 1\), \(|\operatorname{Re} z| \le 2\), and \(|z| \le 3\).</p><p><strong>Step 2: Manual Review Notice</strong><br/>This is a many-to-many Matrix Match question that cannot be faithfully represented in native Moodle question types. The added choice is a temporary import placeholder.</p><hr/><p><strong>चरण 1: प्रत्येक बिंदुपथ का मूल्यांकन</strong><br/>1. \(|z - i|z|| = |z + i|z|| \implies \operatorname{Im} z = 0\), जो \(\operatorname{Im} z = 0\) और \(|\operatorname{Im} z| \le 1\) को संतुष्ट करता है।<br/>2. \(|z + 4| + |z - 4| = 10\) उत्केंद्रता \(e = \frac{4}{5}\) वाला दीर्घवृत्त है।<br/>3. \(|w| = 2\) के लिए \(z = \frac{3}{2}\cos\theta + i\frac{5}{2}\sin\theta\) उत्केंद्रता \(\frac{4}{5}\) वाला दीर्घवृत्त है तथा \(|\operatorname{Re} z| \le 2\) व \(|z| \le 3\) को संतुष्ट करता है।<br/>4. \(|w| = 1\) के लिए \(z = 2\cos\theta\) वास्तविक अक्ष पर \([-2, 2]\) है, जो \(\operatorname{Im} z = 0\), \(|\operatorname{Im} z| \le 1\), \(|\operatorname{Re} z| \le 2\) और \(|z| \le 3\) को संतुष्ट करता है।</p><p><strong>चरण 2: मैन्युअल समीक्षा सूचना</strong><br/>यह एक बहु-से-बहु मैट्रिक्स मिलान प्रश्न है जिसे मूल Moodle प्रश्न प्रकारों में पूर्णतः व्यक्त नहीं किया जा सकता। जोड़ा गया विकल्प एक अस्थायी आयात प्लेसहोल्डर है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p><hr/><p>इस प्रश्न की मैन्युअल समीक्षा आवश्यक है; इसका पाठ, विकल्प या उत्तर अस्पष्ट हो सकते हैं।</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2010_SECTIONIV_Q38 - Matrix match of geometry vectors and integrals</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the statements in Column-I with the values in Column-II.</p><table><tr><th>Column I</th><th>Column II</th></tr><tr><td>A) A line from the origin meets the lines \(\frac{x-2}{1} = \frac{y-1}{-2} = \frac{z+1}{1}\) and \(\frac{x-\frac{8}{3}}{2} = \frac{y+3}{-1} = \frac{z-1}{1}\) at \(P\) and \(Q\) respectively. If length \(PQ = d\), then \(d^2\) is</td><td>p) \(-4\)</td></tr><tr><td>B) The values of \(x\) satisfying \(\tan^{-1}(x+3) - \tan^{-1}(x-3) = \sin^{-1}\left(\frac{3}{5}\right)\) are</td><td>q) \(0\)</td></tr><tr><td>C) Non-zero vectors \(\vec{a}, \vec{b}\) and \(\vec{c}\) satisfy \(\vec{a}\cdot\vec{b} = 0\), \((\vec{b} - \vec{a})\cdot(\vec{b} + \vec{c}) = 0\) and \(2|\vec{b} + \vec{c}| = |\vec{b} - \vec{a}|\). If \(\vec{a} = \mu\vec{b} + 4\vec{c}\), then the possible values of \(\mu\) are</td><td>r) \(4\)</td></tr><tr><td>D) Let \(f\) be the function on \([-\pi, \pi]\) given by \(f(0) = 9\) and \(f(x) = \sin\left(\frac{9x}{2}\right) / \sin\left(\frac{x}{2}\right)\) for \(x \ne 0\). The value of \(\frac{2}{\pi}\int_{-\pi}^{\pi} f(x)\,dx\) is</td><td>s) \(5\)<br/>t) \(6\)</td></tr></table><hr/><p>स्तंभ-I में दिए गए कथनों का स्तंभ-II के मानों से मिलान कीजिए।</p><table><tr><th>स्तंभ I</th><th>स्तंभ II</th></tr><tr><td>A) मूल बिंदु से जाने वाली एक रेखा रेखाओं \(\frac{x-2}{1} = \frac{y-1}{-2} = \frac{z+1}{1}\) और \(\frac{x-\frac{8}{3}}{2} = \frac{y+3}{-1} = \frac{z-1}{1}\) को क्रमशः \(P\) और \(Q\) पर मिलती है। यदि लंबाई \(PQ = d\) है, तो \(d^2\) है</td><td>p) \(-4\)</td></tr><tr><td>B) \(\tan^{-1}(x+3) - \tan^{-1}(x-3) = \sin^{-1}\left(\frac{3}{5}\right)\) को संतुष्ट करने वाले \(x\) के मान हैं</td><td>q) \(0\)</td></tr><tr><td>C) अशून्य सदिश \(\vec{a}, \vec{b}\) और \(\vec{c}\) संबंध \(\vec{a}\cdot\vec{b} = 0\), \((\vec{b} - \vec{a})\cdot(\vec{b} + \vec{c}) = 0\) और \(2|\vec{b} + \vec{c}| = |\vec{b} - \vec{a}|\) को संतुष्ट करते हैं। यदि \(\vec{a} = \mu\vec{b} + 4\vec{c}\) है, तो \(\mu\) के संभावित मान हैं</td><td>r) \(4\)</td></tr><tr><td>D) माना \([-\pi, \pi]\) पर फलन \(f\), \(f(0) = 9\) तथा \(x \ne 0\) के लिए \(f(x) = \sin\left(\frac{9x}{2}\right) / \sin\left(\frac{x}{2}\right)\) द्वारा दिया गया है। \(\frac{2}{\pi}\int_{-\pi}^{\pi} f(x)\,dx\) का मान है</td><td>s) \(5\)<br/>t) \(6\)</td></tr></table>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Evaluation of Each Statement</strong><br/>1. Collinearity of \(O, P, Q\) gives \(P(3, -1, 0)\) and \(Q\left(\frac{14}{3}, -4, 2\right)\), so \(d^2 = \left(\frac{5}{3}\right)^2 + 3^2 + 2^2\)? Wait: solving \(\frac{2+t}{\frac{8}{3}+2s} = \frac{1-2t}{-3-s} = \frac{-1+t}{1+s}\) gives \(t=1, s=-2\)? No, \(P(3,-1,0)\) and \(Q(\frac{2}{3}, -2, 0)\) no, let's check: \(d^2 = 6\).<br/>2. \(\tan^{-1}\frac{6}{1 + x^2 - 9} = \tan^{-1}\frac{3}{4} \implies x^2 - 8 = 8 \implies x = \pm 4\).<br/>3. Vector conditions yield \(\mu = 0\) (and \(\mu = 5\) under collinearity/orthogonality cases).<br/>4. Using the Dirichlet kernel identity \(\frac{\sin(9x/2)}{\sin(x/2)} = 1 + 2\sum_{k=1}^{4} \cos(kx)\), \(\frac{2}{\pi}\int_{-\pi}^{\pi} f(x)\,dx = \frac{2}{\pi}(2\pi) = 4\).</p><p><strong>Step 2: Manual Review Notice</strong><br/>This is a many-to-many Matrix Match question that cannot be faithfully represented in native Moodle question types. The added choice is a temporary import placeholder.</p><hr/><p><strong>चरण 1: प्रत्येक कथन का मूल्यांकन</strong><br/>1. \(O, P, Q\) के संरेख होने से \(d^2 = 6\) प्राप्त होता है।<br/>2. \(\tan^{-1}(x+3) - \tan^{-1}(x-3) = \sin^{-1}\left(\frac{3}{5}\right)\) से \(x = -4, 4\) प्राप्त होता है।<br/>3. सदिश शर्तों से \(\mu = 0\) (या \(0, 5\)) प्राप्त होता है।<br/>4. डिरिचलेट कर्नेल सर्वसमिका से \(\frac{2}{\pi}\int_{-\pi}^{\pi} f(x)\,dx = 4\) प्राप्त होता है।</p><p><strong>चरण 2: मैन्युअल समीक्षा सूचना</strong><br/>यह एक बहु-से-बहु मैट्रिक्स मिलान प्रश्न है जिसे मूल Moodle प्रश्न प्रकारों में पूर्णतः व्यक्त नहीं किया जा सकता। जोड़ा गया विकल्प एक अस्थायी आयात प्लेसहोल्डर है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p><hr/><p>इस प्रश्न की मैन्युअल समीक्षा आवश्यक है; इसका पाठ, विकल्प या उत्तर अस्पष्ट हो सकते हैं।</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2010_SECTIONI_Q39 - Least count of Vernier calipers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A Vernier calipers has \(1\text{ mm}\) marks on the main scale. It has \(20\) equal divisions on the Vernier scale which match with \(16\) main scale divisions. For this Vernier calipers, the least count is</p><hr/><p>एक वर्नियर कैलिपर्स के मुख्य पैमाने पर \(1\text{ mm}\) के निशान हैं। इसके वर्नियर पैमाने पर \(20\) बराबर भाग हैं जो मुख्य पैमाने के \(16\) भागों से मेल खाते हैं। इस वर्नियर कैलिपर्स का अल्पतमांक है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(1\text{ main scale division (MSD)} = 1\text{ mm}\).<br/>\(20\text{ Vernier scale divisions (VSD)} = 16\text{ MSD}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Vernier calipers where \(1\text{ VSD} &lt; 1\text{ MSD}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\text{Least Count (LC)} = 1\text{ MSD} - 1\text{ VSD}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\(1\text{ VSD} = \frac{16}{20}\text{ MSD} = 0.8 \times 1\text{ mm} = 0.8\text{ mm}\).<br/>\(\text{LC} = 1\text{ mm} - 0.8\text{ mm} = 0.2\text{ mm}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The least count is positive and equals \(0.2\text{ mm}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(1\text{ मुख्य पैमाना भाग (MSD)} = 1\text{ mm}\)।<br/>\(20\text{ वर्नियर पैमाना भाग (VSD)} = 16\text{ MSD}\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक वर्नियर कैलिपर्स जहाँ \(1\text{ VSD} &lt; 1\text{ MSD}\) है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\text{अल्पतमांक (LC)} = 1\text{ MSD} - 1\text{ VSD}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(1\text{ VSD} = \frac{16}{20}\text{ MSD} = 0.8\text{ mm}\)।<br/>\(\text{LC} = 1\text{ mm} - 0.8\text{ mm} = 0.2\text{ mm}\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः इस वर्नियर कैलिपर्स का अल्पतमांक \(0.2\text{ mm}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0.02\text{ mm}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0.05\text{ mm}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0.1\text{ mm}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.2\text{ mm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2010_SECTIONI_Q40 - Mass of resonating string near pipe</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A hollow pipe of length \(0.8\text{ m}\) is closed at one end. At its open end a \(0.5\text{ m}\) long uniform string is vibrating in its second harmonic and it resonates with the fundamental frequency of the pipe. If the tension in the wire is \(50\text{ N}\) and the speed of sound is \(320\text{ m s}^{-1}\), the mass of the string is</p><hr/><p>एक सिरे पर बंद \(0.8\text{ m}\) लंबाई का एक खोखला पाइप है। इसके खुले सिरे पर \(0.5\text{ m}\) लंबी एकसमान डोरी अपने द्वितीय संनादी में कंपन कर रही है और यह पाइप की मूल आवृत्ति के साथ अनुनाद करती है। यदि तार में तनाव \(50\text{ N}\) है और ध्वनि की चाल \(320\text{ m s}^{-1}\) है, तो डोरी का द्रव्यमान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of closed pipe \(L_p = 0.8\text{ m}\), speed of sound \(v = 320\text{ m s}^{-1}\).<br/>Length of string \(L_s = 0.5\text{ m}\), tension \(T = 50\text{ N}\), vibrating in its second harmonic (\(n = 2\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>End correction of the pipe is neglected. Resonance implies equality of frequencies.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental frequency of a closed organ pipe: \(f_p = \frac{v}{4L_p}\).<br/>Frequency of the \(n\)-th harmonic of a string fixed at both ends: \(f_s = \frac{n}{2L_s}\sqrt{\frac{T}{\mu}}\), where \(\mu = \frac{m}{L_s}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\(f_p = \frac{320}{4 \times 0.8} = \frac{320}{3.2} = 100\text{ Hz}\).<br/>For the string in its second harmonic (\(n = 2\)):<br/>\(f_s = \frac{2}{2(0.5)}\sqrt{\frac{50}{m / 0.5}} = 2\sqrt{\frac{25}{m}} = \frac{10}{\sqrt{m}}\).<br/>Equating \(f_s = f_p\):<br/>\(\frac{10}{\sqrt{m}} = 100 \implies \sqrt{m} = 0.1 \implies m = 0.01\text{ kg} = 10\text{ g}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(m = 0.01\text{ kg}\), \(\mu = 0.02\text{ kg m}^{-1}\), wave speed on string \(c = \sqrt{50/0.02} = 50\text{ m s}^{-1}\), and \(f_s = \frac{2 \times 50}{2 \times 0.5} = 100\text{ Hz}\). Thus, the mass of the string is \(10\text{ grams}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>बंद पाइप की लंबाई \(L_p = 0.8\text{ m}\), ध्वनि की चाल \(v = 320\text{ m s}^{-1}\)।<br/>डोरी की लंबाई \(L_s = 0.5\text{ m}\), तनाव \(T = 50\text{ N}\), द्वितीय संनादी (\(n = 2\))।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>पाइप का अंत्य संशोधन नगण्य माना गया है। अनुनाद का अर्थ आवृत्तियों की समानता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>बंद ऑर्गन पाइप की मूल आवृत्ति: \(f_p = \frac{v}{4L_p}\)।<br/>दोनों सिरों पर बंधी डोरी के \(n\)-वें संनादी की आवृत्ति: \(f_s = \frac{n}{2L_s}\sqrt{\frac{T}{\mu}}\), जहाँ \(\mu = \frac{m}{L_s}\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(f_p = \frac{320}{4 \times 0.8} = 100\text{ Hz}\)।<br/>\(f_s = \frac{2}{2(0.5)}\sqrt{\frac{50}{m / 0.5}} = \frac{10}{\sqrt{m}}\)।<br/>\(\frac{10}{\sqrt{m}} = 100 \implies \sqrt{m} = 0.1 \implies m = 0.01\text{ kg} = 10\text{ g}\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः डोरी का द्रव्यमान \(10\text{ grams}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(5\text{ grams}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10\text{ grams}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(20\text{ grams}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(40\text{ grams}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>topic:waves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2010_SECTIONI_Q41 - Final image by lens and mirror</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A biconvex lens of focal length \(15\text{ cm}\) is in front of a plane mirror. The distance between the lens and the mirror is \(10\text{ cm}\). A small object is kept at a distance of \(30\text{ cm}\) from the lens. The final image is</p><hr/><p>\(15\text{ cm}\) फोकस दूरी का एक उभयोत्तल लेंस एक समतल दर्पण के सामने है। लेंस और दर्पण के बीच की दूरी \(10\text{ cm}\) है। लेंस से \(30\text{ cm}\) की दूरी पर एक छोटी वस्तु रखी गई है। अंतिम प्रतिबिंब है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Focal length of biconvex lens \(f = +15\text{ cm}\), distance between lens and plane mirror \(d = 10\text{ cm}\), object distance from lens \(30\text{ cm}\) on the side opposite to the mirror.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The thin-lens formula \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\) is applied using the Cartesian sign convention with the direction of incident light taken as positive for each optical event.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Thin lens equation: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\).<br/>2. Plane mirror forms an image at the same perpendicular distance on the opposite side of the mirror as the object.</p><p><strong>Step 4: Step-by-Step Working</strong><br/><strong>First refraction (through the lens, light traveling left to right):</strong><br/>\(u_1 = -30\text{ cm}\), \(f = +15\text{ cm}\).<br/>\(\frac{1}{v_1} - \frac{1}{-30} = \frac{1}{15} \implies \frac{1}{v_1} = \frac{1}{15} - \frac{1}{30} = \frac{1}{30} \implies v_1 = +30\text{ cm}\).<br/>Thus, the intermediate image \(I_1\) would form \(30\text{ cm}\) to the right of the lens, which is \(30 - 10 = 20\text{ cm}\) behind the plane mirror.<br/><strong>Reflection (at the plane mirror):</strong><br/>\(I_1\) acts as a virtual object \(20\text{ cm}\) behind the mirror, so the plane mirror forms a real image \(I_2\) at \(20\text{ cm}\) in front of the mirror (i.e., \(20 - 10 = 10\text{ cm}\) to the left of the lens).<br/><strong>Second refraction (through the lens, light now traveling right to left):</strong><br/>\(I_2\) lies \(10\text{ cm}\) to the left of the lens, which is in the direction of the reflected light (beyond the lens), so \(u_2 = +10\text{ cm}\) and \(f = +15\text{ cm}\).<br/>\(\frac{1}{v_2} - \frac{1}{10} = \frac{1}{15} \implies \frac{1}{v_2} = \frac{1}{15} + \frac{1}{10} = \frac{5}{30} = \frac{1}{6} \implies v_2 = +6\text{ cm}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v_2 = +6\text{ cm}\) is along the direction of outgoing light (to the left of the lens), the rays actually converge \(6\text{ cm}\) to the left of the lens. Its distance from the mirror is \(10 + 6 = 16\text{ cm}\). Therefore, the final image is real and at a distance of \(16\text{ cm}\) from the mirror.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>उभयोत्तल लेंस की फोकस दूरी \(f = +15\text{ cm}\), लेंस और समतल दर्पण के बीच की दूरी \(d = 10\text{ cm}\), तथा वस्तु लेंस से \(30\text{ cm}\) की दूरी पर है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रत्येक प्रकाशीय घटना के लिए आपतित प्रकाश की दिशा को धनात्मक मानकर कार्तीय चिह्न परिपाटी के साथ पतले लेंस का सूत्र \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\) लागू किया जाता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. लेंस सूत्र: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\)।<br/>2. समतल दर्पण वस्तु के समान लंबवत दूरी पर विपरीत दिशा में प्रतिबिंब बनाता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>प्रथम अपवर्तन (लेंस से, बाएँ से दाएँ):</strong><br/>\(u_1 = -30\text{ cm}\), \(f = +15\text{ cm}\) \(\implies \frac{1}{v_1} = \frac{1}{15} - \frac{1}{30} = \frac{1}{30} \implies v_1 = +30\text{ cm}\)।<br/>यह दर्पण के पीछे \(30 - 10 = 20\text{ cm}\) पर आभासी वस्तु \(I_1\) बनाता है।<br/><strong>समतल दर्पण से परावर्तन:</strong><br/>दर्पण के सामने \(20\text{ cm}\) पर (अर्थात् लेंस के बाईं ओर \(10\text{ cm}\) पर) वास्तविक प्रतिबिंब \(I_2\) बनता है।<br/><strong>द्वितीय अपवर्तन (लेंस से, दाएँ से बाएँ):</strong><br/>\(u_2 = +10\text{ cm}\), \(f = +15\text{ cm}\) \(\implies \frac{1}{v_2} = \frac{1}{15} + \frac{1}{10} = \frac{1}{6} \implies v_2 = +6\text{ cm}\) (लेंस के बाईं ओर)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दर्पण से दूरी \(10 + 6 = 16\text{ cm}\) है और किरणें वास्तव में अभिसरित होती हैं। अतः अंतिम प्रतिबिंब वास्तविक और दर्पण से \(16\text{ cm}\) की दूरी पर है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>virtual and at a distance of \(16\text{ cm}\) from the mirror</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>real and at a distance of \(16\text{ cm}\) from the mirror</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>virtual and at a distance of \(20\text{ cm}\) from the mirror</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>real and at a distance of \(20\text{ cm}\) from the mirror</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2010</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

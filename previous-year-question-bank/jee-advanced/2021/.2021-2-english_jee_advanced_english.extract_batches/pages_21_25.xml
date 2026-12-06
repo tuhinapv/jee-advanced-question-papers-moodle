@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION1_Q02 - Trigonometric inequalities in a triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a triangle \(PQR\) having sides of lengths \(p, q\) and \(r\) opposite to the angles \(P, Q\) and \(R\), respectively. Then which of the following statements is (are) <strong>TRUE</strong>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), the side lengths opposite to angles \(P, Q, R\) are \(p, q, r &gt; 0\), respectively, satisfying the triangle inequality and \(P + Q + R = \pi\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For any non-degenerate triangle, \(p, q, r &gt; 0\) and \(\sin P, \sin Q, \sin R &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Law of Cosines: \(\cos P = \frac{q^2 + r^2 - p^2}{2qr}\).<br/>2. Projection formulae: \(p\cos R + r\cos P = q\), \(q\cos R + r\cos Q = p\), and \(q\cos P + p\cos Q = r\).<br/>3. Law of Sines: \(\frac{p}{\sin P} = \frac{q}{\sin Q} = \frac{r}{\sin R}\).<br/>4. AM–GM inequality: \(a^2 + b^2 \ge 2ab\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. From the Law of Cosines and AM–GM inequality (\(q^2 + r^2 \ge 2qr\)):<br/>\[\cos P = \frac{q^2 + r^2}{2qr} - \frac{p^2}{2qr} \ge 1 - \frac{p^2}{2qr}\]<br/>2. Multiply \(\cos R \ge \left(\frac{q-r}{p+q}\right)\cos P + \left(\frac{p-r}{p+q}\right)\cos Q\) by \(p + q &gt; 0\):<br/>\[(p + q)\cos R \ge (q - r)\cos P + (p - r)\cos Q\]<br/>Rearranging terms:<br/>\[(p\cos R + r\cos P) + (q\cos R + r\cos Q) \ge q\cos P + p\cos Q\]<br/>Applying the projection formulae gives \(q + p \ge r\), which is always true by the triangle inequality.<br/>3. By the Law of Sines and AM–GM:<br/>\[\frac{q + r}{p} = \frac{\sin Q + \sin R}{\sin P} \ge \frac{2\sqrt{\sin Q \sin R}}{\sin P}\]<br/>so the strict inequality \(\frac{q + r}{p} &lt; \frac{2\sqrt{\sin Q \sin R}}{\sin P}\) is false.<br/>4. Consider \(\cos Q - \frac{p}{r} = \frac{p^2 + r^2 - q^2}{2pr} - \frac{p}{r} = \frac{r^2 - p^2 - q^2}{2pr}\). Taking an isosceles triangle with \(q = r = 10\) and \(p = 1\) (where \(p &lt; q\) and \(p &lt; r\)), we get \(r^2 - p^2 - q^2 = -1 &lt; 0\), so \(\cos Q &lt; \frac{p}{r}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are \(\cos P \ge 1 - \frac{p^2}{2qr}\) and \(\cos R \ge \left(\frac{q-r}{p+q}\right)\cos P + \left(\frac{p-r}{p+q}\right)\cos Q\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\cos P \geq 1 - \frac{p^2}{2qr}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\cos R \geq \left(\frac{q-r}{p+q}\right)\cos P + \left(\frac{p-r}{p+q}\right)\cos Q\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{q+r}{p} &lt; 2\frac{\sqrt{\sin Q \sin R}}{\sin P}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(p &lt; q\) and \(p &lt; r\), then \(\cos Q &gt; \frac{p}{r}\) and \(\cos R &gt; \frac{p}{q}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION1_Q03 - Rolle theorem and limits for continuous function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \rightarrow \mathbb{R}\) be a continuous function such that</p><p>\[f(0) = 1 \text{ and } \int_0^{\frac{\pi}{3}} f(t)\,dt = 0\]</p><p>Then which of the following statements is (are) <strong>TRUE</strong>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f\) is continuous on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), \(f(0) = 1\), and \(\int_0^{\pi/3} f(t)\,dt = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the Fundamental Theorem of Calculus, \(F(x) = \int_0^x f(t)\,dt\) is continuous on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and differentiable on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) with \(F'(x) = f(x)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Rolle's Theorem.<br/>2. Standard limits: \(\lim_{x \to 0} \frac{\int_0^x f(t)\,dt}{x} = f(0) = 1\), \(\lim_{x \to 0} \frac{1 - e^{x^2}}{x^2} = -1\), and \(\lim_{x \to 0} \frac{\sin x}{x} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Define \(g(x) = \int_0^x f(t)\,dt - \sin 3x\). Then \(g(0) = 0\) and \(g\left(\frac{\pi}{3}\right) = 0 - \sin \pi = 0\). By Rolle's Theorem, there exists \(c \in \left(0, \frac{\pi}{3}\right)\) such that \(g'(c) = f(c) - 3\cos 3c = 0\).<br/>2. Define \(h(x) = \int_0^x f(t)\,dt + \cos 3x - 1 + \frac{6}{\pi}x\). Then \(h(0) = 0 + 1 - 1 + 0 = 0\) and \(h\left(\frac{\pi}{3}\right) = 0 + \cos \pi - 1 + 2 = 0\). By Rolle's Theorem, there exists \(c \in \left(0, \frac{\pi}{3}\right)\) such that \(h'(c) = f(c) - 3\sin 3c + \frac{6}{\pi} = 0\), i.e., \(f(c) - 3\sin 3c = -\frac{6}{\pi}\).<br/>3. Evaluate the first limit:<br/>\[\lim_{x \to 0} \frac{x \int_0^x f(t)\,dt}{1 - e^{x^2}} = \lim_{x \to 0} \frac{\frac{1}{x}\int_0^x f(t)\,dt}{\frac{1 - e^{x^2}}{x^2}} = \frac{f(0)}{-1} = \frac{1}{-1} = -1\]<br/>4. Evaluate the second limit:<br/>\[\lim_{x \to 0} \frac{\sin x \int_0^x f(t)\,dt}{x^2} = \lim_{x \to 0} \left(\frac{\sin x}{x}\right)\left(\frac{\int_0^x f(t)\,dt}{x}\right) = 1 \cdot f(0) = 1 \neq -1\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the equations \(f(x) - 3\cos 3x = 0\) and \(f(x) - 3\sin 3x = -\frac{6}{\pi}\) both have at least one solution in \(\left(0, \frac{\pi}{3}\right)\), and \(\lim_{x \to 0} \frac{x \int_0^x f(t)\,dt}{1 - e^{x^2}} = -1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The equation \(f(x) - 3\cos 3x = 0\) has at least one solution in \(\left(0, \frac{\pi}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The equation \(f(x) - 3\sin 3x = -\frac{6}{\pi}\) has at least one solution in \(\left(0, \frac{\pi}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\lim_{x \rightarrow 0} \frac{x \int_0^x f(t)\,dt}{1 - e^{x^2}} = -1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\lim_{x \rightarrow 0} \frac{\sin x \int_0^x f(t)\,dt}{x^2} = -1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION1_Q04 - Family of solutions to first-order linear ODE</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any real numbers \(\alpha\) and \(\beta\), let \(y_{\alpha,\beta}(x)\), \(x \in \mathbb{R}\), be the solution of the differential equation</p><p>\[\frac{dy}{dx} + \alpha y = x e^{\beta x}, \quad y(1) = 1.\]</p><p>Let \(S = \{y_{\alpha,\beta}(x) : \alpha, \beta \in \mathbb{R}\}\). Then which of the following functions belong(s) to the set \(S\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Linear differential equation: \(\frac{dy}{dx} + \alpha y = x e^{\beta x}\) with initial condition \(y(1) = 1\), where \(\alpha, \beta \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All candidate functions contain a homogeneous term proportional to \(e^{-x}\), corresponding to \(\alpha = 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integrating factor for \(\frac{dy}{dx} + \alpha y = x e^{\beta x}\) is \(e^{\alpha x}\), giving:<br/>\[y e^{\alpha x} = \int x e^{(\alpha + \beta)x}\,dx + C\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Set \(\alpha = 1\):<br/>1. If \(\beta = -1\), then \(\alpha + \beta = 0\), so:<br/>\[y e^x = \int x\,dx + C = \frac{x^2}{2} + C\]<br/>Applying \(y(1) = 1\) gives \(e = \frac{1}{2} + C \implies C = e - \frac{1}{2}\), hence:<br/>\[y_{1,-1}(x) = \frac{x^2}{2}e^{-x} + \left(e - \frac{1}{2}\right)e^{-x}\]<br/>2. If \(\beta = 1\), then \(\alpha + \beta = 2\), so:<br/>\[y e^x = \int x e^{2x}\,dx + C = \frac{e^{2x}}{2}\left(x - \frac{1}{2}\right) + C\]<br/>Applying \(y(1) = 1\) gives \(e = \frac{e^2}{4} + C \implies C = e - \frac{e^2}{4}\), hence:<br/>\[y_{1,1}(x) = \frac{e^x}{2}\left(x - \frac{1}{2}\right) + \left(e - \frac{e^2}{4}\right)e^{-x}\]<br/>The other two candidate functions have negated particular integrals, which would correspond to \(-x e^{\beta x}\) on the right-hand side and therefore do not belong to \(S\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the functions belonging to \(S\) are \(f(x) = \frac{x^2}{2}e^{-x} + \left(e - \frac{1}{2}\right)e^{-x}\) and \(f(x) = \frac{e^x}{2}\left(x - \frac{1}{2}\right) + \left(e - \frac{e^2}{4}\right)e^{-x}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x) = \frac{x^2}{2} e^{-x} + \left(e - \frac{1}{2}\right) e^{-x}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x) = -\frac{x^2}{2} e^{-x} + \left(e + \frac{1}{2}\right) e^{-x}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(x) = \frac{e^x}{2}\left(x - \frac{1}{2}\right) + \left(e - \frac{e^2}{4}\right) e^{-x}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x) = \frac{e^x}{2}\left(\frac{1}{2} - x\right) + \left(e + \frac{e^2}{4}\right) e^{-x}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION1_Q05 - Vector cross product, projection, and triangle area</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(O\) be the origin and \(\overrightarrow{OA} = 2\hat{i} + 2\hat{j} + \hat{k}\), \(\overrightarrow{OB} = \hat{i} - 2\hat{j} + 2\hat{k}\) and \(\overrightarrow{OC} = \frac{1}{2}(\overrightarrow{OB} - \lambda \overrightarrow{OA})\) for some \(\lambda &gt; 0\). If \(|\overrightarrow{OB} \times \overrightarrow{OC}| = \frac{9}{2}\), then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\overrightarrow{OA} = 2\hat{i} + 2\hat{j} + \hat{k}\), \(\overrightarrow{OB} = \hat{i} - 2\hat{j} + 2\hat{k}\), \(\overrightarrow{OC} = \frac{1}{2}(\overrightarrow{OB} - \lambda \overrightarrow{OA})\) with \(\lambda &gt; 0\), and \(|\overrightarrow{OB} \times \overrightarrow{OC}| = \frac{9}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean dot and cross products in \(\mathbb{R}^3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Scalar projection of \(\vec{u}\) on \(\vec{v}\): \(\frac{\vec{u} \cdot \vec{v}}{|\vec{v}|}\).<br/>2. Area of \(\triangle PQR\): \(\frac{1}{2}|\overrightarrow{PQ} \times \overrightarrow{PR}|\).<br/>3. Diagonals of a parallelogram with adjacent sides \(\vec{a}, \vec{c}\): \(\vec{a} + \vec{c}\) and \(\vec{a} - \vec{c}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute magnitudes and dot product:<br/>\[|\overrightarrow{OA}| = \sqrt{4 + 4 + 1} = 3, \quad |\overrightarrow{OB}| = \sqrt{1 + 4 + 4} = 3, \quad \overrightarrow{OA} \cdot \overrightarrow{OB} = 2 - 4 + 2 = 0\]<br/>Since \(\overrightarrow{OA} \perp \overrightarrow{OB}\), \(|\overrightarrow{OA} \times \overrightarrow{OB}| = 3 \times 3 = 9\).<br/>Now:<br/>\[|\overrightarrow{OB} \times \overrightarrow{OC}| = \left|\overrightarrow{OB} \times \frac{1}{2}(\overrightarrow{OB} - \lambda \overrightarrow{OA})\right| = \frac{\lambda}{2}|\overrightarrow{OB} \times \overrightarrow{OA}| = \frac{9\lambda}{2} = \frac{9}{2} \implies \lambda = 1\]<br/>Hence \(\overrightarrow{OC} = \frac{1}{2}(\overrightarrow{OB} - \overrightarrow{OA})\).<br/>1. Projection of \(\overrightarrow{OC}\) on \(\overrightarrow{OA}\):<br/>\[\frac{\overrightarrow{OC} \cdot \overrightarrow{OA}}{|\overrightarrow{OA}|} = \frac{\frac{1}{2}(\overrightarrow{OB}\cdot\overrightarrow{OA} - |\overrightarrow{OA}|^2)}{3} = \frac{\frac{1}{2}(0 - 9)}{3} = -\frac{3}{2}\]<br/>2. Area of \(\triangle OAB\):<br/>\[\frac{1}{2}|\overrightarrow{OA} \times \overrightarrow{OB}| = \frac{9}{2}\]<br/>3. Area of \(\triangle ABC\):<br/>\[\overrightarrow{AB} \times \overrightarrow{AC} = (\overrightarrow{OB} - \overrightarrow{OA}) \times \left(\frac{1}{2}\overrightarrow{OB} - \frac{3}{2}\overrightarrow{OA}\right) = -\frac{3}{2}(\overrightarrow{OB} \times \overrightarrow{OA}) - \frac{1}{2}(\overrightarrow{OA} \times \overrightarrow{OB}) = -(\overrightarrow{OB} \times \overrightarrow{OA})\]<br/>So the area of \(\triangle ABC\) is \(\frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}| = \frac{9}{2}\).<br/>4. Diagonals of the parallelogram with sides \(\overrightarrow{OA}\) and \(\overrightarrow{OC}\):<br/>\[\vec{d}_1 = \overrightarrow{OA} + \overrightarrow{OC} = \frac{1}{2}(\overrightarrow{OA} + \overrightarrow{OB}), \qquad \vec{d}_2 = \overrightarrow{OA} - \overrightarrow{OC} = \frac{1}{2}(3\overrightarrow{OA} - \overrightarrow{OB})\]<br/>Since \(\overrightarrow{OA} \perp \overrightarrow{OB}\) and \(|\overrightarrow{OA}| = |\overrightarrow{OB}| = 3\):<br/>\[\cos\theta = \frac{\vec{d}_1 \cdot \vec{d}_2}{|\vec{d}_1||\vec{d}_2|} = \frac{\frac{1}{4}(3|\overrightarrow{OA}|^2 - |\overrightarrow{OB}|^2)}{\frac{1}{4}\sqrt{|\overrightarrow{OA}|^2 + |\overrightarrow{OB}|^2}\sqrt{9|\overrightarrow{OA}|^2 + |\overrightarrow{OB}|^2}} = \frac{2}{\sqrt{2}\sqrt{10}} = \frac{1}{\sqrt{5}} \neq \cos\frac{\pi}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the projection of \(\overrightarrow{OC}\) on \(\overrightarrow{OA}\) is \(-\frac{3}{2}\), the area of \(\triangle OAB\) is \(\frac{9}{2}\), and the area of \(\triangle ABC\) is \(\frac{9}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Projection of \(\overrightarrow{OC}\) on \(\overrightarrow{OA}\) is \(-\frac{3}{2}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Area of the triangle \(OAB\) is \(\frac{9}{2}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Area of the triangle \(ABC\) is \(\frac{9}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The acute angle between the diagonals of the parallelogram with adjacent sides \(\overrightarrow{OA}\) and \(\overrightarrow{OC}\) is \(\frac{\pi}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION1_Q06 - Tangents from directrix to parabola y2 = 8x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E\) denote the parabola \(y^2 = 8x\). Let \(P = (-2, 4)\), and let \(Q\) and \(Q'\) be two distinct points on \(E\) such that the lines \(PQ\) and \(PQ'\) are tangents to \(E\). Let \(F\) be the focus of \(E\). Then which of the following statements is (are) <strong>TRUE</strong>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola \(E: y^2 = 8x\), point \(P = (-2, 4)\), tangents \(PQ\) and \(PQ'\) touch \(E\) at \(Q\) and \(Q'\), and \(F\) is the focus of \(E\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(y^2 = 4ax\) with \(4a = 8\), \(a = 2\), so the focus is \(F = (2, 0)\) and the directrix is \(x = -2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Any point on the directrix \(x = -a\) has perpendicular tangents to the parabola, and its chord of contact passes through the focus \(F\).<br/>2. The segment of a tangent between the point of contact \(Q\) and the directrix (point \(P\)) subtends a right angle at the focus \(F\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(P = (-2, 4)\) has \(x\)-coordinate \(-2\), \(P\) lies on the directrix \(x = -2\) of \(y^2 = 8x\).<br/>1. Because \(P\) is on the directrix, the two tangents \(PQ\) and \(PQ'\) are perpendicular, so \(\angle QPQ' = 90^{\circ}\) and \(\triangle QPQ'\) is a right-angled triangle.<br/>2. The chord of contact \(QQ'\) of tangents drawn from a point on the directrix passes through the focus \(F\), so \(F\) lies on the line joining \(Q\) and \(Q'\).<br/>3. By the focus-directrix tangent property, the intercept \(PQ\) of the tangent between the point of contact \(Q\) and the directrix \(P\) subtends a right angle at \(F\), so \(\angle PFQ = 90^{\circ}\) and \(\triangle PFQ\) is a right-angled triangle.<br/>4. The distance between \(P(-2, 4)\) and \(F(2, 0)\) is:<br/>\[PF = \sqrt{(2 - (-2))^2 + (0 - 4)^2} = \sqrt{16 + 16} = 4\sqrt{2} \neq 5\sqrt{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\triangle PFQ\) is a right-angled triangle, \(\triangle QPQ'\) is a right-angled triangle, and \(F\) lies on the line joining \(Q\) and \(Q'\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The triangle \(PFQ\) is a right-angled triangle</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The triangle \(QPQ'\) is a right-angled triangle</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The distance between \(P\) and \(F\) is \(5\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(F\) lies on the line joining \(Q\) and \(Q'\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION2_Q07 - Largest circle radius in parabolic region</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the region \(R = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x \geq 0 \text{ and } y^2 \leq 4 - x\}\). Let \(F\) be the family of all circles that are contained in \(R\) and have centers on the \(x\)-axis. Let \(C\) be the circle that has largest radius among the circles in \(F\). Let \((\alpha, \beta)\) be a point where the circle \(C\) meets the curve \(y^2 = 4 - x\).</p><p>The radius of the circle \(C\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Region \(R = \{(x, y) : x \ge 0 \text{ and } y^2 \le 4 - x\}\). Circle \(C\) has center \((h, 0)\) on the \(x\)-axis, radius \(r\), and is the largest circle contained in \(R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the largest circle in \(R\), it must be tangent to the vertical boundary \(x = 0\) (so \(h = r\)) and tangent to the parabola \(y^2 = 4 - x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of the circle: \((x - h)^2 + y^2 = r^2\). Containment in \(R\) requires \(r^2 - (x - h)^2 \le 4 - x\) for all \(x \in [h - r, h + r]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the containment inequality:<br/>\[x^2 - (2h + 1)x + (h^2 - r^2 + 4) \ge 0\]<br/>For the largest circle touching \(x = 0\) (\(h = r\)) and tangent to the parabola, the quadratic has a repeated root at the point of tangency, so its discriminant is zero:<br/>\[(2h + 1)^2 - 4(h^2 - r^2 + 4) = 0 \implies 4h + 4r^2 - 15 = 0\]<br/>Substituting \(h = r\):<br/>\[4r^2 + 4r - 15 = 0 \implies (2r - 3)(2r + 5) = 0\]<br/>Since \(r &gt; 0\), we obtain \(r = \frac{3}{2} = 1.5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(h = r = 1.5\), the repeated root is \(x = \frac{2(1.5) + 1}{2} = 2 \in [0, 3]\), confirming tangency inside the interval. Thus, the radius of \(C\) is \(1.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION2_Q08 - x-coordinate of tangency of largest circle in parabolic region</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the region \(R = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x \geq 0 \text{ and } y^2 \leq 4 - x\}\). Let \(F\) be the family of all circles that are contained in \(R\) and have centers on the \(x\)-axis. Let \(C\) be the circle that has largest radius among the circles in \(F\). Let \((\alpha, \beta)\) be a point where the circle \(C\) meets the curve \(y^2 = 4 - x\).</p><p>The value of \(\alpha\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The largest circle \(C\) in \(R = \{(x, y) : x \ge 0,\, y^2 \le 4 - x\}\) with center on the \(x\)-axis has center \((1.5, 0)\) and radius \(r = 1.5\), and meets \(y^2 = 4 - x\) at \((\alpha, \beta)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At the point of contact \((\alpha, \beta)\), the circle and the parabola share the same \(x\)- and \(y\)-coordinates.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Solve simultaneously: \((x - 1.5)^2 + y^2 = (1.5)^2\) and \(y^2 = 4 - x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(y^2 = 4 - x\) into the circle equation:<br/>\[(x - 1.5)^2 + (4 - x) = 2.25\]<br/>\[x^2 - 3x + 2.25 + 4 - x = 2.25 \implies x^2 - 4x + 4 = 0 \implies (x - 2)^2 = 0\]<br/>Hence, \(\alpha = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\alpha = 2\), \(y^2 = 4 - 2 = 2 &gt; 0\), so \((\alpha, \beta) = (2, \pm\sqrt{2})\) lies in \(R\). Therefore, \(\alpha = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION2_Q09 - Local extrema count of integral polynomial function f1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_1\colon (0,\infty) \to \mathbb{R}\) and \(f_2\colon (0,\infty) \to \mathbb{R}\) be defined by</p><p>\[f_1(x) = \int_0^x \prod_{j=1}^{21} (t - j)^j\,dt, \quad x &gt; 0\]</p><p>and</p><p>\[f_2(x) = 98(x - 1)^{50} - 600(x - 1)^{49} + 2450, \quad x &gt; 0,\]</p><p>where, for any positive integer \(n\) and real numbers \(a_1, a_2, \ldots, a_n\), \(\prod_{i=1}^n a_i\) denotes the product of \(a_1, a_2, \ldots, a_n\). Let \(m_i\) and \(n_i\), respectively, denote the number of points of local minima and the number of points of local maxima of function \(f_i\), \(i = 1, 2\), in the interval \((0, \infty)\).</p><p>The value of \(2m_1 + 3n_1 + m_1 n_1\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f_1(x) = \int_0^x \prod_{j=1}^{21} (t - j)^j\,dt\) for \(x &gt; 0\). \(m_1\) and \(n_1\) are the numbers of local minima and local maxima of \(f_1\) in \((0, \infty)\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the Fundamental Theorem of Calculus, \(f_1'(x) = \prod_{j=1}^{21} (x - j)^j\). A point \(x = c \in (0, \infty)\) is a local minimum if \(f_1'(x)\) changes sign from negative to positive as \(x\) increases through \(c\), and a local maximum if \(f_1'(x)\) changes sign from positive to negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factors \((x - j)^j\) with even \(j\) do not change sign at \(x = j\); only factors with odd \(j \in \{1, 3, 5, \dots, 21\}\) change sign.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x &gt; 21\), all factors are positive, so \(f_1'(x) &gt; 0\). Moving leftward across the \(11\) odd integers \(21, 19, 17, \dots, 1\), the sign of \(f_1'(x)\) alternates at each odd integer:<br/>- At \(x = 21\): \(f_1'\) changes from \(-\) to \(+\) \(\implies\) local minimum.<br/>- At \(x = 19\): \(f_1'\) changes from \(+\) to \(-\) \(\implies\) local maximum.<br/>Continuing this alternation through \(11\) odd integers:<br/>- Local minima occur at \(x \in \{21, 17, 13, 9, 5, 1\}\), so \(m_1 = 6\).<br/>- Local maxima occur at \(x \in \{19, 15, 11, 7, 3\}\), so \(n_1 = 5\).<br/>Therefore:<br/>\[2m_1 + 3n_1 + m_1 n_1 = 2(6) + 3(5) + (6)(5) = 12 + 15 + 30 = 57\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(m_1 + n_1 = 6 + 5 = 11\), matching the \(11\) odd integers from \(1\) to \(21\). Thus, \(2m_1 + 3n_1 + m_1 n_1 = 57\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>57</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION2_Q10 - Local extrema count of polynomial function f2</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f_1\colon (0,\infty) \to \mathbb{R}\) and \(f_2\colon (0,\infty) \to \mathbb{R}\) be defined by</p><p>\[f_1(x) = \int_0^x \prod_{j=1}^{21} (t - j)^j\,dt, \quad x &gt; 0\]</p><p>and</p><p>\[f_2(x) = 98(x - 1)^{50} - 600(x - 1)^{49} + 2450, \quad x &gt; 0,\]</p><p>where, for any positive integer \(n\) and real numbers \(a_1, a_2, \ldots, a_n\), \(\prod_{i=1}^n a_i\) denotes the product of \(a_1, a_2, \ldots, a_n\). Let \(m_i\) and \(n_i\), respectively, denote the number of points of local minima and the number of points of local maxima of function \(f_i\), \(i = 1, 2\), in the interval \((0, \infty)\).</p><p>The value of \(6m_2 + 4n_2 + 8m_2 n_2\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f_2(x) = 98(x - 1)^{50} - 600(x - 1)^{49} + 2450\) for \(x &gt; 0\). \(m_2\) and \(n_2\) are the numbers of local minima and local maxima of \(f_2\) in \((0, \infty)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f_2\) is a polynomial and is differentiable everywhere on \((0, \infty)\). Use the first-derivative sign test.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiate \(f_2(x)\) and factor out common powers of \((x - 1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\[f_2'(x) = 98 \cdot 50(x - 1)^{49} - 600 \cdot 49(x - 1)^{48}\]<br/>Notice \(98 \cdot 50 = 4900\) and \(600 \cdot 49 = 29400 = 4900 \times 6\):<br/>\[f_2'(x) = 4900(x - 1)^{48}\big[(x - 1) - 6\big] = 4900(x - 1)^{48}(x - 7)\]<br/>At \(x = 1\), \((x - 1)^{48}\) is an even power, so \(f_2'(x)\) does not change sign (it remains negative on both sides of \(x = 1\)); thus \(x = 1\) is an inflection point.<br/>At \(x = 7\), \(f_2'(x)\) changes sign from negative (\(x &lt; 7\)) to positive (\(x &gt; 7\)), so \(x = 7 \in (0, \infty)\) is a local minimum.<br/>Hence \(m_2 = 1\) and \(n_2 = 0\), giving:<br/>\[6m_2 + 4n_2 + 8m_2 n_2 = 6(1) + 4(0) + 8(1)(0) = 6\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(x \to \pm\infty\), \(f_2(x) \to +\infty\) (even degree \(50\) with positive leading coefficient), consistent with having a single global/local minimum and no local maxima. Therefore, \(6m_2 + 4n_2 + 8m_2 n_2 = 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION2_Q11 - Definite integral S1 of sin squared x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(g_i\colon \left[\frac{\pi}{8}, \frac{3\pi}{8}\right] \to \mathbb{R}\), \(i = 1, 2\), and \(f\colon \left[\frac{\pi}{8}, \frac{3\pi}{8}\right] \to \mathbb{R}\) be functions such that</p><p>\[g_1(x) = 1,\quad g_2(x) = |4x - \pi|\quad\text{and}\quad f(x) = \sin^2 x,\quad\text{for all } x \in \left[\frac{\pi}{8}, \frac{3\pi}{8}\right]\]</p><p>Define</p><p>\[S_i = \int_{\frac{\pi}{8}}^{\frac{3\pi}{8}} f(x) \cdot g_i(x)\,dx,\quad i = 1, 2\]</p><p>The value of \(\frac{16S_1}{\pi}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_1 = \int_{\pi/8}^{3\pi/8} \sin^2 x \cdot 1\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integration limits satisfy \(\frac{\pi}{8} + \frac{3\pi}{8} = \frac{\pi}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>King's property of definite integrals: \(\int_a^b \phi(x)\,dx = \int_a^b \phi(a + b - x)\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying \(x \mapsto \frac{\pi}{2} - x\):<br/>\[S_1 = \int_{\pi/8}^{3\pi/8} \sin^2\left(\frac{\pi}{2} - x\right)\,dx = \int_{\pi/8}^{3\pi/8} \cos^2 x\,dx\]<br/>Adding the two expressions for \(S_1\):<br/>\[2S_1 = \int_{\pi/8}^{3\pi/8} (\sin^2 x + \cos^2 x)\,dx = \int_{\pi/8}^{3\pi/8} 1\,dx = \frac{3\pi}{8} - \frac{\pi}{8} = \frac{\pi}{4}\]<br/>Thus \(S_1 = \frac{\pi}{8}\), and:<br/>\[\frac{16S_1}{\pi} = \frac{16(\pi/8)}{\pi} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The average value of \(\sin^2 x\) symmetric about \(\frac{\pi}{4}\) is \(\frac{1}{2}\), and the interval length is \(\frac{\pi}{4}\), giving \(S_1 = \frac{1}{2} \cdot \frac{\pi}{4} = \frac{\pi}{8}\). Therefore, \(\frac{16S_1}{\pi} = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION2_Q12 - Definite integral S2 with absolute value and sin squared x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(g_i\colon \left[\frac{\pi}{8}, \frac{3\pi}{8}\right] \to \mathbb{R}\), \(i = 1, 2\), and \(f\colon \left[\frac{\pi}{8}, \frac{3\pi}{8}\right] \to \mathbb{R}\) be functions such that</p><p>\[g_1(x) = 1,\quad g_2(x) = |4x - \pi|\quad\text{and}\quad f(x) = \sin^2 x,\quad\text{for all } x \in \left[\frac{\pi}{8}, \frac{3\pi}{8}\right]\]</p><p>Define</p><p>\[S_i = \int_{\frac{\pi}{8}}^{\frac{3\pi}{8}} f(x) \cdot g_i(x)\,dx,\quad i = 1, 2\]</p><p>The value of \(\frac{48S_2}{\pi^2}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_2 = \int_{\pi/8}^{3\pi/8} |4x - \pi| \sin^2 x\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The midpoint of \(\left[\frac{\pi}{8}, \frac{3\pi}{8}\right]\) is \(\frac{\pi}{4}\), where \(4x - \pi = 0\). Shifting the variable to \(t = x - \frac{\pi}{4}\) centers the interval symmetrically around \(0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sin^2\left(\frac{\pi}{4} + t\right) = \frac{1 - \cos(\frac{\pi}{2} + 2t)}{2} = \frac{1 + \sin 2t}{2}\).<br/>2. Symmetry of even and odd functions on \([-a, a]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = \frac{\pi}{4} + t\), so \(dx = dt\) and \(t \in \left[-\frac{\pi}{8}, \frac{\pi}{8}\right]\):<br/>\[S_2 = \int_{-\pi/8}^{\pi/8} 4|t| \left(\frac{1 + \sin 2t}{2}\right)\,dt = 2\int_{-\pi/8}^{\pi/8} |t|\,dt + 2\int_{-\pi/8}^{\pi/8} |t|\sin 2t\,dt\]<br/>Since \(|t|\sin 2t\) is odd on \(\left[-\frac{\pi}{8}, \frac{\pi}{8}\right]\), the second integral is \(0\). Since \(|t|\) is even:<br/>\[S_2 = 4\int_0^{\pi/8} t\,dt = 4\left[\frac{t^2}{2}\right]_0^{\pi/8} = 2\left(\frac{\pi^2}{64}\right) = \frac{\pi^2}{32}\]<br/>Therefore:<br/>\[\frac{48S_2}{\pi^2} = \frac{48(\pi^2/32)}{\pi^2} = \frac{48}{32} = \frac{3}{2} = 1.5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The integral \(S_2\) is positive and scales with \(\pi^2\), giving \(\frac{48S_2}{\pi^2} = 1.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

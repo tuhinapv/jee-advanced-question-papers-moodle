@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION2_Q05 - Small oscillations of electric dipole near charged shell</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small electric dipole \(\vec{p}_0\), having a moment of inertia \(I\) about its center, is kept at a distance \(r\) from the center of a spherical shell of radius \(R\). The surface charge density \(\sigma\) is uniformly distributed on the spherical shell. The dipole is initially oriented at a small angle \(\theta\) as shown in the figure. While staying at a distance \(r\), the dipole is free to rotate about its center.</p>
+<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Electric dipole p0 at distance r from center of spherical shell of radius R" /></p>
+<p>If released from rest, then which of the following statement(s) is(are) correct?</p>
+<p>[\(\varepsilon_0\) is the permittivity of free space.]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electric dipole of moment \(\vec{p}_0\) and moment of inertia \(I\) is placed at distance \(r\) from the center of a uniformly charged spherical shell of radius \(R\) and surface charge density \(\sigma\). It is displaced by a small angle \(\theta\) from the radial direction and released from rest.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume \(\sigma &gt; 0\) and \(\theta\) is small (\(\sin\theta \approx \theta\)). By spherical symmetry, the electric field outside the shell is radially outward and inside the shell is zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. By Gauss's law, the electric field of a uniformly charged spherical shell of total charge \(Q = 4\pi R^2 \sigma\) is \(E(r) = 0\) for \(r &lt; R\) and \(E(r) = \frac{Q}{4\pi\varepsilon_0 r^2} = \frac{\sigma R^2}{\varepsilon_0 r^2}\) for \(r &gt; R\).<br/>2. Restoring torque on the dipole: \(\tau = -p_0 E \sin\theta \approx -p_0 E \theta = I \frac{d^2\theta}{dt^2}\).<br/>3. Angular frequency of small oscillations: \(\omega = \sqrt{\frac{p_0 E}{I}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(r &lt; R\): \(E = 0\), so the torque on the dipole is zero and it does not undergo oscillations.<br/>For any finite \(r &gt; R\): \(E = \frac{\sigma R^2}{\varepsilon_0 r^2} &gt; 0\), so the dipole experiences a restoring torque and undergoes small oscillations with angular frequency:
+\[
+\omega(r) = \sqrt{\frac{p_0 \sigma R^2}{\varepsilon_0 I r^2}}.
+\]
+Evaluating \(\omega\) at specific distances:<br/>- At \(r = 2R\): \(\omega(2R) = \sqrt{\frac{\sigma p_0 R^2}{4\varepsilon_0 I R^2}} = \sqrt{\frac{\sigma p_0}{4\varepsilon_0 I}}\).<br/>- At \(r = 10R\): \(\omega(10R) = \sqrt{\frac{\sigma p_0 R^2}{100\varepsilon_0 I R^2}} = \sqrt{\frac{\sigma p_0}{100\varepsilon_0 I}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The dipole undergoes small oscillations only for finite \(r &gt; R\), and at \(r = 10R\) the angular frequency is \(\sqrt{\frac{\sigma p_0}{100\varepsilon_0 I}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The dipole will undergo small oscillations at any finite value of \(r\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The dipole will undergo small oscillations at any finite value of \(r &gt; R\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The dipole will undergo small oscillations with an angular frequency of \(\sqrt{\frac{2\sigma p_0}{\varepsilon_0 I}}\) at \(r = 2R\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The dipole will undergo small oscillations with an angular frequency of \(\sqrt{\frac{\sigma p_0}{100\varepsilon_0 I}}\) at \(r = 10R\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION2_Q06 - Buoyancy work emergence speed and viscous force on ball</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A table tennis ball has radius \((3/2) \times 10^{-2}\text{ m}\) and mass \((22/7) \times 10^{-3}\text{ kg}\). It is slowly pushed down into a swimming pool to a depth of \(d = 0.7\text{ m}\) below the water surface and then released from rest. It emerges from the water surface at speed \(v\), without getting wet, and rises up to a height \(H\). Which of the following option(s) is(are) correct?</p>
+<p>[Given: \(\pi = 22/7\), \(g = 10\text{ m s}^{-2}\), density of water \(= 1 \times 10^3\text{ kg m}^{-3}\), viscosity of water \(= 1 \times 10^{-3}\text{ Pa}\cdot\text{s}\).]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ball radius \(r = 1.5 \times 10^{-2}\text{ m}\), mass \(m = \frac{22}{7} \times 10^{-3}\text{ kg}\), depth \(d = 0.7\text{ m}\), \(\pi = \frac{22}{7}\), \(g = 10\text{ m s}^{-2}\), water density \(\rho_w = 10^3\text{ kg m}^{-3}\), and water viscosity \(\eta = 10^{-3}\text{ Pa}\cdot\text{s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take upward as positive for the rising motion and neglect the small surface-entry distance (\(2r \ll d\)) when computing work and emergence speed.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Buoyant force: \(F_B = \rho_w V g\), where \(V = \frac{4}{3}\pi r^3\).<br/>2. Work-energy theorem: \(W = F_{\text{net}} d = \frac{1}{2}mv^2\) (neglecting viscosity), and \(H = \frac{v^2}{2g}\).<br/>3. Stokes' law for viscous drag: \(F_v = 6\pi\eta r v\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the volume and buoyant force:
+\[
+V = \frac{4}{3} \cdot \frac{22}{7} \cdot \left(\frac{3}{2} \times 10^{-2}\right)^3 = \frac{4}{3} \cdot \frac{22}{7} \cdot \frac{27}{8} \times 10^{-6} = \frac{9}{2} \cdot \frac{22}{7} \times 10^{-6}\text{ m}^3.
+\]
+The mass of displaced water is \(m_w = \rho_w V = 4.5 \times \frac{22}{7} \times 10^{-3}\text{ kg} = 4.5m\). Thus \(F_B = 4.5mg\), and the net upward force excluding viscosity is:
+\[
+F_{\text{net}} = F_B - mg = 3.5mg = \frac{7}{2} \cdot \frac{22}{7} \times 10^{-3} \cdot 10 = 0.11\text{ N}.
+\]
+1. Work done in pushing the ball slowly to depth \(d = 0.7\text{ m}\):
+\[
+W = F_{\text{net}} d = 0.11 \times 0.7 = 0.077\text{ J}.
+\]
+2. Emergence speed \(v\) neglecting viscous force:
+\[
+\frac{1}{2}mv^2 = 3.5mg d \implies v = \sqrt{7gd} = \sqrt{7 \times 10 \times 0.7} = \sqrt{49} = 7\text{ m/s}.
+\]
+3. Height \(H\) risen in air:
+\[
+H = \frac{v^2}{2g} = \frac{49}{2 \times 10} = 2.45\text{ m}.
+\]
+4. Ratio of \(F_{\text{net}}\) to maximum viscous force \(F_{v,\max} = 6\pi\eta r v_{\max}\) (at \(v_{\max} = 7\text{ m/s}\)):
+\[
+F_{v,\max} = 6 \cdot \frac{22}{7} \cdot 10^{-3} \cdot \left(\frac{3}{2} \times 10^{-2}\right) \cdot 7 = 198 \times 10^{-5}\text{ N}.
+\]
+\[
+\frac{F_{\text{net}}}{F_{v,\max}} = \frac{0.11}{198 \times 10^{-5}} = \frac{11000}{198} = \frac{500}{9}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The work done is \(0.077\text{ J}\), the emergence speed without viscosity is \(7\text{ m/s}\), the height reached is \(2.45\text{ m}\) (not \(1.4\text{ m}\)), and the force ratio is \(\frac{500}{9}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The work done in pushing the ball to the depth \(d\) is \(0.077\text{ J}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If we neglect the viscous force in water, then the speed \(v = 7\text{ m/s}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If we neglect the viscous force in water, then the height \(H = 1.4\text{ m}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The ratio of the magnitudes of the net force excluding the viscous force to the maximum viscous force in water is \(500/9\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION2_Q07 - Mass spectrometer deflection of singly ionized atoms</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A positive, singly ionized atom of mass number \(A_{\mathrm{M}}\) is accelerated from rest by the voltage \(192\text{ V}\). Thereafter, it enters a rectangular region of width \(w\) with magnetic field \(\vec{B}_0 = 0.1\hat{k}\text{ Tesla}\), as shown in the figure. The ion finally hits a detector at the distance \(x\) below its starting trajectory.</p>
+<p>[Given: Mass of neutron/proton \(= (5/3) \times 10^{-27}\text{ kg}\), charge of the electron \(= 1.6 \times 10^{-19}\text{ C}\).]</p>
+<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Ion entering rectangular magnetic field region of width w and hitting detector at distance x below entry line" /></p>
+<p>Which of the following option(s) is(are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A singly ionized positive ion (\(q = 1.6 \times 10^{-19}\text{ C}\)) of mass \(m = A_{\mathrm{M}} m_p\) with \(m_p = \frac{5}{3} \times 10^{-27}\text{ kg}\) is accelerated from rest through \(V = 192\text{ V}\) and enters a uniform magnetic field \(B_0 = 0.1\text{ T}\) perpendicular to its velocity.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The ion enters normal to the boundary and completes a semicircular path of radius \(R\) inside the magnetic field region to strike the detector at \(x = 2R\) below the entry trajectory, provided \(w \geq R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Kinetic energy gained: \(\frac{1}{2}mv^2 = qV \implies mv = \sqrt{2mqV}\).<br/>2. Cyclotron radius: \(R = \frac{mv}{qB_0} = \frac{1}{B_0}\sqrt{\frac{2mV}{q}}\).<br/>3. Deflection distance on the detector: \(x = 2R\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\frac{m}{q}\) for mass number \(A_{\mathrm{M}}\):
+\[
+\frac{m}{q} = A_{\mathrm{M}} \cdot \frac{(5/3) \times 10^{-27}}{1.6 \times 10^{-19}} = A_{\mathrm{M}} \cdot \frac{25}{24} \times 10^{-8}\text{ kg/C}.
+\]
+Substitute into the radius formula:
+\[
+R = \frac{1}{0.1}\sqrt{2 \times 192 \times A_{\mathrm{M}} \times \frac{25}{24} \times 10^{-8}} = 10\sqrt{400 A_{\mathrm{M}} \times 10^{-8}} = 10 \times 20\sqrt{A_{\mathrm{M}}} \times 10^{-4} = 2\sqrt{A_{\mathrm{M}}}\text{ cm}.
+\]
+Thus, the distance below the starting trajectory is:
+\[
+x = 2R = 4\sqrt{A_{\mathrm{M}}}\text{ cm}.
+\]
+Evaluating each condition:<br/>- For \(\text{H}^+\) (\(A_{\mathrm{M}} = 1\)): \(x = 4\sqrt{1} = 4\text{ cm}\).<br/>- For \(A_{\mathrm{M}} = 144\): \(x = 4\sqrt{144} = 48\text{ cm}\).<br/>- For \(1 \leq A_{\mathrm{M}} \leq 196\): \(x_0 = 4\sqrt{1} = 4\text{ cm}\) and \(x_1 = 4\sqrt{196} = 56\text{ cm}\), so the minimum detector height is \(x_1 - x_0 = 56 - 4 = 52\text{ cm}\).<br/>- For detecting \(A_{\mathrm{M}} = 196\), the minimum width of the magnetic field region must be at least the radius \(R = 2\sqrt{196} = 28\text{ cm}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The distance \(x\) is \(4\text{ cm}\) for \(\text{H}^+\) and \(48\text{ cm}\) for \(A_{\mathrm{M}} = 144\), while the minimum detector height is \(52\text{ cm}\) and the minimum field width for \(A_{\mathrm{M}} = 196\) is \(28\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The value of \(x\) for \(\mathrm{H}^+\) ion is \(4\text{ cm}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The value of \(x\) for an ion with \(A_{\mathrm{M}} = 144\) is \(48\text{ cm}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>For detecting ions with \(1 \leq A_{\mathrm{M}} \leq 196\), the minimum height \((x_1 - x_0)\) of the detector is \(55\text{ cm}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The minimum width \(w\) of the region of the magnetic field for detecting ions with \(A_{\mathrm{M}} = 196\) is \(56\text{ cm}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q08 - Maximum percentage error in volume of cone</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The dimensions of a cone are measured using a scale with a least count of \(2\text{ mm}\). The diameter of the base and the height are both measured to be \(20.0\text{ cm}\). The maximum percentage error in the determination of the volume is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Least count of the scale: \(\Delta D = \Delta h = 2\text{ mm} = 0.2\text{ cm}\). Measured base diameter \(D = 20.0\text{ cm}\) and measured height \(h = 20.0\text{ cm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The maximum possible absolute error in each linear measurement equals the least count of the measuring scale.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Volume of a cone: \(V = \frac{1}{3}\pi r^2 h = \frac{1}{12}\pi D^2 h\).<br/>2. Maximum fractional error: \(\frac{\Delta V}{V} = 2\frac{\Delta D}{D} + \frac{\Delta h}{h}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given values into the fractional error expression:
+\[
+\frac{\Delta V}{V} = 2\left(\frac{0.2}{20.0}\right) + \frac{0.2}{20.0} = 2(0.01) + 0.01 = 0.03.
+\]
+Converting to percentage error:
+\[
+\frac{\Delta V}{V} \times 100\% = 0.03 \times 100\% = 3\%.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(V \propto D^2 h\), the total relative error is three times the relative error of a single dimension (\(1\%\)), giving \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q09 - Ratio of collision times for two projectiles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ball is thrown from the location \((x_0, y_0) = (0, 0)\) of a horizontal playground with an initial speed \(v_0\) at an angle \(\theta_0\) from the \(+x\)-direction. The ball is to be hit by a stone, which is thrown at the same time from the location \((x_1, y_1) = (L, 0)\). The stone is thrown at an angle \((180 - \theta_1)\) from the \(+x\)-direction with a suitable initial speed. For a fixed \(v_0\), when \((\theta_0, \theta_1) = (45^\circ, 45^\circ)\), the stone hits the ball after time \(T_1\), and when \((\theta_0, \theta_1) = (60^\circ, 30^\circ)\), it hits the ball after time \(T_2\). In such a case, \((T_1 / T_2)^2\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A ball is launched from \((0, 0)\) with speed \(v_0\) at angle \(\theta_0\), and a stone is simultaneously launched from \((L, 0)\) at angle \(180^\circ - \theta_1\) with suitable speed \(v_1\). Collision occurs at \(T_1\) for \((\theta_0, \theta_1) = (45^\circ, 45^\circ)\) and at \(T_2\) for \((\theta_0, \theta_1) = (60^\circ, 30^\circ)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both projectiles move in the same vertical plane under uniform gravity \(-g\hat{j}\) without air resistance.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Vertical positions at time \(T\): \(y_{\text{ball}}(T) = v_0 \sin\theta_0 \, T - \frac{1}{2}gT^2\) and \(y_{\text{stone}}(T) = v_1 \sin\theta_1 \, T - \frac{1}{2}gT^2\).<br/>2. Horizontal positions at time \(T\): \(x_{\text{ball}}(T) = v_0 \cos\theta_0 \, T\) and \(x_{\text{stone}}(T) = L - v_1 \cos\theta_1 \, T\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the stone to hit the ball at time \(T &gt; 0\), equating \(y_{\text{ball}}(T) = y_{\text{stone}}(T)\) gives:
+\[
+v_0 \sin\theta_0 = v_1 \sin\theta_1 \implies v_1 = v_0 \frac{\sin\theta_0}{\sin\theta_1}.
+\]
+Equating \(x_{\text{ball}}(T) = x_{\text{stone}}(T)\):
+\[
+T(v_0 \cos\theta_0 + v_1 \cos\theta_1) = L \implies T v_0 \left(\cos\theta_0 + \frac{\sin\theta_0 \cos\theta_1}{\sin\theta_1}\right) = L.
+\]
+Simplifying using \(\sin(\theta_0 + \theta_1) = \sin\theta_0\cos\theta_1 + \cos\theta_0\sin\theta_1\):
+\[
+T = \frac{L \sin\theta_1}{v_0 \sin(\theta_0 + \theta_1)}.
+\]
+Evaluating the two cases:<br/>- For \((\theta_0, \theta_1) = (45^\circ, 45^\circ)\): \(T_1 = \frac{L \sin 45^\circ}{v_0 \sin 90^\circ} = \frac{L}{v_0 \sqrt{2}}\).<br/>- For \((\theta_0, \theta_1) = (60^\circ, 30^\circ)\): \(T_2 = \frac{L \sin 30^\circ}{v_0 \sin 90^\circ} = \frac{L}{2 v_0}\).<br/>Taking the ratio:
+\[
+\frac{T_1}{T_2} = \frac{1/\sqrt{2}}{1/2} = \sqrt{2} \implies \left(\frac{T_1}{T_2}\right)^2 = 2.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In both cases \(\theta_0 + \theta_1 = 90^\circ\), so the relative speed of approach depends only on \(\sin\theta_1\). Thus, \((T_1 / T_2)^2 = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q10 - Electric flux through curved surface of cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charge is kept at the central point \(P\) of a cylindrical region. The two edges subtend a half-angle \(\theta\) at \(P\), as shown in the figure. When \(\theta = 30^\circ\), then the electric flux through the curved surface of the cylinder is \(\Phi\). If \(\theta = 60^\circ\), then the electric flux through the curved surface becomes \(\Phi / \sqrt{n}\), where the value of \(n\) is ____.</p>
+<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Point charge at center P of cylinder with top and bottom circular faces subtending half-angle theta" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point charge \(q\) is at the center \(P\) of a cylinder whose top and bottom edges each subtend a half-angle \(\theta\) at \(P\). At \(\theta = 30^\circ\), the flux through the curved surface is \(\Phi\); at \(\theta = 60^\circ\), it is \(\Phi / \sqrt{n}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Total electric flux leaving the closed cylindrical surface is \(\Phi_{\text{total}} = \frac{q}{\varepsilon_0}\) by Gauss's law.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The solid angle subtended by a circular cone of half-angle \(\theta\) at its apex is \(\Omega = 2\pi(1 - \cos\theta)\).<br/>2. Flux through a surface subtending solid angle \(\Omega\) at a point charge \(q\) is \(\frac{q}{\varepsilon_0}\frac{\Omega}{4\pi}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The two flat end caps together subtend a total solid angle of \(2 \times 2\pi(1 - \cos\theta) = 4\pi(1 - \cos\theta)\).<br/>Thus, the solid angle subtended by the curved surface is:
+\[
+\Omega_{\text{curved}} = 4\pi - 4\pi(1 - \cos\theta) = 4\pi\cos\theta.
+\]
+Hence, the flux through the curved surface as a function of \(\theta\) is:
+\[
+\Phi_{\text{curved}}(\theta) = \frac{q}{\varepsilon_0}\cos\theta.
+\]
+Comparing \(\theta = 30^\circ\) and \(\theta = 60^\circ\):
+\[
+\frac{\Phi_{\text{curved}}(60^\circ)}{\Phi_{\text{curved}}(30^\circ)} = \frac{\cos 60^\circ}{\cos 30^\circ} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}}.
+\]
+Therefore, \(\Phi_{\text{curved}}(60^\circ) = \frac{\Phi}{\sqrt{3}}\), which gives \(n = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>As \(\theta\) increases from \(30^\circ\) to \(60^\circ\), the cylinder becomes flatter and less flux passes through the curved wall. Thus, \(n = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q11 - Angle of incidence for minimum deviation in two prisms</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two equilateral-triangular prisms \(P_1\) and \(P_2\) are kept with their sides parallel to each other, in vacuum, as shown in the figure. A light ray enters prism \(P_1\) at an angle of incidence \(\theta\) such that the outgoing ray undergoes minimum deviation in prism \(P_2\). If the respective refractive indices of \(P_1\) and \(P_2\) are \(\sqrt{\frac{3}{2}}\) and \(\sqrt{3}\), then \(\theta = \sin^{-1}\left[\sqrt{\frac{3}{2}}\sin\left(\frac{\pi}{\beta}\right)\right]\), where the value of \(\beta\) is ____.</p>
+<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Two equilateral triangular prisms P1 and P2 with parallel adjacent faces and incident ray at angle theta" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two equilateral prisms \(P_1\) and \(P_2\) (apex angle \(A = 60^\circ\)) are placed in vacuum with their adjacent faces parallel. Refractive indices are \(n_1 = \sqrt{\frac{3}{2}}\) and \(n_2 = \sqrt{3}\). The ray undergoes minimum deviation in \(P_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the adjacent faces of \(P_1\) and \(P_2\) are parallel, the angle of emergence \(e_1\) from \(P_1\) equals the angle of incidence \(i_2\) at the first face of \(P_2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. At minimum deviation in an equilateral prism (\(A = 60^\circ\)), the internal refraction angle is \(r_2 = \frac{A}{2} = 30^\circ\).<br/>2. Snell's law: \(n_{\text{ext}} \sin i = n_{\text{prism}} \sin r\).<br/>3. Prism angle relation: \(r_1 + r_1' = A = 60^\circ\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In \(P_2\) at minimum deviation, \(r_2 = 30^\circ\). By Snell's law at the entry face of \(P_2\):
+\[
+\sin i_2 = n_2 \sin 30^\circ = \sqrt{3} \times \frac{1}{2} = \frac{\sqrt{3}}{2} \implies i_2 = 60^\circ.
+\]
+Since the adjacent faces are parallel, the angle of emergence from \(P_1\) is \(e_1 = i_2 = 60^\circ\).<br/>Applying Snell's law at the exit face of \(P_1\):
+\[
+n_1 \sin r_1' = \sin e_1 \implies \sqrt{\frac{3}{2}} \sin r_1' = \frac{\sqrt{3}}{2} \implies \sin r_1' = \frac{1}{\sqrt{2}} \implies r_1' = 45^\circ.
+\]
+Using \(r_1 + r_1' = 60^\circ\):
+\[
+r_1 = 60^\circ - 45^\circ = 15^\circ = \frac{\pi}{12}.
+\]
+Applying Snell's law at the entry face of \(P_1\):
+\[
+\sin\theta = n_1 \sin r_1 = \sqrt{\frac{3}{2}} \sin\left(\frac{\pi}{12}\right) \implies \theta = \sin^{-1}\left[\sqrt{\frac{3}{2}} \sin\left(\frac{\pi}{12}\right)\right].
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with \(\sin^{-1}\left[\sqrt{\frac{3}{2}} \sin\left(\frac{\pi}{\beta}\right)\right]\) gives \(\beta = 12\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q12 - Potential difference due to charged wire and spherical shell</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An infinitely long thin wire, having a uniform charge density per unit length of \(5\text{ nC/m}\), is passing through a spherical shell of radius \(1\text{ m}\), as shown in the figure. A \(10\text{ nC}\) charge is distributed uniformly over the spherical shell. If the configuration of the charges remains static, the magnitude of the potential difference between points \(P\) and \(R\), in Volt, is ____.</p>
+<p>[Given: In SI units \(\frac{1}{4\pi\epsilon_0} = 9 \times 10^9\), \(\ln 2 = 0.7\). Ignore the area pierced by the wire.]</p>
+<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Infinite charged wire passing through center of spherical shell of radius 1 m with point P at 0.5 m and point R at 2 m" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinite line charge of linear density \(\lambda = 5\text{ nC/m} = 5 \times 10^{-9}\text{ C/m}\) passes through the center of a spherical shell of radius \(a = 1\text{ m}\) carrying uniform charge \(Q = 10\text{ nC} = 10 \times 10^{-9}\text{ C}\). Point \(P\) is at radial distance \(r_P = 0.5\text{ m}\) and point \(R\) is at \(r_R = 2\text{ m}\), with \(\frac{1}{4\pi\epsilon_0} = 9 \times 10^9\text{ N m}^2/\text{C}^2\) and \(\ln 2 = 0.7\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the principle of superposition, the total potential difference \(V_P - V_R\) is the sum of the potential differences due to the infinite wire and the spherical shell.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Electric field of an infinite line charge: \(E_{\text{wire}}(r) = \frac{\lambda}{2\pi\epsilon_0 r}\), so \(V_P^{\text{wire}} - V_R^{\text{wire}} = \frac{\lambda}{2\pi\epsilon_0} \ln\left(\frac{r_R}{r_P}\right)\).<br/>2. Potential of a uniformly charged spherical shell of radius \(a\): \(V_{\text{shell}}(r) = \frac{1}{4\pi\epsilon_0}\frac{Q}{a}\) for \(r \leq a\), and \(\frac{1}{4\pi\epsilon_0}\frac{Q}{r}\) for \(r &gt; a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Contribution from the infinite wire:
+\[
+V_P^{\text{wire}} - V_R^{\text{wire}} = 2 \left(\frac{1}{4\pi\epsilon_0}\right) \lambda \ln\left(\frac{2}{0.5}\right) = 2(9 \times 10^9)(5 \times 10^{-9}) \ln 4 = 90 \times 2\ln 2 = 180 \times 0.7 = 126\text{ V}.
+\]
+2. Contribution from the spherical shell (\(P\) is inside at \(r_P = 0.5\text{ m} &lt; 1\text{ m}\), \(R\) is outside at \(r_R = 2\text{ m} &gt; 1\text{ m}\)):
+\[
+V_P^{\text{shell}} = \frac{(9 \times 10^9)(10 \times 10^{-9})}{1} = 90\text{ V}, \quad V_R^{\text{shell}} = \frac{(9 \times 10^9)(10 \times 10^{-9})}{2} = 45\text{ V}.
+\]
+Thus, \(V_P^{\text{shell}} - V_R^{\text{shell}} = 90 - 45 = 45\text{ V}\).<br/>Adding both contributions:
+\[
+|V_P - V_R| = 126 + 45 = 171\text{ V}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both charges are positive and \(P\) is closer to the center/wire than \(R\), so both contributions to \(V_P - V_R\) are positive and add constructively. Thus, the potential difference is \(171\text{ V}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>171</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q13 - Excess pressure in soap bubble after chamber pressure reduction</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A spherical soap bubble inside an air chamber at pressure \(P_0 = 10^5\text{ Pa}\) has a certain radius so that the excess pressure inside the bubble is \(\Delta P = 144\text{ Pa}\). Now, the chamber pressure is reduced to \(8P_0/27\) so that the bubble radius and its excess pressure change. In this process, all the temperatures remain unchanged. Assume air to be an ideal gas and the excess pressure \(\Delta P\) in both the cases to be much smaller than the chamber pressure. The new excess pressure \(\Delta P\) in Pa is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial chamber pressure \(P_1 = P_0 = 10^5\text{ Pa}\), initial excess pressure \(\Delta P_1 = 144\text{ Pa}\). Final chamber pressure \(P_2 = \frac{8}{27}P_0\). The process is isothermal, air behaves as an ideal gas, and \(\Delta P \ll P\) in both states.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because temperature is constant, the surface tension \(T\) of the soap solution remains constant, and the number of moles of air trapped inside the bubble is conserved.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Excess pressure inside a spherical soap bubble of radius \(R\): \(\Delta P = \frac{4T}{R}\).<br/>2. Isothermal ideal gas law for trapped air: \(P_{\text{in}} V = \text{constant}\), where \(V = \frac{4}{3}\pi R^3\) and \(P_{\text{in}} = P_{\text{chamber}} + \Delta P \approx P_{\text{chamber}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying Boyle's law to the trapped air:
+\[
+P_1 R_1^3 \approx P_2 R_2^3 \implies P_0 R_1^3 = \frac{8}{27}P_0 R_2^3 \implies \frac{R_2}{R_1} = \left(\frac{27}{8}\right)^{1/3} = \frac{3}{2}.
+\]
+Since \(\Delta P = \frac{4T}{R} \propto \frac{1}{R}\):
+\[
+\frac{\Delta P_2}{\Delta P_1} = \frac{R_1}{R_2} = \frac{2}{3} \implies \Delta P_2 = \frac{2}{3} \times 144 = 96\text{ Pa}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Reducing the external pressure causes the bubble to expand (\(R_2 &gt; R_1\)), which decreases the excess pressure. Thus, the new excess pressure is \(96\text{ Pa}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>96</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

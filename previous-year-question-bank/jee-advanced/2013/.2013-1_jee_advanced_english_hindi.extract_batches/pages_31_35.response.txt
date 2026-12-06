@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_MCQ_Q45 - Area enclosed by trigonometric curves</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The area enclosed by the curves \(y = \sin x + \cos x\) and \(y = |\cos x - \sin x|\) over the interval \(\left[0, \frac{\pi}{2}\right]\) is</p><hr/><p>अंतराल \(\left[0, \frac{\pi}{2}\right]\) पर वक्रों \(y = \sin x + \cos x\) तथा \(y = |\cos x - \sin x|\) द्वारा परिबद्ध क्षेत्रफल है:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the area enclosed between \(y_1 = \sin x + \cos x\) and \(y_2 = |\cos x - \sin x|\) on the interval \(x \in \left[0, \frac{\pi}{2}\right]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[0, \frac{\pi}{2}\right]\), both \(\sin x \ge 0\) and \(\cos x \ge 0\), so \(\sin x + \cos x \ge |\cos x - \sin x|\) throughout the interval. The sign of \(\cos x - \sin x\) changes at \(x = \frac{\pi}{4}\): \(\cos x \ge \sin x\) on \(\left[0, \frac{\pi}{4}\right]\) and \(\sin x \ge \cos x\) on \(\left[\frac{\pi}{4}, \frac{\pi}{2}\right]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The enclosed area between \(y_{\text{upper}}\) and \(y_{\text{lower}}\) on \([a, b]\) is:<br/>\[A = \int_a^b \left(y_{\text{upper}} - y_{\text{lower}}\right) dx\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Split the integral at \(x = \frac{\pi}{4}\):<br/>\[A = \int_0^{\pi/4} \left[(\sin x + \cos x) - (\cos x - \sin x)\right] dx + \int_{\pi/4}^{\pi/2} \left[(\sin x + \cos x) - (\sin x - \cos x)\right] dx\]<br/>2. Simplify the integrands:<br/>\[A = \int_0^{\pi/4} 2\sin x \, dx + \int_{\pi/4}^{\pi/2} 2\cos x \, dx\]<br/>3. Evaluate each definite integral:<br/>\[A = 2\left[-\cos x\right]_0^{\pi/4} + 2\left[\sin x\right]_{\pi/4}^{\pi/2}\]<br/>\[A = 2\left(-\frac{1}{\sqrt{2}} + 1\right) + 2\left(1 - \frac{1}{\sqrt{2}}\right) = 4\left(1 - \frac{1}{\sqrt{2}}\right)\]<br/>4. Factor out \(2\sqrt{2}\):<br/>\[A = 2\sqrt{2}\left(\sqrt{2} - 1\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sqrt{2} \approx 1.414\), \(A \approx 2(1.414)(0.414) \approx 1.17 > 0\), which is physically reasonable for an area on \(\left[0, \frac{\pi}{2}\right]\). Hence, the enclosed area is \(2\sqrt{2}(\sqrt{2} - 1)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें अंतराल \(x \in \left[0, \frac{\pi}{2}\right]\) पर वक्रों \(y_1 = \sin x + \cos x\) तथा \(y_2 = |\cos x - \sin x|\) के बीच परिबद्ध क्षेत्रफल ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\left[0, \frac{\pi}{2}\right]\) पर \(\sin x \ge 0\) तथा \(\cos x \ge 0\) दोनों हैं, अतः पूरे अंतराल में \(\sin x + \cos x \ge |\cos x - \sin x|\) है। \(\cos x - \sin x\) का चिह्न \(x = \frac{\pi}{4}\) पर बदलता है: \(\left[0, \frac{\pi}{4}\right]\) पर \(\cos x \ge \sin x\) तथा \(\left[\frac{\pi}{4}, \frac{\pi}{2}\right]\) पर \(\sin x \ge \cos x\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\([a, b]\) पर \(y_{\text{ऊपरी}}\) तथा \(y_{\text{निचला}}\) के बीच परिबद्ध क्षेत्रफल है:<br/>\[A = \int_a^b \left(y_{\text{ऊपरी}} - y_{\text{निचला}}\right) dx\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. समाकलन को \(x = \frac{\pi}{4}\) पर विभाजित करें:<br/>\[A = \int_0^{\pi/4} \left[(\sin x + \cos x) - (\cos x - \sin x)\right] dx + \int_{\pi/4}^{\pi/2} \left[(\sin x + \cos x) - (\sin x - \cos x)\right] dx\]<br/>2. समाकल्यों को सरल करने पर:<br/>\[A = \int_0^{\pi/4} 2\sin x \, dx + \int_{\pi/4}^{\pi/2} 2\cos x \, dx\]<br/>3. प्रत्येक निश्चित समाकल का मान ज्ञात करने पर:<br/>\[A = 2\left[-\cos x\right]_0^{\pi/4} + 2\left[\sin x\right]_{\pi/4}^{\pi/2}\]<br/>\[A = 2\left(-\frac{1}{\sqrt{2}} + 1\right) + 2\left(1 - \frac{1}{\sqrt{2}}\right) = 4\left(1 - \frac{1}{\sqrt{2}}\right)\]<br/>4. \(2\sqrt{2}\) उभयनिष्ठ लेने पर:<br/>\[A = 2\sqrt{2}\left(\sqrt{2} - 1\right)\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\sqrt{2} \approx 1.414\), \(A \approx 1.17 > 0\), जो क्षेत्रफल के लिए संगत है। अतः परिबद्ध क्षेत्रफल \(2\sqrt{2}(\sqrt{2} - 1)\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(4(\sqrt{2} - 1)\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(2\sqrt{2}(\sqrt{2} - 1)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2(\sqrt{2} + 1)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2\sqrt{2}(\sqrt{2} + 1)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_MCQ_Q46 - Homogeneous differential equation of a curve</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A curve passes through the point \(\left(1, \frac{\pi}{6}\right)\). Let the slope of the curve at each point \((x, y)\) be \(\frac{y}{x} + \sec\left(\frac{y}{x}\right)\), \(x &gt; 0\). Then the equation of the curve is</p><hr/><p>एक वक्र बिन्दु \(\left(1, \frac{\pi}{6}\right)\) से गुजरता है। माना कि प्रत्येक बिन्दु \((x, y)\) पर वक्र की प्रवणता \(\frac{y}{x} + \sec\left(\frac{y}{x}\right)\), \(x &gt; 0\) है, तब वक्र का समीकरण है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The curve passes through \(\left(1, \frac{\pi}{6}\right)\) and satisfies \(\frac{dy}{dx} = \frac{y}{x} + \sec\left(\frac{y}{x}\right)\) for \(x > 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>This is a homogeneous first-order differential equation. Let \(v = \frac{y}{x}\), so \(y = vx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Differentiating \(y = vx\) with respect to \(x\) gives \(\frac{dy}{dx} = v + x\frac{dv}{dx}\).<br/>2. \(\int \cos v \, dv = \sin v + C\) and \(\int \frac{dx}{x} = \log x\) (for \(x > 0\), where \(\log\) denotes the natural logarithm).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substitute \(y = vx\) and \(\frac{dy}{dx} = v + x\frac{dv}{dx}\) into the differential equation:<br/>\[v + x\frac{dv}{dx} = v + \sec v \implies x\frac{dv}{dx} = \sec v\]<br/>2. Separate the variables:<br/>\[\cos v \, dv = \frac{dx}{x}\]<br/>3. Integrate both sides:<br/>\[\int \cos v \, dv = \int \frac{dx}{x} \implies \sin v = \log x + C\]<br/>4. Substitute \(v = \frac{y}{x}\):<br/>\[\sin\left(\frac{y}{x}\right) = \log x + C\]<br/>5. Apply the initial condition \((x, y) = \left(1, \frac{\pi}{6}\right)\):<br/>\[\sin\left(\frac{\pi}{6}\right) = \log 1 + C \implies \frac{1}{2} = 0 + C \implies C = \frac{1}{2}\]<br/>Thus, the equation of the curve is:<br/>\[\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\) yields \(\cos\left(\frac{y}{x}\right) \frac{x\frac{dy}{dx} - y}{x^2} = \frac{1}{x} \implies \frac{dy}{dx} = \frac{y}{x} + \sec\left(\frac{y}{x}\right)\), and \((1, \pi/6)\) satisfies it. Hence, the equation of the curve is \(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वक्र बिंदु \(\left(1, \frac{\pi}{6}\right)\) से गुजरता है तथा \(x > 0\) के लिए \(\frac{dy}{dx} = \frac{y}{x} + \sec\left(\frac{y}{x}\right)\) को सन्तुष्ट करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यह एक समघातीय प्रथम-कोटि अवकल समीकरण है। मान लीजिए \(v = \frac{y}{x}\), अर्थात् \(y = vx\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(y = vx\) का \(x\) के सापेक्ष अवकलन करने पर \(\frac{dy}{dx} = v + x\frac{dv}{dx}\) प्राप्त होता है।<br/>2. \(\int \cos v \, dv = \sin v + C\) तथा \(\int \frac{dx}{x} = \log x\) (\(x > 0\) के लिए, जहाँ \(\log\) प्राकृतिक लघुगणक है)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. अवकल समीकरण में \(y = vx\) तथा \(\frac{dy}{dx} = v + x\frac{dv}{dx}\) रखने पर:<br/>\[v + x\frac{dv}{dx} = v + \sec v \implies x\frac{dv}{dx} = \sec v\]<br/>2. चरों को पृथक करने पर:<br/>\[\cos v \, dv = \frac{dx}{x}\]<br/>3. दोनों पक्षों का समाकलन करने पर:<br/>\[\int \cos v \, dv = \int \frac{dx}{x} \implies \sin v = \log x + C\]<br/>4. \(v = \frac{y}{x}\) प्रतिस्थापित करने पर:<br/>\[\sin\left(\frac{y}{x}\right) = \log x + C\]<br/>5. प्रारंभिक शर्त \((x, y) = \left(1, \frac{\pi}{6}\right)\) लगाने पर:<br/>\[\sin\left(\frac{\pi}{6}\right) = \log 1 + C \implies \frac{1}{2} = 0 + C \implies C = \frac{1}{2}\]<br/>अतः वक्र का समीकरण है:<br/>\[\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>समीकरण \(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\) का अवकलन करने पर मूल अवकल समीकरण प्राप्त होता है और बिंदु \((1, \pi/6)\) इसे सन्तुष्ट करता है। अतः अभीष्ट समीकरण \(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\csc\left(\frac{y}{x}\right) = \log x + 2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sec\left(\frac{2y}{x}\right) = \log x + 2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\cos\left(\frac{2y}{x}\right) = \log x + \frac{1}{2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:homogeneous-differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_MCQ_Q47 - Telescoping sum of inverse cotangent series</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The value of \(\cot\left(\sum_{n=1}^{23} \cot^{-1}\left(1 + \sum_{k=1}^n 2k\right)\right)\) is</p><hr/><p>\(\cot\left(\sum_{n=1}^{23} \cot^{-1}\left(1 + \sum_{k=1}^n 2k\right)\right)\) का मान है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\cot\left(\sum_{n=1}^{23} \cot^{-1}\left(1 + \sum_{k=1}^n 2k\right)\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For positive arguments \(x > 0\), \(\cot^{-1}(x) = \tan^{-1}\left(\frac{1}{x}\right)\), and for \(a > b > 0\), \(\tan^{-1} a - \tan^{-1} b = \tan^{-1}\left(\frac{a - b}{1 + ab}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sum_{k=1}^n 2k = 2 \cdot \frac{n(n+1)}{2} = n(n+1)\).<br/>2. \(\tan^{-1}(n+1) - \tan^{-1}(n) = \tan^{-1}\left(\frac{(n+1) - n}{1 + n(n+1)}\right) = \tan^{-1}\left(\frac{1}{1 + n(n+1)}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Simplify the inner argument:<br/>\[1 + \sum_{k=1}^n 2k = 1 + n(n+1)\]<br/>2. Rewrite the general term using \(\tan^{-1}\):<br/>\[\cot^{-1}\left(1 + n(n+1)\right) = \tan^{-1}\left(\frac{1}{1 + n(n+1)}\right) = \tan^{-1}(n+1) - \tan^{-1}(n)\]<br/>3. Sum from \(n = 1\) to \(23\) (telescoping series):<br/>\[\sum_{n=1}^{23} \left[\tan^{-1}(n+1) - \tan^{-1}(n)\right] = \tan^{-1}(24) - \tan^{-1}(1)\]<br/>4. Combine the two inverse tangents:<br/>\[\tan^{-1}(24) - \tan^{-1}(1) = \tan^{-1}\left(\frac{24 - 1}{1 + 24 \cdot 1}\right) = \tan^{-1}\left(\frac{23}{25}\right)\]<br/>5. Apply \(\cot\):<br/>\[\cot\left(\tan^{-1}\left(\frac{23}{25}\right)\right) = \frac{25}{23}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\tan^{-1}(24) - \tan^{-1}(1) \in \left(0, \frac{\pi}{4}\right)\), its cotangent is greater than \(1\), matching \(\frac{25}{23} > 1\). Hence, the required value is \(\frac{25}{23}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(\cot\left(\sum_{n=1}^{23} \cot^{-1}\left(1 + \sum_{k=1}^n 2k\right)\right)\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>धनात्मक मानों \(x > 0\) के लिए \(\cot^{-1}(x) = \tan^{-1}\left(\frac{1}{x}\right)\), तथा \(a > b > 0\) के लिए \(\tan^{-1} a - \tan^{-1} b = \tan^{-1}\left(\frac{a - b}{1 + ab}\right)\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\sum_{k=1}^n 2k = 2 \cdot \frac{n(n+1)}{2} = n(n+1)\)।<br/>2. \(\tan^{-1}(n+1) - \tan^{-1}(n) = \tan^{-1}\left(\frac{(n+1) - n}{1 + n(n+1)}\right) = \tan^{-1}\left(\frac{1}{1 + n(n+1)}\right)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. आंतरिक व्यंजक को सरल करें:<br/>\[1 + \sum_{k=1}^n 2k = 1 + n(n+1)\]<br/>2. सामान्य पद को \(\tan^{-1}\) के रूप में लिखें:<br/>\[\cot^{-1}\left(1 + n(n+1)\right) = \tan^{-1}\left(\frac{1}{1 + n(n+1)}\right) = \tan^{-1}(n+1) - \tan^{-1}(n)\]<br/>3. \(n = 1\) से \(23\) तक योग करें (दूरदर्शी श्रेणी):<br/>\[\sum_{n=1}^{23} \left[\tan^{-1}(n+1) - \tan^{-1}(n)\right] = \tan^{-1}(24) - \tan^{-1}(1)\]<br/>4. दोनों प्रतिलोम स्पर्शज्या पदों को संयोजित करें:<br/>\[\tan^{-1}(24) - \tan^{-1}(1) = \tan^{-1}\left(\frac{24 - 1}{1 + 24 \cdot 1}\right) = \tan^{-1}\left(\frac{23}{25}\right)\]<br/>5. \(\cot\) लगाने पर:<br/>\[\cot\left(\tan^{-1}\left(\frac{23}{25}\right)\right) = \frac{25}{23}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\tan^{-1}(24) - \tan^{-1}(1) \in \left(0, \frac{\pi}{4}\right)\), इसका \(\cot\) मान \(1\) से अधिक होना चाहिए, जो \(\frac{25}{23} > 1\) से मेल खाता है। अतः अभीष्ट मान \(\frac{25}{23}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{23}{25}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{25}{23}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{23}{24}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{24}{23}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:inverse-trigonometric-series</text></tag>
+      <tag><text>chapter:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_MCQ_Q48 - Distance from point to intersection of two lines</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For \(a &gt; b &gt; c &gt; 0\), the distance between \((1, 1)\) and the point of intersection of the lines \(ax + by + c = 0\) and \(bx + ay + c = 0\) is less than \(2\sqrt{2}\). Then</p><hr/><p>\(a &gt; b &gt; c &gt; 0\) के लिए, \((1, 1)\) तथा रेखाओं \(ax + by + c = 0\) व \(bx + ay + c = 0\) के प्रतिच्छेद बिन्दु के बीच की दूरी \(2\sqrt{2}\) से कम है, तब</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a > b > c > 0\), and the distance between \((1, 1)\) and the intersection point of \(ax + by + c = 0\) and \(bx + ay + c = 0\) is less than \(2\sqrt{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a > b > c > 0\), we have \(a - b > 0\), \(a + b > 0\), and \(c > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The Euclidean distance between \((x_1, y_1)\) and \((x_2, y_2)\) is \(\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Subtract the two line equations:<br/>\[(a - b)x + (b - a)y = 0 \implies (a - b)(x - y) = 0\]<br/>Since \(a > b\), we get \(x = y\).<br/>2. Substitute \(y = x\) into \(ax + by + c = 0\):<br/>\[(a + b)x + c = 0 \implies x = y = -\frac{c}{a + b}\]<br/>Thus, the point of intersection is \(\left(-\frac{c}{a + b}, -\frac{c}{a + b}\right)\).<br/>3. Compute its distance from \((1, 1)\):<br/>\[d = \sqrt{\left(1 + \frac{c}{a + b}\right)^2 + \left(1 + \frac{c}{a + b}\right)^2} = \sqrt{2}\left(1 + \frac{c}{a + b}\right)\]<br/>4. Apply the condition \(d < 2\sqrt{2}\):<br/>\[\sqrt{2}\left(1 + \frac{c}{a + b}\right) < 2\sqrt{2} \implies 1 + \frac{c}{a + b} < 2 \implies \frac{c}{a + b} < 1\]<br/>Since \(a + b > 0\), multiplying gives \(c < a + b\), which means \(a + b - c > 0\).<br/>5. Additionally, directly from the given ordering \(a > b > c > 0\), we have \(a - b > 0\) and \(c > 0\), so \(a - b + c > 0\) also holds.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(a + b - c > 0\) and \(a - b + c > 0\) are valid inequalities under the given conditions.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(a > b > c > 0\) दिया गया है, और \((1, 1)\) तथा रेखाओं \(ax + by + c = 0\) व \(bx + ay + c = 0\) के प्रतिच्छेद बिंदु के बीच की दूरी \(2\sqrt{2}\) से कम है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(a > b > c > 0\), इसलिए \(a - b > 0\), \(a + b > 0\), तथा \(c > 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((x_1, y_1)\) और \((x_2, y_2)\) के बीच की दूरी \(\sqrt{(x_1 - x_2)^2 + (y_1 - y_2)^2}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. दोनों रेखा समीकरणों को घटाने पर:<br/>\[(a - b)x + (b - a)y = 0 \implies (a - b)(x - y) = 0\]<br/>चूँकि \(a > b\), हमें \(x = y\) प्राप्त होता है।<br/>2. \(y = x\) को \(ax + by + c = 0\) में रखने पर:<br/>\[(a + b)x + c = 0 \implies x = y = -\frac{c}{a + b}\]<br/>अतः प्रतिच्छेद बिंदु \(\left(-\frac{c}{a + b}, -\frac{c}{a + b}\right)\) है।<br/>3. \((1, 1)\) से इसकी दूरी ज्ञात करें:<br/>\[d = \sqrt{\left(1 + \frac{c}{a + b}\right)^2 + \left(1 + \frac{c}{a + b}\right)^2} = \sqrt{2}\left(1 + \frac{c}{a + b}\right)\]<br/>4. दी गई शर्त \(d < 2\sqrt{2}\) लगाने पर:<br/>\[\sqrt{2}\left(1 + \frac{c}{a + b}\right) < 2\sqrt{2} \implies 1 + \frac{c}{a + b} < 2 \implies \frac{c}{a + b} < 1\]<br/>चूँकि \(a + b > 0\), इसलिए \(c < a + b\), अर्थात् \(a + b - c > 0\)।<br/>5. इसके अतिरिक्त, दिए गए क्रम \(a > b > c > 0\) से ही \(a - b > 0\) तथा \(c > 0\) है, इसलिए \(a - b + c > 0\) भी सत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दी गई शर्तों के अंतर्गत \(a + b - c > 0\) और \(a - b + c > 0\) दोनों असमिकाएँ सत्य हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(a + b - c &gt; 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(a - b + c &lt; 0\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(a - b + c &gt; 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(a + b - c &lt; 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:intersection-of-lines</text></tag>
+      <tag><text>chapter:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_MCQ_Q49 - Projection of a line onto a plane</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Perpendiculars are drawn from points on the line \(\frac{x+2}{2} = \frac{y+1}{-1} = \frac{z}{3}\) to the plane \(x + y + z = 3\). The feet of perpendiculars lie on the line</p><hr/><p>तल \(x + y + z = 3\) पर रेखा \(\frac{x+2}{2} = \frac{y+1}{-1} = \frac{z}{3}\) पर स्थित बिन्दुओं से लम्ब डाले जाते हैं। लम्ब-पाद निम्न रेखा पर स्थित हैं :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the line \(L: \frac{x+2}{2} = \frac{y+1}{-1} = \frac{z}{3}\) and the plane \(P: x + y + z = 3\). The locus of the feet of perpendiculars from points on \(L\) to \(P\) is the orthogonal projection of \(L\) onto \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any two distinct points on the projected line uniquely determine its symmetric equation. We can find the feet of perpendiculars of two convenient points on \(L\) (or one point and the intersection of \(L\) with \(P\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The foot of the perpendicular \((x', y', z')\) from \((x_1, y_1, z_1)\) to the plane \(ax + by + cz + d = 0\) satisfies:<br/>\[\frac{x' - x_1}{a} = \frac{y' - y_1}{b} = \frac{z' - z_1}{c} = -\frac{ax_1 + by_1 + cz_1 + d}{a^2 + b^2 + c^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Parameterize a point on \(L\) as \((2t - 2, -t - 1, 3t)\).<br/>2. Choose \(t = 0\), giving the point \(B(-2, -1, 0)\) on \(L\). Its foot of perpendicular \(B'(x', y', z')\) on \(x + y + z - 3 = 0\) is:<br/>\[\frac{x' + 2}{1} = \frac{y' + 1}{1} = \frac{z' - 0}{1} = -\frac{-2 - 1 + 0 - 3}{1^2 + 1^2 + 1^2} = \frac{6}{3} = 2\]<br/>So \(B' = (0, 1, 2)\).<br/>3. Find the intersection point \(I\) of line \(L\) with plane \(P\) (which is its own foot of perpendicular):<br/>\[(2t - 2) + (-t - 1) + 3t = 3 \implies 4t - 3 = 3 \implies t = \frac{3}{2}\]<br/>Substituting \(t = \frac{3}{2}\) gives \(I = \left(1, -\frac{5}{2}, \frac{9}{2}\right)\).<br/>4. Find the direction vector \(\overrightarrow{B'I}\) of the projected line:<br/>\[\overrightarrow{B'I} = \left(1 - 0, -\frac{5}{2} - 1, \frac{9}{2} - 2\right) = \left(1, -\frac{7}{2}, \frac{5}{2}\right)\]<br/>Multiplying by \(2\) gives parallel direction ratios \((2, -7, 5)\).<br/>5. Using point \(B'(0, 1, 2)\) and direction ratios \((2, -7, 5)\), the equation of the line is:<br/>\[\frac{x}{2} = \frac{y - 1}{-7} = \frac{z - 2}{5}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The direction vector \((2, -7, 5)\) is orthogonal to the plane's normal \((1, 1, 1)\) because \(2(1) + (-7)(1) + 5(1) = 0\), and \((0, 1, 2)\) lies on the plane since \(0 + 1 + 2 = 3\). Hence, the feet of perpendiculars lie on \(\frac{x}{2} = \frac{y - 1}{-7} = \frac{z - 2}{5}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें रेखा \(L: \frac{x+2}{2} = \frac{y+1}{-1} = \frac{z}{3}\) तथा समतल \(P: x + y + z = 3\) दिया गया है। रेखा \(L\) के बिंदुओं से समतल \(P\) पर डाले गए लम्बों के पादों का बिंदुपथ समतल \(P\) पर रेखा \(L\) का लाम्बिक प्रक्षेप है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रक्षेपित रेखा पर कोई भी दो भिन्न बिंदु उसका सममित समीकरण अद्वितीय रूप से निर्धारित करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समतल \(ax + by + cz + d = 0\) पर बिंदु \((x_1, y_1, z_1)\) से डाले गए लम्ब का पाद \((x', y', z')\) निम्न को सन्तुष्ट करता है:<br/>\[\frac{x' - x_1}{a} = \frac{y' - y_1}{b} = \frac{z' - z_1}{c} = -\frac{ax_1 + by_1 + cz_1 + d}{a^2 + b^2 + c^2}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. रेखा \(L\) पर एक बिंदु को प्राचल रूप में \((2t - 2, -t - 1, 3t)\) लिखें।<br/>2. \(t = 0\) लेने पर \(L\) पर बिंदु \(B(-2, -1, 0)\) मिलता है। समतल \(x + y + z - 3 = 0\) पर इसका लम्ब-पाद \(B'(x', y', z')\) है:<br/>\[\frac{x' + 2}{1} = \frac{y' + 1}{1} = \frac{z' - 0}{1} = -\frac{-2 - 1 + 0 - 3}{1^2 + 1^2 + 1^2} = \frac{6}{3} = 2\]<br/>अतः \(B' = (0, 1, 2)\) है।<br/>3. रेखा \(L\) और समतल \(P\) का प्रतिच्छेद बिंदु \(I\) ज्ञात करें (जो स्वयं अपना लम्ब-पाद है):<br/>\[(2t - 2) + (-t - 1) + 3t = 3 \implies 4t - 3 = 3 \implies t = \frac{3}{2}\]<br/>\(t = \frac{3}{2}\) रखने पर \(I = \left(1, -\frac{5}{2}, \frac{9}{2}\right)\) प्राप्त होता है।<br/>4. प्रक्षेपित रेखा का दिक्-सदिश \(\overrightarrow{B'I}\) ज्ञात करें:<br/>\[\overrightarrow{B'I} = \left(1 - 0, -\frac{5}{2} - 1, \frac{9}{2} - 2\right) = \left(1, -\frac{7}{2}, \frac{5}{2}\right)\]<br/>\(2\) से गुणा करने पर समांतर दिक्-अनुपात \((2, -7, 5)\) प्राप्त होते हैं।<br/>5. बिंदु \(B'(0, 1, 2)\) और दिक्-अनुपात \((2, -7, 5)\) से रेखा का समीकरण है:<br/>\[\frac{x}{2} = \frac{y - 1}{-7} = \frac{z - 2}{5}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दिक्-सदिश \((2, -7, 5)\) समतल के अभिलंब \((1, 1, 1)\) के लम्बवत् है क्योंकि \(2 - 7 + 5 = 0\), तथा \((0, 1, 2)\) समतल पर स्थित है क्योंकि \(0 + 1 + 2 = 3\)। अतः लम्ब-पाद रेखा \(\frac{x}{2} = \frac{y - 1}{-7} = \frac{z - 2}{5}\) पर स्थित हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{x}{5} = \frac{y-1}{8} = \frac{z-2}{-13}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{x}{2} = \frac{y-1}{3} = \frac{z-2}{-5}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{x}{4} = \frac{y-1}{3} = \frac{z-2}{-7}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{x}{2} = \frac{y-1}{-7} = \frac{z-2}{5}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:projection-of-line-on-plane</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_MCQ_Q50 - Volume of parallelepiped from parallelogram diagonals</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\overrightarrow{PR} = 3\hat{i} + \hat{j} - 2\hat{k}\) and \(\overrightarrow{SQ} = \hat{i} - 3\hat{j} - 4\hat{k}\) determine diagonals of a parallelogram \(PQRS\) and \(\overrightarrow{PT} = \hat{i} + 2\hat{j} + 3\hat{k}\) be another vector. Then the volume of the parallelepiped determined by the vectors \(\overrightarrow{PT}\), \(\overrightarrow{PQ}\) and \(\overrightarrow{PS}\) is</p><hr/><p>माना कि \(\overrightarrow{PR} = 3\hat{i} + \hat{j} - 2\hat{k}\) तथा \(\overrightarrow{SQ} = \hat{i} - 3\hat{j} - 4\hat{k}\) एक समांतर चतुर्भुज \(PQRS\) के विकर्ण निर्धारित करते हैं और \(\overrightarrow{PT} = \hat{i} + 2\hat{j} + 3\hat{k}\) एक अन्य सदिश है। तब सदिशों \(\overrightarrow{PT}\), \(\overrightarrow{PQ}\) तथा \(\overrightarrow{PS}\) द्वारा निर्धारित समांतर षट्फलक का आयतन है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For parallelogram \(PQRS\), the diagonals are \(\overrightarrow{PR} = 3\hat{i} + \hat{j} - 2\hat{k}\) and \(\overrightarrow{SQ} = \hat{i} - 3\hat{j} - 4\hat{k}\). The third edge vector is \(\overrightarrow{PT} = \hat{i} + 2\hat{j} + 3\hat{k}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In parallelogram \(PQRS\) (vertices in cyclic order), \(\overrightarrow{PR} = \overrightarrow{PQ} + \overrightarrow{PS}\) and \(\overrightarrow{SQ} = \overrightarrow{PQ} - \overrightarrow{PS}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The volume of the parallelepiped determined by coterminous edges \(\vec{a}, \vec{b}, \vec{c}\) is the absolute value of their scalar triple product: \(V = |[\vec{a} \ \vec{b} \ \vec{c}]|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find \(\overrightarrow{PQ}\) and \(\overrightarrow{PS}\) from the diagonals:<br/>\[\overrightarrow{PQ} = \frac{\overrightarrow{PR} + \overrightarrow{SQ}}{2} = \frac{(3+1)\hat{i} + (1-3)\hat{j} + (-2-4)\hat{k}}{2} = 2\hat{i} - \hat{j} - 3\hat{k}\]<br/>\[\overrightarrow{PS} = \frac{\overrightarrow{PR} - \overrightarrow{SQ}}{2} = \frac{(3-1)\hat{i} + (1+3)\hat{j} + (-2+4)\hat{k}}{2} = \hat{i} + 2\hat{j} + \hat{k}\]<br/>2. Compute the scalar triple product \([\overrightarrow{PT} \ \overrightarrow{PQ} \ \overrightarrow{PS}]\):<br/>\[[\overrightarrow{PT} \ \overrightarrow{PQ} \ \overrightarrow{PS}] = \begin{vmatrix} 1 & 2 & 3 \\ 2 & -1 & -3 \\ 1 & 2 & 1 \end{vmatrix}\]<br/>3. Expand the determinant along the first row:<br/>\[= 1\left((-1)(1) - (-3)(2)\right) - 2\left((2)(1) - (-3)(1)\right) + 3\left((2)(2) - (-1)(1)\right)\]<br/>\[= 1(-1 + 6) - 2(2 + 3) + 3(4 + 1) = 5 - 10 + 15 = 10\]<br/>4. Take the absolute value:<br/>\[V = |10| = 10\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the identity \(V = \frac{1}{2}|[\overrightarrow{PT} \ \overrightarrow{PR} \ \overrightarrow{SQ}]|\) gives the same value \(10\). Hence, the volume of the parallelepiped is \(10\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समांतर चतुर्भुज \(PQRS\) के विकर्ण \(\overrightarrow{PR} = 3\hat{i} + \hat{j} - 2\hat{k}\) तथा \(\overrightarrow{SQ} = \hat{i} - 3\hat{j} - 4\hat{k}\) हैं, और तीसरा सदिश \(\overrightarrow{PT} = \hat{i} + 2\hat{j} + 3\hat{k}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चक्रीय क्रम में शीर्षों वाले समांतर चतुर्भुज \(PQRS\) में \(\overrightarrow{PR} = \overrightarrow{PQ} + \overrightarrow{PS}\) तथा \(\overrightarrow{SQ} = \overrightarrow{PQ} - \overrightarrow{PS}\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>तीन सह-प्रारंभिक कोरों \(\vec{a}, \vec{b}, \vec{c}\) से निर्धारित समांतर षट्फलक का आयतन उनके अदिश त्रिक गुणनफल के निरपेक्ष मान के बराबर होता है: \(V = |[\vec{a} \ \vec{b} \ \vec{c}]|\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. विकर्णों से \(\overrightarrow{PQ}\) और \(\overrightarrow{PS}\) ज्ञात करें:<br/>\[\overrightarrow{PQ} = \frac{\overrightarrow{PR} + \overrightarrow{SQ}}{2} = \frac{(3+1)\hat{i} + (1-3)\hat{j} + (-2-4)\hat{k}}{2} = 2\hat{i} - \hat{j} - 3\hat{k}\]<br/>\[\overrightarrow{PS} = \frac{\overrightarrow{PR} - \overrightarrow{SQ}}{2} = \frac{(3-1)\hat{i} + (1+3)\hat{j} + (-2+4)\hat{k}}{2} = \hat{i} + 2\hat{j} + \hat{k}\]<br/>2. अदिश त्रिक गुणनफल \([\overrightarrow{PT} \ \overrightarrow{PQ} \ \overrightarrow{PS}]\) की गणना करें:<br/>\[[\overrightarrow{PT} \ \overrightarrow{PQ} \ \overrightarrow{PS}] = \begin{vmatrix} 1 & 2 & 3 \\ 2 & -1 & -3 \\ 1 & 2 & 1 \end{vmatrix}\]<br/>3. प्रथम पंक्ति के अनुदिश सारणिक का प्रसार करने पर:<br/>\[= 1(-1 + 6) - 2(2 + 3) + 3(4 + 1) = 5 - 10 + 15 = 10\]<br/>4. निरपेक्ष मान लेने पर:<br/>\[V = |10| = 10\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सर्वसमिका \(V = \frac{1}{2}|[\overrightarrow{PT} \ \overrightarrow{PR} \ \overrightarrow{SQ}]|\) से भी यही मान \(10\) प्राप्त होता है। अतः समांतर षट्फलक का आयतन \(10\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(5\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(20\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(10\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(30\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:scalar-triple-product-and-volume</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_MULTIPLECORRECT_Q51 - Alternating sign sum of squares</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S_n = \sum_{k=1}^{4n} (-1)^{\frac{k(k+1)}{2}} k^2\). Then \(S_n\) can take value(s)</p><hr/><p>माना कि \(S_n = \sum_{k=1}^{4n} (-1)^{\frac{k(k+1)}{2}} k^2\), तब \(S_n\) निम्न मान ले सकता है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_n = \sum_{k=1}^{4n} (-1)^{\frac{k(k+1)}{2}} k^2\) for positive integers \(n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Group the \(4n\) terms into \(n\) consecutive blocks of \(4\) terms each, indexed by \(m = 1, 2, \dots, n\), where \(k \in \{4m-3, 4m-2, 4m-1, 4m\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(k = 4m - 3\): \(\frac{k(k+1)}{2}\) is odd \(\implies (-1)^{\frac{k(k+1)}{2}} = -1\).<br/>2. For \(k = 4m - 2\): \(\frac{k(k+1)}{2}\) is odd \(\implies (-1)^{\frac{k(k+1)}{2}} = -1\).<br/>3. For \(k = 4m - 1\): \(\frac{k(k+1)}{2}\) is even \(\implies (-1)^{\frac{k(k+1)}{2}} = +1\).<br/>4. For \(k = 4m\): \(\frac{k(k+1)}{2}\) is even \(\implies (-1)^{\frac{k(k+1)}{2}} = +1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute the sum of the \(m\)-th block of four terms:<br/>\[T_m = -(4m - 3)^2 - (4m - 2)^2 + (4m - 1)^2 + (4m)^2\]<br/>\[T_m = \left[(4m - 1)^2 - (4m - 3)^2\right] + \left[(4m)^2 - (4m - 2)^2\right]\]<br/>\[T_m = 2(8m - 4) + 2(8m - 2) = 32m - 12\]<br/>2. Sum \(T_m\) from \(m = 1\) to \(n\):<br/>\[S_n = \sum_{m=1}^{n} (32m - 12) = 32\frac{n(n + 1)}{2} - 12n = 16n^2 + 4n = 4n(4n + 1)\]<br/>3. Test positive integer values of \(n\):<br/>- For \(n = 8\): \(S_8 = 4(8)(33) = 1056\).<br/>- For \(n = 9\): \(S_9 = 4(9)(37) = 1332\).<br/>- Setting \(16n^2 + 4n = 1088\) gives \(4n^2 + n - 272 = 0\), whose discriminant \(1 + 4352 = 4353\) is not a perfect square.<br/>- Setting \(16n^2 + 4n = 1120\) gives \(4n^2 + n - 280 = 0\), whose discriminant \(1 + 4480 = 4481\) is not a perfect square.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The sequence \(S_n = 4n(4n+1)\) increases strictly with \(n\), and \(S_8 = 1056 < 1088 < 1120 < 1332 = S_9\). Therefore, among the given values, \(S_n\) can only take \(1056\) and \(1332\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>धनात्मक पूर्णांक \(n\) के लिए \(S_n = \sum_{k=1}^{4n} (-1)^{\frac{k(k+1)}{2}} k^2\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(4n\) पदों को \(4\)-\(4\) पदों के \(n\) क्रमागत समूहों में बाँटें, जहाँ \(m = 1, 2, \dots, n\) के लिए \(k \in \{4m-3, 4m-2, 4m-1, 4m\}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(k = 4m - 3\) के लिए: \(\frac{k(k+1)}{2}\) विषम है \(\implies (-1)^{\frac{k(k+1)}{2}} = -1\)।<br/>2. \(k = 4m - 2\) के लिए: \(\frac{k(k+1)}{2}\) विषम है \(\implies (-1)^{\frac{k(k+1)}{2}} = -1\)।<br/>3. \(k = 4m - 1\) के लिए: \(\frac{k(k+1)}{2}\) सम है \(\implies (-1)^{\frac{k(k+1)}{2}} = +1\)।<br/>4. \(k = 4m\) के लिए: \(\frac{k(k+1)}{2}\) सम है \(\implies (-1)^{\frac{k(k+1)}{2}} = +1\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(m\)-वें समूह के चार पदों का योग ज्ञात करें:<br/>\[T_m = -(4m - 3)^2 - (4m - 2)^2 + (4m - 1)^2 + (4m)^2\]<br/>\[T_m = \left[(4m - 1)^2 - (4m - 3)^2\right] + \left[(4m)^2 - (4m - 2)^2\right]\]<br/>\[T_m = 2(8m - 4) + 2(8m - 2) = 32m - 12\]<br/>2. \(m = 1\) से \(n\) तक \(T_m\) का योग करने पर:<br/>\[S_n = \sum_{m=1}^{n} (32m - 12) = 32\frac{n(n + 1)}{2} - 12n = 16n^2 + 4n = 4n(4n + 1)\]<br/>3. \(n\) के धनात्मक पूर्णांक मान रखकर जाँच करने पर:<br/>- \(n = 8\) के लिए: \(S_8 = 4(8)(33) = 1056\)।<br/>- \(n = 9\) के लिए: \(S_9 = 4(9)(37) = 1332\)।<br/>- \(16n^2 + 4n = 1088\) तथा \(16n^2 + 4n = 1120\) से कोई पूर्णांक \(n\) प्राप्त नहीं होता।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(S_8 = 1056 < 1088 < 1120 < 1332 = S_9\), अतः \(S_n\) केवल \(1056\) तथा \(1332\) मान ले सकता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(1056\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(1088\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(1120\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(1332\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:summation-of-series</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_MULTIPLECORRECT_Q52 - Properties of symmetric and skew-symmetric matrices</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For \(3 \times 3\) matrices \(M\) and \(N\), which of the following statement(s) is (are) <strong>NOT</strong> correct ?</p><hr/><p>\(3 \times 3\) आव्यूहों \(M\) तथा \(N\) के लिए निम्न में से कौन प्रकथन सत्य नहीं है (हैं) ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A square matrix \(A\) is symmetric if \(A^T = A\) and skew-symmetric if \(A^T = -A\). For any matrices \(A, B, C\) of compatible sizes, \((ABC)^T = C^T B^T A^T\), and for invertible \(M\) and \(N\), \(\operatorname{adj}(MN) = (\operatorname{adj} N)(\operatorname{adj} M)\).</p>
+<p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. Consider \(N^T M N\): taking the transpose gives \((N^T M N)^T = N^T M^T (N^T)^T = N^T M^T N\). If \(M\) is symmetric (\(M^T = M\)), then \((N^T M N)^T = N^T M N\) (symmetric). If \(M\) is skew-symmetric (\(M^T = -M\)), then \((N^T M N)^T = -N^T M N\) (skew-symmetric). Thus, this statement is correct.<br/>2. Consider \(MN - NM\) when \(M\) and \(N\) are symmetric (\(M^T = M, N^T = N\)): taking the transpose gives \((MN - NM)^T = N^T M^T - M^T N^T = NM - MN = -(MN - NM)\). Thus, \(MN - NM\) is always skew-symmetric, so this statement is correct.<br/>3. Consider \(MN\) when \(M\) and \(N\) are symmetric: \((MN)^T = N^T M^T = NM\). This equals \(MN\) if and only if \(M\) and \(N\) commute (\(MN = NM\)), which is not true in general for all \(3 \times 3\) symmetric matrices. Hence, the claim that \(MN\) is symmetric for all symmetric matrices \(M\) and \(N\) is NOT correct.<br/>4. Consider \(\operatorname{adj}(MN)\) for invertible matrices \(M\) and \(N\): using \(\operatorname{adj}(A) = |A| A^{-1}\), we have \(\operatorname{adj}(MN) = |MN|(MN)^{-1} = |M||N| N^{-1} M^{-1} = (\operatorname{adj} N)(\operatorname{adj} M)\). Since \((\operatorname{adj} M)(\operatorname{adj} N) \neq (\operatorname{adj} N)(\operatorname{adj} M)\) in general, the claim \((\operatorname{adj} M)(\operatorname{adj} N) = \operatorname{adj}(MN)\) for all invertible matrices is NOT correct.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The statements that are NOT correct are: that \(MN\) is symmetric for all symmetric matrices \(M\) and \(N\), and that \((\operatorname{adj} M)(\operatorname{adj} N) = \operatorname{adj}(MN)\) for all invertible matrices \(M\) and \(N\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>एक वर्ग आव्यूह \(A\) सममित होता है यदि \(A^T = A\), तथा विषम-सममित होता है यदि \(A^T = -A\)। गुणन के लिए संगत आव्यूहों के लिए \((ABC)^T = C^T B^T A^T\) होता है, और व्युत्क्रमणीय आव्यूहों \(M, N\) के लिए \(\operatorname{adj}(MN) = (\operatorname{adj} N)(\operatorname{adj} M)\) होता है।</p>
+<p><strong>चरण 2: प्रत्येक कथन का मूल्यांकन</strong><br/>1. \(N^T M N\) का परिवर्त लेने पर \((N^T M N)^T = N^T M^T N\) मिलता है। यदि \(M\) सममित है, तो \(N^T M N\) सममित है; यदि \(M\) विषम-सममित है, तो \(N^T M N\) विषम-सममित है। अतः यह कथन सत्य है।<br/>2. जब \(M\) और \(N\) सममित हैं, तब \((MN - NM)^T = N^T M^T - M^T N^T = NM - MN = -(MN - NM)\) होता है। अतः \(MN - NM\) सदैव विषम-सममित है; यह कथन भी सत्य है।<br/>3. जब \(M\) और \(N\) सममित हैं, तब \((MN)^T = N^T M^T = NM\)। यह \(MN\) के बराबर तभी होगा जब \(M\) और \(N\) क्रमविनिमेय हों (\(MN = NM\)), जो सभी सममित आव्यूहों के लिए सत्य नहीं है। अतः सभी सममित आव्यूहों के लिए \(MN\) सममित होने का कथन सत्य नहीं है।<br/>4. व्युत्क्रमणीय आव्यूहों \(M\) और \(N\) के लिए \(\operatorname{adj}(MN) = (\operatorname{adj} N)(\operatorname{adj} M)\) होता है, जो सामान्यतः \((\operatorname{adj} M)(\operatorname{adj} N)\) के बराबर नहीं होता। अतः \((\operatorname{adj} M)(\operatorname{adj} N) = \operatorname{adj}(MN)\) का कथन सत्य नहीं है।</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>असत्य कथन वे हैं जो कहते हैं कि सभी सममित आव्यूहों के लिए \(MN\) सममित है, तथा सभी व्युत्क्रमणीय आव्यूहों के लिए \((\operatorname{adj} M)(\operatorname{adj} N) = \operatorname{adj}(MN)\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(N^T M N\) is symmetric or skew symmetric, according as \(M\) is symmetric or skew symmetric</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(M N - N M\) is skew symmetric for all symmetric matrices \(M\) and \(N\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(M N\) is symmetric for all symmetric matrices \(M\) and \(N\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\((\operatorname{adj} M)(\operatorname{adj} N) = \operatorname{adj}(M N)\) for all invertible matrices \(M\) and \(N\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:symmetric-skew-symmetric-and-adjoint</text></tag>
+      <tag><text>chapter:matrices</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

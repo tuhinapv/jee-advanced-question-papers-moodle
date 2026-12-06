@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q53 - Ratio of definite integrals with periodic trigonometric factor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The option(s) with the values of \(a\) and \(L\) that satisfy the following equation is(are)</p><p>\[\frac{\int_{0}^{4\pi} e^{t}(\sin^{6} at + \cos^{4} at)\,dt}{\int_{0}^{\pi} e^{t}(\sin^{6} at + \cos^{4} at)\,dt} = L?\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(\frac{\int_{0}^{4\pi} e^{t}(\sin^{6} at + \cos^{4} at)\,dt}{\int_{0}^{\pi} e^{t}(\sin^{6} at + \cos^{4} at)\,dt} = L\), and we need to test \(a = 2\) and \(a = 4\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(g(t) = \sin^6 at + \cos^4 at\). Since \(g(t) &gt; 0\) for all \(t\), the denominator is strictly positive.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any integer \(a\), both \(\sin^6(at)\) and \(\cos^4(at)\) are periodic with period \(\pi\) (in fact, \(\frac{\pi}{|a|}\)), so \(g(t + k\pi) = g(t)\) for every integer \(k\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Split the integral in the numerator over intervals of length \(\pi\):
+      \[\int_0^{4\pi} e^t g(t)\,dt = \sum_{k=0}^{3} \int_{k\pi}^{(k+1)\pi} e^t g(t)\,dt\]
+      In the \(k\)-th integral, substitute \(t = u + k\pi\) (so \(dt = du\) and \(g(u + k\pi) = g(u)\) for \(a \in \mathbb{Z}\)):
+      \[\int_{k\pi}^{(k+1)\pi} e^t g(t)\,dt = \int_0^\pi e^{u + k\pi} g(u)\,du = e^{k\pi} \int_0^\pi e^u g(u)\,du\]
+      Summing over \(k = 0, 1, 2, 3\):
+      \[\int_0^{4\pi} e^t g(t)\,dt = (1 + e^\pi + e^{2\pi} + e^{3\pi}) \int_0^\pi e^t g(t)\,dt = \left(\frac{e^{4\pi} - 1}{e^\pi - 1}\right) \int_0^\pi e^t g(t)\,dt\]
+      Dividing by \(\int_0^\pi e^t g(t)\,dt\) gives:
+      \[L = \frac{e^{4\pi} - 1}{e^\pi - 1}\]
+      This holds for every non-zero integer \(a\), including both \(a = 2\) and \(a = 4\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, both \(a = 2, L = \frac{e^{4\pi} - 1}{e^\pi - 1}\) and \(a = 4, L = \frac{e^{4\pi} - 1}{e^\pi - 1}\) satisfy the equation.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a = 2, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(a = 2, L = \frac{e^{4\pi} + 1}{e^{\pi} + 1}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(a = 4, L = \frac{e^{4\pi} - 1}{e^{\pi} - 1}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(a = 4, L = \frac{e^{4\pi} + 1}{e^{\pi} + 1}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q54 - Application of Rolle's theorem to number of roots of f'(x) - 3g'(x) = 0</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f, g: [-1, 2] \to \mathbb{R}\) be continuous functions which are twice differentiable on the interval \((-1, 2)\). Let the values of \(f\) and \(g\) at the points \(-1, 0\) and \(2\) be as given in the following table:</p><table><thead><tr><th></th><th>\(x = -1\)</th><th>\(x = 0\)</th><th>\(x = 2\)</th></tr></thead><tbody><tr><td>\(f(x)\)</td><td>\(3\)</td><td>\(6\)</td><td>\(0\)</td></tr><tr><td>\(g(x)\)</td><td>\(0\)</td><td>\(1\)</td><td>\(-1\)</td></tr></tbody></table><p>In each of the intervals \((-1, 0)\) and \((0, 2)\) the function \((f - 3g)''\) never vanishes. Then the correct statement(s) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Functions \(f, g: [-1, 2] \to \mathbb{R}\) are continuous on \([-1, 2]\) and twice differentiable on \((-1, 2)\). Values at \(-1, 0, 2\) are: \(f(-1) = 3, g(-1) = 0\); \(f(0) = 6, g(0) = 1\); \(f(2) = 0, g(2) = -1\). Furthermore, \((f - 3g)''\) never vanishes on \((-1, 0)\) or \((0, 2)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define the auxiliary function \(h(x) = f(x) - 3g(x)\), which is continuous on \([-1, 2]\) and twice differentiable on \((-1, 2)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rolle's Theorem: If a function \(h\) is continuous on \([a, b]\), differentiable on \((a, b)\), and \(h(a) = h(b)\), then there exists at least one \(c \in (a, b)\) such that \(h'(c) = 0\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(h(x)\) at \(x = -1, 0, 2\):
+      \[h(-1) = f(-1) - 3g(-1) = 3 - 3(0) = 3\]
+      \[h(0) = f(0) - 3g(0) = 6 - 3(1) = 3\]
+      \[h(2) = f(2) - 3g(2) = 0 - 3(-1) = 3\]
+      1. Since \(h(-1) = h(0) = 3\), by Rolle's Theorem \(h'(x) = f'(x) - 3g'(x) = 0\) has at least one root in \((-1, 0)\).
+      If \(h'(x) = 0\) had two or more roots in \((-1, 0)\), then by Rolle's Theorem applied to \(h'(x)\), \(h''(x) = (f - 3g)''(x)\) would vanish at some point in \((-1, 0)\), which contradicts the given condition. Hence, \(f'(x) - 3g'(x) = 0\) has exactly one solution in \((-1, 0)\).
+      2. Similarly, since \(h(0) = h(2) = 3\) and \((f - 3g)''(x) \neq 0\) on \((0, 2)\), \(f'(x) - 3g'(x) = 0\) has exactly one solution in \((0, 2)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'(x) - 3g'(x) = 0\) has exactly one solution in \((-1, 0)\) and exactly one solution in \((0, 2)\) (giving two solutions in \((-1, 0) \cup (0, 2)\)).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f^{\prime}(x) - 3g^{\prime}(x) = 0\) has exactly three solutions in \((-1,0)\cup (0,2)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f^{\prime}(x) - 3g^{\prime}(x) = 0\) has exactly one solution in \((-1,0)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f^{\prime}(x) - 3g^{\prime}(x) = 0\) has exactly one solution in \((0,2)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f^{\prime}(x) - 3g^{\prime}(x) = 0\) has exactly two solutions in \((-1,0)\) and exactly two solutions in \((0,2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q55 - Definite integrals of tangent polynomial expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = 7 \tan^8 x + 7 \tan^6 x - 3 \tan^4 x - 3 \tan^2 x\) for all \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Then the correct expression(s) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = 7\tan^8 x + 7\tan^6 x - 3\tan^4 x - 3\tan^2 x\) for \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). We need to evaluate \(\int_0^{\pi/4} f(x)\,dx\) and \(\int_0^{\pi/4} x f(x)\,dx\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[0, \frac{\pi}{4}\right]\), \(\tan x\) and \(\sec^2 x\) are continuous and smooth.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(1 + \tan^2 x = \sec^2 x\).
+      2. \(\frac{d}{dx}(\tan^n x) = n\tan^{n-1} x \sec^2 x\).
+      3. Integration by parts: \(\int u\,dv = uv - \int v\,du\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Factor \(f(x)\):
+      \[f(x) = 7\tan^6 x(1 + \tan^2 x) - 3\tan^2 x(1 + \tan^2 x) = (7\tan^6 x - 3\tan^2 x)\sec^2 x\]
+      Notice that \(f(x) = \frac{d}{dx}(\tan^7 x - \tan^3 x)\).
+      1. Evaluate \(\int_0^{\pi/4} f(x)\,dx\):
+      \[\int_0^{\pi/4} f(x)\,dx = \left[\tan^7 x - \tan^3 x\right]_0^{\pi/4} = (1 - 1) - (0 - 0) = 0\]
+      2. Evaluate \(\int_0^{\pi/4} x f(x)\,dx\) using integration by parts with \(u = x\) and \(dv = f(x)\,dx\) (so \(v = \tan^7 x - \tan^3 x\)):
+      \[\int_0^{\pi/4} x f(x)\,dx = \left[x(\tan^7 x - \tan^3 x)\right]_0^{\pi/4} - \int_0^{\pi/4} (\tan^7 x - \tan^3 x)\,dx\]
+      \[= 0 - \int_0^{\pi/4} \tan^3 x(\tan^4 x - 1)\,dx = -\int_0^{\pi/4} \tan^3 x(\tan^2 x - 1)(\tan^2 x + 1)\,dx\]
+      \[= -\int_0^{\pi/4} (\tan^5 x - \tan^3 x)\sec^2 x\,dx = -\left[\frac{\tan^6 x}{6} - \frac{\tan^4 x}{4}\right]_0^{\pi/4} = -\left(\frac{1}{6} - \frac{1}{4}\right) = \frac{1}{12}\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\int_0^{\pi/4} x f(x)\,dx = \frac{1}{12}\) and \(\int_0^{\pi/4} f(x)\,dx = 0\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} x f(x) \, dx = \frac{1}{12}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} f(x) \, dx = 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} x f(x) \, dx = \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\int_{0}^{\pi/4} f(x) \, dx = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q56 - Bounds for definite integral of f(x) from derivative inequality</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f'(x) = \frac{192x^3}{2 + \sin^4 \pi x}\) for all \(x \in \mathbb{R}\) with \(f\left(\frac{1}{2}\right) = 0\). If \(m \leq \int_{1/2}^{1} f(x) \, dx \leq M\), then the possible values of \(m\) and \(M\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f'(x) = \frac{192x^3}{2 + \sin^4 \pi x}\) for all \(x \in \mathbb{R}\), and \(f\left(\frac{1}{2}\right) = 0\). We need valid bounds \(m\) and \(M\) such that \(m \le \int_{1/2}^1 f(x)\,dx \le M\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(t \in \left[\frac{1}{2}, 1\right]\), \(t^3 &gt; 0\) and \(0 \le \sin^4 \pi t \le 1\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(t) \le f'(t) \le h(t)\) on \(\left[\frac{1}{2}, x\right]\), integrating from \(\frac{1}{2}\) to \(x\) preserves the inequalities:
+      \[\int_{1/2}^x g(t)\,dt \le f(x) - f\left(\frac{1}{2}\right) \le \int_{1/2}^x h(t)\,dt\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(2 \le 2 + \sin^4 \pi t \le 3\) for all \(t \in \left[\frac{1}{2}, 1\right]\):
+      \[\frac{192t^3}{3} \le f'(t) \le \frac{192t^3}{2} \implies 64t^3 \le f'(t) \le 96t^3\]
+      Integrating from \(\frac{1}{2}\) to \(x \in \left[\frac{1}{2}, 1\right]\) and using \(f\left(\frac{1}{2}\right) = 0\):
+      \[\int_{1/2}^x 64t^3\,dt \le f(x) \le \int_{1/2}^x 96t^3\,dt\]
+      \[16\left(x^4 - \frac{1}{16}\right) \le f(x) \le 24\left(x^4 - \frac{1}{16}\right) \implies 16x^4 - 1 \le f(x) \le 24x^4 - \frac{3}{2}\]
+      Integrating again from \(x = \frac{1}{2}\) to \(x = 1\):
+      - Lower bound:
+      \[\int_{1/2}^1 (16x^4 - 1)\,dx = \left[\frac{16x^5}{5} - x\right]_{1/2}^1 = \left(\frac{16}{5} - 1\right) - \left(\frac{1}{10} - \frac{1}{2}\right) = \frac{11}{5} + \frac{2}{5} = \frac{13}{5} = 2.6\]
+      - Upper bound:
+      \[\int_{1/2}^1 \left(24x^4 - \frac{3}{2}\right)\,dx = \left[\frac{24x^5}{5} - \frac{3x}{2}\right]_{1/2}^1 = \left(\frac{24}{5} - \frac{3}{2}\right) - \left(\frac{3}{20} - \frac{3}{4}\right) = \frac{33}{10} + \frac{6}{10} = \frac{39}{10} = 3.9\]
+      Thus, \(2.6 \le \int_{1/2}^1 f(x)\,dx \le 3.9\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Any interval \([m, M]\) containing \([2.6, 3.9]\) is valid. Among the given choices, only \(m = 1, M = 12\) contains \([2.6, 3.9]\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(m = 13, M = 24\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(m = \frac{1}{4}, M = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(m = -11, M = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(m = 1, M = 12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q57 - Bayes' theorem for red ball drawn from two boxes</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(n_1\) and \(n_2\) be the number of red and black balls, respectively, in box I. Let \(n_3\) and \(n_4\) be the number of red and black balls, respectively, in box II.</p><p>One of the two boxes, box I and box II, was selected at random and a ball was drawn randomly out of this box. The ball was found to be red. If the probability that this red ball was drawn from box II is \(\frac{1}{3}\), then the correct option(s) with the possible values of \(n_1, n_2, n_3\) and \(n_4\) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Box I contains \(n_1\) red and \(n_2\) black balls. Box II contains \(n_3\) red and \(n_4\) black balls. One box is chosen at random (\(P(\text{I}) = P(\text{II}) = \frac{1}{2}\)) and a ball drawn from it is red. The conditional probability that it came from box II is \(P(\text{II} \mid \text{Red}) = \frac{1}{3}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each box is equally likely to be selected, and each ball within a box is equally likely to be drawn.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' Theorem:
+      \[P(\text{II} \mid \text{Red}) = \frac{P(\text{II})P(\text{Red} \mid \text{II})}{P(\text{I})P(\text{Red} \mid \text{I}) + P(\text{II})P(\text{Red} \mid \text{II})}\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(P(\text{I}) = P(\text{II}) = \frac{1}{2}\), \(P(\text{Red} \mid \text{I}) = \frac{n_1}{n_1 + n_2}\), and \(P(\text{Red} \mid \text{II}) = \frac{n_3}{n_3 + n_4}\):
+      \[\frac{\frac{n_3}{n_3 + n_4}}{\frac{n_1}{n_1 + n_2} + \frac{n_3}{n_3 + n_4}} = \frac{1}{3}\]
+      Cross-multiplying gives:
+      \[\frac{n_1}{n_1 + n_2} = 2\left(\frac{n_3}{n_3 + n_4}\right)\]
+      Now test each set of values:
+      1. \(n_1 = 3, n_2 = 3, n_3 = 5, n_4 = 15\): \(\frac{3}{6} = \frac{1}{2}\) and \(2\left(\frac{5}{20}\right) = \frac{1}{2}\). Satisfied.
+      2. \(n_1 = 3, n_2 = 6, n_3 = 10, n_4 = 50\): \(\frac{3}{9} = \frac{1}{3}\) and \(2\left(\frac{10}{60}\right) = \frac{1}{3}\). Satisfied.
+      3. \(n_1 = 8, n_2 = 6, n_3 = 5, n_4 = 20\): \(\frac{8}{14} = \frac{4}{7} \neq 2\left(\frac{5}{25}\right) = \frac{2}{5}\). Not satisfied.
+      4. \(n_1 = 6, n_2 = 12, n_3 = 5, n_4 = 20\): \(\frac{6}{18} = \frac{1}{3} \neq 2\left(\frac{5}{25}\right) = \frac{2}{5}\). Not satisfied.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the valid sets of values are \((n_1 = 3, n_2 = 3, n_3 = 5, n_4 = 15)\) and \((n_1 = 3, n_2 = 6, n_3 = 10, n_4 = 50)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_1 = 3, n_2 = 3, n_3 = 5, n_4 = 15\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_1 = 3, n_2 = 6, n_3 = 10, n_4 = 50\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(n_1 = 8, n_2 = 6, n_3 = 5, n_4 = 20\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(n_1 = 6, n_2 = 12, n_3 = 5, n_4 = 20\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q58 - Probability of drawing a red ball from box I after random transfer</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(n_1\) and \(n_2\) be the number of red and black balls, respectively, in box I. Let \(n_3\) and \(n_4\) be the number of red and black balls, respectively, in box II.</p><p>A ball is drawn at random from box I and transferred to box II. If the probability of drawing a red ball from box I, after this transfer, is \(\frac{1}{3}\), then the correct option(s) with the possible values of \(n_1\) and \(n_2\) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Box I initially has \(n_1\) red and \(n_2\) black balls. One ball is drawn at random from box I and transferred to box II. Afterward, the probability of drawing a red ball from box I is \(\frac{1}{3}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n_1 + n_2 \ge 2\) so that at least one ball remains in box I after the transfer.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Total Probability, conditioning on the colour of the transferred ball (Red or Black):
+      \[P(\text{Red from I after}) = P(\text{Red transferred})P(\text{Red from I} \mid \text{Red transferred}) + P(\text{Black transferred})P(\text{Red from I} \mid \text{Black transferred})\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>\[P(\text{Red from I after}) = \left(\frac{n_1}{n_1 + n_2}\right)\left(\frac{n_1 - 1}{n_1 + n_2 - 1}\right) + \left(\frac{n_2}{n_1 + n_2}\right)\left(\frac{n_1}{n_1 + n_2 - 1}\right)\]
+      \[= \frac{n_1(n_1 - 1 + n_2)}{(n_1 + n_2)(n_1 + n_2 - 1)} = \frac{n_1}{n_1 + n_2}\]
+      Setting this equal to \(\frac{1}{3}\):
+      \[\frac{n_1}{n_1 + n_2} = \frac{1}{3} \implies 3n_1 = n_1 + n_2 \implies n_2 = 2n_1\]
+      Checking the given pairs:
+      - \(n_1 = 4, n_2 = 6\): \(6 \neq 2(4)\).
+      - \(n_1 = 2, n_2 = 3\): \(3 \neq 2(2)\).
+      - \(n_1 = 10, n_2 = 20\): \(20 = 2(10)\). Valid.
+      - \(n_1 = 3, n_2 = 6\): \(6 = 2(3)\). Valid.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the possible values are \((n_1 = 10, n_2 = 20)\) and \((n_1 = 3, n_2 = 6)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(n_1 = 4\) and \(n_2 = 6\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(n_1 = 2\) and \(n_2 = 3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_1 = 10\) and \(n_2 = 20\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(n_1 = 3\) and \(n_2 = 6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Sign and monotonicity properties of f(x) = xF(x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(F: \mathbb{R} \to \mathbb{R}\) be a thrice differentiable function. Suppose that \(F(1) = 0\), \(F(3) = -4\) and \(F'(x) &lt; 0\) for all \(x \in (1/2, 3)\). Let \(f(x) = xF(x)\) for all \(x \in \mathbb{R}\).</p><p>The correct statement(s) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(F: \mathbb{R} \to \mathbb{R}\) is thrice differentiable, \(F(1) = 0\), \(F(3) = -4\), and \(F'(x) &lt; 0\) for all \(x \in \left(\frac{1}{2}, 3\right)\). Also \(f(x) = xF(x)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(F'(x) &lt; 0\) on \(\left(\frac{1}{2}, 3\right)\), \(F(x)\) is strictly decreasing on \(\left(\frac{1}{2}, 3\right]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule:
+      \[f'(x) = F(x) + xF'(x)\]</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluate \(f'(1)\):
+      \[f'(1) = F(1) + 1 \cdot F'(1) = 0 + F'(1) = F'(1) &lt; 0 \quad (\text{since } 1 \in (1/2, 3))\]
+      2. For any \(x \in (1, 3)\), since \(F\) is strictly decreasing on \([1, 3]\) and \(F(1) = 0\), we have \(F(x) &lt; F(1) = 0\).
+      In particular, at \(x = 2\): \(F(2) &lt; 0\), so \(f(2) = 2F(2) &lt; 0\).
+      3. For all \(x \in (1, 3)\), we have \(F(x) &lt; 0\), \(x &gt; 0\), and \(F'(x) &lt; 0\), so:
+      \[f'(x) = F(x) + xF'(x) &lt; 0\]
+      Thus, \(f'(x) \neq 0\) for any \(x \in (1, 3)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f'(1) &lt; 0\), \(f(2) &lt; 0\), and \(f'(x) \neq 0\) for any \(x \in (1, 3)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f'(1) &lt; 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(2) &lt; 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f'(x) \neq 0\) for any \(x \in (1, 3)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f'(x) = 0\) for some \(x \in (1, 3)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Integration by parts relating f(x) = xF(x) and its derivatives</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(F: \mathbb{R} \to \mathbb{R}\) be a thrice differentiable function. Suppose that \(F(1) = 0\), \(F(3) = -4\) and \(F'(x) &lt; 0\) for all \(x \in (1/2, 3)\). Let \(f(x) = xF(x)\) for all \(x \in \mathbb{R}\).</p><p>If \(\int_{1}^{3} x^2 F'(x) dx = -12\) and \(\int_{1}^{3} x^3 F''(x) dx = 40\), then the correct expression(s) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(F(1) = 0\), \(F(3) = -4\), \(f(x) = xF(x)\), \(\int_1^3 x^2 F'(x)\,dx = -12\), and \(\int_1^3 x^3 F''(x)\,dx = 40\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(F\) is thrice differentiable, so integration by parts is valid on \([1, 3]\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integration by parts: \(\int_a^b u\,dv = [uv]_a^b - \int_a^b v\,du\).
+      Product rule: \(f'(x) = F(x) + xF'(x)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Apply integration by parts to \(\int_1^3 x^2 F'(x)\,dx = -12\) with \(u = x^2\) and \(dv = F'(x)\,dx\):
+      \[\left[x^2 F(x)\right]_1^3 - \int_1^3 2xF(x)\,dx = -12\]
+      \[(9F(3) - 1F(1)) - 2\int_1^3 f(x)\,dx = -12\]
+      Substituting \(F(3) = -4\) and \(F(1) = 0\):
+      \[-36 - 2\int_1^3 f(x)\,dx = -12 \implies 2\int_1^3 f(x)\,dx = -24 \implies \int_1^3 f(x)\,dx = -12\]
+      2. Apply integration by parts to \(\int_1^3 x^3 F''(x)\,dx = 40\) with \(u = x^3\) and \(dv = F''(x)\,dx\):
+      \[\left[x^3 F'(x)\right]_1^3 - 3\int_1^3 x^2 F'(x)\,dx = 40\]
+      \[(27F'(3) - F'(1)) - 3(-12) = 40 \implies 27F'(3) - F'(1) = 4\]
+      From \(f'(x) = F(x) + xF'(x)\):
+      - \(f'(1) = F(1) + F'(1) = F'(1)\).
+      - \(f'(3) = F(3) + 3F'(3) = -4 + 3F'(3) \implies 3F'(3) = f'(3) + 4 \implies 27F'(3) = 9f'(3) + 36\).
+      Substituting into \(27F'(3) - F'(1) = 4\):
+      \[(9f'(3) + 36) - f'(1) = 4 \implies 9f'(3) - f'(1) + 32 = 0\]</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(9f'(3) - f'(1) + 32 = 0\) and \(\int_1^3 f(x)\,dx = -12\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(9f'(3) + f'(1) - 32 = 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\int_{1}^{3} f(x) dx = 12\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(9f'(3) - f'(1) + 32 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\int_{1}^{3} f(x) dx = -12\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

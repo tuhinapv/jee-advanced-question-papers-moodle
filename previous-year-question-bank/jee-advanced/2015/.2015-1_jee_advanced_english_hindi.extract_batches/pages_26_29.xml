@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q57 - Range and limit of composite trigonometric functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f(x) = \sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)\) for all \(x \in \mathbb{R}\) and \(g(x) = \frac{\pi}{2}\sin x\) for all \(x \in \mathbb{R}\). Let \((f \circ g)(x)\) denote \(f(g(x))\) and \((g \circ f)(x)\) denote \(g(f(x))\). Then which of the following is(are) true?</p><hr/><p>माना सभी \(x \in \mathbb{R}\) के लिए \(f(x) = \sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)\) है और सभी \(x \in \mathbb{R}\) के लिए \(g(x) = \frac{\pi}{2}\sin x\) है। माना \((f \circ g)(x)\), \(f(g(x))\) को दर्शाता है और \((g \circ f)(x)\), \(g(f(x))\) को दर्शाता है। तब निम्नलिखित में से कौन-सा/से सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)\) and \(g(x) = \frac{\pi}{2}\sin x\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard real-valued trigonometric functions; \(\sin t\) is strictly increasing on \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard limit \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), and inequality \(\sin u < u\) for \(u > 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Range of \(f\):</strong><br/>For \(x \in \mathbb{R}\), \(\sin x \in [-1, 1] \implies \frac{\pi}{2}\sin x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Hence \(\sin\left(\frac{\pi}{2}\sin x\right) \in [-1, 1]\), so \(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right) \in \left[-\frac{\pi}{6}, \frac{\pi}{6}\right]\). Taking sine gives \(f(x) \in \left[-\frac{1}{2}, \frac{1}{2}\right]\).<br/>2. <strong>Range of \(f \circ g\):</strong><br/>Since \(g(x) = \frac{\pi}{2}\sin x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), \(\sin(g(x))\) still takes all values in \([-1, 1]\). Following the same steps as above, the range of \(f \circ g\) is also \(\left[-\frac{1}{2}, \frac{1}{2}\right]\).<br/>3. <strong>Limit \(\lim_{x \to 0} \frac{f(x)}{g(x)}\):</strong>
+\[\lim_{x \to 0} \frac{f(x)}{g(x)} = \lim_{x \to 0} \left[\frac{\sin\left(\frac{\pi}{6}\sin(g(x))\right)}{\frac{\pi}{6}\sin(g(x))} \cdot \frac{\frac{\pi}{6}\sin(g(x))}{g(x)}\right] = 1 \cdot \frac{\pi}{6} \cdot 1 = \frac{\pi}{6}\]
+4. <strong>Check if \((g \circ f)(x) = 1\) has a solution:</strong><br/>\((g \circ f)(x) = \frac{\pi}{2}\sin(f(x))\). Since \(|f(x)| \le \frac{1}{2}\), we have \(|\sin(f(x))| \le \sin\left(\frac{1}{2}\right) < \frac{1}{2}\), so \(|(g \circ f)(x)| < \frac{\pi}{4} < 1\). Thus \((g \circ f)(x) = 1\) has no real solution.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(f\) and \(f \circ g\) have range \(\left[-\frac{1}{2}, \frac{1}{2}\right]\), and \(\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{\pi}{6}\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(f(x) = \sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)\) और \(g(x) = \frac{\pi}{2}\sin x\)।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>मानक वास्तविक-मान त्रिकोणमितीय फलन; \(\sin t\) अंतराल \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) पर निरंतर वर्धमान है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>मानक सीमा \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), और \(u > 0\) के लिए असमिका \(\sin u < u\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. <strong>\(f\) का परिसर (Range):</strong><br/>\(x \in \mathbb{R}\) के लिए, \(\sin x \in [-1, 1] \implies \frac{\pi}{2}\sin x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)। अतः \(\sin\left(\frac{\pi}{2}\sin x\right) \in [-1, 1]\), इसलिए \(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right) \in \left[-\frac{\pi}{6}, \frac{\pi}{6}\right]\)। साइन लेने पर \(f(x) \in \left[-\frac{1}{2}, \frac{1}{2}\right]\) प्राप्त होता है।<br/>2. <strong>\(f \circ g\) का परिसर:</strong><br/>चूंकि \(g(x) = \frac{\pi}{2}\sin x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), \(\sin(g(x))\) अभी भी \([-1, 1]\) में सभी मान ग्रहण करता है। उपरोक्त चरणों के अनुसार, \(f \circ g\) का परिसर भी \(\left[-\frac{1}{2}, \frac{1}{2}\right]\) है।<br/>3. <strong>सीमा \(\lim_{x \to 0} \frac{f(x)}{g(x)}\):</strong>
+\[\lim_{x \to 0} \frac{f(x)}{g(x)} = \lim_{x \to 0} \left[\frac{\sin\left(\frac{\pi}{6}\sin(g(x))\right)}{\frac{\pi}{6}\sin(g(x))} \cdot \frac{\frac{\pi}{6}\sin(g(x))}{g(x)}\right] = 1 \cdot \frac{\pi}{6} \cdot 1 = \frac{\pi}{6}\]
+4. <strong>जांचें कि क्या \((g \circ f)(x) = 1\) का कोई हल है:</strong><br/>\((g \circ f)(x) = \frac{\pi}{2}\sin(f(x))\)। चूंकि \(|f(x)| \le \frac{1}{2}\), इसलिए \(|\sin(f(x))| \le \sin\left(\frac{1}{2}\right) < \frac{1}{2}\), अतः \(|(g \circ f)(x)| < \frac{\pi}{4} < 1\)। इस प्रकार \((g \circ f)(x) = 1\) का कोई वास्तविक हल नहीं है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(f\) और \(f \circ g\) दोनों का परिसर \(\left[-\frac{1}{2}, \frac{1}{2}\right]\) है, और \(\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{\pi}{6}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>Range of \(f\) is \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>Range of \(f \circ g\) is \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{\pi}{6}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>There is an \(x \in \mathbb{R}\) such that \((g \circ f)(x) = 1\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q58 - Vector relations for triangle PQR</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\Delta PQR\) be a triangle. Let \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\) and \(\vec{c} = \overrightarrow{PQ}\). If \(|\vec{a}| = 12\), \(|\vec{b}| = 4\sqrt{3}\) and \(\vec{b} \cdot \vec{c} = 24\), then which of the following is(are) true?</p><hr/><p>माना \(\Delta PQR\) एक त्रिभुज है। माना \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\) और \(\vec{c} = \overrightarrow{PQ}\) है। यदि \(|\vec{a}| = 12\), \(|\vec{b}| = 4\sqrt{3}\) और \(\vec{b} \cdot \vec{c} = 24\) है, तो निम्नलिखित में से कौन-सा/से सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\Delta PQR\), \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\), and \(\vec{c} = \overrightarrow{PQ}\). We have \(|\vec{a}| = 12\), \(|\vec{b}| = 4\sqrt{3}\), and \(\vec{b} \cdot \vec{c} = 24\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By triangle law of vector addition, \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 + 2\vec{u}\cdot\vec{v}\), and Lagrange's identity \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Find \(|\vec{c}|\):</strong><br/>Since \(\vec{a} = -(\vec{b} + \vec{c})\):
+\[|\vec{a}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2\vec{b}\cdot\vec{c}\]
+\[12^2 = (4\sqrt{3})^2 + |\vec{c}|^2 + 2(24) \implies 144 = 48 + |\vec{c}|^2 + 48 \implies |\vec{c}|^2 = 48 \implies |\vec{c}| = 4\sqrt{3}\]
+Therefore:
+\[\frac{|\vec{c}|^2}{2} - |\vec{a}| = \frac{48}{2} - 12 = 24 - 12 = 12\]
+and \(\frac{|\vec{c}|^2}{2} + |\vec{a}| = 24 + 12 = 36 \neq 30\).<br/>2. <strong>Find \(\vec{a} \cdot \vec{b}\):</strong><br/>From \(\vec{a} = -(\vec{b} + \vec{c})\):
+\[\vec{a} \cdot \vec{b} = -(\vec{b} + \vec{c}) \cdot \vec{b} = -\left(|\vec{b}|^2 + \vec{b}\cdot\vec{c}\right) = -(48 + 24) = -72\]
+3. <strong>Find \(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}|\):</strong><br/>Since \(\vec{c} = -\vec{a} - \vec{b}\), we have \(\vec{c} \times \vec{a} = (-\vec{a} - \vec{b}) \times \vec{a} = -\vec{b} \times \vec{a} = \vec{a} \times \vec{b}\). Thus:
+\[|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 2|\vec{a} \times \vec{b}|\]
+Using Lagrange's identity:
+\[|\vec{a} \times \vec{b}| = \sqrt{|\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2} = \sqrt{144(48) - (-72)^2} = \sqrt{6912 - 5184} = \sqrt{1728} = 24\sqrt{3}\]
+Hence:
+\[|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 2(24\sqrt{3}) = 48\sqrt{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true relations are \(\frac{|\vec{c}|^2}{2} - |\vec{a}| = 12\), \(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 48\sqrt{3}\), and \(\vec{a} \cdot \vec{b} = -72\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(\Delta PQR\) में, \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\), और \(\vec{c} = \overrightarrow{PQ}\)। हमें \(|\vec{a}| = 12\), \(|\vec{b}| = 4\sqrt{3}\), और \(\vec{b} \cdot \vec{c} = 24\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>सदिश योग के त्रिभुज नियम से, \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 + 2\vec{u}\cdot\vec{v}\), और लाग्रेंज सर्वसमिका \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. <strong>\(|\vec{c}|\) ज्ञात करें:</strong><br/>चूंकि \(\vec{a} = -(\vec{b} + \vec{c})\):
+\[|\vec{a}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2\vec{b}\cdot\vec{c}\]
+\[12^2 = (4\sqrt{3})^2 + |\vec{c}|^2 + 2(24) \implies 144 = 48 + |\vec{c}|^2 + 48 \implies |\vec{c}|^2 = 48 \implies |\vec{c}| = 4\sqrt{3}\]
+अतः:
+\[\frac{|\vec{c}|^2}{2} - |\vec{a}| = \frac{48}{2} - 12 = 24 - 12 = 12\]
+और \(\frac{|\vec{c}|^2}{2} + |\vec{a}| = 24 + 12 = 36 \neq 30\)।<br/>2. <strong>\(\vec{a} \cdot \vec{b}\) ज्ञात करें:</strong><br/>\(\vec{a} = -(\vec{b} + \vec{c})\) से:
+\[\vec{a} \cdot \vec{b} = -(\vec{b} + \vec{c}) \cdot \vec{b} = -\left(|\vec{b}|^2 + \vec{b}\cdot\vec{c}\right) = -(48 + 24) = -72\]
+3. <strong>\(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}|\) ज्ञात करें:</strong><br/>चूंकि \(\vec{c} = -\vec{a} - \vec{b}\), हमारे पास \(\vec{c} \times \vec{a} = (-\vec{a} - \vec{b}) \times \vec{a} = -\vec{b} \times \vec{a} = \vec{a} \times \vec{b}\) है। अतः:
+\[|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 2|\vec{a} \times \vec{b}|\]
+लाग्रेंज सर्वसमिका का उपयोग करने पर:
+\[|\vec{a} \times \vec{b}| = \sqrt{|\vec{a}|^2|\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2} = \sqrt{144(48) - (-72)^2} = \sqrt{6912 - 5184} = \sqrt{1728} = 24\sqrt{3}\]
+इसलिए:
+\[|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 2(24\sqrt{3}) = 48\sqrt{3}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>सत्य संबंध \(\frac{|\vec{c}|^2}{2} - |\vec{a}| = 12\), \(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 48\sqrt{3}\), और \(\vec{a} \cdot \vec{b} = -72\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{|\vec{c}|^2}{2} - |\vec{a}| = 12\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{|\vec{c}|^2}{2} + |\vec{a}| = 30\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 48\sqrt{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(\vec{a} \cdot \vec{b} = -72\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Matching algebraic, calculus, and vector problems to integer values - Row A</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In \(\mathbb{R}^2\), if the magnitude of the projection vector of the vector \(\alpha\hat{i} + \beta\hat{j}\) on \(\sqrt{3}\hat{i} + \hat{j}\) is \(\sqrt{3}\) and if \(\alpha = 2 + \sqrt{3}\beta\), then possible value(s) of \(|\alpha|\) is(are)<br/>
+(B) Let \(a\) and \(b\) be real numbers such that the function \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) is differentiable for all \(x \in \mathbb{R}\). Then possible value(s) of \(a\) is(are)<br/>
+(C) Let \(\omega \neq 1\) be a complex cube root of unity. If \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\), then possible value(s) of \(n\) is(are)<br/>
+(D) Let the harmonic mean of two positive real numbers \(a\) and \(b\) be \(4\). If \(q\) is a positive real number such that \(a, 5, q, b\) is an arithmetic progression, then the value(s) of \(|q - a|\) is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) \(\mathbb{R}^2\) में, यदि सदिश \(\alpha\hat{i} + \beta\hat{j}\) का \(\sqrt{3}\hat{i} + \hat{j}\) पर प्रक्षेप सदिश का परिमाण \(\sqrt{3}\) है और यदि \(\alpha = 2 + \sqrt{3}\beta\) है, तो \(|\alpha|\) का/के संभावित मान है/हैं<br/>
+(B) माना \(a\) और \(b\) वास्तविक संख्याएँ हैं ताकि फलन \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) सभी \(x \in \mathbb{R}\) के लिए अवकलनीय है। तब \(a\) का/के संभावित मान है/हैं<br/>
+(C) माना \(\omega \neq 1\) इकाई का एक सम्मिश्र घनमूल है। यदि \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\) है, तो \(n\) का/के संभावित मान है/हैं<br/>
+(D) माना दो धनात्मक वास्तविक संख्याओं \(a\) और \(b\) का हरात्मक माध्य \(4\) है। यदि \(q\) एक धनात्मक वास्तविक संख्या है ताकि \(a, 5, q, b\) एक समांतर श्रेढ़ी में हैं, तो \(|q - a|\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (A) in Column I.</p><p>स्तंभ I की प्रविष्टि (A) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 4, 5\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Projection):</strong><br/>Magnitude of projection: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\). Substitute \(\beta = \frac{\alpha - 2}{\sqrt{3}}\):
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+This gives \(\alpha = 2\) or \(\alpha = -1\), so \(|\alpha| = 1\) or \(2\) (P, Q).<br/>2. <strong>Second entry (Differentiability):</strong><br/>Continuity at \(x = 1\): \(-3a - 2 = b + a^2\). Differentiability at \(x = 1\): \(-6a = b\). Substituting \(b = -6a\):
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>Third entry (Cube roots of unity):</strong><br/>Let \(z = 3 - 3\omega + 2\omega^2\). Using \(\omega^3 = 1\):
+\[\omega z = 3\omega - 3\omega^2 + 2 = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = 3\omega^2 - 3 + 2\omega = -3 + 2\omega + 3\omega^2\]
+Thus the equation becomes \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\). Since \(z \neq 0\) and \(4n + 3 \equiv n \pmod 3\), we need \(1 + \omega^n + \omega^{2n} = 0\), which holds whenever \(n\) is not a multiple of \(3\). In \(\{1, 2, 3, 4, 5\}\), the valid values are \(1, 2, 4, 5\) (P, Q, S, T).<br/>4. <strong>Fourth entry (HM and AP):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\). In AP \(a, 5, q, b\), let common difference be \(d = 5 - a\), so \(q = 10 - a\) and \(b = 15 - 2a\). Substituting into \(ab = 2(a + b)\):
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+For \(a = \frac{5}{2}\): \(q = \frac{15}{2}, b = 10 > 0\), and \(|q - a| = 5\) (T). For \(a = 6\): \(q = 4, b = 3 > 0\), and \(|q - a| = 2\) (Q).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, Q); second entry to (P, Q); third entry to (P, Q, S, T); and fourth entry to (Q, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 4, 5\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (प्रक्षेप):</strong><br/>प्रक्षेप का परिमाण: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\)। \(\beta = \frac{\alpha - 2}{\sqrt{3}}\) रखने पर:
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+इससे \(\alpha = 2\) या \(\alpha = -1\) प्राप्त होता है, अतः \(|\alpha| = 1\) या \(2\) (P, Q)।<br/>2. <strong>द्वितीय प्रविष्टि (अवकलनीयता):</strong><br/>\(x = 1\) पर सांतत्य: \(-3a - 2 = b + a^2\)। \(x = 1\) पर अवकलनीयता: \(-6a = b\)। \(b = -6a\) रखने पर:
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>तृतीय प्रविष्टि (इकाई के घनमूल):</strong><br/>माना \(z = 3 - 3\omega + 2\omega^2\)। \(\omega^3 = 1\) का उपयोग करने पर:
+\[\omega z = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = -3 + 2\omega + 3\omega^2\]
+अतः समीकरण \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\) हो जाता है। चूंकि \(z \neq 0\) और \(4n + 3 \equiv n \pmod 3\), हमें \(1 + \omega^n + \omega^{2n} = 0\) चाहिए, जो तब सत्य होता है जब \(n\), \(3\) का गुणज न हो। \(\{1, 2, 3, 4, 5\}\) में मान्य मान \(1, 2, 4, 5\) (P, Q, S, T) हैं।<br/>4. <strong>चतुर्थ प्रविष्टि (हरात्मक माध्य और समांतर श्रेढ़ी):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\)। समांतर श्रेढ़ी \(a, 5, q, b\) में, \(q = 10 - a\) और \(b = 15 - 2a\)। \(ab = 2(a + b)\) में रखने पर:
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+\(a = \frac{5}{2}\) के लिए: \(q = \frac{15}{2}, b = 10 > 0\), और \(|q - a| = 5\) (T)। \(a = 6\) के लिए: \(q = 4, b = 3 > 0\), और \(|q - a| = 2\) (Q)।</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, Q) से; द्वितीय प्रविष्टि (P, Q) से; तृतीय प्रविष्टि (P, Q, S, T) से; तथा चतुर्थ प्रविष्टि (Q, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:algebra-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="50" format="html"><text>P</text></answer><answer fraction="50" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="0" format="html"><text>S</text></answer><answer fraction="0" format="html"><text>T</text></answer></question><question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Matching algebraic, calculus, and vector problems to integer values - Row B</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In \(\mathbb{R}^2\), if the magnitude of the projection vector of the vector \(\alpha\hat{i} + \beta\hat{j}\) on \(\sqrt{3}\hat{i} + \hat{j}\) is \(\sqrt{3}\) and if \(\alpha = 2 + \sqrt{3}\beta\), then possible value(s) of \(|\alpha|\) is(are)<br/>
+(B) Let \(a\) and \(b\) be real numbers such that the function \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) is differentiable for all \(x \in \mathbb{R}\). Then possible value(s) of \(a\) is(are)<br/>
+(C) Let \(\omega \neq 1\) be a complex cube root of unity. If \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\), then possible value(s) of \(n\) is(are)<br/>
+(D) Let the harmonic mean of two positive real numbers \(a\) and \(b\) be \(4\). If \(q\) is a positive real number such that \(a, 5, q, b\) is an arithmetic progression, then the value(s) of \(|q - a|\) is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) \(\mathbb{R}^2\) में, यदि सदिश \(\alpha\hat{i} + \beta\hat{j}\) का \(\sqrt{3}\hat{i} + \hat{j}\) पर प्रक्षेप सदिश का परिमाण \(\sqrt{3}\) है और यदि \(\alpha = 2 + \sqrt{3}\beta\) है, तो \(|\alpha|\) का/के संभावित मान है/हैं<br/>
+(B) माना \(a\) और \(b\) वास्तविक संख्याएँ हैं ताकि फलन \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) सभी \(x \in \mathbb{R}\) के लिए अवकलनीय है। तब \(a\) का/के संभावित मान है/हैं<br/>
+(C) माना \(\omega \neq 1\) इकाई का एक सम्मिश्र घनमूल है। यदि \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\) है, तो \(n\) का/के संभावित मान है/हैं<br/>
+(D) माना दो धनात्मक वास्तविक संख्याओं \(a\) और \(b\) का हरात्मक माध्य \(4\) है। यदि \(q\) एक धनात्मक वास्तविक संख्या है ताकि \(a, 5, q, b\) एक समांतर श्रेढ़ी में हैं, तो \(|q - a|\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (B) in Column I.</p><p>स्तंभ I की प्रविष्टि (B) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 4, 5\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Projection):</strong><br/>Magnitude of projection: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\). Substitute \(\beta = \frac{\alpha - 2}{\sqrt{3}}\):
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+This gives \(\alpha = 2\) or \(\alpha = -1\), so \(|\alpha| = 1\) or \(2\) (P, Q).<br/>2. <strong>Second entry (Differentiability):</strong><br/>Continuity at \(x = 1\): \(-3a - 2 = b + a^2\). Differentiability at \(x = 1\): \(-6a = b\). Substituting \(b = -6a\):
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>Third entry (Cube roots of unity):</strong><br/>Let \(z = 3 - 3\omega + 2\omega^2\). Using \(\omega^3 = 1\):
+\[\omega z = 3\omega - 3\omega^2 + 2 = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = 3\omega^2 - 3 + 2\omega = -3 + 2\omega + 3\omega^2\]
+Thus the equation becomes \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\). Since \(z \neq 0\) and \(4n + 3 \equiv n \pmod 3\), we need \(1 + \omega^n + \omega^{2n} = 0\), which holds whenever \(n\) is not a multiple of \(3\). In \(\{1, 2, 3, 4, 5\}\), the valid values are \(1, 2, 4, 5\) (P, Q, S, T).<br/>4. <strong>Fourth entry (HM and AP):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\). In AP \(a, 5, q, b\), let common difference be \(d = 5 - a\), so \(q = 10 - a\) and \(b = 15 - 2a\). Substituting into \(ab = 2(a + b)\):
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+For \(a = \frac{5}{2}\): \(q = \frac{15}{2}, b = 10 > 0\), and \(|q - a| = 5\) (T). For \(a = 6\): \(q = 4, b = 3 > 0\), and \(|q - a| = 2\) (Q).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, Q); second entry to (P, Q); third entry to (P, Q, S, T); and fourth entry to (Q, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 4, 5\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (प्रक्षेप):</strong><br/>प्रक्षेप का परिमाण: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\)। \(\beta = \frac{\alpha - 2}{\sqrt{3}}\) रखने पर:
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+इससे \(\alpha = 2\) या \(\alpha = -1\) प्राप्त होता है, अतः \(|\alpha| = 1\) या \(2\) (P, Q)।<br/>2. <strong>द्वितीय प्रविष्टि (अवकलनीयता):</strong><br/>\(x = 1\) पर सांतत्य: \(-3a - 2 = b + a^2\)। \(x = 1\) पर अवकलनीयता: \(-6a = b\)। \(b = -6a\) रखने पर:
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>तृतीय प्रविष्टि (इकाई के घनमूल):</strong><br/>माना \(z = 3 - 3\omega + 2\omega^2\)। \(\omega^3 = 1\) का उपयोग करने पर:
+\[\omega z = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = -3 + 2\omega + 3\omega^2\]
+अतः समीकरण \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\) हो जाता है। चूंकि \(z \neq 0\) और \(4n + 3 \equiv n \pmod 3\), हमें \(1 + \omega^n + \omega^{2n} = 0\) चाहिए, जो तब सत्य होता है जब \(n\), \(3\) का गुणज न हो। \(\{1, 2, 3, 4, 5\}\) में मान्य मान \(1, 2, 4, 5\) (P, Q, S, T) हैं।<br/>4. <strong>चतुर्थ प्रविष्टि (हरात्मक माध्य और समांतर श्रेढ़ी):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\)। समांतर श्रेढ़ी \(a, 5, q, b\) में, \(q = 10 - a\) और \(b = 15 - 2a\)। \(ab = 2(a + b)\) में रखने पर:
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+\(a = \frac{5}{2}\) के लिए: \(q = \frac{15}{2}, b = 10 > 0\), और \(|q - a| = 5\) (T)। \(a = 6\) के लिए: \(q = 4, b = 3 > 0\), और \(|q - a| = 2\) (Q)।</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, Q) से; द्वितीय प्रविष्टि (P, Q) से; तृतीय प्रविष्टि (P, Q, S, T) से; तथा चतुर्थ प्रविष्टि (Q, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:algebra-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="50" format="html"><text>P</text></answer><answer fraction="50" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="0" format="html"><text>S</text></answer><answer fraction="0" format="html"><text>T</text></answer></question><question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Matching algebraic, calculus, and vector problems to integer values - Row C</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In \(\mathbb{R}^2\), if the magnitude of the projection vector of the vector \(\alpha\hat{i} + \beta\hat{j}\) on \(\sqrt{3}\hat{i} + \hat{j}\) is \(\sqrt{3}\) and if \(\alpha = 2 + \sqrt{3}\beta\), then possible value(s) of \(|\alpha|\) is(are)<br/>
+(B) Let \(a\) and \(b\) be real numbers such that the function \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) is differentiable for all \(x \in \mathbb{R}\). Then possible value(s) of \(a\) is(are)<br/>
+(C) Let \(\omega \neq 1\) be a complex cube root of unity. If \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\), then possible value(s) of \(n\) is(are)<br/>
+(D) Let the harmonic mean of two positive real numbers \(a\) and \(b\) be \(4\). If \(q\) is a positive real number such that \(a, 5, q, b\) is an arithmetic progression, then the value(s) of \(|q - a|\) is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) \(\mathbb{R}^2\) में, यदि सदिश \(\alpha\hat{i} + \beta\hat{j}\) का \(\sqrt{3}\hat{i} + \hat{j}\) पर प्रक्षेप सदिश का परिमाण \(\sqrt{3}\) है और यदि \(\alpha = 2 + \sqrt{3}\beta\) है, तो \(|\alpha|\) का/के संभावित मान है/हैं<br/>
+(B) माना \(a\) और \(b\) वास्तविक संख्याएँ हैं ताकि फलन \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) सभी \(x \in \mathbb{R}\) के लिए अवकलनीय है। तब \(a\) का/के संभावित मान है/हैं<br/>
+(C) माना \(\omega \neq 1\) इकाई का एक सम्मिश्र घनमूल है। यदि \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\) है, तो \(n\) का/के संभावित मान है/हैं<br/>
+(D) माना दो धनात्मक वास्तविक संख्याओं \(a\) और \(b\) का हरात्मक माध्य \(4\) है। यदि \(q\) एक धनात्मक वास्तविक संख्या है ताकि \(a, 5, q, b\) एक समांतर श्रेढ़ी में हैं, तो \(|q - a|\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (C) in Column I.</p><p>स्तंभ I की प्रविष्टि (C) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 4, 5\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Projection):</strong><br/>Magnitude of projection: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\). Substitute \(\beta = \frac{\alpha - 2}{\sqrt{3}}\):
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+This gives \(\alpha = 2\) or \(\alpha = -1\), so \(|\alpha| = 1\) or \(2\) (P, Q).<br/>2. <strong>Second entry (Differentiability):</strong><br/>Continuity at \(x = 1\): \(-3a - 2 = b + a^2\). Differentiability at \(x = 1\): \(-6a = b\). Substituting \(b = -6a\):
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>Third entry (Cube roots of unity):</strong><br/>Let \(z = 3 - 3\omega + 2\omega^2\). Using \(\omega^3 = 1\):
+\[\omega z = 3\omega - 3\omega^2 + 2 = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = 3\omega^2 - 3 + 2\omega = -3 + 2\omega + 3\omega^2\]
+Thus the equation becomes \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\). Since \(z \neq 0\) and \(4n + 3 \equiv n \pmod 3\), we need \(1 + \omega^n + \omega^{2n} = 0\), which holds whenever \(n\) is not a multiple of \(3\). In \(\{1, 2, 3, 4, 5\}\), the valid values are \(1, 2, 4, 5\) (P, Q, S, T).<br/>4. <strong>Fourth entry (HM and AP):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\). In AP \(a, 5, q, b\), let common difference be \(d = 5 - a\), so \(q = 10 - a\) and \(b = 15 - 2a\). Substituting into \(ab = 2(a + b)\):
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+For \(a = \frac{5}{2}\): \(q = \frac{15}{2}, b = 10 > 0\), and \(|q - a| = 5\) (T). For \(a = 6\): \(q = 4, b = 3 > 0\), and \(|q - a| = 2\) (Q).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, Q); second entry to (P, Q); third entry to (P, Q, S, T); and fourth entry to (Q, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 4, 5\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (प्रक्षेप):</strong><br/>प्रक्षेप का परिमाण: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\)। \(\beta = \frac{\alpha - 2}{\sqrt{3}}\) रखने पर:
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+इससे \(\alpha = 2\) या \(\alpha = -1\) प्राप्त होता है, अतः \(|\alpha| = 1\) या \(2\) (P, Q)।<br/>2. <strong>द्वितीय प्रविष्टि (अवकलनीयता):</strong><br/>\(x = 1\) पर सांतत्य: \(-3a - 2 = b + a^2\)। \(x = 1\) पर अवकलनीयता: \(-6a = b\)। \(b = -6a\) रखने पर:
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>तृतीय प्रविष्टि (इकाई के घनमूल):</strong><br/>माना \(z = 3 - 3\omega + 2\omega^2\)। \(\omega^3 = 1\) का उपयोग करने पर:
+\[\omega z = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = -3 + 2\omega + 3\omega^2\]
+अतः समीकरण \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\) हो जाता है। चूंकि \(z \neq 0\) और \(4n + 3 \equiv n \pmod 3\), हमें \(1 + \omega^n + \omega^{2n} = 0\) चाहिए, जो तब सत्य होता है जब \(n\), \(3\) का गुणज न हो। \(\{1, 2, 3, 4, 5\}\) में मान्य मान \(1, 2, 4, 5\) (P, Q, S, T) हैं।<br/>4. <strong>चतुर्थ प्रविष्टि (हरात्मक माध्य और समांतर श्रेढ़ी):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\)। समांतर श्रेढ़ी \(a, 5, q, b\) में, \(q = 10 - a\) और \(b = 15 - 2a\)। \(ab = 2(a + b)\) में रखने पर:
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+\(a = \frac{5}{2}\) के लिए: \(q = \frac{15}{2}, b = 10 > 0\), और \(|q - a| = 5\) (T)। \(a = 6\) के लिए: \(q = 4, b = 3 > 0\), और \(|q - a| = 2\) (Q)।</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, Q) से; द्वितीय प्रविष्टि (P, Q) से; तृतीय प्रविष्टि (P, Q, S, T) से; तथा चतुर्थ प्रविष्टि (Q, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:algebra-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="25" format="html"><text>P</text></answer><answer fraction="25" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="25" format="html"><text>S</text></answer><answer fraction="25" format="html"><text>T</text></answer></question><question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Matching algebraic, calculus, and vector problems to integer values - Row D</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In \(\mathbb{R}^2\), if the magnitude of the projection vector of the vector \(\alpha\hat{i} + \beta\hat{j}\) on \(\sqrt{3}\hat{i} + \hat{j}\) is \(\sqrt{3}\) and if \(\alpha = 2 + \sqrt{3}\beta\), then possible value(s) of \(|\alpha|\) is(are)<br/>
+(B) Let \(a\) and \(b\) be real numbers such that the function \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) is differentiable for all \(x \in \mathbb{R}\). Then possible value(s) of \(a\) is(are)<br/>
+(C) Let \(\omega \neq 1\) be a complex cube root of unity. If \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\), then possible value(s) of \(n\) is(are)<br/>
+(D) Let the harmonic mean of two positive real numbers \(a\) and \(b\) be \(4\). If \(q\) is a positive real number such that \(a, 5, q, b\) is an arithmetic progression, then the value(s) of \(|q - a|\) is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) \(\mathbb{R}^2\) में, यदि सदिश \(\alpha\hat{i} + \beta\hat{j}\) का \(\sqrt{3}\hat{i} + \hat{j}\) पर प्रक्षेप सदिश का परिमाण \(\sqrt{3}\) है और यदि \(\alpha = 2 + \sqrt{3}\beta\) है, तो \(|\alpha|\) का/के संभावित मान है/हैं<br/>
+(B) माना \(a\) और \(b\) वास्तविक संख्याएँ हैं ताकि फलन \(f(x) = \begin{cases} -3ax^2 - 2, & x < 1 \\ bx + a^2, & x \ge 1 \end{cases}\) सभी \(x \in \mathbb{R}\) के लिए अवकलनीय है। तब \(a\) का/के संभावित मान है/हैं<br/>
+(C) माना \(\omega \neq 1\) इकाई का एक सम्मिश्र घनमूल है। यदि \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\) है, तो \(n\) का/के संभावित मान है/हैं<br/>
+(D) माना दो धनात्मक वास्तविक संख्याओं \(a\) और \(b\) का हरात्मक माध्य \(4\) है। यदि \(q\) एक धनात्मक वास्तविक संख्या है ताकि \(a, 5, q, b\) एक समांतर श्रेढ़ी में हैं, तो \(|q - a|\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(4\)<br/>
+(T) \(5\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (D) in Column I.</p><p>स्तंभ I की प्रविष्टि (D) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 4, 5\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Projection):</strong><br/>Magnitude of projection: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\). Substitute \(\beta = \frac{\alpha - 2}{\sqrt{3}}\):
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+This gives \(\alpha = 2\) or \(\alpha = -1\), so \(|\alpha| = 1\) or \(2\) (P, Q).<br/>2. <strong>Second entry (Differentiability):</strong><br/>Continuity at \(x = 1\): \(-3a - 2 = b + a^2\). Differentiability at \(x = 1\): \(-6a = b\). Substituting \(b = -6a\):
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>Third entry (Cube roots of unity):</strong><br/>Let \(z = 3 - 3\omega + 2\omega^2\). Using \(\omega^3 = 1\):
+\[\omega z = 3\omega - 3\omega^2 + 2 = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = 3\omega^2 - 3 + 2\omega = -3 + 2\omega + 3\omega^2\]
+Thus the equation becomes \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\). Since \(z \neq 0\) and \(4n + 3 \equiv n \pmod 3\), we need \(1 + \omega^n + \omega^{2n} = 0\), which holds whenever \(n\) is not a multiple of \(3\). In \(\{1, 2, 3, 4, 5\}\), the valid values are \(1, 2, 4, 5\) (P, Q, S, T).<br/>4. <strong>Fourth entry (HM and AP):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\). In AP \(a, 5, q, b\), let common difference be \(d = 5 - a\), so \(q = 10 - a\) and \(b = 15 - 2a\). Substituting into \(ab = 2(a + b)\):
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+For \(a = \frac{5}{2}\): \(q = \frac{15}{2}, b = 10 > 0\), and \(|q - a| = 5\) (T). For \(a = 6\): \(q = 4, b = 3 > 0\), and \(|q - a| = 2\) (Q).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, Q); second entry to (P, Q); third entry to (P, Q, S, T); and fourth entry to (Q, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 4, 5\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (प्रक्षेप):</strong><br/>प्रक्षेप का परिमाण: \(\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\)। \(\beta = \frac{\alpha - 2}{\sqrt{3}}\) रखने पर:
+\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies 4\alpha - 2 = \pm 6\]
+इससे \(\alpha = 2\) या \(\alpha = -1\) प्राप्त होता है, अतः \(|\alpha| = 1\) या \(2\) (P, Q)।<br/>2. <strong>द्वितीय प्रविष्टि (अवकलनीयता):</strong><br/>\(x = 1\) पर सांतत्य: \(-3a - 2 = b + a^2\)। \(x = 1\) पर अवकलनीयता: \(-6a = b\)। \(b = -6a\) रखने पर:
+\[-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a = 1, 2 \text{ (P, Q)}\]
+3. <strong>तृतीय प्रविष्टि (इकाई के घनमूल):</strong><br/>माना \(z = 3 - 3\omega + 2\omega^2\)। \(\omega^3 = 1\) का उपयोग करने पर:
+\[\omega z = 2 + 3\omega - 3\omega^2, \qquad \omega^2 z = -3 + 2\omega + 3\omega^2\]
+अतः समीकरण \(z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{8n+6}\right) = 0\) हो जाता है। चूंकि \(z \neq 0\) और \(4n + 3 \equiv n \pmod 3\), हमें \(1 + \omega^n + \omega^{2n} = 0\) चाहिए, जो तब सत्य होता है जब \(n\), \(3\) का गुणज न हो। \(\{1, 2, 3, 4, 5\}\) में मान्य मान \(1, 2, 4, 5\) (P, Q, S, T) हैं।<br/>4. <strong>चतुर्थ प्रविष्टि (हरात्मक माध्य और समांतर श्रेढ़ी):</strong><br/>\(\frac{2ab}{a + b} = 4 \implies ab = 2(a + b)\)। समांतर श्रेढ़ी \(a, 5, q, b\) में, \(q = 10 - a\) और \(b = 15 - 2a\)। \(ab = 2(a + b)\) में रखने पर:
+\[a(15 - 2a) = 2(15 - a) \implies 2a^2 - 17a + 30 = 0 \implies (2a - 5)(a - 6) = 0\]
+\(a = \frac{5}{2}\) के लिए: \(q = \frac{15}{2}, b = 10 > 0\), और \(|q - a| = 5\) (T)। \(a = 6\) के लिए: \(q = 4, b = 3 > 0\), और \(|q - a| = 2\) (Q)।</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, Q) से; द्वितीय प्रविष्टि (P, Q) से; तृतीय प्रविष्टि (P, Q, S, T) से; तथा चतुर्थ प्रविष्टि (Q, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:algebra-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="0" format="html"><text>P</text></answer><answer fraction="50" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="0" format="html"><text>S</text></answer><answer fraction="50" format="html"><text>T</text></answer></question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Matching trigonometry, vectors, and area problems to integer values - Row A</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(2(a^2 - b^2) = c^2\) and \(\lambda = \frac{\sin(X - Y)}{\sin Z}\), then possible values of \(n\) for which \(\cos(n\pi\lambda) = 0\) is(are)<br/>
+(B) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\), then possible value(s) of \(\frac{a}{b}\) is(are)<br/>
+(C) In \(\mathbb{R}^2\), let \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) and \(\beta\hat{i} + (1 - \beta)\hat{j}\) be the position vectors of \(X, Y\) and \(Z\) with respect to the origin \(O\), respectively. If the distance of \(Z\) from the bisector of the acute angle of \(\overrightarrow{OX}\) with \(\overrightarrow{OY}\) is \(\frac{3}{\sqrt{2}}\), then possible value(s) of \(|\beta|\) is(are)<br/>
+(D) Suppose that \(F(\alpha)\) denotes the area of the region bounded by \(x = 0\), \(x = 2\), \(y^2 = 4x\) and \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\), where \(\alpha \in \{0, 1\}\). Then the value(s) of \(F(\alpha) + \frac{8}{3}\sqrt{2}\), when \(\alpha = 0\) and \(\alpha = 1\), is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(2(a^2 - b^2) = c^2\) और \(\lambda = \frac{\sin(X - Y)}{\sin Z}\) है, तो \(n\) के वे संभावित मान जिनके लिए \(\cos(n\pi\lambda) = 0\) है/हैं<br/>
+(B) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\) है, तो \(\frac{a}{b}\) का/के संभावित मान है/हैं<br/>
+(C) \(\mathbb{R}^2\) में, माना मूल बिंदु \(O\) के सापेक्ष \(X, Y\) और \(Z\) के स्थिति सदिश क्रमशः \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) और \(\beta\hat{i} + (1 - \beta)\hat{j}\) हैं। यदि \(\overrightarrow{OX}\) और \(\overrightarrow{OY}\) के बीच के न्यूनकोण के समद्विभाजक से \(Z\) की दूरी \(\frac{3}{\sqrt{2}}\) है, तो \(|\beta|\) का/के संभावित मान है/हैं<br/>
+(D) मान लीजिए \(F(\alpha)\), \(x = 0\), \(x = 2\), \(y^2 = 4x\) और \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\) से घिरे क्षेत्र का क्षेत्रफल दर्शाता है, जहाँ \(\alpha \in \{0, 1\}\) है। तब \(\alpha = 0\) और \(\alpha = 1\) होने पर \(F(\alpha) + \frac{8}{3}\sqrt{2}\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (A) in Column I.</p><p>स्तंभ I की प्रविष्टि (A) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 5, 6\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Triangle sine rule):</strong><br/>By the sine rule, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\). Since \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+Then \(\cos\left(\frac{n\pi}{2}\right) = 0\) holds for odd integers \(n\), which in \(\{1, 2, 3, 5, 6\}\) are \(1, 3, 5\) (P, R, S).<br/>2. <strong>Second entry (Trigonometric equation in triangle):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2(1 - \sin^2 X) - 2 + 4\sin^2 Y = 2\sin X\sin Y\]
+\[2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0 \implies (2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+Since \(\sin X, \sin Y > 0\), we get \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P).<br/>3. <strong>Third entry (Angle bisector distance):</strong><br/>Since \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), the acute angle bisector lies along \(\overrightarrow{OX} + \overrightarrow{OY} = (\sqrt{3} + 1)(\hat{i} + \hat{j})\), i.e., the line \(x - y = 0\). Distance of \(Z(\beta, 1 - \beta)\) from \(x - y = 0\) is:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ or } \beta = -1\]
+Hence \(|\beta| = 1, 2\) (P, Q).<br/>4. <strong>Fourth entry (Bounded area):</strong><br/>For \(\alpha = 0\): \(y = 3\). Between \(y = 2\sqrt{x}\) and \(y = 3\) on \([0, 2]\):
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+For \(\alpha = 1\): \(y = |x - 1| + |x - 2| + x\), which equals \(3 - x\) on \([0, 1]\) and \(1 + x\) on \([1, 2]\). Since \(y \ge 2\sqrt{x}\) on \([0, 2]\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = \frac{5}{2} + \frac{5}{2} - \frac{8}{3}\sqrt{2} = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, R, S); second entry to (P); third entry to (P, Q); and fourth entry to (S, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 5, 6\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (त्रिभुज ज्या नियम):</strong><br/>ज्या नियम से, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\)। चूंकि \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+तब \(\cos\left(\frac{n\pi}{2}\right) = 0\) विषम पूर्णांकों \(n\) के लिए सत्य है, जो \(\{1, 2, 3, 5, 6\}\) में \(1, 3, 5\) (P, R, S) हैं।<br/>2. <strong>द्वितीय प्रविष्टि (त्रिभुज में त्रिकोणमितीय समीकरण):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0\]
+\[(2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+चूंकि \(\sin X, \sin Y > 0\), हमें \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P) प्राप्त होता है।<br/>3. <strong>तृतीय प्रविष्टि (कोण समद्विभाजक से दूरी):</strong><br/>चूंकि \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), न्यूनकोण समद्विभाजक रेखा \(x - y = 0\) के अनुदिश है। \(x - y = 0\) से \(Z(\beta, 1 - \beta)\) की दूरी है:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ या } \beta = -1\]
+अतः \(|\beta| = 1, 2\) (P, Q)।<br/>4. <strong>चतुर्थ प्रविष्टि (परिबद्ध क्षेत्रफल):</strong><br/>\(\alpha = 0\) के लिए: \(y = 3\)। \([0, 2]\) पर \(y = 2\sqrt{x}\) और \(y = 3\) के बीच:
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+\(\alpha = 1\) के लिए: \(y = |x - 1| + |x - 2| + x\), जो \([0, 1]\) पर \(3 - x\) और \([1, 2]\) पर \(1 + x\) है। चूंकि \([0, 2]\) पर \(y \ge 2\sqrt{x}\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, R, S) से; द्वितीय प्रविष्टि (P) से; तृतीय प्रविष्टि (P, Q) से; तथा चतुर्थ प्रविष्टि (S, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:trigonometry-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="33.33333" format="html"><text>P</text></answer><answer fraction="0" format="html"><text>Q</text></answer><answer fraction="33.33333" format="html"><text>R</text></answer><answer fraction="33.33333" format="html"><text>S</text></answer><answer fraction="0" format="html"><text>T</text></answer></question><question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Matching trigonometry, vectors, and area problems to integer values - Row B</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(2(a^2 - b^2) = c^2\) and \(\lambda = \frac{\sin(X - Y)}{\sin Z}\), then possible values of \(n\) for which \(\cos(n\pi\lambda) = 0\) is(are)<br/>
+(B) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\), then possible value(s) of \(\frac{a}{b}\) is(are)<br/>
+(C) In \(\mathbb{R}^2\), let \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) and \(\beta\hat{i} + (1 - \beta)\hat{j}\) be the position vectors of \(X, Y\) and \(Z\) with respect to the origin \(O\), respectively. If the distance of \(Z\) from the bisector of the acute angle of \(\overrightarrow{OX}\) with \(\overrightarrow{OY}\) is \(\frac{3}{\sqrt{2}}\), then possible value(s) of \(|\beta|\) is(are)<br/>
+(D) Suppose that \(F(\alpha)\) denotes the area of the region bounded by \(x = 0\), \(x = 2\), \(y^2 = 4x\) and \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\), where \(\alpha \in \{0, 1\}\). Then the value(s) of \(F(\alpha) + \frac{8}{3}\sqrt{2}\), when \(\alpha = 0\) and \(\alpha = 1\), is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(2(a^2 - b^2) = c^2\) और \(\lambda = \frac{\sin(X - Y)}{\sin Z}\) है, तो \(n\) के वे संभावित मान जिनके लिए \(\cos(n\pi\lambda) = 0\) है/हैं<br/>
+(B) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\) है, तो \(\frac{a}{b}\) का/के संभावित मान है/हैं<br/>
+(C) \(\mathbb{R}^2\) में, माना मूल बिंदु \(O\) के सापेक्ष \(X, Y\) और \(Z\) के स्थिति सदिश क्रमशः \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) और \(\beta\hat{i} + (1 - \beta)\hat{j}\) हैं। यदि \(\overrightarrow{OX}\) और \(\overrightarrow{OY}\) के बीच के न्यूनकोण के समद्विभाजक से \(Z\) की दूरी \(\frac{3}{\sqrt{2}}\) है, तो \(|\beta|\) का/के संभावित मान है/हैं<br/>
+(D) मान लीजिए \(F(\alpha)\), \(x = 0\), \(x = 2\), \(y^2 = 4x\) और \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\) से घिरे क्षेत्र का क्षेत्रफल दर्शाता है, जहाँ \(\alpha \in \{0, 1\}\) है। तब \(\alpha = 0\) और \(\alpha = 1\) होने पर \(F(\alpha) + \frac{8}{3}\sqrt{2}\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (B) in Column I.</p><p>स्तंभ I की प्रविष्टि (B) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 5, 6\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Triangle sine rule):</strong><br/>By the sine rule, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\). Since \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+Then \(\cos\left(\frac{n\pi}{2}\right) = 0\) holds for odd integers \(n\), which in \(\{1, 2, 3, 5, 6\}\) are \(1, 3, 5\) (P, R, S).<br/>2. <strong>Second entry (Trigonometric equation in triangle):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2(1 - \sin^2 X) - 2 + 4\sin^2 Y = 2\sin X\sin Y\]
+\[2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0 \implies (2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+Since \(\sin X, \sin Y > 0\), we get \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P).<br/>3. <strong>Third entry (Angle bisector distance):</strong><br/>Since \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), the acute angle bisector lies along \(\overrightarrow{OX} + \overrightarrow{OY} = (\sqrt{3} + 1)(\hat{i} + \hat{j})\), i.e., the line \(x - y = 0\). Distance of \(Z(\beta, 1 - \beta)\) from \(x - y = 0\) is:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ or } \beta = -1\]
+Hence \(|\beta| = 1, 2\) (P, Q).<br/>4. <strong>Fourth entry (Bounded area):</strong><br/>For \(\alpha = 0\): \(y = 3\). Between \(y = 2\sqrt{x}\) and \(y = 3\) on \([0, 2]\):
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+For \(\alpha = 1\): \(y = |x - 1| + |x - 2| + x\), which equals \(3 - x\) on \([0, 1]\) and \(1 + x\) on \([1, 2]\). Since \(y \ge 2\sqrt{x}\) on \([0, 2]\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = \frac{5}{2} + \frac{5}{2} - \frac{8}{3}\sqrt{2} = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, R, S); second entry to (P); third entry to (P, Q); and fourth entry to (S, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 5, 6\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (त्रिभुज ज्या नियम):</strong><br/>ज्या नियम से, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\)। चूंकि \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+तब \(\cos\left(\frac{n\pi}{2}\right) = 0\) विषम पूर्णांकों \(n\) के लिए सत्य है, जो \(\{1, 2, 3, 5, 6\}\) में \(1, 3, 5\) (P, R, S) हैं।<br/>2. <strong>द्वितीय प्रविष्टि (त्रिभुज में त्रिकोणमितीय समीकरण):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0\]
+\[(2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+चूंकि \(\sin X, \sin Y > 0\), हमें \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P) प्राप्त होता है।<br/>3. <strong>तृतीय प्रविष्टि (कोण समद्विभाजक से दूरी):</strong><br/>चूंकि \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), न्यूनकोण समद्विभाजक रेखा \(x - y = 0\) के अनुदिश है। \(x - y = 0\) से \(Z(\beta, 1 - \beta)\) की दूरी है:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ या } \beta = -1\]
+अतः \(|\beta| = 1, 2\) (P, Q)।<br/>4. <strong>चतुर्थ प्रविष्टि (परिबद्ध क्षेत्रफल):</strong><br/>\(\alpha = 0\) के लिए: \(y = 3\)। \([0, 2]\) पर \(y = 2\sqrt{x}\) और \(y = 3\) के बीच:
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+\(\alpha = 1\) के लिए: \(y = |x - 1| + |x - 2| + x\), जो \([0, 1]\) पर \(3 - x\) और \([1, 2]\) पर \(1 + x\) है। चूंकि \([0, 2]\) पर \(y \ge 2\sqrt{x}\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, R, S) से; द्वितीय प्रविष्टि (P) से; तृतीय प्रविष्टि (P, Q) से; तथा चतुर्थ प्रविष्टि (S, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:trigonometry-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="100" format="html"><text>P</text></answer><answer fraction="0" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="0" format="html"><text>S</text></answer><answer fraction="0" format="html"><text>T</text></answer></question><question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Matching trigonometry, vectors, and area problems to integer values - Row C</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(2(a^2 - b^2) = c^2\) and \(\lambda = \frac{\sin(X - Y)}{\sin Z}\), then possible values of \(n\) for which \(\cos(n\pi\lambda) = 0\) is(are)<br/>
+(B) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\), then possible value(s) of \(\frac{a}{b}\) is(are)<br/>
+(C) In \(\mathbb{R}^2\), let \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) and \(\beta\hat{i} + (1 - \beta)\hat{j}\) be the position vectors of \(X, Y\) and \(Z\) with respect to the origin \(O\), respectively. If the distance of \(Z\) from the bisector of the acute angle of \(\overrightarrow{OX}\) with \(\overrightarrow{OY}\) is \(\frac{3}{\sqrt{2}}\), then possible value(s) of \(|\beta|\) is(are)<br/>
+(D) Suppose that \(F(\alpha)\) denotes the area of the region bounded by \(x = 0\), \(x = 2\), \(y^2 = 4x\) and \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\), where \(\alpha \in \{0, 1\}\). Then the value(s) of \(F(\alpha) + \frac{8}{3}\sqrt{2}\), when \(\alpha = 0\) and \(\alpha = 1\), is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(2(a^2 - b^2) = c^2\) और \(\lambda = \frac{\sin(X - Y)}{\sin Z}\) है, तो \(n\) के वे संभावित मान जिनके लिए \(\cos(n\pi\lambda) = 0\) है/हैं<br/>
+(B) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\) है, तो \(\frac{a}{b}\) का/के संभावित मान है/हैं<br/>
+(C) \(\mathbb{R}^2\) में, माना मूल बिंदु \(O\) के सापेक्ष \(X, Y\) और \(Z\) के स्थिति सदिश क्रमशः \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) और \(\beta\hat{i} + (1 - \beta)\hat{j}\) हैं। यदि \(\overrightarrow{OX}\) और \(\overrightarrow{OY}\) के बीच के न्यूनकोण के समद्विभाजक से \(Z\) की दूरी \(\frac{3}{\sqrt{2}}\) है, तो \(|\beta|\) का/के संभावित मान है/हैं<br/>
+(D) मान लीजिए \(F(\alpha)\), \(x = 0\), \(x = 2\), \(y^2 = 4x\) और \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\) से घिरे क्षेत्र का क्षेत्रफल दर्शाता है, जहाँ \(\alpha \in \{0, 1\}\) है। तब \(\alpha = 0\) और \(\alpha = 1\) होने पर \(F(\alpha) + \frac{8}{3}\sqrt{2}\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (C) in Column I.</p><p>स्तंभ I की प्रविष्टि (C) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 5, 6\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Triangle sine rule):</strong><br/>By the sine rule, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\). Since \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+Then \(\cos\left(\frac{n\pi}{2}\right) = 0\) holds for odd integers \(n\), which in \(\{1, 2, 3, 5, 6\}\) are \(1, 3, 5\) (P, R, S).<br/>2. <strong>Second entry (Trigonometric equation in triangle):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2(1 - \sin^2 X) - 2 + 4\sin^2 Y = 2\sin X\sin Y\]
+\[2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0 \implies (2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+Since \(\sin X, \sin Y > 0\), we get \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P).<br/>3. <strong>Third entry (Angle bisector distance):</strong><br/>Since \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), the acute angle bisector lies along \(\overrightarrow{OX} + \overrightarrow{OY} = (\sqrt{3} + 1)(\hat{i} + \hat{j})\), i.e., the line \(x - y = 0\). Distance of \(Z(\beta, 1 - \beta)\) from \(x - y = 0\) is:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ or } \beta = -1\]
+Hence \(|\beta| = 1, 2\) (P, Q).<br/>4. <strong>Fourth entry (Bounded area):</strong><br/>For \(\alpha = 0\): \(y = 3\). Between \(y = 2\sqrt{x}\) and \(y = 3\) on \([0, 2]\):
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+For \(\alpha = 1\): \(y = |x - 1| + |x - 2| + x\), which equals \(3 - x\) on \([0, 1]\) and \(1 + x\) on \([1, 2]\). Since \(y \ge 2\sqrt{x}\) on \([0, 2]\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = \frac{5}{2} + \frac{5}{2} - \frac{8}{3}\sqrt{2} = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, R, S); second entry to (P); third entry to (P, Q); and fourth entry to (S, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 5, 6\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (त्रिभुज ज्या नियम):</strong><br/>ज्या नियम से, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\)। चूंकि \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+तब \(\cos\left(\frac{n\pi}{2}\right) = 0\) विषम पूर्णांकों \(n\) के लिए सत्य है, जो \(\{1, 2, 3, 5, 6\}\) में \(1, 3, 5\) (P, R, S) हैं।<br/>2. <strong>द्वितीय प्रविष्टि (त्रिभुज में त्रिकोणमितीय समीकरण):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0\]
+\[(2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+चूंकि \(\sin X, \sin Y > 0\), हमें \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P) प्राप्त होता है।<br/>3. <strong>तृतीय प्रविष्टि (कोण समद्विभाजक से दूरी):</strong><br/>चूंकि \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), न्यूनकोण समद्विभाजक रेखा \(x - y = 0\) के अनुदिश है। \(x - y = 0\) से \(Z(\beta, 1 - \beta)\) की दूरी है:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ या } \beta = -1\]
+अतः \(|\beta| = 1, 2\) (P, Q)।<br/>4. <strong>चतुर्थ प्रविष्टि (परिबद्ध क्षेत्रफल):</strong><br/>\(\alpha = 0\) के लिए: \(y = 3\)। \([0, 2]\) पर \(y = 2\sqrt{x}\) और \(y = 3\) के बीच:
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+\(\alpha = 1\) के लिए: \(y = |x - 1| + |x - 2| + x\), जो \([0, 1]\) पर \(3 - x\) और \([1, 2]\) पर \(1 + x\) है। चूंकि \([0, 2]\) पर \(y \ge 2\sqrt{x}\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, R, S) से; द्वितीय प्रविष्टि (P) से; तृतीय प्रविष्टि (P, Q) से; तथा चतुर्थ प्रविष्टि (S, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:trigonometry-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="50" format="html"><text>P</text></answer><answer fraction="50" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="0" format="html"><text>S</text></answer><answer fraction="0" format="html"><text>T</text></answer></question><question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Matching trigonometry, vectors, and area problems to integer values - Row D</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the entries in Column I with the appropriate entries in Column II.</p>
+<p><strong>Column I</strong><br/>
+(A) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(2(a^2 - b^2) = c^2\) and \(\lambda = \frac{\sin(X - Y)}{\sin Z}\), then possible values of \(n\) for which \(\cos(n\pi\lambda) = 0\) is(are)<br/>
+(B) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\), then possible value(s) of \(\frac{a}{b}\) is(are)<br/>
+(C) In \(\mathbb{R}^2\), let \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) and \(\beta\hat{i} + (1 - \beta)\hat{j}\) be the position vectors of \(X, Y\) and \(Z\) with respect to the origin \(O\), respectively. If the distance of \(Z\) from the bisector of the acute angle of \(\overrightarrow{OX}\) with \(\overrightarrow{OY}\) is \(\frac{3}{\sqrt{2}}\), then possible value(s) of \(|\beta|\) is(are)<br/>
+(D) Suppose that \(F(\alpha)\) denotes the area of the region bounded by \(x = 0\), \(x = 2\), \(y^2 = 4x\) and \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\), where \(\alpha \in \{0, 1\}\). Then the value(s) of \(F(\alpha) + \frac{8}{3}\sqrt{2}\), when \(\alpha = 0\) and \(\alpha = 1\), is(are)</p>
+<p><strong>Column II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p><hr/><p>स्तंभ I की प्रविष्टियों का स्तंभ II की उपयुक्त प्रविष्टियों से मिलान कीजिए।</p>
+<p><strong>स्तंभ I</strong><br/>
+(A) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(2(a^2 - b^2) = c^2\) और \(\lambda = \frac{\sin(X - Y)}{\sin Z}\) है, तो \(n\) के वे संभावित मान जिनके लिए \(\cos(n\pi\lambda) = 0\) है/हैं<br/>
+(B) त्रिभुज \(\Delta XYZ\) में, माना \(a, b\) और \(c\) क्रमशः कोणों \(X, Y\) और \(Z\) की सम्मुख भुजाओं की लंबाइयाँ हैं। यदि \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\) है, तो \(\frac{a}{b}\) का/के संभावित मान है/हैं<br/>
+(C) \(\mathbb{R}^2\) में, माना मूल बिंदु \(O\) के सापेक्ष \(X, Y\) और \(Z\) के स्थिति सदिश क्रमशः \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) और \(\beta\hat{i} + (1 - \beta)\hat{j}\) हैं। यदि \(\overrightarrow{OX}\) और \(\overrightarrow{OY}\) के बीच के न्यूनकोण के समद्विभाजक से \(Z\) की दूरी \(\frac{3}{\sqrt{2}}\) है, तो \(|\beta|\) का/के संभावित मान है/हैं<br/>
+(D) मान लीजिए \(F(\alpha)\), \(x = 0\), \(x = 2\), \(y^2 = 4x\) और \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\) से घिरे क्षेत्र का क्षेत्रफल दर्शाता है, जहाँ \(\alpha \in \{0, 1\}\) है। तब \(\alpha = 0\) और \(\alpha = 1\) होने पर \(F(\alpha) + \frac{8}{3}\sqrt{2}\) का/के मान है/हैं</p>
+<p><strong>स्तंभ II</strong><br/>
+(P) \(1\)<br/>
+(Q) \(2\)<br/>
+(R) \(3\)<br/>
+(S) \(5\)<br/>
+(T) \(6\)</p>]]><![CDATA[<p>Select all matches in Column II for entry (D) in Column I.</p><p>स्तंभ I की प्रविष्टि (D) के लिए स्तंभ II के सभी संगत विकल्प चुनें।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems whose integer solutions lie in \(\{1, 2, 3, 5, 6\}\).</p>
+<p><strong>Step 2: Step-by-Step Working</strong><br/>1. <strong>First entry (Triangle sine rule):</strong><br/>By the sine rule, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\). Since \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+Then \(\cos\left(\frac{n\pi}{2}\right) = 0\) holds for odd integers \(n\), which in \(\{1, 2, 3, 5, 6\}\) are \(1, 3, 5\) (P, R, S).<br/>2. <strong>Second entry (Trigonometric equation in triangle):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2(1 - \sin^2 X) - 2 + 4\sin^2 Y = 2\sin X\sin Y\]
+\[2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0 \implies (2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+Since \(\sin X, \sin Y > 0\), we get \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P).<br/>3. <strong>Third entry (Angle bisector distance):</strong><br/>Since \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), the acute angle bisector lies along \(\overrightarrow{OX} + \overrightarrow{OY} = (\sqrt{3} + 1)(\hat{i} + \hat{j})\), i.e., the line \(x - y = 0\). Distance of \(Z(\beta, 1 - \beta)\) from \(x - y = 0\) is:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ or } \beta = -1\]
+Hence \(|\beta| = 1, 2\) (P, Q).<br/>4. <strong>Fourth entry (Bounded area):</strong><br/>For \(\alpha = 0\): \(y = 3\). Between \(y = 2\sqrt{x}\) and \(y = 3\) on \([0, 2]\):
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+For \(\alpha = 1\): \(y = |x - 1| + |x - 2| + x\), which equals \(3 - x\) on \([0, 1]\) and \(1 + x\) on \([1, 2]\). Since \(y \ge 2\sqrt{x}\) on \([0, 2]\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = \frac{5}{2} + \frac{5}{2} - \frac{8}{3}\sqrt{2} = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The matches are: first entry to (P, R, S); second entry to (P); third entry to (P, Q); and fourth entry to (S, T).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चार स्वतंत्र समस्याएँ जिनके पूर्णांक हल \(\{1, 2, 3, 5, 6\}\) में स्थित हैं।</p>
+<p><strong>चरण 2: चरण-दर-चरण गणना</strong><br/>1. <strong>प्रथम प्रविष्टि (त्रिभुज ज्या नियम):</strong><br/>ज्या नियम से, \(2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X - Y)\sin(X + Y) = \sin^2 Z\)। चूंकि \(\sin(X + Y) = \sin Z \neq 0\):
+\[2\sin(X - Y) = \sin Z \implies \lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\]
+तब \(\cos\left(\frac{n\pi}{2}\right) = 0\) विषम पूर्णांकों \(n\) के लिए सत्य है, जो \(\{1, 2, 3, 5, 6\}\) में \(1, 3, 5\) (P, R, S) हैं।<br/>2. <strong>द्वितीय प्रविष्टि (त्रिभुज में त्रिकोणमितीय समीकरण):</strong><br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0\]
+\[(2\sin Y + \sin X)(\sin Y - \sin X) = 0\]
+चूंकि \(\sin X, \sin Y > 0\), हमें \(\sin X = \sin Y \implies \frac{a}{b} = 1\) (P) प्राप्त होता है।<br/>3. <strong>तृतीय प्रविष्टि (कोण समद्विभाजक से दूरी):</strong><br/>चूंकि \(|\overrightarrow{OX}| = |\overrightarrow{OY}| = 2\), न्यूनकोण समद्विभाजक रेखा \(x - y = 0\) के अनुदिश है। \(x - y = 0\) से \(Z(\beta, 1 - \beta)\) की दूरी है:
+\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ या } \beta = -1\]
+अतः \(|\beta| = 1, 2\) (P, Q)।<br/>4. <strong>चतुर्थ प्रविष्टि (परिबद्ध क्षेत्रफल):</strong><br/>\(\alpha = 0\) के लिए: \(y = 3\)। \([0, 2]\) पर \(y = 2\sqrt{x}\) और \(y = 3\) के बीच:
+\[F(0) = \int_{0}^{2}(3 - 2\sqrt{x})\,dx = 6 - \frac{8}{3}\sqrt{2} \implies F(0) + \frac{8}{3}\sqrt{2} = 6 \text{ (T)}\]
+\(\alpha = 1\) के लिए: \(y = |x - 1| + |x - 2| + x\), जो \([0, 1]\) पर \(3 - x\) और \([1, 2]\) पर \(1 + x\) है। चूंकि \([0, 2]\) पर \(y \ge 2\sqrt{x}\):
+\[F(1) = \int_{0}^{1}(3 - x)\,dx + \int_{1}^{2}(1 + x)\,dx - \int_{0}^{2}2\sqrt{x}\,dx = 5 - \frac{8}{3}\sqrt{2} \implies F(1) + \frac{8}{3}\sqrt{2} = 5 \text{ (S)}\]</p>
+<p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: प्रथम प्रविष्टि (P, R, S) से; द्वितीय प्रविष्टि (P) से; तृतीय प्रविष्टि (P, Q) से; तथा चतुर्थ प्रविष्टि (S, T) से।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>false</shuffleanswers>
+    
+    
+    
+    
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:trigonometry-and-calculus</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  <single>false</single><answernumbering>none</answernumbering><partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><answer fraction="0" format="html"><text>P</text></answer><answer fraction="0" format="html"><text>Q</text></answer><answer fraction="0" format="html"><text>R</text></answer><answer fraction="50" format="html"><text>S</text></answer><answer fraction="50" format="html"><text>T</text></answer></question>
+</quiz>

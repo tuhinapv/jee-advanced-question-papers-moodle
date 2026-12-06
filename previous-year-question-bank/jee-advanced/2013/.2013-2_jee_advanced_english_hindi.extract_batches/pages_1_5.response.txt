@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2013_SECTION1_MCQ_Q01 - Error in d using Bragg relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Using the expression \(2d \sin \theta = \lambda\), one calculates the values of \(d\) by measuring the corresponding angles \(\theta\) in the range \(0\) to \(90^\circ\). The wavelength \(\lambda\) is exactly known and the error in \(\theta\) is constant for all values of \(\theta\). As \(\theta\) increases from \(0^\circ\),</p><hr/><p>व्यंजक \(2d \sin \theta = \lambda\) का उपयोग करते हुए हम \(\theta\) को माप कर \(d\) का मान जानना चाहते हैं। \(\theta\) का मान \(0\) व \(90^\circ\) के बीच में है। तरंग दैर्घ्य \(\lambda\) का मान हमें परिशुद्धतः ज्ञात है तथा \(\theta\) के मापने में त्रुटि, \(\theta\) के सभी मानों के लिए समान है। जैसे \(\theta\) का मान \(0^\circ\) से बढ़ता है तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the relation \(2d \sin \theta = \lambda\) for \(\theta \in (0^\circ, 90^\circ)\). The wavelength \(\lambda\) is known exactly (\(\Delta \lambda = 0\)), and the absolute error in measuring the angle \(\theta\), denoted by \(\Delta \theta\), is constant for all values of \(\theta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We treat \(\Delta \theta\) as a small positive error and determine the magnitudes of the absolute error \(\Delta d\) and the fractional error \(\frac{\Delta d}{d}\) using differential approximation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Rearranging the given relation gives \(d = \frac{\lambda}{2 \sin \theta}\). Taking the natural logarithm on both sides:<br/>\(\ln d = \ln \left(\frac{\lambda}{2}\right) - \ln(\sin \theta)\)<br/>Differentiating both sides to find the magnitude of fractional error:<br/>\(\frac{\Delta d}{d} = \left| -\frac{\cos \theta}{\sin \theta} \right| \Delta \theta = \cot \theta \, \Delta \theta\)<br/>The absolute error in \(d\) is:<br/>\(\Delta d = d \cot \theta \, \Delta \theta = \frac{\lambda \cos \theta}{2 \sin^2 \theta} \Delta \theta\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>As \(\theta\) increases from \(0^\circ\) to \(90^\circ\):<br/>1. \(\sin \theta\) increases from \(0\) to \(1\), while \(\cos \theta\) decreases from \(1\) to \(0\).<br/>2. Consequently, \(\cot \theta = \frac{\cos \theta}{\sin \theta}\) decreases monotonically.<br/>3. Since \(\Delta \theta\) is constant, the fractional error \(\frac{\Delta d}{d} = \cot \theta \, \Delta \theta\) decreases.<br/>4. Similarly, in the expression for absolute error \(\Delta d = \frac{\lambda \cos \theta}{2 \sin^2 \theta} \Delta \theta\), the numerator decreases and the denominator increases, so the absolute error \(\Delta d\) also decreases.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>As \(\theta \to 90^\circ\), \(\cot \theta \to 0\), so both the fractional error and absolute error decrease and approach zero. Thus, as \(\theta\) increases from \(0^\circ\), the fractional error in \(d\) decreases.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हमें \(\theta \in (0^\circ, 90^\circ)\) के लिए संबंध \(2d \sin \theta = \lambda\) दिया गया है। तरंग दैर्घ्य \(\lambda\) परिशुद्धतः ज्ञात है (\(\Delta \lambda = 0\)), तथा कोण \(\theta\) के मापन में निरपेक्ष त्रुटि \(\Delta \theta\) सभी \(\theta\) मानों के लिए स्थिर है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हम \(\Delta \theta\) को एक लघु धनात्मक त्रुटि मानते हैं और अवकलन सन्निकटन का उपयोग करके निरपेक्ष त्रुटि \(\Delta d\) तथा भिन्नात्मक त्रुटि \(\frac{\Delta d}{d}\) के परिमाण ज्ञात करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दिए गए संबंध को पुनर्व्यवस्थित करने पर \(d = \frac{\lambda}{2 \sin \theta}\) प्राप्त होता है। दोनों पक्षों का प्राकृतिक लघुगणक लेने पर:<br/>\(\ln d = \ln \left(\frac{\lambda}{2}\right) - \ln(\sin \theta)\)<br/>भिन्नात्मक त्रुटि का परिमाण ज्ञात करने के लिए दोनों पक्षों का अवकलन करने पर:<br/>\(\frac{\Delta d}{d} = \left| -\frac{\cos \theta}{\sin \theta} \right| \Delta \theta = \cot \theta \, \Delta \theta\)<br/>\(d\) में निरपेक्ष त्रुटि:<br/>\(\Delta d = d \cot \theta \, \Delta \theta = \frac{\lambda \cos \theta}{2 \sin^2 \theta} \Delta \theta\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>जैसे ही \(\theta\) का मान \(0^\circ\) से \(90^\circ\) तक बढ़ता है:<br/>1. \(\sin \theta\) का मान \(0\) से \(1\) तक बढ़ता है, जबकि \(\cos \theta\) का मान \(1\) से \(0\) तक घटता है।<br/>2. परिणामस्वरूप, \(\cot \theta = \frac{\cos \theta}{\sin \theta}\) एकदिष्ट रूप से घटता है।<br/>3. चूँकि \(\Delta \theta\) स्थिर है, इसलिए भिन्नात्मक त्रुटि \(\frac{\Delta d}{d} = \cot \theta \, \Delta \theta\) घटती है।<br/>4. इसी प्रकार, निरपेक्ष त्रुटि \(\Delta d = \frac{\lambda \cos \theta}{2 \sin^2 \theta} \Delta \theta\) में अंश घटता है और हर बढ़ता है, इसलिए निरपेक्ष त्रुटि \(\Delta d\) भी घटती है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>जैसे \(\theta \to 90^\circ\), \(\cot \theta \to 0\), अतः भिन्नात्मक त्रुटि और निरपेक्ष त्रुटि दोनों घटकर शून्य की ओर अग्रसर होती हैं। इसलिए, जैसे \(\theta\) का मान \(0^\circ\) से बढ़ता है, \(d\) में भिन्नात्मक त्रुटि घटती है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the absolute error in \(d\) remains constant.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the absolute error in \(d\) increases.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the fractional error in \(d\) remains constant.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>the fractional error in \(d\) decreases.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2013_SECTION1_MCQ_Q02 - Electrostatic field in overlapping charged spheres</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two non-conducting spheres of radii \(R_1\) and \(R_2\) and carrying uniform volume charge densities \(+\rho\) and \(-\rho\), respectively, are placed such that they partially overlap, as shown in the figure. At all points in the overlapping region,</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Overlapping spheres with uniform volume charge densities" /></p><hr/><p>दो अचालक \(R_1\) तथा \(R_2\) त्रिज्या वाले गोलों को क्रमशः \(+\rho\) व \(-\rho\) एकसमान आयतन आवेश घनत्व से आवेशित किया गया है। इन गोलों को चित्र में दर्शाए अनुसार इस प्रकार जोड़ कर रखा गया है कि वे आंशिक रूप से अतिछादित हैं। अतिछादित क्षेत्र के प्रत्येक बिंदु पर</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two non-conducting spheres of radii \(R_1\) and \(R_2\) carry uniform volume charge densities \(+\rho\) and \(-\rho\), respectively. They overlap partially, and we consider any point \(P\) inside the overlapping region.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(O_1\) be the center of the sphere with charge density \(+\rho\) and \(O_2\) be the center of the sphere with charge density \(-\rho\). Let \(\vec{r}_1 = \overrightarrow{O_1 P}\) and \(\vec{r}_2 = \overrightarrow{O_2 P}\) be the position vectors of point \(P\) relative to \(O_1\) and \(O_2\), respectively. By the principle of superposition, the net electric field at \(P\) is the vector sum of the fields due to each sphere individually.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inside a uniformly charged non-conducting sphere of volume charge density \(\rho_0\), the electrostatic field at a position \(\vec{r}\) from its center is given by Gauss's law as:<br/>\(\vec{E} = \frac{\rho_0 \vec{r}}{3 \varepsilon_0}\)<br/>The potential difference between two points is related to the electric field by \(dV = -\vec{E} \cdot d\vec{r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At point \(P\) in the overlapping region:<br/>Electric field due to the sphere with charge density \(+\rho\): \(\vec{E}_1 = \frac{+\rho \vec{r}_1}{3 \varepsilon_0}\)<br/>Electric field due to the sphere with charge density \(-\rho\): \(\vec{E}_2 = \frac{-\rho \vec{r}_2}{3 \varepsilon_0}\)<br/>Net electrostatic field at \(P\):<br/>\(\vec{E} = \vec{E}_1 + \vec{E}_2 = \frac{\rho}{3 \varepsilon_0} (\vec{r}_1 - \vec{r}_2)\)<br/>From vector addition in triangle \(O_1 O_2 P\), \(\vec{r}_1 - \vec{r}_2 = \overrightarrow{O_1 P} - \overrightarrow{O_2 P} = \overrightarrow{O_1 O_2}\).<br/>Therefore:<br/>\(\vec{E} = \frac{\rho}{3 \varepsilon_0} \overrightarrow{O_1 O_2}\)<br/>Since \(\overrightarrow{O_1 O_2}\) is a fixed non-zero vector connecting the two centers, \(\vec{E}\) is independent of the position of \(P\) within the overlapping region.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(\vec{E}\) is a constant non-zero vector throughout the overlapping region, the electrostatic field is not zero and the electrostatic potential varies linearly along \(\overrightarrow{O_1 O_2}\) (so potential is not constant). However, the electrostatic field is constant in magnitude and has the same direction at all points in the overlapping region.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(R_1\) और \(R_2\) त्रिज्या वाले दो अचालक गोलों पर क्रमशः \(+\rho\) और \(-\rho\) एकसमान आयतन आवेश घनत्व है। वे आंशिक रूप से अतिछादित हैं, और हम अतिछादित क्षेत्र के भीतर किसी भी बिंदु \(P\) पर विचार करते हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>माना \(+\rho\) आवेश घनत्व वाले गोले का केंद्र \(O_1\) है तथा \(-\rho\) आवेश घनत्व वाले गोले का केंद्र \(O_2\) है। माना \(O_1\) और \(O_2\) के सापेक्ष बिंदु \(P\) के स्थिति सदिश क्रमशः \(\vec{r}_1 = \overrightarrow{O_1 P}\) और \(\vec{r}_2 = \overrightarrow{O_2 P}\) हैं। अध्यारोपण के सिद्धांत के अनुसार, \(P\) पर परिणामी वैद्युत क्षेत्र प्रत्येक गोले के कारण उत्पन्न क्षेत्रों का सदिश योग होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\rho_0\) आयतन आवेश घनत्व वाले एकसमान आवेशित अचालक गोले के भीतर उसके केंद्र से \(\vec{r}\) स्थिति पर स्थिर वैद्युत क्षेत्र गॉस के नियम से दिया जाता है:<br/>\(\vec{E} = \frac{\rho_0 \vec{r}}{3 \varepsilon_0}\)<br/>दो बिंदुओं के बीच विभवांतर \(dV = -\vec{E} \cdot d\vec{r}\) द्वारा वैद्युत क्षेत्र से संबंधित होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अतिछादित क्षेत्र में स्थित बिंदु \(P\) पर:<br/>\(+\rho\) आवेश घनत्व वाले गोले के कारण वैद्युत क्षेत्र: \(\vec{E}_1 = \frac{+\rho \vec{r}_1}{3 \varepsilon_0}\)<br/>\(-\rho\) आवेश घनत्व वाले गोले के कारण वैद्युत क्षेत्र: \(\vec{E}_2 = \frac{-\rho \vec{r}_2}{3 \varepsilon_0}\)<br/>\(P\) पर परिणामी स्थिर वैद्युत क्षेत्र:<br/>\(\vec{E} = \vec{E}_1 + \vec{E}_2 = \frac{\rho}{3 \varepsilon_0} (\vec{r}_1 - \vec{r}_2)\)<br/>त्रिभुज \(O_1 O_2 P\) में सदिश योग से, \(\vec{r}_1 - \vec{r}_2 = \overrightarrow{O_1 P} - \overrightarrow{O_2 P} = \overrightarrow{O_1 O_2}\)।<br/>अतः:<br/>\(\vec{E} = \frac{\rho}{3 \varepsilon_0} \overrightarrow{O_1 O_2}\)<br/>चूँकि \(\overrightarrow{O_1 O_2}\) दोनों केंद्रों को जोड़ने वाला एक निश्चित अशून्य सदिश है, इसलिए अतिछादित क्षेत्र के भीतर \(\vec{E}\) बिंदु \(P\) की स्थिति से स्वतंत्र है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूँकि पूरे अतिछादित क्षेत्र में \(\vec{E}\) एक नियत अशून्य सदिश है, इसलिए स्थिर वैद्युत क्षेत्र शून्य नहीं है और स्थिर वैद्युत विभव \(\overrightarrow{O_1 O_2}\) के अनुदिश रैखिक रूप से परिवर्तित होता है (अतः विभव अचर नहीं है)। हालांकि, अतिछादित क्षेत्र के प्रत्येक बिंदु पर स्थिर वैद्युत क्षेत्र का परिमाण अचर है और उसकी दिशा एकसमान है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the electrostatic field is zero.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the electrostatic potential is constant.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the electrostatic field is constant in magnitude.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the electrostatic field has same direction.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2013_SECTION1_MCQ_Q03 - Specific heat capacity vs temperature graph</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The figure below shows the variation of specific heat capacity (\(C\)) of a solid as a function of temperature (\(T\)). The temperature is increased continuously from \(0\) to \(500\text{ K}\) at a constant rate. Ignoring any volume change, the following statement(s) is (are) correct to a reasonable approximation.</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Graph of specific heat capacity C versus temperature T" /></p><hr/><p>चित्र में किसी ठोस की विशिष्ट ऊष्मा धारिता (\(C\)) का तापमान (\(T\)) पर निर्भरता को दर्शाया गया है। तापमान में \(0\) से \(500\text{ K}\) तक समान दर से संतत वृद्धि होती है। मान कर कि आयतन में परिवर्तन उपेक्षनीय है, निम्न प्रकाशन में कौन सा (से) तर्कसंगत सन्निकट सही है (हैं) ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A graph of specific heat capacity \(C\) versus absolute temperature \(T\) from \(0\text{ K}\) to \(500\text{ K}\) is provided. The temperature increases at a constant rate \(\frac{dT}{dt} = \text{constant}\), and volume change is negligible.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m\) be the mass of the solid. Since volume change is ignored, the heat absorbed is \(dQ = m C \, dT\). The rate of heat absorption is \(\frac{dQ}{dt} = m C \frac{dT}{dt}\). Because \(m\) and \(\frac{dT}{dt}\) are positive constants, \(\frac{dQ}{dt} \propto C\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Rate of heat absorption: \(\frac{dQ}{dt} = m \left(\frac{dT}{dt}\right) C(T)\).<br/>2. Total heat absorbed between temperatures \(T_1\) and \(T_2\): \(Q = m \int_{T_1}^{T_2} C(T) \, dT\), which is proportional to the area under the \(C\)-\(T\) curve between \(T_1\) and \(T_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- In the range \(0\text{–}100\text{ K}\): From the graph, \(C\) rises from \(0\) nearly linearly with \(T\) to a reasonable approximation. Since \(\frac{dQ}{dt} \propto C\), the rate at which heat is absorbed varies linearly with temperature \(T\) to a reasonable approximation.<br/>- Comparing \(0\text{–}100\text{ K}\) and \(400\text{–}500\text{ K}\): The values of \(C\) in \(0\text{–}100\text{ K}\) are much smaller than the nearly constant saturation value of \(C\) in \(400\text{–}500\text{ K}\). Therefore, the area under the curve from \(0\text{–}100\text{ K}\) is less than that from \(400\text{–}500\text{ K}\), meaning less heat is absorbed in \(0\text{–}100\text{ K}\) than in \(400\text{–}500\text{ K}\).<br/>- In the range \(400\text{–}500\text{ K}\): The graph is practically flat (horizontal), indicating \(C\) is constant. Thus, there is no change in the rate of heat absorption in this range.<br/>- In the range \(200\text{–}300\text{ K}\): The curve is still rising with \(T\) (\(\frac{dC}{dT} &gt; 0\)), so \(C\) increases and hence the rate of heat absorption increases in the range \(200\text{–}300\text{ K}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four physical conclusions follow directly from \(\frac{dQ}{dt} \propto C\) and \(Q \propto \int C \, dT\) (noting that in the \(0\text{–}100\text{ K}\) region, the linear approximation holds reasonably well, while the remaining three statements hold strictly from the graph).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(0\text{ K}\) से \(500\text{ K}\) तक विशिष्ट ऊष्मा धारिता \(C\) बनाम परम तापमान \(T\) का एक ग्राफ दिया गया है। तापमान एक स्थिर दर \(\frac{dT}{dt} = \text{नियतांक}\) से बढ़ता है, और आयतन परिवर्तन उपेक्षणीय है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>माना ठोस का द्रव्यमान \(m\) है। चूँकि आयतन परिवर्तन को अनदेखा किया गया है, अवशोषित ऊष्मा \(dQ = m C \, dT\) है। ऊष्मा अवशोषण की दर \(\frac{dQ}{dt} = m C \frac{dT}{dt}\) है। चूँकि \(m\) और \(\frac{dT}{dt}\) धनात्मक नियतांक हैं, इसलिए \(\frac{dQ}{dt} \propto C\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. ऊष्मा अवशोषण की दर: \(\frac{dQ}{dt} = m \left(\frac{dT}{dt}\right) C(T)\)<br/>2. तापमान \(T_1\) और \(T_2\) के बीच अवशोषित कुल ऊष्मा: \(Q = m \int_{T_1}^{T_2} C(T) \, dT\), जो \(T_1\) और \(T_2\) के बीच \(C\)-\(T\) वक्र के नीचे के क्षेत्रफल के समानुपाती होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- \(0\text{–}100\text{ K}\) के बीच: ग्राफ से, \(C\) तर्कसंगत सन्निकट के साथ \(0\) से \(T\) के साथ लगभग रैखिक रूप से बढ़ता है। चूँकि \(\frac{dQ}{dt} \propto C\), इसलिए अवशोषित ऊष्मा की दर तापमान \(T\) पर रैखिक आश्रितता दिखाती है।<br/>- \(0\text{–}100\text{ K}\) और \(400\text{–}500\text{ K}\) की तुलना: \(0\text{–}100\text{ K}\) में \(C\) का मान \(400\text{–}500\text{ K}\) में \(C\) के लगभग स्थिर संतृप्त मान से बहुत कम है। अतः \(0\text{–}100\text{ K}\) के बीच वक्र के नीचे का क्षेत्रफल \(400\text{–}500\text{ K}\) की तुलना में कम है, जिसका अर्थ है कि \(0\text{–}100\text{ K}\) में अवशोषित ऊष्मा कम है।<br/>- \(400\text{–}500\text{ K}\) के बीच: ग्राफ व्यावहारिक रूप से क्षैतिज (सपाट) है, जो दर्शाता है कि \(C\) स्थिर है। इस प्रकार, इस अंतराल में अवशोषित ऊष्मा की दर अपरिवर्तित रहती है।<br/>- \(200\text{–}300\text{ K}\) के बीच: वक्र अभी भी \(T\) के साथ बढ़ रहा है (\(\frac{dC}{dT} &gt; 0\)), इसलिए \(C\) बढ़ता है और परिणामस्वरूप ऊष्मा अवशोषण की दर बढ़ रही है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>सभी निष्कर्ष सीधे \(\frac{dQ}{dt} \propto C\) और \(Q \propto \int C \, dT\) से प्राप्त होते हैं (ध्यान दें कि \(0\text{–}100\text{ K}\) क्षेत्र में रैखिक सन्निकटन तर्कसंगत रूप से लागू होता है, जबकि अन्य तीन कथन ग्राफ से स्पष्ट रूप से सत्य हैं)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the rate at which heat is absorbed in the range \(0\text{-}100\text{ K}\) varies linearly with temperature \(T\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>heat absorbed in increasing the temperature from \(0\text{-}100\text{ K}\) is less than the heat required for increasing the temperature from \(400\text{-}500\text{ K}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>there is no change in the rate of heat absorption in the range \(400\text{-}500\text{ K}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the rate of heat absorption increases in the range \(200\text{-}300\text{ K}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2013_SECTION1_MCQ_Q04 - Possible wavelengths on de-excitation of hydrogen-like atom</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The radius of the orbit of an electron in a Hydrogen-like atom is \(4.5 a_0\), where \(a_0\) is the Bohr radius. Its orbital angular momentum is \(\frac{3h}{2\pi}\). It is given that \(h\) is Planck constant and \(R\) is Rydberg constant. The possible wavelength(s), when the atom de-excites, is (are)</p><hr/><p>एक हाइड्रोजन-समान परमाणु के इलेक्ट्रॉन कक्ष की त्रिज्या \(4.5 a_0\) है जहाँ \(a_0\) बोर त्रिज्या है। इस इलेक्ट्रॉन का कक्षीय कोणीय संवेग \(\frac{3h}{2\pi}\) है। दिया है कि \(h\) प्लांक नियतांक व \(R\) रिडबर्ग नियतांक है। परमाणु के व्युत्पन्न होने पर उत्सर्जित विकिरण के तरंगदैर्ध्य की संभावनाएँ हैं</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the electron's orbit in a Hydrogen-like atom: \(r_n = 4.5 a_0 = \frac{9}{2} a_0\).<br/>Orbital angular momentum: \(L = \frac{3h}{2\pi}\).<br/>Constants given: Bohr radius \(a_0\), Planck constant \(h\), and Rydberg constant \(R\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We apply the Bohr model for a Hydrogen-like atom of atomic number \(Z\). During de-excitation from initial state \(n_i\) to any lower final state \(n_f &lt; n_i\), a photon of wavelength \(\lambda\) is emitted.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quantization of angular momentum: \(L = \frac{nh}{2\pi}\).<br/>2. Radius of the \(n\)-th Bohr orbit: \(r_n = \frac{n^2 a_0}{Z}\).<br/>3. Rydberg formula for emitted wavelength: \(\frac{1}{\lambda} = R Z^2 \left( \frac{1}{n_f^2} - \frac{1}{n_i^2} \right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the angular momentum relation:<br/>\(\frac{nh}{2\pi} = \frac{3h}{2\pi} \implies n = 3\).<br/>Substituting \(n = 3\) and \(r_3 = \frac{9}{2} a_0\) into the orbit radius formula:<br/>\(\frac{9}{2} a_0 = \frac{3^2 a_0}{Z} \implies \frac{9}{2} = \frac{9}{Z} \implies Z = 2\).<br/>Now, when the atom de-excites from \(n_i = 3\), the possible transitions are:<br/>1. \(n_i = 3 \to n_f = 1\):<br/>\(\frac{1}{\lambda_1} = R (2)^2 \left( \frac{1}{1^2} - \frac{1}{3^2} \right) = 4R \left( 1 - \frac{1}{9} \right) = \frac{32R}{9} \implies \lambda_1 = \frac{9}{32R}\).<br/>2. \(n_i = 3 \to n_f = 2\):<br/>\(\frac{1}{\lambda_2} = R (2)^2 \left( \frac{1}{2^2} - \frac{1}{3^2} \right) = 4R \left( \frac{1}{4} - \frac{1}{9} \right) = 4R \left( \frac{5}{36} \right) = \frac{5R}{9} \implies \lambda_2 = \frac{9}{5R}\).<br/>3. Subsequent transition \(n_i = 2 \to n_f = 1\):<br/>\(\frac{1}{\lambda_3} = R (2)^2 \left( \frac{1}{1^2} - \frac{1}{2^2} \right) = 4R \left( \frac{3}{4} \right) = 3R \implies \lambda_3 = \frac{1}{3R}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(R\) has units of \(\text{m}^{-1}\), so \(\frac{1}{R}\) has units of length. Among the possible emitted wavelengths \(\frac{9}{32R}\), \(\frac{9}{5R}\), and \(\frac{1}{3R}\), the values \(\frac{9}{32R}\) and \(\frac{9}{5R}\) are valid de-excitation wavelengths.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>एक हाइड्रोजन-समान परमाणु में इलेक्ट्रॉन कक्ष की त्रिज्या: \(r_n = 4.5 a_0 = \frac{9}{2} a_0\)।<br/>कक्षीय कोणीय संवेग: \(L = \frac{3h}{2\pi}\)।<br/>दिए गए नियतांक: बोर त्रिज्या \(a_0\), प्लांक नियतांक \(h\), और रिडबर्ग नियतांक \(R\)।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हम परमाणु क्रमांक \(Z\) वाले हाइड्रोजन-समान परमाणु के लिए बोर मॉडल का उपयोग करते हैं। प्रारंभिक अवस्था \(n_i\) से किसी निचली अंतिम अवस्था \(n_f &lt; n_i\) में व्युत्पन्न (de-excite) होने पर \(\lambda\) तरंगदैर्घ्य का फोटॉन उत्सर्जित होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. कोणीय संवेग का क्वांटमीकरण: \(L = \frac{nh}{2\pi}\)।<br/>2. \(n\)-वें बोर कक्ष की त्रिज्या: \(r_n = \frac{n^2 a_0}{Z}\)।<br/>3. उत्सर्जित तरंगदैर्घ्य के लिए रिडबर्ग सूत्र: \(\frac{1}{\lambda} = R Z^2 \left( \frac{1}{n_f^2} - \frac{1}{n_i^2} \right)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>कोणीय संवेग के संबंध से:<br/>\(\frac{nh}{2\pi} = \frac{3h}{2\pi} \implies n = 3\)।<br/>कक्ष की त्रिज्या के सूत्र में \(n = 3\) और \(r_3 = \frac{9}{2} a_0\) रखने पर:<br/>\(\frac{9}{2} a_0 = \frac{3^2 a_0}{Z} \implies \frac{9}{2} = \frac{9}{Z} \implies Z = 2\)।<br/>अब, जब परमाणु \(n_i = 3\) से व्युत्पन्न होता है, तो संभावित संक्रमण हैं:<br/>1. \(n_i = 3 \to n_f = 1\):<br/>\(\frac{1}{\lambda_1} = R (2)^2 \left( \frac{1}{1^2} - \frac{1}{3^2} \right) = 4R \left( 1 - \frac{1}{9} \right) = \frac{32R}{9} \implies \lambda_1 = \frac{9}{32R}\)।<br/>2. \(n_i = 3 \to n_f = 2\):<br/>\(\frac{1}{\lambda_2} = R (2)^2 \left( \frac{1}{2^2} - \frac{1}{3^2} \right) = 4R \left( \frac{1}{4} - \frac{1}{9} \right) = 4R \left( \frac{5}{36} \right) = \frac{5R}{9} \implies \lambda_2 = \frac{9}{5R}\)।<br/>3. अनुवर्ती संक्रमण \(n_i = 2 \to n_f = 1\):<br/>\(\frac{1}{\lambda_3} = R (2)^2 \left( \frac{1}{1^2} - \frac{1}{2^2} \right) = 4R \left( \frac{3}{4} \right) = 3R \implies \lambda_3 = \frac{1}{3R}\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>विमाओं की जांच: \(R\) का मात्रक \(\text{m}^{-1}\) है, अतः \(\frac{1}{R}\) का मात्रक लंबाई है। संभावित उत्सर्जित तरंगदैर्घ्यों \(\frac{9}{32R}\), \(\frac{9}{5R}\), और \(\frac{1}{3R}\) में से \(\frac{9}{32R}\) और \(\frac{9}{5R}\) सही तरंगदैर्घ्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{9}{32R}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{9}{16R}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{9}{5R}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{4}{3R}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2013_SECTION1_MCQ_Q05 - Escape velocity from two fixed equal masses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two bodies, each of mass \(M\), are kept fixed with a separation \(2L\). A particle of mass \(m\) is projected from the midpoint of the line joining their centres, perpendicular to the line. The gravitational constant is \(G\). The correct statement(s) is (are)</p><hr/><p>दो पिंडों जिनमें प्रत्येक का द्रव्यमान \(M\) है, के बीच की दूरी को \(2L\) स्थिर रखा गया है। इन पिंडों के केन्द्रों को जोड़ने वाली रेखा के मध्य बिन्दु से, एक \(m\) द्रव्यमान का कण लम्बवत् प्रक्षेपित किया जाता है। गुरुत्वाकर्षण नियतांक \(G\) है। सही प्रकथन है (हैं)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two fixed bodies, each of mass \(M\), are separated by a distance \(2L\). A particle of mass \(m\) is projected from the midpoint of the line joining their centres, perpendicular to this line. The distance from the midpoint to each mass \(M\) is \(L\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We take the gravitational potential energy at infinity to be zero (\(U_\infty = 0\)). Since the two masses \(M\) are held fixed and only conservative gravitational forces act on the particle of mass \(m\), the total mechanical energy of mass \(m\) is conserved.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Gravitational potential energy between two point masses \(M\) and \(m\) separated by distance \(r\): \(U = -\frac{GMm}{r}\).<br/>2. Conservation of mechanical energy: \(K_i + U_i = K_f + U_f\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At the midpoint, the particle is at distance \(L\) from each fixed mass \(M\). Therefore, the initial gravitational potential energy of the particle is:<br/>\(U_i = -\frac{GMm}{L} - \frac{GMm}{L} = -\frac{2GMm}{L}\)<br/>For the particle to just escape the gravitational field of the two bodies, it must reach infinity with zero kinetic energy (\(K_f = 0, U_f = 0\)). Let the minimum initial velocity be \(v_{\min}\). Applying conservation of mechanical energy:<br/>\(\frac{1}{2} m v_{\min}^2 + \left(-\frac{2GMm}{L}\right) = 0 + 0\)<br/>\(\frac{1}{2} m v_{\min}^2 = \frac{2GMm}{L}\)<br/>\(v_{\min}^2 = \frac{4GM}{L} \implies v_{\min} = 2 \sqrt{\frac{GM}{L}}\)<br/>Furthermore, because no non-conservative forces act on mass \(m\) and the external gravitational field is static, the total energy of mass \(m\) remains constant throughout its motion.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\sqrt{\frac{GM}{L}}\) has units of \(\sqrt{\frac{\text{m}^3 \text{kg}^{-1} \text{s}^{-2} \cdot \text{kg}}{\text{m}}} = \text{m s}^{-1}\), which is velocity. Thus, the minimum initial velocity to escape is \(2 \sqrt{\frac{GM}{L}}\) and the energy of the mass \(m\) remains constant.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>प्रत्येक \(M\) द्रव्यमान वाले दो स्थिर पिंड \(2L\) दूरी पर रखे गए हैं। \(m\) द्रव्यमान के एक कण को उनके केन्द्रों को जोड़ने वाली रेखा के मध्य बिन्दु से, रेखा के लम्बवत् प्रक्षेपित किया जाता है। मध्य बिन्दु से प्रत्येक \(M\) द्रव्यमान की दूरी \(L\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हम अनंत पर गुरुत्वीय स्थितिज ऊर्जा को शून्य (\(U_\infty = 0\)) मानते हैं। चूँकि दोनों \(M\) द्रव्यमान स्थिर रखे गए हैं और \(m\) द्रव्यमान के कण पर केवल संरक्षी गुरुत्वाकर्षण बल कार्य करते हैं, इसलिए \(m\) द्रव्यमान की कुल यांत्रिक ऊर्जा संरक्षित रहती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(r\) दूरी पर स्थित दो बिंदु द्रव्यमानों \(M\) और \(m\) के बीच गुरुत्वीय स्थितिज ऊर्जा: \(U = -\frac{GMm}{r}\)<br/>2. यांत्रिक ऊर्जा का संरक्षण: \(K_i + U_i = K_f + U_f\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मध्य बिन्दु पर, कण प्रत्येक स्थिर द्रव्यमान \(M\) से \(L\) दूरी पर है। अतः कण की प्रारंभिक गुरुत्वीय स्थितिज ऊर्जा:<br/>\(U_i = -\frac{GMm}{L} - \frac{GMm}{L} = -\frac{2GMm}{L}\)<br/>दोनों पिंडों के गुरुत्वाकर्षण क्षेत्र से ठीक पलायन करने के लिए, कण को शून्य गतिज ऊर्जा (\(K_f = 0, U_f = 0\)) के साथ अनंत तक पहुँचना होगा। माना न्यूनतम प्रारंभिक वेग \(v_{\min}\) है। यांत्रिक ऊर्जा संरक्षण लागू करने पर:<br/>\(\frac{1}{2} m v_{\min}^2 + \left(-\frac{2GMm}{L}\right) = 0 + 0\)<br/>\(\frac{1}{2} m v_{\min}^2 = \frac{2GMm}{L}\)<br/>\(v_{\min}^2 = \frac{4GM}{L} \implies v_{\min} = 2 \sqrt{\frac{GM}{L}}\)<br/>इसके अतिरिक्त, चूँकि \(m\) द्रव्यमान पर कोई असंरक्षी बल कार्य नहीं करता है और बाह्य गुरुत्वाकर्षण क्षेत्र स्थैतिक है, इसलिए गति के दौरान \(m\) द्रव्यमान की ऊर्जा सदैव स्थिर रहती है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>विमाओं की जांच: \(\sqrt{\frac{GM}{L}}\) का मात्रक \(\text{m s}^{-1}\) है, जो वेग का मात्रक है। अतः पलायन के लिए न्यूनतम प्रारंभिक वेग \(2 \sqrt{\frac{GM}{L}}\) है और द्रव्यमान \(m\) की ऊर्जा सदैव स्थिर रहती है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The minimum initial velocity of the mass \(m\) to escape the gravitational field of the two bodies is \(4 \sqrt{\frac{GM}{L}}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The minimum initial velocity of the mass \(m\) to escape the gravitational field of the two bodies is \(2 \sqrt{\frac{GM}{L}}\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The minimum initial velocity of the mass \(m\) to escape the gravitational field of the two bodies is \(\sqrt{\frac{2GM}{L}}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The energy of the mass \(m\) remains constant.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2013_SECTION1_MCQ_Q06 - Spring-mass SHM with elastic wall collision</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\) is attached to one end of a mass-less spring of force constant \(k\), lying on a frictionless horizontal plane. The other end of the spring is fixed. The particle starts moving horizontally from its equilibrium position at time \(t = 0\) with an initial velocity \(u_0\). When the speed of the particle is \(0.5 u_0\), it collides elastically with a rigid wall. After this collision,</p><hr/><p>घर्षणहीन क्षैतिज तल पर पड़ी हुई \(k\) बल स्थिरांक की द्रव्यमान रहित स्प्रिंग के एक सिरे से \(m\) द्रव्यमान का कण जुड़ा हुआ है। इस स्प्रिंग का दूसरा सिरा बद्ध है। यह कण अपनी साम्यावस्था से समय \(t = 0\) पर प्रारंभिक क्षैतिज वेग \(u_0\) से गतिमान हो रहा है। जब कण की गति \(0.5 u_0\) होती है, यह एक दृढ़ दीवार से प्रत्यास्थ संघट्ट करता है। इस संघट्ट के बाद</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) is attached to a massless spring of force constant \(k\) on a frictionless horizontal plane. At \(t = 0\), it starts from the equilibrium position with initial velocity \(u_0\). When its speed decreases to \(0.5 u_0\), it undergoes an elastic collision with a rigid wall.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x = 0\) be the equilibrium position and the initial velocity \(u_0\) be along the \(+x\) direction. Since the plane is frictionless and the collision with the rigid wall is elastic, total mechanical energy is conserved throughout the motion.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angular frequency of SHM: \(\omega = \sqrt{\frac{k}{m}}\), and time period \(T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{m}{k}}\).<br/>2. Velocity in SHM starting from equilibrium at \(t = 0\): \(v(t) = u_0 \cos(\omega t)\).<br/>3. Conservation of mechanical energy: \(\frac{1}{2} m v^2 + \frac{1}{2} k x^2 = \frac{1}{2} m u_0^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <strong>Time of collision (\(t_1\)):</strong><br/>When the speed becomes \(0.5 u_0\) before reaching the extreme position:<br/>\(u_0 \cos(\omega t_1) = 0.5 u_0 \implies \cos(\omega t_1) = \frac{1}{2} \implies \omega t_1 = \frac{\pi}{3}\)<br/>Thus, \(t_1 = \frac{\pi}{3\omega} = \frac{\pi}{3}\sqrt{\frac{m}{k}}\).<br/>2. <strong>Speed upon returning to equilibrium:</strong><br/>Since the collision with the stationary rigid wall is elastic, the particle's speed immediately after collision remains \(0.5 u_0\) and its velocity reverses direction (towards equilibrium). No mechanical energy is lost, so when it returns to \(x = 0\), its speed is again \(u_0\).<br/>3. <strong>First return to equilibrium:</strong><br/>By symmetry of SHM, the time taken to travel back from the collision point to the equilibrium position is equal to \(t_1\):<br/>\(t_{\text{1st eq}} = t_1 + t_1 = \frac{2\pi}{3}\sqrt{\frac{m}{k}}\).<br/>4. <strong>Time of maximum compression:</strong><br/>After passing through equilibrium at \(t_{\text{1st eq}}\), the particle moves past \(x = 0\) to compress the spring (assuming it initially stretched the spring, or vice versa; in either case, reaching the opposite extreme takes a quarter period \(\frac{T}{4} = \frac{\pi}{2}\sqrt{\frac{m}{k}}\)):<br/>\(t_{\text{max comp}} = \frac{2\pi}{3}\sqrt{\frac{m}{k}} + \frac{\pi}{2}\sqrt{\frac{m}{k}} = \frac{7\pi}{6}\sqrt{\frac{m}{k}}\).<br/>5. <strong>Second passage through equilibrium:</strong><br/>Returning from the opposite extreme to the equilibrium position takes another quarter period \(\frac{T}{4} = \frac{\pi}{2}\sqrt{\frac{m}{k}}\):<br/>\(t_{\text{2nd eq}} = \frac{7\pi}{6}\sqrt{\frac{m}{k}} + \frac{\pi}{2}\sqrt{\frac{m}{k}} = \frac{10\pi}{6}\sqrt{\frac{m}{k}} = \frac{5\pi}{3}\sqrt{\frac{m}{k}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All times are positive multiples of \(\sqrt{\frac{m}{k}}\), which has dimensions of time. Therefore, the speed when it returns to equilibrium is \(u_0\), and the time at which it passes through the equilibrium position for the second time is \(t = \frac{5\pi}{3}\sqrt{\frac{m}{k}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>एक घर्षणहीन क्षैतिज तल पर \(k\) बल स्थिरांक की द्रव्यमान रहित स्प्रिंग से जुड़ा \(m\) द्रव्यमान का कण \(t = 0\) पर अपनी साम्यावस्था से प्रारंभिक वेग \(u_0\) से गति प्रारंभ करता है। जब इसकी गति घटकर \(0.5 u_0\) हो जाती है, तो यह एक दृढ़ दीवार से प्रत्यास्थ संघट्ट करता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>माना \(x = 0\) साम्यावस्था है और प्रारंभिक वेग \(u_0\) धनात्मक \(+x\) दिशा में है। चूँकि तल घर्षणहीन है और दृढ़ दीवार से संघट्ट प्रत्यास्थ है, इसलिए पूरी गति के दौरान कुल यांत्रिक ऊर्जा संरक्षित रहती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. सरल आवर्त गति (SHM) की कोणीय आवृत्ति: \(\omega = \sqrt{\frac{k}{m}}\), तथा आवर्तकाल \(T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{m}{k}}\)।<br/>2. \(t = 0\) पर साम्यावस्था से प्रारंभ होने वाली SHM में वेग: \(v(t) = u_0 \cos(\omega t)\)।<br/>3. यांत्रिक ऊर्जा का संरक्षण: \(\frac{1}{2} m v^2 + \frac{1}{2} k x^2 = \frac{1}{2} m u_0^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <strong>संघट्ट का समय (\(t_1\)):</strong><br/>चरम स्थिति पर पहुँचने से पहले जब गति \(0.5 u_0\) होती है:<br/>\(u_0 \cos(\omega t_1) = 0.5 u_0 \implies \cos(\omega t_1) = \frac{1}{2} \implies \omega t_1 = \frac{\pi}{3}\)<br/>अतः, \(t_1 = \frac{\pi}{3\omega} = \frac{\pi}{3}\sqrt{\frac{m}{k}}\)।<br/>2. <strong>साम्यावस्था में लौटने पर गति:</strong><br/>चूँकि स्थिर दृढ़ दीवार से संघट्ट प्रत्यास्थ है, संघट्ट के ठीक बाद कण की गति \(0.5 u_0\) ही रहती है और उसके वेग की दिशा (साम्यावस्था की ओर) उलट जाती है। कोई यांत्रिक ऊर्जा नष्ट नहीं होती है, इसलिए जब यह \(x = 0\) पर लौटता है, तो इसकी गति पुनः \(u_0\) होती है।<br/>3. <strong>साम्यावस्था से पहली बार गुजरने का समय:</strong><br/>SHM की सममिति से, संघट्ट बिंदु से साम्यावस्था तक वापस आने में लगा समय \(t_1\) के बराबर होता है:<br/>\(t_{\text{1st eq}} = t_1 + t_1 = \frac{2\pi}{3}\sqrt{\frac{m}{k}}\)।<br/>4. <strong>अधिकतम संपीडन का समय:</strong><br/>\(t_{\text{1st eq}}\) पर साम्यावस्था से गुजरने के बाद, कण \(x = 0\) को पार करके विपरीत चरम स्थिति (अधिकतम संपीडन) तक पहुँचने में एक चौथाई आवर्तकाल \(\frac{T}{4} = \frac{\pi}{2}\sqrt{\frac{m}{k}}\) लेता है:<br/>\(t_{\text{max comp}} = \frac{2\pi}{3}\sqrt{\frac{m}{k}} + \frac{\pi}{2}\sqrt{\frac{m}{k}} = \frac{7\pi}{6}\sqrt{\frac{m}{k}}\)।<br/>5. <strong>साम्यावस्था से दूसरी बार गुजरने का समय:</strong><br/>विपरीत चरम स्थिति से साम्यावस्था में वापस लौटने में एक और चौथाई आवर्तकाल \(\frac{T}{4} = \frac{\pi}{2}\sqrt{\frac{m}{k}}\) लगता है:<br/>\(t_{\text{2nd eq}} = \frac{7\pi}{6}\sqrt{\frac{m}{k}} + \frac{\pi}{2}\sqrt{\frac{m}{k}} = \frac{10\pi}{6}\sqrt{\frac{m}{k}} = \frac{5\pi}{3}\sqrt{\frac{m}{k}}\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>सभी समय \(\sqrt{\frac{m}{k}}\) के धनात्मक गुणज हैं, जिसकी विमा समय की है। अतः साम्यावस्था में लौटने पर कण की गति \(u_0\) होती है, और साम्यावस्था से दूसरी बार गुजरने का समय \(t = \frac{5\pi}{3}\sqrt{\frac{m}{k}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the speed of the particle when it returns to its equilibrium position is \(u_0\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the time at which the particle passes through the equilibrium position for the first time is \(t = \pi \sqrt{\frac{m}{k}}\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the time at which the maximum compression of the spring occurs is \(t = \frac{4\pi}{3} \sqrt{\frac{m}{k}}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the time at which the particle passes through the equilibrium position for the second time is \(t = \frac{5\pi}{3} \sqrt{\frac{m}{k}}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

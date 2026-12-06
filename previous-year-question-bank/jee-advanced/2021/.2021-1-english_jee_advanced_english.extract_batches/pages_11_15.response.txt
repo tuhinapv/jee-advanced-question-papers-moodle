@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION4_Q19 - Cooling time ratio of black body object</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small object is placed at the center of a large evacuated hollow spherical container. Assume that the container is maintained at \(0\text{ K}\). At time \(t = 0\), the temperature of the object is \(200\text{ K}\). The temperature of the object becomes \(100\text{ K}\) at \(t = t_1\) and \(50\text{ K}\) at \(t = t_2\). Assume the object and the container to be ideal black bodies. The heat capacity of the object does not depend on temperature.</p><p>The ratio \((t_2/t_1)\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An ideal black body object of constant heat capacity \(C\) and surface area \(A\) cools inside a \(0\text{ K}\) evacuated black-body enclosure. Initial temperature at \(t = 0\) is \(T_0 = 200\text{ K}\); at \(t = t_1\), \(T_1 = 100\text{ K}\); at \(t = t_2\), \(T_2 = 50\text{ K}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the container is evacuated and maintained at \(0\text{ K}\), heat loss occurs solely by thermal radiation with zero incoming radiation from the surroundings.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Stefan–Boltzmann law, the rate of heat loss is \(-C\frac{dT}{dt} = \sigma A T^4\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Separate variables and integrate from \(t = 0\) (\(T = T_0 = 200\text{ K}\)) to time \(t\) (\(T\)):<br/>\(-\int_{200}^{T} \frac{dT}{T^4} = \frac{\sigma A}{C}\int_{0}^{t} dt \implies \frac{1}{3}\left(\frac{1}{T^3} - \frac{1}{200^3}\right) = k t\), where \(k = \frac{\sigma A}{C}\).<br/>At \(t = t_1\) (\(T = 100\text{ K}\)):<br/>\(k t_1 = \frac{1}{3}\left(\frac{1}{100^3} - \frac{1}{200^3}\right) = \frac{1}{3 \times 200^3}(8 - 1) = \frac{7}{3 \times 200^3}\).<br/>At \(t = t_2\) (\(T = 50\text{ K}\)):<br/>\(k t_2 = \frac{1}{3}\left(\frac{1}{50^3} - \frac{1}{200^3}\right) = \frac{1}{3 \times 200^3}(64 - 1) = \frac{63}{3 \times 200^3}\).<br/>Taking the ratio:<br/>\(\frac{t_2}{t_1} = \frac{63}{7} = 9\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since cooling rate drops sharply as \(T^4\), cooling from \(100\text{ K}\) to \(50\text{ K}\) takes \(8\) times as long as cooling from \(200\text{ K}\) to \(100\text{ K}\), giving \(t_2 = 9 t_1\). The ratio \((t_2/t_1)\) is \(9\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION1_Q01 - Selective Birch reduction of diyne using NaNH2 and Na in liquid NH3</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The major product formed in the following reaction is</p><p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Diyne substrate reacting with NaNH2 and Na in liquid NH3" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Sodamide (\(\text{NaNH}_2\)) is a strong base that selectively deprotonates a terminal alkyne (\(\text{R}-\text{C}\equiv\text{CH}\)) to form a negatively charged acetylide ion (\(\text{R}-\text{C}\equiv\text{C}^-\text{Na}^+\)). Sodium in liquid ammonia (\(\text{Na}/\text{liq. NH}_3\)) reduces internal alkynes stereoselectively to <em>trans</em>-alkenes via a radical-anion intermediate, but cannot reduce a negatively charged terminal acetylide ion due to electrostatic repulsion.</p><p><strong>Step 2: Evaluation and Application</strong><br/>In the given diyne, \(\text{NaNH}_2\) converts the terminal alkyne into its sodium acetylide salt, protecting the terminal triple bond from reduction. Meanwhile, \(\text{Na}/\text{liq. NH}_3\) reduces the internal triple bond selectively to a <em>trans</em> (<em>E</em>) double bond. Upon aqueous workup, the terminal acetylide is reprotonated to regenerate the terminal alkyne.</p><p><strong>Step 3: Final Conclusion</strong><br/>The major product retains the terminal alkyne and contains a <em>trans</em>-alkene at the internal position.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Diene with terminal alkene and internal trans-alkene" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Enyne with terminal alkyne and internal trans-alkene" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Enyne with terminal alkyne and internal cis-alkene" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Diene with terminal alkene and internal cis-alkene" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION1_Q02 - Most stable conformation of meso-butane-2,3-diol</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Among the following, the conformation that corresponds to the most stable conformation of <em>meso</em>-butane-2,3-diol is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A <em>meso</em> isomer of butane-2,3-diol has opposite configurations at C2 and C3, meaning it possesses a staggered conformation with a center of inversion where identical groups (\(\text{OH}/\text{OH}\), \(\text{Me}/\text{Me}\), \(\text{H}/\text{H}\)) are <em>anti</em> to each other. In 1,2-diols, gauche conformations that place the two \(-\text{OH}\) groups at a \(60^\circ\) dihedral angle are stabilized by intramolecular hydrogen bonding, which outweighs modest steric repulsion.</p><p><strong>Step 2: Evaluation of the Newman Projections</strong><br/>Checking the stereochemistry of the four Newman projections shows that only two represent <em>meso</em>-butane-2,3-diol (the other two represent the optically active enantiomeric stereoisomers). Between the two <em>meso</em> conformations, one has the two \(-\text{OH}\) groups <em>anti</em> (\(180^\circ\)) with no intramolecular hydrogen bonding, while the other has the two \(-\text{OH}\) groups <em>gauche</em> (\(60^\circ\)), allowing stabilizing intramolecular \(\text{O}-\text{H}\cdots\text{O}\) hydrogen bonding.</p><p><strong>Step 3: Final Conclusion</strong><br/>The most stable conformation of <em>meso</em>-butane-2,3-diol is the <em>meso</em> staggered conformation in which the two \(-\text{OH}\) groups are <em>gauche</em> to each other.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Newman projection with OH anti to OH" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Newman projection of meso-butane-2,3-diol with OH gauche to OH" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Newman projection of optically active isomer with OH gauche to OH" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Newman projection of optically active isomer with OH gauche to OH and Me anti to H" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION1_Q03 - Packing fraction of close packed salt structure</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the given close packed structure of a salt made of cation <strong>X</strong> and anion <strong>Y</strong> shown below (ions of only one face are shown for clarity), the packing fraction is approximately \(\left(\text{packing fraction} = \frac{\text{packing efficiency}}{100}\right)\)</p><p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Cubic unit cell showing four corner anions Y and one face-centered cation X" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the unit cell diagram, anions \(\text{Y}\) occupy the \(8\) corners of the cube and touch one another along the cube edges. Cations \(\text{X}\) occupy the \(6\) face centers of the cube and touch the \(4\) corner anions \(\text{Y}\) on each face.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All ions are modeled as rigid spheres of radii \(R_X\) and \(R_Y\), and the unit cell has edge length \(a\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Number of \(\text{Y}\) ions per unit cell: \(Z_Y = 8 \times \frac{1}{8} = 1\).<br/>Number of \(\text{X}\) ions per unit cell: \(Z_X = 6 \times \frac{1}{2} = 3\).<br/>Packing fraction: \(\text{PF} = \frac{Z_Y \left(\frac{4}{3}\pi R_Y^3\right) + Z_X \left(\frac{4}{3}\pi R_X^3\right)}{a^3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\text{Y}\) spheres touch along the cube edge, \(a = 2R_Y\).<br/>Along the face diagonal, \(\text{X}\) touches two \(\text{Y}\) spheres:<br/>\(2R_Y + 2R_X = a\sqrt{2} = 2\sqrt{2}R_Y \implies R_X = (\sqrt{2} - 1)R_Y \approx 0.414 R_Y\).<br/>Substitute into the packing fraction expression:<br/>\(\text{PF} = \frac{\frac{4}{3}\pi R_Y^3 \left[1 + 3(\sqrt{2} - 1)^3\right]}{(2R_Y)^3} = \frac{\pi}{6}\left[1 + 3(0.414)^3\right]\).<br/>Since \((0.414)^3 \approx 0.071\),<br/>\(\text{PF} \approx 0.5236 \times (1 + 0.213) = 0.5236 \times 1.213 \approx 0.635 \approx 0.63\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>A simple cubic lattice of \(\text{Y}\) alone has packing fraction \(\frac{\pi}{6} \approx 0.524\); adding three \(\text{X}\) ions at the face centers increases the packing fraction to approximately \(0.63\). The packing fraction is approximately \(0.63\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.74\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.63\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.52\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.48\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION1_Q04 - Spin-only magnetic moments of Cr and Cu complexes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The calculated spin only magnetic moments of \([\text{Cr}(\text{NH}_3)_6]^{3+}\) and \([\text{CuF}_6]^{3-}\) in BM, respectively, are</p><p>(Atomic numbers of Cr and Cu are 24 and 29, respectively)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Complexes: \([\text{Cr}(\text{NH}_3)_6]^{3+}\) (\(Z_{\text{Cr}} = 24\)) and \([\text{CuF}_6]^{3-}\) (\(Z_{\text{Cu}} = 29\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both complexes are octahedral. \(\text{F}^-\) is a weak-field ligand that favors a high-spin configuration.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The spin-only magnetic moment is \(\mu = \sqrt{n(n + 2)}\text{ BM}\), where \(n\) is the number of unpaired electrons.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \([\text{Cr}(\text{NH}_3)_6]^{3+}\):<br/>Chromium is in the \(+3\) oxidation state (\(\text{Cr}^{3+}\), \(3d^3\)). In an octahedral field, the three \(d\)-electrons occupy the \(t_{2g}\) orbitals singly (\(t_{2g}^3 e_g^0\)), giving \(n = 3\) unpaired electrons.<br/>\(\mu_1 = \sqrt{3(3 + 2)} = \sqrt{15} \approx 3.87\text{ BM}\).<br/>For \([\text{CuF}_6]^{3-}\):<br/>Copper is in the \(+3\) oxidation state (\(\text{Cu}^{3+}\), \(3d^8\)). With weak-field \(\text{F}^-\) ligands in an octahedral field, the configuration is \(t_{2g}^6 e_g^2\), giving \(n = 2\) unpaired electrons.<br/>\(\mu_2 = \sqrt{2(2 + 2)} = \sqrt{8} \approx 2.83 - 2.84\text{ BM}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The calculated spin-only magnetic moments are \(3.87\text{ BM}\) and \(2.84\text{ BM}\), respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3.87\) and \(2.84\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4.90\) and \(1.73\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.87\) and \(1.73\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4.90\) and \(2.84\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION2_Q05 - Mass x of hexamethylbenzene R from Mg2C3 scheme</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the following reaction scheme, percentage yields are given along the arrow:</p><p>\[\text{Mg}_2\text{C}_3 \xrightarrow{\text{H}_2\text{O}} \text{P} \xrightarrow[\text{75\%}]{\text{NaNH}_2,\ \text{MeI}} \text{Q} \xrightarrow[\text{40\%}]{\text{red hot iron tube}} \text{R}\ (x\text{ g})\]</p><p>\[\text{P} \xrightarrow[\text{333 K, 100\%}]{\text{Hg}^{2+}/\text{H}^+} \text{S} \xrightarrow[\text{heat, 80\%}]{\text{Ba(OH)}_2} \text{T} \xrightarrow[\text{80\%}]{\text{NaOCl}} \text{U}\ (y\text{ g})\ (\text{decolourises Baeyer's reagent})\]</p><p>\(x\text{ g}\) and \(y\text{ g}\) are mass of \(\text{R}\) and \(\text{U}\), respectively. (Note: Source OCR omitted the starting mass \(4.0\text{ g}\) of \(\text{P}\) and reagent \(\text{MeI}\); restored for review.)</p><p>(Use: Molar mass (in \(\text{g mol}^{-1}\)) of H, C and O as 1, 12 and 16, respectively)</p><p>The value of \(x\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Note: This question is flagged for review because the source OCR omitted the mass of \(\text{P}\) (\(4.0\text{ g}\)) and \(\text{MeI}\). Using the complete source paper values: \(\text{Mg}_2\text{C}_3\) hydrolyzes to propyne (\(\text{P}\), \(4.0\text{ g}\)), which reacts with \(\text{NaNH}_2/\text{MeI}\) (\(75\%\) yield) to give \(\text{Q}\), and \(\text{Q}\) undergoes cyclic trimerization in a red hot iron tube (\(40\%\) yield) to give \(\text{R}\) (\(x\text{ g}\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Molar masses: \(\text{C} = 12\), \(\text{H} = 1\text{ g mol}^{-1}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Stoichiometry of cyclic trimerization: \(3\,\text{CH}_3\text{C}\equiv\text{CCH}_3 \to \text{C}_6(\text{CH}_3)_6\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Moles of propyne (\(\text{P}\), \(\text{C}_3\text{H}_4\), \(M = 40\text{ g mol}^{-1}\)): \(n_P = \frac{4.0}{40} = 0.1\text{ mol}\).<br/>Moles of 2-butyne (\(\text{Q}\), \(\text{CH}_3\text{C}\equiv\text{CCH}_3\)): \(n_Q = 0.1 \times 0.75 = 0.075\text{ mol}\).<br/>Moles of hexamethylbenzene (\(\text{R}\), \(\text{C}_{12}\text{H}_{18}\), \(M = 162\text{ g mol}^{-1}\)): \(n_R = \frac{1}{3} \times 0.075 \times 0.40 = 0.01\text{ mol}\).<br/>Mass of \(\text{R}\): \(x = 0.01 \times 162 = 1.62\text{ g}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(x\) is \(1.62\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.62</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION2_Q06 - Mass y of product U from aldol and haloform scheme</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the following reaction scheme, percentage yields are given along the arrow:</p><p>\[\text{Mg}_2\text{C}_3 \xrightarrow{\text{H}_2\text{O}} \text{P} \xrightarrow[\text{75\%}]{\text{NaNH}_2,\ \text{MeI}} \text{Q} \xrightarrow[\text{40\%}]{\text{red hot iron tube}} \text{R}\ (x\text{ g})\]</p><p>\[\text{P} \xrightarrow[\text{333 K, 100\%}]{\text{Hg}^{2+}/\text{H}^+} \text{S} \xrightarrow[\text{heat, 80\%}]{\text{Ba(OH)}_2} \text{T} \xrightarrow[\text{80\%}]{\text{NaOCl}} \text{U}\ (y\text{ g})\ (\text{decolourises Baeyer's reagent})\]</p><p>\(x\text{ g}\) and \(y\text{ g}\) are mass of \(\text{R}\) and \(\text{U}\), respectively. (Note: Source OCR omitted the starting mass \(4.0\text{ g}\) of \(\text{P}\) and reagent \(\text{MeI}\); restored for review.)</p><p>(Use: Molar mass (in \(\text{g mol}^{-1}\)) of H, C and O as 1, 12 and 16, respectively)</p><p>The value of \(y\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Note: This question is flagged for review because the source OCR omitted the mass of \(\text{P}\) (\(4.0\text{ g}\)). Using the complete source paper values: \(\text{P}\) (\(4.0\text{ g}\), \(0.1\text{ mol}\)) undergoes oxymercuration to \(\text{S}\) (\(100\%\)), aldol condensation with \(\text{Ba(OH)}_2/\text{heat}\) to \(\text{T}\) (\(80\%\)), and haloform oxidation with \(\text{NaOCl}\) (\(80\%\)) to \(\text{U}\) (\(y\text{ g}\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Molar masses: \(\text{C} = 12\), \(\text{H} = 1\), \(\text{O} = 16\text{ g mol}^{-1}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kucherov hydration of propyne yields acetone (\(\text{S}\)); aldol condensation of \(2\text{ mol}\) acetone yields mesityl oxide (\(\text{T}\), \((\text{CH}_3)_2\text{C}=\text{CHCOCH}_3\)); haloform reaction of \(\text{T}\) yields 3-methylbut-2-enoic acid (\(\text{U}\), \((\text{CH}_3)_2\text{C}=\text{CHCOOH}\), \(M = 100\text{ g mol}^{-1}\)) after acidification.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\(n_P = 0.1\text{ mol} \implies n_S = 0.1\text{ mol}\).<br/>\(n_T = \frac{1}{2} \times 0.1 \times 0.80 = 0.04\text{ mol}\).<br/>\(n_U = 0.04 \times 0.80 = 0.032\text{ mol}\).<br/>Mass of \(\text{U}\): \(y = 0.032 \times 100 = 3.2\text{ g}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(y\) is \(3.2\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.2</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION2_Q07 - Standard enthalpy change from van t Hoff plot</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the reaction, \(\mathbf{X}(s) \rightleftharpoons \mathbf{Y}(s) + \mathbf{Z}(g)\), the plot of \(\ln \frac{p_Z}{p^\circ}\) versus \(\frac{10^4}{T}\) is given below (in solid line), where \(p_Z\) is the pressure (in bar) of the gas \(\mathbf{Z}\) at temperature \(T\) and \(p^\circ = 1\text{ bar}\).</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Plot of ln(pZ/p0) versus 10^4/T" /></p><p>(Given, \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(\frac{1}{T})} = -\frac{\Delta H^\circ}{R}\), where the equilibrium constant, \(K = \frac{p_Z}{p^\circ}\) and the gas constant, \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\))</p><p>The value of standard enthalpy, \(\Delta H^\circ\) (in \(\text{kJ mol}^{-1}\)) for the given reaction is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the plot of \(\ln K = \ln\frac{p_Z}{p^\circ}\) versus \(\frac{10^4}{T}\): at \(\frac{10^4}{T} = 10\text{ K}^{-1}\), \(\ln K = -3\); at \(\frac{10^4}{T} = 12\text{ K}^{-1}\), \(\ln K = -7\). Gas constant \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\Delta H^\circ\) is constant over the given temperature range, so the van 't Hoff plot is linear.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(1/T)} = -\frac{\Delta H^\circ}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the slope with respect to \(\frac{10^4}{T}\):<br/>\(\text{slope}_{\text{plot}} = \frac{-7 - (-3)}{12 - 10} = \frac{-4}{2} = -2\text{ K}\).<br/>Therefore, with respect to \(\frac{1}{T}\):<br/>\(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(1/T)} = -2 \times 10^4\text{ K} = -\frac{\Delta H^\circ}{R}\).<br/>Solving for \(\Delta H^\circ\):<br/>\(\Delta H^\circ = 2 \times 10^4 \times 8.314\text{ J mol}^{-1} = 166280\text{ J mol}^{-1} = 166.28\text{ kJ mol}^{-1}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The negative slope of \(\ln K\) vs \(1/T\) confirms an endothermic reaction (\(\Delta H^\circ &gt; 0\)), consistent with thermal decomposition producing a gas. The value of \(\Delta H^\circ\) is \(166.28\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>166.28</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION2_Q08 - Standard entropy change at 1000 K from van t Hoff plot</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the reaction, \(\mathbf{X}(s) \rightleftharpoons \mathbf{Y}(s) + \mathbf{Z}(g)\), the plot of \(\ln \frac{p_Z}{p^\circ}\) versus \(\frac{10^4}{T}\) is given below (in solid line), where \(p_Z\) is the pressure (in bar) of the gas \(\mathbf{Z}\) at temperature \(T\) and \(p^\circ = 1\text{ bar}\).</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Plot of ln(pZ/p0) versus 10^4/T" /></p><p>(Given, \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(\frac{1}{T})} = -\frac{\Delta H^\circ}{R}\), where the equilibrium constant, \(K = \frac{p_Z}{p^\circ}\) and the gas constant, \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\))</p><p>The value of \(\Delta S^\circ\) (in \(\text{J K}^{-1}\text{ mol}^{-1}\)) for the given reaction, at \(1000\text{ K}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>At \(T = 1000\text{ K}\), \(\frac{10^4}{T} = 10\text{ K}^{-1}\), and from the plot \(\ln K = -3\). From the slope, \(\Delta H^\circ = 166280\text{ J mol}^{-1}\), and \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard thermodynamic relations apply at \(T = 1000\text{ K}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\Delta G^\circ = -RT\ln K = \Delta H^\circ - T\Delta S^\circ\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate \(\Delta G^\circ\) at \(1000\text{ K}\):<br/>\(\Delta G^\circ = -8.314 \times 1000 \times (-3) = 24942\text{ J mol}^{-1}\).<br/>Now solve for \(\Delta S^\circ\):<br/>\(\Delta S^\circ = \frac{\Delta H^\circ - \Delta G^\circ}{T} = \frac{166280 - 24942}{1000} = \frac{141338}{1000} = 141.338\text{ J K}^{-1}\text{ mol}^{-1} \approx 141.34\text{ J K}^{-1}\text{ mol}^{-1}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(\Delta S^\circ &gt; 0\) is expected because \(1\text{ mol}\) of gas \(\text{Z}(g)\) is produced from a solid. Rounding to two decimal places, the value of \(\Delta S^\circ\) is \(141.34\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>141.34</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

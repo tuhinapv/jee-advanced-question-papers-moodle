@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION1_Q01 - Area of triangle formed by vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a},\vec{b}\) be two vectors, and let \(P,Q\) and \(R\) be the points with position vectors \(\vec{a},\vec{b}\) and \(\vec{a} +\vec{b}\), respectively, with respect to the origin \(O\). If \(|\vec{a} +\vec{b}| = \sqrt{21}\), \(|\vec{a} -\vec{b}| = 3\), and \(\vec{a}\) and \((\vec{a} -\vec{b})\) are perpendicular to each other, then the area of the triangle \(OPR\) is</p><hr/><p>माना \(\vec{a}, \vec{b}\) दो सदिश हैं, तथा मूल बिंदु \(O\) के सापेक्ष बिंदु \(P, Q\) और \(R\) के स्थिति सदिश क्रमशः \(\vec{a}, \vec{b}\) और \(\vec{a} + \vec{b}\) हैं। यदि \(|\vec{a} + \vec{b}| = \sqrt{21}\), \(|\vec{a} - \vec{b}| = 3\), और \(\vec{a}\) तथा \((\vec{a} - \vec{b})\) परस्पर लंबवत हैं, तो त्रिभुज \(OPR\) का क्षेत्रफल है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vectors of \(P\), \(Q\), and \(R\) with respect to origin \(O\) are \(\vec{a}\), \(\vec{b}\), and \(\vec{a}+\vec{b}\), respectively. We are given \(|\vec{a}+\vec{b}| = \sqrt{21}\), \(|\vec{a}-\vec{b}| = 3\), and \(\vec{a} \perp (\vec{a}-\vec{b})\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean vector space in \(\mathbb{R}^3\) is assumed. The area of a triangle formed by two vectors starting from the origin is half the magnitude of their cross product.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(|\vec{u} \pm \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 \pm 2(\vec{u}\cdot\vec{v})\).<br/>2. Condition for perpendicularity: \(\vec{a}\cdot(\vec{a}-\vec{b}) = 0\).<br/>3. Area of \(\triangle OPR = \frac{1}{2}|\overrightarrow{OP} \times \overrightarrow{OR}| = \frac{1}{2}|\vec{a} \times (\vec{a}+\vec{b})| = \frac{1}{2}|\vec{a} \times \vec{b}|\).<br/>4. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring the given magnitudes:<br/>\[|\vec{a}|^2 + |\vec{b}|^2 + 2(\vec{a}\cdot\vec{b}) = 21\]<br/>\[|\vec{a}|^2 + |\vec{b}|^2 - 2(\vec{a}\cdot\vec{b}) = 9\]<br/>Subtracting the second equation from the first gives \(4(\vec{a}\cdot\vec{b}) = 12\), so \(\vec{a}\cdot\vec{b} = 3\).<br/>Adding the two equations gives \(2(|\vec{a}|^2 + |\vec{b}|^2) = 30\), so \(|\vec{a}|^2 + |\vec{b}|^2 = 15\).<br/>Since \(\vec{a}\) and \((\vec{a}-\vec{b})\) are perpendicular:<br/>\[\vec{a}\cdot(\vec{a}-\vec{b}) = 0 \implies |\vec{a}|^2 - \vec{a}\cdot\vec{b} = 0 \implies |\vec{a}|^2 = \vec{a}\cdot\vec{b} = 3.\]<br/>Substituting \(|\vec{a}|^2 = 3\) into \(|\vec{a}|^2 + |\vec{b}|^2 = 15\) gives \(|\vec{b}|^2 = 12\).<br/>Now, computing \(|\vec{a} \times \vec{b}|\):<br/>\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2 = (3)(12) - 3^2 = 36 - 9 = 27.\]<br/>Thus, \(|\vec{a} \times \vec{b}| = 3\sqrt{3}\).<br/>Therefore, the area of \(\triangle OPR\) is \(\frac{1}{2}|\vec{a} \times \vec{b}| = \frac{3\sqrt{3}}{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By Cauchy-Schwarz inequality, \(|\vec{a}\cdot\vec{b}| = 3 \le \sqrt{3}\cdot\sqrt{12} = 6\), which holds. The area is positive and equals \(\frac{3\sqrt{3}}{2}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>मूल बिंदु \(O\) के सापेक्ष \(P\), \(Q\) और \(R\) के स्थिति सदिश क्रमशः \(\vec{a}\), \(\vec{b}\) और \(\vec{a}+\vec{b}\) हैं। हमें \(|\vec{a}+\vec{b}| = \sqrt{21}\), \(|\vec{a}-\vec{b}| = 3\), तथा \(\vec{a} \perp (\vec{a}-\vec{b})\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\mathbb{R}^3\) में मानक यूक्लिडियन सदिश समष्टि मानी गई है। मूल बिंदु से प्रारंभ होने वाले दो सदिशों द्वारा बने त्रिभुज का क्षेत्रफल उनके सदिश गुणनफल के परिमाण का आधा होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(|\vec{u} \pm \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 \pm 2(\vec{u}\cdot\vec{v})\)।<br/>2. लंबवत होने की शर्त: \(\vec{a}\cdot(\vec{a}-\vec{b}) = 0\)।<br/>3. \(\triangle OPR\) का क्षेत्रफल \(= \frac{1}{2}|\overrightarrow{OP} \times \overrightarrow{OR}| = \frac{1}{2}|\vec{a} \times (\vec{a}+\vec{b})| = \frac{1}{2}|\vec{a} \times \vec{b}|\)।<br/>4. लाग्रांज सर्वसमिका: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए परिमाणों का वर्ग करने पर:<br/>\[|\vec{a}|^2 + |\vec{b}|^2 + 2(\vec{a}\cdot\vec{b}) = 21\]<br/>\[|\vec{a}|^2 + |\vec{b}|^2 - 2(\vec{a}\cdot\vec{b}) = 9\]<br/>पहले समीकरण में से दूसरे को घटाने पर \(4(\vec{a}\cdot\vec{b}) = 12\) प्राप्त होता है, अतः \(\vec{a}\cdot\vec{b} = 3\)।<br/>दोनों समीकरणों को जोड़ने पर \(2(|\vec{a}|^2 + |\vec{b}|^2) = 30\), अतः \(|\vec{a}|^2 + |\vec{b}|^2 = 15\)।<br/>चूँकि \(\vec{a}\) और \((\vec{a}-\vec{b})\) लंबवत हैं:<br/>\[\vec{a}\cdot(\vec{a}-\vec{b}) = 0 \implies |\vec{a}|^2 - \vec{a}\cdot\vec{b} = 0 \implies |\vec{a}|^2 = \vec{a}\cdot\vec{b} = 3।\]<br/>\(|\vec{a}|^2 + |\vec{b}|^2 = 15\) में \(|\vec{a}|^2 = 3\) रखने पर \(|\vec{b}|^2 = 12\) प्राप्त होता है।<br/>अब, \(|\vec{a} \times \vec{b}|\) की गणना करने पर:<br/>\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2 = (3)(12) - 3^2 = 36 - 9 = 27।\]<br/>अतः \(|\vec{a} \times \vec{b}| = 3\sqrt{3}\)।<br/>इसलिए, \(\triangle OPR\) का क्षेत्रफल \(\frac{1}{2}|\vec{a} \times \vec{b}| = \frac{3\sqrt{3}}{2}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>कॉशी-श्वार्ज़ असमिका के अनुसार, \(|\vec{a}\cdot\vec{b}| = 3 \le \sqrt{3}\cdot\sqrt{12} = 6\), जो सत्य है। क्षेत्रफल धनात्मक है और इसका मान \(\frac{3\sqrt{3}}{2}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION1_Q02 - Focal distance of perpendicular tangent point</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(T\) be the tangent to the parabola \(y^{2} = 16x\) at the point \((64, 32)\). Let \(L\) be the tangent to the same parabola at another point \((x_{1}, y_{1})\) on the parabola. If \(L\) and \(T\) are perpendicular to each other, then the distance between the point \((x_{1}, y_{1})\) and the focus of the parabola, is</p><hr/><p>माना \(T\), परवलय \(y^{2} = 16x\) के बिंदु \((64, 32)\) पर स्पर्श रेखा है। माना \(L\), इसी परवलय के एक अन्य बिंदु \((x_{1}, y_{1})\) पर स्पर्श रेखा है। यदि \(L\) और \(T\) परस्पर लंबवत हैं, तो बिंदु \((x_{1}, y_{1})\) और परवलय की नाभि के बीच की दूरी है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola equation: \(y^2 = 16x\). Tangent \(T\) touches the parabola at \((64, 32)\). Tangent \(L\) touches the parabola at \((x_1, y_1)\), and \(L \perp T\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian coordinate system is used. The parabola \(y^2 = 4ax\) opens to the right with focus at \((a, 0)\) and directrix \(x = -a\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Comparing \(y^2 = 16x\) with \(y^2 = 4ax\) gives \(a = 4\), so the focus is \((4, 0)\).<br/>2. Equation of tangent to \(y^2 = 4ax\) at \((x_0, y_0)\) is \(yy_0 = 2a(x + x_0)\).<br/>3. Point of contact of a tangent of slope \(m\) to \(y^2 = 4ax\) is \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).<br/>4. Product of slopes of perpendicular lines is \(-1\).<br/>5. Focal distance of a point \((x_1, y_1)\) on \(y^2 = 4ax\) is \(x_1 + a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equation of tangent \(T\) at \((64, 32)\) to \(y^2 = 16x\):<br/>\[y(32) = 8(x + 64) \implies y = \frac{1}{4}x + 16.\]<br/>Thus, the slope of \(T\) is \(m_T = \frac{1}{4}\).<br/>Since \(L \perp T\), the slope of \(L\) is:<br/>\[m_L = -\frac{1}{m_T} = -4.\]<br/>The point of contact \((x_1, y_1)\) for tangent \(L\) with slope \(m_L = -4\) and \(a = 4\) is:<br/>\[x_1 = \frac{a}{m_L^2} = \frac{4}{(-4)^2} = \frac{4}{16} = \frac{1}{4}, \quad y_1 = \frac{2a}{m_L} = \frac{8}{-4} = -2.\]<br/>The focal distance of \((x_1, y_1)\) from the focus \((4, 0)\) is:<br/>\[x_1 + a = \frac{1}{4} + 4 = \frac{17}{4}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verify that \((x_1, y_1) = \left(\frac{1}{4}, -2\right)\) lies on \(y^2 = 16x\): \((-2)^2 = 4 = 16\left(\frac{1}{4}\right)\). Direct distance calculation gives \(\sqrt{\left(\frac{1}{4}-4\right)^2 + (-2-0)^2} = \sqrt{\frac{225}{16} + 4} = \frac{17}{4}\). Hence, the required distance is \(\frac{17}{4}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>परवलय का समीकरण: \(y^2 = 16x\)। स्पर्श रेखा \(T\) परवलय को \((64, 32)\) पर स्पर्श करती है। स्पर्श रेखा \(L\) परवलय को \((x_1, y_1)\) पर स्पर्श करती है, तथा \(L \perp T\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक कार्तीय निर्देशांक प्रणाली का उपयोग किया गया है। परवलय \(y^2 = 4ax\) दाईं ओर खुलता है, जिसकी नाभि \((a, 0)\) पर और नियता \(x = -a\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(y^2 = 16x\) की तुलना \(y^2 = 4ax\) से करने पर \(a = 4\) प्राप्त होता है, अतः नाभि \((4, 0)\) है।<br/>2. बिंदु \((x_0, y_0)\) पर \(y^2 = 4ax\) की स्पर्श रेखा का समीकरण \(yy_0 = 2a(x + x_0)\) होता है।<br/>3. \(y^2 = 4ax\) पर ढाल \(m\) वाली स्पर्श रेखा का स्पर्श बिंदु \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) होता है।<br/>4. लंबवत रेखाओं की ढालों का गुणनफल \(-1\) होता है।<br/>5. \(y^2 = 4ax\) पर स्थित बिंदु \((x_1, y_1)\) की नाभीय दूरी \(x_1 + a\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(y^2 = 16x\) के बिंदु \((64, 32)\) पर स्पर्श रेखा \(T\) का समीकरण:<br/>\[y(32) = 8(x + 64) \implies y = \frac{1}{4}x + 16।\]<br/>अतः \(T\) की ढाल \(m_T = \frac{1}{4}\) है।<br/>चूँकि \(L \perp T\), इसलिए \(L\) की ढाल है:<br/>\[m_L = -\frac{1}{m_T} = -4।\]<br/>ढाल \(m_L = -4\) और \(a = 4\) के लिए स्पर्श रेखा \(L\) का स्पर्श बिंदु \((x_1, y_1)\) है:<br/>\[x_1 = \frac{a}{m_L^2} = \frac{4}{(-4)^2} = \frac{4}{16} = \frac{1}{4}, \quad y_1 = \frac{2a}{m_L} = \frac{8}{-4} = -2।\]<br/>नाभि \((4, 0)\) से \((x_1, y_1)\) की नाभीय दूरी है:<br/>\[x_1 + a = \frac{1}{4} + 4 = \frac{17}{4}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच करें कि \((x_1, y_1) = \left(\frac{1}{4}, -2\right)\) परवलय \(y^2 = 16x\) पर स्थित है: \((-2)^2 = 4 = 16\left(\frac{1}{4}\right)\)। प्रत्यक्ष दूरी सूत्र से \(\sqrt{\left(\frac{1}{4}-4\right)^2 + (-2-0)^2} = \sqrt{\frac{225}{16} + 4} = \frac{17}{4}\) प्राप्त होता है। अतः अभीष्ट दूरी \(\frac{17}{4}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{15}{4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{17}{4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:parabola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION1_Q03 - Solution of separable differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y: (-\infty, \infty) \to (0, \infty)\) be the solution of the differential equation</p>
+\[\frac{dy}{dx} = \frac{e^{5x} y^3 + y^3}{e^x + e^x y^4},\]
+<p>satisfying \(y(0) = \frac{1}{\sqrt{2}}\). Then the value of \(y(\log_e 2)\) is</p><hr/><p>माना \(y: (-\infty, \infty) \to (0, \infty)\) अवकल समीकरण</p>
+\[\frac{dy}{dx} = \frac{e^{5x} y^3 + y^3}{e^x + e^x y^4}\]
+<p>का हल है, जो \(y(0) = \frac{1}{\sqrt{2}}\) को संतुष्ट करता है। तब \(y(\log_e 2)\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \(\frac{dy}{dx} = \frac{e^{5x} y^3 + y^3}{e^x + e^x y^4}\) for \(y: \mathbb{R} \to (0, \infty)\), with initial condition \(y(0) = \frac{1}{\sqrt{2}}\). We need to find \(y(\log_e 2)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the codomain of \(y\) is \((0, \infty)\), \(y > 0\) everywhere, so division by \(y^3\) is valid. Also \(e^x > 0\) for all real \(x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Variable separable method for first-order ordinary differential equations.<br/>2. Standard integrals: \(\int y^n \, dy = \frac{y^{n+1}}{n+1}\) (\(n \neq -1\)) and \(\int e^{kx} \, dx = \frac{e^{kx}}{k}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring the numerator and denominator:<br/>\[\frac{dy}{dx} = \frac{y^3(e^{5x} + 1)}{e^x(1 + y^4)}.\]<br/>Separating the variables:<br/>\[\frac{1 + y^4}{y^3} \, dy = \frac{e^{5x} + 1}{e^x} \, dx \implies \left(y^{-3} + y\right) dy = \left(e^{4x} + e^{-x}\right) dx.\]<br/>Integrating both sides:<br/>\[-\frac{1}{2y^2} + \frac{y^2}{2} = \frac{e^{4x}}{4} - e^{-x} + C.\]<br/>Applying \(y(0) = \frac{1}{\sqrt{2}}\) (so \(y^2(0) = \frac{1}{2}\)):<br/>\[-\frac{1}{2(1/2)} + \frac{1/2}{2} = \frac{1}{4} - 1 + C \implies -1 + \frac{1}{4} = -\frac{3}{4} + C \implies C = 0.\]<br/>Thus, the particular solution satisfies:<br/>\[\frac{y^2}{2} - \frac{1}{2y^2} = \frac{e^{4x}}{4} - e^{-x}.\]<br/>Substituting \(x = \log_e 2\) (so \(e^x = 2\)):<br/>\[\frac{y^2}{2} - \frac{1}{2y^2} = \frac{2^4}{4} - \frac{1}{2} = 4 - \frac{1}{2} = \frac{7}{2}.\]<br/>Multiplying by 2:<br/>\[y^2 - \frac{1}{y^2} = 7.\]<br/>Let \(t = y^2 > 0\). Then \(t - \frac{1}{t} = 7 \implies t^2 - 7t - 1 = 0\).<br/>Using the quadratic formula:<br/>\[t = \frac{7 \pm \sqrt{49 + 4}}{2} = \frac{7 \pm \sqrt{53}}{2}.\]<br/>Since \(t = y^2 > 0\) and \(\sqrt{53} > 7\), we must take \(t = \frac{7 + \sqrt{53}}{2}\).<br/>Since \(y > 0\), taking the positive square root yields:<br/>\[y(\log_e 2) = \sqrt{\frac{7 + \sqrt{53}}{2}}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check \(t = \frac{7 + \sqrt{53}}{2}\): \(\frac{1}{t} = \frac{\sqrt{53} - 7}{2}\), so \(t - \frac{1}{t} = 7\). Hence, \(y(\log_e 2) = \sqrt{\frac{7 + \sqrt{53}}{2}}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अवकल समीकरण: \(\frac{dy}{dx} = \frac{e^{5x} y^3 + y^3}{e^x + e^x y^4}\), जहाँ \(y: \mathbb{R} \to (0, \infty)\) तथा प्रारंभिक शर्त \(y(0) = \frac{1}{\sqrt{2}}\) है। हमें \(y(\log_e 2)\) ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(y\) का सहप्रांत \((0, \infty)\) है, अतः सर्वत्र \(y > 0\) है, इसलिए \(y^3\) से भाग देना वैध है। साथ ही सभी वास्तविक \(x\) के लिए \(e^x > 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. प्रथम कोटि के साधारण अवकल समीकरणों के लिए चर पृथक्करण विधि।<br/>2. मानक समाकल: \(\int y^n \, dy = \frac{y^{n+1}}{n+1}\) (\(n \neq -1\)) तथा \(\int e^{kx} \, dx = \frac{e^{kx}}{k}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अंश और हर के गुणनखंड करने पर:<br/>\[\frac{dy}{dx} = \frac{y^3(e^{5x} + 1)}{e^x(1 + y^4)}।\]<br/>चरों को पृथक करने पर:<br/>\[\frac{1 + y^4}{y^3} \, dy = \frac{e^{5x} + 1}{e^x} \, dx \implies \left(y^{-3} + y\right) dy = \left(e^{4x} + e^{-x}\right) dx।\]<br/>दोनों पक्षों का समाकलन करने पर:<br/>\[-\frac{1}{2y^2} + \frac{y^2}{2} = \frac{e^{4x}}{4} - e^{-x} + C।\]<br/>\(y(0) = \frac{1}{\sqrt{2}}\) (अर्थात् \(y^2(0) = \frac{1}{2}\)) रखने पर:<br/>\[-\frac{1}{2(1/2)} + \frac{1/2}{2} = \frac{1}{4} - 1 + C \implies -1 + \frac{1}{4} = -\frac{3}{4} + C \implies C = 0।\]<br/>अतः विशिष्ट हल इस समीकरण को संतुष्ट करता है:<br/>\[\frac{y^2}{2} - \frac{1}{2y^2} = \frac{e^{4x}}{4} - e^{-x}।\]<br/>\(x = \log_e 2\) (अर्थात् \(e^x = 2\)) रखने पर:<br/>\[\frac{y^2}{2} - \frac{1}{2y^2} = \frac{2^4}{4} - \frac{1}{2} = 4 - \frac{1}{2} = \frac{7}{2}।\]<br/>2 से गुणा करने पर:<br/>\[y^2 - \frac{1}{y^2} = 7।\]<br/>माना \(t = y^2 > 0\)। तब \(t - \frac{1}{t} = 7 \implies t^2 - 7t - 1 = 0\)।<br/>द्विघात सूत्र का उपयोग करने पर:<br/>\[t = \frac{7 \pm \sqrt{49 + 4}}{2} = \frac{7 \pm \sqrt{53}}{2}।\]<br/>चूँकि \(t = y^2 > 0\) और \(\sqrt{53} > 7\), हमें \(t = \frac{7 + \sqrt{53}}{2}\) लेना होगा।<br/>चूँकि \(y > 0\), धनात्मक वर्गमूल लेने पर प्राप्त होता है:<br/>\[y(\log_e 2) = \sqrt{\frac{7 + \sqrt{53}}{2}}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(t = \frac{7 + \sqrt{53}}{2}\) की जाँच करने पर: \(\frac{1}{t} = \frac{\sqrt{53} - 7}{2}\), अतः \(t - \frac{1}{t} = 7\)। इसलिए, \(y(\log_e 2) = \sqrt{\frac{7 + \sqrt{53}}{2}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5 + \sqrt{35}}{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{7 + \sqrt{53}}{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{7 + \sqrt{53}}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5 + \sqrt{35}}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION1_Q04 - Definite integral of exponential rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the definite integral</p>
+\[\int_0^2 \frac{1}{3^x + 3}\,dx\]
+<p>is</p><hr/><p>निश्चित समाकल</p>
+\[\int_0^2 \frac{1}{3^x + 3}\,dx\]
+<p>का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_0^2 \frac{1}{3^x + 3}\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \(\frac{1}{3^x + 3}\) is continuous and strictly positive on \([0, 2]\), so the integral exists and is positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Algebraic rewriting: \(\frac{1}{a + b} = \frac{1}{b}\left(1 - \frac{a}{a + b}\right)\).<br/>2. Standard integral: \(\int \frac{f'(x)}{f(x)}\,dx = \log_e |f(x)| + C\), where \(\frac{d}{dx}(3^x) = 3^x \log_e 3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the integrand:<br/>\[I = \frac{1}{3}\int_0^2 \frac{(3^x + 3) - 3^x}{3^x + 3}\,dx = \frac{1}{3}\int_0^2 \left(1 - \frac{3^x}{3^x + 3}\right)dx.\]<br/>Splitting the integral:<br/>\[I = \frac{1}{3}\left[ x \right]_0^2 - \frac{1}{3\log_e 3}\int_0^2 \frac{3^x \log_e 3}{3^x + 3}\,dx.\]<br/>Evaluating both parts:<br/>\[I = \frac{2}{3} - \frac{1}{3\log_e 3}\left[\log_e(3^x + 3)\right]_0^2 = \frac{2}{3} - \frac{1}{3\log_e 3}\left(\log_e(3^2 + 3) - \log_e(3^0 + 3)\right).\]<br/>Simplifying the logarithmic terms:<br/>\[I = \frac{2}{3} - \frac{1}{3\log_e 3}\left(\log_e 12 - \log_e 4\right) = \frac{2}{3} - \frac{\log_e(12/4)}{3\log_e 3} = \frac{2}{3} - \frac{\log_e 3}{3\log_e 3} = \frac{2}{3} - \frac{1}{3} = \frac{1}{3}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>On \([0, 2]\), \(3^x + 3 \in [4, 12]\), so \(\frac{1}{3^x + 3} \in \left[\frac{1}{12}, \frac{1}{4}\right]\). Thus \(I \in \left[\frac{2}{12}, \frac{2}{4}\right] = \left[\frac{1}{6}, \frac{1}{2}\right]\). The value \(\frac{1}{3}\) lies comfortably in this interval. Hence, the value of the definite integral is \(\frac{1}{3}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें निश्चित समाकल \(I = \int_0^2 \frac{1}{3^x + 3}\,dx\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>समाकल्य \(\frac{1}{3^x + 3}\) अंतराल \([0, 2]\) पर संतत और पूर्णतः धनात्मक है, अतः समाकल का अस्तित्व है और इसका मान धनात्मक होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. बीजीय पुनर्व्यवस्था: \(\frac{1}{a + b} = \frac{1}{b}\left(1 - \frac{a}{a + b}\right)\)।<br/>2. मानक समाकल: \(\int \frac{f'(x)}{f(x)}\,dx = \log_e |f(x)| + C\), जहाँ \(\frac{d}{dx}(3^x) = 3^x \log_e 3\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>समाकल्य को पुनः लिखने पर:<br/>\[I = \frac{1}{3}\int_0^2 \frac{(3^x + 3) - 3^x}{3^x + 3}\,dx = \frac{1}{3}\int_0^2 \left(1 - \frac{3^x}{3^x + 3}\right)dx।\]<br/>समाकल को विभाजित करने पर:<br/>\[I = \frac{1}{3}\left[ x \right]_0^2 - \frac{1}{3\log_e 3}\int_0^2 \frac{3^x \log_e 3}{3^x + 3}\,dx।\]<br/>दोनों भागों का मान निकालने पर:<br/>\[I = \frac{2}{3} - \frac{1}{3\log_e 3}\left[\log_e(3^x + 3)\right]_0^2 = \frac{2}{3} - \frac{1}{3\log_e 3}\left(\log_e(3^2 + 3) - \log_e(3^0 + 3)\right)।\]<br/>लघुगणकीय पदों को सरल करने पर:<br/>\[I = \frac{2}{3} - \frac{1}{3\log_e 3}\left(\log_e 12 - \log_e 4\right) = \frac{2}{3} - \frac{\log_e(12/4)}{3\log_e 3} = \frac{2}{3} - \frac{\log_e 3}{3\log_e 3} = \frac{2}{3} - \frac{1}{3} = \frac{1}{3}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\([0, 2]\) पर \(3^x + 3 \in [4, 12]\), अतः \(\frac{1}{3^x + 3} \in \left[\frac{1}{12}, \frac{1}{4}\right]\)। इसलिए \(I \in \left[\frac{2}{12}, \frac{2}{4}\right] = \left[\frac{1}{6}, \frac{1}{2}\right]\)। प्राप्त मान \(\frac{1}{3}\) इस अंतराल में स्थित है। अतः निश्चित समाकल का मान \(\frac{1}{3}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\log_e 3}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\log_e 3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION2_Q05 - Tenth derivative of polynomial function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Consider the polynomial function \(f\colon \mathbb{R}\to \mathbb{R}\) defined by</p>
+\[f(x) = \frac{d^{10}}{dx^{10}} ((x^2 - 1)^{10}), \quad \text{for all } x \in \mathbb{R}.\]
+<p>Here \(\frac{d^{10}}{dx^{10}}((x^2 - 1)^{10})\) is the \(10^{\text{th}}\) order derivative of the function \((x^2 - 1)^{10}\).</p>
+<p>Then which of the following statements is (are) TRUE?</p><hr/><p>माना \(\mathbb{R}\) सभी वास्तविक संख्याओं के समुच्चय को निरूपित करता है। बहुपद फलन \(f\colon \mathbb{R}\to \mathbb{R}\) पर विचार कीजिए जो</p>
+\[f(x) = \frac{d^{10}}{dx^{10}} ((x^2 - 1)^{10}), \quad \text{सभी } x \in \mathbb{R} \text{ के लिए}\]
+<p>द्वारा परिभाषित है। यहाँ \(\frac{d^{10}}{dx^{10}}((x^2 - 1)^{10})\), फलन \((x^2 - 1)^{10}\) का \(10\text{वाँ}\) अवकलज है।</p>
+<p>तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{d^{10}}{dx^{10}}((x^2 - 1)^{10})\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\((x^2 - 1)^{10}\) is a polynomial of degree 20, so its 10th derivative is a well-defined polynomial on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Binomial theorem: \((x^2 - 1)^{10} = \sum_{k=0}^{10} \binom{10}{k} (-1)^{10-k} x^{2k}\).<br/>2. \(n^{\text{th}}\) derivative of \(x^m\) for \(m \ge n\) is \(\frac{m!}{(m-n)!}x^{m-n}\), and \(0\) for \(m &lt; n\).<br/>3. General Leibniz rule: \(\frac{d^n}{dx^n}(u(x)v(x)) = \sum_{r=0}^n \binom{n}{r} u^{(r)}(x) v^{(n-r)}(x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Degree of \(f(x)\):</strong> The highest power term in \((x^2 - 1)^{10}\) is \(x^{20}\). Differentiating 10 times gives the highest power \(x^{20-10} = x^{10}\) with non-zero coefficient \(\frac{20!}{10!}\). Thus, the degree of \(f(x)\) is \(10\).<br/><br/><strong>Coefficient of \(x^8\):</strong> To obtain \(x^8\) after 10 differentiations, we need the \(x^{18}\) term in \((x^2 - 1)^{10}\), which corresponds to \(k = 9\):<br/>\[\binom{10}{9}(-1)^1 x^{18} = -10 x^{18}.\]<br/>Differentiating \(-10x^{18}\) ten times gives:<br/>\[-10 \cdot \frac{18!}{(18-10)!} x^8 = (-10)\left(\frac{18!}{8!}\right)x^8.\]<br/>Thus, the coefficient of \(x^8\) in \(f(x)\) is \((-10)\left(\frac{18!}{8!}\right)\).<br/><br/><strong>Constant term of \(f(x)\):</strong> The constant term comes from differentiating the \(x^{10}\) term (\(k = 5\)) ten times:<br/>\[\binom{10}{5}(-1)^5 x^{10} \xrightarrow{d^{10}/dx^{10}} -\binom{10}{5} \cdot 10! = -\frac{(10!)^2}{(5!)^2} \neq -\frac{10!}{5!}.\]<br/><br/><strong>Value of \(f(1) + f(-1)\):</strong> Write \((x^2 - 1)^{10} = (x - 1)^{10}(x + 1)^{10}\). By Leibniz rule:<br/>\[f(x) = \sum_{r=0}^{10} \binom{10}{r} \left[\frac{d^r}{dx^r}(x-1)^{10}\right]\left[\frac{d^{10-r}}{dx^{10-r}}(x+1)^{10}\right].\]<br/>At \(x = 1\), \(\frac{d^r}{dx^r}(x-1)^{10}\) vanishes for all \(r &lt; 10\) because a factor \((x-1)^{10-r}\) remains. Only the \(r = 10\) term survives:<br/>\[f(1) = \binom{10}{10} \cdot (10!) \cdot (1+1)^{10} = 10! \cdot 2^{10}.\]<br/>Since \((x^2 - 1)^{10}\) is an even function, its \(10^{\text{th}}\) (even-order) derivative \(f(x)\) is also an even function, so \(f(-1) = f(1) = 10! \cdot 2^{10}\). Therefore:<br/>\[f(1) + f(-1) = 2 \cdot 10! \cdot 2^{10} = 10! \cdot 2^{11}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: the coefficient of \(x^8\) is \((-10)\left(\frac{18!}{8!}\right)\), \(f(1) + f(-1) = 10!\, 2^{11}\), and the degree of \(f(x)\) is \(10\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(f(x) = \frac{d^{10}}{dx^{10}}((x^2 - 1)^{10})\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\((x^2 - 1)^{10}\) घात 20 का एक बहुपद है, अतः इसका 10वाँ अवकलज \(\mathbb{R}\) पर एक सुपरिभाषित बहुपद है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. द्विपद प्रमेय: \((x^2 - 1)^{10} = \sum_{k=0}^{10} \binom{10}{k} (-1)^{10-k} x^{2k}\)।<br/>2. \(m \ge n\) के लिए \(x^m\) का \(n\text{वाँ}\) अवकलज \(\frac{m!}{(m-n)!}x^{m-n}\) होता है, तथा \(m &lt; n\) के लिए \(0\) होता है।<br/>3. व्यापक लाइबनिट्ज़ नियम: \(\frac{d^n}{dx^n}(u(x)v(x)) = \sum_{r=0}^n \binom{n}{r} u^{(r)}(x) v^{(n-r)}(x)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>\(f(x)\) की घात:</strong> \((x^2 - 1)^{10}\) में उच्चतम घात का पद \(x^{20}\) है। 10 बार अवकलन करने पर उच्चतम घात \(x^{20-10} = x^{10}\) प्राप्त होती है जिसका अशून्य गुणांक \(\frac{20!}{10!}\) है। अतः \(f(x)\) की घात \(10\) है।<br/><br/><strong>\(x^8\) का गुणांक:</strong> 10 अवकलनों के बाद \(x^8\) प्राप्त करने के लिए हमें \((x^2 - 1)^{10}\) में \(x^{18}\) के पद की आवश्यकता है, जो \(k = 9\) के संगत है:<br/>\[\binom{10}{9}(-1)^1 x^{18} = -10 x^{18}।\]<br/>\(-10x^{18}\) का 10 बार अवकलन करने पर:<br/>\[-10 \cdot \frac{18!}{(18-10)!} x^8 = (-10)\left(\frac{18!}{8!}\right)x^8।\]<br/>अतः \(f(x)\) में \(x^8\) का गुणांक \((-10)\left(\frac{18!}{8!}\right)\) है।<br/><br/><strong>\(f(x)\) का अचर पद:</strong> अचर पद \(x^{10}\) वाले पद (\(k = 5\)) का 10 बार अवकलन करने से प्राप्त होता है:<br/>\[\binom{10}{5}(-1)^5 x^{10} \xrightarrow{d^{10}/dx^{10}} -\binom{10}{5} \cdot 10! = -\frac{(10!)^2}{(5!)^2} \neq -\frac{10!}{5!}।\]<br/><br/><strong>\(f(1) + f(-1)\) का मान:</strong> \((x^2 - 1)^{10} = (x - 1)^{10}(x + 1)^{10}\) लिखें। लाइबनिट्ज़ नियम से:<br/>\[f(x) = \sum_{r=0}^{10} \binom{10}{r} \left[\frac{d^r}{dx^r}(x-1)^{10}\right]\left[\frac{d^{10-r}}{dx^{10-r}}(x+1)^{10}\right]।\]<br/>\(x = 1\) पर, सभी \(r &lt; 10\) के लिए \(\frac{d^r}{dx^r}(x-1)^{10}\) शून्य हो जाता है क्योंकि \((x-1)^{10-r}\) का गुणनखंड शेष रहता है। केवल \(r = 10\) वाला पद बचता है:<br/>\[f(1) = \binom{10}{10} \cdot (10!) \cdot (1+1)^{10} = 10! \cdot 2^{10}।\]<br/>चूँकि \((x^2 - 1)^{10}\) एक सम फलन है, इसका \(10\text{वाँ}\) (सम-कोटि) अवकलज \(f(x)\) भी एक सम फलन है, अतः \(f(-1) = f(1) = 10! \cdot 2^{10}\)। इसलिए:<br/>\[f(1) + f(-1) = 2 \cdot 10! \cdot 2^{10} = 10! \cdot 2^{11}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं: \(x^8\) का गुणांक \((-10)\left(\frac{18!}{8!}\right)\) है, \(f(1) + f(-1) = 10!\, 2^{11}\) है, तथा \(f(x)\) की घात \(10\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The coefficient of \(x^{8}\) in the polynomial \(f(x)\) is \((-10)\left(\frac{18!}{8!}\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The value of \(f(1)+f(-1)\) is equal to \(10! \, 2^{11}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The degree of the polynomial \(f(x)\) is 10</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The constant term of the polynomial \(f(x)\) is \(-\left(\frac{10!}{5!}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:higher-order-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION2_Q06 - Quadratic equation with AP coefficients and integer roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be positive integers in arithmetic progression such that the equation</p>
+\[ax^2 + bx + c = 0\]
+<p>has only integer solutions.</p>
+<p>Then which of the following statements is (are) TRUE ?</p><hr/><p>माना \(a, b, c\) समांतर श्रेढ़ी में धनात्मक पूर्णांक हैं इस प्रकार कि समीकरण</p>
+\[ax^2 + bx + c = 0\]
+<p>के केवल पूर्णांक हल हैं।</p>
+<p>तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c \in \mathbb{Z}^+\) are in arithmetic progression (AP), and the quadratic equation \(ax^2 + bx + c = 0\) has only integer roots.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b, c &gt; 0\), for any real root \(x\), \(ax^2 + bx + c = 0\) implies \(x &lt; 0\). Thus, let the two integer roots be \(-p\) and \(-q\), where \(p, q \in \mathbb{Z}^+\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Condition for AP: \(2b = a + c\).<br/>2. Vieta's formulas for \(ax^2 + bx + c = 0\): sum of roots \(= -\frac{b}{a}\) and product of roots \(= \frac{c}{a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>By Vieta's formulas:<br/>\[-(p + q) = -\frac{b}{a} \implies b = a(p + q),\]<br/>\[pq = \frac{c}{a} \implies c = apq.\]<br/>Substituting \(b\) and \(c\) into the AP condition \(2b = a + c\):<br/>\[2a(p + q) = a + apq.\]<br/>Since \(a &gt; 0\), dividing by \(a\) gives:<br/>\[2(p + q) = 1 + pq \implies pq - 2p - 2q + 1 = 0 \implies (p - 2)(q - 2) = 3.\]<br/>Since \(p, q\) are positive integers, \(p - 2\) and \(q - 2\) are integers greater than or equal to \(-1\). Factoring \(3\) as a product of two integers gives:<br/>- \((p - 2, q - 2) = (1, 3)\) or \((3, 1)\), which yields \(\{p, q\} = \{3, 5\}\).<br/>- \((p - 2, q - 2) = (-1, -3)\) or \((-3, -1)\), which yields \(\{p, q\} = \{1, -1\}\), impossible since \(p, q &gt; 0\).<br/><br/>Therefore, the roots of \(ax^2 + bx + c = 0\) are uniquely \(-3\) and \(-5\).<br/>Consequently, \(b = a(3 + 5) = 8a\) and \(c = a(3 \cdot 5) = 15a\).<br/><br/>Evaluating each statement:<br/>1. \(c - b = 15a - 8a = 7a\), which is an integer multiple of \(a\). This is true.<br/>2. Both roots are \(-3\) and \(-5\), which are odd integers. This is true.<br/>3. If \(c = 15\), then \(15a = 15 \implies a = 1\), so \(b = 8(1) = 8\) and \(ab = 8\). This is true.<br/>4. If \(b = 8\), then \(a = 1, c = 15\), and the roots are \(-3\) and \(-5\), so \(x = 3\) is not a root (in fact \(1(3)^2 + 8(3) + 15 = 48 \neq 0\)). This is false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For any \(a \in \mathbb{Z}^+\), \((a, 8a, 15a)\) is in AP with common difference \(7a\), and \(ax^2 + 8ax + 15a = a(x+3)(x+5) = 0\) has roots \(-3, -5\). Thus, the true statements are: \(c - b\) is an integer multiple of \(a\); both roots are odd integers; and if \(c = 15\), then \(ab = 8\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(a, b, c \in \mathbb{Z}^+\) समांतर श्रेढ़ी (AP) में हैं, और द्विघात समीकरण \(ax^2 + bx + c = 0\) के केवल पूर्णांक मूल हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(a, b, c &gt; 0\) हैं, किसी भी वास्तविक मूल \(x\) के लिए \(ax^2 + bx + c = 0\) से \(x &lt; 0\) प्राप्त होता है। अतः माना दो पूर्णांक मूल \(-p\) और \(-q\) हैं, जहाँ \(p, q \in \mathbb{Z}^+\) हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. समांतर श्रेढ़ी की शर्त: \(2b = a + c\)।<br/>2. \(ax^2 + bx + c = 0\) के लिए वियेता के सूत्र: मूलों का योग \(= -\frac{b}{a}\) तथा मूलों का गुणनफल \(= \frac{c}{a}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>वियेता के सूत्रों से:<br/>\[-(p + q) = -\frac{b}{a} \implies b = a(p + q),\]<br/>\[pq = \frac{c}{a} \implies c = apq।\]<br/>\(b\) और \(c\) के मान AP की शर्त \(2b = a + c\) में रखने पर:<br/>\[2a(p + q) = a + apq।\]<br/>चूँकि \(a &gt; 0\), \(a\) से भाग देने पर:<br/>\[2(p + q) = 1 + pq \implies pq - 2p - 2q + 1 = 0 \implies (p - 2)(q - 2) = 3।\]<br/>चूँकि \(p, q\) धनात्मक पूर्णांक हैं, \(p - 2\) और \(q - 2\) ऐसे पूर्णांक हैं जो \(-1\) से बड़े या बराबर हैं। \(3\) के दो पूर्णांकों के गुणनफल के रूप में गुणनखंड करने पर:<br/>- \((p - 2, q - 2) = (1, 3)\) या \((3, 1)\), जिससे \(\{p, q\} = \{3, 5\}\) प्राप्त होता है।<br/>- \((p - 2, q - 2) = (-1, -3)\) या \((-3, -1)\), जिससे \(\{p, q\} = \{1, -1\}\) प्राप्त होता है, जो असंभव है क्योंकि \(p, q &gt; 0\) है।<br/><br/>अतः \(ax^2 + bx + c = 0\) के मूल अद्वितीय रूप से \(-3\) और \(-5\) हैं।<br/>परिणामस्वरूप, \(b = a(3 + 5) = 8a\) और \(c = a(3 \cdot 5) = 15a\) है।<br/><br/>प्रत्येक कथन का मूल्यांकन करने पर:<br/>1. \(c - b = 15a - 8a = 7a\), जो \(a\) का एक पूर्णांक गुणज है। यह सत्य है।<br/>2. दोनों मूल \(-3\) और \(-5\) हैं, जो विषम पूर्णांक हैं। यह सत्य है।<br/>3. यदि \(c = 15\), तो \(15a = 15 \implies a = 1\), अतः \(b = 8(1) = 8\) और \(ab = 8\)। यह सत्य है।<br/>4. यदि \(b = 8\), तो \(a = 1, c = 15\), और मूल \(-3\) तथा \(-5\) हैं, अतः \(x = 3\) मूल नहीं है (वास्तव में \(1(3)^2 + 8(3) + 15 = 48 \neq 0\))। यह असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>किसी भी \(a \in \mathbb{Z}^+\) के लिए, \((a, 8a, 15a)\) सार्व अंतर \(7a\) के साथ AP में हैं, और \(ax^2 + 8ax + 15a = a(x+3)(x+5) = 0\) के मूल \(-3, -5\) हैं। अतः सत्य कथन ये हैं: \(c - b\), \(a\) का एक पूर्णांक गुणज है; दोनों मूल विषम पूर्णांक हैं; और यदि \(c = 15\), तो \(ab = 8\)।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(c - b\) is an integer multiple of \(a\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Both the roots of the equation \(ax^2 + bx + c = 0\) are odd integers</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(c = 15\), then \(ab = 8\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(b = 8\), then \(x = 3\) is a root of the equation \(ax^2 + bx + c = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION2_Q07 - Orthocentre and area of 3D triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(L\) be the straight line joining the points \(P(1, 2, -1)\) and \(Q(2, 3, 1)\). Let \(S\) be the foot of the perpendicular drawn from the point \(R(4, -1, 5)\) to the line \(L\). Another line passing through \(R\) intersects \(L\) at a point \(T\) such that the point \(S\) divides the line segment \(PT\) internally in the ratio \(|PS| : |ST| = 1 : 2\), where \(|PS|\) and \(|ST|\) are the lengths of the line segments \(PS\) and \(ST\), respectively.</p>
+<p>Then which of the following statements is (are) TRUE ?</p><hr/><p>माना \(L\) बिंदुओं \(P(1, 2, -1)\) और \(Q(2, 3, 1)\) को मिलाने वाली सरल रेखा है। माना \(S\), बिंदु \(R(4, -1, 5)\) से रेखा \(L\) पर डाले गए लंब का पाद है। \(R\) से होकर जाने वाली एक अन्य रेखा, \(L\) को बिंदु \(T\) पर इस प्रकार प्रतिच्छेद करती है कि बिंदु \(S\) रेखाखंड \(PT\) को \(|PS| : |ST| = 1 : 2\) के अनुपात में अंतः विभाजित करता है, जहाँ \(|PS|\) और \(|ST|\) क्रमशः रेखाखंडों \(PS\) और \(ST\) की लंबाइयाँ हैं।</p>
+<p>तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P(1, 2, -1)\), \(Q(2, 3, 1)\), \(R(4, -1, 5)\). Line \(L\) passes through \(P\) and \(Q\). \(S\) is the foot of the perpendicular from \(R\) to \(L\). Point \(T\) lies on \(L\) such that \(S\) divides \(PT\) internally in the ratio \(1:2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard 3D Cartesian coordinate system. Vectors are represented in component form \((x, y, z)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parametric form of line \(L\): \(\vec{r} = \vec{P} + t(\vec{Q} - \vec{P})\).<br/>2. Perpendicularity condition: \(\overrightarrow{RS} \cdot \vec{d} = 0\).<br/>3. Area of \(\triangle PRT = \frac{1}{2} \times |PT| \times |RS|\).<br/>4. Orthocentre \(H\) is the intersection of the altitudes: \(H\) lies on \(RS\) (since \(RS \perp PT\)) and satisfies \(\overrightarrow{PH} \cdot \overrightarrow{RT} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Direction vector of \(L\) is \(\vec{d} = Q - P = (1, 1, 2)\).<br/>Any point on \(L\) is \((1+t, 2+t, -1+2t)\). For \(S\) corresponding to parameter \(t_S\):<br/>\[\overrightarrow{RS} = (1+t_S - 4, 2+t_S + 1, -1+2t_S - 5) = (t_S - 3, t_S + 3, 2t_S - 6).\]<br/>Using \(\overrightarrow{RS} \cdot \vec{d} = 0\):<br/>\[(t_S - 3)(1) + (t_S + 3)(1) + (2t_S - 6)(2) = 0 \implies 6t_S - 12 = 0 \implies t_S = 2.\]<br/>Thus, \(S = (3, 4, 3)\), and \(\overrightarrow{RS} = (-1, 5, -2)\), giving \(|RS| = \sqrt{(-1)^2 + 5^2 + (-2)^2} = \sqrt{30}\).<br/><br/>Since \(S\) divides \(PT\) internally in the ratio \(1 : 2\), we have \(\overrightarrow{PT} = 3\overrightarrow{PS}\), so \(t_T = 3t_S = 6\).<br/>Thus, \(T = (1 + 6, 2 + 6, -1 + 12) = (7, 8, 11)\).<br/>Length \(|PT| = 6|\vec{d}| = 6\sqrt{1^2 + 1^2 + 2^2} = 6\sqrt{6}\).<br/><br/><strong>Area of \(\triangle PRT\):</strong><br/>\[\text{Area} = \frac{1}{2} |PT| \cdot |RS| = \frac{1}{2} (6\sqrt{6}) (\sqrt{30}) = 3\sqrt{180} = 18\sqrt{5}.\]<br/><br/><strong>Orthocentre \(H\) of \(\triangle PRT\):</strong><br/>Since \(RS\) is the altitude from \(R\) to \(PT\), \(H\) lies on line \(RS\):<br/>\[H = R + \lambda \overrightarrow{RS} = (4 - \lambda, -1 + 5\lambda, 5 - 2\lambda).\]<br/>Also, \(PH \perp RT\), where \(\overrightarrow{RT} = T - R = (3, 9, 6) = 3(1, 3, 2)\).<br/>\[\overrightarrow{PH} = (3 - \lambda, -3 + 5\lambda, 6 - 2\lambda).\]<br/>Setting \(\overrightarrow{PH} \cdot (1, 3, 2) = 0\):<br/>\[(3 - \lambda) + 3(-3 + 5\lambda) + 2(6 - 2\lambda) = 0 \implies 6 + 10\lambda = 0 \implies \lambda = -\frac{3}{5}.\]<br/>Substituting \(\lambda = -\frac{3}{5}\) into \(H\):<br/>\[H = \left(4 + \frac{3}{5}, -1 - 3, 5 + \frac{6}{5}\right) = \left(\frac{23}{5}, -4, \frac{31}{5}\right).\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verify \(\overrightarrow{TH} \cdot \overrightarrow{PR} = 0\): \(\overrightarrow{TH} = \left(-\frac{12}{5}, -12, -\frac{24}{5}\right) = -\frac{12}{5}(1, 5, 2)\) and \(\overrightarrow{PR} = (3, -3, 6) = 3(1, -1, 2)\); dot product is \(-\frac{36}{5}(1 - 5 + 4) = 0\). Thus, the orthocentre of \(\triangle PRT\) is \(\left(\frac{23}{5}, -4, \frac{31}{5}\right)\) and its area is \(18\sqrt{5}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>बिंदु \(P(1, 2, -1)\), \(Q(2, 3, 1)\), \(R(4, -1, 5)\) हैं। रेखा \(L\), \(P\) और \(Q\) से होकर जाती है। \(S\), \(R\) से \(L\) पर डाले गए लंब का पाद है। बिंदु \(T\), \(L\) पर इस प्रकार स्थित है कि \(S\), \(PT\) को \(1:2\) के अनुपात में अंतः विभाजित करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक त्रिविमीय कार्तीय निर्देशांक प्रणाली। सदिशों को घटक रूप \((x, y, z)\) में दर्शाया गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. रेखा \(L\) का प्राचलिक रूप: \(\vec{r} = \vec{P} + t(\vec{Q} - \vec{P})\)।<br/>2. लंबवत होने की शर्त: \(\overrightarrow{RS} \cdot \vec{d} = 0\)।<br/>3. \(\triangle PRT\) का क्षेत्रफल \(= \frac{1}{2} \times |PT| \times |RS|\)।<br/>4. लंबकेंद्र \(H\) शीर्षलंबों का प्रतिच्छेदन बिंदु है: \(H\), \(RS\) पर स्थित है (चूँकि \(RS \perp PT\)) और \(\overrightarrow{PH} \cdot \overrightarrow{RT} = 0\) को संतुष्ट करता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(L\) का दिक्-सदिश \(\vec{d} = Q - P = (1, 1, 2)\) है।<br/>\(L\) पर कोई भी बिंदु \((1+t, 2+t, -1+2t)\) है। प्राचल \(t_S\) के संगत बिंदु \(S\) के लिए:<br/>\[\overrightarrow{RS} = (1+t_S - 4, 2+t_S + 1, -1+2t_S - 5) = (t_S - 3, t_S + 3, 2t_S - 6)।\]<br/>\(\overrightarrow{RS} \cdot \vec{d} = 0\) का उपयोग करने पर:<br/>\[(t_S - 3)(1) + (t_S + 3)(1) + (2t_S - 6)(2) = 0 \implies 6t_S - 12 = 0 \implies t_S = 2।\]<br/>अतः \(S = (3, 4, 3)\), और \(\overrightarrow{RS} = (-1, 5, -2)\), जिससे \(|RS| = \sqrt{(-1)^2 + 5^2 + (-2)^2} = \sqrt{30}\) प्राप्त होता है।<br/><br/>चूँकि \(S\), \(PT\) को \(1 : 2\) के अनुपात में अंतः विभाजित करता है, इसलिए \(\overrightarrow{PT} = 3\overrightarrow{PS}\), अतः \(t_T = 3t_S = 6\)।<br/>अतः \(T = (1 + 6, 2 + 6, -1 + 12) = (7, 8, 11)\) है।<br/>लंबाई \(|PT| = 6|\vec{d}| = 6\sqrt{1^2 + 1^2 + 2^2} = 6\sqrt{6}\) है।<br/><br/><strong>\(\triangle PRT\) का क्षेत्रफल:</strong><br/>\[\text{क्षेत्रफल} = \frac{1}{2} |PT| \cdot |RS| = \frac{1}{2} (6\sqrt{6}) (\sqrt{30}) = 3\sqrt{180} = 18\sqrt{5}।\]<br/><br/><strong>\(\triangle PRT\) का लंबकेंद्र \(H\):</strong><br/>चूँकि \(RS\), \(R\) से \(PT\) पर शीर्षलंब है, इसलिए \(H\) रेखा \(RS\) पर स्थित है:<br/>\[H = R + \lambda \overrightarrow{RS} = (4 - \lambda, -1 + 5\lambda, 5 - 2\lambda)।\]<br/>साथ ही, \(PH \perp RT\), जहाँ \(\overrightarrow{RT} = T - R = (3, 9, 6) = 3(1, 3, 2)\) है।<br/>\[\overrightarrow{PH} = (3 - \lambda, -3 + 5\lambda, 6 - 2\lambda)।\]<br/>\(\overrightarrow{PH} \cdot (1, 3, 2) = 0\) रखने पर:<br/>\[(3 - \lambda) + 3(-3 + 5\lambda) + 2(6 - 2\lambda) = 0 \implies 6 + 10\lambda = 0 \implies \lambda = -\frac{3}{5}।\]<br/>\(H\) में \(\lambda = -\frac{3}{5}\) रखने पर:<br/>\[H = \left(4 + \frac{3}{5}, -1 - 3, 5 + \frac{6}{5}\right) = \left(\frac{23}{5}, -4, \frac{31}{5}\right)।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\overrightarrow{TH} \cdot \overrightarrow{PR} = 0\) की जाँच करने पर: \(\overrightarrow{TH} = -\frac{12}{5}(1, 5, 2)\) और \(\overrightarrow{PR} = 3(1, -1, 2)\); अदिश गुणनफल \(-\frac{36}{5}(1 - 5 + 4) = 0\) है। अतः \(\triangle PRT\) का लंबकेंद्र \(\left(\frac{23}{5}, -4, \frac{31}{5}\right)\) है और इसका क्षेत्रफल \(18\sqrt{5}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The orthocentre of the triangle \(PRT\) is \(\left(\frac{23}{5}, -4, \frac{31}{5}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The orthocentre of the triangle \(PRT\) is \((4, 3, 5)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The area of the triangle \(PRT\) is \(6\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The area of the triangle \(PRT\) is \(18\sqrt{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION2_Q08 - Linear differential equation and function analysis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = f(x)\) be the real valued function defined on the interval \((0, \infty)\), satisfying \(y(1) = 0\) and the differential equation</p>
+\[x \frac{dy}{dx} = y - x^3.\]
+<p>Then which of the following statements is (are) TRUE ?</p><hr/><p>माना \(y = f(x)\) अंतराल \((0, \infty)\) पर परिभाषित एक वास्तविक मान फलन है, जो \(y(1) = 0\) और अवकल समीकरण</p>
+\[x \frac{dy}{dx} = y - x^3\]
+<p>को संतुष्ट करता है। तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation \(x \frac{dy}{dx} = y - x^3\) on \((0, \infty)\) with \(y(1) = 0\). Also \(g(x) = 4x^3 - 5x^2 + \frac{3}{2}x\) for \(x &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0, \infty)\), \(x &gt; 0\) everywhere, so division by \(x\) is valid.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Linear first-order ODE \(\frac{dy}{dx} + P(x)y = Q(x)\) has integrating factor \(\text{IF} = e^{\int P(x)\,dx}\).<br/>2. First and second derivative tests for local extrema and monotonicity.<br/>3. Discriminant and Vieta's formulas for roots of a quadratic equation.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing by \(x\):<br/>\[\frac{dy}{dx} - \frac{1}{x}y = -x^2.\]<br/>Integrating factor: \(\text{IF} = e^{-\int \frac{1}{x}\,dx} = e^{-\log_e x} = \frac{1}{x}\) (for \(x &gt; 0\)).<br/>Multiplying through by \(\frac{1}{x}\):<br/>\[\frac{d}{dx}\left(\frac{y}{x}\right) = -x \implies \frac{y}{x} = -\frac{x^2}{2} + C.\]<br/>Using \(y(1) = 0\): \(0 = -\frac{1}{2} + C \implies C = \frac{1}{2}\).<br/>Thus:<br/>\[f(x) = y(x) = \frac{x}{2} - \frac{x^3}{2}.\]<br/><br/><strong>Extrema and Monotonicity:</strong><br/>\[f'(x) = \frac{1}{2} - \frac{3x^2}{2} = \frac{1 - 3x^2}{2}, \quad f''(x) = -3x.\]<br/>Setting \(f'(x) = 0\) on \((0, \infty)\) gives \(x = \frac{1}{\sqrt{3}}\).<br/>Since \(f''\left(\frac{1}{\sqrt{3}}\right) = -\sqrt{3} &lt; 0\), \(f\) has a local maximum at \(x = \frac{1}{\sqrt{3}}\).<br/>For \(x \in (1, 2)\), \(1 - 3x^2 &lt; 0\), so \(f'(x) &lt; 0\), meaning \(f\) is decreasing on \((1, 2)\).<br/><br/><strong>Intersection with \(g(x)\):</strong><br/>Setting \(f(x) = g(x)\) for \(x &gt; 0\):<br/>\[\frac{x}{2} - \frac{x^3}{2} = 4x^3 - 5x^2 + \frac{3}{2}x.\]<br/>Since \(x &gt; 0\), divide by \(x\) and multiply by \(2\):<br/>\[1 - x^2 = 8x^2 - 10x + 3 \implies 9x^2 - 10x + 2 = 0.\]<br/>The discriminant is \(\Delta = (-10)^2 - 4(9)(2) = 100 - 72 = 28 &gt; 0\).<br/>The sum of roots is \(\frac{10}{9} &gt; 0\) and the product of roots is \(\frac{2}{9} &gt; 0\), so both roots are distinct and positive. Thus, the set \(\{x \in (0, \infty) : f(x) = g(x)\}\) has \(2\) elements.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are: \(f\) has a local maximum at \(x = \frac{1}{\sqrt{3}}\), and the set \(\{x \in (0, \infty) : f(x) = g(x)\}\) has \(2\) elements.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\((0, \infty)\) पर अवकल समीकरण \(x \frac{dy}{dx} = y - x^3\) तथा \(y(1) = 0\) दिया गया है। साथ ही \(x &gt; 0\) के लिए \(g(x) = 4x^3 - 5x^2 + \frac{3}{2}x\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(x \in (0, \infty)\), सर्वत्र \(x &gt; 0\) है, इसलिए \(x\) से भाग देना वैध है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. रैखिक प्रथम कोटि ODE \(\frac{dy}{dx} + P(x)y = Q(x)\) का समाकलन गुणक \(\text{IF} = e^{\int P(x)\,dx}\) होता है।<br/>2. स्थानीय चरम मान और एकदिष्टता के लिए प्रथम और द्वितीय अवकलज परीक्षण।<br/>3. द्विघात समीकरण के मूलों के लिए विविक्तकर और वियेता के सूत्र।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x\) से भाग देने पर:<br/>\[\frac{dy}{dx} - \frac{1}{x}y = -x^2।\]<br/>समाकलन गुणक: \(\text{IF} = e^{-\int \frac{1}{x}\,dx} = e^{-\log_e x} = \frac{1}{x}\) (\(x &gt; 0\) के लिए)।<br/>\(\frac{1}{x}\) से गुणा करने पर:<br/>\[\frac{d}{dx}\left(\frac{y}{x}\right) = -x \implies \frac{y}{x} = -\frac{x^2}{2} + C।\]<br/>\(y(1) = 0\) का उपयोग करने पर: \(0 = -\frac{1}{2} + C \implies C = \frac{1}{2}\)।<br/>अतः:<br/>\[f(x) = y(x) = \frac{x}{2} - \frac{x^3}{2}।\]<br/><br/><strong>चरम मान और एकदिष्टता:</strong><br/>\[f'(x) = \frac{1}{2} - \frac{3x^2}{2} = \frac{1 - 3x^2}{2}, \quad f''(x) = -3x।\]<br/>\((0, \infty)\) पर \(f'(x) = 0\) रखने पर \(x = \frac{1}{\sqrt{3}}\) प्राप्त होता है।<br/>चूँकि \(f''\left(\frac{1}{\sqrt{3}}\right) = -\sqrt{3} &lt; 0\), इसलिए \(f\) का \(x = \frac{1}{\sqrt{3}}\) पर स्थानीय उच्चिष्ठ है।<br/>\(x \in (1, 2)\) के लिए \(1 - 3x^2 &lt; 0\), अतः \(f'(x) &lt; 0\), जिसका अर्थ है कि \(f\) अंतराल \((1, 2)\) में ह्रासमान है।<br/><br/><strong>\(g(x)\) के साथ प्रतिच्छेदन:</strong><br/>\(x &gt; 0\) के लिए \(f(x) = g(x)\) रखने पर:<br/>\[\frac{x}{2} - \frac{x^3}{2} = 4x^3 - 5x^2 + \frac{3}{2}x।\]<br/>चूँकि \(x &gt; 0\), \(x\) से भाग देने और \(2\) से गुणा करने पर:<br/>\[1 - x^2 = 8x^2 - 10x + 3 \implies 9x^2 - 10x + 2 = 0।\]<br/>विविक्तकर \(\Delta = (-10)^2 - 4(9)(2) = 100 - 72 = 28 &gt; 0\) है।<br/>मूलों का योग \(\frac{10}{9} &gt; 0\) और मूलों का गुणनफल \(\frac{2}{9} &gt; 0\) है, अतः दोनों मूल भिन्न और धनात्मक हैं। इसलिए समुच्चय \(\{x \in (0, \infty) : f(x) = g(x)\}\) में \(2\) अवयव हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं: फलन \(f\) का \(x = \frac{1}{\sqrt{3}}\) पर स्थानीय उच्चिष्ठ है, तथा समुच्चय \(\{x \in (0, \infty) : f(x) = g(x)\}\) में अवयवों की संख्या \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(f\) has a local minimum at \(x = \frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The function \(f\) has a local maximum at \(x = \frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(f\) is increasing in the interval \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g(x) = 4x^3 - 5x^2 + \frac{3}{2}x\) for \(x &gt; 0\), then the number of elements in the set \(\{x \in (0, \infty) : f(x) = g(x)\}\) is 2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION2_Q09 - Matrix product and Mobius transformation on upper half plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers and let \(i = \sqrt{-1}\). Consider the matrices</p>
+\[S = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \quad \text{and} \quad T = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}.\]
+<p>Let \(a, b, c, d\) be real numbers such that</p>
+\[ST = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}.\]
+<p>Let</p>
+\[H = \{ x + iy : x, y \in \mathbb{R} \text{ and } y &gt; 0 \}.\]
+<p>Then which of the following statements is (are) TRUE?</p><hr/><p>माना \(\mathbb{R}\) सभी वास्तविक संख्याओं के समुच्चय को निरूपित करता है और \(i = \sqrt{-1}\) है। आव्यूहों</p>
+\[S = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \quad \text{तथा} \quad T = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\]
+<p>पर विचार कीजिए। माना \(a, b, c, d\) वास्तविक संख्याएँ हैं इस प्रकार कि</p>
+\[ST = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}।\]
+<p>माना</p>
+\[H = \{ x + iy : x, y \in \mathbb{R} \text{ और } y &gt; 0 \}।\]
+<p>तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\), \(T = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\), \(ST = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\), and \(H = \{x + iy : x, y \in \mathbb{R}, y &gt; 0\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard matrix multiplication and complex number arithmetic. \(\omega = \frac{-1 + i\sqrt{3}}{2}\) is a non-real cube root of unity satisfying \(1 + \omega + \omega^2 = 0\) and \(\omega^3 = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Matrix multiplication: \((ST)_{ij} = \sum_k S_{ik} T_{kj}\).<br/>2. Properties of cube roots of unity: \(1 + \omega + \omega^2 = 0\), \(\omega^3 = 1\).<br/>3. Rationalizing complex denominators: \(\frac{1}{u + iv} = \frac{u - iv}{u^2 + v^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(ST\):<br/>\[ST = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}.\]<br/>Thus, \(a = 0\), \(b = -1\), \(c = 1\), and \(d = 1\).<br/><br/>1. Evaluate \(\frac{b + ia}{d + ic}\):<br/>\[\frac{b + ia}{d + ic} = \frac{-1 + 0}{1 + i} = \frac{-1}{1 + i} = \frac{-1 + i}{2} \neq i.\]<br/>Hence, this statement is false.<br/><br/>2. Evaluate \(\frac{a\omega + b}{c\omega + d}\) for \(\omega = \frac{-1 + i\sqrt{3}}{2}\):<br/>\[\frac{a\omega + b}{c\omega + d} = \frac{-1}{\omega + 1}.\]<br/>Since \(1 + \omega + \omega^2 = 0\), we have \(\omega + 1 = -\omega^2\). Thus:<br/>\[\frac{-1}{-\omega^2} = \frac{1}{\omega^2} = \frac{\omega^3}{\omega^2} = \omega.\]<br/>Hence, this statement is true.<br/><br/>3. Check powers of \(A = ST = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}\):<br/>\[A^2 = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix} = \begin{bmatrix} -1 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}, \quad A^3 = A^2 A = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{bmatrix} = -I.\]<br/>Therefore, \(A^6 = (-I)^2 = I\), and for any \(m &gt; 2\), \(A^m = A^2\) whenever \(m \equiv 2 \pmod 6\), such as \(m = 14\), which is not a multiple of \(8\). Hence, the claim that \(m\) must be a multiple of \(8\) is false.<br/><br/>4. For \(z = x + iy \in H\) (\(y &gt; 0\)), evaluate \(\frac{az + b}{cz + d}\):<br/>\[\frac{az + b}{cz + d} = \frac{-1}{z + 1} = \frac{-1}{(x + 1) + iy} = \frac{-(x + 1) + iy}{(x + 1)^2 + y^2}.\]<br/>Its imaginary part is \(\frac{y}{(x + 1)^2 + y^2} &gt; 0\) because \(y &gt; 0\) and \((x + 1)^2 + y^2 &gt; 0\). Thus \(\frac{az + b}{cz + d} \in H\), so this statement is true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: if \(\omega = \frac{-1 + i\sqrt{3}}{2}\), then \(\frac{a\omega + b}{c\omega + d} = \omega\); and if \(z \in H\), then \(\frac{az + b}{cz + d} \in H\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(S = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\), \(T = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\), \(ST = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\), तथा \(H = \{x + iy : x, y \in \mathbb{R}, y &gt; 0\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक आव्यूह गुणन और सम्मिश्र संख्या अंकगणित। \(\omega = \frac{-1 + i\sqrt{3}}{2}\) इकाई का एक अवास्तविक घनमूल है जो \(1 + \omega + \omega^2 = 0\) और \(\omega^3 = 1\) को संतुष्ट करता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. आव्यूह गुणन: \((ST)_{ij} = \sum_k S_{ik} T_{kj}\)।<br/>2. इकाई के घनमूलों के गुणधर्म: \(1 + \omega + \omega^2 = 0\), \(\omega^3 = 1\)।<br/>3. सम्मिश्र हर का परिमेयीकरण: \(\frac{1}{u + iv} = \frac{u - iv}{u^2 + v^2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम \(ST\) की गणना करने पर:<br/>\[ST = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}।\]<br/>अतः \(a = 0\), \(b = -1\), \(c = 1\), और \(d = 1\) है।<br/><br/>1. \(\frac{b + ia}{d + ic}\) का मान निकालने पर:<br/>\[\frac{b + ia}{d + ic} = \frac{-1 + 0}{1 + i} = \frac{-1}{1 + i} = \frac{-1 + i}{2} \neq i।\]<br/>अतः यह कथन असत्य है।<br/><br/>2. \(\omega = \frac{-1 + i\sqrt{3}}{2}\) के लिए \(\frac{a\omega + b}{c\omega + d}\) का मान निकालने पर:<br/>\[\frac{a\omega + b}{c\omega + d} = \frac{-1}{\omega + 1}।\]<br/>चूँकि \(1 + \omega + \omega^2 = 0\), हमें \(\omega + 1 = -\omega^2\) प्राप्त होता है। अतः:<br/>\[\frac{-1}{-\omega^2} = \frac{1}{\omega^2} = \frac{\omega^3}{\omega^2} = \omega।\]<br/>अतः यह कथन सत्य है।<br/><br/>3. \(A = ST = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}\) की घातों की जाँच करने पर:<br/>\[A^2 = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix} = \begin{bmatrix} -1 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}, \quad A^3 = A^2 A = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{bmatrix} = -I।\]<br/>इसलिए \(A^6 = (-I)^2 = I\), और किसी भी \(m &gt; 2\) के लिए \(A^m = A^2\) तब होता है जब \(m \equiv 2 \pmod 6\) हो, जैसे \(m = 14\), जो \(8\) का गुणज नहीं है। अतः यह कथन कि \(m\), \(8\) का गुणज होगा, असत्य है।<br/><br/>4. \(z = x + iy \in H\) (\(y &gt; 0\)) के लिए \(\frac{az + b}{cz + d}\) का मान निकालने पर:<br/>\[\frac{az + b}{cz + d} = \frac{-1}{z + 1} = \frac{-1}{(x + 1) + iy} = \frac{-(x + 1) + iy}{(x + 1)^2 + y^2}।\]<br/>इसका काल्पनिक भाग \(\frac{y}{(x + 1)^2 + y^2} &gt; 0\) है क्योंकि \(y &gt; 0\) और \((x + 1)^2 + y^2 &gt; 0\) है। अतः \(\frac{az + b}{cz + d} \in H\), इसलिए यह कथन सत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं: यदि \(\omega = \frac{-1 + i\sqrt{3}}{2}\), तो \(\frac{a\omega + b}{c\omega + d} = \omega\); तथा यदि \(z \in H\), तो \(\frac{az + b}{cz + d} \in H\)।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{b+ia}{d+ic} = i\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\omega = \frac{-1+i\sqrt{3}}{2}\), then \(\frac{a\omega+b}{c\omega+d} = \omega\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(m\) is an integer greater than 2 such that \((ST)^2 = (ST)^m\), then \(m\) is an integer multiple of 8</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(z \in H\), then \(\frac{az+b}{cz+d} \in H\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices-and-complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

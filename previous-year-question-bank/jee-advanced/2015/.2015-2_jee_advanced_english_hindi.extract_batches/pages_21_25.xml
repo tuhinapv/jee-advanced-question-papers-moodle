@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q41 - Ratio of sums of complex number differences</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For any integer \(k\), let \(\alpha_k = \cos\left(\frac{k\pi}{7}\right) + i\sin\left(\frac{k\pi}{7}\right)\), where \(i = \sqrt{-1}\). The value of the expression</p><p>\[\frac{\sum_{k=1}^{12} |\alpha_{k+1} - \alpha_k|}{\sum_{k=1}^{3} |\alpha_{4k-1} - \alpha_{4k-2}|}\]</p><p>is</p><hr/><p>किसी पूर्णांक \(k\) के लिए, माना \(\alpha_k = \cos\left(\frac{k\pi}{7}\right) + i\sin\left(\frac{k\pi}{7}\right)\) है, जहाँ \(i = \sqrt{-1}\) है। व्यंजक</p><p>\[\frac{\sum_{k=1}^{12} |\alpha_{k+1} - \alpha_k|}{\sum_{k=1}^{3} |\alpha_{4k-1} - \alpha_{4k-2}|}\]</p><p>का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For any integer \(k\), \(\alpha_k = \cos\left(\frac{k\pi}{7}\right) + i\sin\left(\frac{k\pi}{7}\right) = e^{i k\pi / 7}\). We need to evaluate \(\frac{\sum_{k=1}^{12} |\alpha_{k+1} - \alpha_k|}{\sum_{k=1}^{3} |\alpha_{4k-1} - \alpha_{4k-2}|}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use Euler's form \(e^{i\theta}\) and the property \(|e^{i\theta}| = 1\) for all real \(\theta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any integer \(m\):
+\[|\alpha_{m+1} - \alpha_m| = |e^{i(m+1)\pi/7} - e^{im\pi/7}| = |e^{im\pi/7}| \cdot |e^{i\pi/7} - 1| = |e^{i\pi/7} - 1|\]
+which is a nonzero constant independent of \(m\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(d = |e^{i\pi/7} - 1| = 2\sin\left(\frac{\pi}{14}\right) &gt; 0\).
+In the numerator, for each \(k = 1, 2, \dots, 12\), \(|\alpha_{k+1} - \alpha_k| = d\). Thus:
+\[\sum_{k=1}^{12} |\alpha_{k+1} - \alpha_k| = 12d\]
+In the denominator, setting \(m = 4k - 2\) gives \(m + 1 = 4k - 1\), so for each \(k = 1, 2, 3\), \(|\alpha_{4k-1} - \alpha_{4k-2}| = d\). Thus:
+\[\sum_{k=1}^{3} |\alpha_{4k-1} - \alpha_{4k-2}| = 3d\]
+Taking the ratio:
+\[\frac{12d}{3d} = 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, \(\alpha_k\) are consecutive vertices of a regular 14-gon on the unit circle, so every adjacent chord has equal length \(d\). The ratio of \(12\) chords to \(3\) chords is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>किसी पूर्णांक \(k\) के लिए, \(\alpha_k = \cos\left(\frac{k\pi}{7}\right) + i\sin\left(\frac{k\pi}{7}\right) = e^{i k\pi / 7}\) है। हमें \(\frac{\sum_{k=1}^{12} |\alpha_{k+1} - \alpha_k|}{\sum_{k=1}^{3} |\alpha_{4k-1} - \alpha_{4k-2}|}\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ऑयलर रूप \(e^{i\theta}\) और सभी वास्तविक \(\theta\) के लिए गुणधर्म \(|e^{i\theta}| = 1\) का उपयोग करें।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>किसी भी पूर्णांक \(m\) के लिए:
+\[|\alpha_{m+1} - \alpha_m| = |e^{i(m+1)\pi/7} - e^{im\pi/7}| = |e^{im\pi/7}| \cdot |e^{i\pi/7} - 1| = |e^{i\pi/7} - 1|\]
+जो \(m\) से स्वतंत्र एक अशून्य नियतांक है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>माना \(d = |e^{i\pi/7} - 1| = 2\sin\left(\frac{\pi}{14}\right) &gt; 0\) है।
+अंश में, प्रत्येक \(k = 1, 2, \dots, 12\) के लिए \(|\alpha_{k+1} - \alpha_k| = d\) है। अतः:
+\[\sum_{k=1}^{12} |\alpha_{k+1} - \alpha_k| = 12d\]
+हर में, \(m = 4k - 2\) रखने पर \(m + 1 = 4k - 1\) प्राप्त होता है, इसलिए प्रत्येक \(k = 1, 2, 3\) के लिए \(|\alpha_{4k-1} - \alpha_{4k-2}| = d\) है। अतः:
+\[\sum_{k=1}^{3} |\alpha_{4k-1} - \alpha_{4k-2}| = 3d\]
+अनुपात लेने पर:
+\[\frac{12d}{3d} = 4\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ज्यामितीय रूप से, \(\alpha_k\) इकाई वृत्त पर एक सम 14-भुज के क्रमागत शीर्ष हैं, इसलिए प्रत्येक आसन्न जीवा की लंबाई \(d\) समान है। \(12\) जीवाओं का \(3\) जीवाओं से अनुपात \(4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q42 - Common difference of arithmetic progression</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suppose that all the terms of an arithmetic progression (A.P.) are natural numbers. If the ratio of the sum of the first seven terms to the sum of the first eleven terms is \(6:11\) and the seventh term lies in between \(130\) and \(140\), then the common difference of this A.P. is</p><hr/><p>मान लीजिए कि एक समांतर श्रेणी (A.P.) के सभी पद प्राकृत संख्याएँ हैं। यदि प्रथम सात पदों के योगफल का प्रथम ग्यारह पदों के योगफल से अनुपात \(6:11\) है तथा सातवाँ पद \(130\) और \(140\) के बीच स्थित है, तो इस समांतर श्रेणी का सार्व अंतर है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>All terms of the A.P. are natural numbers (\(\mathbb{N}\)). Let the first term be \(a\) and common difference be \(d\). Given \(\frac{S_7}{S_{11}} = \frac{6}{11}\) and \(130 &lt; T_7 &lt; 140\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(T_1 = a \in \mathbb{N}\) and \(T_2 = a + d \in \mathbb{N}\), the common difference \(d = T_2 - T_1\) must be an integer (and \(d \ge 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of first \(n\) terms of an A.P.: \(S_n = \frac{n}{2}[2a + (n - 1)d]\).
+\(n^{\text{th}}\) term: \(T_n = a + (n - 1)d\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the ratio of sums:
+\[\frac{S_7}{S_{11}} = \frac{\frac{7}{2}(2a + 6d)}{\frac{11}{2}(2a + 10d)} = \frac{7(a + 3d)}{11(a + 5d)} = \frac{6}{11}\]
+Canceling \(11\) from both denominators:
+\[7(a + 3d) = 6(a + 5d) \implies 7a + 21d = 6a + 30d \implies a = 9d\]
+Now express the seventh term \(T_7\) in terms of \(d\):
+\[T_7 = a + 6d = 9d + 6d = 15d\]
+Using the given bounds \(130 &lt; T_7 &lt; 140\):
+\[130 &lt; 15d &lt; 140 \implies \frac{130}{15} &lt; d &lt; \frac{140}{15} \implies 8.67 &lt; d &lt; 9.33\]
+Since \(d\) is an integer, \(d = 9\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(d = 9\), \(a = 81 \in \mathbb{N}\) and \(T_7 = 135 \in (130, 140)\). The common difference is \(9\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समांतर श्रेणी के सभी पद प्राकृत संख्याएँ (\(\mathbb{N}\)) हैं। माना प्रथम पद \(a\) और सार्व अंतर \(d\) है। दिया है कि \(\frac{S_7}{S_{11}} = \frac{6}{11}\) तथा \(130 &lt; T_7 &lt; 140\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(T_1 = a \in \mathbb{N}\) तथा \(T_2 = a + d \in \mathbb{N}\) है, इसलिए सार्व अंतर \(d = T_2 - T_1\) एक पूर्णांक होना चाहिए (तथा \(d \ge 0\))।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समांतर श्रेणी के प्रथम \(n\) पदों का योगफल: \(S_n = \frac{n}{2}[2a + (n - 1)d]\)।
+\(n\)-वाँ पद: \(T_n = a + (n - 1)d\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>योगफलों के अनुपात से:
+\[\frac{S_7}{S_{11}} = \frac{\frac{7}{2}(2a + 6d)}{\frac{11}{2}(2a + 10d)} = \frac{7(a + 3d)}{11(a + 5d)} = \frac{6}{11}\]
+दोनों हरों से \(11\) निरस्त करने पर:
+\[7(a + 3d) = 6(a + 5d) \implies 7a + 21d = 6a + 30d \implies a = 9d\]
+अब सातवें पद \(T_7\) को \(d\) के पदों में लिखने पर:
+\[T_7 = a + 6d = 9d + 6d = 15d\]
+दी गई सीमा \(130 &lt; T_7 &lt; 140\) का उपयोग करने पर:
+\[130 &lt; 15d &lt; 140 \implies \frac{130}{15} &lt; d &lt; \frac{140}{15} \implies 8.67 &lt; d &lt; 9.33\]
+चूँकि \(d\) एक पूर्णांक है, इसलिए \(d = 9\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(d = 9\) के लिए, \(a = 81 \in \mathbb{N}\) और \(T_7 = 135 \in (130, 140)\) है। अतः सार्व अंतर \(9\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q43 - Coefficient of x^9 in polynomial product</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The coefficient of \(x^9\) in the expansion of \((1 + x)(1 + x^2)(1 + x^3)\ldots(1 + x^{100})\) is</p><hr/><p>\((1 + x)(1 + x^2)(1 + x^3)\ldots(1 + x^{100})\) के प्रसार में \(x^9\) का गुणांक है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the coefficient of \(x^9\) in the product \(\prod_{k=1}^{100} (1 + x^k)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Factors \((1 + x^k)\) with \(k &gt; 9\) only contribute \(1\) (power \(0\)) to the \(x^9\) term, so we only need to consider \(\prod_{k=1}^{9} (1 + x^k)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Each selection of terms from \(\prod_{k=1}^{9} (1 + x^k)\) that yields \(x^9\) corresponds to writing \(9\) as a sum of **distinct** positive integers (since each \(x^k\) can be chosen at most once).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Listing all partitions of \(9\) into distinct positive integers in decreasing order:
+1. \(9\) (1 part)
+2. \(8 + 1\) (2 parts)
+3. \(7 + 2\) (2 parts)
+4. \(6 + 3\) (2 parts)
+5. \(5 + 4\) (2 parts)
+6. \(6 + 2 + 1\) (3 parts)
+7. \(5 + 3 + 1\) (3 parts)
+8. \(4 + 3 + 2\) (3 parts)
+Note that any sum of \(4\) or more distinct positive integers is at least \(1 + 2 + 3 + 4 = 10 &gt; 9\), so no partition with \(4\) or more parts exists.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each of the \(8\) partitions contributes \(1\) to the coefficient of \(x^9\). Thus, the coefficient of \(x^9\) is \(8\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें गुणनफल \(\prod_{k=1}^{100} (1 + x^k)\) के प्रसार में \(x^9\) का गुणांक ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(k &gt; 9\) वाले गुणनखंड \((1 + x^k)\), \(x^9\) के पद में केवल \(1\) (घात \(0\)) का योगदान कर सकते हैं, इसलिए हमें केवल \(\prod_{k=1}^{9} (1 + x^k)\) पर विचार करना है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\prod_{k=1}^{9} (1 + x^k)\) से \(x^9\) देने वाले पदों का प्रत्येक चयन, \(9\) को **भिन्न** धनात्मक पूर्णांकों के योग के रूप में लिखने के संगत है (क्योंकि प्रत्येक \(x^k\) अधिकतम एक बार चुना जा सकता है)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(9\) के भिन्न धनात्मक पूर्णांकों में सभी विभाजनों को घटते क्रम में सूचीबद्ध करने पर:
+1. \(9\) (1 भाग)
+2. \(8 + 1\) (2 भाग)
+3. \(7 + 2\) (2 भाग)
+4. \(6 + 3\) (2 भाग)
+5. \(5 + 4\) (2 भाग)
+6. \(6 + 2 + 1\) (3 भाग)
+7. \(5 + 3 + 1\) (3 भाग)
+8. \(4 + 3 + 2\) (3 भाग)
+ध्यान दें कि \(4\) या अधिक भिन्न धनात्मक पूर्णांकों का योग कम से कम \(1 + 2 + 3 + 4 = 10 &gt; 9\) होता है, इसलिए \(4\) या अधिक भागों वाला कोई विभाजन संभव नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>इन \(8\) विभाजनों में से प्रत्येक \(x^9\) के गुणांक में \(1\) का योगदान देता है। अतः \(x^9\) का गुणांक \(8\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q44 - Slopes of tangents to two parabolas</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suppose that the foci of the ellipse \(\frac{x^2}{9} + \frac{y^2}{5} = 1\) are \((f_1, 0)\) and \((f_2, 0)\) where \(f_1 &gt; 0\) and \(f_2 &lt; 0\). Let \(P_1\) and \(P_2\) be two parabolas with a common vertex at \((0, 0)\) and with foci at \((f_1, 0)\) and \((2f_2, 0)\), respectively. Let \(T_1\) be a tangent to \(P_1\) which passes through \((2f_2, 0)\) and \(T_2\) be a tangent to \(P_2\) which passes through \((f_1, 0)\). If \(m_1\) is the slope of \(T_1\) and \(m_2\) is the slope of \(T_2\), then the value of \(\left(\frac{1}{m_1^2} + m_2^2\right)\) is</p><hr/><p>मान लीजिए कि दीर्घवृत्त \(\frac{x^2}{9} + \frac{y^2}{5} = 1\) की नाभियाँ \((f_1, 0)\) और \((f_2, 0)\) हैं जहाँ \(f_1 &gt; 0\) और \(f_2 &lt; 0\) है। मान लीजिए \(P_1\) और \(P_2\) दो परवलय हैं जिनका उभयनिष्ठ शीर्ष \((0, 0)\) पर है तथा नाभियाँ क्रमशः \((f_1, 0)\) और \((2f_2, 0)\) पर हैं। मान लीजिए \(T_1\), \(P_1\) की एक स्पर्श रेखा है जो \((2f_2, 0)\) से गुजरती है और \(T_2\), \(P_2\) की एक स्पर्श रेखा है जो \((f_1, 0)\) से गुजरती है। यदि \(m_1\), \(T_1\) की ढाल है और \(m_2\), \(T_2\) की ढाल है, तो \(\left(\frac{1}{m_1^2} + m_2^2\right)\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse: \(\frac{x^2}{9} + \frac{y^2}{5} = 1\), with foci \((f_1, 0)\) (\(f_1 &gt; 0\)) and \((f_2, 0)\) (\(f_2 &lt; 0\)). Parabola \(P_1\) has vertex \((0, 0)\) and focus \((f_1, 0)\). Parabola \(P_2\) has vertex \((0, 0)\) and focus \((2f_2, 0)\). Tangent \(T_1\) (slope \(m_1\)) to \(P_1\) passes through \((2f_2, 0)\), and tangent \(T_2\) (slope \(m_2\)) to \(P_2\) passes through \((f_1, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the standard equation of a parabola with vertex at the origin and focus at \((a, 0)\): \(y^2 = 4ax\), and its slope-form tangent \(y = mx + \frac{a}{m}\) (\(m \neq 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &gt; b\)), the focal distance from the centre is \(c = \sqrt{a^2 - b^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the given ellipse, \(a^2 = 9\) and \(b^2 = 5\), so:
+\[c = \sqrt{9 - 5} = 2\]
+Thus, \(f_1 = 2\), \(f_2 = -2\), and \(2f_2 = -4\).
+1. For parabola \(P_1\) with vertex \((0, 0)\) and focus \((2, 0)\), \(a_1 = 2\), so its equation is \(y^2 = 8x\).
+A tangent \(T_1\) of slope \(m_1\) has equation \(y = m_1 x + \frac{2}{m_1}\). Since it passes through \((2f_2, 0) = (-4, 0)\):
+\[0 = -4m_1 + \frac{2}{m_1} \implies m_1^2 = \frac{1}{2} \implies \frac{1}{m_1^2} = 2\]
+2. For parabola \(P_2\) with vertex \((0, 0)\) and focus \((-4, 0)\), \(a_2 = -4\), so its equation is \(y^2 = -16x\).
+A tangent \(T_2\) of slope \(m_2\) has equation \(y = m_2 x - \frac{4}{m_2}\). Since it passes through \((f_1, 0) = (2, 0)\):
+\[0 = 2m_2 - \frac{4}{m_2} \implies m_2^2 = 2\]
+Adding the two quantities:
+\[\frac{1}{m_1^2} + m_2^2 = 2 + 2 = 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(m_1^2 = \frac{1}{2}\) and \(m_2^2 = 2\) are positive, confirming real tangents from the external points. The value of \(\left(\frac{1}{m_1^2} + m_2^2\right)\) is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त: \(\frac{x^2}{9} + \frac{y^2}{5} = 1\), जिसकी नाभियाँ \((f_1, 0)\) (\(f_1 &gt; 0\)) और \((f_2, 0)\) (\(f_2 &lt; 0\)) हैं। परवलय \(P_1\) का शीर्ष \((0, 0)\) तथा नाभि \((f_1, 0)\) है। परवलय \(P_2\) का शीर्ष \((0, 0)\) तथा नाभि \((2f_2, 0)\) है। \(P_1\) की स्पर्श रेखा \(T_1\) (ढाल \(m_1\)), \((2f_2, 0)\) से गुजरती है तथा \(P_2\) की स्पर्श रेखा \(T_2\) (ढाल \(m_2\)), \((f_1, 0)\) से गुजरती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मूल बिंदु पर शीर्ष और \((a, 0)\) पर नाभि वाले परवलय का मानक समीकरण \(y^2 = 4ax\) तथा इसकी ढाल-रूप स्पर्श रेखा \(y = mx + \frac{a}{m}\) (\(m \neq 0\)) का उपयोग करें।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दीर्घवृत्त \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &gt; b\)) के लिए, केंद्र से नाभि की दूरी \(c = \sqrt{a^2 - b^2}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए दीर्घवृत्त के लिए \(a^2 = 9\) और \(b^2 = 5\) है, अतः:
+\[c = \sqrt{9 - 5} = 2\]
+इस प्रकार, \(f_1 = 2\), \(f_2 = -2\), और \(2f_2 = -4\) है।
+1. शीर्ष \((0, 0)\) और नाभि \((2, 0)\) वाले परवलय \(P_1\) के लिए \(a_1 = 2\), अतः इसका समीकरण \(y^2 = 8x\) है।
+ढाल \(m_1\) वाली स्पर्श रेखा \(T_1\) का समीकरण \(y = m_1 x + \frac{2}{m_1}\) है। चूँकि यह \((2f_2, 0) = (-4, 0)\) से गुजरती है:
+\[0 = -4m_1 + \frac{2}{m_1} \implies m_1^2 = \frac{1}{2} \implies \frac{1}{m_1^2} = 2\]
+2. शीर्ष \((0, 0)\) और नाभि \((-4, 0)\) वाले परवलय \(P_2\) के लिए \(a_2 = -4\), अतः इसका समीकरण \(y^2 = -16x\) है।
+ढाल \(m_2\) वाली स्पर्श रेखा \(T_2\) का समीकरण \(y = m_2 x - \frac{4}{m_2}\) है। चूँकि यह \((f_1, 0) = (2, 0)\) से गुजरती है:
+\[0 = 2m_2 - \frac{4}{m_2} \implies m_2^2 = 2\]
+दोनों मानों को जोड़ने पर:
+\[\frac{1}{m_1^2} + m_2^2 = 2 + 2 = 4\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(m_1^2 = \frac{1}{2}\) और \(m_2^2 = 2\) दोनों धनात्मक हैं, जो बाह्य बिंदुओं से वास्तविक स्पर्श रेखाओं की पुष्टि करते हैं। अतः \(\left(\frac{1}{m_1^2} + m_2^2\right)\) का मान \(4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q45 - Limit involving exponential and cosine</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(m\) and \(n\) be two positive integers greater than \(1\). If</p><p>\[\lim_{\alpha \to 0} \left( \frac{e^{\cos(\alpha^n)} - e}{\alpha^m} \right) = -\left( \frac{e}{2} \right)\]</p><p>then the value of \(\frac{m}{n}\) is</p><hr/><p>मान लीजिए \(m\) और \(n\), \(1\) से बड़े दो धनात्मक पूर्णांक हैं। यदि</p><p>\[\lim_{\alpha \to 0} \left( \frac{e^{\cos(\alpha^n)} - e}{\alpha^m} \right) = -\left( \frac{e}{2} \right)\]</p><p>तो \(\frac{m}{n}\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(m, n \in \mathbb{Z}\) with \(m, n &gt; 1\), and \(\lim_{\alpha \to 0} \frac{e^{\cos(\alpha^n)} - e}{\alpha^m} = -\frac{e}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(\alpha \to 0\), \(\alpha^n \to 0\) (since \(n &gt; 1\)), so \(\cos(\alpha^n) - 1 \to 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard limits as \(u \to 0\):
+\[\lim_{u \to 0} \frac{e^u - 1}{u} = 1, \qquad \lim_{u \to 0} \frac{1 - \cos u}{u^2} = \frac{1}{2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factor out \(e\) from the numerator:
+\[\lim_{\alpha \to 0} \frac{e^{\cos(\alpha^n)} - e}{\alpha^m} = e \lim_{\alpha \to 0} \frac{e^{\cos(\alpha^n) - 1} - 1}{\alpha^m}\]
+Multiply and divide by \(\cos(\alpha^n) - 1\):
+\[= e \lim_{\alpha \to 0} \left(\frac{e^{\cos(\alpha^n) - 1} - 1}{\cos(\alpha^n) - 1}\right) \left(\frac{\cos(\alpha^n) - 1}{\alpha^{2n}}\right) \cdot \alpha^{2n - m}\]
+Using the standard limits with \(u = \cos(\alpha^n) - 1 \to 0\) and \(v = \alpha^n \to 0\):
+\[= e \cdot (1) \cdot \left(-\frac{1}{2}\right) \cdot \lim_{\alpha \to 0} \alpha^{2n - m} = -\frac{e}{2} \lim_{\alpha \to 0} \alpha^{2n - m}\]
+For this limit to equal the finite nonzero value \(-\frac{e}{2}\), the exponent \(2n - m\) must be \(0\):
+\[2n - m = 0 \implies m = 2n \implies \frac{m}{n} = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(m &lt; 2n\), the limit is \(0\); if \(m &gt; 2n\), the limit diverges. Thus \(\frac{m}{n} = 2\) uniquely satisfies the given limit.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(m, n \in \mathbb{Z}\) जहाँ \(m, n &gt; 1\), तथा \(\lim_{\alpha \to 0} \frac{e^{\cos(\alpha^n)} - e}{\alpha^m} = -\frac{e}{2}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>जैसे-जैसे \(\alpha \to 0\), \(\alpha^n \to 0\) (चूँकि \(n &gt; 1\)), इसलिए \(\cos(\alpha^n) - 1 \to 0\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(u \to 0\) पर मानक सीमाएँ:
+\[\lim_{u \to 0} \frac{e^u - 1}{u} = 1, \qquad \lim_{u \to 0} \frac{1 - \cos u}{u^2} = \frac{1}{2}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अंश से \(e\) उभयनिष्ठ लेने पर:
+\[\lim_{\alpha \to 0} \frac{e^{\cos(\alpha^n)} - e}{\alpha^m} = e \lim_{\alpha \to 0} \frac{e^{\cos(\alpha^n) - 1} - 1}{\alpha^m}\]
+\(\cos(\alpha^n) - 1\) से गुणा और भाग करने पर:
+\[= e \lim_{\alpha \to 0} \left(\frac{e^{\cos(\alpha^n) - 1} - 1}{\cos(\alpha^n) - 1}\right) \left(\frac{\cos(\alpha^n) - 1}{\alpha^{2n}}\right) \cdot \alpha^{2n - m}\]
+\(u = \cos(\alpha^n) - 1 \to 0\) तथा \(v = \alpha^n \to 0\) के साथ मानक सीमाओं का उपयोग करने पर:
+\[= e \cdot (1) \cdot \left(-\frac{1}{2}\right) \cdot \lim_{\alpha \to 0} \alpha^{2n - m} = -\frac{e}{2} \lim_{\alpha \to 0} \alpha^{2n - m}\]
+इस सीमा के परिमित अशून्य मान \(-\frac{e}{2}\) के बराबर होने के लिए घातांक \(2n - m\) शून्य होना चाहिए:
+\[2n - m = 0 \implies m = 2n \implies \frac{m}{n} = 2\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>यदि \(m &lt; 2n\) हो तो सीमा \(0\) होगी और यदि \(m &gt; 2n\) हो तो सीमा अपसरित होगी। अतः \(\frac{m}{n} = 2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q46 - Definite integral with exponential and arctangent</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If</p><p>\[\alpha = \int_0^1 \left(e^{9x + 3\tan^{-1}x}\right) \left( \frac{12 + 9x^2}{1 + x^2} \right) dx\]</p><p>where \(\tan^{-1}x\) takes only principal values, then the value of \(\left( \log_e |1 + \alpha| - \frac{3\pi}{4} \right)\) is</p><hr/><p>यदि</p><p>\[\alpha = \int_0^1 \left(e^{9x + 3\tan^{-1}x}\right) \left( \frac{12 + 9x^2}{1 + x^2} \right) dx\]</p><p>जहाँ \(\tan^{-1}x\) केवल मुख्य मान लेता है, तो \(\left( \log_e |1 + \alpha| - \frac{3\pi}{4} \right)\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha = \int_0^1 e^{9x + 3\tan^{-1}x} \left(\frac{12 + 9x^2}{1 + x^2}\right) dx\), with \(\tan^{-1} 0 = 0\) and \(\tan^{-1} 1 = \frac{\pi}{4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the substitution \(t = 9x + 3\tan^{-1}x\), noting that \(\frac{d}{dx}(\tan^{-1}x) = \frac{1}{1+x^2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\int e^t\,dt = e^t + C\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(t = 9x + 3\tan^{-1}x\). Differentiating with respect to \(x\):
+\[\frac{dt}{dx} = 9 + \frac{3}{1 + x^2} = \frac{9(1 + x^2) + 3}{1 + x^2} = \frac{12 + 9x^2}{1 + x^2}\]
+Changing the limits of integration:
+- When \(x = 0\): \(t = 9(0) + 3\tan^{-1}(0) = 0\).
+- When \(x = 1\): \(t = 9(1) + 3\tan^{-1}(1) = 9 + \frac{3\pi}{4}\).
+Substituting into the integral:
+\[\alpha = \int_0^{9 + 3\pi/4} e^t\,dt = \left[e^t\right]_0^{9 + 3\pi/4} = e^{9 + 3\pi/4} - 1\]
+Therefore:
+\[1 + \alpha = e^{9 + 3\pi/4} &gt; 0\]
+Taking the natural logarithm:
+\[\log_e|1 + \alpha| - \frac{3\pi}{4} = \left(9 + \frac{3\pi}{4}\right) - \frac{3\pi}{4} = 9\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The derivative of the exponent matches the rational factor exactly, leaving no residual terms. The value is \(9\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\alpha = \int_0^1 e^{9x + 3\tan^{-1}x} \left(\frac{12 + 9x^2}{1 + x^2}\right) dx\), जहाँ \(\tan^{-1} 0 = 0\) तथा \(\tan^{-1} 1 = \frac{\pi}{4}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रतिस्थापन \(t = 9x + 3\tan^{-1}x\) का उपयोग करें, जहाँ \(\frac{d}{dx}(\tan^{-1}x) = \frac{1}{1+x^2}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\[\int e^t\,dt = e^t + C\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>माना \(t = 9x + 3\tan^{-1}x\) है। \(x\) के सापेक्ष अवकलन करने पर:
+\[\frac{dt}{dx} = 9 + \frac{3}{1 + x^2} = \frac{9(1 + x^2) + 3}{1 + x^2} = \frac{12 + 9x^2}{1 + x^2}\]
+समाकलन की सीमाएँ बदलने पर:
+- जब \(x = 0\): \(t = 9(0) + 3\tan^{-1}(0) = 0\)।
+- जब \(x = 1\): \(t = 9(1) + 3\tan^{-1}(1) = 9 + \frac{3\pi}{4}\)।
+समाकल में मान रखने पर:
+\[\alpha = \int_0^{9 + 3\pi/4} e^t\,dt = \left[e^t\right]_0^{9 + 3\pi/4} = e^{9 + 3\pi/4} - 1\]
+अतः:
+\[1 + \alpha = e^{9 + 3\pi/4} &gt; 0\]
+प्राकृतिक लघुगणक लेने पर:
+\[\log_e|1 + \alpha| - \frac{3\pi}{4} = \left(9 + \frac{3\pi}{4}\right) - \frac{3\pi}{4} = 9\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>घातांक का अवकलज परिमेय गुणनखंड से ठीक मेल खाता है। अतः मान \(9\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q47 - Limit of ratio of definite integrals of odd function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be a continuous odd function, which vanishes exactly at one point and \(f(1) = \frac{1}{2}\). Suppose that \(F(x) = \int_{-1}^{x} f(t) \, dt\) for all \(x \in [-1, 2]\) and \(G(x) = \int_{-1}^{x} t |f(f(t))| \, dt\) for all \(x \in [-1, 2]\). If \(\lim_{x \to 1} \frac{F(x)}{G(x)} = \frac{1}{14}\), then the value of \(f\left(\frac{1}{2}\right)\) is</p><hr/><p>मान लीजिए \(f: \mathbb{R} \to \mathbb{R}\) एक सतत विषम फलन है, जो ठीक एक बिंदु पर शून्य होता है तथा \(f(1) = \frac{1}{2}\) है। मान लीजिए कि सभी \(x \in [-1, 2]\) के लिए \(F(x) = \int_{-1}^{x} f(t) \, dt\) तथा सभी \(x \in [-1, 2]\) के लिए \(G(x) = \int_{-1}^{x} t |f(f(t))| \, dt\) है। यदि \(\lim_{x \to 1} \frac{F(x)}{G(x)} = \frac{1}{14}\) है, तो \(f\left(\frac{1}{2}\right)\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is continuous and odd (\(f(-t) = -f(t)\)), vanishes at exactly one point, and \(f(1) = \frac{1}{2}\). Also \(F(x) = \int_{-1}^x f(t)\,dt\), \(G(x) = \int_{-1}^x t|f(f(t))|\,dt\), and \(\lim_{x \to 1} \frac{F(x)}{G(x)} = \frac{1}{14}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is odd, \(f(0) = 0\). Because \(f\) vanishes at exactly one point and \(f\) is continuous with \(f(1) = \frac{1}{2} &gt; 0\), by the Intermediate Value Theorem \(f(x) &gt; 0\) for all \(x &gt; 0\) (in particular, \(f\left(\frac{1}{2}\right) &gt; 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For any odd continuous function \(h(t)\) on \([-a, a]\), \(\int_{-a}^a h(t)\,dt = 0\).
+2. By the Fundamental Theorem of Calculus, \(F'(x) = f(x)\) and \(G'(x) = x|f(f(x))|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(F(1)\) and \(G(1)\):
+- \(F(1) = \int_{-1}^1 f(t)\,dt = 0\) because \(f(t)\) is odd.
+- Let \(h(t) = t|f(f(t))|\). Since \(f\) is odd, \(f(f(-t)) = f(-f(t)) = -f(f(t))\), so \(|f(f(-t))| = |f(f(t))|\). Thus \(h(-t) = -t|f(f(t))| = -h(t)\), meaning \(h(t)\) is an odd continuous function. Hence \(G(1) = \int_{-1}^1 t|f(f(t))|\,dt = 0\).
+Since \(\lim_{x \to 1} \frac{F(x)}{G(x)}\) is of the \(\frac{0}{0}\) indeterminate form, apply L'Hôpital's rule:
+\[\lim_{x \to 1} \frac{F(x)}{G(x)} = \lim_{x \to 1} \frac{F'(x)}{G'(x)} = \frac{f(1)}{1 \cdot |f(f(1))|} = \frac{1/2}{|f(1/2)|}\]
+Equating this to \(\frac{1}{14}\):
+\[\frac{1/2}{|f(1/2)|} = \frac{1}{14} \implies |f(1/2)| = 7\]
+Since \(f(1/2) &gt; 0\), we obtain \(f\left(\frac{1}{2}\right) = 7\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(f(1/2) = 7 \neq 0\), \(G'(1) = 7 \neq 0\), validating L'Hôpital's rule. The value of \(f\left(\frac{1}{2}\right)\) is \(7\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) एक सतत विषम फलन (\(f(-t) = -f(t)\)) है, जो ठीक एक बिंदु पर शून्य होता है और \(f(1) = \frac{1}{2}\) है। साथ ही \(F(x) = \int_{-1}^x f(t)\,dt\), \(G(x) = \int_{-1}^x t|f(f(t))|\,dt\), तथा \(\lim_{x \to 1} \frac{F(x)}{G(x)} = \frac{1}{14}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(f\) विषम है, इसलिए \(f(0) = 0\) है। चूँकि \(f\) ठीक एक बिंदु पर शून्य होता है और \(f(1) = \frac{1}{2} &gt; 0\) के साथ सतत है, इसलिए मध्यवर्ती मान प्रमेय से सभी \(x &gt; 0\) के लिए \(f(x) &gt; 0\) (विशेष रूप से, \(f\left(\frac{1}{2}\right) &gt; 0\)) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \([-a, a]\) पर किसी भी विषम सतत फलन \(h(t)\) के लिए \(\int_{-a}^a h(t)\,dt = 0\) होता है।
+2. कलन के मूलभूत प्रमेय से, \(F'(x) = f(x)\) तथा \(G'(x) = x|f(f(x))|\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(F(1)\) और \(G(1)\) का मान निकालने पर:
+- \(F(1) = \int_{-1}^1 f(t)\,dt = 0\) क्योंकि \(f(t)\) विषम है।
+- माना \(h(t) = t|f(f(t))|\) है। चूँकि \(f\) विषम है, \(f(f(-t)) = f(-f(t)) = -f(f(t))\), अतः \(|f(f(-t))| = |f(f(t))|\) है। इस प्रकार \(h(-t) = -h(t)\) एक विषम सतत फलन है, इसलिए \(G(1) = \int_{-1}^1 t|f(f(t))|\,dt = 0\) है।
+चूँकि \(\lim_{x \to 1} \frac{F(x)}{G(x)}\) अनिर्धार्य रूप \(\frac{0}{0}\) का है, एल'हॉस्पिटल नियम लगाने पर:
+\[\lim_{x \to 1} \frac{F(x)}{G(x)} = \lim_{x \to 1} \frac{F'(x)}{G'(x)} = \frac{f(1)}{1 \cdot |f(f(1))|} = \frac{1/2}{|f(1/2)|}\]
+इसे \(\frac{1}{14}\) के बराबर करने पर:
+\[\frac{1/2}{|f(1/2)|} = \frac{1}{14} \implies |f(1/2)| = 7\]
+चूँकि \(f(1/2) &gt; 0\) है, हमें \(f\left(\frac{1}{2}\right) = 7\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(f(1/2) = 7 \neq 0\), इसलिए \(G'(1) = 7 \neq 0\) है, जो एल'हॉस्पिटल नियम को मान्य करता है। अतः \(f\left(\frac{1}{2}\right)\) का मान \(7\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION1_Q48 - Linear combination of non-coplanar vectors</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suppose that \(\vec{p}\), \(\vec{q}\) and \(\vec{r}\) are three non-coplanar vectors in \(\mathbb{R}^3\). Let the components of a vector \(\vec{s}\) along \(\vec{p}\), \(\vec{q}\) and \(\vec{r}\) be \(4\), \(3\) and \(5\), respectively. If the components of this vector \(\vec{s}\) along \((-\vec{p} + \vec{q} + \vec{r})\), \((\vec{p} - \vec{q} + \vec{r})\) and \((-\vec{p} - \vec{q} + \vec{r})\) are \(x\), \(y\) and \(z\), respectively, then the value of \(2x + y + z\) is</p><hr/><p>मान लीजिए कि \(\vec{p}\), \(\vec{q}\) और \(\vec{r}\), \(\mathbb{R}^3\) में तीन असमतलीय सदिश हैं। मान लीजिए कि \(\vec{p}\), \(\vec{q}\) और \(\vec{r}\) के अनुदिश एक सदिश \(\vec{s}\) के घटक क्रमशः \(4\), \(3\) और \(5\) हैं। यदि \((-\vec{p} + \vec{q} + \vec{r})\), \((\vec{p} - \vec{q} + \vec{r})\) और \((-\vec{p} - \vec{q} + \vec{r})\) के अनुदिश इस सदिश \(\vec{s}\) के घटक क्रमशः \(x\), \(y\) और \(z\) हैं, तो \(2x + y + z\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{p}, \vec{q}, \vec{r}\) are three non-coplanar vectors in \(\mathbb{R}^3\). The vector \(\vec{s}\) has components \((4, 3, 5)\) in the basis \(\{\vec{p}, \vec{q}, \vec{r}\}\), and components \((x, y, z)\) in the basis \(\{-\vec{p} + \vec{q} + \vec{r},\, \vec{p} - \vec{q} + \vec{r},\, -\vec{p} - \vec{q} + \vec{r}\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(\vec{p}, \vec{q}, \vec{r}\) are non-coplanar, they are linearly independent, so the coefficients of \(\vec{p}\), \(\vec{q}\), and \(\vec{r}\) in any representation of \(\vec{s}\) are unique.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equate the two linear combinations for \(\vec{s}\):
+\[4\vec{p} + 3\vec{q} + 5\vec{r} = x(-\vec{p} + \vec{q} + \vec{r}) + y(\vec{p} - \vec{q} + \vec{r}) + z(-\vec{p} - \vec{q} + \vec{r})\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Collecting the coefficients of \(\vec{p}, \vec{q}, \vec{r}\) on the right-hand side:
+\[4\vec{p} + 3\vec{q} + 5\vec{r} = (-x + y - z)\vec{p} + (x - y - z)\vec{q} + (x + y + z)\vec{r}\]
+Comparing coefficients yields the linear system:
+1. \(-x + y - z = 4\)
+2. \(x - y - z = 3\)
+3. \(x + y + z = 5\)
+Adding equations (1) and (2):
+\[-2z = 7 \implies z = -\frac{7}{2}\]
+Adding equations (2) and (3):
+\[2x = 8 \implies x = 4\]
+Adding equations (1) and (3):
+\[2y = 9 \implies y = \frac{9}{2}\]
+Computing \(2x + y + z\):
+\[2x + y + z = 2(4) + \frac{9}{2} - \frac{7}{2} = 8 + 1 = 9\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \((x, y, z) = \left(4, \frac{9}{2}, -\frac{7}{2}\right)\) back into \(-x + y - z = -4 + \frac{9}{2} + \frac{7}{2} = 4\) confirms all three equations. The value of \(2x + y + z\) is \(9\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\vec{p}, \vec{q}, \vec{r}\), \(\mathbb{R}^3\) में तीन असमतलीय सदिश हैं। सदिश \(\vec{s}\) के आधार \(\{\vec{p}, \vec{q}, \vec{r}\}\) में घटक \((4, 3, 5)\) हैं, तथा आधार \(\{-\vec{p} + \vec{q} + \vec{r},\, \vec{p} - \vec{q} + \vec{r},\, -\vec{p} - \vec{q} + \vec{r}\}\) में घटक \((x, y, z)\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\vec{p}, \vec{q}, \vec{r}\) असमतलीय हैं, इसलिए वे रैखिक रूप से स्वतंत्र हैं, अतः \(\vec{s}\) के किसी भी निरूपण में \(\vec{p}\), \(\vec{q}\), और \(\vec{r}\) के गुणांक अद्वितीय होते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\vec{s}\) के दोनों रैखिक संचयों को बराबर करने पर:
+\[4\vec{p} + 3\vec{q} + 5\vec{r} = x(-\vec{p} + \vec{q} + \vec{r}) + y(\vec{p} - \vec{q} + \vec{r}) + z(-\vec{p} - \vec{q} + \vec{r})\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दाएँ पक्ष में \(\vec{p}, \vec{q}, \vec{r}\) के गुणांकों को एकत्रित करने पर:
+\[4\vec{p} + 3\vec{q} + 5\vec{r} = (-x + y - z)\vec{p} + (x - y - z)\vec{q} + (x + y + z)\vec{r}\]
+गुणांकों की तुलना करने पर रैखिक समीकरण निकाय प्राप्त होता है:
+1. \(-x + y - z = 4\)
+2. \(x - y - z = 3\)
+3. \(x + y + z = 5\)
+समीकरण (1) और (2) को जोड़ने पर:
+\[-2z = 7 \implies z = -\frac{7}{2}\]
+समीकरण (2) और (3) को जोड़ने पर:
+\[2x = 8 \implies x = 4\]
+समीकरण (1) और (3) को जोड़ने पर:
+\[2y = 9 \implies y = \frac{9}{2}\]
+\(2x + y + z\) की गणना करने पर:
+\[2x + y + z = 2(4) + \frac{9}{2} - \frac{7}{2} = 8 + 1 = 9\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\((x, y, z) = \left(4, \frac{9}{2}, -\frac{7}{2}\right)\) को वापस रखने पर तीनों समीकरण संतुष्ट होते हैं। अतः \(2x + y + z\) का मान \(9\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag><tag><text>grading:unsupported</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q49 - Intervals for parameter alpha in quadratic equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) be the set of all non-zero real numbers \(\alpha\) such that the quadratic equation \(\alpha x^2 - x + \alpha = 0\) has two distinct real roots \(x_1\) and \(x_2\) satisfying the inequality \(|x_1 - x_2| &lt; 1\). Which of the following intervals is(are) a subset(s) of \(S\)?</p><hr/><p>मान लीजिए \(S\) उन सभी अशून्य वास्तविक संख्याओं \(\alpha\) का समुच्चय है जिनके लिए द्विघात समीकरण \(\alpha x^2 - x + \alpha = 0\) के दो भिन्न वास्तविक मूल \(x_1\) और \(x_2\) हैं जो असमिका \(|x_1 - x_2| &lt; 1\) को संतुष्ट करते हैं। निम्नलिखित में से कौन-सा/से अंतराल \(S\) का/के उपसमुच्चय है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The quadratic equation is \(\alpha x^2 - x + \alpha = 0\) with \(\alpha \in \mathbb{R} \setminus \{0\}\). It has two distinct real roots \(x_1, x_2\) satisfying \(|x_1 - x_2| &lt; 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both the discriminant condition (\(\Delta &gt; 0\)) for distinct real roots and the root-difference inequality (\(|x_1 - x_2| &lt; 1\)) must hold simultaneously.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(ax^2 + bx + c = 0\) (\(a \neq 0\)), the discriminant is \(\Delta = b^2 - 4ac\) and the difference of roots is \(|x_1 - x_2| = \frac{\sqrt{\Delta}}{|a|}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For two distinct real roots:
+\[\Delta = (-1)^2 - 4(\alpha)(\alpha) = 1 - 4\alpha^2 &gt; 0 \implies \alpha^2 &lt; \frac{1}{4} \implies \alpha \in \left(-\frac{1}{2}, \frac{1}{2}\right) \setminus \{0\}\]
+2. For \(|x_1 - x_2| &lt; 1\):
+\[\frac{\sqrt{1 - 4\alpha^2}}{|\alpha|} &lt; 1 \implies \sqrt{1 - 4\alpha^2} &lt; |\alpha|\]
+Squaring both positive sides:
+\[1 - 4\alpha^2 &lt; \alpha^2 \implies 5\alpha^2 &gt; 1 \implies |\alpha| &gt; \frac{1}{\sqrt{5}}\]
+Taking the intersection of both conditions:
+\[S = \left(-\frac{1}{2}, -\frac{1}{\sqrt{5}}\right) \cup \left(\frac{1}{\sqrt{5}}, \frac{1}{2}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\frac{1}{\sqrt{5}} \approx 0.447 &lt; \frac{1}{2} = 0.5\), so both intervals are non-empty. The subsets of \(S\) are \(\left(-\frac{1}{2}, -\frac{1}{\sqrt{5}}\right)\) and \(\left(\frac{1}{\sqrt{5}}, \frac{1}{2}\right)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>द्विघात समीकरण \(\alpha x^2 - x + \alpha = 0\) है जहाँ \(\alpha \in \mathbb{R} \setminus \{0\}\) है। इसके दो भिन्न वास्तविक मूल \(x_1, x_2\) हैं जो \(|x_1 - x_2| &lt; 1\) को संतुष्ट करते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>भिन्न वास्तविक मूलों के लिए विविक्तकर शर्त (\(\Delta &gt; 0\)) तथा मूलों के अंतर की असमिका (\(|x_1 - x_2| &lt; 1\)) दोनों एक साथ संतुष्ट होनी चाहिए।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(ax^2 + bx + c = 0\) (\(a \neq 0\)) के लिए, विविक्तकर \(\Delta = b^2 - 4ac\) तथा मूलों का अंतर \(|x_1 - x_2| = \frac{\sqrt{\Delta}}{|a|}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. दो भिन्न वास्तविक मूलों के लिए:
+\[\Delta = (-1)^2 - 4(\alpha)(\alpha) = 1 - 4\alpha^2 &gt; 0 \implies \alpha^2 &lt; \frac{1}{4} \implies \alpha \in \left(-\frac{1}{2}, \frac{1}{2}\right) \setminus \{0\}\]
+2. \(|x_1 - x_2| &lt; 1\) के लिए:
+\[\frac{\sqrt{1 - 4\alpha^2}}{|\alpha|} &lt; 1 \implies \sqrt{1 - 4\alpha^2} &lt; |\alpha|\]
+दोनों धनात्मक पक्षों का वर्ग करने पर:
+\[1 - 4\alpha^2 &lt; \alpha^2 \implies 5\alpha^2 &gt; 1 \implies |\alpha| &gt; \frac{1}{\sqrt{5}}\]
+दोनों शर्तों का सर्वनिष्ठ लेने पर:
+\[S = \left(-\frac{1}{2}, -\frac{1}{\sqrt{5}}\right) \cup \left(\frac{1}{\sqrt{5}}, \frac{1}{2}\right)\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(\frac{1}{\sqrt{5}} \approx 0.447 &lt; \frac{1}{2} = 0.5\) है, अतः दोनों अंतराल अरिक्त हैं। इसलिए \(S\) के उपसमुच्चय \(\left(-\frac{1}{2}, -\frac{1}{\sqrt{5}}\right)\) तथा \(\left(\frac{1}{\sqrt{5}}, \frac{1}{2}\right)\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\left(-\frac{1}{2}, -\frac{1}{\sqrt{5}}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\left(-\frac{1}{\sqrt{5}}, 0\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\left(0, \frac{1}{\sqrt{5}}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\left(\frac{1}{\sqrt{5}}, \frac{1}{2}\right)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q50 - Signs of trigonometric functions of inverse trig angles</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(\alpha = 3\sin^{-1}\left(\frac{6}{11}\right)\) and \(\beta = 3\cos^{-1}\left(\frac{4}{9}\right)\), where the inverse trigonometric functions take only the principal values, then the correct option(s) is(are)</p><hr/><p>यदि \(\alpha = 3\sin^{-1}\left(\frac{6}{11}\right)\) और \(\beta = 3\cos^{-1}\left(\frac{4}{9}\right)\) है, जहाँ प्रतिलोम त्रिकोणमितीय फलन केवल मुख्य मान लेते हैं, तो सही विकल्प है/हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha = 3\sin^{-1}\left(\frac{6}{11}\right)\) and \(\beta = 3\cos^{-1}\left(\frac{4}{9}\right)\), with principal values.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Find the quadrants of \(\alpha\), \(\beta\), and \(\alpha + \beta\) by comparing \(\frac{6}{11}\) and \(\frac{4}{9}\) with standard trigonometric values.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\sin^{-1} x\) is strictly increasing on \([-1, 1]\), and \(\cos^{-1} x\) is strictly decreasing on \([-1, 1]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Bounding \(\alpha\):
+Note that \(\frac{1}{2} = \frac{5.5}{11} &lt; \frac{6}{11} &lt; \frac{1}{\sqrt{2}} \approx 0.707\) (since \(\left(\frac{6}{11}\right)^2 = \frac{36}{121} &lt; \frac{1}{2}\)).
+Even more tightly, \(\sin 36^\circ = \frac{\sqrt{10 - 2\sqrt{5}}}{4} \approx 0.5878 &gt; \frac{6}{11} \approx 0.5455\), so:
+\[\frac{\pi}{6} &lt; \sin^{-1}\left(\frac{6}{11}\right) &lt; \frac{\pi}{5} \implies \frac{\pi}{2} &lt; \alpha &lt; \frac{3\pi}{5}\]
+Since \(\alpha \in \left(\frac{\pi}{2}, \frac{3\pi}{5}\right)\) lies in Quadrant II, \(\cos\alpha &lt; 0\).
+2. Bounding \(\beta\):
+Note that \(\frac{4}{9} \approx 0.4444 &lt; \frac{1}{2} = 0.5\), and \(\cos 72^\circ = \frac{\sqrt{5} - 1}{4} \approx 0.3090 &lt; \frac{4}{9}\). Thus:
+\[\frac{\pi}{3} &lt; \cos^{-1}\left(\frac{4}{9}\right) &lt; \frac{2\pi}{5} \implies \pi &lt; \beta &lt; \frac{6\pi}{5}\]
+Since \(\beta \in \left(\pi, \frac{6\pi}{5}\right)\) lies in Quadrant III, both \(\cos\beta &lt; 0\) and \(\sin\beta &lt; 0\).
+3. Bounding \(\alpha + \beta\):
+Adding the bounds for \(\alpha\) and \(\beta\):
+\[\frac{\pi}{2} + \pi &lt; \alpha + \beta &lt; \frac{3\pi}{5} + \frac{6\pi}{5} \implies \frac{3\pi}{2} &lt; \alpha + \beta &lt; \frac{9\pi}{5} &lt; 2\pi\]
+Since \(\alpha + \beta \in \left(\frac{3\pi}{2}, 2\pi\right)\) lies strictly in Quadrant IV, \(\cos(\alpha + \beta) &gt; 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\sin\beta &lt; 0\), \(\cos(\alpha + \beta) &gt; 0\), and \(\cos\alpha &lt; 0\) are all true, while \(\cos\beta &gt; 0\) is false.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\alpha = 3\sin^{-1}\left(\frac{6}{11}\right)\) और \(\beta = 3\cos^{-1}\left(\frac{4}{9}\right)\), जहाँ मुख्य मान लिए गए हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\frac{6}{11}\) और \(\frac{4}{9}\) की तुलना मानक त्रिकोणमितीय मानों से करके \(\alpha\), \(\beta\), और \(\alpha + \beta\) के चतुर्थांश ज्ञात करें।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\([-1, 1]\) पर \(\sin^{-1} x\) निरंतर वर्धमान है, तथा \(\cos^{-1} x\) निरंतर ह्रासमान है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(\alpha\) की सीमा ज्ञात करना:
+चूँकि \(\frac{1}{2} &lt; \frac{6}{11} &lt; \sin 36^\circ \approx 0.5878\):
+\[\frac{\pi}{6} &lt; \sin^{-1}\left(\frac{6}{11}\right) &lt; \frac{\pi}{5} \implies \frac{\pi}{2} &lt; \alpha &lt; \frac{3\pi}{5}\]
+चूँकि \(\alpha \in \left(\frac{\pi}{2}, \frac{3\pi}{5}\right)\) द्वितीय चतुर्थांश में है, इसलिए \(\cos\alpha &lt; 0\) है।
+2. \(\beta\) की सीमा ज्ञात करना:
+चूँकि \(\cos 72^\circ \approx 0.3090 &lt; \frac{4}{9} \approx 0.4444 &lt; \frac{1}{2}\):
+\[\frac{\pi}{3} &lt; \cos^{-1}\left(\frac{4}{9}\right) &lt; \frac{2\pi}{5} \implies \pi &lt; \beta &lt; \frac{6\pi}{5}\]
+चूँकि \(\beta \in \left(\pi, \frac{6\pi}{5}\right)\) तृतीय चतुर्थांश में है, इसलिए \(\cos\beta &lt; 0\) तथा \(\sin\beta &lt; 0\) दोनों हैं।
+3. \(\alpha + \beta\) की सीमा ज्ञात करना:
+\(\alpha\) और \(\beta\) की सीमाओं को जोड़ने पर:
+\[\frac{\pi}{2} + \pi &lt; \alpha + \beta &lt; \frac{3\pi}{5} + \frac{6\pi}{5} \implies \frac{3\pi}{2} &lt; \alpha + \beta &lt; \frac{9\pi}{5} &lt; 2\pi\]
+चूँकि \(\alpha + \beta \in \left(\frac{3\pi}{2}, 2\pi\right)\) चतुर्थ चतुर्थांश में स्थित है, इसलिए \(\cos(\alpha + \beta) &gt; 0\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\sin\beta &lt; 0\), \(\cos(\alpha + \beta) &gt; 0\), तथा \(\cos\alpha &lt; 0\) सभी सत्य हैं, जबकि \(\cos\beta &gt; 0\) असत्य है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\cos\beta &gt; 0\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>\(\sin\beta &lt; 0\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>\(\cos(\alpha + \beta) &gt; 0\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>\(\cos\alpha &lt; 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q51 - Eccentricities of two ellipses with common tangent</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(E_1\) and \(E_2\) be two ellipses whose centers are at the origin. The major axes of \(E_1\) and \(E_2\) lie along the \(x\)-axis and the \(y\)-axis, respectively. Let \(S\) be the circle \(x^2 + (y - 1)^2 = 2\). The straight line \(x + y = 3\) touches the curves \(S\), \(E_1\) and \(E_2\) at \(P\), \(Q\) and \(R\), respectively. Suppose that \(PQ = PR = \frac{2\sqrt{2}}{3}\). If \(e_1\) and \(e_2\) are the eccentricities of \(E_1\) and \(E_2\), respectively, then the correct expression(s) is(are)</p><hr/><p>मान लीजिए \(E_1\) और \(E_2\) दो दीर्घवृत्त हैं जिनके केंद्र मूल बिंदु पर हैं। \(E_1\) और \(E_2\) के दीर्घ अक्ष क्रमशः \(x\)-अक्ष और \(y\)-अक्ष के अनुदिश हैं। मान लीजिए \(S\) वृत्त \(x^2 + (y - 1)^2 = 2\) है। सरल रेखा \(x + y = 3\) वक्रों \(S\), \(E_1\) और \(E_2\) को क्रमशः \(P\), \(Q\) और \(R\) पर स्पर्श करती है। मान लीजिए कि \(PQ = PR = \frac{2\sqrt{2}}{3}\) है। यदि \(e_1\) और \(e_2\) क्रमशः \(E_1\) और \(E_2\) की उत्केंद्रताएँ हैं, तो सही व्यंजक है/हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipses \(E_1: \frac{x^2}{a_1^2} + \frac{y^2}{b_1^2} = 1\) (\(a_1 &gt; b_1\)) and \(E_2: \frac{x^2}{a_2^2} + \frac{y^2}{b_2^2} = 1\) (\(b_2 &gt; a_2\)) are centred at the origin. Circle \(S: x^2 + (y - 1)^2 = 2\) has centre \((0, 1)\) and radius \(\sqrt{2}\). The line \(x + y = 3\) touches \(S, E_1, E_2\) at \(P, Q, R\), with \(PQ = PR = \frac{2\sqrt{2}}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the parametric form of a line passing through \(P\) with inclination \(\theta = \frac{3\pi}{4}\) (slope \(-1\)) to find \(Q\) and \(R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tangent to an ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_0, y_0)\) is \(\frac{x x_0}{a^2} + \frac{y y_0}{b^2} = 1\).
+Eccentricity: \(e_1^2 = 1 - \frac{b_1^2}{a_1^2}\) (major axis along \(x\)) and \(e_2^2 = 1 - \frac{a_2^2}{b_2^2}\) (major axis along \(y\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Finding \(P\): \(P\) is the foot of the perpendicular from the circle centre \((0, 1)\) to \(x + y = 3\):
+\[\frac{x_P - 0}{1} = \frac{y_P - 1}{1} = -\frac{0 + 1 - 3}{1^2 + 1^2} = 1 \implies P = (1, 2)\]
+2. Finding \(Q\) and \(R\): Both lie on \(x + y = 3\) at distance \(d = \frac{2\sqrt{2}}{3}\) from \(P(1, 2)\). Since \(\cos\frac{3\pi}{4} = -\frac{1}{\sqrt{2}}\) and \(\sin\frac{3\pi}{4} = \frac{1}{\sqrt{2}}\), the two points at distance \(\frac{2\sqrt{2}}{3}\) from \((1, 2)\) are:
+\[\left(1 \mp \frac{2\sqrt{2}}{3}\cdot\frac{1}{\sqrt{2}},\, 2 \pm \frac{2\sqrt{2}}{3}\cdot\frac{1}{\sqrt{2}}\right) = \left(1 \mp \frac{2}{3},\, 2 \pm \frac{2}{3}\right)\]
+which gives \(\left(\frac{5}{3}, \frac{4}{3}\right)\) and \(\left(\frac{1}{3}, \frac{8}{3}\right)\).
+3. Identifying \(E_1\) and \(E_2\): Comparing the tangent \(\frac{x x_0}{a^2} + \frac{y y_0}{b^2} = 1\) with \(\frac{x}{3} + \frac{y}{3} = 1\) gives \(a^2 = 3x_0\) and \(b^2 = 3y_0\).
+- For \(E_1\), major axis is along the \(x\)-axis (\(a_1^2 &gt; b_1^2 \implies x_Q &gt; y_Q\)), so \(Q = \left(\frac{5}{3}, \frac{4}{3}\right)\). Thus \(a_1^2 = 5\) and \(b_1^2 = 4\), giving:
+\[e_1^2 = 1 - \frac{4}{5} = \frac{1}{5}\]
+- For \(E_2\), major axis is along the \(y\)-axis (\(b_2^2 &gt; a_2^2 \implies y_R &gt; x_R\)), so \(R = \left(\frac{1}{3}, \frac{8}{3}\right)\). Thus \(a_2^2 = 1\) and \(b_2^2 = 8\), giving:
+\[e_2^2 = 1 - \frac{1}{8} = \frac{7}{8}\]
+4. Evaluating the expressions:
+\[e_1^2 + e_2^2 = \frac{1}{5} + \frac{7}{8} = \frac{8 + 35}{40} = \frac{43}{40}\]
+\[e_1 e_2 = \sqrt{\frac{1}{5} \cdot \frac{7}{8}} = \frac{\sqrt{7}}{2\sqrt{10}}\]
+\[\left|e_1^2 - e_2^2\right| = \left|\frac{1}{5} - \frac{7}{8}\right| = \frac{27}{40} \neq \frac{5}{8}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(e_1^2 + e_2^2 = \frac{43}{40}\) and \(e_1 e_2 = \frac{\sqrt{7}}{2\sqrt{10}}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>मूल बिंदु पर केंद्रित दीर्घवृत्त \(E_1: \frac{x^2}{a_1^2} + \frac{y^2}{b_1^2} = 1\) (\(a_1 &gt; b_1\)) तथा \(E_2: \frac{x^2}{a_2^2} + \frac{y^2}{b_2^2} = 1\) (\(b_2 &gt; a_2\)) हैं। वृत्त \(S: x^2 + (y - 1)^2 = 2\) का केंद्र \((0, 1)\) और त्रिज्या \(\sqrt{2}\) है। रेखा \(x + y = 3\), \(S, E_1, E_2\) को क्रमशः \(P, Q, R\) पर स्पर्श करती है, जहाँ \(PQ = PR = \frac{2\sqrt{2}}{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(Q\) और \(R\) ज्ञात करने के लिए \(P\) से गुजरने वाली \(\frac{3\pi}{4}\) झुकाव (ढाल \(-1\)) वाली रेखा के प्राचलिक रूप का उपयोग करें।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दीर्घवृत्त \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) के बिंदु \((x_0, y_0)\) पर स्पर्श रेखा \(\frac{x x_0}{a^2} + \frac{y y_0}{b^2} = 1\) होती है।
+उत्केंद्रता: \(e_1^2 = 1 - \frac{b_1^2}{a_1^2}\) (\(x\)-अक्ष के अनुदिश दीर्घ अक्ष) तथा \(e_2^2 = 1 - \frac{a_2^2}{b_2^2}\) (\(y\)-अक्ष के अनुदिश दीर्घ अक्ष)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(P\) ज्ञात करना: \(P\), वृत्त के केंद्र \((0, 1)\) से \(x + y = 3\) पर डाले गए लंब का पाद है:
+\[\frac{x_P - 0}{1} = \frac{y_P - 1}{1} = -\frac{0 + 1 - 3}{1^2 + 1^2} = 1 \implies P = (1, 2)\]
+2. \(Q\) और \(R\) ज्ञात करना: दोनों \(x + y = 3\) पर \(P(1, 2)\) से \(d = \frac{2\sqrt{2}}{3}\) दूरी पर हैं:
+\[\left(1 \mp \frac{2\sqrt{2}}{3}\cdot\frac{1}{\sqrt{2}},\, 2 \pm \frac{2\sqrt{2}}{3}\cdot\frac{1}{\sqrt{2}}\right) = \left(1 \mp \frac{2}{3},\, 2 \pm \frac{2}{3}\right)\]
+जिससे दो बिंदु \(\left(\frac{5}{3}, \frac{4}{3}\right)\) तथा \(\left(\frac{1}{3}, \frac{8}{3}\right)\) प्राप्त होते हैं।
+3. \(E_1\) और \(E_2\) की पहचान: स्पर्श रेखा \(\frac{x x_0}{a^2} + \frac{y y_0}{b^2} = 1\) की तुलना \(\frac{x}{3} + \frac{y}{3} = 1\) से करने पर \(a^2 = 3x_0\) तथा \(b^2 = 3y_0\) प्राप्त होता है।
+- \(E_1\) के लिए दीर्घ अक्ष \(x\)-अक्ष के अनुदिश है (\(a_1^2 &gt; b_1^2 \implies x_Q &gt; y_Q\)), अतः \(Q = \left(\frac{5}{3}, \frac{4}{3}\right)\) है। इससे \(a_1^2 = 5\) और \(b_1^2 = 4\), तथा:
+\[e_1^2 = 1 - \frac{4}{5} = \frac{1}{5}\]
+- \(E_2\) के लिए दीर्घ अक्ष \(y\)-अक्ष के अनुदिश है (\(b_2^2 &gt; a_2^2 \implies y_R &gt; x_R\)), अतः \(R = \left(\frac{1}{3}, \frac{8}{3}\right)\) है। इससे \(a_2^2 = 1\) और \(b_2^2 = 8\), तथा:
+\[e_2^2 = 1 - \frac{1}{8} = \frac{7}{8}\]
+4. व्यंजकों का मान निकालने पर:
+\[e_1^2 + e_2^2 = \frac{1}{5} + \frac{7}{8} = \frac{43}{40}, \qquad e_1 e_2 = \sqrt{\frac{1}{5} \cdot \frac{7}{8}} = \frac{\sqrt{7}}{2\sqrt{10}}\]
+\[\left|e_1^2 - e_2^2\right| = \left|\frac{1}{5} - \frac{7}{8}\right| = \frac{27}{40} \neq \frac{5}{8}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः, \(e_1^2 + e_2^2 = \frac{43}{40}\) तथा \(e_1 e_2 = \frac{\sqrt{7}}{2\sqrt{10}}\) सही हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(e_1^2 + e_2^2 = \frac{43}{40}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(e_1 e_2 = \frac{\sqrt{7}}{2\sqrt{10}}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\left| e_1^2 - e_2^2 \right| = \frac{5}{8}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(e_1 e_2 = \frac{\sqrt{3}}{4}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2015_SECTION2_Q52 - Centroid derivatives for hyperbola and touching circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the hyperbola \(H : x^2 - y^2 = 1\) and a circle \(S\) with center \(N(x_2, 0)\). Suppose that \(H\) and \(S\) touch each other at a point \(P(x_1, y_1)\) with \(x_1 &gt; 1\) and \(y_1 &gt; 0\). The common tangent to \(H\) and \(S\) at \(P\) intersects the \(x\)-axis at point \(M\). If \((l, m)\) is the centroid of the triangle \(\Delta PMN\), then the correct expression(s) is(are)</p><hr/><p>अतिपरवलय \(H : x^2 - y^2 = 1\) तथा केंद्र \(N(x_2, 0)\) वाले एक वृत्त \(S\) पर विचार करें। मान लीजिए कि \(H\) और \(S\) एक बिंदु \(P(x_1, y_1)\) पर परस्पर स्पर्श करते हैं, जहाँ \(x_1 &gt; 1\) और \(y_1 &gt; 0\) है। \(P\) पर \(H\) और \(S\) की उभयनिष्ठ स्पर्श रेखा \(x\)-अक्ष को बिंदु \(M\) पर प्रतिच्छेद करती है। यदि \((l, m)\) त्रिभुज \(\Delta PMN\) का केंद्रक है, तो सही व्यंजक है/हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Hyperbola \(H: x^2 - y^2 = 1\). Point of tangency \(P(x_1, y_1)\) satisfies \(x_1 &gt; 1\), \(y_1 &gt; 0\), and \(y_1 = \sqrt{x_1^2 - 1}\). Circle \(S\) has centre \(N(x_2, 0)\). The common tangent at \(P\) meets the \(x\)-axis at \(M\). The centroid of \(\Delta PMN\) is \((l, m)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(H\) and \(S\) touch at \(P\), the common normal at \(P\) passes through the centre \(N(x_2, 0)\) of the circle \(S\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x^2 - y^2 = 1\) at \((x_1, y_1)\):
+- Tangent: \(x x_1 - y y_1 = 1\).
+- Normal: \(\frac{x - x_1}{x_1} = \frac{y - y_1}{-y_1}\).
+- Centroid of \(\Delta PMN\): \((l, m) = \left(\frac{x_P + x_M + x_N}{3}, \frac{y_P + y_M + y_N}{3}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Finding \(M\): Setting \(y = 0\) in the tangent equation \(x x_1 - y y_1 = 1\) gives:
+\[x_M = \frac{1}{x_1} \implies M = \left(\frac{1}{x_1}, 0\right)\]
+2. Finding \(N\): Setting \(y = 0\) in the normal equation \(\frac{x - x_1}{x_1} = \frac{y - y_1}{-y_1}\) gives:
+\[\frac{x_2 - x_1}{x_1} = \frac{-y_1}{-y_1} = 1 \implies x_2 = 2x_1 \implies N = (2x_1, 0)\]
+3. Finding the centroid \((l, m)\):
+\[l = \frac{x_1 + \frac{1}{x_1} + 2x_1}{3} = x_1 + \frac{1}{3x_1}\]
+\[m = \frac{y_1 + 0 + 0}{3} = \frac{y_1}{3} = \frac{\sqrt{x_1^2 - 1}}{3}\]
+4. Differentiating \(l\) and \(m\):
+\[\frac{dl}{dx_1} = 1 - \frac{1}{3x_1^2} \quad (\text{for } x_1 &gt; 1)\]
+\[\frac{dm}{dy_1} = \frac{1}{3} \quad (\text{for } y_1 &gt; 0)\]
+\[\frac{dm}{dx_1} = \frac{1}{3} \cdot \frac{2x_1}{2\sqrt{x_1^2 - 1}} = \frac{x_1}{3\sqrt{x_1^2 - 1}} \quad (\text{for } x_1 &gt; 1)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three derivatives \(\frac{dl}{dx_1} = 1 - \frac{1}{3x_1^2}\), \(\frac{dm}{dx_1} = \frac{x_1}{3\sqrt{x_1^2 - 1}}\), and \(\frac{dm}{dy_1} = \frac{1}{3}\) are exact.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अतिपरवलय \(H: x^2 - y^2 = 1\)। स्पर्श बिंदु \(P(x_1, y_1)\), \(x_1 &gt; 1\), \(y_1 &gt; 0\), तथा \(y_1 = \sqrt{x_1^2 - 1}\) को संतुष्ट करता है। वृत्त \(S\) का केंद्र \(N(x_2, 0)\) है। \(P\) पर उभयनिष्ठ स्पर्श रेखा \(x\)-अक्ष को \(M\) पर मिलती है। \(\Delta PMN\) का केंद्रक \((l, m)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(H\) और \(S\) बिंदु \(P\) पर स्पर्श करते हैं, इसलिए \(P\) पर उभयनिष्ठ अभिलंब वृत्त \(S\) के केंद्र \(N(x_2, 0)\) से गुजरता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((x_1, y_1)\) पर \(x^2 - y^2 = 1\) के लिए:
+- स्पर्श रेखा: \(x x_1 - y y_1 = 1\)।
+- अभिलंब: \(\frac{x - x_1}{x_1} = \frac{y - y_1}{-y_1}\)।
+- \(\Delta PMN\) का केंद्रक: \((l, m) = \left(\frac{x_P + x_M + x_N}{3}, \frac{y_P + y_M + y_N}{3}\right)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(M\) ज्ञात करना: स्पर्श रेखा \(x x_1 - y y_1 = 1\) में \(y = 0\) रखने पर:
+\[x_M = \frac{1}{x_1} \implies M = \left(\frac{1}{x_1}, 0\right)\]
+2. \(N\) ज्ञात करना: अभिलंब \(\frac{x - x_1}{x_1} = \frac{y - y_1}{-y_1}\) में \(y = 0\) रखने पर:
+\[\frac{x_2 - x_1}{x_1} = \frac{-y_1}{-y_1} = 1 \implies x_2 = 2x_1 \implies N = (2x_1, 0)\]
+3. केंद्रक \((l, m)\) ज्ञात करना:
+\[l = \frac{x_1 + \frac{1}{x_1} + 2x_1}{3} = x_1 + \frac{1}{3x_1}\]
+\[m = \frac{y_1 + 0 + 0}{3} = \frac{y_1}{3} = \frac{\sqrt{x_1^2 - 1}}{3}\]
+4. \(l\) और \(m\) का अवकलन करने पर:
+\[\frac{dl}{dx_1} = 1 - \frac{1}{3x_1^2} \quad (x_1 &gt; 1\text{ के लिए})\]
+\[\frac{dm}{dy_1} = \frac{1}{3} \quad (y_1 &gt; 0\text{ के लिए})\]
+\[\frac{dm}{dx_1} = \frac{1}{3} \cdot \frac{2x_1}{2\sqrt{x_1^2 - 1}} = \frac{x_1}{3\sqrt{x_1^2 - 1}} \quad (x_1 &gt; 1\text{ के लिए})\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\frac{dl}{dx_1} = 1 - \frac{1}{3x_1^2}\), \(\frac{dm}{dx_1} = \frac{x_1}{3\sqrt{x_1^2 - 1}}\), तथा \(\frac{dm}{dy_1} = \frac{1}{3}\) तीनों सही हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{dl}{dx_1} = 1 - \frac{1}{3x_1^2}\) for \(x_1 &gt; 1\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{dm}{dx_1} = \frac{x_1}{3\left(\sqrt{x_1^2 - 1}\right)}\) for \(x_1 &gt; 1\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{dl}{dx_1} = 1 + \frac{1}{3x_1^2}\) for \(x_1 &gt; 1\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>\(\frac{dm}{dy_1} = \frac{1}{3}\) for \(y_1 &gt; 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

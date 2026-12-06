@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q57 - Range and limit of composite trigonometric functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)\) for all \(x \in \mathbb{R}\) and \(g(x) = \frac{\pi}{2}\sin x\) for all \(x \in \mathbb{R}\). Let \((f \circ g)(x)\) denote \(f(g(x))\) and \((g \circ f)(x)\) denote \(g(f(x))\). Then which of the following is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)\) and \(g(x) = \frac{\pi}{2}\sin x\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f\) and \(g\) are continuous and bounded on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\theta \in [-1, 1]\), \(\sin\theta\) is strictly increasing and \(\lim_{t \to 0} \frac{\sin t}{t} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Range of \(f\): As \(x\) varies over \(\mathbb{R}\), \(\sin x\) takes all values in \([-1, 1]\). Thus \(\frac{\pi}{2}\sin x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), so \(\sin\left(\frac{\pi}{2}\sin x\right)\) takes all values in \([-1, 1]\). Consequently, \(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right) \in \left[-\frac{\pi}{6}, \frac{\pi}{6}\right]\), and the range of \(f\) is \(\left[\sin\left(-\frac{\pi}{6}\right), \sin\left(\frac{\pi}{6}\right)\right] = \left[-\frac{1}{2}, \frac{1}{2}\right]\).<br/><br/>2. Range of \(f \circ g\): Since \(g(x) \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), \(\sin(g(x))\) still attains every value in \([-1, 1]\). Repeating the same steps shows that the range of \(f \circ g\) is also \(\left[-\frac{1}{2}, \frac{1}{2}\right]\).<br/><br/>3. Limit as \(x \to 0\):<br/>\[\lim_{x \to 0} \frac{f(x)}{g(x)} = \lim_{x \to 0} \frac{\sin\left(\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)\right)}{\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)} \cdot \frac{\frac{\pi}{6}\sin\left(\frac{\pi}{2}\sin x\right)}{\frac{\pi}{2}\sin x} = 1 \cdot \frac{\pi}{6} \cdot 1 = \frac{\pi}{6}\]<br/>4. Equation \((g \circ f)(x) = 1\): Since \(f(x) \in \left[-\frac{1}{2}, \frac{1}{2}\right]\), we have:<br/>\[(g \circ f)(x) = \frac{\pi}{2}\sin(f(x)) \le \frac{\pi}{2}\sin\left(\frac{1}{2}\right) &lt; \frac{\pi}{2}\left(\frac{1}{2}\right) = \frac{\pi}{4} &lt; 1\]<br/>Hence, \((g \circ f)(x) = 1\) has no real solution.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The range of \(f\) is \(\left[-\frac{1}{2}, \frac{1}{2}\right]\), the range of \(f \circ g\) is \(\left[-\frac{1}{2}, \frac{1}{2}\right]\), and \(\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{\pi}{6}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Range of \(f\) is \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Range of \(f \circ g\) is \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\lim_{x \to 0} \frac{f(x)}{g(x)} = \frac{\pi}{6}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>There is an \(x \in \mathbb{R}\) such that \((g \circ f)(x) = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q58 - Vector identities for sides of triangle PQR</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\Delta PQR\) be a triangle. Let \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\) and \(\vec{c} = \overrightarrow{PQ}\). If \(|\vec{a}| = 12\), \(|\vec{b}| = 4\sqrt{3}\) and \(\vec{b} \cdot \vec{c} = 24\), then which of the following is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\Delta PQR\), \(\vec{a} = \overrightarrow{QR}\), \(\vec{b} = \overrightarrow{RP}\), \(\vec{c} = \overrightarrow{PQ}\), with \(|\vec{a}| = 12\), \(|\vec{b}| = 4\sqrt{3}\), and \(\vec{b} \cdot \vec{c} = 24\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The three side vectors form a closed triangle, so \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[|\vec{a}|^2 = |\vec{b} + \vec{c}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2\vec{b} \cdot \vec{c}\]<br/>\[|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\vec{a} = -(\vec{b} + \vec{c})\):<br/>\[|\vec{a}|^2 = |\vec{b}|^2 + |\vec{c}|^2 + 2\vec{b} \cdot \vec{c} \implies 12^2 = (4\sqrt{3})^2 + |\vec{c}|^2 + 2(24)\]<br/>\[144 = 48 + |\vec{c}|^2 + 48 \implies |\vec{c}|^2 = 48\]<br/>Checking the expressions:<br/>1. \(\frac{|\vec{c}|^2}{2} - |\vec{a}| = \frac{48}{2} - 12 = 24 - 12 = 12\).<br/>2. \(\frac{|\vec{c}|^2}{2} + |\vec{a}| = \frac{48}{2} + 12 = 36 \ne 30\).<br/>3. \(\vec{a} \cdot \vec{b} = -(\vec{b} + \vec{c}) \cdot \vec{b} = -|\vec{b}|^2 - \vec{b} \cdot \vec{c} = -48 - 24 = -72\).<br/>4. Since \(\vec{c} = -(\vec{a} + \vec{b})\), we have \(\vec{c} \times \vec{a} = -(\vec{a} + \vec{b}) \times \vec{a} = \vec{a} \times \vec{b}\). Thus:<br/>\[|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 2|\vec{a} \times \vec{b}|\]<br/>Compute \(|\vec{a} \times \vec{b}|\):<br/>\[|\vec{a} \times \vec{b}| = \sqrt{|\vec{a}|^2 |\vec{b}|^2 - (\vec{a} \cdot \vec{b})^2} = \sqrt{144 \times 48 - (-72)^2} = \sqrt{6912 - 5184} = \sqrt{1728} = 24\sqrt{3}\]<br/>Hence, \(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 2(24\sqrt{3}) = 48\sqrt{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true relations are \(\frac{|\vec{c}|^2}{2} - |\vec{a}| = 12\), \(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 48\sqrt{3}\), and \(\vec{a} \cdot \vec{b} = -72\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\frac{|\vec{c}|^2}{2} - |\vec{a}| = 12\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\frac{|\vec{c}|^2}{2} + |\vec{a}| = 30\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\vec{a} \times \vec{b} + \vec{c} \times \vec{a}| = 48\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{a} \cdot \vec{b} = -72\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION3_Q59 - Vectors differentiability complex roots and progressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the entries in Column I with the appropriate value(s) in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) In \(\mathbb{R}^2\), if the magnitude of the projection vector of the vector \(\alpha\hat{i} + \beta\hat{j}\) on \(\sqrt{3}\hat{i} + \hat{j}\) is \(\sqrt{3}\) and if \(\alpha = 2 + \sqrt{3}\beta\), then possible value(s) of \(|\alpha|\) is (are)</td><td>(P) \(1\)</td></tr><tr><td>(B) Let \(a\) and \(b\) be real numbers such that the function \(f(x) = \begin{cases} -3ax^2 - 2, &amp; x &lt; 1 \\ bx + a^2, &amp; x \ge 1 \end{cases}\) is differentiable for all \(x \in \mathbb{R}\). Then possible value(s) of \(a\) is (are)</td><td>(Q) \(2\)</td></tr><tr><td>(C) Let \(\omega \ne 1\) be a complex cube root of unity. If \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\), then possible value(s) of \(n\) is (are)</td><td>(R) \(3\)</td></tr><tr><td>(D) Let the harmonic mean of two positive real numbers \(a\) and \(b\) be \(4\). If \(q\) is a positive real number such that \(a, 5, q, b\) is an arithmetic progression, then the value(s) of \(|q - a|\) is (are)</td><td>(S) \(4\)</td></tr><tr><td></td><td>(T) \(5\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems in Column I are to be matched to integer values \(1, 2, 3, 4, 5\) in Column II.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All variables \(a, b, \alpha, \beta, q\) are real, \(\omega^3 = 1\) (\(\omega \ne 1\)), and \(n\) is a positive integer from Column II.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnitude of projection of \(\vec{u}\) on \(\vec{v}\): \(\frac{|\vec{u} \cdot \vec{v}|}{|\vec{v}|}\).<br/>2. Differentiability at \(x = 1\) requires continuity (\(\text{LHL} = \text{RHL} = f(1)\)) and equal derivatives (\(\text{LHD} = \text{RHD}\)).<br/>3. \(1 + \omega^k + \omega^{2k} = 0\) if \(3 \nmid k\), and \(3\) if \(3 \mid k\).<br/>4. Harmonic mean of \(a, b\) is \(\frac{2ab}{a+b}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Part 1 (Vector projection):</strong><br/>\[\frac{|\sqrt{3}\alpha + \beta|}{\sqrt{3 + 1}} = \sqrt{3} \implies |\sqrt{3}\alpha + \beta| = 2\sqrt{3}\]<br/>Using \(\beta = \frac{\alpha - 2}{\sqrt{3}}\):<br/>\[\left|\sqrt{3}\alpha + \frac{\alpha - 2}{\sqrt{3}}\right| = 2\sqrt{3} \implies |4\alpha - 2| = 6 \implies \alpha = 2 \text{ or } \alpha = -1\]<br/>Thus \(|\alpha| \in \{1, 2\}\).<br/><br/><strong>Part 2 (Differentiability):</strong><br/>Continuity at \(x = 1\): \(-3a - 2 = b + a^2\).<br/>Differentiability at \(x = 1\): \(-6a = b\).<br/>Substituting \(b = -6a\): \(-3a - 2 = -6a + a^2 \implies a^2 - 3a + 2 = 0 \implies a \in \{1, 2\}\).<br/><br/><strong>Part 3 (Cube roots of unity):</strong><br/>Let \(z = 3 - 3\omega + 2\omega^2 \ne 0\). Then \(\omega z = 3\omega - 3\omega^2 + 2\) and \(\omega^2 z = 3\omega^2 - 3 + 2\omega\). The equation becomes:<br/>\[z^{4n+3}\left(1 + \omega^{4n+3} + \omega^{2(4n+3)}\right) = 0\]<br/>This holds if and only if \(4n + 3\) is not divisible by \(3\), i.e., \(n\) is not divisible by \(3\). Among \(\{1, 2, 3, 4, 5\}\), the valid values are \(n \in \{1, 2, 4, 5\}\).<br/><br/><strong>Part 4 (Harmonic and arithmetic progressions):</strong><br/>Since \(a, 5, q, b\) are in AP with common difference \(d\), \(a = 5 - d\), \(q = 5 + d\), \(b = 5 + 2d\). From \(\frac{2ab}{a+b} = 4\), we get \(ab = 2(a + b)\):<br/>\[(5 - d)(5 + 2d) = 2(10 + d) \implies 25 + 5d - 2d^2 = 20 + 2d \implies 2d^2 - 3d - 5 = 0\]<br/>\[(2d - 5)(d + 1) = 0 \implies d = \frac{5}{2} \text{ or } d = -1\]<br/>Both give positive \(a, q, b\). Since \(|q - a| = 2|d|\), we obtain \(|q - a| = 5\) (for \(d = \frac{5}{2}\)) and \(|q - a| = 2\) (for \(d = -1\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The four items match: P, Q; P, Q; P, Q, S, T; and Q, T, respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>8.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>In \(\mathbb{R}^2\), if the magnitude of the projection vector of the vector \(\alpha\hat{i} + \beta\hat{j}\) on \(\sqrt{3}\hat{i} + \hat{j}\) is \(\sqrt{3}\) and if \(\alpha = 2 + \sqrt{3}\beta\), then possible value(s) of \(|\alpha|\) is (are)</p>]]></text>
+      <answer><text>P, Q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Let \(a\) and \(b\) be real numbers such that \(f(x) = -3ax^2 - 2\) (\(x &lt; 1\)) and \(bx + a^2\) (\(x \ge 1\)) is differentiable for all \(x \in \mathbb{R}\). Then possible value(s) of \(a\) is (are)</p>]]></text>
+      <answer><text>P, Q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Let \(\omega \ne 1\) be a complex cube root of unity. If \((3 - 3\omega + 2\omega^2)^{4n+3} + (2 + 3\omega - 3\omega^2)^{4n+3} + (-3 + 2\omega + 3\omega^2)^{4n+3} = 0\), then possible value(s) of \(n\) is (are)</p>]]></text>
+      <answer><text>P, Q, S, T</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Let the harmonic mean of two positive real numbers \(a\) and \(b\) be \(4\). If \(q\) is a positive real number such that \(a, 5, q, b\) is an arithmetic progression, then the value(s) of \(|q - a|\) is (are)</p>]]></text>
+      <answer><text>Q, T</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION3_Q60 - Triangles vectors and area bounded by curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the entries in Column I with the appropriate value(s) in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(2(a^2 - b^2) = c^2\) and \(\lambda = \frac{\sin(X - Y)}{\sin Z}\), then possible values of \(n\) for which \(\cos(n\pi\lambda) = 0\) is (are)</td><td>(P) \(1\)</td></tr><tr><td>(B) In a triangle \(\Delta XYZ\), let \(a, b\) and \(c\) be the lengths of the sides opposite to the angles \(X, Y\) and \(Z\), respectively. If \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\), then possible value(s) of \(\frac{a}{b}\) is (are)</td><td>(Q) \(2\)</td></tr><tr><td>(C) In \(\mathbb{R}^2\), let \(\sqrt{3}\hat{i} + \hat{j}\), \(\hat{i} + \sqrt{3}\hat{j}\) and \(\beta\hat{i} + (1 - \beta)\hat{j}\) be the position vectors of \(X, Y\) and \(Z\) with respect to the origin \(O\), respectively. If the distance of \(Z\) from the bisector of the acute angle of \(\overrightarrow{OX}\) with \(\overrightarrow{OY}\) is \(\frac{3}{\sqrt{2}}\), then possible value(s) of \(|\beta|\) is (are)</td><td>(R) \(3\)</td></tr><tr><td>(D) Suppose that \(F(\alpha)\) denotes the area of the region bounded by \(x = 0, x = 2, y^2 = 4x\) and \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\), where \(\alpha \in \{0, 1\}\). Then the value(s) of \(F(\alpha) + \frac{8}{3}\sqrt{2}\), when \(\alpha = 0\) and \(\alpha = 1\), is (are)</td><td>(S) \(5\)</td></tr><tr><td></td><td>(T) \(6\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four independent problems in Column I are to be matched to integer values \(1, 2, 3, 5, 6\) in Column II.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In \(\Delta XYZ\), \(X + Y + Z = \pi\) and \(a, b, c &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sine rule: \(\frac{a}{\sin X} = \frac{b}{\sin Y} = \frac{c}{\sin Z} = 2R\).<br/>Area between \(y = g(x)\) and \(y = 2\sqrt{x}\) on \([0, 2]\) when \(g(x) \ge 2\sqrt{x}\): \(\int_0^2 (g(x) - 2\sqrt{x})\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Part 1:</strong><br/>Using the sine rule in \(2(a^2 - b^2) = c^2\):<br/>\[2(\sin^2 X - \sin^2 Y) = \sin^2 Z \implies 2\sin(X + Y)\sin(X - Y) = \sin^2 Z\]<br/>Since \(\sin(X + Y) = \sin Z &gt; 0\), \(\lambda = \frac{\sin(X - Y)}{\sin Z} = \frac{1}{2}\). Then \(\cos\left(\frac{n\pi}{2}\right) = 0\) for all odd integers \(n\), which among \(\{1, 2, 3, 5, 6\}\) gives \(n \in \{1, 3, 5\}\).<br/><br/><strong>Part 2:</strong><br/>From \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\):<br/>\[2\cos^2 X - 2(1 - 2\sin^2 Y) = 2\sin X\sin Y \implies 2(1 - \sin^2 X) - 2 + 4\sin^2 Y = 2\sin X\sin Y\]<br/>\[2\sin^2 Y - \sin X\sin Y - \sin^2 X = 0 \implies (2\sin Y + \sin X)(\sin Y - \sin X) = 0\]<br/>Since \(\sin X, \sin Y &gt; 0\), we must have \(\sin X = \sin Y\), so \(\frac{a}{b} = 1\).<br/><br/><strong>Part 3:</strong><br/>\(\overrightarrow{OX} = \sqrt{3}\hat{i} + \hat{j}\) and \(\overrightarrow{OY} = \hat{i} + \sqrt{3}\hat{j}\) have equal magnitudes (\(2\)), so their acute angle bisector lies along \(x - y = 0\). The distance of \(Z(\beta, 1 - \beta)\) from \(x - y = 0\) is:<br/>\[\frac{|\beta - (1 - \beta)|}{\sqrt{2}} = \frac{3}{\sqrt{2}} \implies |2\beta - 1| = 3 \implies \beta = 2 \text{ or } \beta = -1\]<br/>Thus \(|\beta| \in \{1, 2\}\).<br/><br/><strong>Part 4:</strong><br/>Note that \(\int_0^2 2\sqrt{x}\,dx = \left[\frac{4}{3}x^{3/2}\right]_0^2 = \frac{8\sqrt{2}}{3}\).<br/>- When \(\alpha = 0\): \(y = 1 + 2 + 0 = 3 \ge 2\sqrt{x}\) on \([0, 2]\). Thus \(F(0) = \int_0^2 3\,dx - \frac{8\sqrt{2}}{3} = 6 - \frac{8\sqrt{2}}{3}\), so \(F(0) + \frac{8\sqrt{2}}{3} = 6\).<br/>- When \(\alpha = 1\): \(y = 3 - x\) on \([0, 1]\) and \(y = 1 + x\) on \([1, 2]\), both satisfying \(y \ge 2\sqrt{x}\). Thus:<br/>\[F(1) = \int_0^1 (3 - x)\,dx + \int_1^2 (1 + x)\,dx - \frac{8\sqrt{2}}{3} = \frac{5}{2} + \frac{5}{2} - \frac{8\sqrt{2}}{3} = 5 - \frac{8\sqrt{2}}{3}\]<br/>Hence \(F(1) + \frac{8\sqrt{2}}{3} = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The four items match: P, R, S; P; P, Q; and S, T, respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>8.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>In \(\Delta XYZ\) with \(2(a^2 - b^2) = c^2\) and \(\lambda = \frac{\sin(X - Y)}{\sin Z}\), possible values of \(n\) for which \(\cos(n\pi\lambda) = 0\) is (are)</p>]]></text>
+      <answer><text>P, R, S</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>In \(\Delta XYZ\) with \(1 + \cos 2X - 2\cos 2Y = 2\sin X\sin Y\), possible value(s) of \(\frac{a}{b}\) is (are)</p>]]></text>
+      <answer><text>P</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>If the distance of \(Z(\beta, 1 - \beta)\) from the acute angle bisector of \(\overrightarrow{OX} = \sqrt{3}\hat{i} + \hat{j}\) and \(\overrightarrow{OY} = \hat{i} + \sqrt{3}\hat{j}\) is \(\frac{3}{\sqrt{2}}\), possible value(s) of \(|\beta|\) is (are)</p>]]></text>
+      <answer><text>P, Q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>For \(F(\alpha)\) equal to the area bounded by \(x = 0, x = 2, y^2 = 4x\) and \(y = |\alpha x - 1| + |\alpha x - 2| + \alpha x\), the value(s) of \(F(\alpha) + \frac{8}{3}\sqrt{2}\) for \(\alpha \in \{0, 1\}\) is (are)</p>]]></text>
+      <answer><text>S, T</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q01 - Flat plate moving through low-pressure gas</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A flat plate is moving normal to its plane through a gas under the action of a constant force \(F\). The gas is kept at a very low pressure. The speed of the plate \(v\) is much less than the average speed \(u\) of the gas molecules. Which of the following options is/are true?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A flat plate of area \(A_{\text{plate}}\) moves normal to its plane with speed \(v\) under a constant external force \(F\) through a gas at very low pressure. The average speed of the gas molecules is \(u\), with \(v \ll u\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At very low pressure, intermolecular collisions are negligible compared to collisions of gas molecules with the plate (free-molecular regime). Consider gas molecules of mass \(m\) and number density \(n\) colliding elastically with the leading and trailing faces of the plate. Take the direction of motion of the plate as positive.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Impulse–momentum theorem for elastic collisions of molecules with a moving wall, kinetic pressure relation \(P = \frac{\text{rate of momentum transfer}}{\text{area}}\), and Newton's second law \(M\frac{dv}{dt} = F_{\text{net}}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Relative to the plate, molecules striking the leading face approach with an average normal speed proportional to \(u + v\), and upon elastic reflection undergo a momentum change proportional to \(2m(u + v)\). The number of molecules striking unit area of the leading face per unit time is proportional to \(n(u + v)\). Hence, the pressure on the leading face is \(P_{\text{lead}} \propto nm(u + v)^2\).<br/>Similarly, molecules striking the trailing face have an average relative normal speed proportional to \(u - v\), so the pressure on the trailing face is \(P_{\text{trail}} \propto nm(u - v)^2\).<br/>The pressure difference between the leading and trailing faces is:<br/>\[\Delta P = P_{\text{lead}} - P_{\text{trail}} \propto nm\left[(u + v)^2 - (u - v)^2\right] = 4nmuv\]<br/>Thus, the pressure difference is proportional to \(uv\).<br/>The net resistive force on the plate of area \(A_{\text{plate}}\) is \(F_{\text{res}} = \Delta P \cdot A_{\text{plate}} \propto (4nmuA_{\text{plate}})v\), so the resistive force is proportional to \(v\) (for a given gas at constant temperature and density).<br/>By Newton's second law, \(M\frac{dv}{dt} = F - kv\), where \(k > 0\) is a constant. As the speed \(v\) increases from zero, the resistive force \(kv\) grows and the acceleration decreases, so the plate does not maintain a constant non-zero acceleration at all times. At a later time, as \(v\) approaches the terminal speed \(F/k\), the external force \(F\) balances the resistive force.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Dimensionally, \(nmuv\) has units \(\text{m}^{-3}\cdot\text{kg}\cdot\text{m s}^{-1}\cdot\text{m s}^{-1} = \text{kg m}^{-1}\text{s}^{-2} = \text{Pa}\), which matches pressure. Therefore, the pressure difference between the leading and trailing faces is proportional to \(uv\), the resistive force is proportional to \(v\), and at a later time the external force \(F\) balances the resistive force.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The pressure difference between the leading and trailing faces of the plate is proportional to \(uv\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The resistive force experienced by the plate is proportional to \(v\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The plate will continue to move with constant non-zero acceleration, at all times</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>At a later time the external force \(F\) balances the resistive force</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:kinetic-theory-of-gases</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q02 - Block with circular cut and sliding mass</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A block of mass \(M\) has a circular cut with a frictionless surface as shown. The block rests on the horizontal frictionless surface of a fixed table. Initially the right edge of the block is at \(x = 0\), in a <em>co-ordinate system fixed to the table</em>. A point mass \(m\) is released from rest at the topmost point of the path as shown and it slides down. When the mass loses contact with the block, its position is \(x\) and the velocity is \(v\). At that instant, which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Block of mass M with circular cut of radius R and point mass m" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A block of mass \(M\) with a frictionless circular cut of radius \(R\) rests on a horizontal frictionless table. Initially, the right edge of the block is at \(x = 0\) in the table's coordinate system, so the topmost point of the circular cut is at \(x_i = -R\). A point mass \(m\) is released from rest at this topmost point and slides down until it loses contact with the block at the bottom of the circular cut.</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the positive \(x\)-axis to the right (as shown in the diagram) and the \(y\)-axis vertically upward. All surfaces are frictionless, and no external horizontal force acts on the system consisting of the block \(M\) and the point mass \(m\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conservation of horizontal position of the center of mass: \(M \Delta x_M + m \Delta x_m = 0\).<br/>Conservation of horizontal linear momentum: \(m v_x + M V_x = 0\).<br/>Conservation of mechanical energy: \(\Delta K + \Delta U = 0\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>When the point mass \(m\) reaches the bottom of the circular cut and loses contact with the block, its displacement relative to the block in the \(x\)-direction is \(+R\):<br/>\[\Delta x_m - \Delta x_M = R\]<br/>Since the horizontal position of the center of mass of the \((M + m)\) system remains unchanged:<br/>\[M \Delta x_M + m \Delta x_m = 0 \implies M \Delta x_M + m(\Delta x_M + R) = 0\]<br/>Solving for the \(x\)-component of displacement of the center of mass of the block \(M\):<br/>\[\Delta x_M = -\frac{mR}{M + m}\]<br/>The \(x\)-displacement of the point mass \(m\) is \(\Delta x_m = \Delta x_M + R = \frac{MR}{M + m}\). Since \(m\) started at \(x_i = -R\), its final \(x\)-position is:<br/>\[x = -R + \frac{MR}{M + m} = -\frac{mR}{M + m}\]<br/>At the instant \(m\) leaves the circular track at the bottom, its velocity \(v\) is purely horizontal (to the right), and the block's velocity \(V\) is purely horizontal (to the left). By conservation of horizontal momentum:<br/>\[mv + MV = 0 \implies V = -\frac{m}{M}v\]<br/>By conservation of mechanical energy, the loss in gravitational potential energy \(mgR\) equals the gain in kinetic energy:<br/>\[mgR = \frac{1}{2}mv^2 + \frac{1}{2}MV^2 = \frac{1}{2}mv^2 + \frac{1}{2}M\left(\frac{m}{M}v\right)^2 = \frac{1}{2}mv^2\left(1 + \frac{m}{M}\right)\]<br/>Solving for \(v\):<br/>\[v = \sqrt{\frac{2gR}{1 + \frac{m}{M}}}\]<br/>Consequently, the velocity of the block is \(V = -\frac{m}{M}\sqrt{\frac{2gR}{1 + \frac{m}{M}}}\).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>In the limit \(M \gg m\), \(v \to \sqrt{2gR}\) and \(\Delta x_M \to 0\), which matches the case of a fixed track. Therefore, the velocity of the point mass \(m\) is \(v = \sqrt{\frac{2gR}{1 + \frac{m}{M}}}\) and the \(x\)-component of displacement of the center of mass of the block \(M\) is \(-\frac{mR}{M + m}\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The position of the point mass \(m\) is: \(x = -\sqrt{2}\frac{mR}{M+m}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The velocity of the point mass \(m\) is: \(v = \sqrt{\frac{2gR}{1+\frac{m}{M}}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The \(x\) component of displacement of the center of mass of the block \(M\) is: \(-\frac{mR}{M+m}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The velocity of the block \(M\) is: \(V = -\frac{m}{M}\sqrt{2gR}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:conservation-of-momentum</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q03 - Transverse wave pulses on hanging rope</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A block \(M\) hangs vertically at the bottom end of a uniform rope of constant mass per unit length. The top end of the rope is attached to a fixed rigid support at \(O\). A transverse wave pulse (Pulse 1) of wavelength \(\lambda_0\) is produced at point \(O\) on the rope. The pulse takes time \(T_{OA}\) to reach point \(A\). If the wave pulse of wavelength \(\lambda_0\) is produced at point \(A\) (Pulse 2) without disturbing the position of \(M\) it takes time \(T_{AO}\) to reach point \(O\). Which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Uniform vertical rope attached at O with block M at bottom end A" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform rope of constant linear mass density \(\mu\) and length \(L\) hangs vertically from a fixed rigid support at \(O\), with a block of mass \(M\) attached at the bottom end \(A\). Pulse 1 (initial wavelength \(\lambda_0\)) starts at \(O\) and reaches \(A\) in time \(T_{OA}\). Pulse 2 (initial wavelength \(\lambda_0\)) starts at \(A\) and reaches \(O\) in time \(T_{AO}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Measure height \(y\) upward from the bottom end \(A\) (\(y = 0\) at \(A\) and \(y = L\) at \(O\)). The rope is inextensible and remains in vertical equilibrium, so the tension at any point depends only on the weight hanging below that point.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The speed of a transverse wave on a taut string is \(v = \sqrt{\frac{T}{\mu}}\), where \(T\) is the local tension and \(\mu\) is the linear mass density. The wave relation is \(v = f\lambda\), where the frequency \(f\) of a propagating wave remains constant in a stationary medium.</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>At height \(y\) above \(A\), the tension in the rope is \(T(y) = (M + \mu y)g\). Thus, the local wave speed at height \(y\) is:<br/>\[v(y) = \sqrt{\frac{T(y)}{\mu}} = \sqrt{\left(\frac{M}{\mu} + y\right)g}\]<br/>This speed depends only on the local tension and linear mass density, and is completely independent of the frequency and wavelength of the pulse.<br/>Because the speed \(v(y)\) at every position \(y\) is identical whether the pulse travels downward from \(O\) to \(A\) or upward from \(A\) to \(O\), the travel times are equal:<br/>\[T_{OA} = \int_0^L \frac{dy}{v(y)} = T_{AO}\]<br/>At the midpoint of the rope, the two pulses have the same <em>speed</em>, but they travel in opposite directions (Pulse 1 moves downward while Pulse 2 moves upward), so their <em>velocities</em> (which are vectors) are not the same.<br/>As Pulse 1 travels downward from \(O\) to \(A\), its frequency \(f\) remains constant while the wave speed \(v(y)\) decreases because the tension decreases toward \(A\). Since \(\lambda = v / f\), the wavelength of Pulse 1 becomes shorter (not longer) as it reaches \(A\).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>The tension increases monotonically from \(A\) to \(O\), confirming that wave speed increases with height and is independent of frequency and wavelength, while the symmetric integral gives \(T_{AO} = T_{OA}\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The time \(T_{AO} = T_{OA}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The velocities of the two pulses (Pulse 1 and Pulse 2) are the same at the midpoint of rope</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The wavelength of Pulse 1 becomes longer when it reaches point \(A\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The velocity of any pulse along the rope is independent of its frequency and wavelength</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:waves-on-a-string</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q04 - Thermal radiation from human body</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A human body has a surface area of approximately \(1\text{ m}^2\). The normal body temperature is \(10\text{ K}\) above the surrounding room temperature \(T_0\). Take the room temperature to be \(T_0 = 300\text{ K}\). For \(T_0 = 300\text{ K}\), the value of \(\sigma T_0^4 = 460\text{ W m}^{-2}\) (where \(\sigma\) is the Stefan-Boltzmann constant). Which of the following options is/are correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Surface area of the human body \(A \approx 1\text{ m}^2\), surrounding room temperature \(T_0 = 300\text{ K}\), normal body temperature \(T = T_0 + \Delta T = 310\text{ K}\) (so \(\Delta T = 10\text{ K}\)), and \(\sigma T_0^4 = 460\text{ W m}^{-2}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The human body radiates and absorbs thermal radiation according to the Stefan–Boltzmann law with emissivity \(e \le 1\) (typically \(e \approx 1\) for skin in the infrared). Distinguish clearly between total energy <em>radiated</em> per unit time (\(P_{\text{rad}}\)) and <em>net</em> energy lost by radiation per unit time (\(P_{\text{net}}\)).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Stefan–Boltzmann law: \(P_{\text{rad}} = e\sigma A T^4\) and \(P_{\text{net}} = e\sigma A (T^4 - T_0^4)\).<br/>Wien's displacement law: \(\lambda_{\text{max}} T = b\) (constant).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Energy radiated in 1 second:</em> Taking \(e \approx 1\) and \(A = 1\text{ m}^2\), the energy radiated by the body per second is:<br/>\[P_{\text{rad}} = \sigma A T^4 = \sigma A T_0^4 \left(1 + \frac{10}{300}\right)^4 \approx 460 \times \left(1 + \frac{40}{300}\right) \approx 521\text{ W}\]<br/>So in \(1\text{ s}\), the body radiates roughly \(521\text{ J}\) (whereas \(\approx 61\text{ J}\) is the <em>net</em> heat loss per second, not the total energy radiated).<br/>2. <em>Small drop in surrounding temperature:</em> If \(T_0\) decreases by \(\Delta T_0 \ll T_0\) while \(T\) stays constant, the energy <em>radiated</em> by the body per unit time (\(e\sigma A T^4\)) does not change; rather, the absorption from surroundings decreases, increasing the <em>net</em> heat loss by \(4e\sigma A T_0^3 \Delta T_0\) (note also that \(4\sigma T_0^3 \Delta T_0\) has units of \(\text{W m}^{-2}\), not power \(\text{W}\)).<br/>3. <em>Reducing exposed surface area:</em> Since the net radiative heat loss rate is \(P_{\text{net}} = e\sigma A_{\text{exp}}(T^4 - T_0^4)\), reducing the exposed surface area \(A_{\text{exp}}\) (for instance, by curling up) directly reduces the energy lost by radiation while allowing the body to maintain the same temperature \(T\).<br/>4. <em>Shift in peak wavelength:</em> By Wien's displacement law \(\lambda_{\text{max}} T = b\), if the body temperature \(T\) rises significantly, the peak wavelength \(\lambda_{\text{max}}\) shifts to <em>shorter</em> wavelengths, not longer wavelengths.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Every other physical statement fails on either the distinction between radiated and net power, dimensional consistency, or the inverse relation in Wien's law. Only reducing the exposed surface area allows maintaining the same body temperature while reducing radiative energy loss.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The amount of energy radiated by the body in 1 second is close to 60 Joules</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If the surrounding temperature reduces by a small amount \(\Delta T_0 \ll T_0\), then to maintain the same body temperature the same (living) human being needs to radiate \(\Delta W = 4\sigma T_0^3 \Delta T_0\) more energy per unit time</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Reducing the exposed surface area of the body (e.g. by curling up) allows humans to maintain the same body temperature while reducing the energy lost by radiation</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If the body temperature rises significantly then the peak in the spectrum of electromagnetic radiation emitted by the body would shift to longer wavelengths</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:thermal-radiation</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q05 - Twisted wire loop rotating in magnetic field</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular insulated copper wire loop is twisted to form two loops of area \(A\) and \(2A\) as shown in the figure. At the point of crossing the wires remain electrically insulated from each other. The entire loop lies in the plane (of the paper). A uniform magnetic field \(\vec{B}\) points into the plane of the paper. At \(t = 0\), the loop starts rotating about the common diameter as axis with a constant angular velocity \(\omega\) in the magnetic field. Which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Twisted wire loop forming two loops of area A and 2A rotating in uniform magnetic field B" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A single insulated copper wire loop is twisted into a figure-eight shape forming two loops of areas \(A\) and \(2A\), with the wires remaining insulated at the crossing point. At \(t = 0\), the plane of both loops lies in the plane of the paper, perpendicular to a uniform magnetic field \(\vec{B}\) pointing into the paper. The loop rotates about the common diameter at a constant angular velocity \(\omega\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose a consistent sense of traversal along the single continuous wire loop. Because the wire crosses itself, if the traversal is clockwise around one loop, it is counterclockwise around the other loop. Therefore, the area vectors \(\vec{A}_1\) (magnitude \(A\)) and \(\vec{A}_2\) (magnitude \(2A\)) of the two sub-loops point in opposite directions.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic flux: \(\Phi(t) = \vec{B} \cdot \vec{A}_{\text{net}}\).<br/>Faraday's law of electromagnetic induction: \(\varepsilon(t) = -\frac{d\Phi}{dt}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>At time \(t\), the normal to the plane of the loops makes an angle \(\theta = \omega t\) with the magnetic field \(\vec{B}\). Since the area vectors of the two loops are oppositely oriented, the net magnetic flux through the entire twisted loop is:<br/>\[\Phi(t) = B(2A - A)\cos(\omega t) = BA\cos(\omega t)\]<br/>Applying Faraday's law, the net induced emf is:<br/>\[\varepsilon(t) = -\frac{d\Phi}{dt} = BA\omega\sin(\omega t)\]<br/>From this expression:<br/>1. The induced emf is proportional to the <em>difference</em> of the areas (\(2A - A = A\)), not the sum of the areas.<br/>2. The amplitude of the maximum net induced emf is \(BA\omega\), which equals the amplitude of the maximum emf induced in the smaller loop of area \(A\) alone.<br/>3. The net induced emf is proportional to \(\sin(\omega t)\), not \(\cos(\omega t)\).<br/>4. The magnitude of the rate of change of flux is \(\left|\frac{d\Phi}{dt}\right| = BA\omega|\sin(\omega t)|\), which is maximum when \(\sin(\omega t) = \pm 1\), i.e., when \(\omega t = \frac{\pi}{2}, \frac{3\pi}{2}, \dots\). At these instants, the plane of the loops is perpendicular to the plane of the paper.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), the flux is maximum and its rate of change is zero, consistent with \(\varepsilon(0) = 0\). Thus, the amplitude of the maximum net emf equals that of the smaller loop alone, and the rate of change of flux is maximum when the plane of the loops is perpendicular to the plane of the paper.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The emf induced in the loop is proportional to the sum of the areas of the two loops</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The amplitude of the maximum net emf induced due to both the loops is equal to the amplitude of maximum emf induced in the smaller loop alone</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The net emf induced due to both the loops is proportional to \(\cos \omega t\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The rate of change of the flux is maximum when the plane of the loops is perpendicular to plane of the paper</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

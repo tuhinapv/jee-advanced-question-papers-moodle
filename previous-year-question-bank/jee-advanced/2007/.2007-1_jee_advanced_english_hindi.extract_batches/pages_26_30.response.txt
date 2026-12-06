@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q57 - Periodicity of indefinite integral of sin^2 x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(F(x)\) be an indefinite integral of \(\sin^2 x\).</p><p><strong>STATEMENT-1:</strong> The function \(F(x)\) satisfies \(F(x + \pi) = F(x)\) for all real \(x\).</p><p>because</p><p><strong>STATEMENT-2:</strong> \(\sin^2(x + \pi) = \sin^2 x\) for all real \(x\).</p><hr/><p>माना \(F(x)\), \(\sin^2 x\) का एक अनिश्चित समाकल है।</p><p><strong>कथन-1:</strong> फलन \(F(x)\) सभी वास्तविक \(x\) के लिए \(F(x + \pi) = F(x)\) को संतुष्ट करता है।</p><p>क्योंकि</p><p><strong>कथन-2:</strong> सभी वास्तविक \(x\) के लिए \(\sin^2(x + \pi) = \sin^2 x\) है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>An indefinite integral of a periodic function \(f(x)\) with period \(T\) is periodic with period \(T\) if and only if the definite integral over one full period vanishes, i.e., \(\int_0^T f(x)\,dx = 0\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Compute the indefinite integral of \(\sin^2 x\):<br/>\[F(x) = \int \sin^2 x\,dx = \int \frac{1 - \cos 2x}{2}\,dx = \frac{x}{2} - \frac{\sin 2x}{4} + C\]<br/>Now evaluate \(F(x + \pi)\):<br/>\[F(x + \pi) = \frac{x + \pi}{2} - \frac{\sin(2x + 2\pi)}{4} + C = \frac{x}{2} - \frac{\sin 2x}{4} + C + \frac{\pi}{2} = F(x) + \frac{\pi}{2} \neq F(x)\]<br/>Thus, the claim that \(F(x + \pi) = F(x)\) for all real \(x\) is false.</p>
+<p><strong>Step 3: Application</strong><br/>For the second claim, \(\sin(x + \pi) = -\sin x\), so squaring both sides gives:<br/>\[\sin^2(x + \pi) = (-\sin x)^2 = \sin^2 x\]<br/>for all real \(x\). Hence, the second claim is true.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The first claim regarding the periodicity of \(F(x)\) is false, whereas the second claim that \(\sin^2(x + \pi) = \sin^2 x\) for all real \(x\) is true.</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>आवर्त \(T\) वाले आवर्ती फलन \(f(x)\) का अनिश्चित समाकल आवर्त \(T\) से आवर्ती होता है यदि और केवल यदि एक पूर्ण आवर्त पर निश्चित समाकल शून्य हो, अर्थात् \(\int_0^T f(x)\,dx = 0\)।</p>
+<p><strong>चरण 2: मूल्यांकन</strong><br/>\(\sin^2 x\) का अनिश्चित समाकल निकालने पर:<br/>\[F(x) = \int \sin^2 x\,dx = \int \frac{1 - \cos 2x}{2}\,dx = \frac{x}{2} - \frac{\sin 2x}{4} + C\]<br/>अब \(F(x + \pi)\) का मान निकालने पर:<br/>\[F(x + \pi) = \frac{x + \pi}{2} - \frac{\sin(2x + 2\pi)}{4} + C = \frac{x}{2} - \frac{\sin 2x}{4} + C + \frac{\pi}{2} = F(x) + \frac{\pi}{2} \neq F(x)\]<br/>अतः सभी वास्तविक \(x\) के लिए \(F(x + \pi) = F(x)\) होने का पहला दावा असत्य है।</p>
+<p><strong>चरण 3: अनुप्रयोग</strong><br/>दूसरे दावे के लिए, \(\sin(x + \pi) = -\sin x\), अतः दोनों पक्षों का वर्ग करने पर सभी वास्तविक \(x\) के लिए:<br/>\[\sin^2(x + \pi) = (-\sin x)^2 = \sin^2 x\]<br/>प्राप्त होता है। इसलिए दूसरा दावा सत्य है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>\(F(x)\) की आवर्तिता संबंधी पहला कथन असत्य है, जबकि सभी वास्तविक \(x\) के लिए \(\sin^2(x + \pi) = \sin^2 x\) वाला दूसरा कथन सत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Statement-1 is True, Statement-2 is True; Statement-2 is a correct explanation for Statement-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Statement-1 is True, Statement-2 is True; Statement-2 is NOT a correct explanation for Statement-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Statement-1 is True, Statement-2 is False</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Statement-1 is False, Statement-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q58 - Sum of series of arithmetic progression sums</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(V_r\) denote the sum of the first \(r\) terms of an arithmetic progression (A.P.) whose first term is \(r\) and the common difference is \((2r - 1)\). Let</p><p>\[T_r = V_{r+1} - V_r - 2 \quad \text{and} \quad Q_r = T_{r+1} - T_r \quad \text{for } r = 1, 2, \dots\]</p><p>The sum \(V_1 + V_2 + \dots + V_n\) is</p><hr/><p>माना \(V_r\) एक समांतर श्रेणी (A.P.) के प्रथम \(r\) पदों के योग को निरूपित करता है जिसका प्रथम पद \(r\) और सार्वअंतर \((2r - 1)\) है। माना \(r = 1, 2, \dots\) के लिए</p><p>\[T_r = V_{r+1} - V_r - 2 \quad \text{तथा} \quad Q_r = T_{r+1} - T_r\]</p><p>योग \(V_1 + V_2 + \dots + V_n\) है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(V_r\) is the sum of the first \(r\) terms of an A.P. with first term \(a = r\) and common difference \(d = 2r - 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(r\) and \(n\) are positive integers (\(n \ge 1\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of \(r\) terms of an A.P.: \(S_r = \frac{r}{2}[2a + (r - 1)d]\).<br/>2. Standard power sums:<br/>\[\sum_{r=1}^n r = \frac{n(n+1)}{2}, \quad \sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}, \quad \sum_{r=1}^n r^3 = \frac{n^2(n+1)^2}{4}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find the general term \(V_r\):<br/>\[V_r = \frac{r}{2}[2r + (r - 1)(2r - 1)] = \frac{r}{2}(2r + 2r^2 - 3r + 1) = \frac{r}{2}(2r^2 - r + 1) = r^3 - \frac{r^2}{2} + \frac{r}{2}\]<br/>2. Sum \(V_r\) from \(r = 1\) to \(n\):<br/>\[\sum_{r=1}^n V_r = \sum_{r=1}^n r^3 - \frac{1}{2}\sum_{r=1}^n r^2 + \frac{1}{2}\sum_{r=1}^n r\]<br/>\[= \frac{n^2(n+1)^2}{4} - \frac{n(n+1)(2n+1)}{12} + \frac{n(n+1)}{4}\]<br/>3. Factor out \(\frac{n(n+1)}{12}\):<br/>\[= \frac{n(n+1)}{12}\left[3n(n+1) - (2n + 1) + 3\right]\]<br/>\[= \frac{n(n+1)}{12}(3n^2 + 3n - 2n - 1 + 3) = \frac{1}{12}n(n+1)(3n^2 + n + 2)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\): \(V_1 = 1\), and \(\frac{1}{12}(1)(2)(3 + 1 + 2) = 1\). For \(n = 2\): \(V_2 = 8 - 2 + 1 = 7\), so \(V_1 + V_2 = 8\), and \(\frac{1}{12}(2)(3)(12 + 2 + 2) = 8\). Thus, the sum is \(\frac{1}{12}n(n + 1)(3n^2 + n + 2)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(V_r\) एक समांतर श्रेणी के प्रथम \(r\) पदों का योग है जिसका प्रथम पद \(a = r\) और सार्वअंतर \(d = 2r - 1\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(r\) और \(n\) धनात्मक पूर्णांक हैं (\(n \ge 1\))।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. समांतर श्रेणी के \(r\) पदों का योग: \(S_r = \frac{r}{2}[2a + (r - 1)d]\)।<br/>2. मानक घात योग:<br/>\[\sum_{r=1}^n r = \frac{n(n+1)}{2}, \quad \sum_{r=1}^n r^2 = \frac{n(n+1)(2n+1)}{6}, \quad \sum_{r=1}^n r^3 = \frac{n^2(n+1)^2}{4}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. व्यापक पद \(V_r\) ज्ञात करने पर:<br/>\[V_r = \frac{r}{2}[2r + (r - 1)(2r - 1)] = \frac{r}{2}(2r + 2r^2 - 3r + 1) = \frac{r}{2}(2r^2 - r + 1) = r^3 - \frac{r^2}{2} + \frac{r}{2}\]<br/>2. \(r = 1\) से \(n\) तक \(V_r\) का योग करने पर:<br/>\[\sum_{r=1}^n V_r = \sum_{r=1}^n r^3 - \frac{1}{2}\sum_{r=1}^n r^2 + \frac{1}{2}\sum_{r=1}^n r\]<br/>\[= \frac{n^2(n+1)^2}{4} - \frac{n(n+1)(2n+1)}{12} + \frac{n(n+1)}{4}\]<br/>3. \(\frac{n(n+1)}{12}\) उभयनिष्ठ लेने पर:<br/>\[= \frac{n(n+1)}{12}\left[3n(n+1) - (2n + 1) + 3\right]\]<br/>\[= \frac{n(n+1)}{12}(3n^2 + 3n - 2n - 1 + 3) = \frac{1}{12}n(n+1)(3n^2 + n + 2)\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 1\) के लिए: \(V_1 = 1\), और \(\frac{1}{12}(1)(2)(3 + 1 + 2) = 1\)। \(n = 2\) के लिए: \(V_2 = 8 - 2 + 1 = 7\), अतः \(V_1 + V_2 = 8\), और \(\frac{1}{12}(2)(3)(12 + 2 + 2) = 8\)। अतः योग \(\frac{1}{12}n(n + 1)(3n^2 + n + 2)\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{12}n(n + 1)(3n^2 - n + 1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{12}n(n + 1)(3n^2 + n + 2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}n(2n^2 - n + 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{3}(2n^3 - 2n + 3)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q59 - Nature of difference term T_r as composite number</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(V_r\) denote the sum of the first \(r\) terms of an arithmetic progression (A.P.) whose first term is \(r\) and the common difference is \((2r - 1)\). Let</p><p>\[T_r = V_{r+1} - V_r - 2 \quad \text{and} \quad Q_r = T_{r+1} - T_r \quad \text{for } r = 1, 2, \dots\]</p><p>\(T_r\) is always</p><hr/><p>माना \(V_r\) एक समांतर श्रेणी (A.P.) के प्रथम \(r\) पदों के योग को निरूपित करता है जिसका प्रथम पद \(r\) और सार्वअंतर \((2r - 1)\) है। माना \(r = 1, 2, \dots\) के लिए</p><p>\[T_r = V_{r+1} - V_r - 2 \quad \text{तथा} \quad Q_r = T_{r+1} - T_r\]</p><p>\(T_r\) सदैव होता है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(V_r = r^3 - \frac{r^2}{2} + \frac{r}{2}\) and \(T_r = V_{r+1} - V_r - 2\) for \(r = 1, 2, 3, \dots\)</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(r\) is a positive integer (\(r \ge 1\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>An integer greater than \(1\) is composite if it can be expressed as a product of two integers each greater than or equal to \(2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute \(V_{r+1} - V_r\):<br/>\[V_{r+1} - V_r = \left[(r+1)^3 - r^3\right] - \frac{1}{2}\left[(r+1)^2 - r^2\right] + \frac{1}{2}\left[(r+1) - r\right]\]<br/>\[= (3r^2 + 3r + 1) - \frac{1}{2}(2r + 1) + \frac{1}{2}\]<br/>\[= 3r^2 + 3r + 1 - r - \frac{1}{2} + \frac{1}{2} = 3r^2 + 2r + 1\]<br/>2. Substitute into \(T_r = V_{r+1} - V_r - 2\):<br/>\[T_r = (3r^2 + 2r + 1) - 2 = 3r^2 + 2r - 1\]<br/>3. Factorize \(T_r\):<br/>\[T_r = (3r - 1)(r + 1)\]<br/>4. Since \(r \ge 1\), we have \(3r - 1 \ge 2\) and \(r + 1 \ge 2\). Thus, \(T_r\) is the product of two integers each greater than \(1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(r = 1\), \(T_1 = 2 \times 2 = 4\) (even, composite); for \(r = 2\), \(T_2 = 5 \times 3 = 15\) (odd, composite). Hence, \(T_r\) is neither always odd nor always even, nor prime, but is always a composite number.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(r = 1, 2, 3, \dots\) के लिए \(V_r = r^3 - \frac{r^2}{2} + \frac{r}{2}\) और \(T_r = V_{r+1} - V_r - 2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(r\) एक धनात्मक पूर्णांक है (\(r \ge 1\))।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(1\) से बड़ा कोई पूर्णांक भाज्य (composite) होता है यदि उसे \(2\) या उससे बड़े दो पूर्णांकों के गुणनफल के रूप में व्यक्त किया जा सके।</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. \(V_{r+1} - V_r\) की गणना:<br/>\[V_{r+1} - V_r = \left[(r+1)^3 - r^3\right] - \frac{1}{2}\left[(r+1)^2 - r^2\right] + \frac{1}{2}\left[(r+1) - r\right]\]<br/>\[= (3r^2 + 3r + 1) - \frac{1}{2}(2r + 1) + \frac{1}{2}\]<br/>\[= 3r^2 + 3r + 1 - r - \frac{1}{2} + \frac{1}{2} = 3r^2 + 2r + 1\]<br/>2. \(T_r = V_{r+1} - V_r - 2\) में रखने पर:<br/>\[T_r = (3r^2 + 2r + 1) - 2 = 3r^2 + 2r - 1\]<br/>3. \(T_r\) के गुणनखंड करने पर:<br/>\[T_r = (3r - 1)(r + 1)\]<br/>4. चूँकि \(r \ge 1\), इसलिए \(3r - 1 \ge 2\) और \(r + 1 \ge 2\) है। अतः \(T_r\), \(1\) से बड़े दो पूर्णांकों का गुणनफल है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(r = 1\) के लिए, \(T_1 = 2 \times 2 = 4\) (सम, भाज्य); \(r = 2\) के लिए, \(T_2 = 5 \times 3 = 15\) (विषम, भाज्य)। अतः \(T_r\) न तो सदैव विषम है, न ही सदैव सम या अभाज्य, बल्कि सदैव एक भाज्य संख्या है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>an odd number</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>an even number</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>a prime number</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>a composite number</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q60 - Arithmetic progression of sequence Q_r</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(V_r\) denote the sum of the first \(r\) terms of an arithmetic progression (A.P.) whose first term is \(r\) and the common difference is \((2r - 1)\). Let</p><p>\[T_r = V_{r+1} - V_r - 2 \quad \text{and} \quad Q_r = T_{r+1} - T_r \quad \text{for } r = 1, 2, \dots\]</p><p>Which one of the following is a correct statement?</p><hr/><p>माना \(V_r\) एक समांतर श्रेणी (A.P.) के प्रथम \(r\) पदों के योग को निरूपित करता है जिसका प्रथम पद \(r\) और सार्वअंतर \((2r - 1)\) है। माना \(r = 1, 2, \dots\) के लिए</p><p>\[T_r = V_{r+1} - V_r - 2 \quad \text{तथा} \quad Q_r = T_{r+1} - T_r\]</p><p>निम्नलिखित में से कौन-सा कथन सही है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the recurrence relations, \(T_r = 3r^2 + 2r - 1\) and \(Q_r = T_{r+1} - T_r\) for \(r = 1, 2, 3, \dots\)</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A sequence \(Q_1, Q_2, Q_3, \dots\) is an arithmetic progression if the difference \(Q_{r+1} - Q_r\) is a non-zero constant independent of \(r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Compute \(Q_r\) explicitly as a function of \(r\), then evaluate \(Q_{r+1} - Q_r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluate \(Q_r = T_{r+1} - T_r\):<br/>\[Q_r = \left[3(r+1)^2 + 2(r+1) - 1\right] - \left[3r^2 + 2r - 1\right]\]<br/>\[= 3\left[(r+1)^2 - r^2\right] + 2\left[(r+1) - r\right]\]<br/>\[= 3(2r + 1) + 2 = 6r + 5\]<br/>2. Compute the consecutive difference \(Q_{r+1} - Q_r\):<br/>\[Q_{r+1} - Q_r = \left[6(r+1) + 5\right] - (6r + 5) = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Listing the first few terms gives \(Q_1 = 11\), \(Q_2 = 17\), \(Q_3 = 23\), \(\dots\), which form an A.P. with common difference \(6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>पुनरावृत्ति संबंधों से, \(r = 1, 2, 3, \dots\) के लिए \(T_r = 3r^2 + 2r - 1\) और \(Q_r = T_{r+1} - T_r\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई अनुक्रम \(Q_1, Q_2, Q_3, \dots\) एक समांतर श्रेणी (A.P.) होता है यदि अंतर \(Q_{r+1} - Q_r\), \(r\) से स्वतंत्र एक अशून्य अचर हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(Q_r\) को \(r\) के फलन के रूप में स्पष्ट रूप से ज्ञात करें, फिर \(Q_{r+1} - Q_r\) का मान निकालें।</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. \(Q_r = T_{r+1} - T_r\) का मान निकालने पर:<br/>\[Q_r = \left[3(r+1)^2 + 2(r+1) - 1\right] - \left[3r^2 + 2r - 1\right]\]<br/>\[= 3\left[(r+1)^2 - r^2\right] + 2\left[(r+1) - r\right]\]<br/>\[= 3(2r + 1) + 2 = 6r + 5\]<br/>2. क्रमागत अंतर \(Q_{r+1} - Q_r\) की गणना करने पर:<br/>\[Q_{r+1} - Q_r = \left[6(r+1) + 5\right] - (6r + 5) = 6\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रथम कुछ पद \(Q_1 = 11\), \(Q_2 = 17\), \(Q_3 = 23\), \(\dots\) हैं, जो सार्वअंतर \(6\) वाली एक समांतर श्रेणी (A.P.) बनाते हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference 5</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference 6</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q_1, Q_2, Q_3, \dots\) are in A.P. with common difference 11</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q_1 = Q_2 = Q_3 = \dots\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q61 - Ratio of areas of triangles PQS and PQR</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the circle \(x^2 + y^2 = 9\) and the parabola \(y^2 = 8x\). They intersect at \(P\) and \(Q\) in the first and the fourth quadrants, respectively. Tangents to the circle at \(P\) and \(Q\) intersect the \(x\)-axis at \(R\) and tangents to the parabola at \(P\) and \(Q\) intersect the \(x\)-axis at \(S\).</p><p>The ratio of the areas of the triangles \(PQS\) and \(PQR\) is</p><hr/><p>वृत्त \(x^2 + y^2 = 9\) और परवलय \(y^2 = 8x\) पर विचार कीजिए। वे क्रमशः प्रथम और चतुर्थ चतुर्थांश में \(P\) और \(Q\) पर प्रतिच्छेद करते हैं। \(P\) और \(Q\) पर वृत्त की स्पर्श रेखाएँ \(x\)-अक्ष को \(R\) पर प्रतिच्छेद करती हैं तथा \(P\) और \(Q\) पर परवलय की स्पर्श रेखाएँ \(x\)-अक्ष को \(S\) पर प्रतिच्छेद करती हैं।</p><p>त्रिभुजों \(PQS\) और \(PQR\) के क्षेत्रफलों का अनुपात है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle: \(x^2 + y^2 = 9\).<br/>Parabola: \(y^2 = 8x\).<br/>\(P\) (first quadrant) and \(Q\) (fourth quadrant) are their intersection points. Tangents to the circle at \(P, Q\) meet the \(x\)-axis at \(R\); tangents to the parabola at \(P, Q\) meet the \(x\)-axis at \(S\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry about the \(x\)-axis, \(P\) and \(Q\) have the same \(x\)-coordinate and opposite \(y\)-coordinates.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Tangent to \(x^2 + y^2 = a^2\) at \((x_1, y_1)\): \(xx_1 + yy_1 = a^2\).<br/>2. Tangent to \(y^2 = 4ax\) at \((x_1, y_1)\): \(yy_1 = 2a(x + x_1)\).<br/>3. For two triangles sharing the same base \(PQ\), the ratio of their areas equals the ratio of their perpendicular heights from \(S\) and \(R\) to the line \(PQ\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find \(P\) and \(Q\) by substituting \(y^2 = 8x\) into \(x^2 + y^2 = 9\):<br/>\[x^2 + 8x - 9 = 0 \implies (x + 9)(x - 1) = 0\]<br/>Since \(y^2 = 8x \ge 0\), \(x = 1\), giving \(y = \pm 2\sqrt{2}\). Thus, \(P = (1, 2\sqrt{2})\) and \(Q = (1, -2\sqrt{2})\), and the line \(PQ\) is \(x = 1\).<br/>2. Tangent to the circle at \(P(1, 2\sqrt{2})\):<br/>\[x(1) + y(2\sqrt{2}) = 9\]<br/>Setting \(y = 0\) gives \(x = 9\), so \(R = (9, 0)\).<br/>3. Tangent to the parabola at \(P(1, 2\sqrt{2})\):<br/>\[y(2\sqrt{2}) = 4(x + 1)\]<br/>Setting \(y = 0\) gives \(x = -1\), so \(S = (-1, 0)\).<br/>4. Perpendicular distance from \(S(-1, 0)\) to \(x = 1\) is \(h_1 = |1 - (-1)| = 2\).<br/>Perpendicular distance from \(R(9, 0)\) to \(x = 1\) is \(h_2 = |9 - 1| = 8\).<br/>5. Ratio of areas:<br/>\[\frac{\text{Area}(\triangle PQS)}{\text{Area}(\triangle PQR)} = \frac{\frac{1}{2} \cdot PQ \cdot h_1}{\frac{1}{2} \cdot PQ \cdot h_2} = \frac{2}{8} = \frac{1}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(PQ = 4\sqrt{2}\), so \(\text{Area}(\triangle PQS) = 4\sqrt{2}\) and \(\text{Area}(\triangle PQR) = 16\sqrt{2}\), giving ratio \(1 : 4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त: \(x^2 + y^2 = 9\)।<br/>परवलय: \(y^2 = 8x\)।<br/>\(P\) (प्रथम चतुर्थांश) और \(Q\) (चतुर्थ चतुर्थांश) इनके प्रतिच्छेद बिंदु हैं। \(P, Q\) पर वृत्त की स्पर्श रेखाएँ \(x\)-अक्ष को \(R\) पर मिलती हैं; \(P, Q\) पर परवलय की स्पर्श रेखाएँ \(x\)-अक्ष को \(S\) पर मिलती हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x\)-अक्ष के परितः सममिति के कारण, \(P\) और \(Q\) के \(x\)-निर्देशांक समान और \(y\)-निर्देशांक विपरीत हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(x^2 + y^2 = a^2\) के बिंदु \((x_1, y_1)\) पर स्पर्श रेखा: \(xx_1 + yy_1 = a^2\)।<br/>2. \(y^2 = 4ax\) के बिंदु \((x_1, y_1)\) पर स्पर्श रेखा: \(yy_1 = 2a(x + x_1)\)।<br/>3. समान आधार \(PQ\) वाले दो त्रिभुजों के क्षेत्रफलों का अनुपात, रेखा \(PQ\) से \(S\) और \(R\) की लंबवत ऊँचाइयों के अनुपात के बराबर होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. \(x^2 + y^2 = 9\) में \(y^2 = 8x\) रखकर \(P\) और \(Q\) ज्ञात करने पर:<br/>\[x^2 + 8x - 9 = 0 \implies (x + 9)(x - 1) = 0\]<br/>चूँकि \(y^2 = 8x \ge 0\), इसलिए \(x = 1\), जिससे \(y = \pm 2\sqrt{2}\)। अतः \(P = (1, 2\sqrt{2})\), \(Q = (1, -2\sqrt{2})\), और रेखा \(PQ\) का समीकरण \(x = 1\) है।<br/>2. \(P(1, 2\sqrt{2})\) पर वृत्त की स्पर्श रेखा:<br/>\[x(1) + y(2\sqrt{2}) = 9\]<br/>\(y = 0\) रखने पर \(x = 9\), अतः \(R = (9, 0)\)।<br/>3. \(P(1, 2\sqrt{2})\) पर परवलय की स्पर्श रेखा:<br/>\[y(2\sqrt{2}) = 4(x + 1)\]<br/>\(y = 0\) रखने पर \(x = -1\), अतः \(S = (-1, 0)\)।<br/>4. \(x = 1\) से \(S(-1, 0)\) की लंबवत दूरी \(h_1 = |1 - (-1)| = 2\) है।<br/>\(x = 1\) से \(R(9, 0)\) की लंबवत दूरी \(h_2 = |9 - 1| = 8\) है।<br/>5. क्षेत्रफलों का अनुपात:<br/>\[\frac{\text{क्षेत्रफल}(\triangle PQS)}{\text{क्षेत्रफल}(\triangle PQR)} = \frac{\frac{1}{2} \cdot PQ \cdot h_1}{\frac{1}{2} \cdot PQ \cdot h_2} = \frac{2}{8} = \frac{1}{4}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(PQ = 4\sqrt{2}\), अतः \(\text{क्षेत्रफल}(\triangle PQS) = 4\sqrt{2}\) और \(\text{क्षेत्रफल}(\triangle PQR) = 16\sqrt{2}\), जिससे अनुपात \(1 : 4\) प्राप्त होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 : \sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 : 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 : 4\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 : 8\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q62 - Circumradius of triangle PRS formed by tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the circle \(x^2 + y^2 = 9\) and the parabola \(y^2 = 8x\). They intersect at \(P\) and \(Q\) in the first and the fourth quadrants, respectively. Tangents to the circle at \(P\) and \(Q\) intersect the \(x\)-axis at \(R\) and tangents to the parabola at \(P\) and \(Q\) intersect the \(x\)-axis at \(S\).</p><p>The radius of the circumcircle of the triangle \(PRS\) is</p><hr/><p>वृत्त \(x^2 + y^2 = 9\) और परवलय \(y^2 = 8x\) पर विचार कीजिए। वे क्रमशः प्रथम और चतुर्थ चतुर्थांश में \(P\) और \(Q\) पर प्रतिच्छेद करते हैं। \(P\) और \(Q\) पर वृत्त की स्पर्श रेखाएँ \(x\)-अक्ष को \(R\) पर प्रतिच्छेद करती हैं तथा \(P\) और \(Q\) पर परवलय की स्पर्श रेखाएँ \(x\)-अक्ष को \(S\) पर प्रतिच्छेद करती हैं।</p><p>त्रिभुज \(PRS\) के परिवृत्त की त्रिज्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the intersection and tangent equations: \(P = (1, 2\sqrt{2})\), \(R = (9, 0)\), and \(S = (-1, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\triangle PRS\) is non-degenerate with \(RS\) lying along the \(x\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The circumradius \(R_{\text{circum}}\) of a triangle with side lengths \(a, b, c\) and area \(\Delta\) is:<br/>\[R_{\text{circum}} = \frac{abc}{4\Delta}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute the three side lengths of \(\triangle PRS\):<br/>\[RS = |9 - (-1)| = 10\]<br/>\[PR = \sqrt{(9 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{64 + 8} = \sqrt{72} = 6\sqrt{2}\]<br/>\[PS = \sqrt{(-1 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{4 + 8} = \sqrt{12} = 2\sqrt{3}\]<br/>2. Compute the area \(\Delta\) of \(\triangle PRS\) using base \(RS = 10\) and altitude \(y_P = 2\sqrt{2}\):<br/>\[\Delta = \frac{1}{2} \times 10 \times 2\sqrt{2} = 10\sqrt{2}\]<br/>3. Calculate the circumradius:<br/>\[R_{\text{circum}} = \frac{10 \times 6\sqrt{2} \times 2\sqrt{3}}{4 \times 10\sqrt{2}} = \frac{12\sqrt{3}}{4} = 3\sqrt{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(R_{\text{circum}} = 3\sqrt{3} \approx 5.196 &gt; \frac{RS}{2} = 5\), which is geometrically consistent. Thus, the radius of the circumcircle of \(\triangle PRS\) is \(3\sqrt{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रतिच्छेदन और स्पर्श रेखा समीकरणों से: \(P = (1, 2\sqrt{2})\), \(R = (9, 0)\), तथा \(S = (-1, 0)\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\triangle PRS\) एक अनपभ्रष्ट (non-degenerate) त्रिभुज है जिसकी भुजा \(RS\), \(x\)-अक्ष के अनुदिश स्थित है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>भुजाओं \(a, b, c\) और क्षेत्रफल \(\Delta\) वाले त्रिभुज की परित्रिज्या \(R_{\text{circum}}\) होती है:<br/>\[R_{\text{circum}} = \frac{abc}{4\Delta}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. \(\triangle PRS\) की तीनों भुजाओं की लंबाइयाँ ज्ञात करने पर:<br/>\[RS = |9 - (-1)| = 10\]<br/>\[PR = \sqrt{(9 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{64 + 8} = \sqrt{72} = 6\sqrt{2}\]<br/>\[PS = \sqrt{(-1 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{4 + 8} = \sqrt{12} = 2\sqrt{3}\]<br/>2. आधार \(RS = 10\) और ऊँचाई \(y_P = 2\sqrt{2}\) का उपयोग करके \(\triangle PRS\) का क्षेत्रफल \(\Delta\) ज्ञात करने पर:<br/>\[\Delta = \frac{1}{2} \times 10 \times 2\sqrt{2} = 10\sqrt{2}\]<br/>3. परित्रिज्या की गणना करने पर:<br/>\[R_{\text{circum}} = \frac{10 \times 6\sqrt{2} \times 2\sqrt{3}}{4 \times 10\sqrt{2}} = \frac{12\sqrt{3}}{4} = 3\sqrt{3}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(R_{\text{circum}} = 3\sqrt{3} \approx 5.196 &gt; \frac{RS}{2} = 5\), जो ज्यामितीय रूप से संगत है। अतः \(\triangle PRS\) के परिवृत्त की त्रिज्या \(3\sqrt{3}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q63 - Inradius of triangle PQR formed by tangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the circle \(x^2 + y^2 = 9\) and the parabola \(y^2 = 8x\). They intersect at \(P\) and \(Q\) in the first and the fourth quadrants, respectively. Tangents to the circle at \(P\) and \(Q\) intersect the \(x\)-axis at \(R\) and tangents to the parabola at \(P\) and \(Q\) intersect the \(x\)-axis at \(S\).</p><p>The radius of the incircle of the triangle \(PQR\) is</p><hr/><p>वृत्त \(x^2 + y^2 = 9\) और परवलय \(y^2 = 8x\) पर विचार कीजिए। वे क्रमशः प्रथम और चतुर्थ चतुर्थांश में \(P\) और \(Q\) पर प्रतिच्छेद करते हैं। \(P\) और \(Q\) पर वृत्त की स्पर्श रेखाएँ \(x\)-अक्ष को \(R\) पर प्रतिच्छेद करती हैं तथा \(P\) और \(Q\) पर परवलय की स्पर्श रेखाएँ \(x\)-अक्ष को \(S\) पर प्रतिच्छेद करती हैं।</p><p>त्रिभुज \(PQR\) के अंतःवृत्त की त्रिज्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vertices of \(\triangle PQR\): \(P = (1, 2\sqrt{2})\), \(Q = (1, -2\sqrt{2})\), and \(R = (9, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\triangle PQR\) is isosceles with \(PR = QR\) and symmetry about the \(x\)-axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The inradius \(r\) of a triangle with area \(\Delta\) and semiperimeter \(s = \frac{a + b + c}{2}\) is given by:<br/>\[r = \frac{\Delta}{s}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute the side lengths of \(\triangle PQR\):<br/>\[PQ = |2\sqrt{2} - (-2\sqrt{2})| = 4\sqrt{2}\]<br/>\[PR = QR = \sqrt{(9 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{64 + 8} = \sqrt{72} = 6\sqrt{2}\]<br/>2. Compute the semiperimeter \(s\):<br/>\[s = \frac{PQ + PR + QR}{2} = \frac{4\sqrt{2} + 6\sqrt{2} + 6\sqrt{2}}{2} = \frac{16\sqrt{2}}{2} = 8\sqrt{2}\]<br/>3. Compute the area \(\Delta\) using base \(PQ = 4\sqrt{2}\) and height from \(R(9, 0)\) to \(x = 1\) (\(h = 8\)):<br/>\[\Delta = \frac{1}{2} \times 4\sqrt{2} \times 8 = 16\sqrt{2}\]<br/>4. Calculate the inradius \(r\):<br/>\[r = \frac{\Delta}{s} = \frac{16\sqrt{2}}{8\sqrt{2}} = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(r = 2 &lt; \frac{h}{2} = 4\), the value is geometrically valid. Thus, the radius of the incircle of \(\triangle PQR\) is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\triangle PQR\) के शीर्ष: \(P = (1, 2\sqrt{2})\), \(Q = (1, -2\sqrt{2})\), तथा \(R = (9, 0)\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\triangle PQR\) एक समद्विबाहु त्रिभुज है जिसमें \(PR = QR\) तथा \(x\)-अक्ष के परितः सममिति है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>क्षेत्रफल \(\Delta\) और अर्धपरिमाप \(s = \frac{a + b + c}{2}\) वाले त्रिभुज की अंतःत्रिज्या \(r\) निम्न सूत्र से दी जाती है:<br/>\[r = \frac{\Delta}{s}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. \(\triangle PQR\) की भुजाओं की लंबाइयाँ ज्ञात करने पर:<br/>\[PQ = |2\sqrt{2} - (-2\sqrt{2})| = 4\sqrt{2}\]<br/>\[PR = QR = \sqrt{(9 - 1)^2 + (0 - 2\sqrt{2})^2} = \sqrt{64 + 8} = \sqrt{72} = 6\sqrt{2}\]<br/>2. अर्धपरिमाप \(s\) ज्ञात करने पर:<br/>\[s = \frac{PQ + PR + QR}{2} = \frac{4\sqrt{2} + 6\sqrt{2} + 6\sqrt{2}}{2} = \frac{16\sqrt{2}}{2} = 8\sqrt{2}\]<br/>3. आधार \(PQ = 4\sqrt{2}\) और \(R(9, 0)\) से \(x = 1\) तक की ऊँचाई (\(h = 8\)) का उपयोग करके क्षेत्रफल \(\Delta\) ज्ञात करने पर:<br/>\[\Delta = \frac{1}{2} \times 4\sqrt{2} \times 8 = 16\sqrt{2}\]<br/>4. अंतःत्रिज्या \(r\) की गणना करने पर:<br/>\[r = \frac{\Delta}{s} = \frac{16\sqrt{2}}{8\sqrt{2}} = 2\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(r = 2 &lt; \frac{h}{2} = 4\), यह मान ज्यामितीय रूप से वैध है। अतः \(\triangle PQR\) के अंतःवृत्त की त्रिज्या \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{8}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q64 - Geometric interpretation of homogeneous linear equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the following linear equations</p><p>\[ax + by + cz = 0\]</p><p>\[bx + cy + az = 0\]</p><p>\[cx + ay + bz = 0\]</p><p>Match the conditions/expressions in Column I with statements in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>\(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</td><td>the equations represent planes meeting only at a single point.</td></tr><tr><td>\(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</td><td>the equations represent the line \(x = y = z\).</td></tr><tr><td>\(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</td><td>the equations represent identical planes.</td></tr><tr><td>\(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</td><td>the equations represent the whole of the three dimensional space.</td></tr></tbody></table><hr/><p>निम्नलिखित रैखिक समीकरणों पर विचार कीजिए</p><p>\[ax + by + cz = 0\]</p><p>\[bx + cy + az = 0\]</p><p>\[cx + ay + bz = 0\]</p><p>कॉलम I में दी गई शर्तों/व्यंजकों का कॉलम II में दिए गए कथनों से मिलान कीजिए।</p><table><thead><tr><th>कॉलम I</th><th>कॉलम II</th></tr></thead><tbody><tr><td>\(a + b + c \neq 0\) तथा \(a^2 + b^2 + c^2 = ab + bc + ca\)</td><td>समीकरण केवल एक ही बिंदु पर मिलने वाले समतलों को निरूपित करते हैं।</td></tr><tr><td>\(a + b + c = 0\) तथा \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</td><td>समीकरण रेखा \(x = y = z\) को निरूपित करते हैं।</td></tr><tr><td>\(a + b + c \neq 0\) तथा \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</td><td>समीकरण समरूप समतलों को निरूपित करते हैं।</td></tr><tr><td>\(a + b + c = 0\) तथा \(a^2 + b^2 + c^2 = ab + bc + ca\)</td><td>समीकरण संपूर्ण त्रिविमीय समष्टि को निरूपित करते हैं।</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For the homogeneous system \(ax + by + cz = 0\), \(bx + cy + az = 0\), \(cx + ay + bz = 0\) (with real \(a, b, c\)), the determinant of the coefficient matrix is:<br/>\[\Delta = \begin{vmatrix} a &amp; b &amp; c \\ b &amp; c &amp; a \\ c &amp; a &amp; b \end{vmatrix} = -(a^3 + b^3 + c^3 - 3abc) = -(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)\]<br/>Moreover, \(a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right] = 0 \iff a = b = c\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. When \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\): we have \(a = b = c \neq 0\). All three equations reduce to \(a(x + y + z) = 0 \iff x + y + z = 0\), so they represent identical planes.<br/>2. When \(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\): here \(\Delta = 0\) and \(a, b, c\) are not all equal. The three planes are not identical, and since \((a + b + c) = 0\), any point with \(x = y = z\) satisfies all three equations. Thus, the planes intersect along the line \(x = y = z\).</p>
+<p><strong>Step 3: Application</strong><br/>3. When \(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\): here \(\Delta \neq 0\), so the system has only the trivial solution \((0, 0, 0)\), meaning the planes meet only at a single point.<br/>4. When \(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\): we get \(a = b = c\) and \(3a = 0 \implies a = b = c = 0\). Every equation becomes \(0 \cdot x + 0 \cdot y + 0 \cdot z = 0\), which is satisfied by every point \((x, y, z) \in \mathbb{R}^3\), representing the whole of three-dimensional space.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>\(a + b + c \neq 0, a^2 + b^2 + c^2 = ab + bc + ca\) matches identical planes; \(a + b + c = 0, a^2 + b^2 + c^2 \neq ab + bc + ca\) matches the line \(x = y = z\); \(a + b + c \neq 0, a^2 + b^2 + c^2 \neq ab + bc + ca\) matches planes meeting only at a single point; and \(a + b + c = 0, a^2 + b^2 + c^2 = ab + bc + ca\) matches the whole of three-dimensional space.</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>समघाती निकाय \(ax + by + cz = 0\), \(bx + cy + az = 0\), \(cx + ay + bz = 0\) (वास्तविक \(a, b, c\) के लिए) के गुणांक आव्यूह का सारणिक है:<br/>\[\Delta = \begin{vmatrix} a &amp; b &amp; c \\ b &amp; c &amp; a \\ c &amp; a &amp; b \end{vmatrix} = -(a^3 + b^3 + c^3 - 3abc) = -(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca)\]<br/>इसके अतिरिक्त, \(a^2 + b^2 + c^2 - ab - bc - ca = \frac{1}{2}\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right] = 0 \iff a = b = c\)।</p>
+<p><strong>चरण 2: मूल्यांकन</strong><br/>1. जब \(a + b + c \neq 0\) और \(a^2 + b^2 + c^2 = ab + bc + ca\): तब \(a = b = c \neq 0\)। तीनों समीकरण \(a(x + y + z) = 0 \iff x + y + z = 0\) में बदल जाते हैं, अतः वे समरूप समतलों को निरूपित करते हैं।<br/>2. जब \(a + b + c = 0\) और \(a^2 + b^2 + c^2 \neq ab + bc + ca\): यहाँ \(\Delta = 0\) है और \(a, b, c\) सभी बराबर नहीं हैं। तीनों समतल समरूप नहीं हैं, और चूँकि \(a + b + c = 0\), \(x = y = z\) वाला कोई भी बिंदु तीनों समीकरणों को संतुष्ट करता है। अतः समतल रेखा \(x = y = z\) पर प्रतिच्छेद करते हैं।</p>
+<p><strong>चरण 3: अनुप्रयोग</strong><br/>3. जब \(a + b + c \neq 0\) और \(a^2 + b^2 + c^2 \neq ab + bc + ca\): यहाँ \(\Delta \neq 0\) है, अतः निकाय का केवल तुच्छ हल \((0, 0, 0)\) है, अर्थात् समतल केवल एक ही बिंदु पर मिलते हैं।<br/>4. जब \(a + b + c = 0\) और \(a^2 + b^2 + c^2 = ab + bc + ca\): हमें \(a = b = c\) और \(3a = 0 \implies a = b = c = 0\) प्राप्त होता है। प्रत्येक समीकरण \(0 \cdot x + 0 \cdot y + 0 \cdot z = 0\) बन जाता है, जो \(\mathbb{R}^3\) के प्रत्येक बिंदु \((x, y, z)\) द्वारा संतुष्ट होता है और संपूर्ण त्रिविमीय समष्टि को निरूपित करता है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>\(a + b + c \neq 0, a^2 + b^2 + c^2 = ab + bc + ca\) समरूप समतलों से; \(a + b + c = 0, a^2 + b^2 + c^2 \neq ab + bc + ca\) रेखा \(x = y = z\) से; \(a + b + c \neq 0, a^2 + b^2 + c^2 \neq ab + bc + ca\) केवल एक बिंदु पर मिलने वाले समतलों से; तथा \(a + b + c = 0, a^2 + b^2 + c^2 = ab + bc + ca\) संपूर्ण त्रिविमीय समष्टि से मेल खाता है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</p>]]></text>
+      <answer><text>the equations represent identical planes.</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(a + b + c = 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</p>]]></text>
+      <answer><text>the equations represent the line x = y = z.</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(a + b + c \neq 0\) and \(a^2 + b^2 + c^2 \neq ab + bc + ca\)</p>]]></text>
+      <answer><text>the equations represent planes meeting only at a single point.</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(a + b + c = 0\) and \(a^2 + b^2 + c^2 = ab + bc + ca\)</p>]]></text>
+      <answer><text>the equations represent the whole of the three dimensional space.</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q65 - Continuity differentiability and monotonicity of functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the following \([x]\) denotes the greatest integer less than or equal to \(x\).</p><p>Match the functions in Column I with the properties in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>\(x|x|\)</td><td>continuous in \((-1, 1)\)</td></tr><tr><td>\(\sqrt{|x|}\)</td><td>differentiable in \((-1, 1)\)</td></tr><tr><td>\(x + [x]\)</td><td>strictly increasing in \((-1, 1)\)</td></tr><tr><td>\(|x - 1| + |x + 1|\)</td><td>not differentiable at least at one point in \((-1, 1)\)</td></tr></tbody></table><hr/><p>निम्नलिखित में \([x]\), \(x\) से कम या बराबर महत्तम पूर्णांक को निरूपित करता है।</p><p>कॉलम I में दिए गए फलनों का कॉलम II में दिए गए गुणों से मिलान कीजिए।</p><table><thead><tr><th>कॉलम I</th><th>कॉलम II</th></tr></thead><tbody><tr><td>\(x|x|\)</td><td>\((-1, 1)\) में संतत</td></tr><tr><td>\(\sqrt{|x|}\)</td><td>\((-1, 1)\) में अवकलनीय</td></tr><tr><td>\(x + [x]\)</td><td>\((-1, 1)\) में निरंतर वर्धमान</td></tr><tr><td>\(|x - 1| + |x + 1|\)</td><td>\((-1, 1)\) में कम से कम एक बिंदु पर अवकलनीय नहीं</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function is continuous on \((-1, 1)\) if left-hand and right-hand limits equal the function value at every point, differentiable on \((-1, 1)\) if left-hand and right-hand derivatives exist finitely and are equal at every point, and strictly increasing on \((-1, 1)\) if \(x_1 &lt; x_2 \implies f(x_1) &lt; f(x_2)\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>1. For \(f(x) = x|x|\): It equals \(x^2\) for \(x \ge 0\) and \(-x^2\) for \(x &lt; 0\). At \(x = 0\), both one-sided limits are \(0 = f(0)\), and both one-sided derivatives are \(0\) (\(f'(x) = 2|x|\)). Since \(f'(x) = 2|x| &gt; 0\) for \(x \neq 0\) and \(f'(0) = 0\), \(f(x)\) is continuous, differentiable, and strictly increasing on \((-1, 1)\).<br/>2. For \(f(x) = \sqrt{|x|}\): It is continuous everywhere on \((-1, 1)\). However, at \(x = 0\), \(\lim_{h \to 0^+} \frac{\sqrt{h} - 0}{h} = +\infty\) and \(\lim_{h \to 0^-} \frac{\sqrt{-h} - 0}{h} = -\infty\), so it is not differentiable at \(x = 0\). It decreases on \((-1, 0)\) and increases on \((0, 1)\), so it is not strictly increasing.</p>
+<p><strong>Step 3: Application</strong><br/>3. For \(f(x) = x + [x]\): On \((-1, 0)\), \([x] = -1\) so \(f(x) = x - 1 \in (-2, -1)\); on \([0, 1)\), \([x] = 0\) so \(f(x) = x \in [0, 1)\). At \(x = 0\), there is a jump discontinuity (\(\lim_{x \to 0^-} f(x) = -1 \neq 0 = f(0)\)), so it is neither continuous nor differentiable at \(x = 0\). However, since both \(x\) and \([x]\) are non-decreasing and \(x\) is strictly increasing, their sum \(x + [x]\) is strictly increasing on \((-1, 1)\).<br/>4. For \(f(x) = |x - 1| + |x + 1|\): For any \(x \in (-1, 1)\), \(x - 1 &lt; 0\) and \(x + 1 &gt; 0\), so \(f(x) = -(x - 1) + (x + 1) = 2\), a constant function. A constant function is continuous and differentiable everywhere on \((-1, 1)\), and is not strictly increasing.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>\(x|x|\) is continuous, differentiable, and strictly increasing in \((-1, 1)\); \(\sqrt{|x|}\) is continuous in \((-1, 1)\) and not differentiable at \(x = 0\); \(x + [x]\) is strictly increasing in \((-1, 1)\) and not differentiable at \(x = 0\); and \(|x - 1| + |x + 1|\) is continuous and differentiable in \((-1, 1)\).</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>कोई फलन \((-1, 1)\) पर संतत होता है यदि प्रत्येक बिंदु पर बायाँ और दायाँ सीमांत मान फलन के मान के बराबर हो, अवकलनीय होता है यदि प्रत्येक बिंदु पर बायाँ और दायाँ अवकलज परिमित रूप से विद्यमान और बराबर हों, तथा निरंतर वर्धमान होता है यदि \(x_1 &lt; x_2 \implies f(x_1) &lt; f(x_2)\) हो।</p>
+<p><strong>चरण 2: मूल्यांकन</strong><br/>1. \(f(x) = x|x|\) के लिए: यह \(x \ge 0\) के लिए \(x^2\) और \(x &lt; 0\) के लिए \(-x^2\) के बराबर है। \(x = 0\) पर, दोनों एक-पक्षीय सीमाएँ \(0 = f(0)\) हैं, तथा दोनों एक-पक्षीय अवकलज \(0\) हैं (\(f'(x) = 2|x|\))। चूँकि \(x \neq 0\) के लिए \(f'(x) = 2|x| &gt; 0\) और \(f'(0) = 0\), इसलिए \(f(x)\) \((-1, 1)\) में संतत, अवकलनीय और निरंतर वर्धमान है।<br/>2. \(f(x) = \sqrt{|x|}\) के लिए: यह \((-1, 1)\) में सर्वत्र संतत है। तथापि, \(x = 0\) पर, \(\lim_{h \to 0^+} \frac{\sqrt{h} - 0}{h} = +\infty\) और \(\lim_{h \to 0^-} \frac{\sqrt{-h} - 0}{h} = -\infty\), अतः यह \(x = 0\) पर अवकलनीय नहीं है। यह \((-1, 0)\) पर ह्रासमान और \((0, 1)\) पर वर्धमान है, इसलिए यह निरंतर वर्धमान नहीं है।</p>
+<p><strong>चरण 3: अनुप्रयोग</strong><br/>3. \(f(x) = x + [x]\) के लिए: \((-1, 0)\) पर \([x] = -1\) अतः \(f(x) = x - 1 \in (-2, -1)\); \([0, 1)\) पर \([x] = 0\) अतः \(f(x) = x \in [0, 1)\) है। \(x = 0\) पर प्लुति असांतत्य (\(\lim_{x \to 0^-} f(x) = -1 \neq 0 = f(0)\)) है, अतः यह \(x = 0\) पर न तो संतत है और न ही अवकलनीय। तथापि, चूँकि \(x\) निरंतर वर्धमान और \([x]\) अह्रासमान है, इनका योग \(x + [x]\) \((-1, 1)\) में निरंतर वर्धमान है।<br/>4. \(f(x) = |x - 1| + |x + 1|\) के लिए: किसी भी \(x \in (-1, 1)\) के लिए \(x - 1 &lt; 0\) और \(x + 1 &gt; 0\), अतः \(f(x) = -(x - 1) + (x + 1) = 2\) एक अचर फलन है। अचर फलन \((-1, 1)\) में सर्वत्र संतत और अवकलनीय होता है, तथा निरंतर वर्धमान नहीं होता।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>\(x|x|\) \((-1, 1)\) में संतत, अवकलनीय और निरंतर वर्धमान है; \(\sqrt{|x|}\) \((-1, 1)\) में संतत है और \(x = 0\) पर अवकलनीय नहीं है; \(x + [x]\) \((-1, 1)\) में निरंतर वर्धमान है और \(x = 0\) पर अवकलनीय नहीं है; तथा \(|x - 1| + |x + 1|\) \((-1, 1)\) में संतत और अवकलनीय है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(x|x|\)</p>]]></text>
+      <answer><text>continuous in (-1, 1), differentiable in (-1, 1), strictly increasing in (-1, 1)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(\sqrt{|x|}\)</p>]]></text>
+      <answer><text>continuous in (-1, 1), not differentiable at least at one point in (-1, 1)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(x + [x]\)</p>]]></text>
+      <answer><text>strictly increasing in (-1, 1), not differentiable at least at one point in (-1, 1)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(|x - 1| + |x + 1|\)</p>]]></text>
+      <answer><text>continuous in (-1, 1), differentiable in (-1, 1)</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2007_Q66 - Evaluation of definite integrals matrix match</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the integrals in Column I with the values in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>\(\int_{-1}^{1} \frac{dx}{1 + x^2}\)</td><td>\(\frac{1}{2}\log\left(\frac{2}{3}\right)\)</td></tr><tr><td>\(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)</td><td>\(2\log\left(\frac{2}{3}\right)\)</td></tr><tr><td>\(\int_{2}^{3} \frac{dx}{1 - x^2}\)</td><td>\(\frac{\pi}{3}\)</td></tr><tr><td>\(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</td><td>\(\frac{\pi}{2}\)</td></tr></tbody></table><hr/><p>कॉलम I में दिए गए समाकलों का कॉलम II में दिए गए मानों से मिलान कीजिए।</p><table><thead><tr><th>कॉलम I</th><th>कॉलम II</th></tr></thead><tbody><tr><td>\(\int_{-1}^{1} \frac{dx}{1 + x^2}\)</td><td>\(\frac{1}{2}\log\left(\frac{2}{3}\right)\)</td></tr><tr><td>\(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)</td><td>\(2\log\left(\frac{2}{3}\right)\)</td></tr><tr><td>\(\int_{2}^{3} \frac{dx}{1 - x^2}\)</td><td>\(\frac{\pi}{3}\)</td></tr><tr><td>\(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</td><td>\(\frac{\pi}{2}\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four definite integrals:<br/>1. \(I_1 = \int_{-1}^{1} \frac{dx}{1 + x^2}\)<br/>2. \(I_2 = \int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)<br/>3. \(I_3 = \int_{2}^{3} \frac{dx}{1 - x^2}\)<br/>4. \(I_4 = \int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard principal values of inverse trigonometric functions and natural logarithms (\(\log\) denotes \(\ln\)) are used.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\int \frac{dx}{1 + x^2} = \tan^{-1} x + C\)<br/>2. \(\int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x + C\)<br/>3. \(\int \frac{dx}{x^2 - a^2} = \frac{1}{2a}\log\left|\frac{x - a}{x + a}\right| + C\)<br/>4. \(\int \frac{dx}{x\sqrt{x^2 - 1}} = \sec^{-1} x + C\) (for \(x &gt; 1\))</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluate \(I_1\):<br/>\[I_1 = \left[\tan^{-1} x\right]_{-1}^{1} = \frac{\pi}{4} - \left(-\frac{\pi}{4}\right) = \frac{\pi}{2}\]<br/>2. Evaluate \(I_2\):<br/>\[I_2 = \left[\sin^{-1} x\right]_{0}^{1} = \frac{\pi}{2} - 0 = \frac{\pi}{2}\]<br/>3. Evaluate \(I_3\):<br/>\[I_3 = -\int_{2}^{3} \frac{dx}{x^2 - 1} = -\frac{1}{2}\left[\log\left|\frac{x - 1}{x + 1}\right|\right]_{2}^{3} = -\frac{1}{2}\left[\log\left(\frac{2}{4}\right) - \log\left(\frac{1}{3}\right)\right]\]<br/>\[= -\frac{1}{2}\log\left(\frac{1/2}{1/3}\right) = -\frac{1}{2}\log\left(\frac{3}{2}\right) = \frac{1}{2}\log\left(\frac{2}{3}\right)\]<br/>4. Evaluate \(I_4\):<br/>\[I_4 = \left[\sec^{-1} x\right]_{1}^{2} = \sec^{-1}(2) - \sec^{-1}(1) = \frac{\pi}{3} - 0 = \frac{\pi}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(I_3 &lt; 0\) because \(1 - x^2 &lt; 0\) on \([2, 3]\), and \(\frac{1}{2}\log(2/3) &lt; 0\). Thus, \(\int_{-1}^1 \frac{dx}{1 + x^2}\) equals \(\frac{\pi}{2}\), \(\int_0^1 \frac{dx}{\sqrt{1 - x^2}}\) equals \(\frac{\pi}{2}\), \(\int_2^3 \frac{dx}{1 - x^2}\) equals \(\frac{1}{2}\log\left(\frac{2}{3}\right)\), and \(\int_1^2 \frac{dx}{x\sqrt{x^2 - 1}}\) equals \(\frac{\pi}{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>चार निश्चित समाकल:<br/>1. \(I_1 = \int_{-1}^{1} \frac{dx}{1 + x^2}\)<br/>2. \(I_2 = \int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)<br/>3. \(I_3 = \int_{2}^{3} \frac{dx}{1 - x^2}\)<br/>4. \(I_4 = \int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रतिलोम त्रिकोणमितीय फलनों के मानक मुख्य मान और प्राकृतिक लघुगणक (\(\log\) का अर्थ \(\ln\)) का उपयोग किया गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\int \frac{dx}{1 + x^2} = \tan^{-1} x + C\)<br/>2. \(\int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x + C\)<br/>3. \(\int \frac{dx}{x^2 - a^2} = \frac{1}{2a}\log\left|\frac{x - a}{x + a}\right| + C\)<br/>4. \(\int \frac{dx}{x\sqrt{x^2 - 1}} = \sec^{-1} x + C\) (\(x &gt; 1\) के लिए)</p>
+<p><strong>चरण 4: चरण-दर-चरण कार्य</strong><br/>1. \(I_1\) का मान निकालने पर:<br/>\[I_1 = \left[\tan^{-1} x\right]_{-1}^{1} = \frac{\pi}{4} - \left(-\frac{\pi}{4}\right) = \frac{\pi}{2}\]<br/>2. \(I_2\) का मान निकालने पर:<br/>\[I_2 = \left[\sin^{-1} x\right]_{0}^{1} = \frac{\pi}{2} - 0 = \frac{\pi}{2}\]<br/>3. \(I_3\) का मान निकालने पर:<br/>\[I_3 = -\int_{2}^{3} \frac{dx}{x^2 - 1} = -\frac{1}{2}\left[\log\left|\frac{x - 1}{x + 1}\right|\right]_{2}^{3} = -\frac{1}{2}\left[\log\left(\frac{2}{4}\right) - \log\left(\frac{1}{3}\right)\right]\]<br/>\[= -\frac{1}{2}\log\left(\frac{1/2}{1/3}\right) = -\frac{1}{2}\log\left(\frac{3}{2}\right) = \frac{1}{2}\log\left(\frac{2}{3}\right)\]<br/>4. \(I_4\) का मान निकालने पर:<br/>\[I_4 = \left[\sec^{-1} x\right]_{1}^{2} = \sec^{-1}(2) - \sec^{-1}(1) = \frac{\pi}{3} - 0 = \frac{\pi}{3}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(I_3 &lt; 0\) है क्योंकि \([2, 3]\) पर \(1 - x^2 &lt; 0\) है, और \(\frac{1}{2}\log(2/3) &lt; 0\) है। अतः \(\int_{-1}^1 \frac{dx}{1 + x^2}\) का मान \(\frac{\pi}{2}\), \(\int_0^1 \frac{dx}{\sqrt{1 - x^2}}\) का मान \(\frac{\pi}{2}\), \(\int_2^3 \frac{dx}{1 - x^2}\) का मान \(\frac{1}{2}\log\left(\frac{2}{3}\right)\), तथा \(\int_1^2 \frac{dx}{x\sqrt{x^2 - 1}}\) का मान \(\frac{\pi}{3}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(\int_{-1}^{1} \frac{dx}{1 + x^2}\)</p>]]></text>
+      <answer><text>π/2</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(\int_{0}^{1} \frac{dx}{\sqrt{1 - x^2}}\)</p>]]></text>
+      <answer><text>π/2</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(\int_{2}^{3} \frac{dx}{1 - x^2}\)</p>]]></text>
+      <answer><text>(1/2) log(2/3)</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>\(\int_{1}^{2} \frac{dx}{x\sqrt{x^2 - 1}}\)</p>]]></text>
+      <answer><text>π/3</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text></text>
+      <answer><text>2 log(2/3)</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2007</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

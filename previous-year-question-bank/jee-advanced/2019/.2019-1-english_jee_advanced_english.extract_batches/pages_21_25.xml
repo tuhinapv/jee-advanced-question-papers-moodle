@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION1_Q04 - Area bounded by hyperbola, parabola, and line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) : xy \le 8, 1 \le y \le x^2\}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is defined by the inequalities \(xy \le 8\) and \(1 \le y \le x^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We consider the bounded region in the first quadrant (\(x &gt; 0\)), where the curves \(y = 1\), \(y = x^2\), and \(xy = 8\) enclose a finite area.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area between an upper curve \(y = f(x)\) and a lower curve \(y = g(x)\) from \(x = a\) to \(x = b\) is \(\int_a^b (f(x) - g(x))\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the points of intersection in the first quadrant:<br/>1. \(y = x^2\) and \(y = 1\): \(x^2 = 1 \implies x = 1\) (point \((1, 1)\)).<br/>2. \(y = x^2\) and \(xy = 8\): \(x^3 = 8 \implies x = 2\) (point \((2, 4)\)).<br/>3. \(y = 1\) and \(xy = 8\): \(x = 8\) (point \((8, 1)\)).<br/><br/>Integrating with respect to \(x\):<br/>\[\text{Area} = \int_1^2 (x^2 - 1)\,dx + \int_2^8 \left(\frac{8}{x} - 1\right)\,dx\]<br/>\[= \left[\frac{x^3}{3} - x\right]_1^2 + \left[8\log_e x - x\right]_2^8\]<br/>\[= \left(\frac{8}{3} - 2 - \frac{1}{3} + 1\right) + (8\log_e 8 - 8 - 8\log_e 2 + 2)\]<br/>\[= \frac{4}{3} + 16\log_e 2 - 6 = 16\log_e 2 - \frac{14}{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(16\log_e 2 \approx 11.09\) and \(\frac{14}{3} \approx 4.67\), the area is approximately \(6.42 &gt; 0\). Thus, the area is \(16\log_e 2 - \frac{14}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(16 \log_e 2 - \frac{14}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(8 \log_e 2 - \frac{14}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(16 \log_e 2 - 6\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(8 \log_e 2 - \frac{7}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q05 - Fibonacci and Lucas sequences from quadratic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be the roots of \(x^2 - x - 1 = 0\), with \(\alpha &gt; \beta\). For all positive integers \(n\), define</p><p>\[a_n = \frac{\alpha^n - \beta^n}{\alpha - \beta}, \quad n \ge 1,\]</p><p>\[b_1 = 1 \text{ and } b_n = a_{n-1} + a_{n+1}, \quad n \ge 2.\]</p><p>Then which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) are the roots of \(x^2 - x - 1 = 0\) with \(\alpha &gt; \beta\), so \(\alpha + \beta = 1\) and \(\alpha\beta = -1\). Also \(a_n = \frac{\alpha^n - \beta^n}{\alpha - \beta}\) for \(n \ge 1\), \(b_1 = 1\), and \(b_n = a_{n-1} + a_{n+1}\) for \(n \ge 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(|\alpha| = \frac{1 + \sqrt{5}}{2} &lt; 10\) and \(|\beta| = \frac{\sqrt{5} - 1}{2} &lt; 10\), the infinite geometric series \(\sum_{n=1}^{\infty} \left(\frac{\alpha}{10}\right)^n\) and \(\sum_{n=1}^{\infty} \left(\frac{\beta}{10}\right)^n\) converge.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Since \(\alpha^2 = \alpha + 1\) and \(\beta^2 = \beta + 1\), \(a_{n+2} = a_{n+1} + a_n\) for \(n \ge 1\), with \(a_1 = 1\) and \(a_2 = 1\).<br/>2. Sum of infinite geometric series: \(\sum_{n=1}^{\infty} r^n = \frac{r}{1 - r}\) for \(|r| &lt; 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Using \(a_k = a_{k+2} - a_{k+1}\) and telescoping:<br/>\[\sum_{k=1}^{n} a_k = \sum_{k=1}^{n} (a_{k+2} - a_{k+1}) = a_{n+2} - a_2 = a_{n+2} - 1\]<br/>2. Computing \(\sum_{n=1}^{\infty} \frac{a_n}{10^n}\):<br/>\[\sum_{n=1}^{\infty} \frac{a_n}{10^n} = \frac{1}{\alpha - \beta}\left(\frac{\alpha/10}{1 - \alpha/10} - \frac{\beta/10}{1 - \beta/10}\right) = \frac{1}{\alpha - \beta}\left(\frac{10(\alpha - \beta)}{100 - 10(\alpha + \beta) + \alpha\beta}\right) = \frac{10}{100 - 10 - 1} = \frac{10}{89}\]<br/>3. For \(b_1 = 1 = \alpha + \beta\), and for \(n \ge 2\), since \(\alpha^{-1} = -\beta\) and \(\beta^{-1} = -\alpha\):<br/>\[b_n = \frac{\alpha^{n-1} - \beta^{n-1} + \alpha^{n+1} - \beta^{n+1}}{\alpha - \beta} = \frac{\alpha^n(\alpha - \beta) - \beta^n(\beta - \alpha)}{\alpha - \beta} = \alpha^n + \beta^n\]<br/>4. Computing \(\sum_{n=1}^{\infty} \frac{b_n}{10^n}\):<br/>\[\sum_{n=1}^{\infty} \frac{b_n}{10^n} = \frac{\alpha}{10 - \alpha} + \frac{\beta}{10 - \beta} = \frac{10(\alpha + \beta) - 2\alpha\beta}{100 - 10(\alpha + \beta) + \alpha\beta} = \frac{10 - 2(-1)}{89} = \frac{12}{89} \neq \frac{8}{89}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The correct identities and series sums are \(a_1 + a_2 + \dots + a_n = a_{n+2} - 1\), \(\sum_{n=1}^{\infty} \frac{a_n}{10^n} = \frac{10}{89}\), and \(b_n = \alpha^n + \beta^n\) for all \(n \ge 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(a_1 + a_2 + a_3 + \dots + a_n = a_{n+2} - 1\) for all \(n \ge 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\sum_{n = 1}^{\infty}\frac{a_n}{10^n} = \frac{10}{89}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(b_{n} = \alpha^{n} + \beta^{n}\) for all \(n\ge 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sum_{n = 1}^{\infty}\frac{b_n}{10^n} = \frac{8}{89}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q06 - Properties of 3x3 matrix M and its adjugate</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[M = \begin{bmatrix} 0 &amp; 1 &amp; a \\ 1 &amp; 2 &amp; 3 \\ 3 &amp; b &amp; 1 \end{bmatrix} \quad \text{and} \quad \operatorname{adj} M = \begin{bmatrix} -1 &amp; 1 &amp; -1 \\ 8 &amp; -6 &amp; 2 \\ -5 &amp; 3 &amp; -1 \end{bmatrix}\]</p><p>where \(a\) and \(b\) are real numbers. Which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(3 \times 3\) matrix \(M\) with unknown entries \(a, b \in \mathbb{R}\) and its adjugate \(\operatorname{adj} M\) are given.</p><p><strong>Step 2: Assumptions andSign Conventions</strong><br/>For an invertible \(n \times n\) matrix \(M\), \(M(\operatorname{adj} M) = (\det M) I\) and \(\operatorname{adj}(M^{-1}) = (\operatorname{adj} M)^{-1} = \frac{M}{\det M}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(M(\operatorname{adj} M) = (\det M) I\).<br/>2. \(\det(\operatorname{adj} A) = (\det A)^{n-1}\) for an \(n \times n\) matrix \(A\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the \((1,2)\) and \((1,1)\) entries of \(M(\operatorname{adj} M)\):<br/>\[(M \operatorname{adj} M)_{1,2} = 0(1) + 1(-6) + a(3) = 0 \implies 3a = 6 \implies a = 2\]<br/>\[\det M = (M \operatorname{adj} M)_{1,1} = 0(-1) + 1(8) + 2(-5) = -2\]<br/>Computing the \((3,1)\) entry of \(M(\operatorname{adj} M)\):<br/>\[(M \operatorname{adj} M)_{3,1} = 3(-1) + b(8) + 1(-5) = 0 \implies 8b = 8 \implies b = 1\]<br/>1. \(a + b = 2 + 1 = 3\).<br/>2. \((\operatorname{adj} M)^{-1} + \operatorname{adj} M^{-1} = \frac{M}{\det M} + \frac{M}{\det M} = \frac{2M}{-2} = -M\).<br/>3. \(\det(\operatorname{adj} M^2) = (\det M^2)^{3-1} = (\det M)^4 = (-2)^4 = 16 \neq 81\).<br/>4. Solving \(M \begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix}\):<br/>\[\begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = \frac{\operatorname{adj} M}{\det M} \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} = -\frac{1}{2} \begin{bmatrix} -1 &amp; 1 &amp; -1 \\ 8 &amp; -6 &amp; 2 \\ -5 &amp; 3 &amp; -1 \end{bmatrix} \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} = -\frac{1}{2} \begin{bmatrix} -2 \\ 2 \\ -2 \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}\]<br/>Thus, \(\alpha - \beta + \gamma = 1 - (-1) + 1 = 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All matrix identities are verified. Thus, \(a + b = 3\), \((\operatorname{adj} M)^{-1} + \operatorname{adj} M^{-1} = -M\), and \(\alpha - \beta + \gamma = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(a + b = 3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\((\operatorname{adj} M)^{-1} + \operatorname{adj} M^{-1} = -M\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\operatorname{det}(\operatorname{adj} M^2) = 81\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(M\begin{bmatrix} \alpha \\ \beta \\ \gamma \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix},\) then \(\alpha - \beta + \gamma = 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q07 - Conditional probability and Bayes theorem with three bags</text></name>
+    <questiontext format="html"><text><![CDATA[<p>There are three bags \(B_1, B_2\) and \(B_3\). The bag \(B_1\) contains \(5\) red and \(5\) green balls, \(B_2\) contains \(3\) red and \(5\) green balls, and \(B_3\) contains \(5\) red and \(3\) green balls. Bags \(B_1, B_2\) and \(B_3\) have probabilities \(\frac{3}{10}\), \(\frac{3}{10}\) and \(\frac{4}{10}\) respectively of being chosen. A bag is selected at random and a ball is chosen at random from the bag. Then which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(B_1) = \frac{3}{10}\), \(P(B_2) = \frac{3}{10}\), \(P(B_3) = \frac{4}{10}\). Bag compositions: \(B_1\) has \(5\text{ R}, 5\text{ G}\); \(B_2\) has \(3\text{ R}, 5\text{ G}\); \(B_3\) has \(5\text{ R}, 3\text{ G}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(G\) denote the event that the chosen ball is green.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Law of total probability: \(P(G) = \sum_{i=1}^3 P(B_i) P(G|B_i)\).<br/>2. Bayes' theorem: \(P(B_3|G) = \frac{P(B_3 \cap G)}{P(G)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Conditional probabilities of drawing a green ball:<br/>\[P(G|B_1) = \frac{5}{10} = \frac{1}{2}, \qquad P(G|B_2) = \frac{5}{8}, \qquad P(G|B_3) = \frac{3}{8}\]<br/>2. Joint probability \(P(B_3 \cap G)\):<br/>\[P(B_3 \cap G) = P(B_3)P(G|B_3) = \frac{4}{10} \times \frac{3}{8} = \frac{3}{20}\]<br/>3. Total probability \(P(G)\):<br/>\[P(G) = \frac{3}{10}\cdot\frac{1}{2} + \frac{3}{10}\cdot\frac{5}{8} + \frac{4}{10}\cdot\frac{3}{8} = \frac{12 + 15 + 12}{80} = \frac{39}{80}\]<br/>4. Posterior probability \(P(B_3|G)\):<br/>\[P(B_3|G) = \frac{12/80}{39/80} = \frac{12}{39} = \frac{4}{13}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(P(G|B_3) = \frac{3}{8}\) and \(P(G) = \frac{39}{80}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Probability that the chosen ball is green, given that the selected bag is \(B_3\), equals \(\frac{3}{8}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Probability that the chosen ball is green equals \(\frac{39}{80}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Probability that the selected bag is \(B_3\), given that the chosen ball is green, equals \(\frac{5}{13}\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Probability that the selected bag is \(B_3\) and the chosen ball is green equals \(\frac{3}{10}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q08 - Median, centroid, and inradius of non-right triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a non-right-angled triangle \(\Delta PQR\), let \(p, q, r\) denote the lengths of the sides opposite to the angles at \(P, Q, R\) respectively. The median from \(R\) meets the side \(PQ\) at \(S\), the perpendicular from \(P\) meets the side \(QR\) at \(E\), and \(RS\) and \(PE\) intersect at \(O\). If \(p = \sqrt{3}\), \(q = 1\), and the radius of the circumcircle of the \(\Delta PQR\) equals \(1\), then which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In non-right-angled \(\Delta PQR\), \(p = \sqrt{3}\), \(q = 1\), and circumradius \(R_c = 1\). \(RS\) is the median to \(PQ\), \(PE \perp QR\), and \(O = RS \cap PE\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\Delta PQR\) is non-right-angled, none of the angles \(P, Q, R\) equals \(90^\circ\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sine rule: \(\frac{p}{\sin P} = \frac{q}{\sin Q} = \frac{r}{\sin R} = 2R_c\).<br/>2. Median length: \(RS = \frac{1}{2}\sqrt{2p^2 + 2q^2 - r^2}\).<br/>3. Inradius: \(r_{\text{in}} = \frac{\Delta}{s}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By the sine rule:<br/>\[\sin P = \frac{\sqrt{3}}{2}, \qquad \sin Q = \frac{1}{2}\]<br/>If \(P = 60^\circ\), then \(Q = 30^\circ\) gives \(R = 90^\circ\) (excluded), and \(Q = 150^\circ\) gives \(P + Q &gt; 180^\circ\) (impossible). Thus, \(P = 120^\circ\), \(Q = 30^\circ\), and \(R = 30^\circ\), which makes \(\Delta PQR\) isosceles with \(r = q = 1\).<br/>1. Length of median \(RS\):<br/>\[RS = \frac{1}{2}\sqrt{2(\sqrt{3})^2 + 2(1)^2 - 1^2} = \frac{1}{2}\sqrt{6 + 2 - 1} = \frac{\sqrt{7}}{2}\]<br/>2. Since \(PQ = PR = 1\), the altitude \(PE\) to the base \(QR\) is also a median, so \(O\) is the centroid of \(\Delta PQR\).<br/>\[PE = q \sin 30^\circ = \frac{1}{2} \implies OE = \frac{1}{3}PE = \frac{1}{6}\]<br/>3. Area of \(\Delta PQR\) is \(\Delta = \frac{1}{2}(1)(1)\sin 120^\circ = \frac{\sqrt{3}}{4}\). Since \(S\) and \(E\) are midpoints of \(PQ\) and \(QR\) and \(O\) divides \(RS\) in \(2:1\), \(\text{Area}(\Delta SOE) = \frac{1}{12}\Delta = \frac{\sqrt{3}}{48} \neq \frac{\sqrt{3}}{12}\).<br/>4. Semi-perimeter \(s = \frac{1 + 1 + \sqrt{3}}{2} = \frac{2 + \sqrt{3}}{2}\), so the inradius is:<br/>\[r_{\text{in}} = \frac{\Delta}{s} = \frac{\sqrt{3}/4}{(2 + \sqrt{3})/2} = \frac{\sqrt{3}}{2(2 + \sqrt{3})} = \frac{\sqrt{3}}{2}(2 - \sqrt{3})\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the length of \(RS\) is \(\frac{\sqrt{7}}{2}\), the length of \(OE\) is \(\frac{1}{6}\), and the inradius of \(\Delta PQR\) is \(\frac{\sqrt{3}}{2}(2 - \sqrt{3})\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Length of \(RS = \frac{\sqrt{7}}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Area of \(\Delta SOE = \frac{\sqrt{3}}{12}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Length of \(OE = \frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Radius of incircle of \(\Delta PQR = \frac{\sqrt{3}}{2}(2 - \sqrt{3})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q09 - Sequence of inscribed ellipses and rectangles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Define the collections \(\{E_1, E_2, E_3, \ldots\}\) of ellipses and \(\{R_1, R_2, R_3, \ldots\}\) of rectangles as follows:</p><p>\(E_1: \frac{x^2}{9} + \frac{y^2}{4} = 1;\)</p><p>\(R_1\): rectangle of largest area, with sides parallel to the axes, inscribed in \(E_1\);</p><p>\(E_n\): ellipse \(\frac{x^2}{a_n^2} + \frac{y^2}{b_n^2} = 1\) of largest area inscribed in \(R_{n-1}\), \(n &gt; 1\);</p><p>\(R_n\): rectangle of largest area, with sides parallel to the axes, inscribed in \(E_n\), \(n &gt; 1\).</p><p>Then which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E_1\) has semi-axes \(a_1 = 3\) and \(b_1 = 2\). Each \(R_n\) is the maximum-area axis-aligned rectangle inscribed in \(E_n\), and each \(E_{n+1}\) is the maximum-area ellipse inscribed in \(R_n\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All ellipses and rectangles are centered at the origin with axes along the coordinate axes.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The maximum-area rectangle inscribed in \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) has vertices \(\left(\pm\frac{a}{\sqrt{2}}, \pm\frac{b}{\sqrt{2}}\right)\) and area \(2ab\).<br/>2. The maximum-area ellipse inscribed in the rectangle \([-X, X] \times [-Y, Y]\) has semi-axes \(X\) and \(Y\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By induction, the semi-axes of \(E_n\) are:<br/>\[a_n = \frac{3}{(\sqrt{2})^{n-1}}, \qquad b_n = \frac{2}{(\sqrt{2})^{n-1}}\]<br/>1. The ratio \(\frac{b_n}{a_n} = \frac{2}{3}\) is constant for all \(n\), so all ellipses \(E_n\) have the same eccentricity \(e = \sqrt{1 - \frac{4}{9}} = \frac{\sqrt{5}}{3}\).<br/>2. The area of \(R_n\) is \(2 a_n b_n = \frac{2(3)(2)}{2^{n-1}} = \frac{12}{2^{n-1}}\). Therefore, for any positive integer \(N\):<br/>\[\sum_{n=1}^{N} (\text{area of } R_n) = \sum_{n=1}^{N} \frac{12}{2^{n-1}} &lt; \sum_{n=1}^{\infty} \frac{12}{2^{n-1}} = \frac{12}{1 - 1/2} = 24\]<br/>3. For \(E_9\), \(a_9 = \frac{3}{2^4} = \frac{3}{16}\) and \(b_9 = \frac{2}{2^4} = \frac{1}{8}\). Its latus rectum is:<br/>\[\frac{2 b_9^2}{a_9} = \frac{2(1/64)}{3/16} = \frac{1}{6}\]<br/>4. The distance of a focus from the center in \(E_9\) is \(a_9 e = \frac{3}{16} \cdot \frac{\sqrt{5}}{3} = \frac{\sqrt{5}}{16} \neq \frac{\sqrt{5}}{32}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\sum_{n=1}^N (\text{area of } R_n) &lt; 24\) for every \(N \ge 1\), and the length of the latus rectum of \(E_9\) is \(\frac{1}{6}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The eccentricities of \(E_{18}\) and \(E_{19}\) are NOT equal</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\sum_{n = 1}^{N}(\text{area of } R_n) &lt; 24\), for each positive integer \(N\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The length of latus rectum of \(E_9\) is \(\frac{1}{6}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The distance of a focus from the centre in \(E_9\) is \(\frac{\sqrt{5}}{32}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ellipse</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q10 - Continuity, monotonicity, and differentiability of piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be given by</p><p>\[f(x) = \begin{cases} x^5 + 5x^4 + 10x^3 + 10x^2 + 3x + 1, &amp; x &lt; 0; \\ x^2 - x + 1, &amp; 0 \le x &lt; 1; \\ \frac{2}{3}x^3 - 4x^2 + 7x - \frac{8}{3}, &amp; 1 \le x &lt; 3; \\ (x - 2)\log_e(x - 2) - x + \frac{10}{3}, &amp; x \ge 3. \end{cases}\]</p><p>Then which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A piecewise function \(f: \mathbb{R} \to \mathbb{R}\) is defined on \((-\infty, 0)\), \([0, 1)\), \([1, 3)\), and \([3, \infty)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We examine continuity, limits at \(\pm\infty\), and the first and second derivatives on each interval.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Intermediate Value Theorem for continuous functions.<br/>2. Local extremum test for \(f'(x)\) at a junction point.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. On \((-\infty, 0)\), \(f(x) = (x + 1)^5 - 2x\), so \(f'(x) = 5(x + 1)^4 - 2\). At \(x = -1\), \(f'(-1) = -2 &lt; 0\), so \(f\) is not increasing on \((-\infty, 0)\).<br/>2. Checking continuity at the junction points:<br/>- At \(x = 0\): \(f(0^-) = 1 = f(0)\).<br/>- At \(x = 1\): \(f(1^-) = 1\), \(f(1) = \frac{2}{3} - 4 + 7 - \frac{8}{3} = 1\).<br/>- At \(x = 3\): \(f(3^-) = 18 - 36 + 21 - \frac{8}{3} = \frac{1}{3}\), \(f(3) = 1\log_e(1) - 3 + \frac{10}{3} = \frac{1}{3}\).<br/>Thus, \(f\) is continuous on \(\mathbb{R}\). Moreover, \(\lim_{x\to-\infty} f(x) = -\infty\) and \(\lim_{x\to\infty} f(x) = +\infty\), so by the Intermediate Value Theorem, \(f\) is onto.<br/>3. Examining \(f'(x)\) around \(x = 1\):<br/>- For \(0 &lt; x &lt; 1\), \(f'(x) = 2x - 1 &lt; 1\), with \(f'(1^-) = 1\) and \(f''(1^-) = 2\).<br/>- For \(1 &lt; x &lt; 3\), \(f'(x) = 2x^2 - 8x + 7 = 2(x - 2)^2 - 1 &lt; 1\) (since \((x - 2)^2 &lt; 1\)), with \(f'(1^+) = 1\) and \(f''(1^+) = 4(1) - 8 = -4\).<br/>Since \(f'(x) &lt; f'(1) = 1\) in a punctured neighborhood of \(x = 1\), \(f'\) has a local maximum at \(x = 1\). Furthermore, since \(f''(1^-) = 2 \neq -4 = f''(1^+)\), \(f'\) is not differentiable at \(x = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(f'\) has a local maximum at \(x = 1\), \(f\) is onto, and \(f'\) is not differentiable at \(x = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f\) is increasing on \((-\infty, 0)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f^{\prime}\) has a local maximum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f\) is onto</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f^{\prime}\) is NOT differentiable at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2019_SECTION2_Q11 - Differential equation of tractrix curve in first quadrant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\Gamma\) denote a curve \(y = y(x)\) which is in the first quadrant and let the point \((1, 0)\) lie on it. Let the tangent to \(\Gamma\) at a point \(P\) intersect the \(y\)-axis at \(Y_P\). If \(PY_P\) has length \(1\) for each point \(P\) on \(\Gamma\), then which of the following options is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Curve \(\Gamma: y = y(x)\) lies in the first quadrant (\(x &gt; 0, y &gt; 0\) for \(0 &lt; x &lt; 1\)) and passes through \((1, 0)\). The tangent at \(P(x, y)\) intersects the \(y\)-axis at \(Y_P\), and \(PY_P = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y(1) = 0\) and \(y(x) &gt; 0\) for \(0 &lt; x &lt; 1\), \(y(x)\) is decreasing, so \(y'(x) &lt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of tangent at \(P(x, y)\): \(Y - y = y'(X - x)\). Setting \(X = 0\) gives \(Y_P = (0, y - x y')\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using the distance condition \(PY_P = 1\):<br/>\[(x - 0)^2 + (y - (y - x y'))^2 = 1 \implies x^2 + (x y')^2 = 1 \implies x^2 (y')^2 = 1 - x^2\]<br/>Since \(x &gt; 0\) and \(y' &lt; 0\):<br/>\[x y' = -\sqrt{1 - x^2} \implies x y' + \sqrt{1 - x^2} = 0\]<br/>Separating variables to integrate:<br/>\[dy = -\frac{\sqrt{1 - x^2}}{x}\,dx\]<br/>Let \(u = \sqrt{1 - x^2}\), so \(x^2 = 1 - u^2\) and \(x\,dx = -u\,du\):<br/>\[y = \int \frac{u^2}{1 - u^2}\,du = \int \left(-1 + \frac{1}{1 - u^2}\right)du = -u + \frac{1}{2}\log_e\left(\frac{1 + u}{1 - u}\right) + C\]<br/>Using \(\frac{1 + u}{1 - u} = \frac{(1 + u)^2}{1 - u^2} = \frac{(1 + \sqrt{1 - x^2})^2}{x^2}\):<br/>\[y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2} + C\]<br/>Applying \(y(1) = 0\) gives \(C = 0\), so:<br/>\[y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(0 &lt; x &lt; 1\), \(\frac{1 + \sqrt{1 - x^2}}{x} &gt; 1\) and \(y(x) &gt; 0\). Thus, \(y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2}\) and \(xy' + \sqrt{1 - x^2} = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y = \log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) - \sqrt{1 - x^2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(xy^{\prime} + \sqrt{1 - x^2} = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y = -\log_e\left(\frac{1 + \sqrt{1 - x^2}}{x}\right) + \sqrt{1 - x^2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(xy^{\prime} - \sqrt{1 - x^2} = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

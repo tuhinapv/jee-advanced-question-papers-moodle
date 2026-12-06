@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q01 - Intersection and tangency of parabola and circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the two curves</p><p>\[C_1 : y^2 = 4x\]</p><p>\[C_2 : x^2 + y^2 - 6x + 1 = 0\]</p><p>Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given two plane curves: a parabola \(C_1 : y^2 = 4x\) and a circle \(C_2 : x^2 + y^2 - 6x + 1 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both curves lie in the standard Cartesian \(xy\)-plane. Two smooth curves touch each other at a common point if they share the same coordinates and have identical tangent slopes at that point.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Common points satisfy both equations simultaneously. Implicit differentiation gives the slope of the tangent \(\frac{dy}{dx}\) at any point \((x, y)\) with \(y \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(y^2 = 4x\) from \(C_1\) into \(C_2\):<br/>\[x^2 + 4x - 6x + 1 = 0 \implies x^2 - 2x + 1 = 0 \implies (x - 1)^2 = 0\]<br/>This yields \(x = 1\) as a repeated root. Substituting \(x = 1\) into \(y^2 = 4x\) gives \(y^2 = 4\), so \(y = 2\) or \(y = -2\). Thus, the two curves meet at two points: \((1, 2)\) and \((1, -2)\).<br/>Now, compute the tangent slopes at these points:<br/>For \(C_1\): \(2y \frac{dy}{dx} = 4 \implies \frac{dy}{dx} = \frac{2}{y}\). At \((1, 2)\), the slope is \(1\); at \((1, -2)\), the slope is \(-1\).<br/>For \(C_2\): \(2x + 2y \frac{dy}{dx} - 6 = 0 \implies \frac{dy}{dx} = \frac{3 - x}{y}\). At \((1, 2)\), the slope is \(\frac{3-1}{2} = 1\); at \((1, -2)\), the slope is \(\frac{3-1}{-2} = -1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At both \((1, 2)\) and \((1, -2)\), the curves share the same point and the same tangent slope. Therefore, \(C_1\) and \(C_2\) touch each other at exactly two points.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(C_1\) and \(C_2\) touch each other only at one point</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(C_1\) and \(C_2\) touch each other exactly at two points</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(C_1\) and \(C_2\) intersect (but do not touch) at exactly two points</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(C_1\) and \(C_2\) neither intersect nor touch each other</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q02 - Simplification of inverse trigonometric expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(0 &lt; x &lt; 1\), then</p><p>\[\sqrt{1+x^2} \left[ \{x \cos(\cot^{-1}x) + \sin(\cot^{-1}x)\}^2 - 1 \right]^{\frac{1}{2}} =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(0 &lt; x &lt; 1\) and the expression \(\sqrt{1+x^2} \left[ \{x \cos(\cot^{-1}x) + \sin(\cot^{-1}x)\}^2 - 1 \right]^{1/2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta = \cot^{-1} x\). Since \(0 &lt; x &lt; 1\), \(\theta\) lies in the first quadrant, specifically \(\frac{\pi}{4} &lt; \theta &lt; \frac{\pi}{2}\), so both \(\sin\theta &gt; 0\) and \(\cos\theta &gt; 0\). Also, for any positive quantity \(a\), \(\sqrt{a^2} = a\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\cot\theta = x\) with \(\theta \in (0, \pi/2)\), constructing a right-angled triangle with adjacent side \(x\), opposite side \(1\), and hypotenuse \(\sqrt{1+x^2}\) gives:<br/>\[\cos\theta = \frac{x}{\sqrt{1+x^2}}, \quad \sin\theta = \frac{1}{\sqrt{1+x^2}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\cos(\cot^{-1} x)\) and \(\sin(\cot^{-1} x)\) into the inner expression:<br/>\[x \cos(\cot^{-1}x) + \sin(\cot^{-1}x) = x \cdot \frac{x}{\sqrt{1+x^2}} + \frac{1}{\sqrt{1+x^2}} = \frac{x^2 + 1}{\sqrt{1+x^2}} = \sqrt{1+x^2}\]<br/>Square this result and subtract \(1\):<br/>\[\{x \cos(\cot^{-1}x) + \sin(\cot^{-1}x)\}^2 - 1 = (\sqrt{1+x^2})^2 - 1 = (1 + x^2) - 1 = x^2\]<br/>Take the square root (noting \(x &gt; 0\)):<br/>\[(x^2)^{1/2} = |x| = x\]<br/>Finally, multiply by \(\sqrt{1+x^2}\):<br/>\[\sqrt{1+x^2} \cdot x = x\sqrt{1+x^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing at \(x = \frac{1}{2}\): \(\sqrt{5/4}\left[\left(\frac{1}{2\sqrt{5/4}} + \frac{1}{\sqrt{5/4}}\right)^2 - 1\right]^{1/2} = \frac{\sqrt{5}}{2}\left[\frac{5}{4} - 1\right]^{1/2} = \frac{\sqrt{5}}{4}\), which matches \(x\sqrt{1+x^2} = \frac{1}{2}\cdot\frac{\sqrt{5}}{2} = \frac{\sqrt{5}}{4}\). Thus, the value of the expression is \(x\sqrt{1+x^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{x}{\sqrt{1+x^2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(x\sqrt{1+x^2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{1+x^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q03 - Volume of parallelepiped from unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The edges of a parallelepiped are of unit length and are parallel to non-coplanar unit vectors \(\hat{a}, \hat{b}, \hat{c}\) such that</p><p>\[\hat{a} \cdot \hat{b} = \hat{b} \cdot \hat{c} = \hat{c} \cdot \hat{a} = \frac{1}{2}.\]</p><p>Then, the volume of the parallelepiped is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parallelepiped has edge lengths \(|\hat{a}| = |\hat{b}| = |\hat{c}| = 1\), and pairwise dot products \(\hat{a}\cdot\hat{b} = \hat{b}\cdot\hat{c} = \hat{c}\cdot\hat{a} = \frac{1}{2}\). The vectors \(\hat{a}, \hat{b}, \hat{c}\) are non-coplanar.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Volume \(V\) is a non-negative scalar quantity given by the absolute value of the scalar triple product \([\hat{a}\ \hat{b}\ \hat{c}]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The square of the scalar triple product of three vectors \(\hat{a}, \hat{b}, \hat{c}\) is equal to the Gram determinant:<br/>\[V^2 = [\hat{a}\ \hat{b}\ \hat{c}]^2 = \begin{vmatrix} \hat{a}\cdot\hat{a} &amp; \hat{a}\cdot\hat{b} &amp; \hat{a}\cdot\hat{c} \\ \hat{b}\cdot\hat{a} &amp; \hat{b}\cdot\hat{b} &amp; \hat{b}\cdot\hat{c} \\ \hat{c}\cdot\hat{a} &amp; \hat{c}\cdot\hat{b} &amp; \hat{c}\cdot\hat{c} \end{vmatrix}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\hat{a}\cdot\hat{a} = \hat{b}\cdot\hat{b} = \hat{c}\cdot\hat{c} = 1\) and the given dot products \(\frac{1}{2}\):<br/>\[V^2 = \begin{vmatrix} 1 &amp; 1/2 &amp; 1/2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix}\]<br/>Apply the row operation \(R_1 \to R_1 + R_2 + R_3\):<br/>\[V^2 = \begin{vmatrix} 2 &amp; 2 &amp; 2 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix} = 2 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 1/2 &amp; 1 &amp; 1/2 \\ 1/2 &amp; 1/2 &amp; 1 \end{vmatrix}\]<br/>Now apply \(R_2 \to R_2 - \frac{1}{2}R_1\) and \(R_3 \to R_3 - \frac{1}{2}R_1\):<br/>\[V^2 = 2 \begin{vmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1/2 &amp; 0 \\ 0 &amp; 0 &amp; 1/2 \end{vmatrix} = 2 \left(1 \cdot \frac{1}{2} \cdot \frac{1}{2}\right) = \frac{1}{2}\]<br/>Taking the positive square root gives \(V = \frac{1}{\sqrt{2}}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the pairwise angles are \(60^\circ\), the vectors form three edges of a regular corner, which is strictly non-coplanar with \(0 &lt; V &lt; 1\). The volume of the parallelepiped is \(\frac{1}{\sqrt{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q04 - Geometric loci represented by factored equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a\) and \(b\) be non-zero real numbers. Then, the equation</p><p>\[(ax^2 + by^2 + c)(x^2 - 5xy + 6y^2) = 0\]</p><p>represents</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given non-zero real numbers \(a, b\) and the equation \((ax^2 + by^2 + c)(x^2 - 5xy + 6y^2) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A product of two real factors equals zero if and only if at least one factor equals zero. Thus, the locus is the union of the loci \(ax^2 + by^2 + c = 0\) and \(x^2 - 5xy + 6y^2 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Homogeneous quadratic equations in \(x, y\) with positive discriminant factor into two real lines through the origin.<br/>2. The equation \(ax^2 + by^2 = k\) represents a circle when \(a = b\) and \(k/a &gt; 0\), an ellipse when \(a, b\) have the same sign (\(a \neq b\)) and \(k/a &gt; 0\), and a single point \((0,0)\) when \(a, b\) have the same sign and \(k = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, factor the second factor:<br/>\[x^2 - 5xy + 6y^2 = (x - 2y)(x - 3y) = 0\]<br/>This always represents two distinct straight lines passing through the origin: \(x = 2y\) and \(x = 3y\).<br/>Now examine the first factor \(ax^2 + by^2 + c = 0\):<br/>- When \(c = 0\) and \(a, b\) have the same sign, \(ax^2 + by^2 = 0\) has only the single point solution \((0, 0)\), which already lies on the two lines, so it does not give two additional lines.<br/>- When \(a = b\) and \(c\) has sign opposite to that of \(a\), we have \(-\frac{c}{a} &gt; 0\), and the equation becomes \(x^2 + y^2 = -\frac{c}{a}\), which is a circle centred at the origin with radius \(\sqrt{-c/a}\).<br/>- When \(a, b\) have the same sign and \(c\) has opposite sign to \(a\), \(ax^2 + by^2 = -c\) represents an ellipse (or a circle if \(a = b\)), not a hyperbola.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Combining both factors, when \(a = b\) and \(c\) is of sign opposite to that of \(a\), the given equation represents two straight lines and a circle.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>four straight lines, when \(c = 0\) and \(a, b\) are of the same sign</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>two straight lines and a circle, when \(a = b\), and \(c\) is of sign opposite to that of \(a\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>two straight lines and a hyperbola, when \(a\) and \(b\) are of the same sign and \(c\) is of sign opposite to that of \(a\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>a circle and an ellipse, when \(a\) and \(b\) are of the same sign and \(c\) is of sign opposite to that of \(a\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q05 - Right-hand limit matching left-hand derivative</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[g(x) = \frac{(x - 1)^n}{\log \cos^m (x - 1)}; \quad 0 &lt; x &lt; 2,\]</p><p>\(m\) and \(n\) are integers, \(m \neq 0\), \(n &gt; 0\), and let \(p\) be the left hand derivative of \(|x - 1|\) at \(x = 1\).</p><p>If \(\lim_{x\to 1^{+}}g(x) = p\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(g(x) = \frac{(x - 1)^n}{\log \cos^m (x - 1)}\) for \(0 &lt; x &lt; 2\), where \(m, n \in \mathbb{Z}\), \(m \neq 0\), and \(n &gt; 0\). Also, \(p\) is the left-hand derivative of \(|x - 1|\) at \(x = 1\), and \(\lim_{x \to 1^+} g(x) = p\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\log\) denotes the natural logarithm. Let \(h = x - 1\), so as \(x \to 1^+\), \(h \to 0^+\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x &lt; 1\), \(|x - 1| = 1 - x\).<br/>2. Standard Taylor expansions as \(h \to 0\): \(\cos h = 1 - \frac{h^2}{2} + O(h^4)\) and \(\log(1 + u) = u + O(u^2)\) as \(u \to 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(p\):<br/>\[p = \lim_{h \to 0^-} \frac{|1 + h - 1| - |1 - 1|}{h} = \lim_{h \to 0^-} \frac{-h}{h} = -1\]<br/>Next, rewrite \(\lim_{x \to 1^+} g(x)\) in terms of \(h = x - 1\):<br/>\[\lim_{x \to 1^+} g(x) = \lim_{h \to 0^+} \frac{h^n}{m \log(\cos h)}\]<br/>Using \(\cos h = 1 - \frac{h^2}{2} + O(h^4)\), we obtain:<br/>\[\log(\cos h) = \log\left(1 - \frac{h^2}{2} + O(h^4)\right) = -\frac{h^2}{2} + O(h^4)\]<br/>Substituting this into the limit gives:<br/>\[\lim_{h \to 0^+} \frac{h^n}{m\left(-\frac{h^2}{2} + O(h^4)\right)} = \lim_{h \to 0^+} \frac{h^{n-2}}{-\frac{m}{2} + O(h^2)} = -1\]<br/>For this limit to be finite and non-zero (equal to \(-1\)), the power of \(h\) in the numerator must match the denominator, so \(n - 2 = 0 \implies n = 2\).<br/>With \(n = 2\), the limit becomes:<br/>\[\frac{1}{-m/2} = -1 \implies -\frac{2}{m} = -1 \implies m = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 2\) and \(m = 2\), \(\lim_{x \to 1^+} \frac{(x-1)^2}{2\log\cos(x-1)} = \frac{1}{2(-1/2)} = -1 = p\). Both \(m=2\) and \(n=2\) are integers satisfying \(m \neq 0\) and \(n &gt; 0\). Thus, \(n = 2, m = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n = 1, m = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n = 1, m = -1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(n = 2, m = 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n &gt; 2, m = n\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q06 - Total local maxima and minima of piecewise function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The total number of local maxima and local minima of the function</p><p>\[f(x) = \begin{cases} (2 + x)^3, &amp; -3 &lt; x \leq -1 \\ x^{2/3}, &amp; -1 &lt; x &lt; 2 \end{cases}\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the piecewise function \(f(x) = (2 + x)^3\) for \(-3 &lt; x \le -1\), and \(f(x) = x^{2/3}\) for \(-1 &lt; x &lt; 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Local extrema occur at interior points of the domain \((-3, 2)\) where \(f\) transitions from increasing to decreasing (local maximum) or from decreasing to increasing (local minimum), including points of non-differentiability.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First-derivative sign test: on an interval where \(f'(x) &gt; 0\), \(f\) is increasing; where \(f'(x) &lt; 0\), \(f\) is decreasing. Continuity at the junction \(x = -1\) must be checked to classify the behaviour there.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, check continuity at \(x = -1\):<br/>\[\lim_{x \to -1^-} (2 + x)^3 = (2 - 1)^3 = 1 = f(-1), \quad \lim_{x \to -1^+} x^{2/3} = (-1)^{2/3} = 1\]<br/>Thus, \(f(x)\) is continuous on \((-3, 2)\).<br/>Now examine the derivative on each open subinterval:<br/>1. For \(-3 &lt; x &lt; -1\): \(f'(x) = 3(2 + x)^2 \ge 0\). At \(x = -2\), \(f'(-2) = 0\), but \(f'(x) &gt; 0\) on both sides of \(x = -2\), so \(f\) is strictly increasing on \((-3, -1]\) and \(x = -2\) is an inflection point, not an extremum.<br/>2. For \(-1 &lt; x &lt; 0\): \(f'(x) = \frac{2}{3}x^{-1/3} &lt; 0\), so \(f\) is strictly decreasing on \([-1, 0]\).<br/>3. For \(0 &lt; x &lt; 2\): \(f'(x) = \frac{2}{3}x^{-1/3} &gt; 0\), so \(f\) is strictly increasing on \([0, 2)\).<br/>Since \(f\) increases on \((-3, -1]\) and decreases on \([-1, 0]\), \(x = -1\) is a local maximum.<br/>Since \(f\) decreases on \([-1, 0]\) and increases on \([0, 2)\), \(x = 0\) is a local minimum.</p><p><strong>Step 5: Check and Final Answer</strong><br/>There is one local maximum at \(x = -1\) and one local minimum at \(x = 0\). Hence, the total number of local maxima and local minima is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q07 - Inequality for intersecting chords in circumcircle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight line through the vertex \(P\) of a triangle \(PQR\) intersects the side \(QR\) at the point \(S\) and the circumcircle of the triangle \(PQR\) at the point \(T\). If \(S\) is not the centre of the circumcircle, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), a line through \(P\) meets side \(QR\) at \(S\) and the circumcircle of \(\triangle PQR\) again at \(T\). The point \(S\) is not the centre of the circumcircle. Since \(S\) lies on side \(QR\) and \(PT\) is a chord through \(S\), all segment lengths \(PS, ST, QS, SR\) are positive.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All lengths \(PS, ST, QS, SR, QR\) are strictly positive real numbers, with \(QS + SR = QR\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Intersecting chords theorem (Power of a point): \(PS \cdot ST = QS \cdot SR\).<br/>2. AM–GM inequality for positive numbers \(u, v\): \(\frac{u + v}{2} \ge \sqrt{uv}\), with equality if and only if \(u = v\).<br/>3. Circle chord property: the perpendicular bisectors of two non-collinear chords meet at the centre of the circle, so two intersecting non-collinear chords share the same midpoint if and only if that midpoint is the centre.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply AM–GM to \(\frac{1}{PS}\) and \(\frac{1}{ST}\):<br/>\[\frac{1}{PS} + \frac{1}{ST} \ge \frac{2}{\sqrt{PS \cdot ST}} = \frac{2}{\sqrt{QS \cdot SR}}\]<br/>Equality holds here if and only if \(PS = ST\), which can occur even when \(S\) is not the centre of the circumcircle (for instance, when \(S\) is the midpoint of chord \(PT\) but not of \(QR\)). Hence, strict inequality \(\frac{1}{PS} + \frac{1}{ST} &gt; \frac{2}{\sqrt{QS \cdot SR}}\) does not always hold.<br/>Next, apply AM–GM to \(QS\) and \(SR\):<br/>\[\sqrt{QS \cdot SR} \le \frac{QS + SR}{2} = \frac{QR}{2} \implies \frac{2}{\sqrt{QS \cdot SR}} \ge \frac{4}{QR}\]<br/>Combining the two inequalities gives:<br/>\[\frac{1}{PS} + \frac{1}{ST} \ge \frac{2}{\sqrt{QS \cdot SR}} \ge \frac{4}{QR}\]<br/>For \(\frac{1}{PS} + \frac{1}{ST} = \frac{4}{QR}\) to hold, both equalities must hold simultaneously, requiring \(PS = ST\) and \(QS = SR\). That would make \(S\) the midpoint of both distinct chords \(PT\) and \(QR\), forcing \(S\) to be the centre of the circumcircle, which contradicts the given condition.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since both equalities cannot hold simultaneously, the strict inequality \(\frac{1}{PS} + \frac{1}{ST} &gt; \frac{4}{QR}\) must always hold.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{PS} + \frac{1}{ST} &lt; \frac{2}{\sqrt{QS \times SR}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{PS} + \frac{1}{ST} &gt; \frac{2}{\sqrt{QS \times SR}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{PS} + \frac{1}{ST} &lt; \frac{4}{QR}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{PS} + \frac{1}{ST} &gt; \frac{4}{QR}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:properties-of-triangles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q08 - Parabolas sharing latus rectum with ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(x_1, y_1)\) and \(Q(x_2, y_2)\), \(y_1 &lt; 0\), \(y_2 &lt; 0\), be the end points of the latus rectum of the ellipse \(x^2 + 4y^2 = 4\). The equations of parabolas with latus rectum \(PQ\) are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(x^2 + 4y^2 = 4\), and \(P(x_1, y_1)\), \(Q(x_2, y_2)\) with \(y_1 &lt; 0, y_2 &lt; 0\) are the lower endpoints of the latera recta of this ellipse, forming the segment \(PQ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the ellipse in standard form \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) with \(a &gt; b &gt; 0\). The major axis lies along the \(x\)-axis.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) (\(a &gt; b\)), eccentricity \(e = \sqrt{1 - \frac{b^2}{a^2}}\), foci are \((\pm ae, 0)\), and the semi-latus rectum is \(\frac{b^2}{a}\).<br/>2. A parabola with vertical axis, focus \((h, k)\), and latus rectum of length \(4A\) has equation \((x - h)^2 = \pm 4A(y - (k \mp A))\), where the upper sign opens upward and the lower sign opens downward.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From \(x^2 + 4y^2 = 4\), we get \(\frac{x^2}{4} + \frac{y^2}{1} = 1\), so \(a = 2, b = 1\).<br/>Then \(e = \sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2}\), so \(ae = \sqrt{3}\) and \(\frac{b^2}{a} = \frac{1}{2}\).<br/>The endpoints with \(y_1 &lt; 0\) and \(y_2 &lt; 0\) are \(P\left(-\sqrt{3}, -\frac{1}{2}\right)\) and \(Q\left(\sqrt{3}, -\frac{1}{2}\right)\).<br/>For the parabolas having \(PQ\) as their latus rectum:<br/>- The focus is the midpoint of \(PQ\), which is \(\left(0, -\frac{1}{2}\right)\).<br/>- The length of the latus rectum is \(4A = PQ = 2\sqrt{3}\), so \(A = \frac{\sqrt{3}}{2}\).<br/>- Since \(PQ\) is horizontal, the axis of each parabola is the \(y\)-axis (\(x = 0\)).<br/>Case 1 (parabola opens upward): the vertex is at \(\left(0, -\frac{1}{2} - \frac{\sqrt{3}}{2}\right)\). Its equation is:<br/>\[x^2 = 2\sqrt{3}\left(y + \frac{1 + \sqrt{3}}{2}\right) \implies x^2 = 2\sqrt{3}y + \sqrt{3} + 3 \implies x^2 - 2\sqrt{3}y = 3 + \sqrt{3}\]<br/>Case 2 (parabola opens downward): the vertex is at \(\left(0, -\frac{1}{2} + \frac{\sqrt{3}}{2}\right)\). Its equation is:<br/>\[x^2 = -2\sqrt{3}\left(y + \frac{1 - \sqrt{3}}{2}\right) \implies x^2 = -2\sqrt{3}y - \sqrt{3} + 3 \implies x^2 + 2\sqrt{3}y = 3 - \sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \((\pm\sqrt{3}, -1/2)\) into both equations: \(3 - 2\sqrt{3}(-1/2) = 3 + \sqrt{3}\) and \(3 + 2\sqrt{3}(-1/2) = 3 - \sqrt{3}\). Both pass through \(P\) and \(Q\). Thus, the equations of the parabolas are \(x^2 - 2\sqrt{3}y = 3 + \sqrt{3}\) and \(x^2 + 2\sqrt{3}y = 3 - \sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x^{2} + 2\sqrt{3} y = 3 + \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x^{2} - 2\sqrt{3} y = 3 + \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(x^{2} + 2\sqrt{3} y = 3 - \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x^{2} - 2\sqrt{3} y = 3 - \sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q09 - Bounds on Riemann sums for decreasing function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[S_n = \sum_{k=1}^{n} \frac{n}{n^2 + kn + k^2} \quad \text{and} \quad T_n = \sum_{k=0}^{n-1} \frac{n}{n^2 + kn + k^2},\]</p><p>for \(n = 1, 2, 3, \cdots\). Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(S_n = \sum_{k=1}^{n} \frac{n}{n^2 + kn + k^2}\) and \(T_n = \sum_{k=0}^{n-1} \frac{n}{n^2 + kn + k^2}\) for \(n = 1, 2, 3, \dots\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Factoring \(n^2\) from the denominator expresses both sums as Riemann sums over \([0, 1]\) with uniform partition width \(\frac{1}{n}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a strictly decreasing continuous function \(f(x)\) on \([0, 1]\), the right Riemann sum is strictly less than the definite integral, while the left Riemann sum is strictly greater than the definite integral:<br/>\[\frac{1}{n}\sum_{k=1}^n f\left(\frac{k}{n}\right) &lt; \int_0^1 f(x)\,dx &lt; \frac{1}{n}\sum_{k=0}^{n-1} f\left(\frac{k}{n}\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the general term:<br/>\[\frac{n}{n^2 + kn + k^2} = \frac{1}{n} \cdot \frac{1}{1 + \frac{k}{n} + \left(\frac{k}{n}\right)^2}\]<br/>Let \(f(x) = \frac{1}{1 + x + x^2}\) on \([0, 1]\). Since \(1 + x + x^2\) is strictly increasing on \([0, 1]\), \(f(x)\) is strictly decreasing on \([0, 1]\).<br/>Thus, \(S_n\) is the right Riemann sum and \(T_n\) is the left Riemann sum for \(\int_0^1 \frac{dx}{1 + x + x^2}\), giving \(S_n &lt; \int_0^1 \frac{dx}{1 + x + x^2} &lt; T_n\).<br/>Evaluate the definite integral by completing the square:<br/>\[\int_0^1 \frac{dx}{1 + x + x^2} = \int_0^1 \frac{dx}{\left(x + \frac{1}{2}\right)^2 + \left(\frac{\sqrt{3}}{2}\right)^2} = \frac{2}{\sqrt{3}} \left[\tan^{-1}\left(\frac{2x + 1}{\sqrt{3}}\right)\right]_0^1\]<br/>\[= \frac{2}{\sqrt{3}} \left(\tan^{-1}\sqrt{3} - \tan^{-1}\frac{1}{\sqrt{3}}\right) = \frac{2}{\sqrt{3}} \left(\frac{\pi}{3} - \frac{\pi}{6}\right) = \frac{\pi}{3\sqrt{3}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check for \(n = 1\): \(S_1 = \frac{1}{3} \approx 0.333 &lt; \frac{\pi}{3\sqrt{3}} \approx 0.605 &lt; 1 = T_1\). Therefore, \(S_n &lt; \frac{\pi}{3\sqrt{3}}\) and \(T_n &gt; \frac{\pi}{3\sqrt{3}}\) for all \(n \ge 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(S_n &lt; \frac{\pi}{3\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(S_n &gt; \frac{\pi}{3\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(T_n &lt; \frac{\pi}{3\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(T_n &gt; \frac{\pi}{3\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q10 - Properties of symmetric twice differentiable function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be a non-constant twice differentiable function defined on \((-\infty, \infty)\) such that \(f(x) = f(1-x)\) and \(f'\left(\frac{1}{4}\right) = 0\). Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x)\) is a non-constant twice differentiable function on \(\mathbb{R}\) satisfying \(f(x) = f(1 - x)\) for all \(x \in \mathbb{R}\), and \(f'\left(\frac{1}{4}\right) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is twice differentiable on \(\mathbb{R}\), both \(f\) and \(f'\) are continuous and differentiable everywhere on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Chain rule for differentiation.<br/>2. Rolle's Theorem: if a function is continuous on \([a, b]\), differentiable on \((a, b)\), and \(g(a) = g(b)\), then there exists \(c \in (a, b)\) with \(g'(c) = 0\).<br/>3. Definite integral properties for odd functions on symmetric intervals \([-a, a]\) and substitution \(u = 1 - t\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x) = f(1 - x)\) with respect to \(x\) gives:<br/>\[f'(x) = -f'(1 - x)\]<br/>Setting \(x = \frac{1}{2}\):<br/>\[f'\left(\frac{1}{2}\right) = -f'\left(\frac{1}{2}\right) \implies 2f'\left(\frac{1}{2}\right) = 0 \implies f'\left(\frac{1}{2}\right) = 0\]<br/>Setting \(x = \frac{1}{4}\):<br/>\[f'\left(\frac{3}{4}\right) = -f'\left(\frac{1}{4}\right) = 0\]<br/>Thus, \(f'(x) = 0\) at \(x = \frac{1}{4}, \frac{1}{2}, \frac{3}{4}\). Applying Rolle's Theorem to \(f'(x)\) on \(\left[\frac{1}{4}, \frac{1}{2}\right]\) and \(\left[\frac{1}{2}, \frac{3}{4}\right]\), we conclude that \(f''(x)\) vanishes at least once in \(\left(\frac{1}{4}, \frac{1}{2}\right)\) and at least once in \(\left(\frac{1}{2}, \frac{3}{4}\right)\), so \(f''(x)\) vanishes at least twice on \([0, 1]\).<br/>Next, consider \(\int_{-1/2}^{1/2} f\left(x + \frac{1}{2}\right)\sin x\,dx\). Replacing \(x\) by \(-x\) in \(f\left(x + \frac{1}{2}\right)\) gives \(f\left(\frac{1}{2} - x\right) = f\left(1 - \left(\frac{1}{2} - x\right)\right) = f\left(x + \frac{1}{2}\right)\), so \(f\left(x + \frac{1}{2}\right)\) is an even function of \(x\). Since \(\sin x\) is odd, the integrand is an odd function on \(\left[-\frac{1}{2}, \frac{1}{2}\right]\), and hence the integral equals \(0\).<br/>Finally, in \(\int_{1/2}^1 f(1 - t)e^{\sin\pi t}\,dt\), substitute \(u = 1 - t\) (\(dt = -du\)). As \(t\) goes from \(\frac{1}{2}\) to \(1\), \(u\) goes from \(\frac{1}{2}\) to \(0\), and \(\sin(\pi(1 - u)) = \sin\pi u\). Thus:<br/>\[\int_{1/2}^1 f(1 - t)e^{\sin\pi t}\,dt = \int_{1/2}^0 f(u)e^{\sin\pi u}(-du) = \int_0^{1/2} f(u)e^{\sin\pi u}\,du\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All four statements hold: \(f''(x)\) vanishes at least twice on \([0, 1]\), \(f'\left(\frac{1}{2}\right) = 0\), \(\int_{-1/2}^{1/2} f\left(x + \frac{1}{2}\right)\sin x\,dx = 0\), and \(\int_{0}^{1/2} f(t)e^{\sin\pi t}\,dt = \int_{1/2}^{1} f(1 - t)e^{\sin\pi t}\,dt\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f^{\prime\prime}(x)\) vanishes at least twice on \([0, 1]\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f^{\prime}\left(\frac{1}{2}\right) = 0\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(\int_{-1/2}^{1/2} f\left(x + \frac{1}{2}\right) \sin x \, dx = 0\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(\int_{0}^{1 / 2}f(t)e^{\sin \pi t}\,dt = \int_{1 / 2}^{1}f(1 - t)e^{\sin \pi t}\,dt\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q11 - Limit and derivatives of product with sine</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f\) and \(g\) be real valued functions defined on interval \((-1, 1)\) such that \(g''(x)\) is continuous, \(g(0) \neq 0\), \(g'(0) = 0\), \(g''(0) \neq 0\), and \(f(x) = g(x) \sin x\).</p><p><strong>STATEMENT-1:</strong> \(\lim_{x \to 0} [g(x) \cot x - g(0) \csc x] = f''(0)\)</p><p>and</p><p><strong>STATEMENT-2:</strong> \(f'(0) = g(0)\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = g(x)\sin x\) on \((-1, 1)\), where \(g''(x)\) is continuous, \(g(0) \neq 0\), \(g'(0) = 0\), and \(g''(0) \neq 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(g''(x)\) is continuous on \((-1, 1)\), Taylor's theorem up to second order applies to \(g(x)\) around \(x = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule for differentiation.<br/>2. Second-order Taylor expansion around \(x = 0\): \(g(x) = g(0) + g'(0)x + \frac{g''(0)}{2}x^2 + o(x^2)\), \(\cos x = 1 - \frac{x^2}{2} + o(x^2)\), and \(\sin x = x + o(x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x) = g(x)\sin x\):<br/>\[f'(x) = g'(x)\sin x + g(x)\cos x\]<br/>At \(x = 0\):<br/>\[f'(0) = g'(0)\sin 0 + g(0)\cos 0 = g(0)\]<br/>Thus, the second statement is true.<br/>Differentiate again to find \(f''(x)\):<br/>\[f''(x) = g''(x)\sin x + 2g'(x)\cos x - g(x)\sin x\]<br/>At \(x = 0\), using \(g'(0) = 0\):<br/>\[f''(0) = g''(0)\cdot 0 + 2g'(0)\cdot 1 - g(0)\cdot 0 = 0\]<br/>Now evaluate the limit in the first statement:<br/>\[\lim_{x \to 0} [g(x)\cot x - g(0)\csc x] = \lim_{x \to 0} \frac{g(x)\cos x - g(0)}{\sin x}\]<br/>Since \(g'(0) = 0\), we have \(g(x) = g(0) + \frac{g''(0)}{2}x^2 + o(x^2)\). Multiplying by \(\cos x = 1 - \frac{x^2}{2} + o(x^2)\):<br/>\[g(x)\cos x - g(0) = \frac{g''(0) - g(0)}{2}x^2 + o(x^2)\]<br/>Dividing by \(\sin x = x + o(x)\):<br/>\[\lim_{x \to 0} \frac{g(x)\cos x - g(0)}{\sin x} = \lim_{x \to 0} \left(\frac{g''(0) - g(0)}{2}x + o(x)\right) = 0\]<br/>Since both the limit and \(f''(0)\) equal \(0\), the first statement is also true.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both statements are true, but the relation \(f'(0) = g(0)\) does not explain why \(\lim_{x \to 0} [g(x)\cot x - g(0)\csc x] = f''(0)\) (which instead follows from \(g'(0) = 0\)). Therefore, both statements are true, and the second statement is not a correct explanation for the first statement.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q12 - Intersection lines of three planes in space</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider three planes</p><p>\[P_1: x - y + z = 1\]</p><p>\[P_2: x + y - z = -1\]</p><p>\[P_3: x - 3y + 3z = 2.\]</p><p>Let \(L_1, L_2, L_3\) be the lines of intersection of the planes \(P_2\) and \(P_3\), \(P_3\) and \(P_1\), and \(P_1\) and \(P_2\), respectively.</p><p><strong>STATEMENT-1:</strong> At least two of the lines \(L_1, L_2\) and \(L_3\) are non-parallel.</p><p>and</p><p><strong>STATEMENT-2:</strong> The three planes do not have a common point.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three planes are given: \(P_1: x - y + z = 1\), \(P_2: x + y - z = -1\), and \(P_3: x - 3y + 3z = 2\). Their pairwise lines of intersection are \(L_1 = P_2 \cap P_3\), \(L_2 = P_3 \cap P_1\), and \(L_3 = P_1 \cap P_2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two planes that are not parallel intersect in a line whose direction vector is the cross product of their normal vectors.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If the normal vectors \(\vec{n}_1, \vec{n}_2, \vec{n}_3\) of three non-parallel planes are linearly dependent (coplanar), then all pairwise cross products \(\vec{n}_2 \times \vec{n}_3\), \(\vec{n}_3 \times \vec{n}_1\), and \(\vec{n}_1 \times \vec{n}_2\) are parallel, making the three intersection lines parallel.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The normal vectors are \(\vec{n}_1 = (1, -1, 1)\), \(\vec{n}_2 = (1, 1, -1)\), and \(\vec{n}_3 = (1, -3, 3)\).<br/>Compute the direction vectors of \(L_1, L_2, L_3\):<br/>- For \(L_1\): \(\vec{n}_2 \times \vec{n}_3 = (1, 1, -1) \times (1, -3, 3) = (0, -4, -4) = -4(0, 1, 1)\).<br/>- For \(L_2\): \(\vec{n}_3 \times \vec{n}_1 = (1, -3, 3) \times (1, -1, 1) = (0, 2, 2) = 2(0, 1, 1)\).<br/>- For \(L_3\): \(\vec{n}_1 \times \vec{n}_2 = (1, -1, 1) \times (1, 1, -1) = (0, 2, 2) = 2(0, 1, 1)\).<br/>All three lines \(L_1, L_2, L_3\) are parallel to \((0, 1, 1)\), so no two of them are non-parallel. Hence, the first statement is false.<br/>Next, check if the three planes share a common point. Adding \(P_1\) and \(P_2\) gives \(2x = 0 \implies x = 0\). Substituting \(x = 0\) into \(P_1\) gives \(y - z = -1\).<br/>Substituting \(x = 0\) into \(P_3\) gives \(-3y + 3z = 2 \implies y - z = -\frac{2}{3}\).<br/>Since \(-1 \neq -\frac{2}{3}\), the system is inconsistent, so the three planes have no common point. Thus, the second statement is true.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Geometrically, the three planes form a triangular prism. The first statement is false, and the second statement is true.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q13 - Consistency of linear system using determinants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the system of equations</p><p>\[x - 2y + 3z = -1\]</p><p>\[-x + y - 2z = k\]</p><p>\[x - 3y + 4z = 1.\]</p><p><strong>STATEMENT-1:</strong> The system of equations has no solution for \(k \neq 3\).</p><p>and</p><p><strong>STATEMENT-2:</strong> The determinant \(\begin{vmatrix} 1 &amp; 3 &amp; -1 \\ -1 &amp; -2 &amp; k \\ 1 &amp; 4 &amp; 1 \end{vmatrix} \neq 0\), for \(k \neq 3\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(3 \times 3\) system of linear equations in \(x, y, z\) with parameter \(k\):<br/>\(x - 2y + 3z = -1\), \(-x + y - 2z = k\), \(x - 3y + 4z = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We apply Cramer's rule determinants \(D, D_1, D_2, D_3\) for the linear system \(A\mathbf{x} = \mathbf{b}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Cramer's rule, if the coefficient determinant \(D = 0\) and at least one of \(D_1, D_2, D_3\) is non-zero, then the linear system has no solution (it is inconsistent).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, evaluate the coefficient determinant \(D\):<br/>\[D = \begin{vmatrix} 1 &amp; -2 &amp; 3 \\ -1 &amp; 1 &amp; -2 \\ 1 &amp; -3 &amp; 4 \end{vmatrix} = 1(4 - 6) - (-2)(-4 + 2) + 3(3 - 1) = -2 - 4 + 6 = 0\]<br/>Next, evaluate the determinant given in the second statement:<br/>\[\Delta = \begin{vmatrix} 1 &amp; 3 &amp; -1 \\ -1 &amp; -2 &amp; k \\ 1 &amp; 4 &amp; 1 \end{vmatrix} = 1(-2 - 4k) - 3(-1 - k) - 1(-4 + 2) = -2 - 4k + 3 + 3k + 2 = 3 - k\]<br/>Notice that \(\Delta \neq 0\) for \(k \neq 3\), so the second statement is true.<br/>Furthermore, swapping the second and third columns of \(\Delta\) gives \(-D_2\), specifically:<br/>\[D_2 = \begin{vmatrix} 1 &amp; -1 &amp; 3 \\ -1 &amp; k &amp; -2 \\ 1 &amp; 1 &amp; 4 \end{vmatrix} = -\Delta = k - 3\]<br/>Since \(D = 0\) and \(D_2 = k - 3 \neq 0\) for \(k \neq 3\), Cramer's rule implies that the system has no solution for \(k \neq 3\). Thus, the first statement is also true, and the second statement directly explains it.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Eliminating variables confirms inconsistency for \(k \neq 3\). Both statements are true, and the second statement is a correct explanation for the first statement.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q14 - Probability of unique solution for homogeneous system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the system of equations</p><p>\(ax + by = 0\), \(cx + dy = 0\), where \(a, b, c, d \in \{0, 1\}\).</p><p><strong>STATEMENT-1:</strong> The probability that the system of equations has a unique solution is \(\frac{3}{8}\).</p><p>and</p><p><strong>STATEMENT-2:</strong> The probability that the system of equations has a solution is \(1\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The homogeneous linear system is \(ax + by = 0\) and \(cx + dy = 0\), where each coefficient \(a, b, c, d\) is chosen from \(\{0, 1\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(2^4 = 16\) ordered quadruples \((a, b, c, d) \in \{0, 1\}^4\) are assumed equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A homogeneous system \(A\mathbf{x} = \mathbf{0}\) always possesses the trivial solution \((x, y) = (0, 0)\).<br/>2. A \(2 \times 2\) homogeneous system has a unique solution if and only if its determinant \(ad - bc \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \((x, y) = (0, 0)\) always satisfies \(a(0) + b(0) = 0\) and \(c(0) + d(0) = 0\) for every choice of \(a, b, c, d\), the system always has at least one solution. Thus, the probability that the system has a solution is \(1\), making the second statement true.<br/>For a unique solution, we require \(ad - bc \neq 0\), i.e., \(ad \neq bc\).<br/>Since \(a, b, c, d \in \{0, 1\}\), each of \(ad\) and \(bc\) takes values in \(\{0, 1\}\):<br/>- \(ad = 1\) in \(1\) case (\(a = d = 1\)) and \(ad = 0\) in \(3\) cases.<br/>- \(bc = 1\) in \(1\) case (\(b = c = 1\)) and \(bc = 0\) in \(3\) cases.<br/>Thus, \(ad \neq bc\) occurs when either \((ad = 1 \text{ and } bc = 0)\) or \((ad = 0 \text{ and } bc = 1)\).<br/>The number of favourable cases is \((1 \times 3) + (3 \times 1) = 6\).<br/>Therefore, the probability of a unique solution is:<br/>\[\frac{6}{16} = \frac{3}{8}\]<br/>So the first statement is also true.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both statements are true, but the fact that a homogeneous system always has a solution (probability \(1\)) does not explain why the determinant is non-zero in \(\frac{3}{8}\) of the cases. Therefore, both statements are true, and the second statement is not a correct explanation for the first statement.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

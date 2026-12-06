@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q42 - Complex number imaginary part condition</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(a, b, x\) and \(y\) be real numbers such that \(a - b = 1\) and \(y \neq 0\). If the complex number \(z = x + iy\) satisfies \(\text{Im}\left(\frac{az + b}{z + 1}\right) = y\), then which of the following is(are) possible value(s) of \(x\)?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, x, y \in \mathbb{R}\) with \(a - b = 1\) and \(y \neq 0\). For \(z = x + iy\), \(\text{Im}\left(\frac{az + b}{z + 1}\right) = y\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y \neq 0\), \(z + 1 = (x + 1) + iy \neq 0\), so the fraction is well-defined.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Algebraic simplification using \(b = a - 1\) and rationalization of a complex denominator: \(\frac{1}{u + iv} = \frac{u - iv}{u^2 + v^2}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(b = a - 1\) into the complex expression:<br/>\[\frac{az + b}{z + 1} = \frac{az + a - 1}{z + 1} = a - \frac{1}{z + 1}\]<br/>Since \(a\) is real, \(\text{Im}(a) = 0\). Writing \(z + 1 = (x + 1) + iy\) and rationalizing:<br/>\[a - \frac{1}{(x + 1) + iy} = a - \frac{(x + 1) - iy}{(x + 1)^2 + y^2}\]<br/>Taking the imaginary part and equating it to \(y\):<br/>\[\frac{y}{(x + 1)^2 + y^2} = y\]<br/>Since \(y \neq 0\), dividing both sides by \(y\) gives:<br/>\[(x + 1)^2 + y^2 = 1 \implies (x + 1)^2 = 1 - y^2 \implies x = -1 \pm \sqrt{1 - y^2}\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>The real values of \(x\) exist when \(|y| \le 1\) (\(y \neq 0\)), and both \(-1 + \sqrt{1 - y^2}\) and \(-1 - \sqrt{1 - y^2}\) satisfy \((x + 1)^2 + y^2 = 1\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-1 + \sqrt{1 - y^2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-1 - \sqrt{1 - y^2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(1 + \sqrt{1 + y^2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(1 - \sqrt{1 + y^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q43 - Conditional probability and event relations</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(X\) and \(Y\) be two events such that \(P(X) = \frac{1}{3}\), \(P(X|Y) = \frac{1}{2}\) and \(P(Y|X) = \frac{2}{5}\). Then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(X) = \frac{1}{3}\), \(P(X|Y) = \frac{1}{2}\), and \(P(Y|X) = \frac{2}{5}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(X'\) denotes the complement of event \(X\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditional probability: \(P(A \cap B) = P(A)P(B|A) = P(B)P(A|B)\).<br/>Complement rule: \(P(X'|Y) = 1 - P(X|Y)\).<br/>Addition rule: \(P(X \cup Y) = P(X) + P(Y) - P(X \cap Y)\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute \(P(X \cap Y)\):<br/>\[P(X \cap Y) = P(X)P(Y|X) = \frac{1}{3} \cdot \frac{2}{5} = \frac{2}{15}\]<br/>2. Compute \(P(Y)\):<br/>\[P(Y) = \frac{P(X \cap Y)}{P(X|Y)} = \frac{2/15}{1/2} = \frac{4}{15}\]<br/>3. Compute \(P(X'|Y)\):<br/>\[P(X'|Y) = 1 - P(X|Y) = 1 - \frac{1}{2} = \frac{1}{2}\]<br/>4. Compute \(P(X \cup Y)\):<br/>\[P(X \cup Y) = P(X) + P(Y) - P(X \cap Y) = \frac{1}{3} + \frac{4}{15} - \frac{2}{15} = \frac{5 + 4 - 2}{15} = \frac{7}{15}\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>All probabilities lie in \([0, 1]\) and \(P(X \cap Y) \le \min(P(X), P(Y))\). Thus, \(P(Y) = \frac{4}{15}\) and \(P(X'|Y) = \frac{1}{2}\) are correct.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(Y) = \frac{4}{15}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(X'|Y) = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P(X \cap Y) = \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P(X \cup Y) = \frac{2}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q44 - Number of circles intersecting axes in three points</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For how many values of \(p\), the circle \(x^2 + y^2 + 2x + 4y - p = 0\) and the coordinate axes have exactly three common points?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Circle equation: \(x^2 + y^2 + 2x + 4y - p = 0\). We require the circle and the two coordinate axes (\(x = 0\) and \(y = 0\)) to share exactly three distinct points.</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a real non-degenerate circle, \(g^2 + f^2 - c = 1^2 + 2^2 - (-p) = 5 + p > 0 \implies p > -5\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Setting \(y = 0\) gives the \(x\)-intercepts via \(x^2 + 2x - p = 0\) with discriminant \(\Delta_x = 4(1 + p)\).<br/>Setting \(x = 0\) gives the \(y\)-intercepts via \(y^2 + 4y - p = 0\) with discriminant \(\Delta_y = 4(4 + p)\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/><em>Case 1: The circle passes through the origin \((0, 0)\).</em><br/>Substituting \((0, 0)\) into the circle equation gives \(p = 0\). At \(p = 0\), \(\Delta_x = 4 > 0\) (intercepts \((0, 0)\) and \((-2, 0)\)) and \(\Delta_y = 16 > 0\) (intercepts \((0, 0)\) and \((0, -4)\)). Since \((0, 0)\) is counted once, there are exactly \(3\) distinct common points.<br/><em>Case 2: The circle does not pass through \((0, 0)\) (\(p \neq 0\)).</em><br/>Then the \(x\)-intercepts and \(y\)-intercepts are disjoint, so the circle must touch one axis (\(\Delta = 0\), giving \(1\) point) and cut the other axis at two distinct points (\(\Delta > 0\), giving \(2\) points):<br/>- Subcase 2a: \(\Delta_x = 0 \implies p = -1\). Then \(\Delta_y = 4(4 - 1) = 12 > 0\), giving \(1 + 2 = 3\) distinct common points.<br/>- Subcase 2b: \(\Delta_y = 0 \implies p = -4\). Then \(\Delta_x = 4(1 - 4) = -12 < 0\) (no real \(x\)-intercepts), giving only \(1\) common point.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Both \(p = 0\) and \(p = -1\) satisfy \(p > -5\). Therefore, there are \(2\) such values of \(p\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q45 - Limit of definite integral with cosecant derivative</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: \mathbb{R} \rightarrow \mathbb{R}\) be a differentiable function such that \(f(0) = 0, f\left(\frac{\pi}{2}\right) = 3\) and \(f'(0) = 1\). If</p><p>\[g(x) = \int_x^{\frac{\pi}{2}} [f'(t) \csc t - \cot t \csc t f(t)] \, dt\]</p><p>for \(x \in \left(0, \frac{\pi}{2}\right]\), then \(\lim_{x \rightarrow 0} g(x) =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable with \(f(0) = 0\), \(f\left(\frac{\pi}{2}\right) = 3\), and \(f'(0) = 1\). For \(x \in \left(0, \frac{\pi}{2}\right]\), \(g(x) = \int_x^{\frac{\pi}{2}} [f'(t)\csc t - \cot t\csc t\,f(t)]\,dt\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in \left(0, \frac{\pi}{2}\right]\), the limit \(\lim_{x \to 0} g(x)\) is taken as \(x \to 0^+\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Product rule: \(\frac{d}{dt}\left[f(t)\csc t\right] = f'(t)\csc t - f(t)\csc t\cot t\).<br/>Standard trigonometric limit: \(\lim_{x \to 0} \frac{x}{\sin x} = 1\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Recognizing the integrand as an exact derivative:<br/>\[g(x) = \int_x^{\frac{\pi}{2}} \frac{d}{dt}\left[f(t)\csc t\right] dt = \left[f(t)\csc t\right]_x^{\frac{\pi}{2}} = f\left(\frac{\pi}{2}\right)\csc\left(\frac{\pi}{2}\right) - f(x)\csc x\]<br/>Since \(f\left(\frac{\pi}{2}\right) = 3\) and \(\csc\left(\frac{\pi}{2}\right) = 1\):<br/>\[g(x) = 3 - \frac{f(x)}{\sin x}\]<br/>Taking the limit as \(x \to 0^+\) and using \(f(0) = 0\):<br/>\[\lim_{x \to 0^+} g(x) = 3 - \lim_{x \to 0^+} \left(\frac{f(x) - f(0)}{x - 0} \cdot \frac{x}{\sin x}\right) = 3 - f'(0) \cdot 1 = 3 - 1 = 2\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(f(x) = x + \left(\frac{6}{\pi} - 1\right)\frac{4x^2}{\pi^2}\) (which satisfies \(f(0)=0, f'(0)=1, f(\pi/2)=3\)) gives \(\lim_{x\to 0} g(x) = 2\). Thus, the value of the limit is \(2\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q46 - Linear system with infinitely many solutions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For a real number \(\alpha\), if the system</p><p>\[\begin{bmatrix} 1 & \alpha & \alpha^2 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} 1 \\ -1 \\ 1 \end{bmatrix}\]</p><p>of linear equations, has infinitely many solutions, then \(1 + \alpha + \alpha^2 =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A \(3 \times 3\) linear system \(A\mathbf{x} = \mathbf{b}\) with real parameter \(\alpha\) has infinitely many solutions.</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a linear system to have infinitely many solutions, the determinant of the coefficient matrix must vanish (\(\det A = 0\)) AND the augmented system must be consistent.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Determinant condition for singular matrix: \(\det A = 0\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\det A\):<br/>\[\det A = \begin{vmatrix} 1 & \alpha & \alpha^2 \\ \alpha & 1 & \alpha \\ \alpha^2 & \alpha & 1 \end{vmatrix} = 1(1 - \alpha^2) - \alpha(\alpha - \alpha^3) + \alpha^2(\alpha^2 - \alpha^2) = (1 - \alpha^2)(1 - \alpha^2) = (1 - \alpha^2)^2\]<br/>Setting \(\det A = 0\) gives \(\alpha = 1\) or \(\alpha = -1\).<br/>- For \(\alpha = 1\): the first two equations are \(x + y + z = 1\) and \(x + y + z = -1\), which contradict each other (no solution).<br/>- For \(\alpha = -1\): the three equations become \(x - y + z = 1\), \(-x + y - z = -1\), and \(x - y + z = 1\), which all reduce to the single plane \(x - y + z = 1\), yielding infinitely many solutions.<br/>Hence \(\alpha = -1\), and:<br/>\[1 + \alpha + \alpha^2 = 1 + (-1) + (-1)^2 = 1\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>For \(\alpha = -1\), \((x, y, z) = (1, 0, 0)\) and \((0, 0, 1)\) are both solutions, confirming infinitely many solutions. Thus, \(1 + \alpha + \alpha^2 = 1\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q47 - Counting 10-letter words with repetition constraint</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Words of length \(10\) are formed using the letters A, B, C, D, E, F, G, H, I, J. Let \(x\) be the number of such words where no letter is repeated; and let \(y\) be the number of such words where exactly one letter is repeated twice and no other letter is repeated. Then, \(\frac{y}{9x} =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Alphabet size \(= 10\) distinct letters (A through J); word length \(= 10\). \(x\) is the count with no repetition, and \(y\) is the count with exactly one letter appearing twice and all other chosen letters appearing once.</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Order of letters matters in a word.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Permutations of \(n\) objects where one object is repeated twice and the other \(n - 2\) are distinct: \(\frac{n!}{2!}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x\) (all \(10\) letters distinct):<br/>\[x = 10!\]<br/>For \(y\) (one letter repeated twice, \(8\) other distinct letters):<br/>1. Choose the letter to be repeated twice: \(\binom{10}{1} = 10\) ways.<br/>2. Choose \(8\) distinct letters from the remaining \(9\) letters: \(\binom{9}{8} = 9\) ways.<br/>3. Arrange these \(10\) letters (with one pair of identical letters): \(\frac{10!}{2!}\) ways.<br/>Multiplying these together:<br/>\[y = 10 \times 9 \times \frac{10!}{2} = 45 \times 10! = 45x\]<br/>Therefore:<br/>\[\frac{y}{9x} = \frac{45x}{9x} = 5\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, choose \(2\) positions for the repeated letter in \(\binom{10}{2} = 45\) ways, choose the repeated letter in \(10\) ways, and arrange \(8\) of the remaining \(9\) letters in \(P(9, 8) = 9!\) ways: \(y = 45 \times 10 \times 9! = 45 \cdot 10!\), giving \(\frac{y}{9x} = 5\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q48 - Smallest side of right triangle in arithmetic progression</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The sides of a right angled triangle are in arithmetic progression. If the triangle has area \(24\), then what is the length of its smallest side?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>The three side lengths of a right-angled triangle are in arithmetic progression (AP), and the area of the triangle is \(24\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the side lengths be \(a - d, a, a + d\) with \(a > d > 0\), so \(a - d\) is the smallest side and \(a + d\) is the hypotenuse.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Pythagoras' theorem: \((a - d)^2 + a^2 = (a + d)^2\).<br/>Area of a right-angled triangle: \(\text{Area} = \frac{1}{2}(\text{base})(\text{height})\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>From Pythagoras' theorem:<br/>\[a^2 = (a + d)^2 - (a - d)^2 = 4ad \implies a = 4d\]<br/>Thus, the three sides are \(3d, 4d, 5d\). Using the given area \(24\):<br/>\[\frac{1}{2}(3d)(4d) = 24 \implies 6d^2 = 24 \implies d^2 = 4 \implies d = 2\]<br/>Therefore, the smallest side is \(3d = 3(2) = 6\).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>The sides are \(6, 8, 10\), which form an AP with \(6^2 + 8^2 = 10^2\) and area \(\frac{1}{2}(6)(8) = 24\). Thus, the smallest side has length \(6\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q49 - Conic tangent matching at point (-1, 1)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.49, Q.50 and Q.51 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>Columns 1, 2 and 3 contain conics, equations of tangents to the conics and points of contact, respectively.</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+          <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+          <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+          <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+        </tbody>
+      </table>
+      <p>For \(a = \sqrt{2}\), if a tangent is drawn to a suitable conic (Column 1) at the point of contact \((-1, 1)\), then which of the following options is the only CORRECT combination for obtaining its equation?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Parameter \(a = \sqrt{2}\), point of contact \((-1, 1)\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The point of contact must lie on the conic, and the tangent equation must match the slope \(m\) at that point.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the circle \(x^2 + y^2 = a^2\), the tangent of slope \(m\) (with positive \(y\)-intercept) is \(y = mx + a\sqrt{m^2 + 1}\) with point of contact \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = -1, y = 1, a = \sqrt{2}\) into the circle \(x^2 + y^2 = a^2\):<br/>\[(-1)^2 + 1^2 = 2 = (\sqrt{2})^2\]<br/>So \((-1, 1)\) lies on the circle \(x^2 + y^2 = 2\). The tangent at \((-1, 1)\) is \(-x + y = 2\), i.e., \(y = x + 2\), which has slope \(m = 1\).<br/>Checking the matching tangent formula \(y = mx + a\sqrt{m^2 + 1}\) at \(m = 1, a = \sqrt{2}\):<br/>\[y = x + \sqrt{2}\sqrt{1 + 1} = x + 2\]<br/>Checking the matching point of contact \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\) at \(m = 1, a = \sqrt{2}\):<br/>\[\left(\frac{-\sqrt{2}}{\sqrt{2}}, \frac{\sqrt{2}}{\sqrt{2}}\right) = (-1, 1)\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the only correct combination is (I) (ii) (Q).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (i) (P)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(I) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (i) (P)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q50 - Conic tangent matching for line y = x + 8 at (8, 16)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.49, Q.50 and Q.51 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>Columns 1, 2 and 3 contain conics, equations of tangents to the conics and points of contact, respectively.</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+          <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+          <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+          <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+        </tbody>
+      </table>
+      <p>If a tangent to a suitable conic (Column 1) is found to be \(y = x + 8\) and its point of contact is \((8, 16)\), then which of the following options is the only CORRECT combination?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Tangent equation: \(y = x + 8\) (slope \(m = 1\)); point of contact: \((8, 16)\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Compare the slope-form tangent and point of contact formulas across the four conics in the table.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the parabola \(y^2 = 4ax\), the tangent of slope \(m\) is \(y = mx + \frac{a}{m}\) (i.e., \(my = m^2x + a\)) with point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \((8, 16)\) into \(y^2 = 4ax\):<br/>\[16^2 = 4a(8) \implies 256 = 32a \implies a = 8\]<br/>With \(a = 8\) and \(m = 1\):<br/>- The tangent equation \(my = m^2x + a\) becomes \(1 \cdot y = 1^2 x + 8 \implies y = x + 8\).<br/>- The point of contact \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\) becomes \(\left(\frac{8}{1}, \frac{16}{1}\right) = (8, 16)\).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the only correct combination is (III) (i) (P).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(I) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iv) (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(III) (i) (P)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (ii) (Q)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q51 - Conic tangent matching for ellipse at (sqrt(3), 1/2)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.49, Q.50 and Q.51 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>Columns 1, 2 and 3 contain conics, equations of tangents to the conics and points of contact, respectively.</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) \(x^2 + y^2 = a^2\)</td><td>(i) \(my = m^2x + a\)</td><td>(P) \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\)</td></tr>
+          <tr><td>(II) \(x^2 + a^2y^2 = a^2\)</td><td>(ii) \(y = mx + a\sqrt{m^2 + 1}\)</td><td>(Q) \(\left(\frac{-ma}{\sqrt{m^2 + 1}}, \frac{a}{\sqrt{m^2 + 1}}\right)\)</td></tr>
+          <tr><td>(III) \(y^2 = 4ax\)</td><td>(iii) \(y = mx + \sqrt{a^2m^2 - 1}\)</td><td>(R) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 + 1}}, \frac{1}{\sqrt{a^2m^2 + 1}}\right)\)</td></tr>
+          <tr><td>(IV) \(x^2 - a^2y^2 = a^2\)</td><td>(iv) \(y = mx + \sqrt{a^2m^2 + 1}\)</td><td>(S) \(\left(\frac{-a^2m}{\sqrt{a^2m^2 - 1}}, \frac{-1}{\sqrt{a^2m^2 - 1}}\right)\)</td></tr>
+        </tbody>
+      </table>
+      <p>The tangent to a suitable conic (Column 1) at \(\left(\sqrt{3}, \frac{1}{2}\right)\) is found to be \(\sqrt{3}x + 2y = 4\), then which of the following options is the only CORRECT combination?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Point of contact: \(\left(\sqrt{3}, \frac{1}{2}\right)\); tangent equation: \(\sqrt{3}x + 2y = 4\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rewrite the tangent in slope-intercept form: \(y = -\frac{\sqrt{3}}{2}x + 2\), so slope \(m = -\frac{\sqrt{3}}{2}\) and \(y\)-intercept \(c = 2\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the ellipse \(\frac{x^2}{a^2} + \frac{y^2}{1^2} = 1\) (i.e., \(x^2 + a^2 y^2 = a^2\)), the tangent of slope \(m\) (with positive \(y\)-intercept) is \(y = mx + \sqrt{a^2 m^2 + 1}\), with point of contact \(\left(\frac{-a^2 m}{\sqrt{a^2 m^2 + 1}}, \frac{1}{\sqrt{a^2 m^2 + 1}}\right)\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the \(y\)-intercept \(\sqrt{a^2 m^2 + 1} = 2\) with \(m = -\frac{\sqrt{3}}{2}\):<br/>\[a^2\left(\frac{3}{4}\right) + 1 = 4 \implies \frac{3}{4}a^2 = 3 \implies a^2 = 4\]<br/>Checking the point of contact \(\left(\sqrt{3}, \frac{1}{2}\right)\) on \(x^2 + a^2 y^2 = a^2\) with \(a^2 = 4\):<br/>\[(\sqrt{3})^2 + 4\left(\frac{1}{2}\right)^2 = 3 + 1 = 4 = a^2\]<br/>Checking the formula \(\left(\frac{-a^2 m}{\sqrt{a^2 m^2 + 1}}, \frac{1}{\sqrt{a^2 m^2 + 1}}\right)\) for \(a^2 = 4, m = -\frac{\sqrt{3}}{2}\):<br/>\[\left(\frac{-4(-\sqrt{3}/2)}{2}, \frac{1}{2}\right) = \left(\sqrt{3}, \frac{1}{2}\right)\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the only correct combination is (II) (iv) (R).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (iii) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (iv) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iii) (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(II) (iv) (R)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

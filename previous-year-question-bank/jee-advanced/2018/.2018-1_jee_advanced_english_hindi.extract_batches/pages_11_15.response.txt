@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION3_Q17 - Error propagation in dimensionless ratio</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>PARAGRAPH "A"</strong></p><p>If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation \(z = x/y\). If the errors in \(x\), \(y\) and \(z\) are \(\Delta x\), \(\Delta y\) and \(\Delta z\), respectively, then</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>The series expansion for \(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\), to first power in \(\Delta y/y\), is \(1 \mp (\Delta y/y)\). The relative errors in independent variables are always added. So the error in \(z\) will be</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>The above derivation makes the assumption that \(\Delta x/x \ll 1\), \(\Delta y/y \ll 1\). Therefore, the higher powers of these quantities are neglected.</p><p>Consider the ratio \(r = \frac{(1 - a)}{(1 + a)}\) to be determined by measuring a dimensionless quantity \(a\). If the error in the measurement of \(a\) is \(\Delta a\) (\(\Delta a/a \ll 1\)), then what is the error \(\Delta r\) in determining \(r\)?</p><hr/><p><strong>अनुच्छेद "A"</strong></p><p>यदि सभी स्वतंत्र राशियों में मापन त्रुटियाँ ज्ञात हों, तो किसी भी आश्रित राशि में त्रुटि ज्ञात करना संभव है। यह श्रेणी प्रसार का उपयोग करके तथा त्रुटि की प्रथम घात पर प्रसार को समाप्त करके किया जाता है। उदाहरण के लिए, संबंध \(z = x/y\) पर विचार कीजिए। यदि \(x\), \(y\) और \(z\) में त्रुटियाँ क्रमशः \(\Delta x\), \(\Delta y\) और \(\Delta z\) हैं, तो</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>\(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\) का \(\Delta y/y\) की प्रथम घात तक श्रेणी प्रसार \(1 \mp (\Delta y/y)\) है। स्वतंत्र चरों में आपेक्षिक त्रुटियाँ सदैव जोड़ी जाती हैं। अतः \(z\) में त्रुटि होगी</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>उपरोक्त व्युत्पत्ति में यह माना गया है कि \(\Delta x/x \ll 1\), \(\Delta y/y \ll 1\)। इसलिए, इन राशियों की उच्च घातों को नगण्य मान लिया जाता है।</p><p>एक विमाहीन राशि \(a\) को मापकर अनुपात \(r = \frac{(1 - a)}{(1 + a)}\) ज्ञात किया जाना है। यदि \(a\) के मापन में त्रुटि \(\Delta a\) (\(\Delta a/a \ll 1\)) है, तो \(r\) को ज्ञात करने में त्रुटि \(\Delta r\) क्या है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The dependent quantity is \(r = \frac{1 - a}{1 + a}\), where \(a\) is a dimensionless quantity with measurement error \(\Delta a\) satisfying \(\Delta a / a \ll 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(r\) depends on a single measured variable \(a\), the errors in the numerator \((1 - a)\) and denominator \((1 + a)\) are correlated (not independent). When \(a\) increases by \(\Delta a\), the numerator decreases by \(\Delta a\) while the denominator increases by \(\Delta a\), both acting to change \(r\) in the same direction.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using first-order series expansion for small \(\Delta a\):<br/>\[r(a \pm \Delta a) = \frac{1 - (a \pm \Delta a)}{1 + (a \pm \Delta a)}\]<br/>Equivalently, by differential approximation for a single-variable function, \(\Delta r = \left|\frac{dr}{da}\right|\Delta a\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(r(a + \Delta a)\) to first order in \(\Delta a\):<br/>\[r + \Delta r' = \frac{(1 - a) - \Delta a}{(1 + a) + \Delta a} = \frac{1 - a}{1 + a}\left(1 - \frac{\Delta a}{1 - a}\right)\left(1 + \frac{\Delta a}{1 + a}\right)^{-1}\]<br/>Truncating \(\left(1 + \frac{\Delta a}{1 + a}\right)^{-1} \approx 1 - \frac{\Delta a}{1 + a}\) and keeping terms up to first order in \(\Delta a\):<br/>\[r + \Delta r' \approx r\left(1 - \frac{\Delta a}{1 - a} - \frac{\Delta a}{1 + a}\right) = r - r\Delta a\left(\frac{(1 + a) + (1 - a)}{(1 - a)(1 + a)}\right)\]<br/>Taking the magnitude of the error \(\Delta r = |\Delta r'|\):<br/>\[\Delta r = \left(\frac{1 - a}{1 + a}\right)\frac{2\Delta a}{(1 - a)(1 + a)} = \frac{2\Delta a}{(1 + a)^2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking by differentiation: \(\frac{dr}{da} = \frac{(1 + a)(-1) - (1 - a)(1)}{(1 + a)^2} = -\frac{2}{(1 + a)^2}\), so \(\Delta r = \left|\frac{dr}{da}\right|\Delta a = \frac{2\Delta a}{(1 + a)^2}\). Thus, the error in determining \(r\) is \(\frac{2\Delta a}{(1 + a)^2}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>आश्रित राशि \(r = \frac{1 - a}{1 + a}\) है, जहाँ \(a\) एक विमाहीन राशि है जिसके मापन में त्रुटि \(\Delta a\) (\(\Delta a / a \ll 1\)) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(r\) केवल एक ही मापित चर \(a\) पर निर्भर करता है, अंश \((1 - a)\) और हर \((1 + a)\) की त्रुटियाँ स्वतंत्र नहीं हैं बल्कि परस्पर संबद्ध हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>लघु \(\Delta a\) के लिए प्रथम घात तक श्रेणी प्रसार या अवकलन सन्निकटन: \(\Delta r = \left|\frac{dr}{da}\right|\Delta a\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\Delta a\) की प्रथम घात तक प्रसार करने पर:<br/>\[r + \Delta r' = \frac{(1 - a) - \Delta a}{(1 + a) + \Delta a} \approx \frac{1 - a}{1 + a}\left(1 - \frac{\Delta a}{1 - a} - \frac{\Delta a}{1 + a}\right)\]<br/>त्रुटि का परिमाण लेने पर:<br/>\[\Delta r = \left(\frac{1 - a}{1 + a}\right)\Delta a\left(\frac{2}{(1 - a)(1 + a)}\right) = \frac{2\Delta a}{(1 + a)^2}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अवकलन से जाँच: \(\left|\frac{dr}{da}\right|\Delta a = \frac{2\Delta a}{(1 + a)^2}\)। अतः \(r\) को ज्ञात करने में त्रुटि \(\frac{2\Delta a}{(1 + a)^2}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\Delta a}{(1 + a)^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\Delta a}{(1 + a)^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2\Delta a}{(1 - a^2)}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2a\Delta a}{(1 - a^2)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:units-and-dimensions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION3_Q18 - Error in radioactive decay constant</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>PARAGRAPH "A"</strong></p><p>If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation \(z = x/y\). If the errors in \(x\), \(y\) and \(z\) are \(\Delta x\), \(\Delta y\) and \(\Delta z\), respectively, then</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>The series expansion for \(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\), to first power in \(\Delta y/y\), is \(1 \mp (\Delta y/y)\). The relative errors in independent variables are always added. So the error in \(z\) will be</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>The above derivation makes the assumption that \(\Delta x/x \ll 1\), \(\Delta y/y \ll 1\). Therefore, the higher powers of these quantities are neglected.</p><p>In an experiment the initial number of radioactive nuclei is \(3000\). It is found that \(1000 \pm 40\) nuclei decayed in the first \(1.0\text{ s}\). For \(|x| \ll 1\), \(\ln(1 + x) = x\) up to first power in \(x\). The error \(\Delta\lambda\), in the determination of the decay constant \(\lambda\), in \(\text{s}^{-1}\), is</p><hr/><p><strong>अनुच्छेद "A"</strong></p><p>यदि सभी स्वतंत्र राशियों में मापन त्रुटियाँ ज्ञात हों, तो किसी भी आश्रित राशि में त्रुटि ज्ञात करना संभव है। यह श्रेणी प्रसार का उपयोग करके तथा त्रुटि की प्रथम घात पर प्रसार को समाप्त करके किया जाता है। उदाहरण के लिए, संबंध \(z = x/y\) पर विचार कीजिए। यदि \(x\), \(y\) और \(z\) में त्रुटियाँ क्रमशः \(\Delta x\), \(\Delta y\) और \(\Delta z\) हैं, तो</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>\(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\) का \(\Delta y/y\) की प्रथम घात तक श्रेणी प्रसार \(1 \mp (\Delta y/y)\) है। स्वतंत्र चरों में आपेक्षिक त्रुटियाँ सदैव जोड़ी जाती हैं। अतः \(z\) में त्रुटि होगी</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>उपरोक्त व्युत्पत्ति में यह माना गया है कि \(\Delta x/x \ll 1\), \(\Delta y/y \ll 1\)। इसलिए, इन राशियों की उच्च घातों को नगण्य मान लिया जाता है।</p><p>एक प्रयोग में रेडियोसक्रिय नाभिकों की प्रारंभिक संख्या \(3000\) है। यह पाया जाता है कि पहले \(1.0\text{ s}\) में \(1000 \pm 40\) नाभिक क्षयित हुए। \(|x| \ll 1\) के लिए, \(x\) की प्रथम घात तक \(\ln(1 + x) = x\) है। क्षय नियतांक \(\lambda\) के निर्धारण में त्रुटि \(\Delta\lambda\), \(\text{s}^{-1}\) में, है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial number of nuclei \(N_0 = 3000\) (exact). Number of decayed nuclei in \(t = 1.0\text{ s}\) is \(N_d = 1000 \pm 40\), so \(\Delta N_d = 40\). Approximation given: \(\ln(1 + x) = x\) for \(|x| \ll 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The number of undecayed nuclei remaining after time \(t\) is \(N = N_0 - N_d\). Since \(N_0\) is fixed, the error in \(N\) has the same magnitude as the error in \(N_d\), i.e., \(\Delta N = \Delta N_d = 40\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Radioactive decay law: \(N = N_0 e^{-\lambda t} \implies \lambda = \frac{1}{t}\ln\left(\frac{N_0}{N}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The mean number of remaining nuclei at \(t = 1.0\text{ s}\) is:<br/>\[N = 3000 - 1000 = 2000\]<br/>With \(t = 1.0\text{ s}\), \(\lambda = \ln\left(\frac{N_0}{N}\right)\). Including the error \(\Delta N\):<br/>\[\lambda \pm \Delta\lambda = \ln\left(\frac{N_0}{N \mp \Delta N}\right) = \ln\left(\frac{N_0}{N}\right) - \ln\left(1 \mp \frac{\Delta N}{N}\right)\]<br/>Using \(\ln(1 + x) \approx x\) for \(|x| \ll 1\):<br/>\[\Delta\lambda = \frac{\Delta N}{N} = \frac{40}{2000} = 0.02\text{ s}^{-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the condition: \(\frac{\Delta N}{N} = 0.02 \ll 1\), so the first-order approximation is valid. Thus, the error \(\Delta\lambda\) is \(0.02\text{ s}^{-1}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>नाभिकों की प्रारंभिक संख्या \(N_0 = 3000\)। \(t = 1.0\text{ s}\) में क्षयित नाभिकों की संख्या \(N_d = 1000 \pm 40\) है, अतः \(\Delta N_d = 40\)। \(|x| \ll 1\) के लिए \(\ln(1 + x) = x\) दिया गया है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>शेष नाभिकों की संख्या \(N = N_0 - N_d\) है। चूँकि \(N_0\) नियत है, \(N\) में त्रुटि का परिमाण \(\Delta N = \Delta N_d = 40\) होगा।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>रेडियोसक्रिय क्षय नियम: \(N = N_0 e^{-\lambda t} \implies \lambda = \frac{1}{t}\ln\left(\frac{N_0}{N}\right)\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(t = 1.0\text{ s}\) पर शेष नाभिकों की संख्या \(N = 3000 - 1000 = 2000\)।<br/>त्रुटि \(\Delta N\) के साथ:<br/>\[\lambda \pm \Delta\lambda = \ln\left(\frac{N_0}{N \mp \Delta N}\right) = \ln\left(\frac{N_0}{N}\right) - \ln\left(1 \mp \frac{\Delta N}{N}\right)\]<br/>\(\ln(1 + x) \approx x\) का उपयोग करने पर:<br/>\[\Delta\lambda = \frac{\Delta N}{N} = \frac{40}{2000} = 0.02\text{ s}^{-1}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः क्षय नियतांक में त्रुटि \(\Delta\lambda = 0.02\text{ s}^{-1}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.04\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.03\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.02\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.01\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q01 - Nitrogen gas generation by thermal decomposition</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The compound(s) which generate(s) \(\text{N}_2\) gas upon thermal decomposition below \(300^\circ\text{C}\) is (are)</p><hr/><p>वे यौगिक जो \(300^\circ\text{C}\) से कम ताप पर ऊष्मीय अपघटन से \(\text{N}_2\) गैस उत्पन्न करते हैं, हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Thermal decomposition of nitrogen-containing inorganic salts yields different nitrogen-containing products depending on the oxidation state of nitrogen in the cation/anion and the thermal stability of the lattice.</p><p><strong>Step 2: Evaluation of Each Compound</strong><br/>- Ammonium nitrate (\(\text{NH}_4\text{NO}_3\)) decomposes around \(200\text{–}250^\circ\text{C}\) to give nitrous oxide and water, not \(\text{N}_2\):<br/>\[\text{NH}_4\text{NO}_3 \xrightarrow{\Delta} \text{N}_2\text{O} + 2\text{H}_2\text{O}\]<br/>- Ammonium dichromate (\((\text{NH}_4)_2\text{Cr}_2\text{O}_7\)) undergoes exothermic thermal decomposition around \(180^\circ\text{C}\) (below \(300^\circ\text{C}\)) to produce nitrogen gas:<br/>\[(\text{NH}_4)_2\text{Cr}_2\text{O}_7 \xrightarrow{\Delta} \text{N}_2\uparrow + \text{Cr}_2\text{O}_3 + 4\text{H}_2\text{O}\]<br/>- Barium azide (\(\text{Ba}(\text{N}_3)_2\)) decomposes smoothly around \(120\text{–}180^\circ\text{C}\) (below \(300^\circ\text{C}\)) to yield very pure nitrogen gas:<br/>\[\text{Ba}(\text{N}_3)_2 \xrightarrow{\Delta} \text{Ba} + 3\text{N}_2\uparrow\]<br/>- Magnesium nitride (\(\text{Mg}_3\text{N}_2\)) is an ionic nitride with high lattice energy and is thermally stable well above \(300^\circ\text{C}\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the compounds that generate \(\text{N}_2\) gas upon thermal decomposition below \(300^\circ\text{C}\) are \((\text{NH}_4)_2\text{Cr}_2\text{O}_7\) and \(\text{Ba}(\text{N}_3)_2\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>नाइट्रोजन युक्त अकार्बनिक लवणों का ऊष्मीय अपघटन नाइट्रोजन की ऑक्सीकरण अवस्था और क्रिस्टल जालक के ऊष्मीय स्थायित्व के आधार पर भिन्न उत्पाद देता है।</p><p><strong>चरण 2: प्रत्येक यौगिक का मूल्यांकन</strong><br/>- अमोनियम नाइट्रेट (\(\text{NH}_4\text{NO}_3\)) \(200\text{–}250^\circ\text{C}\) पर अपघटित होकर \(\text{N}_2\text{O}\) और जल देता है, \(\text{N}_2\) नहीं।<br/>- अमोनियम डाइक्रोमेट (\((\text{NH}_4)_2\text{Cr}_2\text{O}_7\)) लगभग \(180^\circ\text{C}\) (\(300^\circ\text{C}\) से कम) पर अपघटित होकर \(\text{N}_2\) गैस देता है:<br/>\[(\text{NH}_4)_2\text{Cr}_2\text{O}_7 \xrightarrow{\Delta} \text{N}_2\uparrow + \text{Cr}_2\text{O}_3 + 4\text{H}_2\text{O}\]<br/>- बेरियम ऐज़ाइड (\(\text{Ba}(\text{N}_3)_2\)) लगभग \(120\text{–}180^\circ\text{C}\) (\(300^\circ\text{C}\) से कम) पर अपघटित होकर शुद्ध \(\text{N}_2\) गैस देता है:<br/>\[\text{Ba}(\text{N}_3)_2 \xrightarrow{\Delta} \text{Ba} + 3\text{N}_2\uparrow\]<br/>- मैग्नीशियम नाइट्राइड (\(\text{Mg}_3\text{N}_2\)) \(300^\circ\text{C}\) से नीचे अपघटित नहीं होता।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः \(300^\circ\text{C}\) से कम ताप पर ऊष्मीय अपघटन से \(\text{N}_2\) गैस उत्पन्न करने वाले यौगिक \((\text{NH}_4)_2\text{Cr}_2\text{O}_7\) तथा \(\text{Ba}(\text{N}_3)_2\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\text{NH}_4\text{NO}_3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((\text{NH}_4)_2\text{Cr}_2\text{O}_7\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{Ba}(\text{N}_3)_2\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\text{Mg}_3\text{N}_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q02 - Properties of binary transition metal carbonyls</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The correct statement(s) regarding the binary transition metal carbonyl compounds is (are) (Atomic numbers: \(\text{Fe} = 26\), \(\text{Ni} = 28\))</p><hr/><p>द्विअंगी संक्रमण धातु कार्बोनिल यौगिकों के संबंध में सही कथन है (हैं) (परमाणु संख्या: \(\text{Fe} = 26\), \(\text{Ni} = 28\))</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Binary transition metal carbonyls obey the 18-electron rule and feature synergic \(\sigma\)-donation and \(\pi\)-backbonding between the metal \(d\)-orbitals and the \(\pi^*\) antibonding orbitals of \(\text{CO}\).</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>- For \(\text{Fe(CO)}_5\): \(\text{Fe}\) (\(Z=26\)) has \(8\) valence electrons, plus \(5 \times 2 = 10\) electrons from five \(\text{CO}\) ligands, giving \(18\) valence shell electrons (not \(16\)). Similarly, for \(\text{Ni(CO)}_4\): \(\text{Ni}\) (\(Z=28\)) has \(10\) valence electrons, plus \(4 \times 2 = 8\) electrons, giving \(18\) valence shell electrons.<br/>- \(\text{CO}\) is a strong-field ligand causing large crystal field splitting (\(\Delta\)), so metal carbonyls are predominantly low-spin complexes.<br/>- When the oxidation state of the metal is lowered (more negative charge or higher electron density on the metal), \(\pi\)-backbonding from the filled metal \(d\)-orbitals into the empty \(\pi^*\) orbital of \(\text{CO}\) increases. This increases the \(\text{M–C}\) bond order, strengthening the metal–carbon bond.<br/>- Conversely, when the oxidation state of the metal is increased, \(\pi\)-backbonding decreases, so less electron density enters the \(\pi^*\) antibonding orbital of \(\text{CO}\); thus, the carbonyl \(\text{C–O}\) bond strengthens rather than weakens.</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the correct statements are that these compounds are predominantly low spin in nature, and that the metal–carbon bond strengthens when the oxidation state of the metal is lowered.</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>द्विअंगी संक्रमण धातु कार्बोनिल \(18\)-इलेक्ट्रॉन नियम का पालन करते हैं तथा इनमें धातु और \(\text{CO}\) के बीच सहक्रियात्मक आबंधन (\(\sigma\)-दान और \(\pi\)-पश्चआबंधन) होता है।</p><p><strong>चरण 2: प्रत्येक कथन का मूल्यांकन</strong><br/>- \(\text{Fe(CO)}_5\) (\(8 + 10 = 18\)) और \(\text{Ni(CO)}_4\) (\(10 + 8 = 18\)) दोनों में धातु केन्द्र पर \(18\) संयोजी कोश इलेक्ट्रॉन होते हैं, \(16\) नहीं।<br/>- \(\text{CO}\) एक प्रबल क्षेत्र लिगैंड है, अतः धातु कार्बोनिल मुख्यतः निम्न चक्रण (low spin) प्रकृति के होते हैं।<br/>- जब धातु की ऑक्सीकरण अवस्था कम होती है, तो धातु पर इलेक्ट्रॉन घनत्व बढ़ता है और \(\text{CO}\) के \(\pi^*\) कक्षक में \(\pi\)-पश्चआबंधन बढ़ता है, जिससे धातु–कार्बन बंध मजबूत होता है।<br/>- जब धातु की ऑक्सीकरण अवस्था बढ़ती है, तो \(\pi\)-पश्चआबंधन घटता है और \(\text{C–O}\) बंध मजबूत होता है, दुर्बल नहीं।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः सही कथन हैं कि ये मुख्यतः निम्न चक्रण प्रकृति के होते हैं तथा धातु की ऑक्सीकरण अवस्था कम होने पर धातु–कार्बन बंध मजबूत होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>Total number of valence shell electrons at metal centre in \(\text{Fe(CO)}_5\) or \(\text{Ni(CO)}_4\) is \(16\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>These are predominantly low spin in nature</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Metal–carbon bond strengthens when the oxidation state of the metal is lowered</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The carbonyl \(\text{C–O}\) bond weakens when the oxidation state of the metal is increased</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:coordination-compounds</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q03 - Trends in group 15 element compounds</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Based on the compounds of group 15 elements, the correct statement(s) is (are)</p><hr/><p>वर्ग 15 के तत्वों के यौगिकों के आधार पर, सही कथन है (हैं)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Periodic trends down group 15 (\(\text{N}, \text{P}, \text{As}, \text{Sb}, \text{Bi}\)) govern metallic/basic character, ionic versus covalent character (Fajans' rules), intermolecular hydrogen bonding, and bond dissociation enthalpies.</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>- Metallic character increases down the group, so the basicity of oxides increases from \(\text{N}\) to \(\text{Bi}\). Thus, \(\text{Bi}_2\text{O}_5\) is more basic than \(\text{N}_2\text{O}_5\) (which is strongly acidic).<br/>- Because \(\text{N}\) is small and highly electronegative with high polarizing power compared to \(\text{Bi}^{3+}\), \(\text{NF}_3\) is covalent whereas \(\text{BiF}_3\) is predominantly ionic. Thus, \(\text{NF}_3\) is more covalent than \(\text{BiF}_3\).<br/>- \(\text{NH}_3\) molecules exhibit strong intermolecular hydrogen bonding, whereas \(\text{PH}_3\) lacks hydrogen bonding and has only weak van der Waals forces. Consequently, \(\text{PH}_3\) boils at a much lower temperature than \(\text{NH}_3\).<br/>- Due to the small atomic size of nitrogen, the lone pairs on adjacent nitrogen atoms experience strong interelectronic repulsion, making the \(\text{N–N}\) single bond (\(\approx 159\text{ kJ mol}^{-1}\)) weaker than the \(\text{P–P}\) single bond (\(\approx 213\text{ kJ mol}^{-1}\)).</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the correct statements are that \(\text{Bi}_2\text{O}_5\) is more basic than \(\text{N}_2\text{O}_5\), \(\text{NF}_3\) is more covalent than \(\text{BiF}_3\), and \(\text{PH}_3\) boils at a lower temperature than \(\text{NH}_3\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>वर्ग 15 में नीचे जाने पर धात्विक गुण, आयनिक/सहसंयोजक प्रकृति, हाइड्रोजन आबंधन और एकल बंध ऊर्जा में आवर्ती प्रवृत्तियाँ देखी जाती हैं।</p><p><strong>चरण 2: प्रत्येक कथन का मूल्यांकन</strong><br/>- वर्ग में नीचे जाने पर ऑक्साइडों की क्षारीयता बढ़ती है, अतः \(\text{Bi}_2\text{O}_5\), \(\text{N}_2\text{O}_5\) से अधिक क्षारीय है।<br/>- \(\text{NF}_3\) सहसंयोजक है जबकि \(\text{BiF}_3\) आयनिक प्रकृति का है, अतः \(\text{NF}_3\), \(\text{BiF}_3\) से अधिक सहसंयोजक है।<br/>- \(\text{NH}_3\) में अंतरा-आण्विक हाइड्रोजन आबंधन होता है जबकि \(\text{PH}_3\) में नहीं, अतः \(\text{PH}_3\), \(\text{NH}_3\) से कम ताप पर उबलता है।<br/>- छोटे आकार के कारण \(\text{N}\) पर एकाकी इलेक्ट्रॉन युग्मों के बीच प्रतिकर्षण अधिक होता है, जिससे \(\text{N–N}\) एकल बंध \(\text{P–P}\) एकल बंध से दुर्बल होता है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः सही कथन हैं: \(\text{Bi}_2\text{O}_5\), \(\text{N}_2\text{O}_5\) से अधिक क्षारीय है; \(\text{NF}_3\), \(\text{BiF}_3\) से अधिक सहसंयोजक है; तथा \(\text{PH}_3\), \(\text{NH}_3\) से कम ताप पर उबलता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\text{Bi}_2\text{O}_5\) is more basic than \(\text{N}_2\text{O}_5\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\text{NF}_3\) is more covalent than \(\text{BiF}_3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\text{PH}_3\) boils at lower temperature than \(\text{NH}_3\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The \(\text{N–N}\) single bond is stronger than the \(\text{P–P}\) single bond</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q04 - Stereochemistry of SN2 reaction sequence</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In the following reaction sequence, the correct structure(s) of \(\text{X}\) is (are)</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Reaction sequence converting alcohol X via PBr3, NaI in acetone, and NaN3 in DMF to enantiomerically pure trans-1-azido-3-methylcyclopentane" /></p><hr/><p>निम्नलिखित अभिक्रिया अनुक्रम में, \(\text{X}\) की सही संरचना (संरचनाएँ) है (हैं)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each step in the three-step sequence proceeds via an \(\text{S}_\text{N}2\) mechanism with complete inversion of configuration at the stereocentre bearing the leaving group.</p><p><strong>Step 2: Step-by-Step Stereochemical Analysis</strong><br/>1. \(\text{X}\) (an alcohol) reacts with \(\text{PBr}_3\) in \(\text{Et}_2\text{O}\) to form an alkyl bromide with <strong>inversion</strong> of configuration.<br/>2. The alkyl bromide undergoes a Finkelstein reaction with \(\text{NaI}\) in acetone (\(\text{Me}_2\text{CO}\)) to form an alkyl iodide with a second <strong>inversion</strong> of configuration.<br/>3. The alkyl iodide reacts with \(\text{NaN}_3\) in \(\text{DMF}\) (\(\text{HCONMe}_2\)) to form the alkyl azide with a third <strong>inversion</strong> of configuration.<br/>Three consecutive inversions result in a <strong>net inversion</strong> of configuration at the \(\text{C–OH}\) stereocentre, while the configuration at the methyl-bearing carbon remains unchanged.<br/>Since the final product is enantiomerically pure <em>trans</em>-3-methylcyclopentyl azide (with \(\text{Me}\) on a wedge at the top-left carbon and \(\text{N}_3\) on a dash at the top-right carbon), the starting alcohol \(\text{X}\) must have \(\text{Me}\) on a wedge at the top-left carbon and \(\text{OH}\) on a wedge at the top-right carbon (<em>cis</em> stereoisomer in that orientation).<br/>Note that rotating the <em>cis</em> isomer upside-down in the plane of the page swaps the positions of \(\text{Me}\) and \(\text{OH}\), yielding its enantiomer, which would give the opposite enantiomer of the product.</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the only correct structure of \(\text{X}\) is the <em>cis</em>-3-methylcyclopentanol having both \(\text{Me}\) (top-left) and \(\text{OH}\) (top-right) on wedges.</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>इस तीन-चरणीय अनुक्रम का प्रत्येक चरण \(\text{S}_\text{N}2\) क्रियाविधि द्वारा विन्यास के पूर्ण प्रतिलोमन (inversion) के साथ होता है।</p><p><strong>चरण 2: चरण-दर-चरण त्रिविम-रासायनिक विश्लेषण</strong><br/>1. \(\text{PBr}_3, \text{Et}_2\text{O}\) के साथ ऐल्कोहॉल \(\text{X}\) प्रतिलोमन द्वारा ऐल्किल ब्रोमाइड बनाता है।<br/>2. \(\text{NaI}, \text{Me}_2\text{CO}\) के साथ दूसरा प्रतिलोमन होता है।<br/>3. \(\text{NaN}_3, \text{HCONMe}_2\) के साथ तीसरा प्रतिलोमन होकर ऐज़ाइड बनता है।<br/>लगातार तीन प्रतिलोमनों का कुल परिणाम \(\text{C–OH}\) कार्बन पर <strong>शुद्ध प्रतिलोमन</strong> होता है, जबकि \(\text{Me}\) समूह वाले कार्बन का विन्यास अपरिवर्तित रहता है।<br/>चूँकि अंतिम उत्पाद में \(\text{Me}\) (ऊपर-बाएँ) वेज पर और \(\text{N}_3\) (ऊपर-दाएँ) डैश पर है, अतः प्रारंभिक ऐल्कोहॉल \(\text{X}\) में \(\text{Me}\) (ऊपर-बाएँ) और \(\text{OH}\) (ऊपर-दाएँ) दोनों वेज पर होने चाहिए।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः \(\text{X}\) की सही संरचना वही सिस-समावयवी है जिसमें ऊपर-बाएँ \(\text{Me}\) तथा ऊपर-दाएँ \(\text{OH}\) दोनों वेज पर हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="trans-3-methylcyclopentanol with Me on wedge (top-left) and OH on dash (top-right)" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="cis-3-methylcyclopentanol with Me on wedge (top-left) and OH on wedge (top-right)" /></p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="trans-3-methylcyclopentanol with Me on wedge (bottom-left) and OH on dash (bottom-right)" /></p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="cis-3-methylcyclopentanol with Me on wedge (bottom-left) and OH on wedge (bottom-right)" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:haloalkanes-and-haloarenes</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q05 - Synthesis of 1,3,5-trimethylbenzene</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The reaction(s) leading to the formation of \(1,3,5\)-trimethylbenzene is (are)</p><hr/><p>\(1,3,5\)-ट्राइमेथिलबेंजीन के निर्माण वाली अभिक्रिया (अभिक्रियाएँ) है (हैं)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>\(1,3,5\)-Trimethylbenzene (mesitylene) can be synthesized via acid-catalyzed trimerization (aldol condensation/cyclization) of acetone, cyclic trimerization of propyne, or Clemmensen reduction of benzene-\(1,3,5\)-tricarbaldehyde.</p><p><strong>Step 2: Evaluation of Each Reaction</strong><br/>1. Heating acetone with concentrated \(\text{H}_2\text{SO}_4\) undergoes self-condensation and cyclization to yield \(1,3,5\)-trimethylbenzene (mesitylene).<br/>2. Passing propyne (\(\text{CH}_3\text{–C}\equiv\text{CH}\)) through a heated iron tube at \(873\text{ K}\) causes cyclic trimerization to form \(1,3,5\)-trimethylbenzene.<br/>3. Treating \(1,3,5\)-triacetylbenzene with \(\text{Br}_2/\text{NaOH}\) followed by \(\text{H}_3\text{O}^+\) (haloform reaction) yields benzene-\(1,3,5\)-tricarboxylic acid, which upon heating with sodalime undergoes complete decarboxylation to give <strong>benzene</strong>, not \(1,3,5\)-trimethylbenzene.<br/>4. Treating benzene-\(1,3,5\)-tricarbaldehyde with \(\text{Zn/Hg}\) and \(\text{HCl}\) (Clemmensen reduction) reduces all three \(-\text{CHO}\) groups to \(-\text{CH}_3\) groups, yielding \(1,3,5\)-trimethylbenzene.</p><p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the reactions leading to \(1,3,5\)-trimethylbenzene are acetone with conc. \(\text{H}_2\text{SO}_4\) on heating, propyne in a heated iron tube at \(873\text{ K}\), and benzene-\(1,3,5\)-tricarbaldehyde with \(\text{Zn/Hg}, \text{HCl}\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>\(1,3,5\)-ट्राइमेथिलबेंजीन (मेसिटिलीन) का संश्लेषण ऐसीटोन के अम्ल-उत्प्रेरित त्रिलकीकरण, प्रोपाइन के चक्रीय त्रिलकीकरण या बेंजीन-\(1,3,5\)-ट्राइकार्बल्डिहाइड के क्लीमेंसन अपचयन द्वारा किया जा सकता है।</p><p><strong>चरण 2: प्रत्येक अभिक्रिया का मूल्यांकन</strong><br/>1. ऐसीटोन को सांद्र \(\text{H}_2\text{SO}_4\) के साथ गर्म करने पर संघनन एवं चक्रीकरण द्वारा \(1,3,5\)-ट्राइमेथिलबेंजीन प्राप्त होता है।<br/>2. प्रोपाइन को \(873\text{ K}\) पर तप्त लोहे की नली से गुजारने पर चक्रीय त्रिलकीकरण द्वारा \(1,3,5\)-ट्राइमेथिलबेंजीन बनता है।<br/>3. \(1,3,5\)-ट्राइऐसीटिलबेंजीन की \(\text{Br}_2/\text{NaOH}\), \(\text{H}_3\text{O}^+\) और सोडा लाइम से अभिक्रिया कराने पर हैलोफॉर्म एवं विकार्बोक्सिलीकरण द्वारा <strong>बेंजीन</strong> प्राप्त होता है, \(1,3,5\)-ट्राइमेथिलबेंजीन नहीं।<br/>4. बेंजीन-\(1,3,5\)-ट्राइकार्बल्डिहाइड का \(\text{Zn/Hg}, \text{HCl}\) द्वारा क्लीमेंसन अपचयन तीनों \(-\text{CHO}\) समूहों को \(-\text{CH}_3\) में बदलकर \(1,3,5\)-ट्राइमेथिलबेंजीन देता है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>अतः ऐसीटोन + सांद्र \(\text{H}_2\text{SO}_4, \Delta\); प्रोपाइन + तप्त लोहे की नली (\(873\text{ K}\)); तथा बेंजीन-\(1,3,5\)-ट्राइकार्बल्डिहाइड + \(\text{Zn/Hg}, \text{HCl}\) वाली अभिक्रियाएँ \(1,3,5\)-ट्राइमेथिलबेंजीन बनाती हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Acetone treated with concentrated H2SO4 and heat" /></p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Propyne passed through a heated iron tube at 873 K" /></p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="1,3,5-triacetylbenzene treated with Br2/NaOH, H3O+, and sodalime with heat" /></p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Benzene-1,3,5-tricarbaldehyde treated with Zn/Hg and HCl" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:hydrocarbons</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

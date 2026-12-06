@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION3_Q15 - Distance of block in rotating disc slot</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> A frame of reference that is accelerated with respect to an inertial frame of reference is called a non-inertial frame of reference. A coordinate system fixed on a circular disc rotating about a fixed axis with a constant angular velocity \(\omega\) is an example of a non-inertial frame of reference. The relationship between the force \(\vec{F}_{\mathrm{rot}}\) experienced by a particle of mass \(m\) moving on the rotating disc and the force \(\vec{F}_{\mathrm{in}}\) experienced by the particle in an inertial frame of reference is</p>
+\[\vec{F}_{\mathrm{rot}} = \vec{F}_{\mathrm{in}} + 2m(\vec{v}_{\mathrm{rot}} \times \vec{\omega}) + m(\vec{\omega} \times \vec{r}) \times \vec{\omega},\]
+<p>where \(\vec{v}_{\mathrm{rot}}\) is the velocity of the particle in the rotating frame of reference and \(\vec{r}\) is the position vector of the particle with respect to the centre of the disc.</p>
+<p>Now consider a smooth slot along a diameter of a disc of radius \(R\) rotating counter-clockwise with a constant angular speed \(\omega\) about its vertical axis through its center. We assign a coordinate system with the origin at the center of the disc, the \(x\)-axis along the slot, the \(y\)-axis perpendicular to the slot and the \(z\)-axis along the rotation axis (\(\vec{\omega} = \omega \hat{k}\)). A small block of mass \(m\) is gently placed in the slot at \(\vec{r} = (R/2)\hat{i}\) at \(t = 0\) and is constrained to move only along the slot.</p>
+<p><img src="@@PLUGINFILE@@/img-9.jpeg" /></p>
+<p>The distance \(r\) of the block at time \(t\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Angular velocity of the disc: \(\vec{\omega} = \omega \hat{k}\). The slot is smooth and lies along the \(x\)-axis of the rotating frame. Initial position at \(t = 0\): \(\vec{r}(0) = \frac{R}{2}\hat{i}\). Initial velocity in the rotating frame (block gently placed): \(\vec{v}_{\mathrm{rot}}(0) = \vec{0}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block is constrained to move only along the \(x\)-axis, so \(\vec{r} = r\hat{i}\) and \(\vec{v}_{\mathrm{rot}} = \dot{r}\hat{i}\). Since the slot is smooth, the normal reaction from the slot walls has no \(x\)-component.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of motion in the rotating frame:
+\[m\vec{a}_{\mathrm{rot}} = \vec{F}_{\mathrm{in}} + 2m(\vec{v}_{\mathrm{rot}} \times \vec{\omega}) + m(\vec{\omega} \times \vec{r}) \times \vec{\omega}\]
+Here, \(\vec{F}_{\mathrm{in}} = \vec{N} + m\vec{g}\), where \(\vec{N} = N_y\hat{j} + N_z\hat{k}\) is perpendicular to the \(x\)-axis.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the pseudo-force terms:
+1. Centrifugal force:
+\[m(\vec{\omega} \times \vec{r}) \times \vec{\omega} = m(\omega\hat{k} \times r\hat{i}) \times \omega\hat{k} = m(\omega r \hat{j}) \times \omega\hat{k} = m\omega^2 r \hat{i}\]
+2. Coriolis force:
+\[2m(\vec{v}_{\mathrm{rot}} \times \vec{\omega}) = 2m(\dot{r}\hat{i} \times \omega\hat{k}) = -2m\omega\dot{r}\hat{j}\]
+Taking the \(x\)-component of the equation of motion:
+\[m\ddot{r} = m\omega^2 r \implies \ddot{r} - \omega^2 r = 0\]
+The general solution to this linear differential equation is:
+\[r(t) = A e^{\omega t} + B e^{-\omega t}\]
+Applying the initial conditions at \(t = 0\):
+\[r(0) = A + B = \frac{R}{2}\]
+\[\dot{r}(0) = \omega(A - B) = 0 \implies A = B\]
+Thus, \(A = B = \frac{R}{4}\), giving:
+\[r(t) = \frac{R}{4}\left(e^{\omega t} + e^{-\omega t}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(r(0) = \frac{R}{4}(1 + 1) = \frac{R}{2}\) and \(\dot{r}(0) = 0\), satisfying both initial conditions. Thus, the distance \(r\) of the block at time \(t\) is \(\frac{R}{4}(e^{\omega t} + e^{-\omega t})\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{R}{4}(e^{\omega t} + e^{-\omega t})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{R}{2}\cos\omega t\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{R}{4}(e^{2\omega t} + e^{-2\omega t})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{R}{2}\cos 2\omega t\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:non-inertial-frames</text></tag>
+      <tag><text>chapter:laws-of-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION3_Q16 - Net reaction of rotating disc on block</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> A frame of reference that is accelerated with respect to an inertial frame of reference is called a non-inertial frame of reference. A coordinate system fixed on a circular disc rotating about a fixed axis with a constant angular velocity \(\omega\) is an example of a non-inertial frame of reference. The relationship between the force \(\vec{F}_{\mathrm{rot}}\) experienced by a particle of mass \(m\) moving on the rotating disc and the force \(\vec{F}_{\mathrm{in}}\) experienced by the particle in an inertial frame of reference is</p>
+\[\vec{F}_{\mathrm{rot}} = \vec{F}_{\mathrm{in}} + 2m(\vec{v}_{\mathrm{rot}} \times \vec{\omega}) + m(\vec{\omega} \times \vec{r}) \times \vec{\omega},\]
+<p>where \(\vec{v}_{\mathrm{rot}}\) is the velocity of the particle in the rotating frame of reference and \(\vec{r}\) is the position vector of the particle with respect to the centre of the disc.</p>
+<p>Now consider a smooth slot along a diameter of a disc of radius \(R\) rotating counter-clockwise with a constant angular speed \(\omega\) about its vertical axis through its center. We assign a coordinate system with the origin at the center of the disc, the \(x\)-axis along the slot, the \(y\)-axis perpendicular to the slot and the \(z\)-axis along the rotation axis (\(\vec{\omega} = \omega \hat{k}\)). A small block of mass \(m\) is gently placed in the slot at \(\vec{r} = (R/2)\hat{i}\) at \(t = 0\) and is constrained to move only along the slot.</p>
+<p><img src="@@PLUGINFILE@@/img-9.jpeg" /></p>
+<p>The net reaction of the disc on the block is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the rotating disc setup, \(\vec{\omega} = \omega \hat{k}\), the block moves along the \(x\)-axis with \(r(t) = \frac{R}{4}(e^{\omega t} + e^{-\omega t})\), and gravity acts along \(-\hat{k}\) with weight \(-mg\hat{k}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block has zero acceleration along both the \(y\)-axis and the \(z\)-axis in the rotating frame because it is constrained to the slot on the horizontal disc (\(a_y = 0, a_z = 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In the rotating frame:
+\[m\vec{a}_{\mathrm{rot}} = \vec{N} + m\vec{g} + 2m(\vec{v}_{\mathrm{rot}} \times \vec{\omega}) + m(\vec{\omega} \times \vec{r}) \times \vec{\omega}\]
+where \(\vec{N} = N_y\hat{j} + N_z\hat{k}\) is the net reaction of the disc on the block.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(r(t) = \frac{R}{4}(e^{\omega t} + e^{-\omega t})\) with respect to \(t\) to get the radial speed in the rotating frame:
+\[\dot{r}(t) = \frac{R\omega}{4}\left(e^{\omega t} - e^{-\omega t}\right)\]
+The Coriolis force is:
+\[2m(\vec{v}_{\mathrm{rot}} \times \vec{\omega}) = 2m(\dot{r}\hat{i} \times \omega\hat{k}) = -2m\omega\dot{r}\hat{j}\]
+For equilibrium along the \(y\)-axis in the rotating frame (\(a_y = 0\)):
+\[N_y - 2m\omega\dot{r} = 0 \implies N_y = 2m\omega \left[ \frac{R\omega}{4}\left(e^{\omega t} - e^{-\omega t}\right) \right] = \frac{1}{2} m \omega^2 R \left(e^{\omega t} - e^{-\omega t}\right)\]
+For equilibrium along the \(z\)-axis (\(a_z = 0\)):
+\[N_z - mg = 0 \implies N_z = mg\]
+Combining both components, the net reaction of the disc on the block is:
+\[\vec{N} = \frac{1}{2} m \omega^2 R \left(e^{\omega t} - e^{-\omega t}\right)\hat{j} + mg\hat{k}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(\dot{r}(0) = 0\), so \(N_y(0) = 0\) and \(\vec{N}(0) = mg\hat{k}\), as expected for a block initially at rest relative to the slot. Thus, the net reaction is \(\frac{1}{2}m\omega^2 R(e^{\omega t} - e^{-\omega t})\hat{j} + mg\hat{k}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}m\omega^2 R(e^{2\omega t} - e^{-2\omega t})\hat{j} + mg\hat{k}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}m\omega^2 R(e^{\omega t} - e^{-\omega t})\hat{j} + mg\hat{k}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-m\omega^2 R \cos \omega t \hat{j} - mg\hat{k}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(m\omega^2 R \sin \omega t \hat{j} - mg\hat{k}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:non-inertial-frames</text></tag>
+      <tag><text>chapter:laws-of-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION3_Q17 - Motion of conducting balls between charged plates</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Consider an evacuated cylindrical chamber of height \(h\) having rigid conducting plates at the ends and an insulating curved surface as shown in the figure. A number of spherical balls made of a light weight and soft material and coated with a conducting material are placed on the bottom plate. The balls have a radius \(r \ll h\). Now a high voltage source (HV) is connected across the conducting plates such that the bottom plate is at \(+V_0\) and the top plate at \(-V_0\). Due to their conducting surface, the balls will get charged, will become equipotential with the plate and are repelled by it. The balls will eventually collide with the top plate, where the coefficient of restitution can be taken to be zero due to the soft nature of the material of the balls. The electric field in the chamber can be considered to be that of a parallel plate capacitor. Assume that there are no collisions between the balls and the interaction between them is negligible. (Ignore gravity)</p>
+<p><img src="@@PLUGINFILE@@/img-10.jpeg" /></p>
+<p>Which one of the following statements is correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>When a conducting sphere touches a charged conducting plate, charge transfers until the sphere and plate reach the same electric potential. An electrostatic force \(\vec{F} = q\vec{E}\) acts on the charged ball in the uniform electric field between the plates.</p>
+<p><strong>Step 2: Evaluation of the Motion</strong><br/>1. On the bottom plate (at \(+V_0\)), each ball acquires a positive charge \(+q\) and is repelled upward by the bottom plate (and attracted toward the top plate at \(-V_0\)).<br/>2. Upon colliding with the top plate, the coefficient of restitution is zero, so the ball's kinetic energy is completely lost and its velocity becomes zero momentarily.<br/>3. Because the ball has a conducting surface and makes electrical contact with the top plate (at \(-V_0\)), it becomes equipotential with the top plate and acquires an opposite (negative) charge \(-q\).<br/>4. Now negatively charged in an upward electric field, the ball experiences a downward electrostatic force and is repelled back toward the bottom plate.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The balls do not stick to the top plate, nor do they execute simple harmonic motion (since the force is constant in magnitude and reverses abruptly at each plate, and kinetic energy is lost at each collision). Instead, the balls bounce back to the bottom plate carrying the opposite charge they went up with.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The balls will stick to the top plate and remain there</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The balls will bounce back to the bottom plate carrying the same charge they went up with</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The balls will bounce back to the bottom plate carrying the opposite charge they went up with</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The balls will execute simple harmonic motion between the two plates</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:electrostatic-force-and-field</text></tag>
+      <tag><text>chapter:electric-charges-and-fields</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION3_Q18 - Steady-state average current in conducting ball chamber</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Consider an evacuated cylindrical chamber of height \(h\) having rigid conducting plates at the ends and an insulating curved surface as shown in the figure. A number of spherical balls made of a light weight and soft material and coated with a conducting material are placed on the bottom plate. The balls have a radius \(r \ll h\). Now a high voltage source (HV) is connected across the conducting plates such that the bottom plate is at \(+V_0\) and the top plate at \(-V_0\). Due to their conducting surface, the balls will get charged, will become equipotential with the plate and are repelled by it. The balls will eventually collide with the top plate, where the coefficient of restitution can be taken to be zero due to the soft nature of the material of the balls. The electric field in the chamber can be considered to be that of a parallel plate capacitor. Assume that there are no collisions between the balls and the interaction between them is negligible. (Ignore gravity)</p>
+<p><img src="@@PLUGINFILE@@/img-10.jpeg" /></p>
+<p>The average current in the steady state registered by the ammeter in the circuit will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Plate separation: \(h\); ball radius: \(r \ll h\); plate potentials: \(+V_0\) and \(-V_0\), so potential difference \(\Delta V = 2V_0\). Coefficient of restitution at the plates is zero, and gravity is ignored.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the steady state, each ball shuttles back and forth between the two plates, starting from rest after each inelastic collision (\(e = 0\)). Let there be \(N\) non-interacting balls, each of mass \(m\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The uniform electric field between the plates is:
+\[E = \frac{2V_0}{h}\]
+The charge \(q\) acquired by a conducting ball on a plate in a uniform field \(E\) is proportional to \(E\) (and hence to \(V_0\)):
+\[q \propto E \propto V_0\]
+Under constant acceleration \(a = \frac{qE}{m}\) from rest over distance \(h\), the transit time \(t\) for one trip is:
+\[h = \frac{1}{2} a t^2 \implies t = \sqrt{\frac{2mh}{qE}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(q \propto V_0\) and \(E \propto V_0\), the product \(qE\) is proportional to \(V_0^2\). Therefore, the transit time \(t\) scales as:
+\[t \propto \frac{1}{\sqrt{qE}} \propto \frac{1}{\sqrt{V_0^2}} = \frac{1}{V_0}\]
+During each one-way transit (time \(t\)), a charge \(q\) is transferred from one plate to the other (and an equal charge \(2q\) per round trip of duration \(2t\)). Thus, the average current registered by the ammeter is:
+\[I_{\mathrm{avg}} = \frac{N q}{t}\]
+Substituting the scaling \(q \propto V_0\) and \(t \propto \frac{1}{V_0}\):
+\[I_{\mathrm{avg}} \propto \frac{V_0}{1 / V_0} = V_0^2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Doubling \(V_0\) doubles both the charge carried per trip and the electric field, which quadruples the acceleration and halves the transit time; hence the current increases by a factor of \(4\). Thus, the average current in the steady state is proportional to \(V_0^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>zero</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>proportional to the potential \(V_0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>proportional to \(V_0^{1/2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>proportional to \(V_0^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:electrostatic-force-and-field</text></tag>
+      <tag><text>chapter:electric-charges-and-fields</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q19 - Nernst equation concentration ratio in electrochemical cell</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the following electrochemical cell at \(298\text{ K}\),</p>
+\[\mathrm{Pt}(s) \left| \mathrm{H}_2(g, 1\text{ bar}) \right| \mathrm{H}^+(aq, 1\text{ M}) \parallel \mathrm{M}^{4+}(aq), \mathrm{M}^{2+}(aq) \left| \mathrm{Pt}(s)\right.\]
+<p>\(E_{\mathrm{cell}} = 0.092\text{ V}\) when \(\frac{[\mathrm{M}^{2+}(aq)]}{[\mathrm{M}^{4+}(aq)]} = 10^x\).</p>
+<p>Given: \(E_{\mathrm{M}^{4+}/\mathrm{M}^{2+}}^0 = 0.151\text{ V}\); \(2.303 \frac{RT}{F} = 0.059\text{ V}\).</p>
+<p>The value of \(x\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Temperature \(T = 298\text{ K}\), \(P_{\mathrm{H}_2} = 1\text{ bar}\), \([\mathrm{H}^+] = 1\text{ M}\), \(E_{\mathrm{cell}} = 0.092\text{ V}\), \(\frac{[\mathrm{M}^{2+}(aq)]}{[\mathrm{M}^{4+}(aq)]} = 10^x\), \(E_{\mathrm{M}^{4+}/\mathrm{M}^{2+}}^0 = 0.151\text{ V}\), and \(2.303\frac{RT}{F} = 0.059\text{ V}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The left half-cell is the Standard Hydrogen Electrode (SHE) acting as the anode with \(E_{\mathrm{H}^+/\mathrm{H}_2}^0 = 0\text{ V}\), and the right half-cell acts as the cathode.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Half-cell reactions:<br/>Anode: \(\mathrm{H}_2(g) \longrightarrow 2\mathrm{H}^+(aq) + 2e^-\)<br/>Cathode: \(\mathrm{M}^{4+}(aq) + 2e^- \longrightarrow \mathrm{M}^{2+}(aq)\)<br/>Overall cell reaction (\(n = 2\)):
+\[\mathrm{H}_2(g) + \mathrm{M}^{4+}(aq) \longrightarrow 2\mathrm{H}^+(aq) + \mathrm{M}^{2+}(aq)\]
+Nernst equation:
+\[E_{\mathrm{cell}} = E_{\mathrm{cell}}^0 - \frac{2.303 RT}{nF} \log_{10} Q\]
+where \(Q = \frac{[\mathrm{H}^+]^2 [\mathrm{M}^{2+}]}{P_{\mathrm{H}_2} [\mathrm{M}^{4+}]}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Standard cell potential:
+\[E_{\mathrm{cell}}^0 = E_{\mathrm{cathode}}^0 - E_{\mathrm{anode}}^0 = 0.151\text{ V} - 0\text{ V} = 0.151\text{ V}\]
+Since \(P_{\mathrm{H}_2} = 1\text{ bar}\) and \([\mathrm{H}^+] = 1\text{ M}\), the reaction quotient simplifies to:
+\[Q = \frac{[\mathrm{M}^{2+}]}{[\mathrm{M}^{4+}]} = 10^x\]
+Substitute into the Nernst equation with \(n = 2\):
+\[0.092 = 0.151 - \frac{0.059}{2} \log_{10}(10^x)\]
+\[0.092 = 0.151 - \frac{0.059}{2} x\]
+\[\frac{0.059}{2} x = 0.151 - 0.092 = 0.059\]
+\[x = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(E_{\mathrm{cell}} &lt; E_{\mathrm{cell}}^0\), the reaction quotient \(Q\) must be greater than \(1\), which is consistent with \(x = 2 &gt; 0\). Thus, the value of \(x\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:nernst-equation</text></tag>
+      <tag><text>chapter:electrochemistry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q20 - Surface tension versus concentration sketches</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The qualitative sketches I, II and III given below show the variation of surface tension with molar concentration of three different aqueous solutions of \(\mathrm{KCl}\), \(\mathrm{CH_3OH}\) and \(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\) at room temperature. The correct assignment of the sketches is</p>
+<p><img src="@@PLUGINFILE@@/img-11.jpeg" /></p>
+<p><img src="@@PLUGINFILE@@/img-12.jpeg" /></p>
+<p><img src="@@PLUGINFILE@@/img-13.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to the Gibbs adsorption isotherm, solutes that accumulate at the air-water interface (positive surface excess) lower the surface tension of water, whereas solutes that are repelled from the interface into the bulk (negative surface excess) slightly increase the surface tension.</p>
+<p><strong>Step 2: Evaluation of Each Solute</strong><br/>1. <strong>\(\mathrm{CH_3OH}\) (methanol):</strong> An amphiphilic alcohol with a short hydrophobic methyl group that preferentially adsorbs at the surface, causing a gradual, smooth decrease in surface tension with increasing concentration. This corresponds to Sketch I.<br/>2. <strong>\(\mathrm{KCl}\) (strong electrolyte):</strong> Ions are strongly hydrated in the bulk and depleted from the surface layer, causing a slight, steady increase in surface tension with increasing concentration. This corresponds to Sketch II.<br/>3. <strong>\(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\) (sodium lauryl sulfate):</strong> An anionic surfactant that strongly lowers surface tension at low concentrations until the critical micelle concentration (CMC) is reached, after which micelle formation keeps the surface tension nearly constant. This sharp break corresponds to Sketch III.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the correct assignment is I : \(\mathrm{CH_3OH}\), II : \(\mathrm{KCl}\), and III : \(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>I : \(\mathrm{KCl}\)<br/>II : \(\mathrm{CH_3OH}\)<br/>III : \(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>I : \(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\)<br/>II : \(\mathrm{CH_3OH}\)<br/>III : \(\mathrm{KCl}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>I : \(\mathrm{KCl}\)<br/>II : \(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\)<br/>III : \(\mathrm{CH_3OH}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>I : \(\mathrm{CH_3OH}\)<br/>II : \(\mathrm{KCl}\)<br/>III : \(\mathrm{CH_3(CH_2)_{11}OSO_3^-Na^+}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:colloids-and-surfactants</text></tag>
+      <tag><text>chapter:surface-chemistry</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2016_SECTION1_Q21 - Reaction sequence of thiosulphate with silver ion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the following reaction sequence in aqueous solution, the species X, Y and Z, respectively, are</p>
+<p><img src="@@PLUGINFILE@@/img-14.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Thiosulphate ions (\(\mathrm{S_2O_3^{2-}}\)) act as a complexing ligand with \(\mathrm{Ag^+}\) ions in excess thiosulphate, and subsequently form insoluble silver thiosulphate when more \(\mathrm{Ag^+}\) is added, which undergoes hydrolytic decomposition on standing.</p>
+<p><strong>Step 2: Reaction Sequence Analysis</strong><br/>1. When \(\mathrm{Ag^+}\) is added to excess \(\mathrm{S_2O_3^{2-}}\), a soluble, clear complex ion X is formed:
+\[\mathrm{Ag^+} + 2\mathrm{S_2O_3^{2-}} \longrightarrow \left[\mathrm{Ag(S_2O_3)_2}\right]^{3-}\quad (\text{X, clear solution})\]
+2. On further addition of \(\mathrm{Ag^+}\) ions, the complex reacts to give a white precipitate Y of silver thiosulphate:
+\[\left[\mathrm{Ag(S_2O_3)_2}\right]^{3-} + 3\mathrm{Ag^+} \longrightarrow 2\mathrm{Ag_2S_2O_3}\downarrow\quad (\text{Y, white precipitate})\]
+3. Upon standing in aqueous medium with time, the unstable white precipitate \(\mathrm{Ag_2S_2O_3}\) hydrolyses to form a black precipitate Z of silver sulphide:
+\[\mathrm{Ag_2S_2O_3} + \mathrm{H_2O} \longrightarrow \mathrm{Ag_2S}\downarrow\quad (\text{Z, black precipitate}) + \mathrm{H_2SO_4}\]</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the species X, Y, and Z are \(\left[\mathrm{Ag(S_2O_3)_2}\right]^{3-}\), \(\mathrm{Ag_2S_2O_3}\), and \(\mathrm{Ag_2S}\), respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([\mathrm{Ag(S_2O_3)_2}]^{3-}\), \(\mathrm{Ag_2S_2O_3}\), \(\mathrm{Ag_2S}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\([\mathrm{Ag(S_2O_3)_3}]^{5-}\), \(\mathrm{Ag_2SO_3}\), \(\mathrm{Ag_2S}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\([\mathrm{Ag(SO_3)_2}]^{3-}\), \(\mathrm{Ag_2S_2O_3}\), \(\mathrm{Ag}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\([\mathrm{Ag(SO_3)_3}]^{3-}\), \(\mathrm{Ag_2SO_4}\), \(\mathrm{Ag}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:qualitative-analysis</text></tag>
+      <tag><text>chapter:the-d-and-f-block-elements</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q12 - Parabola parameter from normal slope and chord length</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A normal with slope \(\frac{1}{\sqrt{6}}\) is drawn from the point \((0, -\alpha)\) to the parabola \(x^2 = -4ay\), where \(a &gt; 0\). Let \(L\) be the line passing through \((0, -\alpha)\) and parallel to the directrix of the parabola. Suppose that \(L\) intersects the parabola at two points \(A\) and \(B\). Let \(r\) denote the length of the latus rectum and \(s\) denote the square of the length of the line segment \(AB\). If \(r : s = 1 : 16\), then the value of \(24a\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(x^2 = -4ay\) with \(a &gt; 0\). A normal of slope \(\frac{1}{\sqrt{6}}\) passes through \((0, -\alpha)\). Line \(L\) passes through \((0, -\alpha)\), is parallel to the directrix, and meets the parabola at \(A\) and \(B\). The latus rectum length is \(r\), \(s = (AB)^2\), and \(r : s = 1 : 16\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any point on \(x^2 = -4ay\) can be parameterized as \((2at, -at^2)\) for \(t \in \mathbb{R}\). Since the parabola opens downward, its directrix is the horizontal line \(y = a\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Differentiating \(x^2 = -4ay\) gives \(\frac{dy}{dx} = -\frac{x}{2a}\), so at \((2at, -at^2)\) the tangent slope is \(-t\) and the normal slope is \(\frac{1}{t}\) (for \(t \neq 0\)).<br/>2. Length of the latus rectum of \(x^2 = -4ay\) is \(r = 4a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since the normal has slope \(\frac{1}{\sqrt{6}}\), we have \(\frac{1}{t} = \frac{1}{\sqrt{6}} \implies t = \sqrt{6}\).<br/>Thus, the foot of the normal on the parabola is \((2a\sqrt{6}, -6a)\). The equation of the normal is:
+\[
+y - (-6a) = \frac{1}{\sqrt{6}}(x - 2a\sqrt{6}) \implies y = \frac{x}{\sqrt{6}} - 8a.
+\]
+Since this normal passes through \((0, -\alpha)\), substituting \(x = 0, y = -\alpha\) gives \(-\alpha = -8a\).<br/>The line \(L\) passes through \((0, -8a)\) and is parallel to the directrix \(y = a\), so the equation of \(L\) is \(y = -8a\).<br/>To find the intersection points \(A\) and \(B\) of \(L\) with \(x^2 = -4ay\):
+\[
+x^2 = -4a(-8a) = 32a^2 \implies x = \pm 4\sqrt{2}a.
+\]
+Hence, the length of \(AB\) is \(4\sqrt{2}a - (-4\sqrt{2}a) = 8\sqrt{2}a\), and:
+\[
+s = (AB)^2 = (8\sqrt{2}a)^2 = 128a^2.
+\]
+Using \(r = 4a\) and the given ratio \(r : s = 1 : 16\):
+\[
+\frac{4a}{128a^2} = \frac{1}{16} \implies \frac{1}{32a} = \frac{1}{16} \implies a = \frac{1}{2}.
+\]
+Therefore, \(24a = 24 \times \frac{1}{2} = 12\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = \frac{1}{2}\), \(r = 2\) and \(s = 128\left(\frac{1}{4}\right) = 32\), giving \(r : s = 2 : 32 = 1 : 16\). Thus, \(24a = 12\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q13 - Roots and limit of integral of piecewise linear function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the function \(f : [1, \infty) \to \mathbb{R}\) be defined by</p>
+\[
+f(t) = \begin{cases} (-1)^{n+1} 2, & \text{if } t = 2n-1, \ n \in \mathbb{N}, \\ \frac{(2n+1-t)}{2} f(2n-1) + \frac{(t-(2n-1))}{2} f(2n+1), & \text{if } 2n-1 &lt; t &lt; 2n+1, \ n \in \mathbb{N}. \end{cases}
+\]
+<p>Define \(g(x) = \int_1^x f(t)\,dt\), \(x \in (1, \infty)\). Let \(\alpha\) denote the number of solutions of the equation \(g(x) = 0\) in the interval \((1, 8]\) and \(\beta = \lim_{x \to 1^+} \frac{g(x)}{x - 1}\). Then the value of \(\alpha + \beta\) is equal to ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f : [1, \infty) \to \mathbb{R}\) takes values \(f(2n-1) = (-1)^{n+1}2\) at odd positive integers and is linearly interpolated on each interval \([2n-1, 2n+1]\). We define \(g(x) = \int_1^x f(t)\,dt\) for \(x \in (1, \infty)\), where \(\alpha\) is the number of roots of \(g(x) = 0\) in \((1, 8]\) and \(\beta = \lim_{x \to 1^+} \frac{g(x)}{x - 1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At \(t = 1, 3, 5, 7, 9\), \(f(t)\) alternates between \(2\) and \(-2\): \(f(1) = 2\), \(f(3) = -2\), \(f(5) = 2\), \(f(7) = -2\), \(f(9) = 2\). Since \(f\) is continuous and piecewise linear, \(g\) is continuously differentiable on \((1, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Signed area under a linear segment of \(f\) gives the change in \(g(x)\).<br/>2. By the Fundamental Theorem of Calculus, \(\lim_{x \to 1^+} \frac{1}{x - 1} \int_1^x f(t)\,dt = f(1)\) since \(f\) is right-continuous at \(1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>On each interval \([2n-1, 2n+1]\) of length \(2\), \(f(t)\) crosses \(0\) at the midpoint \(t = 2n\), forming two congruent right triangles of base \(1\) and height \(2\) (one above and one below the \(t\)-axis), each of area \(\frac{1}{2}(1)(2) = 1\).<br/>Tracking \(g(x)\) from \(x = 1\) (where \(g(1) = 0\)):<br/>- On \((1, 2]\): \(f(t) &gt; 0\) on \((1, 2)\), so \(g(x)\) strictly increases from \(0\) to \(g(2) = 1\).<br/>- On \([2, 3]\): \(f(t) &lt; 0\) on \((2, 3]\), so \(g(x)\) strictly decreases from \(1\) to \(g(3) = 1 - 1 = 0\). Thus \(x = 3\) is a solution.<br/>- On \([3, 4]\): \(f(t) &lt; 0\) on \([3, 4)\), so \(g(x)\) strictly decreases from \(0\) to \(g(4) = -1\).<br/>- On \([4, 5]\): \(f(t) &gt; 0\) on \((4, 5]\), so \(g(x)\) strictly increases from \(-1\) to \(g(5) = 0\). Thus \(x = 5\) is a solution.<br/>- On \([5, 6]\): \(g(x)\) strictly increases from \(0\) to \(g(6) = 1\).<br/>- On \([6, 7]\): \(g(x)\) strictly decreases from \(1\) to \(g(7) = 0\). Thus \(x = 7\) is a solution.<br/>- On \([7, 8]\): \(g(x)\) strictly decreases from \(0\) to \(g(8) = -1\), with no zero in \((7, 8]\).<br/>Hence, the solutions of \(g(x) = 0\) in \((1, 8]\) are \(x = 3, 5, 7\), giving \(\alpha = 3\).<br/>Next, by the Fundamental Theorem of Calculus:
+\[
+\beta = \lim_{x \to 1^+} \frac{\int_1^x f(t)\,dt}{x - 1} = f(1) = 2.
+\]
+Therefore, \(\alpha + \beta = 3 + 2 = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\alpha = 3\) and \(\beta = 2\) are exact integers. Thus, \(\alpha + \beta = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION4_Q14 - Counting six element relations satisfying difference condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "I"</strong></p>
+<p>Let \(S = \{1, 2, 3, 4, 5, 6\}\) and \(X\) be the set of all relations \(R\) from \(S\) to \(S\) that satisfy both the following properties:</p>
+<p>i. \(R\) has exactly \(6\) elements.<br/>ii. For each \((a, b) \in R\), we have \(|a - b| \geq 2\).</p>
+<p>Let \(Y = \{R \in X : \text{The range of } R \text{ has exactly one element}\}\) and \(Z = \{R \in X : R \text{ is a function from } S \text{ to } S\}\).</p>
+<p>Let \(n(A)\) denote the number of elements in a set \(A\).</p>
+<p>If \(n(X) = {}^m C_6\), then the value of \(m\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(S = \{1, 2, 3, 4, 5, 6\}\). A relation \(R \subseteq S \times S\) belongs to \(X\) if \(n(R) = 6\) and \(|a - b| \geq 2\) for every \((a, b) \in R\). We are given \(n(X) = {}^m C_6\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Any subset of \(S \times S\) of size \(6\) whose elements satisfy \(|a - b| \geq 2\) forms a valid relation in \(X\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of \(6\)-element subsets of a set of size \(m\) is \({}^m C_6\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The total number of ordered pairs in \(S \times S\) is \(6 \times 6 = 36\).<br/>Count the excluded pairs where \(|a - b| &lt; 2\):<br/>- Pairs with \(|a - b| = 0\): \((1,1), (2,2), (3,3), (4,4), (5,5), (6,6)\), which is \(6\) pairs.<br/>- Pairs with \(|a - b| = 1\): \((1,2), (2,1), (2,3), (3,2), (3,4), (4,3), (4,5), (5,4), (5,6), (6,5)\), which is \(10\) pairs.<br/>Thus, the total number of excluded pairs is \(6 + 10 = 16\), leaving \(36 - 16 = 20\) valid ordered pairs satisfying \(|a - b| \geq 2\).<br/>Every relation \(R \in X\) is formed by choosing \(6\) pairs from these \(20\) valid pairs, so:
+\[
+n(X) = {}^{20} C_6.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \({}^{20} C_6\) with \({}^m C_6\), we obtain \(m = 20\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION4_Q15 - Counting single range relations and functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "I"</strong></p>
+<p>Let \(S = \{1, 2, 3, 4, 5, 6\}\) and \(X\) be the set of all relations \(R\) from \(S\) to \(S\) that satisfy both the following properties:</p>
+<p>i. \(R\) has exactly \(6\) elements.<br/>ii. For each \((a, b) \in R\), we have \(|a - b| \geq 2\).</p>
+<p>Let \(Y = \{R \in X : \text{The range of } R \text{ has exactly one element}\}\) and \(Z = \{R \in X : R \text{ is a function from } S \text{ to } S\}\).</p>
+<p>Let \(n(A)\) denote the number of elements in a set \(A\).</p>
+<p>If the value of \(n(Y) + n(Z)\) is \(k^2\), then \(|k|\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(S = \{1, 2, 3, 4, 5, 6\}\), \(X\) is the set of \(6\)-element relations on \(S\) satisfying \(|a - b| \geq 2\), \(Y\) is the subset of \(X\) whose relations have a \(1\)-element range, and \(Z\) is the subset of \(X\) whose relations are functions from \(S\) to \(S\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A relation \(R \subseteq S \times S\) with \(6\) elements is a function from \(S\) to \(S\) if and only if each \(a \in S\) appears as the first coordinate of exactly one pair \((a, b) \in R\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental Principle of Counting (multiplication rule) for independent choices across the \(6\) domain elements.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(n(Y)\):<br/>If \(R \in Y\), its range is a singleton \(\{b\}\) for some \(b \in S\). Since \(R\) has \(6\) distinct elements and \(S\) has \(6\) elements, \(R\) must be \(\{(a, b) : a \in S\}\). However, this includes \((b, b)\), which violates \(|b - b| \geq 2\). Thus no such relation exists, so \(n(Y) = 0\).<br/>Next, compute \(n(Z)\):<br/>For each \(a \in S\), we must choose one image \(b \in S\) such that \(|a - b| \geq 2\):<br/>- For \(a = 1\): \(b \in \{3, 4, 5, 6\}\) (\(4\) choices).<br/>- For \(a = 2\): \(b \in \{4, 5, 6\}\) (\(3\) choices).<br/>- For \(a = 3\): \(b \in \{1, 5, 6\}\) (\(3\) choices).<br/>- For \(a = 4\): \(b \in \{1, 2, 6\}\) (\(3\) choices).<br/>- For \(a = 5\): \(b \in \{1, 2, 3\}\) (\(3\) choices).<br/>- For \(a = 6\): \(b \in \{1, 2, 3, 4\}\) (\(4\) choices).<br/>Since every such function automatically has \(6\) elements, we get:
+\[
+n(Z) = 4 \times 3 \times 3 \times 3 \times 3 \times 4 = 16 \times 81 = 1296.
+\]
+Thus, \(n(Y) + n(Z) = 0 + 1296 = 1296 = 36^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Equating \(k^2 = 1296\) gives \(|k| = 36\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>36</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION4_Q16 - Definite integral using symmetry about midpoint</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "II"</strong></p>
+<p>Let \(f : \left[0, \frac{\pi}{2}\right] \to [0, 1]\) be the function defined by \(f(x) = \sin^2 x\) and let \(g : \left[0, \frac{\pi}{2}\right] \to [0, \infty)\) be the function defined by \(g(x) = \sqrt{\frac{\pi x}{2} - x^2}\).</p>
+<p>The value of \(2 \int_0^{\frac{\pi}{2}} f(x)g(x)\,dx - \int_0^{\frac{\pi}{2}} g(x)\,dx\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \sin^2 x\) and \(g(x) = \sqrt{\frac{\pi x}{2} - x^2}\) on \(\left[0, \frac{\pi}{2}\right]\). We need to evaluate \(I = 2 \int_0^{\frac{\pi}{2}} f(x)g(x)\,dx - \int_0^{\frac{\pi}{2}} g(x)\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f\) and \(g\) are continuous on \(\left[0, \frac{\pi}{2}\right]\), so the definite integrals exist and can be combined.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\int_0^a h(x)\,dx = \int_0^a h(a - x)\,dx\) (King's property of definite integrals).<br/>2. \(2\sin^2 x - 1 = -\cos(2x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Combine the two integrals:
+\[
+I = \int_0^{\frac{\pi}{2}} (2f(x) - 1) g(x)\,dx = \int_0^{\frac{\pi}{2}} (2\sin^2 x - 1) \sqrt{x\left(\frac{\pi}{2} - x\right)}\,dx = -\int_0^{\frac{\pi}{2}} \cos(2x)\sqrt{x\left(\frac{\pi}{2} - x\right)}\,dx.
+\]
+Apply the substitution \(x \mapsto \frac{\pi}{2} - x\):
+\[
+g\left(\frac{\pi}{2} - x\right) = \sqrt{\left(\frac{\pi}{2} - x\right)x} = g(x), \quad \text{and} \quad \cos\left(2\left(\frac{\pi}{2} - x\right)\right) = \cos(\pi - 2x) = -\cos(2x).
+\]
+Thus:
+\[
+I = -\int_0^{\frac{\pi}{2}} (-\cos(2x)) g(x)\,dx = -I \implies 2I = 0 \implies I = 0.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The integrand is odd about the midpoint \(x = \frac{\pi}{4}\) of the interval \(\left[0, \frac{\pi}{2}\right]\), confirming that the integral is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION4_Q17 - Definite integral evaluation via semicircle area</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "II"</strong></p>
+<p>Let \(f : \left[0, \frac{\pi}{2}\right] \to [0, 1]\) be the function defined by \(f(x) = \sin^2 x\) and let \(g : \left[0, \frac{\pi}{2}\right] \to [0, \infty)\) be the function defined by \(g(x) = \sqrt{\frac{\pi x}{2} - x^2}\).</p>
+<p>The value of \(\frac{16}{\pi^3} \int_0^{\frac{\pi}{2}} f(x)g(x)\,dx\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \sin^2 x\) and \(g(x) = \sqrt{\frac{\pi x}{2} - x^2}\) on \(\left[0, \frac{\pi}{2}\right]\). We need to find \(\frac{16}{\pi^3} \int_0^{\frac{\pi}{2}} f(x)g(x)\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[0, \frac{\pi}{2}\right]\), \(\frac{\pi x}{2} - x^2 \geq 0\), so \(g(x)\) is real and non-negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. From the symmetry identity \(\int_0^{\frac{\pi}{2}} (2f(x) - 1)g(x)\,dx = 0\), we have \(\int_0^{\frac{\pi}{2}} f(x)g(x)\,dx = \frac{1}{2} \int_0^{\frac{\pi}{2}} g(x)\,dx\).<br/>2. \(\int_a^b \sqrt{R^2 - (x - c)^2}\,dx\) over \([c - R, c + R]\) equals the area of a semicircle of radius \(R\), which is \(\frac{1}{2}\pi R^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, complete the square inside \(g(x)\):
+\[
+\frac{\pi x}{2} - x^2 = \left(\frac{\pi}{4}\right)^2 - \left(x - \frac{\pi}{4}\right)^2.
+\]
+Thus, \(\int_0^{\frac{\pi}{2}} g(x)\,dx = \int_0^{\frac{\pi}{2}} \sqrt{\left(\frac{\pi}{4}\right)^2 - \left(x - \frac{\pi}{4}\right)^2}\,dx\) represents the area of a semicircle centered at \(x = \frac{\pi}{4}\) with radius \(R = \frac{\pi}{4}\):
+\[
+\int_0^{\frac{\pi}{2}} g(x)\,dx = \frac{1}{2}\pi \left(\frac{\pi}{4}\right)^2 = \frac{\pi^3}{32}.
+\]
+Using \(\int_0^{\frac{\pi}{2}} f(x)g(x)\,dx = \frac{1}{2} \int_0^{\frac{\pi}{2}} g(x)\,dx\):
+\[
+\int_0^{\frac{\pi}{2}} f(x)g(x)\,dx = \frac{1}{2} \cdot \frac{\pi^3}{32} = \frac{\pi^3}{64}.
+\]
+Multiplying by \(\frac{16}{\pi^3}\) gives:
+\[
+\frac{16}{\pi^3} \cdot \frac{\pi^3}{64} = \frac{16}{64} = \frac{1}{4} = 0.25.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 \leq f(x) \leq 1\) and the average of \(\sin^2 x\) over \(\left[0, \frac{\pi}{2}\right]\) is \(\frac{1}{2}\), the integral is half of \(\int_0^{\pi/2} g(x)\,dx\), yielding \(0.25\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q01 - Induced emf versus distance for triangular loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A region in the form of an equilateral triangle (in \(x\)-\(y\) plane) of height \(L\) has a uniform magnetic field \(\vec{B}\) pointing in the \(+z\)-direction. A conducting loop \(PQR\), in the form of an equilateral triangle of the same height \(L\), is placed in the \(x\)-\(y\) plane with its vertex \(P\) at \(x = 0\) in the orientation shown in the figure. At \(t = 0\), the loop starts entering the region of the magnetic field with a uniform velocity \(\vec{v}\) along the \(+x\)-direction. The plane of the loop and its orientation remain unchanged throughout its motion.</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Equilateral triangular loop PQR entering equilateral triangular magnetic field region" /></p>
+<p>Which of the following graph best depicts the variation of the induced emf (\(E\)) in the loop as a function of the distance (\(x\)) starting from \(x = 0\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Both the magnetic field region and the conducting loop \(PQR\) are equilateral triangles of height \(L\) in the \(x\)-\(y\) plane. The magnetic field \(\vec{B}\) is uniform and directed along \(+z\). At \(t = 0\), vertex \(P\) is at \(x = 0\) and moves along \(+x\) with constant speed \(v\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x\) denote the position of vertex \(P\). The magnetic field occupies \(0 \leq x' \leq L\) with lateral boundary \(|y| \leq \frac{x'}{\sqrt{3}}\). The loop occupies \(x - L \leq x' \leq x\) with lateral boundary \(|y| \leq \frac{x - x'}{\sqrt{3}}\). By Faraday's and Lenz's laws, \(E = -\frac{d\Phi}{dt} = -v B \frac{dA}{dx}\), where \(A(x)\) is the area of the loop inside the magnetic field.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Faraday's law of electromagnetic induction: \(E = -\frac{d\Phi}{dt} = -B v \frac{dA}{dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(0 \leq x \leq L\).<br/>The edges of the loop and field intersect at \(x' = \frac{x}{2}\). The overlapping region is a rhombus of diagonal \(x\) along the \(x\)-axis and transverse diagonal \(\frac{x}{\sqrt{3}}\), giving area:
+\[
+A(x) = \frac{1}{2} \cdot x \cdot \frac{x}{\sqrt{3}} = \frac{x^2}{2\sqrt{3}}.
+\]
+Differentiating with respect to \(x\):
+\[
+\frac{dA}{dx} = \frac{x}{\sqrt{3}} \implies E(x) = -\frac{Bvx}{\sqrt{3}}.
+\]
+Thus \(E(x)\) decreases linearly from \(0\) at \(x = 0\) to \(-\frac{BvL}{\sqrt{3}}\) at \(x = L\).<br/>Case 2: \(L &lt; x \leq 2L\).<br/>The base \(QR\) is at \(x' = x - L\) (inside the field) while \(P\) is at \(x' = x &gt; L\) (outside the field). Integrating the width inside the field from \(x' = x - L\) to \(x' = L\):
+\[
+A(x) = \int_{x-L}^{x/2} \frac{2x'}{\sqrt{3}}\,dx' + \int_{x/2}^{L} \frac{2(x - x')}{\sqrt{3}}\,dx' = \frac{1}{\sqrt{3}}\left(\frac{x^2}{2} - 2(x - L)^2\right).
+\]
+Differentiating with respect to \(x\):
+\[
+\frac{dA}{dx} = \frac{1}{\sqrt{3}}(4L - 3x) \implies E(x) = \frac{Bv}{\sqrt{3}}(3x - 4L).
+\]
+At \(x = L^+\), \(E(L^+) = -\frac{BvL}{\sqrt{3}}\) (continuous at \(x = L\)).<br/>\(E(x) = 0\) when \(3x - 4L = 0 \implies x = \frac{4L}{3}\) (between \(L\) and \(\frac{3L}{2}\)).<br/>At \(x = 2L^-\), \(E(2L^-) = +\frac{2BvL}{\sqrt{3}}\), which has twice the magnitude of \(E(L)\).<br/>Case 3: \(x &gt; 2L\).<br/>The loop has completely exited the magnetic field, so \(A(x) = 0\) and \(E(x) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The correct graph decreases linearly from \(0\) to a negative peak at \(x = L\), increases linearly with three times the slope magnitude to cross \(0\) at \(x = \frac{4L}{3}\) (before \(\frac{3L}{2}\)), reaches a positive peak of twice the magnitude at \(x = 2L\), and is zero for \(x &gt; 2L\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Graph showing linear decrease to L, linear increase crossing zero before 3L/2 to twice the magnitude at 2L" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Graph showing linear decrease to L and linear increase to equal magnitude at 2L" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Graph showing linear decrease to L and linear increase back to zero at 2L" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Graph showing jump discontinuity to zero at L and linear increase to 2L" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q02 - Change in orbital time period with central potential</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\) is under the influence of the gravitational field of a body of mass \(M\) (\(\gg m\)). The particle is moving in a circular orbit of radius \(r_0\) with time period \(T_0\) around the mass \(M\). Then, the particle is subjected to an additional central force, corresponding to the potential energy \(V_c(r) = m\alpha / r^3\), where \(\alpha\) is a positive constant of suitable dimensions and \(r\) is the distance from the center of the orbit. If the particle moves in the same circular orbit of radius \(r_0\) in the combined gravitational potential due to \(M\) and \(V_c(r)\), but with a new time period \(T_1\), then \((T_1^2 - T_0^2)/T_1^2\) is given by</p>
+<p>[\(G\) is the gravitational constant.]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) orbits a mass \(M \gg m\) in a circle of radius \(r_0\) with period \(T_0\). An additional central potential energy \(V_c(r) = \frac{m\alpha}{r^3}\) (\(\alpha &gt; 0\)) is introduced, and the particle maintains the same circular orbit of radius \(r_0\) with new period \(T_1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(M \gg m\), \(M\) is stationary at the center of the orbit. For a circular orbit of radius \(r_0\), the net inward radial (centripetal) force is \(F_{\text{in}} = +\frac{dV_{\text{total}}}{dr}\Big|_{r_0}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For a conservative central potential \(V(r)\), radial force is \(F_r = -\frac{dV}{dr}\), so the inward centripetal force is \(-F_r = \frac{dV}{dr}\).<br/>2. Centripetal force in a circular orbit of radius \(r_0\) and period \(T\): \(F_{\text{in}} = m \omega^2 r_0 = m \left(\frac{2\pi}{T}\right)^2 r_0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Initially, under gravity alone, \(V_g(r) = -\frac{GMm}{r}\), so:
+\[
+m\left(\frac{2\pi}{T_0}\right)^2 r_0 = \frac{GMm}{r_0^2} \implies \frac{4\pi^2}{T_0^2} = \frac{GM}{r_0^3}.
+\]
+With the additional potential \(V_c(r) = \frac{m\alpha}{r^3}\), the total potential energy is \(V(r) = -\frac{GMm}{r} + \frac{m\alpha}{r^3}\). The inward radial force at \(r = r_0\) is:
+\[
+F_{\text{in}} = \frac{dV}{dr}\bigg|_{r=r_0} = \frac{GMm}{r_0^2} - \frac{3m\alpha}{r_0^4}.
+\]
+Equating this to the required centripetal force \(m\left(\frac{2\pi}{T_1}\right)^2 r_0\):
+\[
+\frac{4\pi^2}{T_1^2} = \frac{GM}{r_0^3} - \frac{3\alpha}{r_0^5} = \frac{4\pi^2}{T_0^2} - \frac{3\alpha}{r_0^5}.
+\]
+Dividing both sides by \(\frac{4\pi^2}{T_0^2} = \frac{GM}{r_0^3}\):
+\[
+\frac{T_0^2}{T_1^2} = 1 - \frac{3\alpha}{GMr_0^2}.
+\]
+Rearranging gives:
+\[
+\frac{T_1^2 - T_0^2}{T_1^2} = 1 - \frac{T_0^2}{T_1^2} = \frac{3\alpha}{GMr_0^2}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\alpha &gt; 0\), the repulsive force reduces the net inward force, increasing the orbital period (\(T_1 &gt; T_0\)), so \(\frac{T_1^2 - T_0^2}{T_1^2} &gt; 0\). Checking dimensions: \([\alpha] = \text{L}^5\text{T}^{-2}\) and \([GMr_0^2] = \text{L}^5\text{T}^{-2}\), so the ratio is dimensionless. Thus, the expression equals \(\frac{3\alpha}{GMr_0^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\alpha}{GMr_0^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\alpha}{2GMr_0^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\alpha}{GMr_0^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2\alpha}{GMr_0^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q03 - Ratio of K alpha and cutoff X ray wavelengths</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A metal target with atomic number \(Z = 46\) is bombarded with a high energy electron beam. The emission of X-rays from the target is analyzed. The ratio \(r\) of the wavelengths of the \(K_\alpha\)-line and the cut-off is found to be \(r = 2\). If the same electron beam bombards another metal target with \(Z = 41\), the value of \(r\) will be</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For a target with atomic number \(Z_1 = 46\), the ratio \(r_1 = \frac{\lambda_{K_\alpha}}{\lambda_{\text{cut-off}}} = 2\). The same electron beam (same accelerating potential / kinetic energy) bombards a target with \(Z_2 = 41\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the same electron beam is used, the cut-off wavelength \(\lambda_{\text{cut-off}} = \frac{hc}{eV}\) remains constant and independent of the target material.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Moseley's law for the \(K_\alpha\) characteristic X-ray line (with screening constant \(b = 1\)):
+\[
+\frac{1}{\lambda_{K_\alpha}} = R(Z - 1)^2\left(1 - \frac{1}{4}\right) \implies \lambda_{K_\alpha} \propto \frac{1}{(Z - 1)^2}.
+\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\lambda_{\text{cut-off}}\) is unchanged, the ratio \(r = \frac{\lambda_{K_\alpha}}{\lambda_{\text{cut-off}}}\) is inversely proportional to \((Z - 1)^2\):
+\[
+\frac{r_2}{r_1} = \left(\frac{Z_1 - 1}{Z_2 - 1}\right)^2.
+\]
+Substituting \(Z_1 = 46\), \(Z_2 = 41\), and \(r_1 = 2\):
+\[
+r_2 = 2 \times \left(\frac{46 - 1}{41 - 1}\right)^2 = 2 \times \left(\frac{45}{40}\right)^2 = 2 \times \left(\frac{9}{8}\right)^2 = 2 \times \frac{81}{64} = \frac{81}{32} = 2.53125 \approx 2.53.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Lowering the atomic number \(Z\) increases \(\lambda_{K_\alpha}\) while \(\lambda_{\text{cut-off}}\) stays fixed, so \(r_2\) must be greater than \(2\). Thus, \(r = 2.53\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2.53</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1.27</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2.24</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1.58</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q04 - Equilibrium angle of current carrying loop in magnetic field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin stiff insulated metal wire is bent into a circular loop with its two ends extending tangentially from the same point of the loop. The wire loop has mass \(m\) and radius \(r\) and it is in a uniform vertical magnetic field \(B_0\), as shown in the figure. Initially, it hangs vertically downwards, because of acceleration due to gravity \(g\), on two conducting supports at \(P\) and \(Q\). When a current \(I\) is passed through the loop, the loop turns about the line \(PQ\) by an angle \(\theta\) given by</p>
+<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Circular wire loop of radius r and mass m suspended on supports P and Q in vertical magnetic field B0" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A circular wire loop of mass \(m\) and radius \(r\) is pivoted about a horizontal tangent line \(PQ\) at its top in a uniform vertical magnetic field \(B_0\). A current \(I\) flows through the loop, causing it to turn by an equilibrium angle \(\theta\) from the vertical.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the vertical position (\(\theta = 0\)), the plane of the loop is vertical, so its magnetic dipole moment \(\vec{\mu}\) is horizontal and perpendicular to \(\vec{B}_0\). When the loop turns by angle \(\theta\) about \(PQ\), \(\vec{\mu}\) makes an angle \(90^\circ - \theta\) with the vertical field \(\vec{B}_0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic dipole moment of a circular loop: \(\mu = I \pi r^2\).<br/>2. Magnetic torque: \(\tau_B = |\vec{\mu} \times \vec{B}_0| = \mu B_0 \sin(90^\circ - \theta) = I \pi r^2 B_0 \cos\theta\).<br/>3. Gravitational torque about the pivot line \(PQ\): \(\tau_g = mgr \sin\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For rotational equilibrium about the axis \(PQ\), the restoring gravitational torque balances the magnetic torque:
+\[
+\tau_g = \tau_B \implies mgr \sin\theta = I \pi r^2 B_0 \cos\theta.
+\]
+Dividing both sides by \(mgr \cos\theta\):
+\[
+\tan\theta = \frac{\pi r I B_0}{mg}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([\pi r I B_0 / (mg)] = \frac{\text{L} \cdot \text{A} \cdot (\text{M T}^{-2}\text{A}^{-1})}{\text{M} \cdot \text{L T}^{-2}} = 1\) (dimensionless). Also, as \(I \to 0\), \(\theta \to 0\), and as \(B_0 \to \infty\), \(\theta \to 90^\circ\). Thus, \(\tan\theta = \frac{\pi r I B_0}{mg}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tan\theta = \pi r I B_0 / (mg)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tan\theta = 2\pi r I B_0 / (mg)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tan\theta = \pi r I B_0 / (2mg)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tan\theta = mg / (\pi r I B_0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

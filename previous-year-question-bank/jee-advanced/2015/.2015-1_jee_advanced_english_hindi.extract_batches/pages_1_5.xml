@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q01 - Electric flux through rectangular surface</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An infinitely long uniform line charge distribution of charge per unit length \(\lambda\) lies parallel to the \(y\)-axis in the \(y\)-\(z\) plane at \(z = \frac{\sqrt{3}}{2}a\) (see figure). If the magnitude of the flux of the electric field through the rectangular surface \(ABCD\) lying in the \(x\)-\(y\) plane with its centre at the origin is \(\frac{\lambda L}{n\varepsilon_0}\) (\(\varepsilon_0 =\) permittivity of free space), then the value of \(n\) is</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Infinitely long line charge parallel to y-axis above rectangular surface ABCD" /></p><hr/><p>रेखीय आवेश घनत्व \(\lambda\) वाला एक अनंत लंबा एकसमान रेखीय आवेश वितरण \(y\)-\(z\) तल में \(y\)-अक्ष के समानांतर \(z = \frac{\sqrt{3}}{2}a\) पर स्थित है (चित्र देखें)। यदि मूल बिंदु पर केंद्रित \(x\)-\(y\) तल में स्थित आयताकार सतह \(ABCD\) से गुजरने वाले विद्युत क्षेत्र के फ्लक्स का परिमाण \(\frac{\lambda L}{n\varepsilon_0}\) है (\(\varepsilon_0 =\) मुक्त आकाश की विद्युतशीलता), तो \(n\) का मान है</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="आयताकार सतह ABCD के ऊपर y-अक्ष के समानांतर अनंत लंबा रेखीय आवेश" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Linear charge density of the infinitely long line charge is \(\lambda\), lying parallel to the \(y\)-axis in the \(y\)-\(z\) plane at \(z = \frac{\sqrt{3}}{2}a\). The rectangular surface \(ABCD\) lies in the \(x\)-\(y\) plane, centred at the origin \(O\), with length \(L\) along the \(y\)-axis and width \(a\) along the \(x\)-axis (from \(x = -\frac{a}{2}\) to \(x = +\frac{a}{2}\)). The electric flux through \(ABCD\) is given as \(\frac{\lambda L}{n\varepsilon_0}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider a closed cylindrical Gaussian surface of length \(L\) coaxial with the line charge. By symmetry, the electric field of an infinitely long line charge is radially outward and uniform at a given radial distance, so the flux through the flat circular end caps is zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's Law, the total electric flux \(\Phi_{\text{total}}\) through the cylindrical Gaussian surface of length \(L\) enclosing charge \(q_{\text{enc}} = \lambda L\) is:
+\[\Phi_{\text{total}} = \frac{\lambda L}{\varepsilon_0}\]
+Because the electric field is radially symmetric around the \(y\)-axis, the flux passing through a strip subtending an angle \(\theta\) at the line charge is:
+\[\Phi = \frac{\theta}{2\pi} \Phi_{\text{total}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In the \(x\)-\(z\) plane, the line charge is at \((0, \frac{\sqrt{3}}{2}a)\) and the width of the rectangle extends from \(x = -\frac{a}{2}\) to \(x = +\frac{a}{2}\) at \(z = 0\). The half-angle \(\frac{\theta}{2}\) subtended by the width \(a\) at the line charge satisfies:
+\[\tan\left(\frac{\theta}{2}\right) = \frac{a/2}{\frac{\sqrt{3}}{2}a} = \frac{1}{\sqrt{3}}\]
+Therefore, \(\frac{\theta}{2} = \frac{\pi}{6}\), which gives the total subtended angle \(\theta = \frac{\pi}{3}\).
+The flux through the rectangular surface \(ABCD\) is:
+\[\Phi = \frac{\pi/3}{2\pi} \cdot \frac{\lambda L}{\varepsilon_0} = \frac{\lambda L}{6\varepsilon_0}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(\frac{\lambda L}{6\varepsilon_0}\) with \(\frac{\lambda L}{n\varepsilon_0}\), both expressions have identical dimensions and \(n = 6\) is a dimensionless integer. Thus, the value of \(n\) is \(6\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>अनंत लंबे रेखीय आवेश का रेखीय आवेश घनत्व \(\lambda\) है, जो \(y\)-\(z\) तल में \(y\)-अक्ष के समानांतर \(z = \frac{\sqrt{3}}{2}a\) पर स्थित है। आयताकार सतह \(ABCD\), \(x\)-\(y\) तल में मूल बिंदु \(O\) पर केंद्रित है, जिसकी लंबाई \(y\)-अक्ष के अनुदिश \(L\) और चौड़ाई \(x\)-अक्ष के अनुदिश \(a\) (\(x = -\frac{a}{2}\) से \(x = +\frac{a}{2}\) तक) है। \(ABCD\) से गुजरने वाला विद्युत फ्लक्स \(\frac{\lambda L}{n\varepsilon_0}\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>रेखीय आवेश के समाक्षीय \(L\) लंबाई की एक बंद बेलनाकार गाउसीय सतह की कल्पना करें। सममिति के कारण, अनंत लंबे रेखीय आवेश का विद्युत क्षेत्र त्रिज्यीय रूप से बाहर की ओर होता है, इसलिए बेलन के समतल सिरों से गुजरने वाला फ्लक्स शून्य होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गाउस के नियम के अनुसार, \(q_{\text{enc}} = \lambda L\) आवेश को घेरने वाली \(L\) लंबाई की बेलनाकार गाउसीय सतह से गुजरने वाला कुल विद्युत फ्लक्स \(\Phi_{\text{total}}\) है:
+\[\Phi_{\text{total}} = \frac{\lambda L}{\varepsilon_0}\]
+चूंकि विद्युत क्षेत्र \(y\)-अक्ष के परितः त्रिज्यीय रूप से सममित है, इसलिए रेखीय आवेश पर \(\theta\) कोण अंतरित करने वाली पट्टी से गुजरने वाला फ्लक्स है:
+\[\Phi = \frac{\theta}{2\pi} \Phi_{\text{total}}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(x\)-\(z\) तल में, रेखीय आवेश \((0, \frac{\sqrt{3}}{2}a)\) पर है और आयत की चौड़ाई \(z = 0\) पर \(x = -\frac{a}{2}\) से \(x = +\frac{a}{2}\) तक फैली हुई है। रेखीय आवेश पर चौड़ाई \(a\) द्वारा अंतरित अर्ध-कोण \(\frac{\theta}{2}\) के लिए:
+\[\tan\left(\frac{\theta}{2}\right) = \frac{a/2}{\frac{\sqrt{3}}{2}a} = \frac{1}{\sqrt{3}}\]
+अतः \(\frac{\theta}{2} = \frac{\pi}{6}\), जिससे कुल अंतरित कोण \(\theta = \frac{\pi}{3}\) प्राप्त होता है।
+आयताकार सतह \(ABCD\) से गुजरने वाला फ्लक्स है:
+\[\Phi = \frac{\pi/3}{2\pi} \cdot \frac{\lambda L}{\varepsilon_0} = \frac{\lambda L}{6\varepsilon_0}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(\frac{\lambda L}{6\varepsilon_0}\) की तुलना \(\frac{\lambda L}{n\varepsilon_0}\) से करने पर दोनों व्यंजकों की विमाएँ समान हैं और \(n = 6\) एक विमाहीन पूर्णांक है। अतः \(n\) का मान \(6\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q02 - Ionization of hydrogen atom from nth orbital</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a hydrogen atom with its electron in the \(n^{\text{th}}\) orbital. An electromagnetic radiation of wavelength \(90\text{ nm}\) is used to ionize the atom. If the kinetic energy of the ejected electron is \(10.4\text{ eV}\), then the value of \(n\) is (\(hc = 1242\text{ eV nm}\))</p><hr/><p>एक हाइड्रोजन परमाणु पर विचार करें जिसका इलेक्ट्रॉन \(n^{\text{वीं}}\) कक्षा में है। परमाणु को आयनित करने के लिए \(90\text{ nm}\) तरंगदैर्ध्य के विद्युतचुंबकीय विकिरण का उपयोग किया जाता है। यदि उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा \(10.4\text{ eV}\) है, तो \(n\) का मान है (\(hc = 1242\text{ eV nm}\))</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Wavelength of incident electromagnetic radiation, \(\lambda = 90\text{ nm}\); kinetic energy of the ejected electron, \(K = 10.4\text{ eV}\); \(hc = 1242\text{ eV nm}\). The electron is initially in the \(n^{\text{th}}\) orbital of a hydrogen atom.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Total energy of an electron in the \(n^{\text{th}}\) Bohr orbital of hydrogen is negative (bound state), taken as zero at infinite separation. All energy of the absorbed photon goes into overcoming the binding energy and providing kinetic energy to the ejected electron.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Energy of the incident photon: \(E = \frac{hc}{\lambda}\).<br/>Energy of the electron in the \(n^{\text{th}}\) orbital of hydrogen: \(E_n = -\frac{13.6}{n^2}\text{ eV}\).<br/>By conservation of energy during photoionization:
+\[E = |E_n| + K = \frac{13.6}{n^2} + K\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the energy of the incident photon:
+\[E = \frac{1242\text{ eV nm}}{90\text{ nm}} = 13.8\text{ eV}\]
+Substituting \(E = 13.8\text{ eV}\) and \(K = 10.4\text{ eV}\) into the energy conservation equation:
+\[13.8 = \frac{13.6}{n^2} + 10.4\]
+\[\frac{13.6}{n^2} = 13.8 - 10.4 = 3.4\text{ eV}\]
+\[n^2 = \frac{13.6}{3.4} = 4 \implies n = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(n\) must be a positive integer representing the principal quantum number, \(n = 2\) is physically valid and corresponds to the first excited state of hydrogen. Thus, the value of \(n\) is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>आपतित विद्युतचुंबकीय विकिरण की तरंगदैर्ध्य \(\lambda = 90\text{ nm}\); उत्सर्जित इलेक्ट्रॉन की गतिज ऊर्जा \(K = 10.4\text{ eV}\); \(hc = 1242\text{ eV nm}\)। इलेक्ट्रॉन प्रारंभ में हाइड्रोजन परमाणु की \(n^{\text{वीं}}\) कक्षा में है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हाइड्रोजन की \(n^{\text{वीं}}\) बोर कक्षा में इलेक्ट्रॉन की कुल ऊर्जा ऋणात्मक (बद्ध अवस्था) होती है, जिसे अनंत दूरी पर शून्य माना जाता है। अवशोषित फोटॉन की संपूर्ण ऊर्जा बंधन ऊर्जा को पार करने और उत्सर्जित इलेक्ट्रॉन को गतिज ऊर्जा प्रदान करने में व्यय होती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>आपतित फोटॉन की ऊर्जा: \(E = \frac{hc}{\lambda}\)।<br/>हाइड्रोजन की \(n^{\text{वीं}}\) कक्षा में इलेक्ट्रॉन की ऊर्जा: \(E_n = -\frac{13.6}{n^2}\text{ eV}\)।<br/>प्रकाश-आयनन के दौरान ऊर्जा संरक्षण से:
+\[E = |E_n| + K = \frac{13.6}{n^2} + K\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>सबसे पहले, आपतित फोटॉन की ऊर्जा की गणना करें:
+\[E = \frac{1242\text{ eV nm}}{90\text{ nm}} = 13.8\text{ eV}\]
+ऊर्जा संरक्षण समीकरण में \(E = 13.8\text{ eV}\) और \(K = 10.4\text{ eV}\) रखने पर:
+\[13.8 = \frac{13.6}{n^2} + 10.4\]
+\[\frac{13.6}{n^2} = 13.8 - 10.4 = 3.4\text{ eV}\]
+\[n^2 = \frac{13.6}{3.4} = 4 \implies n = 2\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि \(n\) मुख्य क्वांटम संख्या को दर्शाने वाला एक धनात्मक पूर्णांक होना चाहिए, इसलिए \(n = 2\) भौतिक रूप से मान्य है और यह हाइड्रोजन की प्रथम उत्तेजित अवस्था के अनुरूप है। अतः \(n\) का मान \(2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:atomic-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q03 - Escape velocity of bullet from spherical planet</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A bullet is fired vertically upwards with velocity \(v\) from the surface of a spherical planet. When it reaches its maximum height, its acceleration due to the planet's gravity is \(1/4^{\text{th}}\) of its value at the surface of the planet. If the escape velocity from the planet is \(v_{\text{esc}} = v\sqrt{N}\), then the value of \(N\) is (ignore energy loss due to atmosphere)</p><hr/><p>एक गोलाकार ग्रह की सतह से एक गोली ऊर्ध्वाधर ऊपर की ओर \(v\) वेग से दागी जाती है। जब यह अपनी अधिकतम ऊँचाई पर पहुँचती है, तो ग्रह के गुरुत्वाकर्षण के कारण इसका त्वरण ग्रह की सतह पर इसके मान का \(1/4\) गुना होता है। यदि ग्रह से पलायन वेग \(v_{\text{esc}} = v\sqrt{N}\) है, तो \(N\) का मान है (वायुमंडल के कारण ऊर्जा हानि को नगण्य मानें)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A bullet of mass \(m\) is launched vertically upwards from the surface of a spherical planet (mass \(M\), radius \(R\)) with speed \(v\). At maximum height \(h\), its speed is zero and the gravitational acceleration is \(g' = \frac{g}{4}\), where \(g\) is the surface gravitational acceleration. Energy loss due to the atmosphere is negligible.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The planet is treated as a uniform sphere, and gravitational potential energy is taken as zero at infinity.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Acceleration due to gravity at height \(h\) above the surface:
+\[g' = \frac{GM}{(R+h)^2}\]
+Conservation of mechanical energy:
+\[\frac{1}{2}mv^2 - \frac{GMm}{R} = 0 - \frac{GMm}{R+h}\]
+Escape velocity from the planet's surface:
+\[v_{\text{esc}} = \sqrt{\frac{2GM}{R}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the given condition \(g' = \frac{g}{4}\):
+\[\frac{GM}{(R+h)^2} = \frac{1}{4}\frac{GM}{R^2} \implies (R+h)^2 = 4R^2 \implies R+h = 2R\]
+Substitute \(R+h = 2R\) into the energy conservation equation:
+\[\frac{1}{2}mv^2 - \frac{GMm}{R} = -\frac{GMm}{2R}\]
+\[\frac{1}{2}v^2 = \frac{GM}{R} - \frac{GM}{2R} = \frac{GM}{2R} \implies v = \sqrt{\frac{GM}{R}}\]
+Comparing this with the escape velocity:
+\[v_{\text{esc}} = \sqrt{\frac{2GM}{R}} = \sqrt{2}\,v\]
+Given \(v_{\text{esc}} = v\sqrt{N}\), we obtain \(N = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the bullet reaches a finite maximum height \(h = R\), its launch speed \(v\) must be less than \(v_{\text{esc}}\), which is consistent with \(v_{\text{esc}} = v\sqrt{2} > v\). Thus, the value of \(N\) is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(m\) द्रव्यमान की एक गोली को एक गोलाकार ग्रह (द्रव्यमान \(M\), त्रिज्या \(R\)) की सतह से ऊर्ध्वाधर ऊपर की ओर \(v\) चाल से दागा जाता है। अधिकतम ऊँचाई \(h\) पर इसकी चाल शून्य है और गुरुत्वीय त्वरण \(g' = \frac{g}{4}\) है, जहाँ \(g\) सतह पर गुरुत्वीय त्वरण है। वायुमंडल के कारण ऊर्जा हानि नगण्य है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>ग्रह को एक समान गोला माना गया है, तथा अनंत पर गुरुत्वीय स्थितिज ऊर्जा को शून्य लिया गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सतह से \(h\) ऊँचाई पर गुरुत्वीय त्वरण:
+\[g' = \frac{GM}{(R+h)^2}\]
+यांत्रिक ऊर्जा संरक्षण के नियम से:
+\[\frac{1}{2}mv^2 - \frac{GMm}{R} = 0 - \frac{GMm}{R+h}\]
+ग्रह की सतह से पलायन वेग:
+\[v_{\text{esc}} = \sqrt{\frac{2GM}{R}}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>दी गई शर्त \(g' = \frac{g}{4}\) का उपयोग करने पर:
+\[\frac{GM}{(R+h)^2} = \frac{1}{4}\frac{GM}{R^2} \implies (R+h)^2 = 4R^2 \implies R+h = 2R\]
+ऊर्जा संरक्षण समीकरण में \(R+h = 2R\) रखने पर:
+\[\frac{1}{2}mv^2 - \frac{GMm}{R} = -\frac{GMm}{2R}\]
+\[\frac{1}{2}v^2 = \frac{GM}{R} - \frac{GM}{2R} = \frac{GM}{2R} \implies v = \sqrt{\frac{GM}{R}}\]
+पलायन वेग से इसकी तुलना करने पर:
+\[v_{\text{esc}} = \sqrt{\frac{2GM}{R}} = \sqrt{2}\,v\]
+दिया गया है \(v_{\text{esc}} = v\sqrt{N}\), अतः \(N = 2\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि गोली एक सीमित अधिकतम ऊँचाई \(h = R\) तक पहुँचती है, इसलिए इसकी प्रारंभिक चाल \(v\), \(v_{\text{esc}}\) से कम होनी चाहिए, जो \(v_{\text{esc}} = v\sqrt{2} > v\) के अनुरूप है। अतः \(N\) का मान \(2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:gravitation</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q04 - Pure rolling of identical discs on inclines</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Two identical uniform discs roll without slipping on two different surfaces \(AB\) and \(CD\) (see figure) starting at \(A\) and \(C\) with linear speeds \(v_1\) and \(v_2\), respectively, and always remain in contact with the surfaces. If they reach \(B\) and \(D\) with the same linear speed and \(v_1 = 3\text{ m/s}\), then \(v_2\) in \(\text{m/s}\) is (\(g = 10\text{ m/s}^2\))</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Surface AB with vertical drop of 30 m" /></p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Surface CD with vertical drop of 27 m" /></p><hr/><p>दो समरूप एकसमान चकतियाँ दो भिन्न सतहों \(AB\) और \(CD\) पर बिना फिसले लुढ़कती हैं (चित्र देखें), जो क्रमशः \(A\) और \(C\) से \(v_1\) और \(v_2\) रेखीय चाल से प्रारंभ होती हैं और सदैव सतहों के संपर्क में रहती हैं। यदि वे \(B\) और \(D\) पर समान रेखीय चाल से पहुँचती हैं और \(v_1 = 3\text{ m/s}\) है, तो \(\text{m/s}\) में \(v_2\) का मान है (\(g = 10\text{ m/s}^2\))</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="30 m ऊर्ध्वाधर गिरावट वाली सतह AB" /></p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="27 m ऊर्ध्वाधर गिरावट वाली सतह CD" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two identical uniform discs (each of mass \(m\) and radius \(R\)) roll without slipping on surfaces \(AB\) and \(CD\).<br/>For surface \(AB\): initial speed at \(A\) is \(v_1 = 3\text{ m/s}\), vertical drop to \(B\) is \(h_1 = 30\text{ m}\).<br/>For surface \(CD\): initial speed at \(C\) is \(v_2\), vertical drop to \(D\) is \(h_2 = 27\text{ m}\).<br/>Final linear speeds at \(B\) and \(D\) are equal (\(v_B = v_D\)), and \(g = 10\text{ m/s}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In pure rolling without slipping, static friction does zero work, so total mechanical energy is conserved. Gravitational potential energy is measured relative to the lower horizontal sections \(B\) and \(D\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Moment of inertia of a uniform disc about its central axis: \(I = \frac{1}{2}mR^2\).<br/>Pure rolling condition: \(\omega = \frac{v}{R}\).<br/>Total kinetic energy of a rolling disc:
+\[K = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2 = \frac{1}{2}mv^2 + \frac{1}{2}\left(\frac{1}{2}mR^2\right)\left(\frac{v}{R}\right)^2 = \frac{3}{4}mv^2\]
+By conservation of mechanical energy:
+\[\frac{3}{4}mv_{\text{final}}^2 = \frac{3}{4}mv_{\text{initial}}^2 + mgh\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the disc on surface \(AB\):
+\[\frac{3}{4}mv_B^2 = \frac{3}{4}mv_1^2 + mgh_1\]
+For the disc on surface \(CD\):
+\[\frac{3}{4}mv_D^2 = \frac{3}{4}mv_2^2 + mgh_2\]
+Since \(v_B = v_D\), equating the right-hand sides and cancelling \(m\) gives:
+\[\frac{3}{4}v_1^2 + gh_1 = \frac{3}{4}v_2^2 + gh_2\]
+\[\frac{3}{4}(v_2^2 - v_1^2) = g(h_1 - h_2)\]
+Substitute \(v_1 = 3\text{ m/s}\), \(h_1 = 30\text{ m}\), \(h_2 = 27\text{ m}\), and \(g = 10\text{ m/s}^2\):
+\[\frac{3}{4}(v_2^2 - 9) = 10(30 - 27) = 30\]
+\[v_2^2 - 9 = 30 \times \frac{4}{3} = 40 \implies v_2^2 = 49 \implies v_2 = 7\text{ m/s}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the second disc descends a smaller vertical height (\(27\text{ m} < 30\text{ m}\)) yet reaches the same final speed, its initial speed \(v_2\) must be greater than \(v_1 = 3\text{ m/s}\), which agrees with \(v_2 = 7\text{ m/s}\). Thus, the value of \(v_2\) is \(7\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>दो समरूप एकसमान चकतियाँ (प्रत्येक का द्रव्यमान \(m\) और त्रिज्या \(R\)) सतहों \(AB\) और \(CD\) पर बिना फिसले लुढ़कती हैं।<br/>सतह \(AB\) के लिए: \(A\) पर प्रारंभिक चाल \(v_1 = 3\text{ m/s}\), \(B\) तक ऊर्ध्वाधर गिरावट \(h_1 = 30\text{ m}\)।<br/>सतह \(CD\) के लिए: \(C\) पर प्रारंभिक चाल \(v_2\), \(D\) तक ऊर्ध्वाधर गिरावट \(h_2 = 27\text{ m}\)।<br/>\(B\) और \(D\) पर अंतिम रेखीय चालें समान हैं (\(v_B = v_D\)), और \(g = 10\text{ m/s}^2\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>बिना फिसले शुद्ध लोटनी गति में, स्थैतिक घर्षण द्वारा किया गया कार्य शून्य होता है, इसलिए कुल यांत्रिक ऊर्जा संरक्षित रहती है। गुरुत्वीय स्थितिज ऊर्जा निचले क्षैतिज भागों \(B\) और \(D\) के सापेक्ष मापी जाती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>केंद्रीय अक्ष के परितः एकसमान चकती का जड़त्व आघूर्ण: \(I = \frac{1}{2}mR^2\)।<br/>शुद्ध लोटनी गति की शर्त: \(\omega = \frac{v}{R}\)।<br/>लुढ़कती चकती की कुल गतिज ऊर्जा:
+\[K = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2 = \frac{1}{2}mv^2 + \frac{1}{2}\left(\frac{1}{2}mR^2\right)\left(\frac{v}{R}\right)^2 = \frac{3}{4}mv^2\]
+यांत्रिक ऊर्जा संरक्षण से:
+\[\frac{3}{4}mv_{\text{final}}^2 = \frac{3}{4}mv_{\text{initial}}^2 + mgh\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>सतह \(AB\) पर चकती के लिए:
+\[\frac{3}{4}mv_B^2 = \frac{3}{4}mv_1^2 + mgh_1\]
+सतह \(CD\) पर चकती के लिए:
+\[\frac{3}{4}mv_D^2 = \frac{3}{4}mv_2^2 + mgh_2\]
+चूंकि \(v_B = v_D\), दोनों समीकरणों के दाएँ पक्षों को बराबर करने और \(m\) को निरस्त करने पर:
+\[\frac{3}{4}v_1^2 + gh_1 = \frac{3}{4}v_2^2 + gh_2\]
+\[\frac{3}{4}(v_2^2 - v_1^2) = g(h_1 - h_2)\]
+\(v_1 = 3\text{ m/s}\), \(h_1 = 30\text{ m}\), \(h_2 = 27\text{ m}\), और \(g = 10\text{ m/s}^2\) रखने पर:
+\[\frac{3}{4}(v_2^2 - 9) = 10(30 - 27) = 30\]
+\[v_2^2 - 9 = 30 \times \frac{4}{3} = 40 \implies v_2^2 = 49 \implies v_2 = 7\text{ m/s}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि दूसरी चकती कम ऊर्ध्वाधर ऊँचाई (\(27\text{ m} < 30\text{ m}\)) से नीचे उतरती है और फिर भी समान अंतिम चाल प्राप्त करती है, इसलिए इसकी प्रारंभिक चाल \(v_2\), \(v_1 = 3\text{ m/s}\) से अधिक होनी चाहिए, जो \(v_2 = 7\text{ m/s}\) से पुष्ट होता है। अतः \(v_2\) का मान \(7\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q05 - Blackbody radiation peak wavelength ratio of stars</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Two spherical stars \(A\) and \(B\) emit blackbody radiation. The radius of \(A\) is \(400\) times that of \(B\) and \(A\) emits \(10^4\) times the power emitted from \(B\). The ratio \((\lambda_A / \lambda_B)\) of their wavelengths \(\lambda_A\) and \(\lambda_B\) at which the peaks occur in their respective radiation curves is</p><hr/><p>दो गोलाकार तारे \(A\) और \(B\) कृष्णिका विकिरण उत्सर्जित करते हैं। \(A\) की त्रिज्या \(B\) की त्रिज्या की \(400\) गुनी है और \(A\), \(B\) से उत्सर्जित शक्ति की \(10^4\) गुनी शक्ति उत्सर्जित करता है। उनके संबंधित विकिरण वक्रों में शिखर पर आने वाली तरंगदैर्ध्य \(\lambda_A\) और \(\lambda_B\) का अनुपात \((\lambda_A / \lambda_B)\) है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two spherical stars \(A\) and \(B\) behave as blackbodies. The ratio of their radii is \(\frac{R_A}{R_B} = 400\), and the ratio of their emitted powers is \(\frac{P_A}{P_B} = 10^4\). The wavelengths corresponding to maximum spectral emissive power are \(\lambda_A\) and \(\lambda_B\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both stars have emissivity \(e = 1\) (ideal blackbodies) and uniform surface temperatures \(T_A\) and \(T_B\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Stefan-Boltzmann Law for a spherical blackbody of radius \(R\) at temperature \(T\):
+\[P = \sigma (4\pi R^2) T^4\]
+Wien's Displacement Law:
+\[\lambda_{\text{peak}} T = b \text{ (constant)} \implies \frac{\lambda_A}{\lambda_B} = \frac{T_B}{T_A}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio of the emitted powers of stars \(A\) and \(B\):
+\[\frac{P_A}{P_B} = \left(\frac{R_A}{R_B}\right)^2 \left(\frac{T_A}{T_B}\right)^4\]
+Substitute \(\frac{P_A}{P_B} = 10^4\) and \(\frac{R_A}{R_B} = 400\):
+\[10^4 = (400)^2 \left(\frac{T_A}{T_B}\right)^4 = 16 \times 10^4 \left(\frac{T_A}{T_B}\right)^4\]
+\[\left(\frac{T_A}{T_B}\right)^4 = \frac{1}{16} \implies \frac{T_A}{T_B} = \frac{1}{2}\]
+Using Wien's Displacement Law:
+\[\frac{\lambda_A}{\lambda_B} = \frac{T_B}{T_A} = 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Star \(A\) has a much larger surface area (\(400^2 = 1.6 \times 10^5\) times) but emits only \(10^4\) times the power of \(B\), so \(A\) must be cooler than \(B\) (\(T_A = T_B/2\)). By Wien's law, a cooler star peaks at a longer wavelength, so \(\lambda_A / \lambda_B = 2\). Thus, the ratio is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>दो गोलाकार तारे \(A\) और \(B\) कृष्णिका की तरह व्यवहार करते हैं। उनकी त्रिज्याओं का अनुपात \(\frac{R_A}{R_B} = 400\) है, और उनकी उत्सर्जित शक्तियों का अनुपात \(\frac{P_A}{P_B} = 10^4\) है। अधिकतम स्पेक्ट्रमी उत्सर्जन शक्ति के संगत तरंगदैर्ध्य \(\lambda_A\) और \(\lambda_B\) हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>दोनों तारों की उत्सर्जकता \(e = 1\) (आदर्श कृष्णिका) और सतह का तापमान एकसमान \(T_A\) तथा \(T_B\) माना गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(T\) तापमान पर \(R\) त्रिज्या की गोलाकार कृष्णिका के लिए स्टीफन-बोल्ट्ज़मान का नियम:
+\[P = \sigma (4\pi R^2) T^4\]
+वीन का विस्थापन नियम:
+\[\lambda_{\text{peak}} T = b \text{ (नियतांक)} \implies \frac{\lambda_A}{\lambda_B} = \frac{T_B}{T_A}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>तारे \(A\) और \(B\) की उत्सर्जित शक्तियों का अनुपात लेने पर:
+\[\frac{P_A}{P_B} = \left(\frac{R_A}{R_B}\right)^2 \left(\frac{T_A}{T_B}\right)^4\]
+\(\frac{P_A}{P_B} = 10^4\) और \(\frac{R_A}{R_B} = 400\) रखने पर:
+\[10^4 = (400)^2 \left(\frac{T_A}{T_B}\right)^4 = 16 \times 10^4 \left(\frac{T_A}{T_B}\right)^4\]
+\[\left(\frac{T_A}{T_B}\right)^4 = \frac{1}{16} \implies \frac{T_A}{T_B} = \frac{1}{2}\]
+वीन के विस्थापन नियम का उपयोग करने पर:
+\[\frac{\lambda_A}{\lambda_B} = \frac{T_B}{T_A} = 2\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>तारे \(A\) का पृष्ठीय क्षेत्रफल बहुत बड़ा (\(400^2 = 1.6 \times 10^5\) गुना) है, लेकिन वह \(B\) की तुलना में केवल \(10^4\) गुना शक्ति उत्सर्जित करता है, इसलिए \(A\), \(B\) की तुलना में ठंडा होना चाहिए (\(T_A = T_B/2\))। वीन के नियम के अनुसार, ठंडे तारे का शिखर अधिक तरंगदैर्ध्य पर होता है, अतः \(\lambda_A / \lambda_B = 2\)। इसलिए अनुपात \(2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:thermal-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q06 - Radioactive fuel lifetime in nuclear power plant</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A nuclear power plant supplying electrical power to a village uses a radioactive material of half life \(T\) years as the fuel. The amount of fuel at the beginning is such that the total power requirement of the village is \(12.5\%\) of the electrical power available from the plant at that time. If the plant is able to meet the total power needs of the village for a maximum period of \(nT\) years, then the value of \(n\) is</p><hr/><p>एक गाँव को विद्युत शक्ति की आपूर्ति करने वाला एक परमाणु ऊर्जा संयंत्र ईंधन के रूप में \(T\) वर्ष अर्ध-आयु वाले रेडियोधर्मी पदार्थ का उपयोग करता है। प्रारंभ में ईंधन की मात्रा ऐसी है कि गाँव की कुल शक्ति आवश्यकता उस समय संयंत्र से उपलब्ध विद्युत शक्ति का \(12.5\%\) है। यदि संयंत्र अधिकतम \(nT\) वर्षों की अवधि के लिए गाँव की कुल शक्ति आवश्यकताओं को पूरा करने में सक्षम है, तो \(n\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Half-life of the radioactive fuel is \(T\) years. At \(t = 0\), the power requirement of the village is \(P_{\text{req}} = 12.5\%\) of the initial available electrical power \(P_0\). The plant meets the demand for a maximum time \(t = nT\) years.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The electrical power generated by the plant is directly proportional to the activity (rate of decay) of the radioactive fuel, and the village's power requirement \(P_{\text{req}}\) remains constant over time.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Radioactive decay law for available power \(P(t)\) after time \(t\):
+\[P(t) = P_0 \left(\frac{1}{2}\right)^{t/T}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 0\):
+\[P_{\text{req}} = 12.5\% \text{ of } P_0 = \frac{12.5}{100}P_0 = \frac{1}{8}P_0\]
+The plant can meet the village's power requirement until \(P(t)\) drops to \(P_{\text{req}}\):
+\[P(t) = P_0 \left(\frac{1}{2}\right)^{t/T} = \frac{1}{8}P_0\]
+\[\left(\frac{1}{2}\right)^{t/T} = \left(\frac{1}{2}\right)^3 \implies \frac{t}{T} = 3 \implies t = 3T\]
+Comparing with \(t = nT\), we get \(n = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>After 3 half-lives, the activity and hence the available power falls to \(\frac{1}{2^3} = \frac{1}{8} = 12.5\%\) of the initial value, matching the village's requirement. Thus, the value of \(n\) is \(3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>रेडियोधर्मी ईंधन की अर्ध-आयु \(T\) वर्ष है। \(t = 0\) पर, गाँव की शक्ति आवश्यकता प्रारंभिक उपलब्ध विद्युत शक्ति \(P_0\) का \(P_{\text{req}} = 12.5\%\) है। संयंत्र अधिकतम \(t = nT\) वर्षों तक मांग को पूरा करता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>संयंत्र द्वारा उत्पन्न विद्युत शक्ति रेडियोधर्मी ईंधन की सक्रियता (क्षय दर) के सीधे आनुपातिक है, और गाँव की शक्ति आवश्यकता \(P_{\text{req}}\) समय के साथ स्थिर रहती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समय \(t\) के बाद उपलब्ध शक्ति \(P(t)\) के लिए रेडियोधर्मी क्षय नियम:
+\[P(t) = P_0 \left(\frac{1}{2}\right)^{t/T}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(t = 0\) पर:
+\[P_{\text{req}} = P_0 \text{ का } 12.5\% = \frac{12.5}{100}P_0 = \frac{1}{8}P_0\]
+संयंत्र गाँव की शक्ति आवश्यकता को तब तक पूरा कर सकता है जब तक \(P(t)\) घटकर \(P_{\text{req}}\) न हो जाए:
+\[P(t) = P_0 \left(\frac{1}{2}\right)^{t/T} = \frac{1}{8}P_0\]
+\[\left(\frac{1}{2}\right)^{t/T} = \left(\frac{1}{2}\right)^3 \implies \frac{t}{T} = 3 \implies t = 3T\]
+\(t = nT\) से तुलना करने पर, हमें \(n = 3\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>3 अर्ध-आयु के बाद, सक्रियता और इसलिए उपलब्ध शक्ति प्रारंभिक मान के \(\frac{1}{2^3} = \frac{1}{8} = 12.5\%\) तक गिर जाती है, जो गाँव की आवश्यकता से मेल खाती है। अतः \(n\) का मान \(3\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q07 - Youngs double slit interference at air water interface</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A Young's double slit interference arrangement with slits \(S_1\) and \(S_2\) is immersed in water (refractive index \(= 4/3\)) as shown in the figure. The positions of maxima on the surface of water are given by \(x^2 = p^2 m^2 \lambda^2 - d^2\), where \(\lambda\) is the wavelength of light in air (refractive index \(= 1\)), \(2d\) is the separation between the slits and \(m\) is an integer. The value of \(p\) is</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Youngs double slit arrangement at air-water interface" /></p><hr/><p>स्लिट्स \(S_1\) और \(S_2\) वाली एक यंग द्वि-स्लिट व्यतिकरण व्यवस्था को चित्र में दिखाए अनुसार पानी (अपवर्तनांक \(= 4/3\)) में डुबोया गया है। पानी की सतह पर उच्चिष्ठों की स्थितियाँ \(x^2 = p^2 m^2 \lambda^2 - d^2\) द्वारा दी गई हैं, जहाँ \(\lambda\) वायु (अपवर्तनांक \(= 1\)) में प्रकाश की तरंगदैर्ध्य है, \(2d\) स्लिट्स के बीच की दूरी है और \(m\) एक पूर्णांक है। \(p\) का मान है</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="वायु-जल अंतरापृष्ठ पर यंग द्वि-स्लिट व्यवस्था" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>As shown in the figure, the air-water interface bisects the segment joining slits \(S_1\) and \(S_2\) of separation \(2d\). Slit \(S_1\) lies in air (\(\mu_1 = 1\)) at a distance \(d\) above the water surface, and slit \(S_2\) lies in water (\(\mu_2 = \frac{4}{3}\)) at a depth \(d\) below the water surface. The point of observation is on the water surface at a horizontal distance \(x\) from the plane of the slits. Maxima occur at \(x^2 = p^2 m^2 \lambda^2 - d^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The slits \(S_1\) and \(S_2\) emit coherent light in phase, and the optical path length in a medium of refractive index \(\mu\) over geometrical path \(r\) is \(\mu r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Geometrical distance from either slit to the point on the water surface:
+\[r_1 = r_2 = \sqrt{x^2 + d^2}\]
+Optical path difference:
+\[\Delta_{\text{opt}} = \mu_2 r_2 - \mu_1 r_1\]
+Condition for constructive interference (maxima):
+\[\Delta_{\text{opt}} = m\lambda \quad (m \in \mathbb{Z})\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(\mu_1 = 1\), \(\mu_2 = \frac{4}{3}\), and \(r_1 = r_2 = \sqrt{x^2 + d^2}\) into the optical path difference:
+\[\Delta_{\text{opt}} = \left(\frac{4}{3} - 1\right)\sqrt{x^2 + d^2} = \frac{1}{3}\sqrt{x^2 + d^2}\]
+Setting \(\Delta_{\text{opt}} = m\lambda\) for maxima:
+\[\frac{1}{3}\sqrt{x^2 + d^2} = m\lambda \implies \sqrt{x^2 + d^2} = 3m\lambda\]
+Squaring both sides:
+\[x^2 + d^2 = 9m^2\lambda^2 \implies x^2 = 3^2 m^2 \lambda^2 - d^2\]
+Comparing with \(x^2 = p^2 m^2 \lambda^2 - d^2\), we get \(p = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both sides of \(x^2 = 3^2 m^2 \lambda^2 - d^2\) have dimensions of \(\text{length}^2\), and \(p = 3\) is a dimensionless positive integer. Thus, the value of \(p\) is \(3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>चित्र में दिखाए अनुसार, वायु-जल अंतरापृष्ठ \(2d\) दूरी वाले स्लिट्स \(S_1\) और \(S_2\) को मिलाने वाले रेखाखंड को समद्विभाजित करता है। स्लिट \(S_1\) वायु (\(\mu_1 = 1\)) में पानी की सतह से \(d\) ऊँचाई पर है, और स्लिट \(S_2\) पानी (\(\mu_2 = \frac{4}{3}\)) में सतह से \(d\) गहराई पर है। प्रेक्षण बिंदु पानी की सतह पर स्लिट्स के तल से \(x\) क्षैतिज दूरी पर है। उच्चिष्ठ \(x^2 = p^2 m^2 \lambda^2 - d^2\) पर प्राप्त होते हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>स्लिट्स \(S_1\) और \(S_2\) समान कला में कला-संबद्ध प्रकाश उत्सर्जित करते हैं, और \(\mu\) अपवर्तनांक वाले माध्यम में ज्यामितीय पथ \(r\) के लिए प्रकाशीय पथ लंबाई \(\mu r\) होती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>पानी की सतह पर स्थित बिंदु की प्रत्येक स्लिट से ज्यामितीय दूरी:
+\[r_1 = r_2 = \sqrt{x^2 + d^2}\]
+प्रकाशीय पथांतर:
+\[\Delta_{\text{opt}} = \mu_2 r_2 - \mu_1 r_1\]
+संपोषी व्यतिकरण (उच्चिष्ठ) की शर्त:
+\[\Delta_{\text{opt}} = m\lambda \quad (m \in \mathbb{Z})\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>प्रकाशीय पथांतर में \(\mu_1 = 1\), \(\mu_2 = \frac{4}{3}\), और \(r_1 = r_2 = \sqrt{x^2 + d^2}\) रखने पर:
+\[\Delta_{\text{opt}} = \left(\frac{4}{3} - 1\right)\sqrt{x^2 + d^2} = \frac{1}{3}\sqrt{x^2 + d^2}\]
+उच्चिष्ठ के लिए \(\Delta_{\text{opt}} = m\lambda\) रखने पर:
+\[\frac{1}{3}\sqrt{x^2 + d^2} = m\lambda \implies \sqrt{x^2 + d^2} = 3m\lambda\]
+दोनों पक्षों का वर्ग करने पर:
+\[x^2 + d^2 = 9m^2\lambda^2 \implies x^2 = 3^2 m^2 \lambda^2 - d^2\]
+\(x^2 = p^2 m^2 \lambda^2 - d^2\) से तुलना करने पर, हमें \(p = 3\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(x^2 = 3^2 m^2 \lambda^2 - d^2\) के दोनों पक्षों की विमा \(\text{लंबाई}^2\) है, और \(p = 3\) एक विमाहीन धनात्मक पूर्णांक है। अतः \(p\) का मान \(3\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:wave-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION1_Q08 - Magnification of concave mirror and convex lens combination</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a concave mirror and a convex lens (refractive index \(= 1.5\)) of focal length \(10\text{ cm}\) each, separated by a distance of \(50\text{ cm}\) in air (refractive index \(= 1\)) as shown in the figure. An object is placed at a distance of \(15\text{ cm}\) from the mirror. Its erect image formed by this combination has magnification \(M_1\). When the set-up is kept in a medium of refractive index \(7/6\), the magnification becomes \(M_2\). The magnitude \(\left|\frac{M_2}{M_1}\right|\) is</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Concave mirror and convex lens separated by 50 cm" /></p><hr/><p>वायु (अपवर्तनांक \(= 1\)) में \(50\text{ cm}\) की दूरी पर स्थित \(10\text{ cm}\) प्रत्येक फोकस दूरी वाले एक अवतल दर्पण और एक उत्तल लेंस (अपवर्तनांक \(= 1.5\)) पर विचार करें, जैसा कि चित्र में दिखाया गया है। दर्पण से \(15\text{ cm}\) की दूरी पर एक वस्तु रखी गई है। इस संयोजन द्वारा बने इसके सीधे प्रतिबिंब का आवर्धन \(M_1\) है। जब इस व्यवस्था को \(7/6\) अपवर्तनांक वाले माध्यम में रखा जाता है, तो आवर्धन \(M_2\) हो जाता है। \(\left|\frac{M_2}{M_1}\right|\) का परिमाण है</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="50 cm की दूरी पर स्थित अवतल दर्पण और उत्तल लेंस" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Focal length of concave mirror in air: \(|f_m| = 10\text{ cm}\). Focal length of convex lens in air: \(f_l = +10\text{ cm}\). Refractive index of lens material: \(\mu_g = 1.5\). Distance between mirror and lens: \(d = 50\text{ cm}\). Object distance from mirror: \(15\text{ cm}\) (towards the lens). Refractive index of the second medium: \(\mu_m = \frac{7}{6}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using standard Cartesian sign convention: for reflection at the mirror, the incident rays travel from right to left (from object towards mirror), so \(u_1 = -15\text{ cm}\) and \(f_m = -10\text{ cm}\) (Wait: with incident light going left, distances to the right of the mirror are negative? Let us take the direction of incident light as positive in each optical step: for the mirror, incident rays go left, so \(u_1 = -15\text{ cm}\) is in front of the mirror, and \(f_m = -10\text{ cm}\); for the lens, rays from the mirror/image travel left to right, so distances to the left of the lens are negative and to the right are positive). Paraxial approximation holds.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Mirror formula: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{f_m}\), with transverse magnification \(m_m = -\frac{v}{u}\).<br/>Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f_l}\), with transverse magnification \(m_l = \frac{v}{u}\).<br/>Lens Maker's formula in a medium of refractive index \(\mu_m\):
+\[\frac{f_l'}{f_l} = \frac{\mu_g - 1}{\frac{\mu_g}{\mu_m} - 1}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Case 1 (In air):</strong><br/>First, for reflection at the concave mirror (\(u_1 = -15\text{ cm}\), \(f_m = -10\text{ cm}\)):
+\[\frac{1}{v_1} + \frac{1}{-15} = \frac{1}{-10} \implies \frac{1}{v_1} = -\frac{1}{10} + \frac{1}{15} = -\frac{1}{30} \implies v_1 = -30\text{ cm}\]
+Magnification by the mirror:
+\[m_1 = -\frac{v_1}{u_1} = -\frac{-30}{-15} = -2\]
+This real, inverted image is formed \(30\text{ cm}\) in front of the mirror, which is at a distance of \(50 - 30 = 20\text{ cm}\) to the left of the convex lens. Thus, for the lens, \(u_2 = -20\text{ cm}\) and \(f_l = +10\text{ cm}\):
+\[\frac{1}{v_2} - \frac{1}{-20} = \frac{1}{10} \implies \frac{1}{v_2} = \frac{1}{10} - \frac{1}{20} = \frac{1}{20} \implies v_2 = +20\text{ cm}\]
+Magnification by the lens:
+\[m_2 = \frac{v_2}{u_2} = \frac{20}{-20} = -1\]
+Total magnification in air:
+\[M_1 = m_1 m_2 = (-2)(-1) = +2\]
+<strong>Case 2 (In medium of refractive index \(\mu_m = 7/6\)):</strong><br/>The focal length of a mirror is independent of the surrounding medium, so \(m_1' = -2\) and the intermediate image is still \(20\text{ cm}\) to the left of the lens (\(u_2' = -20\text{ cm}\)).<br/>For the convex lens in the medium:
+\[\frac{f_l'}{10} = \frac{1.5 - 1}{\frac{1.5}{7/6} - 1} = \frac{0.5}{\frac{9}{7} - 1} = \frac{0.5}{2/7} = \frac{7}{4} \implies f_l' = 17.5\text{ cm} = \frac{35}{2}\text{ cm}\]
+Applying the lens formula:
+\[\frac{1}{v_2'} - \frac{1}{-20} = \frac{2}{35} \implies \frac{1}{v_2'} = \frac{2}{35} - \frac{1}{20} = \frac{8 - 7}{140} = \frac{1}{140} \implies v_2' = +140\text{ cm}\]
+Magnification by the lens in the medium:
+\[m_2' = \frac{v_2'}{u_2'} = \frac{140}{-20} = -7\]
+Total magnification in the medium:
+\[M_2 = m_1' m_2' = (-2)(-7) = +14\]
+Therefore:
+\[\left|\frac{M_2}{M_1}\right| = \left|\frac{14}{2}\right| = 7\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(M_1 = +2\) and \(M_2 = +14\) are positive, confirming an erect final image in both cases. The ratio \(\left|\frac{M_2}{M_1}\right|\) is \(7\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>वायु में अवतल दर्पण की फोकस दूरी: \(|f_m| = 10\text{ cm}\)। वायु में उत्तल लेंस की फोकस दूरी: \(f_l = +10\text{ cm}\)। लेंस के पदार्थ का अपवर्तनांक: \(\mu_g = 1.5\)। दर्पण और लेंस के बीच की दूरी: \(d = 50\text{ cm}\)। दर्पण से वस्तु की दूरी: \(15\text{ cm}\) (लेंस की ओर)। दूसरे माध्यम का अपवर्तनांक: \(\mu_m = \frac{7}{6}\)।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>मानक कार्तीय चिह्न परिपाटी का उपयोग करते हुए, प्रत्येक प्रकाशीय चरण में आपतित प्रकाश की दिशा को धनात्मक लिया जाता है। दर्पण के लिए \(u_1 = -15\text{ cm}\) और \(f_m = -10\text{ cm}\) है; लेंस के लिए बाईं ओर की दूरियाँ ऋणात्मक और दाईं ओर की दूरियाँ धनात्मक हैं। उपाक्षीय (paraxial) सन्निकटन लागू होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दर्पण सूत्र: \(\frac{1}{v} + \frac{1}{u} = \frac{1}{f_m}\), अनुप्रस्थ आवर्धन \(m_m = -\frac{v}{u}\)।<br/>पतले लेंस का सूत्र: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f_l}\), अनुप्रस्थ आवर्धन \(m_l = \frac{v}{u}\)।<br/>\(\mu_m\) अपवर्तनांक वाले माध्यम में लेंस निर्माता सूत्र:
+\[\frac{f_l'}{f_l} = \frac{\mu_g - 1}{\frac{\mu_g}{\mu_m} - 1}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/><strong>स्थिति 1 (वायु में):</strong><br/>अवतल दर्पण से परावर्तन के लिए (\(u_1 = -15\text{ cm}\), \(f_m = -10\text{ cm}\)):
+\[\frac{1}{v_1} + \frac{1}{-15} = \frac{1}{-10} \implies \frac{1}{v_1} = -\frac{1}{10} + \frac{1}{15} = -\frac{1}{30} \implies v_1 = -30\text{ cm}\]
+दर्पण द्वारा आवर्धन:
+\[m_1 = -\frac{v_1}{u_1} = -\frac{-30}{-15} = -2\]
+यह वास्तविक, उल्टा प्रतिबिंब दर्पण के सामने \(30\text{ cm}\) पर बनता है, जो उत्तल लेंस के बाईं ओर \(50 - 30 = 20\text{ cm}\) की दूरी पर है। अतः लेंस के लिए \(u_2 = -20\text{ cm}\) और \(f_l = +10\text{ cm}\):
+\[\frac{1}{v_2} - \frac{1}{-20} = \frac{1}{10} \implies \frac{1}{v_2} = \frac{1}{10} - \frac{1}{20} = \frac{1}{20} \implies v_2 = +20\text{ cm}\]
+लेंस द्वारा आवर्धन:
+\[m_2 = \frac{v_2}{u_2} = \frac{20}{-20} = -1\]
+वायु में कुल आवर्धन:
+\[M_1 = m_1 m_2 = (-2)(-1) = +2\]
+<strong>स्थिति 2 (\(\mu_m = 7/6\) अपवर्तनांक वाले माध्यम में):</strong><br/>दर्पण की फोकस दूरी माध्यम पर निर्भर नहीं करती, इसलिए \(m_1' = -2\) और मध्यवर्ती प्रतिबिंब अभी भी लेंस के बाईं ओर \(20\text{ cm}\) पर है (\(u_2' = -20\text{ cm}\))।<br/>माध्यम में उत्तल लेंस के लिए:
+\[\frac{f_l'}{10} = \frac{1.5 - 1}{\frac{1.5}{7/6} - 1} = \frac{0.5}{\frac{9}{7} - 1} = \frac{0.5}{2/7} = \frac{7}{4} \implies f_l' = 17.5\text{ cm} = \frac{35}{2}\text{ cm}\]
+लेंस सूत्र लागू करने पर:
+\[\frac{1}{v_2'} - \frac{1}{-20} = \frac{2}{35} \implies \frac{1}{v_2'} = \frac{2}{35} - \frac{1}{20} = \frac{8 - 7}{140} = \frac{1}{140} \implies v_2' = +140\text{ cm}\]
+माध्यम में लेंस द्वारा आवर्धन:
+\[m_2' = \frac{v_2'}{u_2'} = \frac{140}{-20} = -7\]
+माध्यम में कुल आवर्धन:
+\[M_2 = m_1' m_2' = (-2)(-7) = +14\]
+अतः:
+\[\left|\frac{M_2}{M_1}\right| = \left|\frac{14}{2}\right| = 7\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(M_1 = +2\) और \(M_2 = +14\) दोनों धनात्मक हैं, जो दोनों स्थितियों में सीधे अंतिम प्रतिबिंब की पुष्टि करते हैं। अनुपात \(\left|\frac{M_2}{M_1}\right|\) का मान \(7\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION2_Q09 - Least count of Vernier callipers and screw gauge</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a Vernier callipers in which each \(1\text{ cm}\) on the main scale is divided into \(8\) equal divisions and a screw gauge with \(100\) divisions on its circular scale. In the Vernier callipers, \(5\) divisions of the Vernier scale coincide with \(4\) divisions on the main scale and in the screw gauge, one complete rotation of the circular scale moves it by two divisions on the linear scale. Then:</p><hr/><p>एक वर्नियर कैलिपर्स पर विचार करें जिसमें मुख्य पैमाने पर प्रत्येक \(1\text{ cm}\) को \(8\) बराबर भागों में विभाजित किया गया है और एक स्क्रू गेज जिसके वृत्तीय पैमाने पर \(100\) भाग हैं। वर्नियर कैलिपर्स में, वर्नियर पैमाने के \(5\) भाग मुख्य पैमाने के \(4\) भागों से संपाती हैं और स्क्रू गेज में, वृत्तीय पैमाने का एक पूर्ण चक्कर इसे रेखीय पैमाने पर दो भाग आगे बढ़ाता है। तब:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For the Vernier callipers: \(1\text{ cm}\) on the main scale has \(8\) equal divisions, and \(5\text{ VSD} = 4\text{ MSD}\).<br/>For the screw gauge: circular scale has \(N = 100\) divisions, and \(1\) complete rotation moves it by \(2\) divisions on the linear scale.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both instruments are free from zero error.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Least count of Vernier callipers: \(\text{LC}_{\text{VC}} = 1\text{ MSD} - 1\text{ VSD}\).<br/>Pitch of screw gauge: \(\text{Pitch} = \text{distance moved in one full rotation} = 2 \times \text{LC}_{\text{linear}}\).<br/>Least count of screw gauge: \(\text{LC}_{\text{SG}} = \frac{\text{Pitch}}{N}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the least count of the Vernier callipers:<br/>\[1\text{ MSD} = \frac{1\text{ cm}}{8} = \frac{10\text{ mm}}{8} = 1.25\text{ mm}\]
+\[5\text{ VSD} = 4\text{ MSD} \implies 1\text{ VSD} = \frac{4}{5}\text{ MSD}\]
+\[\text{LC}_{\text{VC}} = 1\text{ MSD} - \frac{4}{5}\text{ MSD} = \frac{1}{5}\text{ MSD} = \frac{1.25\text{ mm}}{5} = 0.25\text{ mm}\]
+Now evaluate the two conditions for the screw gauge:<br/>1. If the pitch of the screw gauge is twice the least count of the Vernier callipers:
+\[\text{Pitch} = 2 \times 0.25\text{ mm} = 0.5\text{ mm}\]
+\[\text{LC}_{\text{SG}} = \frac{0.5\text{ mm}}{100} = 0.005\text{ mm}\]
+2. If the least count of the linear scale of the screw gauge is twice the least count of the Vernier callipers:
+\[\text{LC}_{\text{linear}} = 2 \times 0.25\text{ mm} = 0.5\text{ mm}\]
+\[\text{Pitch} = 2 \times \text{LC}_{\text{linear}} = 2 \times 0.5\text{ mm} = 1.0\text{ mm}\]
+\[\text{LC}_{\text{SG}} = \frac{1.0\text{ mm}}{100} = 0.01\text{ mm}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When the pitch is \(2 \times \text{LC}_{\text{VC}}\), the screw gauge least count is \(0.005\text{ mm}\). When the linear scale least count is \(2 \times \text{LC}_{\text{VC}}\), the screw gauge least count is \(0.01\text{ mm}\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>वर्नियर कैलिपर्स के लिए: मुख्य पैमाने पर \(1\text{ cm}\) में \(8\) बराबर भाग हैं, और \(5\text{ VSD} = 4\text{ MSD}\) है।<br/>स्क्रू गेज के लिए: वृत्तीय पैमाने पर \(N = 100\) भाग हैं, और \(1\) पूर्ण चक्कर इसे रेखीय पैमाने पर \(2\) भाग आगे बढ़ाता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>दोनों उपकरण शून्यांक त्रुटि से मुक्त हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>वर्नियर कैलिपर्स का अल्पतमांक: \(\text{LC}_{\text{VC}} = 1\text{ MSD} - 1\text{ VSD}\)।<br/>स्क्रू गेज की चूड़ी अंतराल (पिच): \(\text{Pitch} = \text{एक पूर्ण चक्कर में चली गई दूरी} = 2 \times \text{LC}_{\text{linear}}\)।<br/>स्क्रू गेज का अल्पतमांक: \(\text{LC}_{\text{SG}} = \frac{\text{Pitch}}{N}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>वर्नियर कैलिपर्स के अल्पतमांक की गणना करें:<br/>\[1\text{ MSD} = \frac{1\text{ cm}}{8} = \frac{10\text{ mm}}{8} = 1.25\text{ mm}\]
+\[5\text{ VSD} = 4\text{ MSD} \implies 1\text{ VSD} = \frac{4}{5}\text{ MSD}\]
+\[\text{LC}_{\text{VC}} = 1\text{ MSD} - \frac{4}{5}\text{ MSD} = \frac{1}{5}\text{ MSD} = \frac{1.25\text{ mm}}{5} = 0.25\text{ mm}\]
+अब स्क्रू गेज के लिए दोनों स्थितियों का मूल्यांकन करें:<br/>1. यदि स्क्रू गेज की पिच वर्नियर कैलिपर्स के अल्पतमांक की दोगुनी है:
+\[\text{Pitch} = 2 \times 0.25\text{ mm} = 0.5\text{ mm}\]
+\[\text{LC}_{\text{SG}} = \frac{0.5\text{ mm}}{100} = 0.005\text{ mm}\]
+2. यदि स्क्रू गेज के रेखीय पैमाने का अल्पतमांक वर्नियर कैलिपर्स के अल्पतमांक का दोगुना है:
+\[\text{LC}_{\text{linear}} = 2 \times 0.25\text{ mm} = 0.5\text{ mm}\]
+\[\text{Pitch} = 2 \times \text{LC}_{\text{linear}} = 2 \times 0.5\text{ mm} = 1.0\text{ mm}\]
+\[\text{LC}_{\text{SG}} = \frac{1.0\text{ mm}}{100} = 0.01\text{ mm}\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>जब पिच \(2 \times \text{LC}_{\text{VC}}\) होती है, तो स्क्रू गेज का अल्पतमांक \(0.005\text{ mm}\) होता है। जब रेखीय पैमाने का अल्पतमांक \(2 \times \text{LC}_{\text{VC}}\) होता है, तो स्क्रू गेज का अल्पतमांक \(0.01\text{ mm}\) होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>If the pitch of the screw gauge is twice the least count of the Vernier callipers, the least count of the screw gauge is \(0.01\text{ mm}\).</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>If the pitch of the screw gauge is twice the least count of the Vernier callipers, the least count of the screw gauge is \(0.005\text{ mm}\).</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>If the least count of the linear scale of the screw gauge is twice the least count of the Vernier callipers, the least count of the screw gauge is \(0.01\text{ mm}\).</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>If the least count of the linear scale of the screw gauge is twice the least count of the Vernier callipers, the least count of the screw gauge is \(0.005\text{ mm}\).</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2015_SECTION2_Q10 - Units of length and mass from h c G</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Planck's constant \(h\), speed of light \(c\) and gravitational constant \(G\) are used to form a unit of length \(L\) and a unit of mass \(M\). Then the correct option(s) is(are)</p><hr/><p>प्लांक नियतांक \(h\), प्रकाश की चाल \(c\) और गुरुत्वाकर्षण नियतांक \(G\) का उपयोग लंबाई की एक इकाई \(L\) और द्रव्यमान की एक इकाई \(M\) बनाने के लिए किया जाता है। तब सही विकल्प है/हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Fundamental constants \(h\) (Planck's constant), \(c\) (speed of light), and \(G\) (gravitational constant) are combined to form a unit of length \(L\) and a unit of mass \(M\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using dimensional analysis with fundamental dimensions \([M]\), \([L]\), and \([T]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dimensional formulae of the constants:
+\[[h] = [M^1 L^2 T^{-1}]\]
+\[[c] = [L^1 T^{-1}]\]
+\[[G] = [M^{-1} L^3 T^{-2}]\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>For the unit of mass \(M\):</strong><br/>Let \(M \propto h^a c^b G^d\). Equating dimensions:
+\[[M^1 L^0 T^0] = [M L^2 T^{-1}]^a [L T^{-1}]^b [M^{-1} L^3 T^{-2}]^d = [M^{a-d} L^{2a+b+3d} T^{-a-b-2d}]\]
+Comparing exponents:<br/>\(a - d = 1\)<br/>\(2a + b + 3d = 0\)<br/>\(-a - b - 2d = 0\)<br/>Adding the second and third equations: \(a + d = 0 \implies d = -a\).<br/>Substituting into the first equation: \(a - (-a) = 1 \implies a = \frac{1}{2}\), \(d = -\frac{1}{2}\).<br/>Then \(b = -a - 2d = -\frac{1}{2} + 1 = \frac{1}{2}\).<br/>Thus, \(M \propto \sqrt{\frac{hc}{G}}\), which means \(M \propto \sqrt{c}\) and \(M \propto \frac{1}{\sqrt{G}}\).<br/><strong>For the unit of length \(L\):</strong><br/>Let \(L \propto h^p c^q G^r\). Equating dimensions:
+\[[M^0 L^1 T^0] = [M^{p-r} L^{2p+q+3r} T^{-p-q-2r}]\]
+Comparing exponents:<br/>\(p - r = 0 \implies p = r\)<br/>\(2p + q + 3r = 1\)<br/>\(-p - q - 2r = 0\)<br/>Adding the second and third equations: \(p + r = 1\). Since \(p = r\), we get \(p = \frac{1}{2}\) and \(r = \frac{1}{2}\).<br/>Then \(q = -p - 2r = -\frac{3}{2}\).<br/>Thus, \(L \propto \sqrt{\frac{hG}{c^3}}\), which means \(L \propto \sqrt{h}\) and \(L \propto \sqrt{G}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\left[\frac{hc}{G}\right] = \frac{[M L^2 T^{-1}][L T^{-1}]}{[M^{-1} L^3 T^{-2}]} = [M^2]\), and \(\left[\frac{hG}{c^3}\right] = \frac{[M L^2 T^{-1}][M^{-1} L^3 T^{-2}]}{[L^3 T^{-3}]} = [L^2]\). Therefore, the correct relations are \(M \propto \sqrt{c}\), \(L \propto \sqrt{h}\), and \(L \propto \sqrt{G}\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>मूलभूत नियतांकों \(h\) (प्लांक नियतांक), \(c\) (प्रकाश की चाल), और \(G\) (गुरुत्वाकर्षण नियतांक) को संयोजित करके लंबाई की एक इकाई \(L\) और द्रव्यमान की एक इकाई \(M\) बनाई जाती है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>मूलभूत विमाओं \([M]\), \([L]\), और \([T]\) के साथ विमीय विश्लेषण का उपयोग किया जाता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>नियतांकों के विमीय सूत्र:
+\[[h] = [M^1 L^2 T^{-1}]\]
+\[[c] = [L^1 T^{-1}]\]
+\[[G] = [M^{-1} L^3 T^{-2}]\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/><strong>द्रव्यमान की इकाई \(M\) के लिए:</strong><br/>मान लें \(M \propto h^a c^b G^d\)। विमाओं को बराबर करने पर:
+\[[M^1 L^0 T^0] = [M L^2 T^{-1}]^a [L T^{-1}]^b [M^{-1} L^3 T^{-2}]^d = [M^{a-d} L^{2a+b+3d} T^{-a-b-2d}]\]
+घातांकों की तुलना करने पर:<br/>\(a - d = 1\)<br/>\(2a + b + 3d = 0\)<br/>\(-a - b - 2d = 0\)<br/>दूसरे और तीसरे समीकरण को जोड़ने पर: \(a + d = 0 \implies d = -a\)।<br/>पहले समीकरण में रखने पर: \(a - (-a) = 1 \implies a = \frac{1}{2}\), \(d = -\frac{1}{2}\)।<br/>तब \(b = -a - 2d = -\frac{1}{2} + 1 = \frac{1}{2}\)।<br/>अतः \(M \propto \sqrt{\frac{hc}{G}}\), जिसका अर्थ है कि \(M \propto \sqrt{c}\) और \(M \propto \frac{1}{\sqrt{G}}\)।<br/><strong>लंबाई की इकाई \(L\) के लिए:</strong><br/>मान लें \(L \propto h^p c^q G^r\)। विमाओं को बराबर करने पर:
+\[[M^0 L^1 T^0] = [M^{p-r} L^{2p+q+3r} T^{-p-q-2r}]\]
+घातांकों की तुलना करने पर:<br/>\(p - r = 0 \implies p = r\)<br/>\(2p + q + 3r = 1\)<br/>\(-p - q - 2r = 0\)<br/>दूसरे और तीसरे समीकरण को जोड़ने पर: \(p + r = 1\)। चूंकि \(p = r\), हमें \(p = \frac{1}{2}\) और \(r = \frac{1}{2}\) प्राप्त होता है।<br/>तब \(q = -p - 2r = -\frac{3}{2}\)।<br/>अतः \(L \propto \sqrt{\frac{hG}{c^3}}\), जिसका अर्थ है कि \(L \propto \sqrt{h}\) और \(L \propto \sqrt{G}\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>विमाओं की जांच करने पर: \(\left[\frac{hc}{G}\right] = \frac{[M L^2 T^{-1}][L T^{-1}]}{[M^{-1} L^3 T^{-2}]} = [M^2]\), और \(\left[\frac{hG}{c^3}\right] = \frac{[M L^2 T^{-1}][M^{-1} L^3 T^{-2}]}{[L^3 T^{-3}]} = [L^2]\)। इसलिए, सही संबंध \(M \propto \sqrt{c}\), \(L \propto \sqrt{h}\), और \(L \propto \sqrt{G}\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>1</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(M \propto \sqrt{c}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(M \propto \sqrt{G}\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(L \propto \sqrt{h}\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(L \propto \sqrt{G}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION1_Q01 - Equilibrium of hinged horizontal beam with rope</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One end of a horizontal uniform beam of weight \(W\) and length \(L\) is hinged on a vertical wall at point \(O\) and its other end is supported by a light inextensible rope. The other end of the rope is fixed at point \(Q\), at a height \(L\) above the hinge at point \(O\). A block of weight \(\alpha W\) is attached at the point \(P\) of the beam, as shown in the figure (not to scale). The rope can sustain a maximum tension of \((2\sqrt{2})W\). Which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Hinged horizontal beam supported by a rope with attached block" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform horizontal beam \(OP\) of length \(L\) and weight \(W\) is hinged at \(O\) on a vertical wall. A block of weight \(\alpha W\) hangs from end \(P\). A light inextensible rope connects \(P\) to point \(Q\) on the wall at a vertical distance \(L\) above \(O\). The maximum tension the rope can sustain is \(T_{\max} = 2\sqrt{2}W\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The beam is in static translational and rotational equilibrium. Take the horizontal rightward direction as \(+x\), the vertical upward direction as \(+y\), and counterclockwise torques about \(O\) as positive. Let \(R_x\) and \(R_y\) be the horizontal and vertical components of the hinge reaction force at \(O\), and let \(T\) be the tension in the rope. Since \(OQ = OP = L\) and \(\angle QOP = 90^{\circ}\), \(\triangle QOP\) is an isosceles right triangle, so the rope makes an angle of \(45^{\circ}\) with the horizontal beam.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For static equilibrium:<br/>1. Net torque about the hinge \(O\) is zero: \(\sum \tau_O = 0\).<br/>2. Net horizontal force is zero: \(\sum F_x = 0\).<br/>3. Net vertical force is zero: \(\sum F_y = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Taking torques about \(O\):<br/>\[T \sin 45^{\circ} \cdot L - W \cdot \frac{L}{2} - \alpha W \cdot L = 0\]<br/>Dividing through by \(L\) and substituting \(\sin 45^{\circ} = \frac{1}{\sqrt{2}}\):<br/>\[\frac{T}{\sqrt{2}} = W\left(\alpha + \frac{1}{2}\right) \implies T = \sqrt{2}W\left(\alpha + \frac{1}{2}\right)\]<br/>For \(\alpha = 0.5\), the tension in the rope is:<br/>\[T = \sqrt{2}W(0.5 + 0.5) = \sqrt{2}W\]<br/>The rope breaks when \(T > T_{\max}\):<br/>\[\sqrt{2}W\left(\alpha + \frac{1}{2}\right) > 2\sqrt{2}W \implies \alpha + \frac{1}{2} > 2 \implies \alpha > 1.5\]<br/>From horizontal force equilibrium:<br/>\[R_x - T \cos 45^{\circ} = 0 \implies R_x = \frac{T}{\sqrt{2}} = W\left(\alpha + \frac{1}{2}\right)\]<br/>For \(\alpha = 0.5\), \(R_x = W(0.5 + 0.5) = W\).<br/>From vertical force equilibrium:<br/>\[R_y + T \sin 45^{\circ} - W - \alpha W = 0\]<br/>Substituting \(T \sin 45^{\circ} = W\left(\alpha + \frac{1}{2}\right)\):<br/>\[R_y = W(1 + \alpha) - W\left(\alpha + \frac{1}{2}\right) = \frac{W}{2}\]<br/>Thus, \(R_y = \frac{W}{2}\), which is independent of \(\alpha\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All force and torque dimensions are consistent with weight \(W\). Therefore, the vertical component of the reaction force at \(O\) does not depend on \(\alpha\), the horizontal component of the reaction force at \(O\) equals \(W\) when \(\alpha = 0.5\), and the rope breaks if \(\alpha > 1.5\) (while the tension at \(\alpha = 0.5\) is \(\sqrt{2}W\), not \(2W\)).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The vertical component of reaction force at \(O\) does <strong>not</strong> depend on \(\alpha\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The horizontal component of reaction force at \(O\) is equal to \(W\) for \(\alpha = 0.5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The tension in the rope is \(2W\) for \(\alpha = 0.5\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The rope breaks if \(\alpha &gt; 1.5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION1_Q02 - Doppler effect and resonance in closed pipe</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A source, approaching with speed \(u\) towards the open end of a stationary pipe of length \(L\), is emitting a sound of frequency \(f_s\). The farther end of the pipe is closed. The speed of sound in air is \(v\) and \(f_0\) is the fundamental frequency of the pipe. For which of the following combination(s) of \(u\) and \(f_s\), will the sound reaching the pipe lead to a resonance?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A sound source moves with speed \(u\) directly towards the open end of a stationary pipe of length \(L\) whose farther end is closed. The emitted frequency is \(f_s\), the speed of sound in air is \(v\), and the fundamental frequency of the pipe is \(f_0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The air medium is stationary and end corrections are ignored. Because the source approaches the stationary pipe (observer), the apparent frequency received by the pipe is higher than the emitted frequency.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Doppler effect for a source moving towards a stationary observer:<br/>\[f' = f_s \left(\frac{v}{v - u}\right)\]<br/>2. Resonant frequencies of a pipe closed at one end and open at the other are odd integer multiples of the fundamental frequency \(f_0\):<br/>\[f_{\text{res}} = (2k + 1)f_0 = n f_0, \quad n \in \{1, 3, 5, 7, \dots\}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the apparent frequency \(f'\) for each given pair of \(u\) and \(f_s\):<br/>1. For \(u = 0.8v\) and \(f_s = f_0\):<br/>\[f' = f_0 \left(\frac{v}{v - 0.8v}\right) = \frac{f_0}{0.2} = 5f_0\]<br/>Since \(5\) is an odd integer, \(5f_0\) matches the fifth harmonic (an allowed resonant frequency).<br/>2. For \(u = 0.8v\) and \(f_s = 2f_0\):<br/>\[f' = 2f_0 \left(\frac{v}{v - 0.8v}\right) = 10f_0\]<br/>Since \(10\) is even, this does not produce resonance in a closed-open pipe.<br/>3. For \(u = 0.8v\) and \(f_s = 0.5f_0\):<br/>\[f' = 0.5f_0 \left(\frac{v}{v - 0.8v}\right) = 2.5f_0\]<br/>Since \(2.5\) is not an odd integer, this does not produce resonance.<br/>4. For \(u = 0.5v\) and \(f_s = 1.5f_0\):<br/>\[f' = 1.5f_0 \left(\frac{v}{v - 0.5v}\right) = 1.5f_0 \times 2 = 3f_0\]<br/>Since \(3\) is an odd integer, \(3f_0\) matches the third harmonic (an allowed resonant frequency).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Resonance in a closed-open pipe requires \(f'/f_0\) to be an odd positive integer. Only the combinations \((u = 0.8v,\, f_s = f_0)\) and \((u = 0.5v,\, f_s = 1.5f_0)\) yield odd harmonics (\(5f_0\) and \(3f_0\), respectively).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(u = 0.8v\) and \(f_s = f_0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(u = 0.8v\) and \(f_s = 2f_0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(u = 0.8v\) and \(f_s = 0.5f_0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(u = 0.5v\) and \(f_s = 1.5f_0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION1_Q03 - Refraction through composite prism with unequal halves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a prism of prism angle \(\theta = 60^{\circ}\), the refractive indices of the left half and the right half are, respectively, \(n_1\) and \(n_2\) (\(n_2 \geq n_1\)) as shown in the figure. The angle of incidence \(i\) is chosen such that the incident light rays will have minimum deviation if \(n_1 = n_2 = n = 1.5\). For the case of unequal refractive indices, \(n_1 = n\) and \(n_2 = n + \Delta n\) (where \(\Delta n \ll n\)), the angle of emergence \(e = i + \Delta e\). Which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Prism with two halves of refractive indices n1 and n2" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A prism of apex angle \(\theta = 60^{\circ}\) is divided along its angle bisector into a left half of refractive index \(n_1 = n = 1.5\) and a right half of refractive index \(n_2 = n + \Delta n\) with \(\Delta n \ll n\). The angle of incidence \(i\) corresponds to minimum deviation for a homogeneous prism of refractive index \(n = 1.5\). The angle of emergence is \(e = i + \Delta e\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The surrounding medium is air with refractive index \(1\). Since \(\Delta n \ll n\), \(\Delta e\) is small and first-order Taylor expansion in \(\Delta e\) (in radians) is valid.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. At minimum deviation for a symmetric prism of angle \(\theta\): \(r_1 = r_2 = \frac{\theta}{2}\).<br/>2. Snell's law at each interface: \(n_a \sin \theta_a = n_b \sin \theta_b\).<br/>3. Small-angle approximation: \(\sin(i + \Delta e) \approx \sin i + \Delta e \cos i\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the symmetric minimum-deviation condition when \(n_1 = n_2 = n = 1.5\):<br/>\[r_1 = \frac{\theta}{2} = \frac{60^{\circ}}{2} = 30^{\circ}\]<br/>Applying Snell's law at the first face:<br/>\[\sin i = n \sin r_1 = 1.5 \sin 30^{\circ} = 1.5 \times 0.5 = \frac{3}{4}\]<br/>Hence:<br/>\[\cos i = \sqrt{1 - \left(\frac{3}{4}\right)^2} = \frac{\sqrt{7}}{4}\]<br/>When \(n_1 = n\) and \(n_2 = n + \Delta n\), the angle of incidence \(i\) and the refractive index of the first half are unchanged, so the angle of refraction at the first face remains \(r_1 = 30^{\circ}\). The ray inside the left half travels perpendicular to the vertical angle bisector separating the two halves (since the angle between the first face and the bisector is \(30^{\circ}\) and the ray makes \(60^{\circ}\) with the first face, meeting the bisector at \(90^{\circ}\)). Thus, the ray enters the right half at normal incidence without bending, and the angle of incidence at the second face remains \(r_2 = 30^{\circ}\).<br/>Applying Snell's law at the second face (emergence into air):<br/>\[\sin e = n_2 \sin r_2 = (n + \Delta n)\sin 30^{\circ} = \frac{n + \Delta n}{2}\]<br/>Substituting \(e = i + \Delta e\) and using \(\sin(i + \Delta e) \approx \sin i + \Delta e \cos i\) with \(\sin i = \frac{n}{2}\):<br/>\[\frac{n}{2} + \Delta e \cos i \approx \frac{n}{2} + \frac{\Delta n}{2} \implies \Delta e = \frac{\Delta n}{2 \cos i}\]<br/>Substituting \(\cos i = \frac{\sqrt{7}}{4}\):<br/>\[\Delta e = \frac{\Delta n}{2 \cdot \frac{\sqrt{7}}{4}} = \frac{2}{\sqrt{7}}\Delta n \approx 0.756\,\Delta n\]<br/>For \(\Delta n = 2.8 \times 10^{-3}\):<br/>\[\Delta e = \frac{2}{\sqrt{7}} \times 2.8 \times 10^{-3} \approx 2.12 \times 10^{-3}\text{ rad} = 2.12\text{ mrad}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{2}{\sqrt{7}} \approx 0.756 &lt; 1\), \(\Delta e\) (in radians) is smaller than \(\Delta n\), not greater. Clearly \(\Delta e\) is directly proportional to \(\Delta n\), and for \(\Delta n = 2.8 \times 10^{-3}\), \(\Delta e \approx 2.12\text{ mrad}\), which lies between \(2.0\) and \(3.0\) milliradians.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The value of \(\Delta e\) (in radians) is greater than that of \(\Delta n\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\Delta e\) is proportional to \(\Delta n\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\Delta e\) lies between \(2.0\) and \(3.0\) milliradians, if \(\Delta n = 2.8 \times 10^{-3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\Delta e\) lies between \(1.0\) and \(1.6\) milliradians, if \(\Delta n = 2.8 \times 10^{-3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION1_Q04 - Dimensions of the Poynting vector</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A physical quantity \(\vec{S}\) is defined as \(\vec{S} = (\vec{E} \times \vec{B}) / \mu_0\), where \(\vec{E}\) is electric field, \(\vec{B}\) is magnetic field and \(\mu_0\) is the permeability of free space. The dimensions of \(\vec{S}\) are the same as the dimensions of which of the following quantity(ies)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The physical quantity \(\vec{S}\) is defined as \(\vec{S} = \frac{\vec{E} \times \vec{B}}{\mu_0}\), where \(\vec{E}\) is electric field, \(\vec{B}\) is magnetic field, and \(\mu_0\) is the permeability of free space.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Express all dimensional formulae in terms of the fundamental mechanical and electrical dimensions: mass \([M]\), length \([L]\), time \([T]\), and electric current \([I]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Electric field from force on charge: \([E] = \frac{[F]}{[q]} = \frac{M L T^{-2}}{I T} = M L T^{-3} I^{-1}\).<br/>2. Magnetic field from force on current-carrying wire: \([B] = \frac{[F]}{[I][L]} = \frac{M L T^{-2}}{I L} = M T^{-2} I^{-1}\).<br/>3. Permeability of free space from force per unit length between parallel currents: \([\mu_0] = \frac{[F]}{[I]^2} = M L T^{-2} I^{-2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the dimensions of \(\vec{S}\):<br/>\[[\vec{S}] = \frac{[E][B]}{[\mu_0]} = \frac{(M L T^{-3} I^{-1})(M T^{-2} I^{-1})}{M L T^{-2} I^{-2}} = M T^{-3}\]<br/>Now compute the dimensions of each candidate quantity:<br/>1. \(\frac{\text{Energy}}{\text{Charge} \times \text{Current}}\):<br/>\[\frac{M L^2 T^{-2}}{(I T)(I)} = M L^2 T^{-3} I^{-2}\]<br/>2. \(\frac{\text{Force}}{\text{Length} \times \text{Time}}\):<br/>\[\frac{M L T^{-2}}{L \cdot T} = M T^{-3}\]<br/>3. \(\frac{\text{Energy}}{\text{Volume}}\):<br/>\[\frac{M L^2 T^{-2}}{L^3} = M L^{-1} T^{-2}\]<br/>4. \(\frac{\text{Power}}{\text{Area}}\):<br/>\[\frac{M L^2 T^{-3}}{L^2} = M T^{-3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The vector \(\vec{S}\) is the Poynting vector, which represents energy flux (power per unit area) and has dimensions \(M T^{-3}\). Both \(\frac{\text{Force}}{\text{Length} \times \text{Time}}\) and \(\frac{\text{Power}}{\text{Area}}\) have the same dimensions \(M T^{-3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\text{Energy}}{\text{Charge} \times \text{Current}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{\text{Force}}{\text{Length} \times \text{Time}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\text{Energy}}{\text{Volume}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{\text{Power}}{\text{Area}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION1_Q05 - Nuclear fission kinematics and energy conservation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A heavy nucleus \(N\), at rest, undergoes fission \(N \to P + Q\), where \(P\) and \(Q\) are two lighter nuclei. Let \(\delta = M_N - M_P - M_Q\), where \(M_P\), \(M_Q\) and \(M_N\) are the masses of \(P\), \(Q\) and \(N\), respectively. \(E_P\) and \(E_Q\) are the kinetic energies of \(P\) and \(Q\), respectively. The speeds of \(P\) and \(Q\) are \(v_P\) and \(v_Q\), respectively. If \(c\) is the speed of light, which of the following statement(s) is(are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A heavy nucleus \(N\) of mass \(M_N\), initially at rest, fissions into two lighter nuclei \(P\) and \(Q\) of masses \(M_P\) and \(M_Q\), respectively. The mass defect is \(\delta = M_N - M_P - M_Q\). The kinetic energies and speeds of the products are \(E_P, E_Q\) and \(v_P, v_Q\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No external forces act on the system, so total linear momentum and total relativistic energy are conserved. The fission fragments are treated non-relativistically in their kinetic energy and momentum relations (\(E = \frac{p^2}{2m}\), \(p = mv\)), which is standard when \(\delta \ll M_P, M_Q\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conservation of energy (mass-energy equivalence): \(E_P + E_Q = \delta c^2\).<br/>2. Conservation of linear momentum from rest: \(p_P = p_Q = p\).<br/>3. Kinetic energy in terms of momentum: \(E = \frac{p^2}{2m}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From energy conservation, the \(Q\)-value of the fission appears as the sum of the kinetic energies of \(P\) and \(Q\):<br/>\[E_P + E_Q = c^2 \delta\]<br/>From momentum conservation, since the initial momentum is zero, the two fragments move in opposite directions with equal magnitudes of momentum \(p\):<br/>\[M_P v_P = M_Q v_Q = p \implies \frac{v_P}{v_Q} = \frac{M_Q}{M_P}\]<br/>Expressing the total kinetic energy in terms of \(p\):<br/>\[E_P + E_Q = \frac{p^2}{2M_P} + \frac{p^2}{2M_Q} = \frac{p^2}{2}\left(\frac{M_P + M_Q}{M_P M_Q}\right) = \frac{p^2}{2\mu}\]<br/>where \(\mu = \frac{M_P M_Q}{M_P + M_Q}\) is the reduced mass. Equating this to \(c^2 \delta\):<br/>\[\frac{p^2}{2\mu} = c^2 \delta \implies p = c\sqrt{2\mu\delta}\]<br/>Finally, the kinetic energy of \(P\) is:<br/>\[E_P = \frac{p^2}{2M_P} = \frac{2\mu c^2 \delta}{2M_P} = \left(\frac{M_Q}{M_P + M_Q}\right) c^2 \delta\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking limits: if \(M_P \ll M_Q\), the lighter fragment \(P\) carries almost all the kinetic energy (\(E_P \to c^2\delta\)), which matches \(E_P = \frac{M_Q}{M_P + M_Q}c^2\delta\) and contradicts \(\frac{M_P}{M_P + M_Q}c^2\delta\). Thus, the correct relations are \(E_P + E_Q = c^2\delta\), \(\frac{v_P}{v_Q} = \frac{M_Q}{M_P}\), and the magnitude of momentum of each fragment is \(c\sqrt{2\mu\delta}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(E_{P} + E_{Q} = c^{2}\delta\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(E_{P} = \left(\frac{M_{P}}{M_{P} + M_{Q}}\right)c^{2}\delta\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\frac{v_{P}}{v_{Q}} = \frac{M_{Q}}{M_{P}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The magnitude of momentum for \(P\) as well as \(Q\) is \(c\sqrt{2\mu\delta}\), where \(\mu = \frac{M_P M_Q}{(M_P + M_Q)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION1_Q06 - Magnetic field due to two concentric circular loops</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two concentric circular loops, one of radius \(R\) and the other of radius \(2R\), lie in the \(xy\)-plane with the origin as their common center, as shown in the figure. The smaller loop carries current \(I_1\) in the anti-clockwise direction and the larger loop carries current \(I_2\) in the clockwise direction, with \(I_2 &gt; 2I_1\). \(\vec{B}(x,y)\) denotes the magnetic field at a point \((x,y)\) in the \(xy\)-plane. Which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Two concentric circular current-carrying loops in the xy-plane" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two concentric circular loops of radii \(R\) and \(2R\) lie in the \(xy\)-plane centered at the origin \(O\). The inner loop carries current \(I_1\) anti-clockwise, and the outer loop carries current \(I_2\) clockwise, with \(I_2 &gt; 2I_1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take \(+\hat{k}\) (normally outward from the \(xy\)-plane) as positive and \(-\hat{k}\) (normally inward into the \(xy\)-plane) as negative.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Biot–Savart law: \(d\vec{B} = \frac{\mu_0 I}{4\pi} \frac{d\vec{l} \times \vec{r}'}{r'^3}\).<br/>2. Magnetic field at the center of a circular loop of radius \(a\) carrying current \(I\): \(B = \frac{\mu_0 I}{2a}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Direction in the \(xy\)-plane: For any point \((x, y)\) in the \(xy\)-plane, every current element \(d\vec{l}\) and displacement vector \(\vec{r}'\) from the element to \((x, y)\) lie entirely in the \(xy\)-plane. Hence \(d\vec{l} \times \vec{r}'\) is always parallel to the \(z\)-axis, so \(\vec{B}(x, y)\) is perpendicular to the \(xy\)-plane everywhere in the plane.<br/>2. Radial symmetry: Both loops are circular, centered at the origin, and carry steady uniform currents. Rotating the coordinate axes around the \(z\)-axis leaves the system unchanged, so \(|\vec{B}(x, y)|\) depends only on the radial distance \(r = \sqrt{x^2 + y^2}\).<br/>3. Region \(r &lt; R\): At the origin (\(r = 0\)), the inner loop produces \(B_1(0) = \frac{\mu_0 I_1}{2R}\) along \(+\hat{k}\), while the outer loop produces \(B_2(0) = \frac{\mu_0 I_2}{2(2R)} = \frac{\mu_0 I_2}{4R}\) along \(-\hat{k}\). Because \(I_2 &gt; 2I_1\), we have \(\frac{I_2}{4R} &gt; \frac{I_1}{2R}\), so \(B_z(0) &lt; 0\). As \(r \to R^-\), the field of the inner loop diverges to \(+\infty\) along \(+\hat{k}\), whereas the field of the outer loop remains finite. By continuity of \(B_z(r)\) for \(0 \le r &lt; R\), there exists a radius \(r_0 \in (0, R)\) where \(B_z(r_0) = 0\). Hence \(|\vec{B}(x, y)|\) is not non-zero at all points for \(r &lt; R\).<br/>4. Region between the loops (\(R &lt; r &lt; 2R\)): Outside the inner anti-clockwise loop (\(r &gt; R\)), its magnetic field points into the plane (\(-\hat{k}\)). Inside the outer clockwise loop (\(r &lt; 2R\)), its magnetic field also points into the plane (\(-\hat{k}\)). Therefore, the net magnetic field points normally inward (\(-\hat{k}\)), not outward, for all points between the two loops.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\vec{B}(x, y)\) is perpendicular to the \(xy\)-plane at any point in the plane, and \(|\vec{B}(x, y)|\) depends on \(x\) and \(y\) only through the radial distance \(r = \sqrt{x^2 + y^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\vec{B}(x,y)\) is perpendicular to the \(xy\)-plane at any point in the plane</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|\vec{B}(x,y)|\) depends on \(x\) and \(y\) only through the radial distance \(r = \sqrt{x^2 + y^2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(|\vec{B}(x,y)|\) is non-zero at all points for \(r &lt; R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\vec{B}(x,y)\) points normally outward from the \(xy\)-plane for all the points between the two loops</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

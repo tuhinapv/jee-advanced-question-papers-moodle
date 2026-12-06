@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q01 - Surface velocity of an expanding uniform sphere</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider an expanding sphere of instantaneous radius \(R\) whose total mass remains constant. The expansion is such that the instantaneous density \(\rho\) remains uniform throughout the volume. The rate of fractional change in density \(\left(\frac{1}{\rho}\frac{d\rho}{dt}\right)\) is constant. The velocity \(v\) of any point on the surface of the expanding sphere is proportional to</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A sphere of instantaneous radius \(R\) expands while its total mass \(M\) remains constant. The instantaneous density \(\rho\) is uniform throughout the volume at every instant, and the fractional rate of change of density \(\frac{1}{\rho}\frac{d\rho}{dt}\) is a constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the constant rate of fractional change in density be \(-k\) (since the sphere is expanding at constant mass, density decreases with time, so \(\frac{1}{\rho}\frac{d\rho}{dt} = -k\) where \(k > 0\) is a constant). The outward radial velocity of any point on the surface is \(v = \frac{dR}{dt}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total mass of a uniform sphere of radius \(R\) and density \(\rho\) is given by \[M = \rho V = \frac{4}{3}\pi R^3 \rho\] Since \(M\) is constant, its time derivative is zero: \(\frac{dM}{dt} = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating the mass expression with respect to time \(t\) gives \[\frac{dM}{dt} = \frac{4}{3}\pi \left( R^3 \frac{d\rho}{dt} + 3\rho R^2 \frac{dR}{dt} \right) = 0\] Dividing both sides by \(\frac{4}{3}\pi \rho R^3\) yields \[\frac{1}{\rho}\frac{d\rho}{dt} + \frac{3}{R}\frac{dR}{dt} = 0\] Substituting \(\frac{1}{\rho}\frac{d\rho}{dt} = -k\) and \(v = \frac{dR}{dt}\) into this equation gives \[-k + \frac{3v}{R} = 0 \implies v = \frac{k}{3}R\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(k\) is a constant, the dimensions of \(k\) are \(\text{T}^{-1}\), so \(\frac{k}{3}R\) has dimensions of \(\text{L}\text{T}^{-1}\), matching velocity. Therefore, the velocity \(v\) of any point on the surface is directly proportional to \(R\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(R\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.333333333" format="html">
+      <text><![CDATA[<p>\(R^3\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{1}{R}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(R^{2/3}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q02 - Maximum height increase of rolling regular polygons</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider regular polygons with number of sides \(n = 3, 4, 5, \dots\) as shown in the figure. The center of mass of all the polygons is at height \(h\) from the ground. They roll on a horizontal surface about the leading vertex without slipping and sliding as depicted. The maximum increase in height of the locus of the center of mass for each polygon is \(\Delta\). Then \(\Delta\) depends on \(n\) and \(h\) as</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Equilateral triangle rolling about leading vertex" /> <img src="@@PLUGINFILE@@/img-1.jpeg" alt="Square rolling about leading vertex" /> <img src="@@PLUGINFILE@@/img-2.jpeg" alt="Regular pentagon rolling about leading vertex" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Regular polygons with \(n = 3, 4, 5, \dots\) sides rest on a horizontal surface such that the center of mass is at height \(h\) above the ground. Each polygon rolls without slipping or sliding about its leading vertex, and \(\Delta\) denotes the maximum increase in the height of the center of mass during this motion.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each polygon is uniform, so its center of mass coincides with its geometric center. When rolling about the leading vertex on a horizontal plane, the vertex acts as an instantaneous pivot at ground level, so the center of mass traces a circular arc of radius \(R\) equal to the circumradius (distance from the center to a vertex).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In a regular \(n\)-sided polygon, each side subtends a central angle \(\frac{2\pi}{n}\) at the center. The perpendicular from the center to a side (the apothem, of length \(h\)) bisects this central angle into two angles of \(\frac{\pi}{n}\). Relating the apothem \(h\) and circumradius \(R\): \[\cos\left(\frac{\pi}{n}\right) = \frac{h}{R} \implies R = \frac{h}{\cos\left(\frac{\pi}{n}\right)}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>As the polygon rotates about the leading vertex, the center of mass attains its maximum height when the line joining the pivot vertex to the center of mass becomes vertical. At that instant, the height of the center of mass above the ground is \(R\). Therefore, the maximum increase in height \(\Delta\) from the initial height \(h\) is \[\Delta = R - h = \frac{h}{\cos\left(\frac{\pi}{n}\right)} - h = h\left(\frac{1}{\cos\left(\frac{\pi}{n}\right)} - 1\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n \to \infty\) (a circle), \(\cos(\pi/n) \to 1\) and \(\Delta \to 0\), which is physically expected because a rolling circle maintains a constant center-of-mass height. For \(n = 4\) (a square), \(\Delta = h(\sqrt{2} - 1)\), matching half the diagonal minus half the side. Thus, \(\Delta = h\left(\frac{1}{\cos\left(\frac{\pi}{n}\right)} - 1\right)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\Delta = h \sin^2\left(\frac{\pi}{n}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\Delta = h\left(\frac{1}{\cos\left(\frac{\pi}{n}\right)} - 1\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\Delta = h \sin\left(\frac{2\pi}{n}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\Delta = h \tan^2\left(\frac{\pi}{2n}\right)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q03 - Ratio of change in de Broglie wavelength to incident wavelength</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A photoelectric material having work-function \(\phi_0\) is illuminated with light of wavelength \(\lambda\) (\(\lambda < \frac{hc}{\phi_0}\)). The fastest photoelectron has a de Broglie wavelength \(\lambda_d\). A change in wavelength of the incident light by \(\Delta\lambda\) results in a change \(\Delta\lambda_d\) in \(\lambda_d\). Then the ratio \(\Delta\lambda_d/\Delta\lambda\) is proportional to</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Work function of the photoelectric material is \(\phi_0\), incident light wavelength is \(\lambda\) (with \(\lambda < \frac{hc}{\phi_0}\), ensuring photoemission occurs), and the fastest emitted photoelectron has de Broglie wavelength \(\lambda_d\). Small changes \(\Delta\lambda\) and \(\Delta\lambda_d\) are considered.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Photoelectrons are assumed to be non-relativistic so that kinetic energy \(K_{\max} = \frac{p^2}{2m}\), where \(m\) is the electron mass and \(p\) is its maximum momentum. The changes \(\Delta\lambda\) and \(\Delta\lambda_d\) are small enough to be related by differentials.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Einstein's photoelectric equation, the maximum kinetic energy of the photoelectron is \[K_{\max} = \frac{hc}{\lambda} - \phi_0\] By the de Broglie relation, \[\lambda_d = \frac{h}{p} = \frac{h}{\sqrt{2m K_{\max}}} \implies K_{\max} = \frac{h^2}{2m\lambda_d^2}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the two expressions for \(K_{\max}\) gives \[\frac{h^2}{2m\lambda_d^2} = \frac{hc}{\lambda} - \phi_0\] Differentiating both sides (with \(h\), \(c\), \(m\), and \(\phi_0\) constant): \[\frac{h^2}{2m} \left(-\frac{2}{\lambda_d^3}\right) d\lambda_d = hc \left(-\frac{1}{\lambda^2}\right) d\lambda\] Simplifying yields \[\frac{h^2}{m\lambda_d^3} d\lambda_d = \frac{hc}{\lambda^2} d\lambda \implies \frac{d\lambda_d}{d\lambda} = \frac{mc}{h} \frac{\lambda_d^3}{\lambda^2}\] For small changes, \(\frac{\Delta\lambda_d}{\Delta\lambda} \approx \frac{d\lambda_d}{d\lambda} \propto \frac{\lambda_d^3}{\lambda^2}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\frac{\lambda_d^3}{\lambda^2}\) has dimensions of length, and \(\frac{mc}{h}\) has dimensions of \(\text{length}^{-1}\) (inverse Compton wavelength), so the ratio \(\frac{\Delta\lambda_d}{\Delta\lambda}\) is dimensionless as required. Thus, \(\Delta\lambda_d/\Delta\lambda\) is proportional to \(\lambda_d^3/\lambda^2\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\lambda_d/\lambda\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\lambda_d^2/\lambda^2\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\lambda_d^3/\lambda\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\lambda_d^3/\lambda^2\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q04 - Magnetic field at center of star-shaped wire loop</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A symmetric star shaped conducting wire loop is carrying a steady state current \(I\) as shown in the figure. The distance between the diametrically opposite vertices of the star is \(4a\). The magnitude of the magnetic field at the center of the loop is</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Symmetric six-pointed star shaped conducting wire loop carrying steady current I" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A symmetric six-pointed star-shaped conducting wire loop carries a steady current \(I\). The distance between diametrically opposite outer vertices is \(4a\), so the distance from the center \(O\) of the star to each outer vertex is \(2a\). The loop consists of \(12\) identical straight wire segments.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry of a regular six-pointed star (hexagram), all \(12\) straight segments carry current in the same rotational sense around the center \(O\) and therefore produce magnetic fields in the same direction (perpendicular to the plane of the loop) at \(O\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnetic field magnitude at a perpendicular distance \(d\) from a straight current-carrying wire segment whose endpoints lie on the same side of the foot of the perpendicular at angles \(\theta_1\) and \(\theta_2\) (\(\theta_1 > \theta_2\)) is \[B_{\text{seg}} = \frac{\mu_0 I}{4\pi d}(\sin\theta_1 - \sin\theta_2)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Consider one straight segment \(VW\) connecting an outer vertex \(V\) to an adjacent inner vertex \(W\). Because the star has \(12\) identical segments around \(360^\circ\), the central angle subtended by each segment at \(O\) is \(\angle VOW = \frac{360^\circ}{12} = 30^\circ\). In a regular hexagram, the angle at the outer vertex \(V\) between adjacent sides is \(60^\circ\), so the radial line \(OV\) bisects this angle, giving \(\angle OVW = 30^\circ\). Dropping a perpendicular \(OP\) from \(O\) onto the line containing segment \(VW\), the perpendicular distance from the center to the wire is \[d = OP = OV \sin 30^\circ = 2a \left(\frac{1}{2}\right) = a\] In right-angled \(\triangle OPV\), \(\angle POV = 90^\circ - 30^\circ = 60^\circ\). Since \(\angle VOW = 30^\circ\), we have \(\angle POW = \angle POV - \angle VOW = 60^\circ - 30^\circ = 30^\circ\). Because both \(V\) and \(W\) lie on the same side of the foot of the perpendicular \(P\), the magnetic field due to one segment is \[B_{\text{seg}} = \frac{\mu_0 I}{4\pi a} \left(\sin 60^\circ - \sin 30^\circ\right) = \frac{\mu_0 I}{4\pi a} \left(\frac{\sqrt{3} - 1}{2}\right)\] Since all \(12\) segments contribute in the same direction, the total magnetic field at the center \(O\) is \[B = 12 B_{\text{seg}} = 12 \cdot \frac{\mu_0 I}{4\pi a} \left(\frac{\sqrt{3} - 1}{2}\right) = \frac{\mu_0 I}{4\pi a} 6\left[\sqrt{3} - 1\right]\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sqrt{3} > 1\), the magnitude is positive, and the prefactor \(\frac{\mu_0 I}{4\pi a}\) has the correct dimensions of magnetic field. Thus, the magnitude of the magnetic field at the center is \(\frac{\mu_0 I}{4\pi a} 6[\sqrt{3} - 1]\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{\mu_0 I}{4\pi a} 6[\sqrt{3} - 1]\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{\mu_0 I}{4\pi a} 6[\sqrt{3} + 1]\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{\mu_0 I}{4\pi a} 3[\sqrt{3} - 1]\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{\mu_0 I}{4\pi a} 3[2 - \sqrt{3}]\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q05 - Position vector relation for a point on a vector</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Three vectors \(\vec{P}\), \(\vec{Q}\) and \(\vec{R}\) are shown in the figure. Let \(S\) be any point on the vector \(\vec{R}\). The distance between the points \(P\) and \(S\) is \(b|\vec{R}|\). The general relation among vectors \(\vec{P}\), \(\vec{Q}\) and \(\vec{S}\) is</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Vector diagram showing position vectors P, Q, S from origin O and vector R from P to Q" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the origin \(O\), the position vectors of points \(P\), \(Q\), and \(S\) are \(\vec{P}\), \(\vec{Q}\), and \(\vec{S}\), respectively. The vector \(\vec{R} = \vec{Q} - \vec{P}\) is directed from \(P\) to \(Q\). Point \(S\) lies on \(\vec{R}\) at a distance \(b|\vec{R}|\) from \(P\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(S\) lies on the directed line segment from \(P\) to \(Q\) along \(\vec{R}\), the displacement vector \(\overrightarrow{PS}\) has the same direction as \(\vec{R}\) and magnitude \(b|\vec{R}|\), with \(0 \le b \le 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the triangle law of vector addition applied to \(\triangle OPS\): \[\vec{S} = \vec{P} + \overrightarrow{PS}\] Also, \(\overrightarrow{PS} = b\vec{R}\) and \(\vec{R} = \vec{Q} - \vec{P}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(\overrightarrow{PS} = b\vec{R}\) into the vector addition equation gives \[\vec{S} = \vec{P} + b\vec{R}\] Now substituting \(\vec{R} = \vec{Q} - \vec{P}\) yields \[\vec{S} = \vec{P} + b(\vec{Q} - \vec{P}) = (1 - b)\vec{P} + b\vec{Q}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(b = 0\), \(\vec{S} = \vec{P}\) (point \(S\) coincides with \(P\)); when \(b = 1\), \(\vec{S} = \vec{Q}\) (point \(S\) coincides with \(Q\)). Both boundary checks are consistent. Therefore, the general relation is \(\vec{S} = (1 - b)\vec{P} + b\vec{Q}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\vec{S} = (1 - b)\vec{P} + b\vec{Q}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\vec{S} = (b - 1)\vec{P} + b\vec{Q}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\vec{S} = (1 - b^2)\vec{P} + b\vec{Q}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\vec{S} = (1 - b)\vec{P} + b^2\vec{Q}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q06 - Minimum velocity to escape the Sun-Earth system</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A rocket is launched normal to the surface of the Earth, away from the Sun, along the line joining the Sun and the Earth. The Sun is \(3 \times 10^5\) times heavier than the Earth and is at a distance \(2.5 \times 10^4\) times larger than the radius of the Earth. The escape velocity from Earth's gravitational field is \(v_e = 11.2\text{ km s}^{-1}\). The minimum initial velocity (\(v_s\)) required for the rocket to be able to leave the <em>Sun-Earth system</em> is closest to<br/>(<em>Ignore the rotation and revolution of the Earth and the presence of any other planet</em>)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the Sun \(M_S = 3 \times 10^5 M_E\), where \(M_E\) is the mass of the Earth. Distance between the Sun and the Earth \(d = 2.5 \times 10^4 R_E\), where \(R_E\) is the radius of the Earth. Escape velocity from Earth's surface alone is \(v_e = 11.2\text{ km s}^{-1}\). Rotation and revolution of the Earth and other planets are neglected.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Gravitational potential energy is taken as zero at infinity. Since the rocket is launched from the side of the Earth opposite to the Sun, its initial distance from the Earth's center is \(R_E\) and from the Sun's center is \(d + R_E \approx d\) (since \(d \gg R_E\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By conservation of mechanical energy, the minimum initial speed \(v_s\) to reach infinity with zero residual speed satisfies \[\frac{1}{2} m v_s^2 - \frac{G M_E m}{R_E} - \frac{G M_S m}{d} = 0\] Also, the escape velocity from Earth alone is given by \[v_e^2 = \frac{2 G M_E}{R_E}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying the energy conservation equation by \(\frac{2}{m}\) gives \[v_s^2 = \frac{2 G M_E}{R_E} + \frac{2 G M_S}{d} = v_e^2 + \frac{2 G (3 \times 10^5 M_E)}{2.5 \times 10^4 R_E}\] Simplifying the ratio \(\frac{3 \times 10^5}{2.5 \times 10^4} = \frac{30}{2.5} = 12\): \[v_s^2 = v_e^2 + 12 v_e^2 = 13 v_e^2\] Taking the square root and substituting \(v_e = 11.2\text{ km s}^{-1}\): \[v_s = \sqrt{13}\, v_e \approx 3.606 \times 11.2\text{ km s}^{-1} \approx 40.4\text{ km s}^{-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value \(40.4\text{ km s}^{-1}\) is closest to \(42\text{ km s}^{-1}\) among the given choices, and is physically reasonable because escaping both the Earth and the Sun requires a speed substantially larger than \(v_e = 11.2\text{ km s}^{-1}\). Thus, \(v_s = 42\text{ km s}^{-1}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(v_s = 22\text{ km s}^{-1}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(v_s = 42\text{ km s}^{-1}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(v_s = 62\text{ km s}^{-1}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(v_s = 72\text{ km s}^{-1}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q07 - Fractional error in measuring depth of a well</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A person measures the depth of a well by measuring the time interval between dropping a stone and receiving the sound of impact with the bottom of the well. The error in his measurement of time is \(\delta T = 0.01\) seconds and he measures the depth of the well to be \(L = 20\) meters. Take the acceleration due to gravity \(g = 10\text{ ms}^{-2}\) and the velocity of sound is \(300\text{ ms}^{-1}\). Then the fractional error in the measurement, \(\delta L/L\), is closest to</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Measured depth of the well \(L = 20\text{ m}\), error in total time interval \(\delta T = 0.01\text{ s}\), acceleration due to gravity \(g = 10\text{ m s}^{-2}\), and speed of sound \(v = 300\text{ m s}^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance on the falling stone is neglected, and the stone is dropped from rest. The error \(\delta T\) is small compared to the total time \(T\), so linear error propagation using differentials applies.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total measured time \(T\) is the sum of the time of fall \(t_1\) and the time taken by sound to travel upward \(t_2\): \[T = t_1 + t_2 = \sqrt{\frac{2L}{g}} + \frac{L}{v}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(T\) with respect to \(L\) gives \[\frac{dT}{dL} = \frac{1}{\sqrt{2gL}} + \frac{1}{v}\] Substituting \(g = 10\text{ m s}^{-2}\), \(L = 20\text{ m}\), and \(v = 300\text{ m s}^{-1}\): \[\sqrt{2gL} = \sqrt{2 \times 10 \times 20} = \sqrt{400} = 20\text{ m s}^{-1}\] Therefore, \[\frac{dT}{dL} = \frac{1}{20} + \frac{1}{300} = \frac{15 + 1}{300} = \frac{16}{300}\text{ s m}^{-1}\] Using \(\delta T \approx \frac{dT}{dL}\,\delta L\), the error in \(L\) is \[\delta L = \frac{300}{16} \delta T = \frac{300}{16} \times 0.01 = \frac{3}{16}\text{ m}\] Hence, the fractional error is \[\frac{\delta L}{L} = \frac{3/16}{20} = \frac{3}{320} \approx 0.009375\] Converting to a percentage: \[\frac{\delta L}{L} \times 100\% \approx 0.94\% \approx 1\%\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(t_1 = 2\text{ s}\) and \(\delta T = 0.01\text{ s}\) corresponds to \(\delta T / t_1 = 0.5\%\), and \(L \propto t_1^2\) approximately, the fractional error in \(L\) should be roughly \(2 \times 0.5\% = 1\%\). Thus, the fractional error \(\delta L/L\) is closest to \(1\%\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>0.2%</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>1%</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>3%</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>5%</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

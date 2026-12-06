@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q10 - Condition for zero current in middle resistor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two ideal batteries of emf \(V_1\) and \(V_2\) and three resistances \(R_1\), \(R_2\) and \(R_3\) are connected as shown in the figure. The current in resistance \(R_2\) would be zero if</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Circuit with two batteries V1, V2 and three resistors R1, R2, R3" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two ideal batteries of emf \(V_1\) and \(V_2\) and three resistors \(R_1\), \(R_2\), and \(R_3\) are connected in a two-loop circuit sharing the central branch containing \(R_2\). We require the current through \(R_2\) to be zero.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the left node of \(R_2\) be at potential \(0\text{ V}\) and the right node of \(R_2\) be at potential \(V_Y\). From the battery polarities shown in the diagram, \(V_1\) has its positive terminal at the top and \(V_2\) has its positive terminal at the bottom, so both batteries tend to drive current clockwise around the outer loop.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Ohm's law: \(I = \frac{\Delta V}{R}\).<br/>2. Kirchhoff's current law (KCL) and Kirchhoff's voltage law (KVL).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>If the current through \(R_2\) is zero, then the potential difference across \(R_2\) must be zero, so \(V_Y = 0\text{ V}\).<br/>By KCL, the same current \(I\) flows clockwise through the outer loop containing \(V_1, R_1, V_2,\) and \(R_3\):<br/>\[I = \frac{V_1 + V_2}{R_1 + R_3}\]<br/>In the top branch, starting from the left node (\(0\text{ V}\)) and going through \(V_1\) and \(R_1\) to the right node (\(V_Y = 0\text{ V}\)):<br/>\[0 + V_1 - I R_1 = 0 \implies I = \frac{V_1}{R_1}\]<br/>Equating the two expressions for \(I\):<br/>\[\frac{V_1}{R_1} = \frac{V_1 + V_2}{R_1 + R_3} \implies V_1 R_1 + V_1 R_3 = V_1 R_1 + V_2 R_1 \implies \frac{V_1}{R_1} = \frac{V_2}{R_3}\]<br/>Note that this condition is independent of \(R_2\). Checking each relation:<br/>1. When \(V_1 = V_2\) and \(R_1 = R_2 = R_3\), we have \(\frac{V_1}{R_1} = \frac{V_2}{R_3}\), which satisfies the condition.<br/>2. When \(V_1 = V_2\) and \(R_1 = 2R_2 = R_3\), we have \(R_1 = R_3\) and \(V_1 = V_2\), so \(\frac{V_1}{R_1} = \frac{V_2}{R_3}\) is satisfied.<br/>3. When \(V_1 = 2V_2\) and \(2R_1 = 2R_2 = R_3\), we have \(R_3 = 2R_1\), so \(\frac{V_1}{R_1} = \frac{2V_2}{R_1}\) while \(\frac{V_2}{R_3} = \frac{V_2}{2R_1}\), which does not satisfy the condition.<br/>4. When \(2V_1 = V_2\) and \(2R_1 = R_2 = R_3\), we have \(V_2 = 2V_1\) and \(R_3 = 2R_1\), so \(\frac{V_2}{R_3} = \frac{2V_1}{2R_1} = \frac{V_1}{R_1}\), which satisfies the condition.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The current in \(R_2\) is zero whenever \(\frac{V_1}{R_1} = \frac{V_2}{R_3}\), regardless of the value of \(R_2\). This holds for \(V_1 = V_2,\ R_1 = R_2 = R_3\); \(V_1 = V_2,\ R_1 = 2R_2 = R_3\); and \(2V_1 = V_2,\ 2R_1 = R_2 = R_3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(V_1 = V_2\) and \(R_1 = R_2 = R_3\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(V_1 = V_2\) and \(R_1 = 2R_2 = R_3\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(V_1 = 2V_2\) and \(2R_1 = 2R_2 = R_3\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(2V_1 = V_2\) and \(2R_1 = R_2 = R_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q11 - Relative velocity of two airplanes in vertical plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Airplanes \(A\) and \(B\) are flying with constant velocity in the same vertical plane at angles \(30^\circ\) and \(60^\circ\) with respect to the horizontal respectively as shown in figure. The speed of \(A\) is \(100\sqrt{3}\text{ m s}^{-1}\). At time \(t = 0\text{ s}\), an observer in \(A\) finds \(B\) at a distance of \(500\text{ m}\). This observer sees \(B\) moving with a constant velocity perpendicular to the line of motion of \(A\). If at \(t = t_0\), \(A\) just escapes being hit by \(B\), \(t_0\) in seconds is</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Airplanes A and B flying at 30 degrees and 60 degrees to the horizontal" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Angle of flight of \(A\) with horizontal: \(\theta_A = 30^\circ\), speed \(v_A = 100\sqrt{3}\text{ m s}^{-1}\). Angle of flight of \(B\) with horizontal: \(\theta_B = 60^\circ\). Initial separation at \(t = 0\text{ s}\) is \(d = 500\text{ m}\). The velocity of \(B\) relative to \(A\) is perpendicular to the velocity of \(A\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take axes parallel and perpendicular to the line of motion of airplane \(A\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Relative velocity: \(\vec{v}_{BA} = \vec{v}_B - \vec{v}_A\).<br/>Since \(\vec{v}_{BA} \perp \vec{v}_A\), the component of \(\vec{v}_{BA}\) along \(\vec{v}_A\) is zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The angle between \(\vec{v}_B\) and \(\vec{v}_A\) is \(60^\circ - 30^\circ = 30^\circ\).<br/>Equating the component of \(\vec{v}_B\) along \(\vec{v}_A\) to \(v_A\):<br/>\[v_B \cos 30^\circ = v_A \implies v_B \left(\frac{\sqrt{3}}{2}\right) = 100\sqrt{3}\text{ m s}^{-1} \implies v_B = 200\text{ m s}^{-1}\]<br/>The relative speed of \(B\) with respect to \(A\) (directed perpendicular to the line of motion of \(A\)) is:<br/>\[v_{BA} = v_B \sin 30^\circ = 200 \times \frac{1}{2} = 100\text{ m s}^{-1}\]<br/>Since \(A\) just escapes being hit by \(B\) at \(t = t_0\), \(B\) covers the initial separation \(d = 500\text{ m}\) at relative speed \(v_{BA}\):<br/>\[t_0 = \frac{d}{v_{BA}} = \frac{500\text{ m}}{100\text{ m s}^{-1}} = 5\text{ s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The units are consistent (\(\text{m} / (\text{m s}^{-1}) = \text{s}\)). Thus, \(t_0 = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q12 - Maximum percentage error in Young's modulus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>During Searle's experiment, zero of the Vernier scale lies between \(3.20 \times 10^{-2}\text{ m}\) and \(3.25 \times 10^{-2}\text{ m}\) of the main scale. The \(20^{\text{th}}\) division of the Vernier scale exactly coincides with one of the main scale divisions. When an additional load of \(2\text{ kg}\) is applied to the wire, the zero of the Vernier scale still lies between \(3.20 \times 10^{-2}\text{ m}\) and \(3.25 \times 10^{-2}\text{ m}\) of the main scale but now the \(45^{\text{th}}\) division of Vernier scale coincides with one of the main scale divisions. The length of the thin metallic wire is \(2\text{ m}\) and its cross-sectional area is \(8 \times 10^{-7}\text{ m}^2\). The least count of the Vernier scale is \(1.0 \times 10^{-5}\text{ m}\). The maximum percentage error in the Young's modulus of the wire is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Least count of Vernier scale \(\text{LC} = 1.0 \times 10^{-5}\text{ m}\). Initial Vernier coincidence \(n_1 = 20\), final Vernier coincidence \(n_2 = 45\), both with the same main scale reading \(3.20 \times 10^{-2}\text{ m}\). Additional load \(m = 2\text{ kg}\), wire length \(L = 2\text{ m}\), cross-sectional area \(A = 8 \times 10^{-7}\text{ m}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The values of load \(m\), acceleration due to gravity \(g\), length \(L\), and area \(A\) are exact as given. The maximum error in the measured extension \(\Delta l\) using the Vernier scale is taken as one least count, \(\Delta(\Delta l) = \text{LC} = 1.0 \times 10^{-5}\text{ m}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Young's modulus: \(Y = \frac{m g L}{A \Delta l}\).<br/>2. Maximum percentage error in \(Y\): \(\frac{\Delta Y}{Y} \times 100\% = \frac{\Delta(\Delta l)}{\Delta l} \times 100\%\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The initial reading is:<br/>\[l_1 = 3.20 \times 10^{-2}\text{ m} + 20 \times (1.0 \times 10^{-5}\text{ m})\]<br/>The final reading is:<br/>\[l_2 = 3.20 \times 10^{-2}\text{ m} + 45 \times (1.0 \times 10^{-5}\text{ m})\]<br/>The extension produced by the \(2\text{ kg}\) load is:<br/>\[\Delta l = l_2 - l_1 = (45 - 20) \times 1.0 \times 10^{-5}\text{ m} = 25 \times 10^{-5}\text{ m}\]<br/>The maximum percentage error in Young's modulus is:<br/>\[\frac{\Delta Y}{Y} \times 100\% = \frac{1.0 \times 10^{-5}\text{ m}}{25 \times 10^{-5}\text{ m}} \times 100\% = 4\%\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The percentage error is dimensionless and equals \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q13 - Angular speed of circular disc under three forces</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform circular disc of mass \(1.5\text{ kg}\) and radius \(0.5\text{ m}\) is initially at rest on a horizontal frictionless surface. Three forces of equal magnitude \(F = 0.5\text{ N}\) are applied simultaneously along the three sides of an equilateral triangle \(XYZ\) with its vertices on the perimeter of the disc (see figure). One second after applying the forces, the angular speed of the disc in \(\text{rad s}^{-1}\) is</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Uniform circular disc with three forces along sides of inscribed equilateral triangle XYZ" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of uniform circular disc \(M = 1.5\text{ kg}\), radius \(R = 0.5\text{ m}\), initial angular speed \(\omega_0 = 0\). Three forces each of magnitude \(F = 0.5\text{ N}\) act along the sides of an inscribed equilateral triangle \(XYZ\) in the same cyclic sense. Time elapsed \(t = 1\text{ s}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The surface is frictionless, and all three forces produce torques in the same rotational sense (anticlockwise) about the center \(O\) of the disc.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a uniform disc about its central perpendicular axis: \(I = \frac{1}{2} M R^2\).<br/>2. Torque of a force: \(\tau = F d\), where \(d\) is the perpendicular distance from the axis to the line of action.<br/>3. Rotational dynamics: \(\tau_{\text{net}} = I \alpha\) and \(\omega = \omega_0 + \alpha t\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The moment of inertia of the disc is:<br/>\[I = \frac{1}{2} (1.5\text{ kg})(0.5\text{ m})^2 = \frac{3}{16}\text{ kg m}^2 = 0.1875\text{ kg m}^2\]<br/>Each side of the inscribed equilateral triangle subtends \(120^\circ\) at the center \(O\), so the perpendicular distance from \(O\) to each side is:<br/>\[d = R \cos 60^\circ = \frac{R}{2} = \frac{0.5}{2} = 0.25\text{ m}\]<br/>The net torque about \(O\) is:<br/>\[\tau_{\text{net}} = 3 F d = 3 \times 0.5\text{ N} \times 0.25\text{ m} = 0.375\text{ N m} = \frac{3}{8}\text{ N m}\]<br/>The angular acceleration is:<br/>\[\alpha = \frac{\tau_{\text{net}}}{I} = \frac{3/8}{3/16} = 2\text{ rad s}^{-2}\]<br/>After \(t = 1\text{ s}\), the angular speed is:<br/>\[\omega = 0 + (2\text{ rad s}^{-2})(1\text{ s}) = 2\text{ rad s}^{-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Note that the vector sum of the three forces is zero, so the center of mass remains at rest while the disc rotates about \(O\) with angular speed \(2\text{ rad s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q14 - Radius of curvature between parallel current wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two parallel wires in the plane of the paper are distance \(X_0\) apart. A point charge is moving with speed \(u\) between the wires in the same plane at a distance \(X_1\) from one of the wires. When the wires carry current of magnitude \(I\) in the same direction, the radius of curvature of the path of the point charge is \(R_1\). In contrast, if the currents \(I\) in the two wires have directions opposite to each other, the radius of curvature of the path is \(R_2\). If \(\frac{X_0}{X_1} = 3\), the value of \(\frac{R_1}{R_2}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two long parallel wires separated by \(X_0\) carry currents of equal magnitude \(I\). A point charge moves with speed \(u\) in the plane of the wires at distance \(X_1\) from one wire, where \(\frac{X_0}{X_1} = 3\). Radius of curvature is \(R_1\) for parallel currents and \(R_2\) for antiparallel currents.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{X_0}{X_1} = 3\), the distance from the first wire is \(X_1\) and from the second wire is \(X_0 - X_1 = 2X_1\). The magnetic field at the charge is perpendicular to the plane of the paper (and thus perpendicular to the velocity \(\vec{u}\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic field due to a long straight wire at distance \(r\): \(B = \frac{\mu_0 I}{2\pi r}\).<br/>2. Radius of curvature of a charge \(q\) of mass \(m\) moving perpendicular to \(\vec{B}\): \(R = \frac{m u}{q B}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When the currents are in the same direction, the magnetic fields due to the two wires at a point between them are in opposite directions, so the net magnetic field magnitude is:<br/>\[B_1 = \left|\frac{\mu_0 I}{2\pi X_1} - \frac{\mu_0 I}{2\pi (2X_1)}\right| = \frac{\mu_0 I}{4\pi X_1}\]<br/>When the currents are in opposite directions, the magnetic fields due to the two wires at a point between them are in the same direction, so the net magnetic field magnitude is:<br/>\[B_2 = \frac{\mu_0 I}{2\pi X_1} + \frac{\mu_0 I}{2\pi (2X_1)} = \frac{3\mu_0 I}{4\pi X_1}\]<br/>Since \(R = \frac{m u}{q B} \propto \frac{1}{B}\), the ratio of the radii of curvature is:<br/>\[\frac{R_1}{R_2} = \frac{B_2}{B_1} = \frac{3\mu_0 I / (4\pi X_1)}{\mu_0 I / (4\pi X_1)} = 3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because the field is weaker for same-direction currents, the radius of curvature \(R_1\) is larger than \(R_2\) by a factor of \(3\). Thus, \(\frac{R_1}{R_2} = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q15 - Dimensional analysis of visibility in fog</text></name>
+    <questiontext format="html"><text><![CDATA[<p>To find the distance \(d\) over which a signal can be seen clearly in foggy conditions, a railways engineer uses dimensional analysis and assumes that the distance depends on the mass density \(\rho\) of the fog, intensity (power/area) \(S\) of the light from the signal and its frequency \(f\). The engineer finds that \(d\) is proportional to \(S^{1/n}\). The value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Visibility distance \(d\) depends on fog mass density \(\rho\), light intensity \(S\) (power per unit area), and frequency \(f\), with \(d \propto S^{1/n}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Express \(d\) as a product of powers: \(d = k \rho^a S^b f^c\), where \(k\) is a dimensionless constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dimensional homogeneity requires the dimensions of both sides to match:<br/>\([d] = [L]\), \([\rho] = [M L^{-3}]\), \([S] = \frac{[M L^2 T^{-3}]}{[L^2]} = [M T^{-3}]\), and \([f] = [T^{-1}]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating dimensions:<br/>\[[L^1 M^0 T^0] = [M L^{-3}]^a [M T^{-3}]^b [T^{-1}]^c = [M^{a+b} L^{-3a} T^{-3b-c}]\]<br/>Comparing the exponents of \(L\), \(M\), and \(T\):<br/>For \(L\): \(-3a = 1 \implies a = -\frac{1}{3}\)<br/>For \(M\): \(a + b = 0 \implies b = -a = \frac{1}{3}\)<br/>Since \(d \propto S^b = S^{1/n}\), we have \(\frac{1}{n} = \frac{1}{3}\), so \(n = 3\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(b = \frac{1}{3}\), \(c = -3b = -1\), giving \(d \propto \rho^{-1/3} S^{1/3} f^{-1}\), whose dimensions are \([M^{-1/3} L] [M^{1/3} T^{-1}] [T] = [L]\). Thus, \(n = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q16 - Galvanometer conversion into voltmeter and ammeter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A galvanometer gives full scale deflection with \(0.006\text{ A}\) current. By connecting it to a \(4990\ \Omega\) resistance, it can be converted into a voltmeter of range \(0 - 30\text{ V}\). If connected to a \(\frac{2n}{249}\ \Omega\) resistance, it becomes an ammeter of range \(0 - 1.5\text{ A}\). The value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Full-scale deflection current \(I_g = 0.006\text{ A}\). Series resistance \(R_s = 4990\ \Omega\) gives voltmeter range \(V = 30\text{ V}\). Shunt resistance \(S = \frac{2n}{249}\ \Omega\) gives ammeter range \(I = 1.5\text{ A}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(G\) be the internal resistance of the galvanometer.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Voltmeter conversion: \(V = I_g (G + R_s)\).<br/>2. Ammeter conversion: \(I_g G = (I - I_g) S\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the voltmeter condition:<br/>\[30 = 0.006 (G + 4990) \implies G + 4990 = \frac{30}{0.006} = 5000\ \Omega \implies G = 10\ \Omega\]<br/>From the ammeter condition:<br/>\[0.006 \times 10 = (1.5 - 0.006) S \implies 0.06 = 1.494 S\]<br/>\[S = \frac{0.06}{1.494} = \frac{60}{1494} = \frac{10}{249}\ \Omega\]<br/>Equating this to the given shunt resistance \(\frac{2n}{249}\ \Omega\):<br/>\[\frac{2n}{249} = \frac{10}{249} \implies n = 5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(G = 10\ \Omega\) and \(S = \frac{10}{249}\ \Omega\), the current dividing ratio is \(249:1\), so \(0.006\text{ A}\) through \(G\) corresponds to \(1.494\text{ A}\) through \(S\), totaling \(1.5\text{ A}\). Thus, \(n = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q17 - Kinetic energy of block on elliptical rail</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an elliptically shaped rail \(PQ\) in the vertical plane with \(OP = 3\text{ m}\) and \(OQ = 4\text{ m}\). A block of mass \(1\text{ kg}\) is pulled along the rail from \(P\) to \(Q\) with a force of \(18\text{ N}\), which is always parallel to line \(PQ\) (see the figure given). Assuming no frictional losses, the kinetic energy of the block when it reaches \(Q\) is \((n \times 10)\text{ Joules}\). The value of \(n\) is (take acceleration due to gravity \(= 10\text{ m s}^{-2}\))</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Elliptical rail PQ in vertical plane with OP = 3 m and OQ = 4 m" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Horizontal semi-axis \(OP = 3\text{ m}\), vertical semi-axis \(OQ = 4\text{ m}\), mass \(m = 1\text{ kg}\), pulling force \(F = 18\text{ N}\) always parallel to chord \(PQ\), \(g = 10\text{ m s}^{-2}\), no friction.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block starts from rest at \(P\) (\(K_P = 0\)). Since the force \(\vec{F}\) is constant in both magnitude and direction (along \(\overrightarrow{PQ}\)), the work done by \(\vec{F}\) depends only on the net displacement \(\overrightarrow{PQ}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Work done by a constant force: \(W_F = \vec{F} \cdot \overrightarrow{PQ}\).<br/>2. Work done by gravity: \(W_g = -m g \Delta h\).<br/>3. Work-energy theorem: \(\Delta K = W_F + W_g\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The length of the displacement vector \(\overrightarrow{PQ}\) is:<br/>\[PQ = \sqrt{OP^2 + OQ^2} = \sqrt{3^2 + 4^2} = 5\text{ m}\]<br/>Since \(\vec{F}\) is parallel to \(\overrightarrow{PQ}\), the work done by the pulling force is:<br/>\[W_F = F \cdot PQ = 18\text{ N} \times 5\text{ m} = 90\text{ J}\]<br/>The work done by gravity as the block rises by \(OQ = 4\text{ m}\) is:<br/>\[W_g = -m g (OQ) = -(1\text{ kg})(10\text{ m s}^{-2})(4\text{ m}) = -40\text{ J}\]<br/>By the work-energy theorem, the kinetic energy at \(Q\) is:<br/>\[K_Q = W_F + W_g = 90\text{ J} - 40\text{ J} = 50\text{ J} = 5 \times 10\text{ J}\]<br/>Thus, \(n = 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The normal force from the frictionless rail is always perpendicular to the displacement and does zero work. Hence \(K_Q = 50\text{ J}\) and \(n = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q18 - Collision time of balls in accelerating rocket</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A rocket is moving in a gravity free space with a constant acceleration of \(2\text{ m s}^{-2}\) along \(+x\) direction (see figure). The length of a chamber inside the rocket is \(4\text{ m}\). A ball is thrown from the left end of the chamber in \(+x\) direction with a speed of \(0.3\text{ m s}^{-1}\) relative to the rocket. At the same time, another ball is thrown in \(-x\) direction with a speed of \(0.2\text{ m s}^{-1}\) from its right end relative to the rocket. The time in seconds when the two balls hit each other is</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Rocket chamber of length 4 m accelerating at 2 m/s^2 with two balls thrown toward each other" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Rocket acceleration \(a = 2\text{ m s}^{-2}\) along \(+x\) in gravity-free space. Chamber length \(L = 4\text{ m}\). Ball 1 is thrown from the left end (\(x = 0\)) with \(u_1 = +0.3\text{ m s}^{-1}\) relative to the rocket; Ball 2 is thrown from the right end (\(x = 4\text{ m}\)) with \(u_2 = -0.2\text{ m s}^{-1}\) relative to the rocket.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the non-inertial frame of the rocket, each ball in flight experiences a pseudo-acceleration \(a_{\text{rel}} = -2\text{ m s}^{-2}\) along \(-x\). Because both balls have the same acceleration in flight, their relative acceleration while both are in flight is zero. However, Ball 1 reaches the left wall before \(8\text{ s}\); depending on whether wall collision is modeled (inelastic rest on the left wall) or idealized unrestricted motion is assumed, two standard answers arise.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kinematics in the rocket frame: \(x(t) = x_0 + u t + \frac{1}{2} a_{\text{rel}} t^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Accounting for the left-wall collision: The position of Ball 1 is \(x_1(t) = 0.3 t - t^2\), so it returns to the left wall (\(x_1 = 0\)) at \(t = 0.3\text{ s}\) and remains there. The position of Ball 2 is \(x_2(t) = 4 - 0.2 t - t^2\). Setting \(x_2(t) = 0\):<br/>\[t^2 + 0.2 t - 4 = 0 \implies t = \frac{-0.2 + \sqrt{0.04 + 16}}{2} \approx 1.9\text{ s}\]<br/>Rounding to the nearest integer gives \(t = 2\text{ s}\).<br/>2. Ignoring the wall constraint (idealized relative motion): While both balls are in flight, their relative acceleration is zero and their relative speed of approach is \(0.3 + 0.2 = 0.5\text{ m s}^{-1}\), giving:<br/>\[t = \frac{4\text{ m}}{0.5\text{ m s}^{-1}} = 8\text{ s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(2\) (with wall collision) and \(8\) (ignoring wall collision) are accepted integer answers.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q19 - Angular momentum conservation on rotating platform</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A horizontal circular platform of radius \(0.5\text{ m}\) and mass \(0.45\text{ kg}\) is free to rotate about its axis. Two massless spring toy-guns, each carrying a steel ball of mass \(0.05\text{ kg}\) are attached to the platform at a distance \(0.25\text{ m}\) from the centre on its either sides along its diameter (see figure). Each gun simultaneously fires the balls horizontally and perpendicular to the diameter in opposite directions. After leaving the platform, the balls have horizontal speed of \(9\text{ m s}^{-1}\) with respect to the ground. The rotational speed of the platform in \(\text{rad s}^{-1}\) after the balls leave the platform is</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Horizontal circular platform firing two steel balls in opposite directions" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Platform mass \(M = 0.45\text{ kg}\), radius \(R = 0.5\text{ m}\). Mass of each ball \(m = 0.05\text{ kg}\), distance from center \(r = 0.25\text{ m}\), ground speed of each ball after firing \(v = 9\text{ m s}^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The system (platform plus both balls) starts from rest with zero initial angular momentum. No external torque acts about the vertical axis of rotation.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conservation of angular momentum: \(L_{\text{initial}} = L_{\text{final}} = 0 \implies I \omega = 2 m v r\).<br/>2. Moment of inertia of a uniform circular disc: \(I = \frac{1}{2} M R^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The moment of inertia of the platform is:<br/>\[I = \frac{1}{2} (0.45\text{ kg})(0.5\text{ m})^2 = 0.05625\text{ kg m}^2\]<br/>The magnitude of angular momentum carried away by the two balls is:<br/>\[L_{\text{balls}} = 2 m v r = 2 \times (0.05\text{ kg}) \times (9\text{ m s}^{-1}) \times (0.25\text{ m}) = 0.225\text{ kg m}^2\text{ s}^{-1}\]<br/>By conservation of angular momentum, the platform rotates in the opposite sense with angular speed:<br/>\[\omega = \frac{L_{\text{balls}}}{I} = \frac{0.225}{0.05625} = 4\text{ rad s}^{-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(0.225 / 0.05625 = 4\) exactly. The rotational speed of the platform is \(4\text{ rad s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_Q20 - Ratio of heat supplied along thermodynamic paths</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thermodynamic system is taken from an initial state \(i\) with internal energy \(U_i = 100\text{ J}\) to the final state \(f\) along two different paths \(iaf\) and \(ibf\), as schematically shown in the figure. The work done by the system along the paths \(af\), \(ib\) and \(bf\) are \(W_{af} = 200\text{ J}\), \(W_{ib} = 50\text{ J}\) and \(W_{bf} = 100\text{ J}\) respectively. The heat supplied to the system along the path \(iaf\), \(ib\) and \(bf\) are \(Q_{iaf}\), \(Q_{ib}\) and \(Q_{bf}\) respectively. If the internal energy of the system in the state \(b\) is \(U_b = 200\text{ J}\) and \(Q_{iaf} = 500\text{ J}\), the ratio \(\frac{Q_{bf}}{Q_{ib}}\) is</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="P-V diagram showing thermodynamic paths iaf and ibf" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(U_i = 100\text{ J}\), \(U_b = 200\text{ J}\), \(W_{af} = 200\text{ J}\), \(W_{ib} = 50\text{ J}\), \(W_{bf} = 100\text{ J}\), \(Q_{iaf} = 500\text{ J}\). From the \(P\text{-}V\) diagram, process \(ia\) is isochoric (constant volume).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the standard physics convention: \(Q = \Delta U + W\), where \(Q\) is heat supplied to the system and \(W\) is work done by the system.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. First law of thermodynamics: \(Q = \Delta U + W\).<br/>2. Internal energy \(U\) is a state function, so \(\Delta U_{if}\) is independent of the path taken.<br/>3. Isochoric process: \(W_{ia} = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Along path \(iaf\), since \(ia\) is isochoric (\(W_{ia} = 0\)):<br/>\[W_{iaf} = W_{ia} + W_{af} = 0 + 200\text{ J} = 200\text{ J}\]<br/>Applying the first law to path \(iaf\):<br/>\[\Delta U_{if} = Q_{iaf} - W_{iaf} = 500\text{ J} - 200\text{ J} = 300\text{ J}\]<br/>Hence, the internal energy at state \(f\) is:<br/>\[U_f = U_i + \Delta U_{if} = 100\text{ J} + 300\text{ J} = 400\text{ J}\]<br/>Along path \(ib\):<br/>\[Q_{ib} = (U_b - U_i) + W_{ib} = (200 - 100) + 50 = 150\text{ J}\]<br/>Along path \(bf\):<br/>\[Q_{bf} = (U_f - U_b) + W_{bf} = (400 - 200) + 100 = 300\text{ J}\]<br/>Therefore, the required ratio is:<br/>\[\frac{Q_{bf}}{Q_{ib}} = \frac{300\text{ J}}{150\text{ J}} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check total heat along \(ibf\): \(Q_{ibf} = 150 + 300 = 450\text{ J}\), and \(W_{ibf} = 50 + 100 = 150\text{ J}\), giving \(\Delta U_{if} = 450 - 150 = 300\text{ J}\), which matches path \(iaf\). Thus, \(\frac{Q_{bf}}{Q_{ib}} = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

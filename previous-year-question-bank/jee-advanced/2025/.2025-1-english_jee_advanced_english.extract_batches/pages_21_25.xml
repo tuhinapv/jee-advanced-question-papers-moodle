@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2025_SECTION4_Q15 - AC circuit load and current waveform matching</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>A circuit with an electrical load having impedance \(Z\) is connected with an AC source as shown in the diagram. The source voltage varies in time as \(V(t) = 300 \sin(400t)\text{ V}\), where \(t\) is time in \(\text{s}\). List-I shows various options for the load. The possible currents \(i(t)\) in the circuit as a function of time are given in List-II.</p>
+      <p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="AC circuit with impedance Z" /></p>
+      <p>Choose the option that describes the correct match between the entries in List-I to those in List-II.</p>
+      <p><strong>List-I</strong></p>
+      <p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Load P: 30 ohm resistor" /></p>
+      <p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Load Q: 30 ohm resistor and 100 mH inductor" /></p>
+      <p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Load R: 50 microfarad capacitor, 30 ohm resistor, and 25 mH inductor" /></p>
+      <p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Load S: 50 microfarad capacitor, 60 ohm resistor, and 125 mH inductor" /></p>
+      <p><strong>List-II</strong></p>
+      <p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="Current waveform 1" /></p>
+      <p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Current waveform 2" /></p>
+      <p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Current waveform 3" /></p>
+      <p><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Current waveform 4" /></p>
+      <p><img src="@@PLUGINFILE@@/img-27.jpeg" alt="Current waveform 5" /></p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The AC source voltage is \(V(t) = 300 \sin(400t)\text{ V}\), which gives peak voltage \(V_0 = 300\text{ V}\) and angular frequency \(\omega = 400\text{ rad/s}\). Four series loads are considered: a pure \(30\ \Omega\) resistor; a \(30\ \Omega\) resistor with a \(100\text{ mH}\) inductor; a \(50\ \mu\text{F}\) capacitor, \(30\ \Omega\) resistor, and \(25\text{ mH}\) inductor; and a \(50\ \mu\text{F}\) capacitor, \(60\ \Omega\) resistor, and \(125\text{ mH}\) inductor.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In a series RLC circuit driven by \(V(t) = V_0 \sin(\omega t)\), the steady-state current is \(i(t) = I_0 \sin(\omega t - \phi)\), where \(\tan\phi = \frac{X_L - X_C}{R}\). A positive \(\phi\) means the current lags the voltage (inductive load), so \(i(0) &lt; 0\); a negative \(\phi\) means the current leads the voltage (capacitive load), so \(i(0) &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inductive reactance is \(X_L = \omega L\), capacitive reactance is \(X_C = \frac{1}{\omega C}\), impedance magnitude is \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), and peak current is \(I_0 = \frac{V_0}{Z}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>For the pure \(30\ \Omega\) resistor: \(Z = 30\ \Omega\), \(I_0 = \frac{300}{30} = 10\text{ A}\), and \(\phi = 0\). Thus \(i(t) = 10\sin(400t)\text{ A}\), which starts at zero and peaks at \(10\text{ A}\).<br/>For the \(30\ \Omega\) resistor and \(100\text{ mH}\) inductor: \(X_L = 400 \times 0.1 = 40\ \Omega\), \(Z = \sqrt{30^2 + 40^2} = 50\ \Omega\), and \(I_0 = \frac{300}{50} = 6\text{ A}\). The current lags the voltage with \(\sin\phi = \frac{40}{50} = 0.8\), so at \(t = 0\), \(i(0) = -6 \times 0.8 = -4.8\text{ A}\) (near \(-5\text{ A}\)), and the waveform peaks at \(6\text{ A}\) after \(\omega t = \frac{\pi}{2}\).<br/>For the \(50\ \mu\text{F}\) capacitor, \(30\ \Omega\) resistor, and \(25\text{ mH}\) inductor: \(X_C = \frac{1}{400 \times 50 \times 10^{-6}} = 50\ \Omega\) and \(X_L = 400 \times 0.025 = 10\ \Omega\). The net reactance is \(X_L - X_C = -40\ \Omega\), so \(Z = \sqrt{30^2 + (-40)^2} = 50\ \Omega\) and \(I_0 = 6\text{ A}\). The current leads the voltage, giving \(i(0) = +4.8\text{ A}\) (near \(+5\text{ A}\)) and peaking at \(6\text{ A}\) before \(\omega t = \frac{\pi}{2}\).<br/>For the \(50\ \mu\text{F}\) capacitor, \(60\ \Omega\) resistor, and \(125\text{ mH}\) inductor: \(X_C = 50\ \Omega\) and \(X_L = 400 \times 0.125 = 50\ \Omega\). Since \(X_L = X_C\), the circuit is at resonance, so \(Z = 60\ \Omega\), \(I_0 = \frac{300}{60} = 5\text{ A}\), and \(\phi = 0\). Thus \(i(t) = 5\sin(400t)\text{ A}\), which starts at zero and peaks at \(5\text{ A}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Each peak current and initial value at \(t = 0\) uniquely identifies its waveform: the \(30\ \Omega\) resistor gives a \(10\text{ A}\) sine wave; the RL load gives a lagging \(6\text{ A}\) wave starting near \(-5\text{ A}\); the capacitive RLC load gives a leading \(6\text{ A}\) wave starting near \(+5\text{ A}\); and the resonant RLC load gives a \(5\text{ A}\) sine wave.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P→3, Q→5, R→2, S→1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P→1, Q→5, R→2, S→3</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P→3, Q→4, R→2, S→1</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P→1, Q→4, R→2, S→5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>media:circuit</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2025_SECTION4_Q16 - Energy dependence on atomic number matching</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>List-I shows various functional dependencies of energy (\(E\)) on the atomic number (\(Z\)). Energies associated with certain phenomena are given in List-II.</p>
+      <p>Choose the option that describes the correct match between the entries in List-I to those in List-II.</p>
+      <p><strong>List-I</strong></p>
+      <p>(P) \(E \propto Z^{2}\)</p>
+      <p>(Q) \(E \propto (Z - 1)^{2}\)</p>
+      <p>(R) \(E \propto Z(Z - 1)\)</p>
+      <p>(S) \(E\) is practically independent of \(Z\)</p>
+      <p><strong>List-II</strong></p>
+      <p>(1) energy of characteristic x-rays</p>
+      <p>(2) electrostatic part of the nuclear binding energy for stable nuclei with mass numbers in the range 30 to 170</p>
+      <p>(3) energy of continuous x-rays</p>
+      <p>(4) average nuclear binding energy per nucleon for stable nuclei with mass number in the range 30 to 170</p>
+      <p>(5) energy of radiation due to electronic transitions from hydrogen-like atoms</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>The dependence of energy \(E\) on atomic number \(Z\) is governed by the Bohr model for hydrogen-like atoms, Moseley's law for characteristic X-rays, Coulomb repulsion among protons in a nucleus, and saturation of the strong nuclear force.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>For electronic transitions in hydrogen-like atoms, the energy levels are \(E_n = -\frac{13.6\, Z^2}{n^2}\text{ eV}\), so the emitted photon energy satisfies \(E \propto Z^2\).<br/>For characteristic X-rays (such as \(K_\alpha\) radiation), screening by the remaining inner-shell electron gives Moseley's law, where the transition energy satisfies \(E \propto (Z - 1)^2\).<br/>For the electrostatic part of the nuclear binding energy, each of the \(Z\) protons interacts with the remaining \((Z - 1)\) protons, giving \(\frac{Z(Z-1)}{2}\) pairs; thus the Coulomb energy term is proportional to \(Z(Z - 1)\).<br/>For stable nuclei with mass numbers between \(30\) and \(170\), the short-range nuclear force saturates, making the average binding energy per nucleon nearly constant (around \(8.5\text{ MeV}\)) and practically independent of \(Z\).</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>Therefore, \(E \propto Z^2\) corresponds to electronic transitions in hydrogen-like atoms, \(E \propto (Z - 1)^2\) corresponds to characteristic X-rays, \(E \propto Z(Z - 1)\) corresponds to the electrostatic nuclear binding energy term, and \(Z\)-independent energy corresponds to the average nuclear binding energy per nucleon in the mid-mass range.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P→4, Q→3, R→1, S→2</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P→5, Q→2, R→1, S→4</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P→5, Q→1, R→2, S→4</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P→3, Q→2, R→1, S→5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2025_SECTION1_Q01 - Thermal decomposition products of ammonium salts</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>The heating of \(\text{NH}_4\text{NO}_2\) at \(60\text{–}70\ ^\circ\text{C}\) and \(\text{NH}_4\text{NO}_3\) at \(200\text{–}250\ ^\circ\text{C}\) is associated with the formation of nitrogen containing compounds \(\text{X}\) and \(\text{Y}\), respectively. \(\text{X}\) and \(\text{Y}\), respectively, are</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Thermal decomposition of ammonium salts of oxoacids of nitrogen proceeds via intramolecular redox reactions between the ammonium cation (\(\text{NH}_4^+\), nitrogen in \(-3\) oxidation state) and the nitrite (\(\text{NO}_2^-\), \(+3\)) or nitrate (\(\text{NO}_3^-\), \(+5\)) anion.</p>
+      <p><strong>Step 2: Application</strong><br/>When ammonium nitrite (\(\text{NH}_4\text{NO}_2\)) is heated gently at \(60\text{–}70\ ^\circ\text{C}\), it decomposes to form dinitrogen gas and water:
+      \[\text{NH}_4\text{NO}_2 \xrightarrow{60\text{–}70\ ^\circ\text{C}} \text{N}_2 + 2\text{H}_2\text{O}\]
+      Thus, \(\text{X} = \text{N}_2\).<br/>When ammonium nitrate (\(\text{NH}_4\text{NO}_3\)) is heated at \(200\text{–}250\ ^\circ\text{C}\), it decomposes to form nitrous oxide (dinitrogen monoxide) and water:
+      \[\text{NH}_4\text{NO}_3 \xrightarrow{200\text{–}250\ ^\circ\text{C}} \text{N}_2\text{O} + 2\text{H}_2\text{O}\]
+      Thus, \(\text{Y} = \text{N}_2\text{O}\).</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>The nitrogen-containing compounds \(\text{X}\) and \(\text{Y}\) are \(\text{N}_2\) and \(\text{N}_2\text{O}\), respectively.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{N}_2\) and \(\text{N}_2\text{O}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NH}_3\) and \(\text{NO}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NO}\) and \(\text{N}_2\text{O}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{N}_2\) and \(\text{NH}_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2025_SECTION1_Q02 - Wavelength maxima of cobalt coordination complexes</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>The correct order of the wavelength maxima of the absorption band in the ultraviolet-visible region for the given complexes is</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>In octahedral coordination complexes of \(\text{Co}^{3+}\), the crystal field splitting energy \(\Delta_o\) determines the energy of the \(d\text{–}d\) electronic transition. The wavelength of maximum absorption \(\lambda_{\max}\) is inversely proportional to \(\Delta_o\) according to \(\Delta_o = \frac{hc}{\lambda_{\max}}\).</p>
+      <p><strong>Step 2: Application</strong><br/>According to the spectrochemical series, the ligand field strength increases in the order:
+      \[\text{Cl}^- &lt; \text{H}_2\text{O} &lt; \text{NH}_3 &lt; \text{CN}^-\]
+      Replacing \(\text{NH}_3\) ligands in \([\text{Co}(\text{NH}_3)_6]^{3+}\) with weaker-field ligands lowers \(\Delta_o\), whereas replacing them with stronger-field ligands increases \(\Delta_o\). Hence, the order of \(\Delta_o\) is:
+      \[[\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-}\]</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>Since \(\lambda_{\max} \propto \frac{1}{\Delta_o}\), the order of wavelength maxima is the reverse:
+      \[[\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+}\]</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+} &lt; [\text{Co}(\text{NH}_3)_6]^{3+}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([\text{Co}(\text{NH}_3)_6]^{3+} &lt; [\text{Co}(\text{CN})_6]^{3-} &lt; [\text{Co}(\text{NH}_3)_5(\text{Cl})]^{2+} &lt; [\text{Co}(\text{NH}_3)_5(\text{H}_2\text{O})]^{3+}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2025_SECTION1_Q03 - Permanganate and iodide reaction in neutral medium</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>One of the products formed from the reaction of permanganate ion with iodide ion in neutral aqueous medium is</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Potassium permanganate acts as an oxidizing agent whose reduction product depends on the pH of the medium. In neutral or faintly alkaline aqueous solution, permanganate ion (\(\text{MnO}_4^-\)) is reduced to manganese dioxide (\(\text{MnO}_2\)), while iodide ion (\(\text{I}^-\)) is oxidized to iodate ion (\(\text{IO}_3^-\)).</p>
+      <p><strong>Step 2: Application</strong><br/>The balanced redox equation in neutral aqueous medium is:
+      \[2\text{MnO}_4^- + \text{H}_2\text{O} + \text{I}^- \rightarrow 2\text{MnO}_2 + 2\text{OH}^- + \text{IO}_3^-\]</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>Thus, the iodine-containing product formed in neutral aqueous medium is the iodate ion, \(\text{IO}_3^-\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{I}_2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{IO}_3^-\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{IO}_4^-\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{IO}_2^-\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2025_SECTION1_Q04 - Most acidic hydrogen in given hydrocarbons</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>Consider the depicted hydrogen (\(\text{H}\)) in the hydrocarbons given below. The most acidic hydrogen (\(\text{H}\)) is</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Manual Review Required</strong><br/>This question cannot be resolved reliably because the hydrocarbon chemical structures for the four original answer choices are missing from the supplied source OCR and page images. As a result, the depicted hydrogens cannot be compared or verified.</p>
+      <p><strong>Step 2: Placeholder Notice</strong><br/>The final choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary editorial placeholder added for import review and is not part of the source paper. Keep this question hidden and out of graded quizzes until the missing option visuals are restored and verified.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>[Missing hydrocarbon structure in source]</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>[Missing hydrocarbon structure in source]</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>[Missing hydrocarbon structure in source]</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>[Missing hydrocarbon structure in source]</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>review:required</text></tag>
+    <tag><text>grading:unsupported</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2025_SECTION2_Q05 - Molecular orbital energy levels of diatomic molecules</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>Regarding the molecular orbital (MO) energy levels for homonuclear diatomic molecules, the INCORRECT statement(s) is(are)</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>In molecular orbital theory for second-period homonuclear diatomic molecules, \(s\text{–}p\) mixing places \(\pi_{2p}\) below \(\sigma_{2p}\) up to \(\text{N}_2\), whereas for \(\text{O}_2\), \(\text{F}_2\), and \(\text{Ne}_2\), \(\sigma_{2p}\) lies below \(\pi_{2p}\). Bond order is \(\frac{N_b - N_a}{2}\), and higher bond order corresponds to greater bond energy.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>For \(\text{Ne}_2\) (20 electrons), there are 10 bonding and 10 antibonding electrons, giving a bond order of \(\frac{10 - 10}{2} = 0\); this statement is correct.<br/>For \(\text{F}_2\) (18 electrons), the valence configuration is \(\sigma_{2s}^2\,\sigma_{2s}^{*2}\,\sigma_{2p_z}^2\,(\pi_{2p_x}^2 = \pi_{2p_y}^2)\,(\pi_{2p_x}^{*2} = \pi_{2p_y}^{*2})\). Its highest occupied molecular orbital (HOMO) is \(\pi_{2p}^*\), which is \(\pi\)-type, not \(\sigma\)-type; thus, the claim that the HOMO of \(\text{F}_2\) is \(\sigma\)-type is incorrect.<br/>For \(\text{O}_2\) (bond order \(2\)), removing an electron from the antibonding \(\pi_{2p}^*\) orbital yields \(\text{O}_2^+\) with bond order \(2.5\). Because bond energy increases with bond order, \(\text{O}_2^+\) has a larger bond energy than \(\text{O}_2\); thus, the claim that the bond energy of \(\text{O}_2^+\) is smaller than that of \(\text{O}_2\) is incorrect.<br/>Both \(\text{Li}_2\) and \(\text{B}_2\) have a bond order of \(1\), but \(\text{Li}\) has a much larger atomic radius than \(\text{B}\), so the bond length of \(\text{Li}_2\) (\(267\text{ pm}\)) is larger than that of \(\text{B}_2\) (\(159\text{ pm}\)); this statement is correct.</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>The incorrect statements are that the HOMO of \(\text{F}_2\) is \(\sigma\)-type and that the bond energy of \(\text{O}_2^+\) is smaller than the bond energy of \(\text{O}_2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Bond order of \(\text{Ne}_2\) is zero.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The highest occupied molecular orbital (HOMO) of \(\text{F}_2\) is \(\sigma\)-type.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Bond energy of \(\text{O}_2^+\) is smaller than the bond energy of \(\text{O}_2\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Bond length of \(\text{Li}_2\) is larger than the bond length of \(\text{B}_2\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2025_SECTION2_Q06 - Pairs of diamagnetic lanthanide ions</text></name>
+    <questiontext format="html"><text><![CDATA[
+      <p>The pair(s) of diamagnetic ions is(are)</p>
+    ]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>An ion is diamagnetic if all of its electrons are paired (zero unpaired electrons), which occurs for closed-shell \(4f^0\) or completely filled \(4f^{14}\) configurations in lanthanide ions.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>Writing the electronic configurations of each ion:<br/>\(\text{La}^{3+}\) (\(Z = 57\)): \([\text{Xe}]\,4f^0\) (0 unpaired electrons, diamagnetic) and \(\text{Ce}^{4+}\) (\(Z = 58\)): \([\text{Xe}]\,4f^0\) (0 unpaired electrons, diamagnetic).<br/>\(\text{Yb}^{2+}\) (\(Z = 70\)): \([\text{Xe}]\,4f^{14}\) (0 unpaired electrons, diamagnetic) and \(\text{Lu}^{3+}\) (\(Z = 71\)): \([\text{Xe}]\,4f^{14}\) (0 unpaired electrons, diamagnetic).<br/>\(\text{La}^{2+}\) has configuration \([\text{Xe}]\,5d^1\) (1 unpaired electron, paramagnetic) and \(\text{Ce}^{3+}\) has \([\text{Xe}]\,4f^1\) (1 unpaired electron, paramagnetic).<br/>\(\text{Yb}^{3+}\) has configuration \([\text{Xe}]\,4f^{13}\) (1 unpaired electron, paramagnetic) and \(\text{Lu}^{2+}\) has \([\text{Xe}]\,4f^{14}\,5d^1\) (1 unpaired electron, paramagnetic).</p>
+      <p><strong>Step 3: Final Conclusion</strong><br/>The pairs of diamagnetic ions are \(\text{La}^{3+}, \text{Ce}^{4+}\) and \(\text{Yb}^{2+}, \text{Lu}^{3+}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{La}^{3+}, \text{Ce}^{4+}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{Yb}^{2+}, \text{Lu}^{3+}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\text{La}^{2+}, \text{Ce}^{3+}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\text{Yb}^{3+}, \text{Lu}^{2+}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

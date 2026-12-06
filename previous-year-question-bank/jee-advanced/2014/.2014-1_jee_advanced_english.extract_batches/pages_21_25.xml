@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC1_Q45 - Continuity and differentiability of piecewise integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [a, b] \to [1, \infty)\) be a continuous function and let \(g: \mathbb{R} \to \mathbb{R}\) be defined as</p><p>\[g(x) = \begin{cases} 0 & \text{if } x < a, \\ \int_{a}^{x} f(t)dt & \text{if } a \le x \le b, \\ \int_{a}^{b} f(t)dt & \text{if } x > b. \end{cases}\]</p><p>Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: [a, b] \to [1, \infty)\) is continuous, so \(f(x) \ge 1\) for all \(x \in [a, b]\). The function \(g(x)\) is defined piecewise on \((-\infty, a)\), \([a, b]\), and \((b, \infty)\).</p><p><strong>Step 2: Continuity Check at \(x = a\) and \(x = b\)</strong><br/>At \(x = a\):<br/>\[\lim_{x \to a^-} g(x) = 0, \quad g(a) = \int_a^a f(t)\,dt = 0, \quad \lim_{x \to a^+} g(x) = 0\]<br/>Thus \(g(x)\) is continuous at \(x = a\).<br/>At \(x = b\):<br/>\[\lim_{x \to b^-} g(x) = \int_a^b f(t)\,dt = g(b), \quad \lim_{x \to b^+} g(x) = \int_a^b f(t)\,dt\]<br/>Thus \(g(x)\) is continuous at \(x = b\).</p><p><strong>Step 3: Differentiability Check at \(x = a\) and \(x = b\)</strong><br/>By the Fundamental Theorem of Calculus, for \(x \in (a, b)\), \(g'(x) = f(x)\).<br/>At \(x = a\):<br/>\[g'_-(a) = 0, \quad g'_+(a) = f(a) \ge 1\]<br/>Since \(g'_-(a) \neq g'_+(a)\), \(g(x)\) is not differentiable at \(x = a\).<br/>At \(x = b\):<br/>\[g'_-(b) = f(b) \ge 1, \quad g'_+(b) = 0\]<br/>Since \(g'_-(b) \neq g'_+(b)\), \(g(x)\) is not differentiable at \(x = b\).</p><p><strong>Step 4: Final Answer</strong><br/>\(g(x)\) is continuous at both \(a\) and \(b\), but not differentiable at \(a\) and not differentiable at \(b\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(g(x)\) is continuous but not differentiable at \(a\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g(x)\) is differentiable on \(\mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(g(x)\) is continuous but not differentiable at \(b\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g(x)\) is continuous and differentiable at either \(a\) or \(b\) but not both</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC1_Q46 - Parity, injectivity, and surjectivity of cubed logarithmic function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}\) be given by</p><p>\[f(x) = (\log(\sec x + \tan x))^3.\]</p><p>Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}\) is defined by \(f(x) = (\log(\sec x + \tan x))^3\), where \(\log\) denotes the natural logarithm.</p><p><strong>Step 2: Parity Check</strong><br/>For \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\sec x + \tan x > 0\) and:<br/>\[\sec(-x) + \tan(-x) = \sec x - \tan x = \frac{1}{\sec x + \tan x}\]<br/>Therefore:<br/>\[f(-x) = \left(\log\frac{1}{\sec x + \tan x}\right)^3 = (-\log(\sec x + \tan x))^3 = -f(x)\]<br/>Hence, \(f(x)\) is an odd function.</p><p><strong>Step 3: Monotonicity and Range</strong><br/>Let \(h(x) = \log(\sec x + \tan x)\). Differentiating with respect to \(x\):<br/>\[h'(x) = \frac{\sec x \tan x + \sec^2 x}{\sec x + \tan x} = \sec x > 0 \quad \text{for all } x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\]<br/>Thus \(h(x)\) is strictly increasing on \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Moreover:<br/>\[\lim_{x \to -\frac{\pi}{2}^+} h(x) = -\infty, \quad \lim_{x \to \frac{\pi}{2}^-} h(x) = +\infty\]<br/>Since \(u \mapsto u^3\) is strictly increasing and maps \(\mathbb{R}\) onto \(\mathbb{R}\), the composite function \(f(x) = (h(x))^3\) is strictly increasing (hence one-one) and has range \(\mathbb{R}\) (hence onto).</p><p><strong>Step 4: Final Answer</strong><br/>\(f(x)\) is an odd function, a one-one function, and an onto function.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x)\) is an odd function</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x)\) is a one-one function</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x)\) is an onto function</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is an even function</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC1_Q47 - Perpendiculars from point P to two skew lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From a point \(P(\lambda, \lambda, \lambda)\), perpendiculars \(PQ\) and \(PR\) are drawn respectively on the lines \(y = x\), \(z = 1\) and \(y = -x\), \(z = -1\). If \(P\) is such that \(\angle QPR\) is a right angle, then the possible value(s) of \(\lambda\) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P\) is \((\lambda, \lambda, \lambda)\). Line \(L_1\) is \(y = x, z = 1\), and line \(L_2\) is \(y = -x, z = -1\). \(PQ \perp L_1\) and \(PR \perp L_2\), with \(\angle QPR = 90^\circ\).</p><p><strong>Step 2: Finding the Feet of the Perpendiculars \(Q\) and \(R\)</strong><br/>Any point on \(L_1\) has coordinates \(Q(t, t, 1)\), and the direction vector of \(L_1\) is \(\vec{d}_1 = (1, 1, 0)\). Since \(\vec{PQ} \perp \vec{d}_1\):<br/>\[(t - \lambda, t - \lambda, 1 - \lambda) \cdot (1, 1, 0) = 0 \implies 2(t - \lambda) = 0 \implies t = \lambda\]<br/>Thus \(Q = (\lambda, \lambda, 1)\) and \(\vec{PQ} = (0, 0, 1 - \lambda)\).<br/>Any point on \(L_2\) has coordinates \(R(s, -s, -1)\), and the direction vector of \(L_2\) is \(\vec{d}_2 = (1, -1, 0)\). Since \(\vec{PR} \perp \vec{d}_2\):<br/>\[(s - \lambda, -s - \lambda, -1 - \lambda) \cdot (1, -1, 0) = 0 \implies (s - \lambda) + (s + \lambda) = 0 \implies s = 0\]<br/>Thus \(R = (0, 0, -1)\) and \(\vec{PR} = (-\lambda, -\lambda, -1 - \lambda)\).</p><p><strong>Step 3: Applying the Right-Angle Condition</strong><br/>For \(\angle QPR = 90^\circ\), both \(\vec{PQ}\) and \(\vec{PR}\) must be non-zero and orthogonal:<br/>\[\vec{PQ} \cdot \vec{PR} = (1 - \lambda)(-1 - \lambda) = 0 \implies \lambda^2 - 1 = 0 \implies \lambda = 1 \text{ or } \lambda = -1\]<br/>If \(\lambda = 1\), then \(\vec{PQ} = (0, 0, 0)\), meaning \(P\) coincides with \(Q\) on \(L_1\) and \(\angle QPR\) is not defined. For \(\lambda = -1\), \(\vec{PQ} = (0, 0, 2) \neq \vec{0}\) and \(\vec{PR} = (1, 1, 0) \neq \vec{0}\).</p><p><strong>Step 4: Final Answer</strong><br/>The only possible value of \(\lambda\) is \(-1\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC1_Q48 - Vector triple product relations for symmetric vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{x}\), \(\vec{y}\) and \(\vec{z}\) be three vectors each of magnitude \(\sqrt{2}\) and the angle between each pair of them is \(\frac{\pi}{3}\). If \(\vec{a}\) is a nonzero vector perpendicular to \(\vec{x}\) and \(\vec{y} \times \vec{z}\) and \(\vec{b}\) is a nonzero vector perpendicular to \(\vec{y}\) and \(\vec{z} \times \vec{x}\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{x}| = |\vec{y}| = |\vec{z}| = \sqrt{2}\), and the angle between any two of them is \(\frac{\pi}{3}\). Therefore:<br/>\[\vec{x}\cdot\vec{x} = \vec{y}\cdot\vec{y} = \vec{z}\cdot\vec{z} = 2\]<br/>\[\vec{x}\cdot\vec{y} = \vec{y}\cdot\vec{z} = \vec{z}\cdot\vec{x} = \sqrt{2}\cdot\sqrt{2}\cos\frac{\pi}{3} = 1\]</p><p><strong>Step 2: Expressing \(\vec{a}\) and \(\vec{b}\)</strong><br/>Since \(\vec{a}\) is perpendicular to both \(\vec{x}\) and \(\vec{y} \times \vec{z}\), \(\vec{a}\) is parallel to \(\vec{x} \times (\vec{y} \times \vec{z})\):<br/>\[\vec{x} \times (\vec{y} \times \vec{z}) = (\vec{x}\cdot\vec{z})\vec{y} - (\vec{x}\cdot\vec{y})\vec{z} = \vec{y} - \vec{z}\]<br/>So \(\vec{a} = k(\vec{y} - \vec{z})\) for some non-zero scalar \(k\). Taking the dot product with \(\vec{y}\):<br/>\[\vec{a}\cdot\vec{y} = k(\vec{y}\cdot\vec{y} - \vec{z}\cdot\vec{y}) = k(2 - 1) = k\]<br/>Hence, \(\vec{a} = (\vec{a}\cdot\vec{y})(\vec{y} - \vec{z})\).<br/>Similarly, \(\vec{b}\) is parallel to \(\vec{y} \times (\vec{z} \times \vec{x}) = (\vec{y}\cdot\vec{x})\vec{z} - (\vec{y}\cdot\vec{z})\vec{x} = \vec{z} - \vec{x}\), so \(\vec{b} = m(\vec{z} - \vec{x})\). Taking the dot product with \(\vec{z}\):<br/>\[\vec{b}\cdot\vec{z} = m(\vec{z}\cdot\vec{z} - \vec{x}\cdot\vec{z}) = m(2 - 1) = m\]<br/>Hence, \(\vec{b} = (\vec{b}\cdot\vec{z})(\vec{z} - \vec{x})\).</p><p><strong>Step 3: Computing \(\vec{a}\cdot\vec{b}\)</strong><br/>\[\vec{a}\cdot\vec{b} = (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(\vec{y} - \vec{z})\cdot(\vec{z} - \vec{x})\]<br/>\[= (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(\vec{y}\cdot\vec{z} - \vec{y}\cdot\vec{x} - \vec{z}\cdot\vec{z} + \vec{z}\cdot\vec{x}) = (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(1 - 1 - 2 + 1) = -(\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})\]</p><p><strong>Step 4: Final Answer</strong><br/>Thus, \(\vec{b} = (\vec{b}\cdot\vec{z})(\vec{z} - \vec{x})\), \(\vec{a} = (\vec{a}\cdot\vec{y})(\vec{y} - \vec{z})\), and \(\vec{a}\cdot\vec{b} = -(\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{b} = (\vec{b} \cdot \vec{z})(\vec{z} - \vec{x})\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{a} = (\vec{a} \cdot \vec{y})(\vec{y} - \vec{z})\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{a} \cdot \vec{b} = -(\vec{a} \cdot \vec{y})(\vec{b} \cdot \vec{z})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\vec{a} = (\vec{a} \cdot \vec{y})(\vec{z} - \vec{y})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC1_Q49 - Circle passing through (0, 1) orthogonal to two circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A circle \(S\) passes through the point \((0, 1)\) and is orthogonal to the circles \((x - 1)^2 + y^2 = 16\) and \(x^2 + y^2 = 1\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let the equation of circle \(S\) be \(x^2 + y^2 + 2gx + 2fy + c = 0\), with centre \((-g, -f)\) and radius \(r = \sqrt{g^2 + f^2 - c}\).<br/>The two given circles are:<br/>\(S_1: x^2 + y^2 - 2x - 15 = 0\) (with \(g_1 = -1, f_1 = 0, c_1 = -15\))<br/>\(S_2: x^2 + y^2 - 1 = 0\) (with \(g_2 = 0, f_2 = 0, c_2 = -1\))</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>Two circles \(x^2 + y^2 + 2gx + 2fy + c = 0\) and \(x^2 + y^2 + 2g_i x + 2f_i y + c_i = 0\) are orthogonal if and only if:<br/>\[2gg_i + 2ff_i = c + c_i\]</p><p><strong>Step 3: Step-by-Step Working</strong><br/>Since \(S\) passes through \((0, 1)\):<br/>\[0^2 + 1^2 + 2g(0) + 2f(1) + c = 0 \implies 1 + 2f + c = 0\]<br/>Since \(S\) is orthogonal to \(S_2\):<br/>\[2g(0) + 2f(0) = c - 1 \implies c = 1\]<br/>Substituting \(c = 1\) into \(1 + 2f + c = 0\) gives \(2 + 2f = 0 \implies f = -1\).<br/>Since \(S\) is orthogonal to \(S_1\):<br/>\[2g(-1) + 2f(0) = c - 15 \implies -2g = 1 - 15 = -14 \implies g = 7\]<br/>Therefore, the centre of \(S\) is \((-g, -f) = (-7, 1)\), and its radius is:<br/>\[r = \sqrt{g^2 + f^2 - c} = \sqrt{7^2 + (-1)^2 - 1} = \sqrt{49} = 7\]</p><p><strong>Step 4: Final Answer</strong><br/>The radius of \(S\) is \(7\) and the centre of \(S\) is \((-7, 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>radius of \(S\) is \(8\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>radius of \(S\) is \(7\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>centre of \(S\) is \((-7, 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>centre of \(S\) is \((-8, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC1_Q50 - Invertibility conditions for a 2x2 symmetric integer matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(M\) be a \(2 \times 2\) symmetric matrix with integer entries. Then \(M\) is invertible if</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(M = \begin{pmatrix} a & b \\ b & c \end{pmatrix}\), where \(a, b, c \in \mathbb{Z}\). The matrix \(M\) is invertible if and only if \(\det(M) = ac - b^2 \neq 0\).</p><p><strong>Step 2: Evaluation of Each Condition</strong><br/>1. If the first column of \(M\) is the transpose of the second row of \(M\), then \(\begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} b \\ c \end{pmatrix}\), which implies \(a = b = c\). Then \(\det(M) = a^2 - a^2 = 0\), so \(M\) is not invertible.<br/>2. If the second row of \(M\) is the transpose of the first column of \(M\), then \(\begin{pmatrix} b & c \end{pmatrix} = \begin{pmatrix} a & b \end{pmatrix}\), which again implies \(a = b = c\) and \(\det(M) = 0\), so \(M\) is not invertible.<br/>3. If \(M\) is a diagonal matrix with nonzero entries in the main diagonal, then \(b = 0\), \(a \neq 0\), and \(c \neq 0\). Thus \(\det(M) = ac \neq 0\), so \(M\) is invertible.<br/>4. If the product of entries in the main diagonal (\(ac\)) is not the square of an integer, then since \(b \in \mathbb{Z}\), \(ac \neq b^2\). Hence \(\det(M) = ac - b^2 \neq 0\), so \(M\) is invertible.</p><p><strong>Step 3: Final Answer</strong><br/>\(M\) is invertible if \(M\) is a diagonal matrix with nonzero entries in the main diagonal, or if the product of entries in the main diagonal of \(M\) is not the square of an integer.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the first column of \(M\) is the transpose of the second row of \(M\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the second row of \(M\) is the transpose of the first column of \(M\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(M\) is a diagonal matrix with nonzero entries in the main diagonal</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the product of entries in the main diagonal of \(M\) is not the square of an integer</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q51 - Positive integers in GP with given arithmetic mean</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be positive integers such that \(\frac{b}{a}\) is an integer. If \(a, b, c\) are in geometric progression and the arithmetic mean of \(a, b, c\) is \(b + 2\), then the value of</p><p>\[\frac{a^2 + a - 14}{a + 1}\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c \in \mathbb{Z}^+\) are in geometric progression, with common ratio \(r = \frac{b}{a} \in \mathbb{Z}^+\). Thus \(b = ar\) and \(c = ar^2\). The arithmetic mean of \(a, b, c\) is \(b + 2\).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>From the arithmetic mean condition:<br/>\[\frac{a + b + c}{3} = b + 2 \implies a + ar + ar^2 = 3ar + 6\]<br/>Rearranging:<br/>\[a(r^2 - 2r + 1) = 6 \implies a(r - 1)^2 = 6\]<br/>Since \(a\) and \(r\) are positive integers, \((r - 1)^2\) must be a perfect square that divides \(6\). The only square dividing \(6\) is \(1\) (since \(r = 1\) gives \(0 = 6\), which is impossible).<br/>Thus \((r - 1)^2 = 1 \implies r - 1 = 1 \implies r = 2\) (as \(r \ge 1\)), which gives \(a = 6\).<br/>Now evaluate the required expression for \(a = 6\):<br/>\[\frac{a^2 + a - 14}{a + 1} = \frac{6^2 + 6 - 14}{6 + 1} = \frac{36 + 6 - 14}{7} = \frac{28}{7} = 4\]</p><p><strong>Step 3: Check and Final Answer</strong><br/>Checking with \((a, b, c) = (6, 12, 24)\): their arithmetic mean is \(\frac{6 + 12 + 24}{3} = 14 = 12 + 2\). The value of the expression is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q52 - Equal number of red and blue segments on a circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n \ge 2\) be an integer. Take \(n\) distinct points on a circle and join each pair of points by a line segment. Colour the line segment joining every pair of adjacent points by blue and the rest by red. If the number of red and blue line segments are equal, then the value of \(n\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n \ge 2\) distinct points lie on a circle. Every pair of points is joined by a line segment. Segments between adjacent points are blue, and all other segments (diagonals) are red.</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>Total number of line segments joining \(n\) points is \(\binom{n}{2} = \frac{n(n - 1)}{2}\).<br/>For \(n \ge 3\), the number of sides of the \(n\)-gon (adjacent pairs) is \(n\), so there are \(n\) blue segments and \(\binom{n}{2} - n\) red segments.</p><p><strong>Step 3: Step-by-Step Working</strong><br/>Equating the number of red and blue segments:<br/>\[\binom{n}{2} - n = n \implies \frac{n(n - 1)}{2} = 2n\]<br/>Since \(n \ge 2\), we can divide by \(n\):<br/>\[\frac{n - 1}{2} = 2 \implies n - 1 = 4 \implies n = 5\]</p><p><strong>Step 4: Check and Final Answer</strong><br/>For \(n = 5\), there are \(\binom{5}{2} = 10\) total segments: \(5\) blue sides and \(5\) red diagonals. Thus \(n = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q53 - Number of strictly increasing 5-tuples summing to 20</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n_1 < n_2 < n_3 < n_4 < n_5\) be positive integers such that \(n_1 + n_2 + n_3 + n_4 + n_5 = 20\). Then the number of such distinct arrangements \((n_1, n_2, n_3, n_4, n_5)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the number of strictly increasing 5-tuples of positive integers \((n_1, n_2, n_3, n_4, n_5)\) satisfying \(1 \le n_1 < n_2 < n_3 < n_4 < n_5\) and \(n_1 + n_2 + n_3 + n_4 + n_5 = 20\).</p><p><strong>Step 2: Transformation to Non-negative Variables</strong><br/>Let \(n_1 = 1 + y_1\), \(n_2 = n_1 + 1 + y_2\), \(n_3 = n_2 + 1 + y_3\), \(n_4 = n_3 + 1 + y_4\), and \(n_5 = n_4 + 1 + y_5\), where \(y_1, y_2, y_3, y_4, y_5 \ge 0\) are integers.<br/>Substituting into the sum:<br/>\[n_1 + n_2 + n_3 + n_4 + n_5 = (1 + 2 + 3 + 4 + 5) + 5y_1 + 4y_2 + 3y_3 + 2y_4 + y_5 = 20\]<br/>\[5y_1 + 4y_2 + 3y_3 + 2y_4 + y_5 = 5\]</p><p><strong>Step 3: Counting Solutions</strong><br/>The number of non-negative integer solutions to \(5y_1 + 4y_2 + 3y_3 + 2y_4 + y_5 = 5\) equals the number of integer partitions of \(5\):<br/>1. \(y_1 = 1\) (all others \(0\)) \(\rightarrow (2, 3, 4, 5, 6)\)<br/>2. \(y_2 = 1, y_5 = 1 \rightarrow (1, 3, 4, 5, 7)\)<br/>3. \(y_3 = 1, y_4 = 1 \rightarrow (1, 2, 4, 6, 7)\)<br/>4. \(y_3 = 1, y_5 = 2 \rightarrow (1, 2, 4, 5, 8)\)<br/>5. \(y_4 = 2, y_5 = 1 \rightarrow (1, 2, 3, 6, 8)\)<br/>6. \(y_4 = 1, y_5 = 3 \rightarrow (1, 2, 3, 5, 9)\)<br/>7. \(y_5 = 5 \rightarrow (1, 2, 3, 4, 10)\)</p><p><strong>Step 4: Final Answer</strong><br/>There are \(7\) such distinct arrangements.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q54 - Number of non-differentiable points of piecewise max-min function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be respectively given by \(f(x) = |x| + 1\) and \(g(x) = x^2 + 1\). Define \(h: \mathbb{R} \to \mathbb{R}\) by</p><p>\[h(x) = \begin{cases} \max \{f(x), g(x)\} & \text{if } x \le 0, \\ \min \{f(x), g(x)\} & \text{if } x > 0. \end{cases}\]</p><p>The number of points at which \(h(x)\) is not differentiable is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = |x| + 1\) and \(g(x) = x^2 + 1\). Note that \(|x| = x^2\) at \(x = -1, 0, 1\).</p><p><strong>Step 2: Explicit Piecewise Form of \(h(x)\)</strong><br/>- For \(x \le -1\): \(x^2 \ge -x = |x|\), so \(\max\{f(x), g(x)\} = x^2 + 1\).<br/>- For \(-1 < x \le 0\): \(-x \ge x^2\), so \(\max\{f(x), g(x)\} = 1 - x\).<br/>- For \(0 < x \le 1\): \(x^2 \le x\), so \(\min\{f(x), g(x)\} = x^2 + 1\).<br/>- For \(x > 1\): \(x < x^2\), so \(\min\{f(x), g(x)\} = x + 1\).<br/>Thus:<br/>\[h(x) = \begin{cases} x^2 + 1 & x \le -1, \\ 1 - x & -1 < x \le 0, \\ x^2 + 1 & 0 < x \le 1, \\ x + 1 & x > 1. \end{cases}\]</p><p><strong>Step 3: Checking Differentiability at Transition Points</strong><br/>\(h(x)\) is polynomial on each open subinterval. Check the junction points \(x = -1, 0, 1\):<br/>- At \(x = -1\): \(h'_(-1) = 2(-1) = -2\), \(h'_+(-1) = -1 \implies\) not differentiable.<br/>- At \(x = 0\): \(h'_-(0) = -1\), \(h'_+(0) = 2(0) = 0 \implies\) not differentiable.<br/>- At \(x = 1\): \(h'_-(1) = 2(1) = 2\), \(h'_+(1) = 1 \implies\) not differentiable.</p><p><strong>Step 4: Final Answer</strong><br/>The number of points at which \(h(x)\) is not differentiable is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q55 - Definite integral involving second derivative of (1 - x^2)^5</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of</p><p>\[\int_0^1 4x^3 \left\{ \frac{d^2}{dx^2} (1 - x^2)^5 \right\} dx\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(I = \int_0^1 4x^3 \left\{ \frac{d^2}{dx^2} (1 - x^2)^5 \right\} dx\).</p><p><strong>Step 2: Integration by Parts</strong><br/>Applying integration by parts with \(u = 4x^3\) and \(dv = \frac{d^2}{dx^2}(1 - x^2)^5\,dx\):<br/>\[I = \left[4x^3 \frac{d}{dx}(1 - x^2)^5\right]_0^1 - \int_0^1 12x^2 \frac{d}{dx}(1 - x^2)^5\,dx\]<br/>Since \(\frac{d}{dx}(1 - x^2)^5 = -10x(1 - x^2)^4\) vanishes at \(x = 1\) and \(4x^3\) vanishes at \(x = 0\), the boundary term is \(0\).<br/>Applying integration by parts a second time with \(u = 12x^2\) and \(dv = \frac{d}{dx}(1 - x^2)^5\,dx\):<br/>\[I = -\left[12x^2(1 - x^2)^5\right]_0^1 + \int_0^1 24x(1 - x^2)^5\,dx\]<br/>Again, the boundary term vanishes at both \(x = 0\) and \(x = 1\). Evaluating the remaining integral:<br/>\[I = \int_0^1 24x(1 - x^2)^5\,dx = \left[-2(1 - x^2)^6\right]_0^1 = 0 - (-2) = 2\]</p><p><strong>Step 3: Final Answer</strong><br/>The value of the integral is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q56 - Slope of tangent to implicit curve at (1, 3)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The slope of the tangent to the curve \((y - x^5)^2 = x(1 + x^2)^2\) at the point \((1, 3)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Curve equation: \((y - x^5)^2 = x(1 + x^2)^2\), evaluated at the point \((1, 3)\).</p><p><strong>Step 2: Implicit Differentiation</strong><br/>Differentiating both sides with respect to \(x\):<br/>\[2(y - x^5)\left(\frac{dy}{dx} - 5x^4\right) = (1 + x^2)^2 + x \cdot 2(1 + x^2)(2x)\]<br/>Substituting \(x = 1\) and \(y = 3\):<br/>\[2(3 - 1^5)\left(\frac{dy}{dx} - 5(1)^4\right) = (1 + 1)^2 + 4(1)^2(1 + 1)\]<br/>\[4\left(\frac{dy}{dx} - 5\right) = 4 + 8 = 12\]<br/>\[\frac{dy}{dx} - 5 = 3 \implies \frac{dy}{dx} = 8\]</p><p><strong>Step 3: Final Answer</strong><br/>The slope of the tangent at \((1, 3)\) is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q57 - Largest nonnegative integer a for trigonometric limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The largest value of the nonnegative integer \(a\) for which</p><p>\[\lim_{x \to 1} \left\{ \frac{-ax + \sin(x - 1) + a}{x + \sin(x - 1) - 1} \right\}^{\frac{1-x}{1-\sqrt{x}}} = \frac{1}{4}\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\[\lim_{x \to 1} \left\{ \frac{-a(x - 1) + \sin(x - 1)}{(x - 1) + \sin(x - 1)} \right\}^{\frac{1-x}{1-\sqrt{x}}} = \frac{1}{4}\]<br/>where \(a\) is a nonnegative integer.</p><p><strong>Step 2: Simplifying the Base and Exponent</strong><br/>Let \(t = x - 1\), so \(t \to 0\) as \(x \to 1\).<br/>For the exponent:<br/>\[\lim_{x \to 1} \frac{1 - x}{1 - \sqrt{x}} = \lim_{x \to 1} (1 + \sqrt{x}) = 2\]<br/>For the base:<br/>\[\lim_{t \to 0} \frac{-at + \sin t}{t + \sin t} = \lim_{t \to 0} \frac{-a + \frac{\sin t}{t}}{1 + \frac{\sin t}{t}} = \frac{1 - a}{2}\]</p><p><strong>Step 3: Solving for \(a\) and Checking Domain Validity</strong><br/>Equating the limit to \(\frac{1}{4}\):<br/>\[\left(\frac{1 - a}{2}\right)^2 = \frac{1}{4} \implies \frac{1 - a}{2} = \pm\frac{1}{2} \implies 1 - a = 1 \text{ or } 1 - a = -1\]<br/>This gives \(a = 0\) or \(a = 2\).<br/>However, for \(a = 2\), the base approaches \(-\frac{1}{2} < 0\) while the exponent \(1 + \sqrt{x}\) takes irrational values in every punctured neighborhood of \(x = 1\), so the real-valued power \((\text{base})^{\text{exponent}}\) is not defined near \(x = 1\). For \(a = 0\), the base approaches \(\frac{1}{2} > 0\), so the limit is well-defined and equals \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\).</p><p><strong>Step 4: Final Answer</strong><br/>The largest valid nonnegative integer value of \(a\) is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:limits</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q58 - Number of solutions to arccos(cos x) = (10 - x)/10</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [0, 4\pi] \to [0, \pi]\) be defined by \(f(x) = \cos^{-1}(\cos x)\). The number of points \(x \in [0, 4\pi]\) satisfying the equation</p><p>\[f(x) = \frac{10 - x}{10}\]</p><p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \cos^{-1}(\cos x)\) on \([0, 4\pi]\), and \(g(x) = \frac{10 - x}{10} = 1 - \frac{x}{10}\).</p><p><strong>Step 2: Piecewise Description of \(f(x)\)</strong><br/>On \([0, 4\pi]\), \(f(x)\) is a triangular wave with range \([0, \pi]\):<br/>\[f(x) = \begin{cases} x & 0 \le x \le \pi, \\ 2\pi - x & \pi \le x \le 2\pi, \\ x - 2\pi & 2\pi \le x \le 3\pi, \\ 4\pi - x & 3\pi \le x \le 4\pi. \end{cases}\]</p><p><strong>Step 3: Finding Intersections on Each Interval</strong><br/>Note that \(g(x) = 1 - \frac{x}{10}\) decreases linearly from \(g(0) = 1\) to \(g(10) = 0\), and is negative for \(x > 10\).<br/>- On \([0, \pi]\): \(x = 1 - \frac{x}{10} \implies x = \frac{10}{11} \in [0, \pi]\) (1 solution).<br/>- On \([\pi, 2\pi]\): \(2\pi - x = 1 - \frac{x}{10} \implies \frac{9x}{10} = 2\pi - 1 \implies x = \frac{10(2\pi - 1)}{9} \approx 5.87 \in [\pi, 2\pi]\) (1 solution).<br/>- On \([2\pi, 3\pi]\): \(x - 2\pi = 1 - \frac{x}{10} \implies \frac{11x}{10} = 2\pi + 1 \implies x = \frac{10(2\pi + 1)}{11} \approx 6.62 \in [2\pi, 3\pi]\) (1 solution).<br/>- On \([3\pi, 4\pi]\): Since \(3\pi \approx 9.42\), \(g(3\pi) = 1 - \frac{3\pi}{10} \approx 0.058 < \pi = f(3\pi)\), and at \(x = 4\pi\), \(g(4\pi) < 0 = f(4\pi)\). Because both \(f(x)\) and \(g(x)\) are linear with \(f(x) > g(x)\) at both endpoints, there are no intersections on \([3\pi, 4\pi]\).</p><p><strong>Step 4: Final Answer</strong><br/>The total number of solutions in \([0, 4\pi]\) is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:inverse-trigonometric-functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q59 - Area of region defined by distances to lines x-y=0 and x+y=0</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a point \(P\) in the plane, let \(d_1(P)\) and \(d_2(P)\) be the distances of the point \(P\) from the lines \(x - y = 0\) and \(x + y = 0\) respectively. The area of the region \(R\) consisting of all points \(P\) lying in the first quadrant of the plane and satisfying \(2 \le d_1(P) + d_2(P) \le 4\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P(x, y)\) lies in the first quadrant (\(x \ge 0, y \ge 0\)).<br/>\(d_1(P) = \frac{|x - y|}{\sqrt{2}}\) and \(d_2(P) = \frac{|x + y|}{\sqrt{2}} = \frac{x + y}{\sqrt{2}}\) (since \(x, y \ge 0\)).</p><p><strong>Step 2: Simplifying the Inequality</strong><br/>\[d_1(P) + d_2(P) = \frac{|x - y| + x + y}{\sqrt{2}} = \frac{2\max(x, y)}{\sqrt{2}} = \sqrt{2}\max(x, y)\]<br/>The condition \(2 \le d_1(P) + d_2(P) \le 4\) becomes:<br/>\[2 \le \sqrt{2}\max(x, y) \le 4 \implies \sqrt{2} \le \max(x, y) \le 2\sqrt{2}\]</p><p><strong>Step 3: Computing the Area</strong><br/>In the first quadrant, the region \(\max(x, y) \le 2\sqrt{2}\) is a square of side length \(2\sqrt{2}\) with area \((2\sqrt{2})^2 = 8\).<br/>The region \(\max(x, y) < \sqrt{2}\) is a square of side length \(\sqrt{2}\) with area \((\sqrt{2})^2 = 2\).<br/>Therefore, the area of region \(R\) is:<br/>\[\text{Area}(R) = 8 - 2 = 6\]</p><p><strong>Step 4: Final Answer</strong><br/>The area of the region \(R\) is \(6\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SEC2_Q60 - Scalar coefficients of cross product sum in non-coplanar basis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three non-coplanar unit vectors such that the angle between every pair of them is \(\frac{\pi}{3}\). If \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\), where \(p, q\) and \(r\) are scalars, then the value of \(\frac{p^2 + 2q^2 + r^2}{q^2}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), and \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\).<br/>Also, \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\).</p><p><strong>Step 2: Taking Dot Products</strong><br/>Let \([\vec{a}\ \vec{b}\ \vec{c}] = V \neq 0\) (since the vectors are non-coplanar).<br/>1. Taking the dot product with \(\vec{a}\):<br/>\[[\vec{a}\ \vec{b}\ \vec{c}] = p + \frac{q}{2} + \frac{r}{2} = V\]<br/>2. Taking the dot product with \(\vec{b}\):<br/>\[0 = \frac{p}{2} + q + \frac{r}{2}\]<br/>3. Taking the dot product with \(\vec{c}\):<br/>\[[\vec{a}\ \vec{b}\ \vec{c}] = \frac{p}{2} + \frac{q}{2} + r = V\]</p><p><strong>Step 3: Solving for \(p, q, r\)</strong><br/>Subtracting the third equation from the first gives:<br/>\[\frac{p - r}{2} = 0 \implies p = r\]<br/>Substituting \(r = p\) into the second equation gives:<br/>\[\frac{p}{2} + q + \frac{p}{2} = 0 \implies p + q = 0 \implies p = r = -q\]<br/>Note that \(V = -q + \frac{q}{2} - \frac{q}{2} = -q \neq 0\), so \(q \neq 0\).<br/>Evaluating the required expression:<br/>\[\frac{p^2 + 2q^2 + r^2}{q^2} = \frac{(-q)^2 + 2q^2 + (-q)^2}{q^2} = \frac{4q^2}{q^2} = 4\]</p><p><strong>Step 4: Final Answer</strong><br/>The value of \(\frac{p^2 + 2q^2 + r^2}{q^2}\) is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -4,10 +4,10 @@ Mathematics
 
 Paper 1
 
-# SECTION 1 (Maximum Marks: 12)
+### SECTION 1 (Maximum Marks: 12)
 
-This section contains FOUR (04) questions.
-Each question has FOUR options (A), (B), (C) and (D). ONLY ONE of these four options is the correct answer.
+- This section contains FOUR (04) questions.
+- Each question has FOUR options (A), (B), (C) and (D). ONLY ONE of these four options is the correct answer.
 - For each question, choose the option corresponding to the correct answer.
 - Answer to each question will be evaluated according to the following marking scheme:
 
@@ -17,17 +17,15 @@ Negative Marks : -1 In all other cases.
 
 Q.1 Let $f(x)$ be a continuously differentiable function on the interval $(0, \infty)$ such that $f(1) = 2$ and
 
-$$
-\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1
-$$
+$$\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1$$
 
 for each $x > 0$. Then, for all $x > 0$, $f(x)$ is equal to
 
 (A) $\frac{31}{11x} - \frac{9}{11}x^{10}$
 
-(B) $\frac{9}{11x} + \frac{13}{11}x^{10}$
-
 (C) $\frac{-9}{11x} + \frac{31}{11}x^{10}$
+
+(B) $\frac{9}{11x} + \frac{13}{11}x^{10}$
 
 (D) $\frac{13}{11x} + \frac{9}{11}x^{10}$
 
@@ -142,13 +140,13 @@ Paper 1
 
 Q.6 Let $\mathbb{R}^2$ denote $\mathbb{R} \times \mathbb{R}$. Let
 
-$$S = \{(a, b, c) : a, b, c \in \mathbb{R} \text{ and } ax^2 + 2bxy + cy^2 > 0 \text{ for all } (x, y) \in \mathbb{R}^2 - \{(0, 0)\}\}.$$
+$$S = \left\{ (a, b, c) : a, b, c \in \mathbb{R} \text{ and } ax^2 + 2bxy + cy^2 > 0 \text{ for all } (x, y) \in \mathbb{R}^2 - \{(0, 0)\} \right\}.$$
 
 Then which of the following statements is (are) TRUE?
 
-(A) $\left(2, \frac{7}{2}, 6\right) \in S$
+(A) $\left( 2, \frac{7}{2}, 6 \right) \in S$
 
-(B) If $\left(3, b, \frac{1}{12}\right) \in S$, then $|2b| < 1$.
+(B) If $\left( 3, b, \frac{1}{12} \right) \in S$, then $|2b| < 1$.
 
 (C) For any given $(a, b, c) \in S$, the system of linear equations
 
@@ -168,9 +166,9 @@ has a unique solution.
 
 Q.7 Let $\mathbb{R}^3$ denote the three-dimensional space. Take two points $P = (1, 2, 3)$ and $Q = (4, 2, 7)$. Let $dist(X, Y)$ denote the distance between two points $X$ and $Y$ in $\mathbb{R}^3$. Let
 
-$$S = \left\{X \in \mathbb{R}^3 : (dist(X, P))^2 - (dist(X, Q))^2 = 50\right\} \text{ and}$$
+$$S = \left\{ X \in \mathbb{R}^3 : \left( dist(X, P) \right)^2 - \left( dist(X, Q) \right)^2 = 50 \right\} \text{ and}$$
 
-$$T = \left\{Y \in \mathbb{R}^3 : (dist(Y, Q))^2 - (dist(Y, P))^2 = 50\right\}.$$
+$$T = \left\{ Y \in \mathbb{R}^3 : \left( dist(Y, Q) \right)^2 - \left( dist(Y, P) \right)^2 = 50 \right\}.$$
 
 Then which of the following statements is (are) TRUE?
 
@@ -196,7 +194,7 @@ Full Marks : +4 If ONLY the correct integer is entered;
 
 Zero Marks : 0 In all other cases.
 
-Q.8 Let \(a = 3\sqrt{2}\) and \(b = \frac{1}{5^{1/6}\sqrt{6}}\). If \(x, y \in \mathbb{R}\) are such that
+Q.8 Let \( a = 3\sqrt{2} \) and \( b = \frac{1}{5^{1/6}\sqrt{6}} \). If \( x, y \in \mathbb{R} \) are such that
 
 \[
 3 x + 2 y = \log_ {a} (1 8) ^ {\frac {5}{4}} \quad \text { and }
@@ -357,24 +355,31 @@ Paper 1
 
 Q.16
 
-Let $\gamma \in \mathbb{R}$ be such that the lines $L_1 : \frac{x+11}{1} = \frac{y+21}{2} = \frac{z+29}{3}$ and $L_2 : \frac{x+16}{3} = \frac{y+11}{2} = \frac{z+4}{\gamma}$ intersect. Let $R_1$ be the point of intersection of $L_1$ and $L_2$. Let $O = (0, 0, 0)$, and $\hat{n}$ denote a unit normal vector to the plane containing both the lines $L_1$ and $L_2$.
+Let $$\gamma \in \mathbb{R}$$ be such that the lines $$L_1 : \frac{x+11}{1} = \frac{y+21}{2} = \frac{z+29}{3}$$ and $$L_2 : \frac{x+16}{3} = \frac{y+11}{2} = \frac{z+4}{\gamma}$$ intersect. Let $$R_1$$ be the point of intersection of $$L_1$$ and $$L_2$$. Let $$O = (0, 0, 0)$$, and $$\hat{n}$$ denote a unit normal vector to the plane containing both the lines $$L_1$$ and $$L_2$$.
 
 Match each entry in List-I to the correct entry in List-II.
 
-# List-I
+List-I
 
-(P) $\gamma$ equals
-(Q) A possible choice for $\hat{n}$ is
-(R) $\overrightarrow{OR_1}$ equals
-(S) A possible value of $\overrightarrow{OR_1} \cdot \hat{n}$ is
+(P) $$\gamma$$ equals
 
-# List-II
+(Q) A possible choice for $$\hat{n}$$ is
 
-(1) $-\hat{i} - \hat{j} + \hat{k}$
-(2) $\sqrt{\frac{3}{2}}$
+(R) $$\overrightarrow{OR_1}$$ equals
+
+(S) A possible value of $$\overrightarrow{OR_1} \cdot \hat{n}$$ is
+
+List-II
+
+(1) $$-\hat{i} - \hat{j} + \hat{k}$$
+
+(2) $$\sqrt{\frac{3}{2}}$$
+
 (3) 1
-(4) $\frac{1}{\sqrt{6}}\hat{i} - \frac{2}{\sqrt{6}}\hat{j} + \frac{1}{\sqrt{6}}\hat{k}$
-(5) $\sqrt{\frac{2}{3}}$
+
+(4) $$\frac{1}{\sqrt{6}}\hat{i} - \frac{2}{\sqrt{6}}\hat{j} + \frac{1}{\sqrt{6}}\hat{k}$$
+
+(5) $$\sqrt{\frac{2}{3}}$$
 
 The correct option is
 
@@ -469,49 +474,49 @@ Full Marks : +3 If ONLY the correct option is chosen;
 Zero Marks : 0 If none of the options is chosen (i.e. the question is unanswered);
 Negative Marks : -1 In all other cases.
 
-Q.1 A dimensionless quantity is constructed in terms of electronic charge $e$, permittivity of free space $\varepsilon_0$, Planck's constant $h$, and speed of light $c$. If the dimensionless quantity is written as $e^\alpha \varepsilon_0^\beta h^\gamma c^\delta$ and $n$ is a non-zero integer, then $(\alpha, \beta, \gamma, \delta)$ is given by
+Q.1 A dimensionless quantity is constructed in terms of electronic charge e, permittivity of free space ε₀, Planck's constant h, and speed of light c. If the dimensionless quantity is written as e^α ε₀^β h^γ c^δ and n is a non-zero integer, then (α, β, γ, δ) is given by
 
-(A) $(2n, -n, -n, -n)$
+(A) (2n, -n, -n, -n)
 
-(B) $(n, -n, -2n, -n)$
+(B) (n, -n, -2n, -n)
 
-(C) $(n, -n, -n, -2n)$
+(C) (n, -n, -n, -2n)
 
-(D) $(2n, -n, -2n, -2n)$
+(D) (2n, -n, -2n, -2n)
 
-Q.2 An infinitely long wire, located on the $z$-axis, carries a current $I$ along the $+z$-direction and produces the magnetic field $\vec{B}$. The magnitude of the line integral $\int \vec{B} \cdot \vec{dl}$ along a straight line from the point $(-\sqrt{3}a, a, 0)$ to $(a, a, 0)$ is given by
+Q.2 An infinitely long wire, located on the z-axis, carries a current I along the +z-direction and produces the magnetic field B⃗. The magnitude of the line integral ∫ B⃗ · dl⃗ along a straight line from the point (-√3a, a, 0) to (a, a, 0) is given by
 
-[$\mu_0$ is the magnetic permeability of free space.]
+[μ₀ is the magnetic permeability of free space.]
 
-(A) $7\mu_0 I / 24$
+(A) 7μ₀I/24
 
-(B) $7\mu_0 I / 12$
+(B) 7μ₀I/12
 
-(C) $\mu_0 I / 8$
+(C) μ₀I/8
 
-(D) $\mu_0 I / 6$
+(D) μ₀I/6
 
-Q.3 Two beads, each with charge $q$ and mass $m$, are on a horizontal, frictionless, non-conducting, circular hoop of radius $R$. One of the beads is glued to the hoop at some point, while the other one performs small oscillations about its equilibrium position along the hoop. The square of the angular frequency of the small oscillations is given by
+Q.3 Two beads, each with charge q and mass m, are on a horizontal, frictionless, non-conducting, circular hoop of radius R. One of the beads is glued to the hoop at some point, while the other one performs small oscillations about its equilibrium position along the hoop. The square of the angular frequency of the small oscillations is given by
 
-[$\varepsilon_0$ is the permittivity of free space.]
+[ε₀ is the permittivity of free space.]
 
-(A) $q^2 / (4\pi \varepsilon_0 R^3 m)$
+(A) q²/(4πε₀R³m)
 
-(B) $q^2 / (32\pi \varepsilon_0 R^3 m)$
+(B) q²/(32πε₀R³m)
 
-(C) $q^2 / (8\pi \varepsilon_0 R^3 m)$
+(C) q²/(8πε₀R³m)
 
-(D) $q^2 / (16\pi \varepsilon_0 R^3 m)$
+(D) q²/(16πε₀R³m)
 
-Q.4 A block of mass 5 kg moves along the $x$-direction subject to the force $F = (-20x + 10)$ N, with the value of $x$ in metre. At time $t = 0$ s, it is at rest at position $x = 1$ m. The position and momentum of the block at $t = (\pi/4)$ s are
+Q.4 A block of mass 5 kg moves along the x-direction subject to the force F = (-20x + 10) N, with the value of x in metre. At time t = 0 s, it is at rest at position x = 1 m. The position and momentum of the block at t = (π/4) s are
 
-(A) $-0.5$ m, 5 kg m/s
+(A) -0.5 m, 5 kg m/s
 
 (B) 0.5 m, 0 kg m/s
 
-(C) 0.5 m, $-5$ kg m/s
+(C) 0.5 m, -5 kg m/s
 
-(D) $-1$ m, 5 kg m/s
+(D) -1 m, 5 kg m/s
 
 1/8
 
@@ -857,13 +862,36 @@ Paper 1
 - Answer to each question will be evaluated according to the following marking scheme:
 
 Full Marks : +4 ONLY if (all) the correct option(s) is(are) chosen;
-Partial Marks : +3 If all the four options are correct but ONLY three options are chosen;
-Partial Marks : +2 If three or more options are correct but ONLY two options are chosen, both of which are correct;
-Partial Marks : +1 If two or more options are correct but ONLY one option is chosen and it is a correct option;
-Zero Marks : 0 If none of the options is chosen (i.e. the question is unanswered);
-Negative Marks : -2 In all other cases.
 
-- For example, in a question, if (A), (B) and (D) are the ONLY three options corresponding to correct answers, then choosing ONLY (A), (B) and (D) will get +4 marks; choosing ONLY (A) and (B) will get +2 marks; choosing ONLY (A) and (D) will get +2 marks; choosing ONLY (B) and (D) will get +2 marks; choosing ONLY (A) will get +1 mark; choosing ONLY (B) will get +1 mark; choosing ONLY (D) will get +1 mark; choosing no option (i.e. the question is unanswered) will get 0 marks; and choosing any other combination of options will get -2 marks.
+Partial Marks : +3 If all the four options are correct but ONLY three options are chosen;
+
+Partial Marks : +2 If three or more options are correct but ONLY two options are chosen, both of which are correct;
+
+Partial Marks : +1 If two or more options are correct but ONLY one option is chosen and it is a correct option;
+
+Zero Marks : 0 If none of the options is chosen (i.e. the question is unanswered);
+
+Negative Marks: -2 In all other cases.
+
+- For example, in a question, if (A), (B) and (D) are the ONLY three options corresponding to correct answers, then
+
+choosing ONLY (A), (B) and (D) will get +4 marks;
+
+choosing ONLY (A) and (B) will get +2 marks;
+
+choosing ONLY (A) and (D) will get +2 marks;
+
+choosing ONLY (B) and (D) will get +2 marks;
+
+choosing ONLY (A) will get +1 mark;
+
+choosing ONLY (B) will get +1 mark;
+
+choosing ONLY (D) will get +1 mark;
+
+choosing no option (i.e. the question is unanswered) will get 0 marks; and
+
+choosing any other combination of options will get -2 marks.
 
 ### Q.5 Among the following, the correct statement(s) for electrons in an atom is(are)
 
@@ -930,11 +958,27 @@ Paper 1
 
 Q.9 Consider the following reaction,
 
-$$2\mathrm{H}_{2}(\mathrm{g})+2\mathrm{NO}(\mathrm{g})\rightarrow\mathrm{N}_{2}(\mathrm{g})+2\mathrm{H}_{2}\mathrm{O}(\mathrm{g})$$
+$$2\mathrm{H}_{2}(\mathrm{g}) + 2\mathrm{NO}(\mathrm{g}) \rightarrow \mathrm{N}_{2}(\mathrm{g}) + 2\mathrm{H}_{2}\mathrm{O}(\mathrm{g})$$
 
 which follows the mechanism given below:
 
-$$2\mathrm{NO}(\mathrm{g})\underset{k_{-1}}{\overset{k_{1}}{\rightleftharpoons}}\mathrm{N}_{2}\mathrm{O}_{2}(\mathrm{g})\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad$$
+$$2\mathrm{NO}(\mathrm{g}) \underset{k_{-1}}{\overset{k_{1}}{\rightleftharpoons}} \mathrm{N}_{2}\mathrm{O}_{2}(\mathrm{g}) \quad (\text{fast equilibrium})$$
+
+$$\mathrm{N}_{2}\mathrm{O}_{2}(\mathrm{g}) + \mathrm{H}_{2}(\mathrm{g}) \xrightarrow{k_{2}} \mathrm{N}_{2}\mathrm{O}(\mathrm{g}) + \mathrm{H}_{2}\mathrm{O}(\mathrm{g}) \quad (\text{slow reaction})$$
+
+$$\mathrm{N}_{2}\mathrm{O}(\mathrm{g}) + \mathrm{H}_{2}(\mathrm{g}) \xrightarrow{k_{3}} \mathrm{N}_{2}(\mathrm{g}) + \mathrm{H}_{2}\mathrm{O}(\mathrm{g}) \quad (\text{fast reaction})$$
+
+The order of the reaction is ______.
+
+Q.10 Complete reaction of acetaldehyde with excess formaldehyde, upon heating with conc. NaOH solution, gives P and Q. Compound P does not give Tollens' test, whereas Q on acidification gives positive Tollens' test. Treatment of P with excess cyclohexanone in the presence of catalytic amount of p-toluenesulfonic acid (PTSA) gives product R.
+
+Sum of the number of methylene groups (-CH₂-) and oxygen atoms in R is ______.
+
+Q.11 Among V(CO)₆, Cr(CO)₅, Cu(CO)₃, Mn(CO)₅, Fe(CO)₅, [Co(CO)₃]³⁻, [Cr(CO)₄]⁴⁻, and Ir(CO)₃, the total number of species isoelectronic with Ni(CO)₄ is ______.
+
+[Given, atomic number: V = 23, Cr = 24, Mn = 25, Fe = 26, Co = 27, Ni = 28, Cu = 29, Ir = 77]
+
+6/12
 
 JEE (Advanced) 2024
 
@@ -1104,35 +1148,35 @@ ii) Sn / HCl
 
 iii) NaNO₂ /HCl, 0 - 5 °C,
 
-iv)  \( H_{2}O \)
+iv) H₂O
 
-v) Conc. HNO \( _{3} \) / Conc. H \( _{2} \) SO \( _{4} \)
+v) Conc. HNO₃ / Conc. H₂SO₄
 
 (R)
 
 ![img-26.jpeg](img-26.jpeg)
 
-i) Conc.  \( H_{2}SO_{4} \)
+i) Conc. H₂SO₄
 
-ii) Conc. HNO \( _{3} \)
+ii) Conc. HNO₃
 
-iii)  \( H_{3}O^{+} \) ,  \( \Delta \)
+iii) H₃O⁺, Δ
 
 (S)
 
 ![img-27.jpeg](img-27.jpeg)
 
-i) a)  \( KMnO_{4} \)  / KOH,  \( \Delta \) ; b)  \( H_{3}O^{+} \)
+i) a) KMnO₄ / KOH, Δ; b) H₃O⁺
 
-ii) Conc. HNO \( _{3} \) / Conc. H \( _{2} \) SO \( _{4} \),  \( \Delta \)
+ii) Conc. HNO₃ / Conc. H₂SO₄, Δ
 
-iii) a)  \( SOCl_{2} \) , b)  \( NH_{3} \)
+iii) a) SOCl₂, b) NH₃
 
-iv)  \( Br_{2} \) , NaOH
+iv) Br₂, NaOH
 
-v)  \( NaNO_{2} \)  / HCl, 0 - 5 °C
+v) NaNO₂ / HCl, 0 - 5 °C
 
-vi)  \( H_{2}O \)
+vi) H₂O
 
 #### List-II
 

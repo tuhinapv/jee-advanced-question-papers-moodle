@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2021_SECTION4_Q19 - Cooling time ratio of black body</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small object is placed at the center of a large evacuated hollow spherical container. Assume that the container is maintained at \(0\text{ K}\). At time \(t = 0\), the temperature of the object is \(200\text{ K}\). The temperature of the object becomes \(100\text{ K}\) at \(t = t_1\) and \(50\text{ K}\) at \(t = t_2\). Assume the object and the container to be ideal black bodies. The heat capacity of the object does not depend on temperature.</p>
+<p>The ratio \((t_2 / t_1)\) is ____.</p>
+<hr/>
+<p>एक छोटी वस्तु को एक बड़े निर्वातित खोखले गोलाकार पात्र के केंद्र में रखा गया है। मान लें कि पात्र को \(0\text{ K}\) पर बनाए रखा गया है। समय \(t = 0\) पर, वस्तु का तापमान \(200\text{ K}\) है। वस्तु का तापमान \(t = t_1\) पर \(100\text{ K}\) और \(t = t_2\) पर \(50\text{ K}\) हो जाता है। वस्तु और पात्र को आदर्श कृष्णिका (ब्लैक बॉडी) मान लें। वस्तु की ऊष्मा धारिता तापमान पर निर्भर नहीं करती है।</p>
+<p>अनुपात \((t_2 / t_1)\) ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial temperature of the small object at \(t = 0\) is \(T_0 = 200\text{ K}\). Temperature at \(t = t_1\) is \(T_1 = 100\text{ K}\), and at \(t = t_2\) is \(T_2 = 50\text{ K}\). The surrounding evacuated container is maintained at \(T_s = 0\text{ K}\). Both bodies are ideal black bodies (emissivity \(e = 1\)) and the heat capacity \(C\) of the object is constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Heat loss occurs purely via thermal radiation. Since the container is at \(0\text{ K}\), it radiates no energy back to the object.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Stefan-Boltzmann Law of radiation: \(-\frac{dQ}{dt} = \sigma A (T^4 - T_s^4)\)<br/>Heat capacity relation: \(dQ = C\,dT\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>With \(T_s = 0\text{ K}\), the rate of cooling is:<br/>\(-C\frac{dT}{dt} = \sigma A T^4 \implies -\frac{dT}{T^4} = k\,dt\), where \(k = \frac{\sigma A}{C}\) is a constant.<br/><br/>Integrate from \(T_0\) at \(t = 0\) to \(T\) at time \(t\):<br/>\(\int_{T_0}^{T} -T^{-4}\,dT = \int_{0}^{t} k\,dt \implies \frac{1}{3}\left(\frac{1}{T^3} - \frac{1}{T_0^3}\right) = k t\)<br/><br/>For \(t = t_1\) and \(T_1 = 100\text{ K}\):<br/>\(k t_1 = \frac{1}{3}\left(\frac{1}{100^3} - \frac{1}{200^3}\right) = \frac{1}{3 \times 100^3}\left(1 - \frac{1}{8}\right) = \frac{7}{24 \times 100^3}\)<br/><br/>For \(t = t_2\) and \(T_2 = 50\text{ K}\):<br/>\(k t_2 = \frac{1}{3}\left(\frac{1}{50^3} - \frac{1}{200^3}\right) = \frac{1}{3 \times 100^3}\left(8 - \frac{1}{8}\right) = \frac{63}{24 \times 100^3}\)<br/><br/>Divide the two expressions:<br/>\(\frac{t_2}{t_1} = \frac{63}{7} = 9\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because radiation power scales as \(T^4\), cooling from \(100\text{ K}\) to \(50\text{ K}\) takes \(8\) times as long as cooling from \(200\text{ K}\) to \(100\text{ K}\), giving total time ratio \(1 + 8 = 9\). The ratio \((t_2 / t_1)\) is \(9\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(t = 0\) पर छोटी वस्तु का प्रारंभिक तापमान \(T_0 = 200\text{ K}\) है। \(t = t_1\) पर तापमान \(T_1 = 100\text{ K}\) है, और \(t = t_2\) पर \(T_2 = 50\text{ K}\) है। चारों ओर का निर्वातित पात्र \(T_s = 0\text{ K}\) पर बनाए रखा गया है। दोनों पिंड आदर्श कृष्णिका (उत्सर्जकता \(e = 1\)) हैं और वस्तु की ऊष्मा धारिता \(C\) नियत है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ऊष्मा हानि केवल तापीय विकिरण के माध्यम से होती है। चूँकि पात्र \(0\text{ K}\) पर है, इसलिए यह वस्तु को कोई ऊर्जा वापस विकिरित नहीं करता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>विकिरण का स्टीफन-बोल्ट्ज़मान नियम: \(-\frac{dQ}{dt} = \sigma A (T^4 - T_s^4)\)<br/>ऊष्मा धारिता संबंध: \(dQ = C\,dT\)</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(T_s = 0\text{ K}\) के साथ, शीतलन की दर है:<br/>\(-C\frac{dT}{dt} = \sigma A T^4 \implies -\frac{dT}{T^4} = k\,dt\), जहाँ \(k = \frac{\sigma A}{C}\) एक नियतांक है।<br/><br/>\(t = 0\) पर \(T_0\) से समय \(t\) पर \(T\) तक समाकलन करने पर:<br/>\(\int_{T_0}^{T} -T^{-4}\,dT = \int_{0}^{t} k\,dt \implies \frac{1}{3}\left(\frac{1}{T^3} - \frac{1}{T_0^3}\right) = k t\)<br/><br/>\(t = t_1\) और \(T_1 = 100\text{ K}\) के लिए:<br/>\(k t_1 = \frac{1}{3}\left(\frac{1}{100^3} - \frac{1}{200^3}\right) = \frac{1}{3 \times 100^3}\left(1 - \frac{1}{8}\right) = \frac{7}{24 \times 100^3}\)<br/><br/>\(t = t_2\) और \(T_2 = 50\text{ K}\) के लिए:<br/>\(k t_2 = \frac{1}{3}\left(\frac{1}{50^3} - \frac{1}{200^3}\right) = \frac{1}{3 \times 100^3}\left(8 - \frac{1}{8}\right) = \frac{63}{24 \times 100^3}\)<br/><br/>दोनों व्यंजकों को विभाजित करने पर:<br/>\(\frac{t_2}{t_1} = \frac{63}{7} = 9\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि विकिरण शक्ति \(T^4\) के समानुपाती होती है, इसलिए \(100\text{ K}\) से \(50\text{ K}\) तक ठंडा होने में \(200\text{ K}\) से \(100\text{ K}\) तक ठंडा होने से \(8\) गुना अधिक समय लगता है, जिससे कुल समय अनुपात \(1 + 8 = 9\) प्राप्त होता है। अनुपात \((t_2 / t_1)\) का मान \(9\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION1_Q01 - Selective Birch reduction of diyne</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The major product formed in the following reaction is</p>
+<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Diyne treated with NaNH2 and Na in liquid NH3" /></p>
+<hr/>
+<p>निम्नलिखित अभिक्रिया में बनने वाला मुख्य उत्पाद है</p>
+<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="NaNH2 और द्रव NH3 में Na के साथ अभिकृत डाइआइन" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The substrate is deca-1,6-diyne, which contains one terminal alkyne group and one internal alkyne group. The reagents are \(\text{NaNH}_2\) followed by \(\text{Na}\) in liquid \(\text{NH}_3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\text{NaNH}_2\) acts as a strong base, and \(\text{Na}\) in liquid \(\text{NH}_3\) performs a dissolving-metal (Birch-type) reduction of alkynes.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Terminal alkynes (\(\text{R}-\text{C}\equiv\text{CH}\)) are acidic and are deprotonated by \(\text{NaNH}_2\) to form sodium acetylide (\(\text{R}-\text{C}\equiv\text{C}^-\text{Na}^+\)).<br/>2. Acetylide anions resist reduction by \(\text{Na}/\text{liq. NH}_3\) due to negative charge repulsion.<br/>3. Internal alkynes undergo anti-addition of hydrogen with \(\text{Na}/\text{liq. NH}_3\) to yield <em>trans</em>-alkenes.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, \(\text{NaNH}_2\) selectively deprotonates the acidic terminal alkyne proton, protecting it as an acetylide anion.<br/>Next, \(\text{Na}\) in liquid \(\text{NH}_3\) selectively reduces the internal triple bond via radical-anion intermediates to give a <em>trans</em> (E) double bond.<br/>Upon aqueous workup, the terminal acetylide is reprotonated back to the terminal alkyne.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The major product retains the terminal alkyne intact and has a <em>trans</em> double bond at the internal position, corresponding to (<em>E</em>)-dec-6-en-1-yne.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अभिकारक डेका-1,6-डाइआइन है, जिसमें एक अंतस्थ ऐल्काइन समूह और एक आंतरिक ऐल्काइन समूह है। अभिकर्मक \(\text{NaNH}_2\) तथा उसके बाद द्रव \(\text{NH}_3\) में \(\text{Na}\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\text{NaNH}_2\) एक प्रबल क्षार के रूप में कार्य करता है, और द्रव \(\text{NH}_3\) में \(\text{Na}\) ऐल्काइनों का विघटित-धातु (बर्च-प्रकार) अपचयन करता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. अंतस्थ ऐल्काइन (\(\text{R}-\text{C}\equiv\text{CH}\)) अम्लीय होते हैं और \(\text{NaNH}_2\) द्वारा विप्रोटॉनीकृत होकर सोडियम ऐसीटिलाइड (\(\text{R}-\text{C}\equiv\text{C}^-\text{Na}^+\)) बनाते हैं।<br/>2. ऋणात्मक आवेश प्रतिकर्षण के कारण ऐसीटिलाइड ऋणायन \(\text{Na}/\text{द्रव NH}_3\) द्वारा अपचयन का प्रतिरोध करते हैं।<br/>3. आंतरिक ऐल्काइन \(\text{Na}/\text{द्रव NH}_3\) के साथ हाइड्रोजन के प्रति-योग (anti-addition) से गुजरकर <em>ट्रांस</em>-ऐल्कीन बनाते हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>सबसे पहले, \(\text{NaNH}_2\) चयनात्मक रूप से अम्लीय अंतस्थ ऐल्काइन प्रोटॉन को हटाकर इसे ऐसीटिलाइड ऋणायन के रूप में सुरक्षित कर लेता है।<br/>इसके बाद, द्रव \(\text{NH}_3\) में \(\text{Na}\) आंतरिक त्रि-आबंध को मुक्त-मूलक ऋणायन मध्यवर्ती के माध्यम से चयनात्मक रूप से अपचयित करके <em>ट्रांस</em> (E) द्वि-आबंध बनाता है।<br/>जलीय वर्कअप पर, अंतस्थ ऐसीटिलाइड पुनः प्रोटॉनीकृत होकर अंतस्थ ऐल्काइन में बदल जाता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>मुख्य उत्पाद में अंतस्थ ऐल्काइन सुरक्षित रहता है और आंतरिक स्थिति पर एक <em>ट्रांस</em> द्वि-आबंध होता है, जो (<em>E</em>)-डेक-6-ईन-1-आइन के संगत है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Terminal alkene and internal trans-alkene" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Terminal alkyne and internal trans-alkene" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Terminal alkyne and internal cis-alkene" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Terminal alkene and internal cis-alkene" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION1_Q02 - Most stable conformation of meso-butane-2,3-diol</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Among the following, the conformation that corresponds to the most stable conformation of <em>meso</em>-butane-2,3-diol is</p>
+<hr/>
+<p>निम्नलिखित में से, वह संरूपण जो <em>मीसो</em>-ब्यूटेन-2,3-डाइऑल के सबसे स्थायी संरूपण के संगत है, है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A <em>meso</em> compound contains stereocenters of opposite configurations such that an eclipsed conformation (or an anti-staggered conformation) possesses a plane of symmetry or a center of inversion. In 1,2-diols, intramolecular hydrogen bonding between the two \(-\text{OH}\) groups significantly stabilizes the conformation in which the \(-\text{OH}\) groups are <em>gauche</em> (\(60^\circ\) apart).</p>
+<p><strong>Step 2: Evaluation of Stereochemistry</strong><br/>Check each Newman projection for the <em>meso</em> configuration by rotating the front carbon to eclipse the back carbon:<br/>- The projection with \(\text{OH}\) at \(12\) o'clock, \(\text{H}\) at \(4\) o'clock, \(\text{Me}\) at \(8\) o'clock in front and \(\text{OH}\) at \(6\) o'clock, \(\text{Me}\) at \(2\) o'clock, \(\text{H}\) at \(10\) o'clock in back has a center of inversion, so it is <em>meso</em>, but its \(-\text{OH}\) groups are <em>anti</em> (\(180^\circ\)) and cannot form an intramolecular hydrogen bond.<br/>- The projection with \(\text{OH}\) at \(12\) o'clock, \(\text{Me}\) at \(4\) o'clock, \(\text{H}\) at \(8\) o'clock in front and \(\text{OH}\) at \(2\) o'clock, \(\text{Me}\) at \(6\) o'clock, \(\text{H}\) at \(10\) o'clock in back, upon \(60^\circ\) clockwise rotation, has all identical groups eclipsing each other (\(\text{OH}/\text{OH}\), \(\text{Me}/\text{Me}\), \(\text{H}/\text{H}\)), so it is also <em>meso</em>.<br/>- The other two projections do not align identical groups when eclipsed, so they represent chiral (<em>d/l</em>) isomers rather than the <em>meso</em> isomer.</p>
+<p><strong>Step 3: Application of Stability</strong><br/>Between the two <em>meso</em> conformations, the one with the two \(-\text{OH}\) groups in a <em>gauche</em> (\(60^\circ\)) arrangement forms a stabilizing intramolecular \(\text{O}-\text{H}\cdots\text{O}\) hydrogen bond, making it more stable than the <em>anti</em>-\(\text{OH}\) conformation.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The most stable conformation of <em>meso</em>-butane-2,3-diol is the <em>meso</em> staggered conformation with the two \(-\text{OH}\) groups <em>gauche</em> to each other.</p>
+<hr/>
+<p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>एक <em>मीसो</em> यौगिक में विपरीत विन्यास वाले त्रिविम केंद्र होते हैं जिससे इसके एक ग्रसित संरूपण (या प्रति-सांतरित संरूपण) में सममिति का तल या व्युत्क्रमण केंद्र होता है। 1,2-डाइऑल में, दोनों \(-\text{OH}\) समूहों के बीच अंतरा-अणुक हाइड्रोजन आबंधन उस संरूपण को अत्यधिक स्थायित्व प्रदान करता है जिसमें \(-\text{OH}\) समूह <em>गॉश</em> (\(60^\circ\) पर) होते हैं।</p>
+<p><strong>चरण 2: त्रिविम रसायन का मूल्यांकन</strong><br/>सामने वाले कार्बन को घुमाकर पीछे वाले कार्बन पर ग्रसित करके प्रत्येक न्यूमैन प्रक्षेपण की <em>मीसो</em> विन्यास के लिए जाँच करें:<br/>- वह प्रक्षेपण जिसमें सामने \(12\) बजे \(\text{OH}\), \(4\) बजे \(\text{H}\), \(8\) बजे \(\text{Me}\) और पीछे \(6\) बजे \(\text{OH}\), \(2\) बजे \(\text{Me}\), \(10\) बजे \(\text{H}\) है, उसमें व्युत्क्रमण केंद्र है, अतः यह <em>मीसो</em> है, परंतु इसके \(-\text{OH}\) समूह <em>प्रति</em> (\(180^\circ\)) हैं और अंतरा-अणुक हाइड्रोजन आबंध नहीं बना सकते।<br/>- वह प्रक्षेपण जिसमें सामने \(12\) बजे \(\text{OH}\), \(4\) बजे \(\text{Me}\), \(8\) बजे \(\text{H}\) और पीछे \(2\) बजे \(\text{OH}\), \(6\) बजे \(\text{Me}\), \(10\) बजे \(\text{H}\) है, \(60^\circ\) दक्षिणावर्त घूर्णन पर सभी समान समूहों को एक-दूसरे के ग्रसित (\(\text{OH}/\text{OH}\), \(\text{Me}/\text{Me}\), \(\text{H}/\text{H}\)) लाता है, अतः यह भी <em>मीसो</em> है।<br/>- अन्य दो प्रक्षेपण ग्रसित करने पर समान समूहों को संरेखित नहीं करते हैं, इसलिए वे <em>मीसो</em> समावयवी के बजाय काइरल (<em>d/l</em>) समावयवियों को दर्शाते हैं।</p>
+<p><strong>चरण 3: स्थायित्व का अनुप्रयोग</strong><br/>दोनों <em>मीसो</em> संरूपणों में से, वह संरूपण जिसमें दोनों \(-\text{OH}\) समूह <em>गॉश</em> (\(60^\circ\)) व्यवस्था में हैं, एक स्थायीकारी अंतरा-अणुक \(\text{O}-\text{H}\cdots\text{O}\) हाइड्रोजन आबंध बनाता है, जो इसे <em>प्रति</em>-\(\text{OH}\) संरूपण की तुलना में अधिक स्थायी बनाता है।</p>
+<p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/><em>मीसो</em>-ब्यूटेन-2,3-डाइऑल का सबसे स्थायी संरूपण वह <em>मीसो</em> सांतरित संरूपण है जिसमें दोनों \(-\text{OH}\) समूह एक-दूसरे के <em>गॉश</em> होते हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Meso anti-OH conformation" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Meso gauche-OH conformation" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Chiral conformation 1" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-19.jpeg" alt="Chiral conformation 2" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION1_Q03 - Packing fraction of given salt unit cell</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For the given close packed structure of a salt made of cation <strong>X</strong> and anion <strong>Y</strong> shown below (ions of only one face are shown for clarity), the packing fraction is approximately (\(\text{packing fraction} = \frac{\text{packing efficiency}}{100}\))</p>
+<p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Cubic unit cell showing X at face center and Y at corners" /></p>
+<hr/>
+<p>धनायन <strong>X</strong> और ऋणायन <strong>Y</strong> से बने एक लवण की नीचे दर्शाई गई निविड संकुलित संरचना के लिए (स्पष्टता के लिए केवल एक फलक के आयन दिखाए गए हैं), संकुलन प्रभाज लगभग है (\(\text{संकुलन प्रभाज} = \frac{\text{संकुलन दक्षता}}{100}\))</p>
+<p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="फलक केंद्र पर X और कोनों पर Y दर्शाती घनीय एकक कोष्ठिका" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In the cubic unit cell, anions \(\mathbf{Y}\) occupy the \(8\) corners and touch each other along the cube edges, while cations \(\mathbf{X}\) occupy the \(6\) face centers and touch the four \(\mathbf{Y}\) ions on each face.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the radius of anion \(\mathbf{Y}\) be \(r_Y\), the radius of cation \(\mathbf{X}\) be \(r_X\), and the edge length of the cubic unit cell be \(a\). All ions are treated as hard spheres.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Edge length condition (corners touching): \(a = 2 r_Y\)<br/>Face diagonal condition (face-centered \(\mathbf{X}\) touching corner \(\mathbf{Y}\) ions): \(\sqrt{2}a = 2 r_Y + 2 r_X\)<br/>Effective number of ions per unit cell: \(Z_Y = 8 \times \frac{1}{8} = 1\), \(Z_X = 6 \times \frac{1}{2} = 3\)<br/>Packing fraction: \(\text{PF} = \frac{Z_Y \cdot \frac{4}{3}\pi r_Y^3 + Z_X \cdot \frac{4}{3}\pi r_X^3}{a^3}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Relate \(r_X\) to \(r_Y\):<br/>\(\sqrt{2}(2 r_Y) = 2 r_Y + 2 r_X \implies r_X = (\sqrt{2} - 1)r_Y \approx 0.414 r_Y\)<br/><br/>Calculate the packing fraction:<br/>\(\text{PF} = \frac{\frac{4}{3}\pi r_Y^3 \left[1 + 3(\sqrt{2} - 1)^3\right]}{(2 r_Y)^3} = \frac{\pi}{6}\left[1 + 3(0.414)^3\right]\)<br/>Since \((0.414)^3 \approx 0.071\):<br/>\(\text{PF} \approx 0.5236 \times (1 + 3 \times 0.071) = 0.5236 \times 1.213 \approx 0.635 \approx 0.63\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The packing fraction must exceed that of a simple cubic lattice (\(0.52\)) due to the face-centered cations, and \(0.63\) is physically consistent. The packing fraction is approximately \(0.63\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>घनीय एकक कोष्ठिका में, ऋणायन \(\mathbf{Y}\) \(8\) कोनों पर स्थित हैं और घन के किनारों के अनुदिश एक-दूसरे को स्पर्श करते हैं, जबकि धनायन \(\mathbf{X}\) \(6\) फलक केंद्रों पर स्थित हैं और प्रत्येक फलक पर चार \(\mathbf{Y}\) आयनों को स्पर्श करते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना ऋणायन \(\mathbf{Y}\) की त्रिज्या \(r_Y\), धनायन \(\mathbf{X}\) की त्रिज्या \(r_X\), और घनीय एकक कोष्ठिका के किनारे की लंबाई \(a\) है। सभी आयनों को कठोर गोले माना गया है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>किनारे की लंबाई की शर्त (कोनों का स्पर्श): \(a = 2 r_Y\)<br/>फलक विकर्ण की शर्त (फलक-केंद्रित \(\mathbf{X}\) द्वारा कोने के \(\mathbf{Y}\) आयनों का स्पर्श): \(\sqrt{2}a = 2 r_Y + 2 r_X\)<br/>प्रति एकक कोष्ठिका आयनों की प्रभावी संख्या: \(Z_Y = 8 \times \frac{1}{8} = 1\), \(Z_X = 6 \times \frac{1}{2} = 3\)<br/>संकुलन प्रभाज: \(\text{PF} = \frac{Z_Y \cdot \frac{4}{3}\pi r_Y^3 + Z_X \cdot \frac{4}{3}\pi r_X^3}{a^3}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(r_X\) को \(r_Y\) से संबंधित करें:<br/>\(\sqrt{2}(2 r_Y) = 2 r_Y + 2 r_X \implies r_X = (\sqrt{2} - 1)r_Y \approx 0.414 r_Y\)<br/><br/>संकुलन प्रभाज की गणना करें:<br/>\(\text{PF} = \frac{\frac{4}{3}\pi r_Y^3 \left[1 + 3(\sqrt{2} - 1)^3\right]}{(2 r_Y)^3} = \frac{\pi}{6}\left[1 + 3(0.414)^3\right]\)<br/>चूँकि \((0.414)^3 \approx 0.071\):<br/>\(\text{PF} \approx 0.5236 \times (1 + 3 \times 0.071) = 0.5236 \times 1.213 \approx 0.635 \approx 0.63\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>फलक-केंद्रित धनायनों के कारण संकुलन प्रभाज सरल घनीय जालक (\(0.52\)) से अधिक होना चाहिए, और \(0.63\) भौतिक रूप से संगत है। संकुलन प्रभाज लगभग \(0.63\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.74\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.63\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.52\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0.48\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION1_Q04 - Spin-only magnetic moments of Cr and Cu complexes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The calculated spin only magnetic moments of \([\text{Cr}(\text{NH}_3)_6]^{3+}\) and \([\text{CuF}_6]^{3-}\) in BM, respectively, are</p>
+<p>(Atomic numbers of Cr and Cu are \(24\) and \(29\), respectively)</p>
+<hr/>
+<p>\([\text{Cr}(\text{NH}_3)_6]^{3+}\) और \([\text{CuF}_6]^{3-}\) के BM में परिकलित चक्रण-मात्र चुंबकीय आघूर्ण क्रमशः हैं</p>
+<p>(Cr और Cu के परमाणु क्रमांक क्रमशः \(24\) और \(29\) हैं)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two octahedral coordination complexes: \([\text{Cr}(\text{NH}_3)_6]^{3+}\) and \([\text{CuF}_6]^{3-}\). Atomic numbers: \(\text{Cr} = 24\), \(\text{Cu} = 29\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both complexes have coordination number \(6\) and octahedral geometry. Spin-only magnetic moment depends solely on the number of unpaired electrons \(n\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Spin-only magnetic moment: \(\mu = \sqrt{n(n + 2)}\text{ BM}\), where \(n\) is the number of unpaired electrons.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \([\text{Cr}(\text{NH}_3)_6]^{3+}\):<br/>\(\text{NH}_3\) is a neutral ligand, so \(\text{Cr}\) is in the \(+3\) oxidation state.<br/>Ground state \(\text{Cr}\): \([\text{Ar}]\,3d^5 4s^1 \implies \text{Cr}^{3+}\): \([\text{Ar}]\,3d^3\).<br/>In an octahedral field, \(3d^3\) has configuration \(t_{2g}^3 e_g^0\), giving \(n = 3\) unpaired electrons.<br/>\(\mu_1 = \sqrt{3(3 + 2)} = \sqrt{15} \approx 3.87\text{ BM}\)<br/><br/>2. For \([\text{CuF}_6]^{3-}\):<br/>\(\text{F}^-\) has charge \(-1\), so \(x + 6(-1) = -3 \implies x = +3\). Thus, \(\text{Cu}\) is in the \(+3\) oxidation state.<br/>Ground state \(\text{Cu}\): \([\text{Ar}]\,3d^{10} 4s^1 \implies \text{Cu}^{3+}\): \([\text{Ar}]\,3d^8\).<br/>In an octahedral field, \(3d^8\) always has configuration \(t_{2g}^6 e_g^2\), giving \(n = 2\) unpaired electrons.<br/>\(\mu_2 = \sqrt{2(2 + 2)} = \sqrt{8} \approx 2.84\text{ BM}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The spin-only magnetic moments of \([\text{Cr}(\text{NH}_3)_6]^{3+}\) and \([\text{CuF}_6]^{3-}\) are \(3.87\text{ BM}\) and \(2.84\text{ BM}\), respectively.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दो अष्टफलकीय उपसहसंयोजन संकुल: \([\text{Cr}(\text{NH}_3)_6]^{3+}\) और \([\text{CuF}_6]^{3-}\)। परमाणु क्रमांक: \(\text{Cr} = 24\), \(\text{Cu} = 29\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>दोनों संकुलों की उपसहसंयोजन संख्या \(6\) और ज्यामिति अष्टफलकीय है। चक्रण-मात्र चुंबकीय आघूर्ण केवल अयुग्मित इलेक्ट्रॉनों की संख्या \(n\) पर निर्भर करता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>चक्रण-मात्र चुंबकीय आघूर्ण: \(\mu = \sqrt{n(n + 2)}\text{ BM}\), जहाँ \(n\) अयुग्मित इलेक्ट्रॉनों की संख्या है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. \([\text{Cr}(\text{NH}_3)_6]^{3+}\) के लिए:<br/>\(\text{NH}_3\) एक उदासीन लिगैंड है, अतः \(\text{Cr}\) \(+3\) ऑक्सीकरण अवस्था में है।<br/>मूल अवस्था \(\text{Cr}\): \([\text{Ar}]\,3d^5 4s^1 \implies \text{Cr}^{3+}\): \([\text{Ar}]\,3d^3\)।<br/>अष्टफलकीय क्षेत्र में, \(3d^3\) का विन्यास \(t_{2g}^3 e_g^0\) होता है, जिससे \(n = 3\) अयुग्मित इलेक्ट्रॉन प्राप्त होते हैं।<br/>\(\mu_1 = \sqrt{3(3 + 2)} = \sqrt{15} \approx 3.87\text{ BM}\)<br/><br/>2. \([\text{CuF}_6]^{3-}\) के लिए:<br/>\(\text{F}^-\) पर आवेश \(-1\) है, अतः \(x + 6(-1) = -3 \implies x = +3\)। इस प्रकार, \(\text{Cu}\) \(+3\) ऑक्सीकरण अवस्था में है।<br/>मूल अवस्था \(\text{Cu}\): \([\text{Ar}]\,3d^{10} 4s^1 \implies \text{Cu}^{3+}\): \([\text{Ar}]\,3d^8\)।<br/>अष्टफलकीय क्षेत्र में, \(3d^8\) का विन्यास सदैव \(t_{2g}^6 e_g^2\) होता है, जिससे \(n = 2\) अयुग्मित इलेक्ट्रॉन प्राप्त होते हैं।<br/>\(\mu_2 = \sqrt{2(2 + 2)} = \sqrt{8} \approx 2.84\text{ BM}\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\([\text{Cr}(\text{NH}_3)_6]^{3+}\) और \([\text{CuF}_6]^{3-}\) के चक्रण-मात्र चुंबकीय आघूर्ण क्रमशः \(3.87\text{ BM}\) और \(2.84\text{ BM}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3.87\) and \(2.84\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4.90\) and \(1.73\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.87\) and \(1.73\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4.90\) and \(2.84\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION2_Q05 - Mass of hexamethylbenzene R formed</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the following reaction scheme, percentage yields are given along the arrow:</p>
+<p>\(\text{Mg}_2\text{C}_3 \xrightarrow{\text{H}_2\text{O}} \mathbf{P}\ (4.0\text{ g}) \xrightarrow[\text{75\%}]{\text{NaNH}_2,\ \text{MeI}} \mathbf{Q} \xrightarrow[\text{40\%}]{\text{red hot iron tube, } 873\text{ K}} \mathbf{R}\ (x\text{ g})\)</p>
+<p>\(\mathbf{P}\ (4.0\text{ g}) \xrightarrow[100\%]{\text{Hg}^{2+}/\text{H}^+,\ 333\text{ K}} \mathbf{S} \xrightarrow[80\%]{\text{Ba(OH)}_2,\ \text{heat}} \mathbf{T} \xrightarrow[80\%]{\text{NaOCl}} \mathbf{U}\ (y\text{ g})\ (\text{decolourises Baeyer's reagent})\)</p>
+<p>\(x\text{ g}\) and \(y\text{ g}\) are mass of \(\mathbf{R}\) and \(\mathbf{U}\), respectively.</p>
+<p>(Use: Molar mass (in \(\text{g mol}^{-1}\)) of \(\text{H}\), \(\text{C}\) and \(\text{O}\) as \(1\), \(12\) and \(16\), respectively)</p>
+<p>The value of \(x\) is ____.</p>
+<hr/>
+<p><strong>प्रश्न आधार:</strong> निम्नलिखित अभिक्रिया योजना के लिए, तीर के साथ प्रतिशत लब्धि दी गई है:</p>
+<p>\(\text{Mg}_2\text{C}_3 \xrightarrow{\text{H}_2\text{O}} \mathbf{P}\ (4.0\text{ g}) \xrightarrow[\text{75\%}]{\text{NaNH}_2,\ \text{MeI}} \mathbf{Q} \xrightarrow[\text{40\%}]{\text{लाल तप्त लोहे की नली, } 873\text{ K}} \mathbf{R}\ (x\text{ g})\)</p>
+<p>\(\mathbf{P}\ (4.0\text{ g}) \xrightarrow[100\%]{\text{Hg}^{2+}/\text{H}^+,\ 333\text{ K}} \mathbf{S} \xrightarrow[80\%]{\text{Ba(OH)}_2,\ \text{ऊष्मा}} \mathbf{T} \xrightarrow[80\%]{\text{NaOCl}} \mathbf{U}\ (y\text{ g})\ (\text{बेयर अभिकर्मक को रंगहीन करता है})\)</p>
+<p>\(x\text{ g}\) और \(y\text{ g}\) क्रमशः \(\mathbf{R}\) और \(\mathbf{U}\) के द्रव्यमान हैं।</p>
+<p>(उपयोग करें: \(\text{H}\), \(\text{C}\) और \(\text{O}\) का मोलर द्रव्यमान (\(\text{g mol}^{-1}\) में) क्रमशः \(1\), \(12\) और \(16\) है)</p>
+<p>\(x\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Hydrolysis of \(\text{Mg}_2\text{C}_3\) gives \(4.0\text{ g}\) of compound \(\mathbf{P}\). \(\mathbf{P}\) reacts with \(\text{NaNH}_2\) and \(\text{MeI}\) (\(75\%\) yield) to give \(\mathbf{Q}\), which on passing through a red hot iron tube at \(873\text{ K}\) (\(40\%\) yield) gives \(\mathbf{R}\) (\(x\text{ g}\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Percentage yields apply sequentially on a molar basis according to the reaction stoichiometry.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\text{Mg}_2\text{C}_3 + 4\text{H}_2\text{O} \to 2\text{Mg(OH)}_2 + \text{CH}_3\text{C}\equiv\text{CH}\) (propyne, \(\mathbf{P}\))<br/>2. \(\text{CH}_3\text{C}\equiv\text{CH} \xrightarrow{\text{NaNH}_2,\ \text{MeI}} \text{CH}_3\text{C}\equiv\text{CCH}_3\) (but-2-yne, \(\mathbf{Q}\))<br/>3. \(3\,\text{CH}_3\text{C}\equiv\text{CCH}_3 \xrightarrow{\text{red hot Fe tube}} \text{C}_6(\text{CH}_3)_6\) (hexamethylbenzene, \(\mathbf{R}\))</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Molar mass of propyne (\(\mathbf{P}\), \(\text{C}_3\text{H}_4\)) \(= 3(12) + 4(1) = 40\text{ g mol}^{-1}\).<br/>Moles of \(\mathbf{P} = \frac{4.0}{40} = 0.1\text{ mol}\).<br/><br/>Moles of but-2-yne (\(\mathbf{Q}\)) formed with \(75\%\) yield:<br/>\(n_Q = 0.1 \times 0.75 = 0.075\text{ mol}\)<br/><br/>Since \(3\text{ moles}\) of \(\mathbf{Q}\) form \(1\text{ mole}\) of hexamethylbenzene (\(\mathbf{R}\), \(\text{C}_{12}\text{H}_{18}\)) with \(40\%\) yield:<br/>\(n_R = \frac{0.075}{3} \times 0.40 = 0.025 \times 0.40 = 0.01\text{ mol}\)<br/><br/>Molar mass of \(\mathbf{R}\) (\(\text{C}_{12}\text{H}_{18}\)) \(= 12(12) + 18(1) = 162\text{ g mol}^{-1}\).<br/>Mass of \(\mathbf{R}\):<br/>\(x = 0.01 \times 162 = 1.62\text{ g}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Stoichiometry and yields are accounted for accurately. The value of \(x\) is \(1.62\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\text{Mg}_2\text{C}_3\) के जल-अपघटन से \(4.0\text{ g}\) यौगिक \(\mathbf{P}\) प्राप्त होता है। \(\mathbf{P}\), \(\text{NaNH}_2\) और \(\text{MeI}\) के साथ (\(75\%\) लब्धि) अभिक्रिया करके \(\mathbf{Q}\) देता है, जो \(873\text{ K}\) पर लाल तप्त लोहे की नली से गुजरने पर (\(40\%\) लब्धि) \(\mathbf{R}\) (\(x\text{ g}\)) देता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रतिशत लब्धि अभिक्रिया की रससमीकरणमिति के अनुसार मोलर आधार पर क्रमिक रूप से लागू होती है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\text{Mg}_2\text{C}_3 + 4\text{H}_2\text{O} \to 2\text{Mg(OH)}_2 + \text{CH}_3\text{C}\equiv\text{CH}\) (प्रोपाइन, \(\mathbf{P}\))<br/>2. \(\text{CH}_3\text{C}\equiv\text{CH} \xrightarrow{\text{NaNH}_2,\ \text{MeI}} \text{CH}_3\text{C}\equiv\text{CCH}_3\) (ब्यूट-2-आइन, \(\mathbf{Q}\))<br/>3. \(3\,\text{CH}_3\text{C}\equiv\text{CCH}_3 \xrightarrow{\text{लाल तप्त Fe नली}} \text{C}_6(\text{CH}_3)_6\) (हेक्सामेथिलबेंजीन, \(\mathbf{R}\))</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>प्रोपाइन (\(\mathbf{P}\), \(\text{C}_3\text{H}_4\)) का मोलर द्रव्यमान \(= 3(12) + 4(1) = 40\text{ g mol}^{-1}\)।<br/>\(\mathbf{P}\) के मोल \(= \frac{4.0}{40} = 0.1\text{ mol}\)।<br/><br/>\(75\%\) लब्धि के साथ बने ब्यूट-2-आइन (\(\mathbf{Q}\)) के मोल:<br/>\(n_Q = 0.1 \times 0.75 = 0.075\text{ mol}\)<br/><br/>चूँकि \(3\text{ मोल}\) \(\mathbf{Q}\), \(40\%\) लब्धि के साथ \(1\text{ मोल}\) हेक्सामेथिलबेंजीन (\(\mathbf{R}\), \(\text{C}_{12}\text{H}_{18}\)) बनाता है:<br/>\(n_R = \frac{0.075}{3} \times 0.40 = 0.025 \times 0.40 = 0.01\text{ mol}\)<br/><br/>\(\mathbf{R}\) (\(\text{C}_{12}\text{H}_{18}\)) का मोलर द्रव्यमान \(= 12(12) + 18(1) = 162\text{ g mol}^{-1}\)।<br/>\(\mathbf{R}\) का द्रव्यमान:<br/>\(x = 0.01 \times 162 = 1.62\text{ g}\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>रससमीकरणमिति और लब्धि की गणना सटीक है। \(x\) का मान \(1.62\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.62</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION2_Q06 - Mass of haloform product U formed</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the following reaction scheme, percentage yields are given along the arrow:</p>
+<p>\(\text{Mg}_2\text{C}_3 \xrightarrow{\text{H}_2\text{O}} \mathbf{P}\ (4.0\text{ g}) \xrightarrow[\text{75\%}]{\text{NaNH}_2,\ \text{MeI}} \mathbf{Q} \xrightarrow[\text{40\%}]{\text{red hot iron tube, } 873\text{ K}} \mathbf{R}\ (x\text{ g})\)</p>
+<p>\(\mathbf{P}\ (4.0\text{ g}) \xrightarrow[100\%]{\text{Hg}^{2+}/\text{H}^+,\ 333\text{ K}} \mathbf{S} \xrightarrow[80\%]{\text{Ba(OH)}_2,\ \text{heat}} \mathbf{T} \xrightarrow[80\%]{\text{NaOCl}} \mathbf{U}\ (y\text{ g})\ (\text{decolourises Baeyer's reagent})\)</p>
+<p>\(x\text{ g}\) and \(y\text{ g}\) are mass of \(\mathbf{R}\) and \(\mathbf{U}\), respectively.</p>
+<p>(Use: Molar mass (in \(\text{g mol}^{-1}\)) of \(\text{H}\), \(\text{C}\) and \(\text{O}\) as \(1\), \(12\) and \(16\), respectively)</p>
+<p>The value of \(y\) is ____.</p>
+<hr/>
+<p><strong>प्रश्न आधार:</strong> निम्नलिखित अभिक्रिया योजना के लिए, तीर के साथ प्रतिशत लब्धि दी गई है:</p>
+<p>\(\text{Mg}_2\text{C}_3 \xrightarrow{\text{H}_2\text{O}} \mathbf{P}\ (4.0\text{ g}) \xrightarrow[\text{75\%}]{\text{NaNH}_2,\ \text{MeI}} \mathbf{Q} \xrightarrow[\text{40\%}]{\text{लाल तप्त लोहे की नली, } 873\text{ K}} \mathbf{R}\ (x\text{ g})\)</p>
+<p>\(\mathbf{P}\ (4.0\text{ g}) \xrightarrow[100\%]{\text{Hg}^{2+}/\text{H}^+,\ 333\text{ K}} \mathbf{S} \xrightarrow[80\%]{\text{Ba(OH)}_2,\ \text{ऊष्मा}} \mathbf{T} \xrightarrow[80\%]{\text{NaOCl}} \mathbf{U}\ (y\text{ g})\ (\text{बेयर अभिकर्मक को रंगहीन करता है})\)</p>
+<p>\(x\text{ g}\) और \(y\text{ g}\) क्रमशः \(\mathbf{R}\) और \(\mathbf{U}\) के द्रव्यमान हैं।</p>
+<p>(उपयोग करें: \(\text{H}\), \(\text{C}\) और \(\text{O}\) का मोलर द्रव्यमान (\(\text{g mol}^{-1}\) में) क्रमशः \(1\), \(12\) और \(16\) है)</p>
+<p>\(y\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(4.0\text{ g}\) of propyne (\(\mathbf{P}\), \(0.1\text{ mol}\)) undergoes hydration with \(\text{Hg}^{2+}/\text{H}^+\) at \(333\text{ K}\) (\(100\%\) yield) to give \(\mathbf{S}\), followed by aldol condensation with \(\text{Ba(OH)}_2\) and heat (\(80\%\) yield) to give \(\mathbf{T}\), and finally haloform reaction with \(\text{NaOCl}\) (\(80\%\) yield) to give \(\mathbf{U}\) (\(y\text{ g}\)), which decolourises Baeyer's reagent (indicating an alkene bond).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Only molar masses of \(\text{H}\), \(\text{C}\), and \(\text{O}\) are given in the stem, corresponding to the carboxylic acid product \((\text{CH}_3)_2\text{C}=\text{CH}-\text{COOH}\) after workup (note: without acidification, the sodium salt would weigh \(3.90\text{ g}\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\text{CH}_3\text{C}\equiv\text{CH} \xrightarrow{\text{Hg}^{2+}/\text{H}^+} \text{CH}_3\text{COCH}_3\) (acetone, \(\mathbf{S}\))<br/>2. \(2\,\text{CH}_3\text{COCH}_3 \xrightarrow{\text{Ba(OH)}_2,\ \Delta} (\text{CH}_3)_2\text{C}=\text{CH}-\text{COCH}_3\) (mesityl oxide, \(\mathbf{T}\))<br/>3. \((\text{CH}_3)_2\text{C}=\text{CH}-\text{COCH}_3 \xrightarrow{\text{NaOCl}} (\text{CH}_3)_2\text{C}=\text{CH}-\text{COOH}\) (3-methylbut-2-enoic acid, \(\mathbf{U}\))</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Moles of \(\mathbf{P} = \frac{4.0}{40} = 0.1\text{ mol}\).<br/>Moles of acetone (\(\mathbf{S}\)) at \(100\%\) yield \(= 0.1\text{ mol}\).<br/><br/>Since \(2\text{ moles}\) of \(\mathbf{S}\) give \(1\text{ mole}\) of \(\mathbf{T}\) at \(80\%\) yield:<br/>\(n_T = \frac{0.1}{2} \times 0.80 = 0.04\text{ mol}\)<br/><br/>Moles of \(\mathbf{U}\) formed at \(80\%\) yield:<br/>\(n_U = 0.04 \times 0.80 = 0.032\text{ mol}\)<br/><br/>Molar mass of \(\mathbf{U}\) (\(\text{C}_5\text{H}_8\text{O}_2\)) \(= 5(12) + 8(1) + 2(16) = 100\text{ g mol}^{-1}\).<br/>Mass of \(\mathbf{U}\):<br/>\(y = 0.032 \times 100 = 3.20\text{ g}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(\mathbf{U}\) contains a \(\text{C}=\text{C}\) double bond and thus decolourises Baeyer's reagent. The value of \(y\) is \(3.20\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(4.0\text{ g}\) प्रोपाइन (\(\mathbf{P}\), \(0.1\text{ mol}\)) \(333\text{ K}\) पर \(\text{Hg}^{2+}/\text{H}^+\) के साथ जलयोजन (\(100\%\) लब्धि) द्वारा \(\mathbf{S}\) देता है, इसके बाद \(\text{Ba(OH)}_2\) और ऊष्मा के साथ ऐल्डॉल संघनन (\(80\%\) लब्धि) द्वारा \(\mathbf{T}\) देता है, और अंत में \(\text{NaOCl}\) के साथ हैलोफॉर्म अभिक्रिया (\(80\%\) लब्धि) द्वारा \(\mathbf{U}\) (\(y\text{ g}\)) देता है, जो बेयर अभिकर्मक को रंगहीन करता है (एक ऐल्कीन आबंध दर्शाता है)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रश्न में केवल \(\text{H}\), \(\text{C}\), और \(\text{O}\) के मोलर द्रव्यमान दिए गए हैं, जो वर्कअप के बाद कार्बोक्सिलिक अम्ल उत्पाद \((\text{CH}_3)_2\text{C}=\text{CH}-\text{COOH}\) के संगत है (नोट: अम्लीकरण के बिना, सोडियम लवण का द्रव्यमान \(3.90\text{ g}\) होगा)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\text{CH}_3\text{C}\equiv\text{CH} \xrightarrow{\text{Hg}^{2+}/\text{H}^+} \text{CH}_3\text{COCH}_3\) (ऐसीटोन, \(\mathbf{S}\))<br/>2. \(2\,\text{CH}_3\text{COCH}_3 \xrightarrow{\text{Ba(OH)}_2,\ \Delta} (\text{CH}_3)_2\text{C}=\text{CH}-\text{COCH}_3\) (मेसिटिल ऑक्साइड, \(\mathbf{T}\))<br/>3. \((\text{CH}_3)_2\text{C}=\text{CH}-\text{COCH}_3 \xrightarrow{\text{NaOCl}} (\text{CH}_3)_2\text{C}=\text{CH}-\text{COOH}\) (3-मेथिलब्यूट-2-ईनोइक अम्ल, \(\mathbf{U}\))</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(\mathbf{P}\) के मोल \(= \frac{4.0}{40} = 0.1\text{ mol}\)।<br/>\(100\%\) लब्धि पर ऐसीटोन (\(\mathbf{S}\)) के मोल \(= 0.1\text{ mol}\)।<br/><br/>चूँकि \(2\text{ मोल}\) \(\mathbf{S}\), \(80\%\) लब्धि पर \(1\text{ मोल}\) \(\mathbf{T}\) देता है:<br/>\(n_T = \frac{0.1}{2} \times 0.80 = 0.04\text{ mol}\)<br/><br/>\(80\%\) लब्धि पर बने \(\mathbf{U}\) के मोल:<br/>\(n_U = 0.04 \times 0.80 = 0.032\text{ mol}\)<br/><br/>\(\mathbf{U}\) (\(\text{C}_5\text{H}_8\text{O}_2\)) का मोलर द्रव्यमान \(= 5(12) + 8(1) + 2(16) = 100\text{ g mol}^{-1}\)।<br/>\(\mathbf{U}\) का द्रव्यमान:<br/>\(y = 0.032 \times 100 = 3.20\text{ g}\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\mathbf{U}\) में एक \(\text{C}=\text{C}\) द्वि-आबंध होता है और इस प्रकार यह बेयर अभिकर्मक को रंगहीन करता है। \(y\) का मान \(3.20\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3.2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION2_Q07 - Standard enthalpy of reaction from plot</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the reaction, \(\mathbf{X}(s) \rightleftharpoons \mathbf{Y}(s) + \mathbf{Z}(g)\), the plot of \(\ln \frac{p_Z}{p^\circ}\) versus \(\frac{10^4}{T}\) is given below (in solid line), where \(p_Z\) is the pressure (in bar) of the gas \(\mathbf{Z}\) at temperature \(T\) and \(p^\circ = 1\text{ bar}\).</p>
+<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Plot of ln(p_Z/p^o) versus 10^4/T" /></p>
+<p>(Given, \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(\frac{1}{T})} = -\frac{\Delta H^\circ}{R}\), where the equilibrium constant, \(K = \frac{p_Z}{p^\circ}\) and the gas constant, \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\))</p>
+<p>The value of standard enthalpy, \(\Delta H^\circ\) (in \(\text{kJ mol}^{-1}\)) for the given reaction is ____.</p>
+<hr/>
+<p><strong>प्रश्न आधार:</strong> अभिक्रिया \(\mathbf{X}(s) \rightleftharpoons \mathbf{Y}(s) + \mathbf{Z}(g)\) के लिए, \(\ln \frac{p_Z}{p^\circ}\) बनाम \(\frac{10^4}{T}\) का आरेख नीचे (ठोस रेखा में) दिया गया है, जहाँ \(p_Z\) तापमान \(T\) पर गैस \(\mathbf{Z}\) का दाब (bar में) है और \(p^\circ = 1\text{ bar}\) है।</p>
+<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="ln(p_Z/p^o) बनाम 10^4/T का आरेख" /></p>
+<p>(दिया गया है, \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(\frac{1}{T})} = -\frac{\Delta H^\circ}{R}\), जहाँ साम्य स्थिरांक, \(K = \frac{p_Z}{p^\circ}\) और गैस स्थिरांक, \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\) है)</p>
+<p>दी गई अभिक्रिया के लिए मानक एन्थैल्पी, \(\Delta H^\circ\) (\(\text{kJ mol}^{-1}\) में) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the linear plot of \(\ln K = \ln\frac{p_Z}{p^\circ}\) versus \(\frac{10^4}{T}\):<br/>At \(\frac{10^4}{T} = 10\text{ K}^{-1}\), \(\ln K = -3\).<br/>At \(\frac{10^4}{T} = 12\text{ K}^{-1}\), \(\ln K = -7\).<br/>Gas constant \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The plot is a straight line, so \(\Delta H^\circ\) is constant over the given temperature range.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>van 't Hoff equation: \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(1/T)} = -\frac{\Delta H^\circ}{R}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the slope of \(\ln K\) versus \(\frac{10^4}{T}\):<br/>\(\text{Slope} = \frac{-7 - (-3)}{12 - 10} = \frac{-4}{2} = -2\text{ K}\)<br/><br/>Convert to the derivative with respect to \(\frac{1}{T}\):<br/>\(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(1/T)} = 10^4 \times (-2) = -2 \times 10^4\text{ K}\)<br/><br/>Equate to \(-\frac{\Delta H^\circ}{R}\):<br/>\(-\frac{\Delta H^\circ}{R} = -2 \times 10^4\text{ K} \implies \Delta H^\circ = 2 \times 10^4 \times 8.314\text{ J mol}^{-1} = 166280\text{ J mol}^{-1} = 166.28\text{ kJ mol}^{-1}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\ln K\) decreases as \(1/T\) increases (i.e., \(T\) decreases), the reaction is endothermic (\(\Delta H^\circ > 0\)). The value of \(\Delta H^\circ\) is \(166.28\text{ kJ mol}^{-1}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\ln K = \ln\frac{p_Z}{p^\circ}\) बनाम \(\frac{10^4}{T}\) के रैखिक आरेख से:<br/>\(\frac{10^4}{T} = 10\text{ K}^{-1}\) पर, \(\ln K = -3\)।<br/>\(\frac{10^4}{T} = 12\text{ K}^{-1}\) पर, \(\ln K = -7\)।<br/>गैस स्थिरांक \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आरेख एक सरल रेखा है, इसलिए दिए गए तापमान परास में \(\Delta H^\circ\) नियत है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>वान्ट हॉफ समीकरण: \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(1/T)} = -\frac{\Delta H^\circ}{R}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(\ln K\) बनाम \(\frac{10^4}{T}\) की ढाल की गणना करें:<br/>\(\text{ढाल} = \frac{-7 - (-3)}{12 - 10} = \frac{-4}{2} = -2\text{ K}\)<br/><br/>\(\frac{1}{T}\) के सापेक्ष अवकलज में परिवर्तित करें:<br/>\(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(1/T)} = 10^4 \times (-2) = -2 \times 10^4\text{ K}\)<br/><br/>\(-\frac{\Delta H^\circ}{R}\) के बराबर रखने पर:<br/>\(-\frac{\Delta H^\circ}{R} = -2 \times 10^4\text{ K} \implies \Delta H^\circ = 2 \times 10^4 \times 8.314\text{ J mol}^{-1} = 166280\text{ J mol}^{-1} = 166.28\text{ kJ mol}^{-1}\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(1/T\) बढ़ने (अर्थात् \(T\) घटने) पर \(\ln K\) घटता है, इसलिए अभिक्रिया ऊष्माशोषी (\(\Delta H^\circ > 0\)) है। \(\Delta H^\circ\) का मान \(166.28\text{ kJ mol}^{-1}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>166.28</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2021_SECTION2_Q08 - Standard entropy of reaction at 1000 K</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Question Stem:</strong> For the reaction, \(\mathbf{X}(s) \rightleftharpoons \mathbf{Y}(s) + \mathbf{Z}(g)\), the plot of \(\ln \frac{p_Z}{p^\circ}\) versus \(\frac{10^4}{T}\) is given below (in solid line), where \(p_Z\) is the pressure (in bar) of the gas \(\mathbf{Z}\) at temperature \(T\) and \(p^\circ = 1\text{ bar}\).</p>
+<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Plot of ln(p_Z/p^o) versus 10^4/T" /></p>
+<p>(Given, \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(\frac{1}{T})} = -\frac{\Delta H^\circ}{R}\), where the equilibrium constant, \(K = \frac{p_Z}{p^\circ}\) and the gas constant, \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\))</p>
+<p>The value of \(\Delta S^\circ\) (in \(\text{J K}^{-1}\text{ mol}^{-1}\)) for the given reaction, at \(1000\text{ K}\) is ____.</p>
+<hr/>
+<p><strong>प्रश्न आधार:</strong> अभिक्रिया \(\mathbf{X}(s) \rightleftharpoons \mathbf{Y}(s) + \mathbf{Z}(g)\) के लिए, \(\ln \frac{p_Z}{p^\circ}\) बनाम \(\frac{10^4}{T}\) का आरेख नीचे (ठोस रेखा में) दिया गया है, जहाँ \(p_Z\) तापमान \(T\) पर गैस \(\mathbf{Z}\) का दाब (bar में) है और \(p^\circ = 1\text{ bar}\) है।</p>
+<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="ln(p_Z/p^o) बनाम 10^4/T का आरेख" /></p>
+<p>(दिया गया है, \(\frac{\mathrm{d}(\ln K)}{\mathrm{d}(\frac{1}{T})} = -\frac{\Delta H^\circ}{R}\), जहाँ साम्य स्थिरांक, \(K = \frac{p_Z}{p^\circ}\) और गैस स्थिरांक, \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\) है)</p>
+<p>\(1000\text{ K}\) पर दी गई अभिक्रिया के लिए \(\Delta S^\circ\) (\(\text{J K}^{-1}\text{ mol}^{-1}\) में) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>At \(T = 1000\text{ K}\), \(\frac{10^4}{T} = 10\text{ K}^{-1}\), and from the graph \(\ln K = -3\). From the slope of the plot, \(\Delta H^\circ = 166280\text{ J mol}^{-1}\). Gas constant \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard thermodynamic relations apply at \(T = 1000\text{ K}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Gibbs free energy relation: \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ = -RT\ln K\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Solve for \(\Delta S^\circ\):<br/>\(\Delta S^\circ = \frac{\Delta H^\circ}{T} + R\ln K\)<br/><br/>Substitute the values at \(T = 1000\text{ K}\):<br/>\(\Delta S^\circ = \frac{166280\text{ J mol}^{-1}}{1000\text{ K}} + 8.314\text{ J K}^{-1}\text{ mol}^{-1} \times (-3)\)<br/>\(\Delta S^\circ = 166.28 - 24.942 = 141.338\text{ J K}^{-1}\text{ mol}^{-1} \approx 141.34\text{ J K}^{-1}\text{ mol}^{-1}\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since a solid decomposes to produce a gas (\(\Delta n_g = +1\)), \(\Delta S^\circ\) is expected to be large and positive. Rounded to two decimal places, \(\Delta S^\circ\) at \(1000\text{ K}\) is \(141.34\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(T = 1000\text{ K}\) पर, \(\frac{10^4}{T} = 10\text{ K}^{-1}\), और ग्राफ से \(\ln K = -3\) है। आरेख की ढाल से, \(\Delta H^\circ = 166280\text{ J mol}^{-1}\)। गैस स्थिरांक \(R = 8.314\text{ J K}^{-1}\text{ mol}^{-1}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(T = 1000\text{ K}\) पर मानक ऊष्मागतिकीय संबंध लागू होते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>गिब्स मुक्त ऊर्जा संबंध: \(\Delta G^\circ = \Delta H^\circ - T\Delta S^\circ = -RT\ln K\)</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(\Delta S^\circ\) के लिए हल करें:<br/>\(\Delta S^\circ = \frac{\Delta H^\circ}{T} + R\ln K\)<br/><br/>\(T = 1000\text{ K}\) पर मान प्रतिस्थापित करें:<br/>\(\Delta S^\circ = \frac{166280\text{ J mol}^{-1}}{1000\text{ K}} + 8.314\text{ J K}^{-1}\text{ mol}^{-1} \times (-3)\)<br/>\(\Delta S^\circ = 166.28 - 24.942 = 141.338\text{ J K}^{-1}\text{ mol}^{-1} \approx 141.34\text{ J K}^{-1}\text{ mol}^{-1}\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि एक ठोस अपघटित होकर गैस उत्पन्न करता है (\(\Delta n_g = +1\)), इसलिए \(\Delta S^\circ\) का धनात्मक और बड़ा होना अपेक्षित है। दो दशमलव स्थानों तक पूर्णांकित करने पर, \(1000\text{ K}\) पर \(\Delta S^\circ\) का मान \(141.34\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>141.34</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

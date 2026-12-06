@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION3_Q13 - Circles inside disk along x-axis</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let</p><p>\[M = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 \leq r^2\},\]</p><p>where \(r > 0\). Consider the geometric progression \(a_n = \frac{1}{2^{n-1}}\), \(n = 1, 2, 3, \dots\). Let \(S_0 = 0\) and, for \(n \geq 1\), let \(S_n\) denote the sum of the first \(n\) terms of this progression. For \(n \geq 1\), let \(C_n\) denote the circle with center \((S_{n-1}, 0)\) and radius \(a_n\), and \(D_n\) denote the circle with center \((S_{n-1}, S_{n-1})\) and radius \(a_n\).</p><p>Consider \(M\) with \(r = \frac{1025}{513}\). Let \(k\) be the number of all those circles \(C_n\) that are inside \(M\). Let \(l\) be the maximum possible number of circles among these \(k\) circles such that no two circles intersect. Then</p><hr/><p><strong>अनुच्छेद:</strong> माना</p><p>\[M = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 \leq r^2\},\]</p><p>जहाँ \(r > 0\) है। गुणोत्तर श्रेणी \(a_n = \frac{1}{2^{n-1}}\), \(n = 1, 2, 3, \dots\) पर विचार कीजिए। माना \(S_0 = 0\) है तथा \(n \geq 1\) के लिए, \(S_n\) इस श्रेणी के प्रथम \(n\) पदों के योगफल को निरूपित करता है। \(n \geq 1\) के लिए, माना \(C_n\) केंद्र \((S_{n-1}, 0)\) और त्रिज्या \(a_n\) वाले वृत्त को निरूपित करता है, तथा \(D_n\) केंद्र \((S_{n-1}, S_{n-1})\) और त्रिज्या \(a_n\) वाले वृत्त को निरूपित करता है।</p><p>\(r = \frac{1025}{513}\) वाले \(M\) पर विचार कीजिए। माना \(k\) उन सभी वृत्तों \(C_n\) की संख्या है जो \(M\) के अंदर हैं। माना \(l\) इन \(k\) वृत्तों में से उन वृत्तों की अधिकतम संभव संख्या है ताकि कोई भी दो वृत्त प्रतिच्छेद न करें। तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_n = \frac{1}{2^{n-1}}\) for \(n \geq 1\), \(S_0 = 0\), \(S_n = \sum_{j=1}^n a_j = 2\left(1 - \frac{1}{2^n}\right) = 2 - \frac{1}{2^{n-1}}\). Circle \(C_n\) has center \((S_{n-1}, 0)\) and radius \(a_n\). Disk \(M\) has radius \(r = \frac{1025}{513} = 2 - \frac{1}{513}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A circle centered at \((S_{n-1}, 0)\) with radius \(a_n\) lies inside \(M\) if and only if the farthest point of the circle from the origin has distance at most \(r\), i.e., \(S_{n-1} + a_n \leq r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(S_{n-1} + a_n = S_n = 2 - \frac{1}{2^{n-1}}\).<br/>2. Two circles centered on the \(x\)-axis at \(x_1 < x_2\) with radii \(r_1, r_2\) do not intersect if \(x_1 + r_1 < x_2 - r_2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, find \(k\):<br/>\[S_n \leq r \implies 2 - \frac{1}{2^{n-1}} \leq 2 - \frac{1}{513} \implies 2^{n-1} \leq 513\]<br/>Since \(2^9 = 512 \leq 513\) and \(2^{10} = 1024 > 513\), we have \(n - 1 \leq 9 \implies n \leq 10\). Thus \(k = 10\).<br/><br/>Next, check intersection among \(C_1, C_2, \dots, C_{10}\):<br/>- The rightmost point of \(C_m\) is \(S_m = 2 - \frac{1}{2^{m-1}}\).<br/>- The leftmost point of \(C_n\) (\(n > m\)) is \(S_{n-1} - a_n = \left(2 - \frac{1}{2^{n-2}}\right) - \frac{1}{2^{n-1}} = 2 - \frac{3}{2^{n-1}}\).<br/>- For consecutive circles \(n = m + 1\): the center of \(C_{m+1}\) is \(S_m\), which lies on \(C_m\), so \(C_m\) and \(C_{m+1}\) always intersect.<br/>- For \(n \geq m + 2\): \(S_{n-1} - a_n \geq S_{m+1} - a_{m+2} = 2 - \frac{3}{2^{m+1}} > 2 - \frac{4}{2^{m+1}} = S_m\), so \(C_m\) and \(C_n\) are disjoint.<br/>Hence, no two consecutive circles can be chosen together, and any subset with no consecutive indices is pairwise disjoint. The maximum size of such a subset from \(\{1, 2, \dots, 10\}\) is \(l = \lceil 10/2 \rceil = 5\) (e.g., odd indices \(1, 3, 5, 7, 9\)).<br/><br/>Evaluating the linear combination:<br/>\[3k + 2l = 3(10) + 2(5) = 40\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>With \(k = 10\) and \(l = 5\), \(k + 2l = 20\), \(2k + l = 25\), \(2k + 3l = 35\), and \(3k + 2l = 40\). Thus, \(3k + 2l = 40\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(n \geq 1\) के लिए \(a_n = \frac{1}{2^{n-1}}\), \(S_0 = 0\), \(S_n = \sum_{j=1}^n a_j = 2 - \frac{1}{2^{n-1}}\)। वृत्त \(C_n\) का केंद्र \((S_{n-1}, 0)\) और त्रिज्या \(a_n\) है। चकती \(M\) की त्रिज्या \(r = \frac{1025}{513} = 2 - \frac{1}{513}\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\((S_{n-1}, 0)\) केंद्र और \(a_n\) त्रिज्या वाला वृत्त \(M\) के अंदर तभी होगा जब मूल बिंदु से वृत्त के सबसे दूर स्थित बिंदु की दूरी \(\leq r\) हो, अर्थात् \(S_{n-1} + a_n \leq r\)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(S_{n-1} + a_n = S_n = 2 - \frac{1}{2^{n-1}}\)।<br/>2. \(x\)-अक्ष पर \(x_1 < x_2\) केंद्रों और \(r_1, r_2\) त्रिज्याओं वाले दो वृत्त प्रतिच्छेद नहीं करते यदि \(x_1 + r_1 < x_2 - r_2\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम \(k\) ज्ञात करें:<br/>\[S_n \leq r \implies 2 - \frac{1}{2^{n-1}} \leq 2 - \frac{1}{513} \implies 2^{n-1} \leq 513\]<br/>चूँकि \(2^9 = 512 \leq 513\) और \(2^{10} = 1024 > 513\), अतः \(n - 1 \leq 9 \implies n \leq 10\)। इस प्रकार \(k = 10\)।<br/><br/>अब \(C_1, C_2, \dots, C_{10}\) के बीच प्रतिच्छेदन की जाँच करें:<br/>- \(C_m\) का दायाँतम बिंदु \(S_m = 2 - \frac{1}{2^{m-1}}\) है।<br/>- \(C_n\) (\(n > m\)) का बायाँतम बिंदु \(S_{n-1} - a_n = 2 - \frac{3}{2^{n-1}}\) है।<br/>- क्रमागत वृत्तों \(n = m + 1\) के लिए: \(C_{m+1}\) का केंद्र \(S_m\) है, जो \(C_m\) पर स्थित है, अतः \(C_m\) और \(C_{m+1}\) सदैव प्रतिच्छेद करते हैं।<br/>- \(n \geq m + 2\) के लिए: \(S_{n-1} - a_n \geq 2 - \frac{3}{2^{m+1}} > 2 - \frac{4}{2^{m+1}} = S_m\), अतः \(C_m\) और \(C_n\) असंयुक्त हैं।<br/>इसलिए किन्हीं दो क्रमागत वृत्तों को एक साथ नहीं चुना जा सकता। \(\{1, 2, \dots, 10\}\) में से बिना क्रमागत सूचकांकों वाले उपसमुच्चय का अधिकतम आकार \(l = \lceil 10/2 \rceil = 5\) है (जैसे \(1, 3, 5, 7, 9\))।<br/><br/>रैखिक संचय का मान:<br/>\[3k + 2l = 3(10) + 2(5) = 40\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(k = 10\) और \(l = 5\) के साथ, \(k + 2l = 20\), \(2k + l = 25\), \(2k + 3l = 35\), और \(3k + 2l = 40\)। अतः \(3k + 2l = 40\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(k + 2l = 22\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2k + l = 26\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2k + 3l = 34\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(3k + 2l = 40\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION3_Q14 - Circles Dn inside disk M</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let</p><p>\[M = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 \leq r^2\},\]</p><p>where \(r > 0\). Consider the geometric progression \(a_n = \frac{1}{2^{n-1}}\), \(n = 1, 2, 3, \dots\). Let \(S_0 = 0\) and, for \(n \geq 1\), let \(S_n\) denote the sum of the first \(n\) terms of this progression. For \(n \geq 1\), let \(C_n\) denote the circle with center \((S_{n-1}, 0)\) and radius \(a_n\), and \(D_n\) denote the circle with center \((S_{n-1}, S_{n-1})\) and radius \(a_n\).</p><p>Consider \(M\) with \(r = \frac{(2^{199}-1)\sqrt{2}}{2^{198}}\). The number of all those circles \(D_n\) that are inside \(M\) is</p><hr/><p><strong>अनुच्छेद:</strong> माना</p><p>\[M = \{(x, y) \in \mathbb{R} \times \mathbb{R} : x^2 + y^2 \leq r^2\},\]</p><p>जहाँ \(r > 0\) है। गुणोत्तर श्रेणी \(a_n = \frac{1}{2^{n-1}}\), \(n = 1, 2, 3, \dots\) पर विचार कीजिए। माना \(S_0 = 0\) है तथा \(n \geq 1\) के लिए, \(S_n\) इस श्रेणी के प्रथम \(n\) पदों के योगफल को निरूपित करता है। \(n \geq 1\) के लिए, माना \(C_n\) केंद्र \((S_{n-1}, 0)\) और त्रिज्या \(a_n\) वाले वृत्त को निरूपित करता है, तथा \(D_n\) केंद्र \((S_{n-1}, S_{n-1})\) और त्रिज्या \(a_n\) वाले वृत्त को निरूपित करता है।</p><p>\(r = \frac{(2^{199}-1)\sqrt{2}}{2^{198}}\) वाले \(M\) पर विचार कीजिए। उन सभी वृत्तों \(D_n\) की संख्या जो \(M\) के अंदर हैं, है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle \(D_n\) has center \((S_{n-1}, S_{n-1})\) and radius \(a_n = \frac{1}{2^{n-1}}\). Here \(S_{n-1} = 2 - \frac{1}{2^{n-2}}\) (including \(S_0 = 0\)). Radius of \(M\) is \(r = \frac{(2^{199}-1)\sqrt{2}}{2^{198}} = \sqrt{2}\left(2 - \frac{1}{2^{198}}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Circle \(D_n\) lies inside \(M\) if and only if the distance from the origin to its center plus its radius is at most \(r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance of \((S_{n-1}, S_{n-1})\) from \((0, 0)\) is \(\sqrt{2} S_{n-1}\). Condition for \(D_n \subseteq M\):<br/>\[\sqrt{2} S_{n-1} + a_n \leq r\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n = 1\): \(\sqrt{2}(0) + 1 = 1 \leq r\), so \(D_1\) is inside \(M\).<br/>For \(n \geq 2\):<br/>\[\sqrt{2}\left(2 - \frac{1}{2^{n-2}}\right) + \frac{1}{2^{n-1}} \leq \sqrt{2}\left(2 - \frac{1}{2^{198}}\right)\]<br/>Subtracting \(2\sqrt{2}\) from both sides and rearranging:<br/>\(-\frac{2\sqrt{2} - 1}{2^{n-1}} \leq -\frac{\sqrt{2}}{2^{198}} \implies \frac{2\sqrt{2} - 1}{2^{n-1}} \geq \frac{2\sqrt{2}}{2^{199}}\)<br/>\[2^{200 - n} \geq \frac{2\sqrt{2}}{2\sqrt{2} - 1}\]<br/>Since \(2\sqrt{2} \approx 2.828\), we have:<br/>\[1 < \frac{2\sqrt{2}}{2\sqrt{2} - 1} \approx \frac{2.828}{1.828} \approx 1.547 < 2\]<br/>Therefore, \(2^{200 - n} \geq 2^1 \implies 200 - n \geq 1 \implies n \leq 199\).<br/>Hence, \(D_1, D_2, \dots, D_{199}\) are inside \(M\), giving \(199\) circles.</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 200\), \(2^{200 - 200} = 1 < 1.547\), so \(D_{200}\) is not contained in \(M\). Thus, the number of circles \(D_n\) inside \(M\) is \(199\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त \(D_n\) का केंद्र \((S_{n-1}, S_{n-1})\) तथा त्रिज्या \(a_n = \frac{1}{2^{n-1}}\) है। यहाँ \(S_{n-1} = 2 - \frac{1}{2^{n-2}}\) (जिसमें \(S_0 = 0\) सम्मिलित है)। \(M\) की त्रिज्या \(r = \frac{(2^{199}-1)\sqrt{2}}{2^{198}} = \sqrt{2}\left(2 - \frac{1}{2^{198}}\right)\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>वृत्त \(D_n\), \(M\) के अंदर तभी होगा जब मूल बिंदु से इसके केंद्र की दूरी और इसकी त्रिज्या का योगफल \(\leq r\) हो।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((0, 0)\) से \((S_{n-1}, S_{n-1})\) की दूरी \(\sqrt{2} S_{n-1}\) है। \(D_n \subseteq M\) के लिए शर्त:<br/>\[\sqrt{2} S_{n-1} + a_n \leq r\]</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(n = 1\) के लिए: \(\sqrt{2}(0) + 1 = 1 \leq r\), अतः \(D_1\), \(M\) के अंदर है।<br/>\(n \geq 2\) के लिए:<br/>\[\sqrt{2}\left(2 - \frac{1}{2^{n-2}}\right) + \frac{1}{2^{n-1}} \leq \sqrt{2}\left(2 - \frac{1}{2^{198}}\right)\]<br/>दोनों पक्षों से \(2\sqrt{2}\) घटाकर पुनर्व्यवस्थित करने पर:<br/>\(-\frac{2\sqrt{2} - 1}{2^{n-1}} \leq -\frac{\sqrt{2}}{2^{198}} \implies \frac{2\sqrt{2} - 1}{2^{n-1}} \geq \frac{2\sqrt{2}}{2^{199}}\)<br/>\[2^{200 - n} \geq \frac{2\sqrt{2}}{2\sqrt{2} - 1}\]<br/>चूँकि \(2\sqrt{2} \approx 2.828\) है, अतः:<br/>\[1 < \frac{2\sqrt{2}}{2\sqrt{2} - 1} \approx \frac{2.828}{1.828} \approx 1.547 < 2\]<br/>इसलिए \(2^{200 - n} \geq 2^1 \implies 200 - n \geq 1 \implies n \leq 199\)।<br/>अतः \(D_1, D_2, \dots, D_{199}\) वृत्त \(M\) के अंदर हैं, जिनकी कुल संख्या \(199\) है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 200\) के लिए, \(2^{200 - 200} = 1 < 1.547\), अतः \(D_{200}\), \(M\) के अंदर नहीं है। इस प्रकार \(M\) के अंदर स्थित वृत्तों \(D_n\) की संख्या \(199\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(198\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(199\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(200\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(201\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION3_Q15 - Mean value theorem and integrals of psi1, psi2, f, g</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(\psi_1 : [0, \infty) \to \mathbb{R}\), \(\psi_2 : [0, \infty) \to \mathbb{R}\), \(f : [0, \infty) \to \mathbb{R}\) and \(g : [0, \infty) \to \mathbb{R}\) be functions such that \(f(0) = g(0) = 0\),</p><p>\[\psi_1(x) = e^{-x} + x, \quad x \geq 0,\]</p><p>\[\psi_2(x) = x^2 - 2x - 2e^{-x} + 2, \quad x \geq 0,\]</p><p>\[f(x) = \int_{-x}^x (|t| - t^2) e^{-t^2}\,dt, \quad x > 0\]</p><p>and</p><p>\[g(x) = \int_0^{x^2} \sqrt{t} e^{-t}\,dt, \quad x > 0.\]</p><p>Which of the following statements is TRUE?</p><hr/><p><strong>अनुच्छेद:</strong> माना \(\psi_1 : [0, \infty) \to \mathbb{R}\), \(\psi_2 : [0, \infty) \to \mathbb{R}\), \(f : [0, \infty) \to \mathbb{R}\) तथा \(g : [0, \infty) \to \mathbb{R}\) ऐसे फलन हैं कि \(f(0) = g(0) = 0\),</p><p>\[\psi_1(x) = e^{-x} + x, \quad x \geq 0,\]</p><p>\[\psi_2(x) = x^2 - 2x - 2e^{-x} + 2, \quad x \geq 0,\]</p><p>\[f(x) = \int_{-x}^x (|t| - t^2) e^{-t^2}\,dt, \quad x > 0\]</p><p>तथा</p><p>\[g(x) = \int_0^{x^2} \sqrt{t} e^{-t}\,dt, \quad x > 0.\]</p><p>निम्नलिखित में से कौन-सा कथन सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\psi_1(x) = e^{-x} + x\), \(\psi_2(x) = x^2 - 2x - 2e^{-x} + 2\), \(f(x) = \int_{-x}^x (|t| - t^2)e^{-t^2}\,dt\), \(g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt\), with \(f(0) = g(0) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All four functions are continuous and differentiable on \((0, \infty)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Lagrange's Mean Value Theorem (LMVT) on \([0, x]\) for \(\psi_2\).<br/>2. Substitution \(t = u^2\) in \(g(x)\): \(g(x) = 2\int_0^x u^2 e^{-u^2}\,du\).<br/>3. Even-function symmetry in \(f(x)\): \(f(x) = 2\int_0^x (t - t^2)e^{-t^2}\,dt\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Evaluate \(f(x) + g(x)\):<br/>\[f(x) + g(x) = 2\int_0^x t e^{-t^2}\,dt = \left[-e^{-t^2}\right]_0^x = 1 - e^{-x^2}\]<br/>At \(x = \sqrt{\ln 3}\), \(f(\sqrt{\ln 3}) + g(\sqrt{\ln 3}) = 1 - e^{-\ln 3} = 1 - \frac{1}{3} = \frac{2}{3} \neq \frac{1}{3}\). So the first statement is false.<br/>2. Test \(\psi_1(x) = 1 + \alpha x\) for \(x > 1\):<br/>\[\alpha = \frac{e^{-x} + x - 1}{x} = 1 - \frac{1 - e^{-x}}{x} < 1\]<br/>Thus \(\alpha\) cannot lie in \((1, x)\). So the second statement is false.<br/>3. Test LMVT for \(\psi_2\) on \([0, x]\) for \(x > 0\):<br/>Note that \(\psi_2(0) = 0 - 0 - 2 + 2 = 0\), and:<br/>\[\psi_2'(t) = 2t - 2 + 2e^{-t} = 2(e^{-t} + t - 1) = 2(\psi_1(t) - 1)\]<br/>By LMVT, for every \(x > 0\), there exists \(\beta \in (0, x)\) such that:<br/>\[\frac{\psi_2(x) - \psi_2(0)}{x - 0} = \psi_2'(\beta) \implies \psi_2(x) = 2x(\psi_1(\beta) - 1)\]<br/>This statement is true.<br/>4. Test monotonicity of \(f\) on \([0, 3/2]\):<br/>\(f'(x) = 2(x - x^2)e^{-x^2}\). For \(x \in (1, 3/2)\), \(x - x^2 < 0\), so \(f\) is decreasing on \((1, 3/2)\). Thus \(f\) is not increasing on \([0, 3/2]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Applying LMVT to \(\psi_2\) on \([0, x]\) directly yields \(\psi_2(x) = 2x(\psi_1(\beta) - 1)\) for some \(\beta \in (0, x)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\psi_1(x) = e^{-x} + x\), \(\psi_2(x) = x^2 - 2x - 2e^{-x} + 2\), \(f(x) = \int_{-x}^x (|t| - t^2)e^{-t^2}\,dt\), \(g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt\), जहाँ \(f(0) = g(0) = 0\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चारों फलन \((0, \infty)\) पर संतत और अवकलनीय हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\psi_2\) के लिए \([0, x]\) पर लैग्रांज का मध्यमान प्रमेय (LMVT)।<br/>2. \(g(x)\) में प्रतिस्थापन \(t = u^2\): \(g(x) = 2\int_0^x u^2 e^{-u^2}\,du\)।<br/>3. \(f(x)\) में सम-फलन सममिति: \(f(x) = 2\int_0^x (t - t^2)e^{-t^2}\,dt\)।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(f(x) + g(x)\) का मान:<br/>\[f(x) + g(x) = 2\int_0^x t e^{-t^2}\,dt = \left[-e^{-t^2}\right]_0^x = 1 - e^{-x^2}\]<br/>\(x = \sqrt{\ln 3}\) पर, \(f(\sqrt{\ln 3}) + g(\sqrt{\ln 3}) = 1 - \frac{1}{3} = \frac{2}{3} \neq \frac{1}{3}\)। अतः प्रथम कथन असत्य है।<br/>2. \(x > 1\) के लिए \(\psi_1(x) = 1 + \alpha x\) की जाँच:<br/>\[\alpha = \frac{e^{-x} + x - 1}{x} = 1 - \frac{1 - e^{-x}}{x} < 1\]<br/>अतः \(\alpha\), \((1, x)\) में नहीं हो सकता। द्वितीय कथन असत्य है।<br/>3. \(x > 0\) के लिए \([0, x]\) पर \(\psi_2\) के लिए LMVT की जाँच:<br/>ध्यान दें कि \(\psi_2(0) = 0\), तथा:<br/>\[\psi_2'(t) = 2t - 2 + 2e^{-t} = 2(e^{-t} + t - 1) = 2(\psi_1(t) - 1)\]<br/>LMVT से, प्रत्येक \(x > 0\) के लिए एक \(\beta \in (0, x)\) का अस्तित्व है इस प्रकार कि:<br/>\[\frac{\psi_2(x) - \psi_2(0)}{x - 0} = \psi_2'(\beta) \implies \psi_2(x) = 2x(\psi_1(\beta) - 1)\]<br/>यह कथन सत्य है।<br/>4. \([0, 3/2]\) पर \(f\) की एकदिष्टता की जाँच:<br/>\(f'(x) = 2(x - x^2)e^{-x^2}\)। \(x \in (1, 3/2)\) के लिए \(x - x^2 < 0\), अतः \((1, 3/2)\) पर \(f\) ह्रासमान है। इसलिए \(f\), \([0, 3/2]\) पर वर्धमान नहीं है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\([0, x]\) पर \(\psi_2\) के लिए LMVT लागू करने पर सीधे किसी \(\beta \in (0, x)\) के लिए \(\psi_2(x) = 2x(\psi_1(\beta) - 1)\) प्राप्त होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\left(\sqrt{\ln 3}\right) + g\left(\sqrt{\ln 3}\right) = \frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For every \(x > 1\), there exists an \(\alpha \in (1, x)\) such that \(\psi_1(x) = 1 + \alpha x\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>For every \(x > 0\), there exists a \(\beta \in (0, x)\) such that \(\psi_2(x) = 2x(\psi_1(\beta) - 1)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f\) is an increasing function on the interval \(\left[0, \frac{3}{2}\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:differential-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION3_Q16 - Integral inequalities for f(x) and g(x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(\psi_1 : [0, \infty) \to \mathbb{R}\), \(\psi_2 : [0, \infty) \to \mathbb{R}\), \(f : [0, \infty) \to \mathbb{R}\) and \(g : [0, \infty) \to \mathbb{R}\) be functions such that \(f(0) = g(0) = 0\),</p><p>\[\psi_1(x) = e^{-x} + x, \quad x \geq 0,\]</p><p>\[\psi_2(x) = x^2 - 2x - 2e^{-x} + 2, \quad x \geq 0,\]</p><p>\[f(x) = \int_{-x}^x (|t| - t^2) e^{-t^2}\,dt, \quad x > 0\]</p><p>and</p><p>\[g(x) = \int_0^{x^2} \sqrt{t} e^{-t}\,dt, \quad x > 0.\]</p><p>Which of the following statements is TRUE?</p><hr/><p><strong>अनुच्छेद:</strong> माना \(\psi_1 : [0, \infty) \to \mathbb{R}\), \(\psi_2 : [0, \infty) \to \mathbb{R}\), \(f : [0, \infty) \to \mathbb{R}\) तथा \(g : [0, \infty) \to \mathbb{R}\) ऐसे फलन हैं कि \(f(0) = g(0) = 0\),</p><p>\[\psi_1(x) = e^{-x} + x, \quad x \geq 0,\]</p><p>\[\psi_2(x) = x^2 - 2x - 2e^{-x} + 2, \quad x \geq 0,\]</p><p>\[f(x) = \int_{-x}^x (|t| - t^2) e^{-t^2}\,dt, \quad x > 0\]</p><p>तथा</p><p>\[g(x) = \int_0^{x^2} \sqrt{t} e^{-t}\,dt, \quad x > 0.\]</p><p>निम्नलिखित में से कौन-सा कथन सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\psi_1(x) = e^{-x} + x\), \(\psi_2(x) = x^2 - 2x - 2e^{-x} + 2\), \(f(x) = \int_{-x}^x (|t| - t^2)e^{-t^2}\,dt\), \(g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(t > 0\), the Taylor bounds for \(e^{-t}\) give \(1 - t < e^{-t} < 1 - t + \frac{t^2}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\psi_1'(x) = 1 - e^{-x}\) and \(\psi_2'(x) = 2(\psi_1(x) - 1)\).<br/>2. \(f(x) + g(x) = 1 - e^{-x^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(x > 0\), \(\psi_1'(x) = 1 - e^{-x} > 0\), and \(\psi_1(0) = 1\), so \(\psi_1(x) > 1\). Hence \(\psi_1(x) \leq 1\) is false.<br/>2. Consequently, \(\psi_2'(x) = 2(\psi_1(x) - 1) > 0\) for \(x > 0\), and \(\psi_2(0) = 0\), so \(\psi_2(x) > 0\). Hence \(\psi_2(x) \leq 0\) is false.<br/>3. Using \(e^{-t} \leq 1 - t + \frac{t^2}{2}\) for \(t \geq 0\) inside \(g(x)\):<br/>\[g(x) = \int_0^{x^2} \sqrt{t} e^{-t}\,dt \leq \int_0^{x^2} \sqrt{t}\left(1 - t + \frac{t^2}{2}\right)\,dt = \int_0^{x^2} \left(t^{1/2} - t^{3/2} + \frac{1}{2}t^{5/2}\right)\,dt\]<br/>\[= \left[\frac{2}{3}t^{3/2} - \frac{2}{5}t^{5/2} + \frac{1}{7}t^{7/2}\right]_0^{x^2} = \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\]<br/>This holds for all \(x > 0\), and in particular for all \(x \in \left(0, \frac{1}{2}\right)\).<br/>4. Using \(e^{-t} \geq 1 - t\) gives \(g(x) \geq \frac{2}{3}x^3 - \frac{2}{5}x^5\), so \(f(x) = 1 - e^{-x^2} - g(x) \leq 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\), making the inequality \(f(x) \geq 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\) false.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The bound \(g(x) \leq \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\) for all \(x \in \left(0, \frac{1}{2}\right)\) is true.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\psi_1(x) = e^{-x} + x\), \(\psi_2(x) = x^2 - 2x - 2e^{-x} + 2\), \(f(x) = \int_{-x}^x (|t| - t^2)e^{-t^2}\,dt\), \(g(x) = \int_0^{x^2} \sqrt{t}e^{-t}\,dt\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी \(t > 0\) के लिए \(e^{-t}\) की टेलर असमिका \(1 - t < e^{-t} < 1 - t + \frac{t^2}{2}\) सत्य होती है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\psi_1'(x) = 1 - e^{-x}\) तथा \(\psi_2'(x) = 2(\psi_1(x) - 1)\)<br/>2. \(f(x) + g(x) = 1 - e^{-x^2}\)</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(x > 0\) के लिए \(\psi_1'(x) = 1 - e^{-x} > 0\) और \(\psi_1(0) = 1\), अतः \(\psi_1(x) > 1\)। इसलिए \(\psi_1(x) \leq 1\) असत्य है।<br/>2. परिणामस्वरूप, \(x > 0\) के लिए \(\psi_2'(x) = 2(\psi_1(x) - 1) > 0\) और \(\psi_2(0) = 0\), अतः \(\psi_2(x) > 0\)। इसलिए \(\psi_2(x) \leq 0\) असत्य है।<br/>3. \(g(x)\) में \(t \geq 0\) के लिए \(e^{-t} \leq 1 - t + \frac{t^2}{2}\) का उपयोग करने पर:<br/>\[g(x) = \int_0^{x^2} \sqrt{t} e^{-t}\,dt \leq \int_0^{x^2} \sqrt{t}\left(1 - t + \frac{t^2}{2}\right)\,dt = \int_0^{x^2} \left(t^{1/2} - t^{3/2} + \frac{1}{2}t^{5/2}\right)\,dt\]<br/>\[= \left[\frac{2}{3}t^{3/2} - \frac{2}{5}t^{5/2} + \frac{1}{7}t^{7/2}\right]_0^{x^2} = \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\]<br/>यह सभी \(x > 0\) के लिए, और विशेष रूप से सभी \(x \in \left(0, \frac{1}{2}\right)\) के लिए सत्य है।<br/>4. \(e^{-t} \geq 1 - t\) से \(g(x) \geq \frac{2}{3}x^3 - \frac{2}{5}x^5\) प्राप्त होता है, अतः \(f(x) = 1 - e^{-x^2} - g(x) \leq 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\), जिससे \(f(x) \geq 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\) असत्य है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी \(x \in \left(0, \frac{1}{2}\right)\) के लिए \(g(x) \leq \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\) सत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\psi_1(x) \leq 1\), for all \(x > 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\psi_2(x) \leq 0\), for all \(x > 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f(x) \geq 1 - e^{-x^2} - \frac{2}{3}x^3 + \frac{2}{5}x^5\), for all \(x \in \left(0, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g(x) \leq \frac{2}{3}x^3 - \frac{2}{5}x^5 + \frac{1}{7}x^7\), for all \(x \in \left(0, \frac{1}{2}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION4_Q17 - Probability of choosing multiple of 3 or 7</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A number is chosen at random from the set \(\{1, 2, 3, \dots, 2000\}\). Let \(p\) be the probability that the chosen number is a multiple of \(3\) or a multiple of \(7\). Then the value of \(500p\) is ___.</p><hr/><p>समुच्चय \(\{1, 2, 3, \dots, 2000\}\) में से यादृच्छया एक संख्या चुनी जाती है। माना \(p\) इस बात की प्रायिकता है कि चुनी गई संख्या \(3\) का गुणज या \(7\) का गुणज है। तब \(500p\) का मान ___ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Sample space \(S = \{1, 2, 3, \dots, 2000\}\) with \(|S| = 2000\) equally likely outcomes. Event \(A\): chosen number is a multiple of \(3\); Event \(B\): chosen number is a multiple of \(7\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\lfloor x \rfloor\) denotes the greatest integer less than or equal to \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inclusion–Exclusion Principle: \(n(A \cup B) = n(A) + n(B) - n(A \cap B)\), where \(A \cap B\) consists of multiples of \(\text{lcm}(3, 7) = 21\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Count the elements in each set:<br/>\[n(A) = \left\lfloor \frac{2000}{3} \right\rfloor = 666\]<br/>\[n(B) = \left\lfloor \frac{2000}{7} \right\rfloor = 285\]<br/>\[n(A \cap B) = \left\lfloor \frac{2000}{21} \right\rfloor = 95\]<br/>Total favorable outcomes:<br/>\[n(A \cup B) = 666 + 285 - 95 = 856\]<br/>Probability \(p = \frac{856}{2000}\), so:<br/>\[500p = 500 \times \frac{856}{2000} = \frac{856}{4} = 214\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(666 \times 3 = 1998 \leq 2000\), \(285 \times 7 = 1995 \leq 2000\), and \(95 \times 21 = 1995 \leq 2000\), confirming all counts. Thus, \(500p = 214\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रतिदर्श समष्टि \(S = \{1, 2, 3, \dots, 2000\}\) में \(|S| = 2000\) समप्रायिक परिणाम हैं। घटना \(A\): चुनी गई संख्या \(3\) का गुणज है; घटना \(B\): चुनी गई संख्या \(7\) का गुणज है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\lfloor x \rfloor\), \(x\) से कम या बराबर महत्तम पूर्णांक को निरूपित करता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समावेशन–अपवर्जन सिद्धांत: \(n(A \cup B) = n(A) + n(B) - n(A \cap B)\), जहाँ \(A \cap B\) में \(\text{ल.स.}(3, 7) = 21\) के गुणज आते हैं।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रत्येक समुच्चय में अवयवों की संख्या:<br/>\[n(A) = \left\lfloor \frac{2000}{3} \right\rfloor = 666\]<br/>\[n(B) = \left\lfloor \frac{2000}{7} \right\rfloor = 285\]<br/>\[n(A \cap B) = \left\lfloor \frac{2000}{21} \right\rfloor = 95\]<br/>कुल अनुकूल परिणाम:<br/>\[n(A \cup B) = 666 + 285 - 95 = 856\]<br/>प्रायिकता \(p = \frac{856}{2000}\), अतः:<br/>\[500p = 500 \times \frac{856}{2000} = \frac{856}{4} = 214\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(666 \times 3 = 1998 \leq 2000\), \(285 \times 7 = 1995 \leq 2000\), तथा \(95 \times 21 = 1995 \leq 2000\), जो सभी गणनाओं की पुष्टि करता है। अतः \(500p = 214\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>214</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION4_Q18 - Maximum distance between midpoints of chords on ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E\) be the ellipse \(\frac{x^2}{16} + \frac{y^2}{9} = 1\). For any three distinct points \(P, Q\) and \(Q'\) on \(E\), let \(M(P, Q)\) be the mid-point of the line segment joining \(P\) and \(Q\), and \(M(P, Q')\) be the mid-point of the line segment joining \(P\) and \(Q'\). Then the maximum possible value of the distance between \(M(P, Q)\) and \(M(P, Q')\), as \(P, Q\) and \(Q'\) vary on \(E\), is ___.</p><hr/><p>माना \(E\) दीर्घवृत्त \(\frac{x^2}{16} + \frac{y^2}{9} = 1\) है। \(E\) पर किन्हीं तीन भिन्न बिंदुओं \(P, Q\) और \(Q'\) के लिए, माना \(M(P, Q)\), \(P\) और \(Q\) को मिलाने वाले रेखाखंड का मध्य-बिंदु है, तथा \(M(P, Q')\), \(P\) और \(Q'\) को मिलाने वाले रेखाखंड का मध्य-बिंदु है। तब \(P, Q\) और \(Q'\) के \(E\) पर विचरण करने पर \(M(P, Q)\) और \(M(P, Q')\) के बीच की दूरी का अधिकतम संभव मान ___ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\), with semi-major axis \(a = 4\) and semi-minor axis \(b = 3\). Points \(P, Q, Q'\) are three distinct points on \(E\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Identify points with their position vectors \(\vec{p}, \vec{q}, \vec{q}'\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Midpoint formula: \(M(P, Q) = \frac{\vec{p} + \vec{q}}{2}\) and \(M(P, Q') = \frac{\vec{p} + \vec{q}'}{2}\).<br/>2. Distance between \(M(P, Q)\) and \(M(P, Q')\):<br/>\[d = \left|\frac{\vec{p} + \vec{q}}{2} - \frac{\vec{p} + \vec{q}'}{2}\right| = \frac{1}{2}|\vec{q} - \vec{q}'| = \frac{1}{2} QQ'\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(Q\) and \(Q'\) are points on the ellipse \(E\), the maximum possible distance \(QQ'\) between any two points on \(E\) is the length of its major axis:<br/>\[\max(QQ') = 2a = 2(4) = 8\]<br/>This maximum is attained when \(Q = (4, 0)\) and \(Q' = (-4, 0)\) (and \(P\) is any third distinct point on \(E\), e.g., \((0, 3)\)).<br/>Therefore, the maximum possible distance between \(M(P, Q)\) and \(M(P, Q')\) is:<br/>\[d_{\max} = \frac{1}{2} \times 8 = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The distance is independent of \(P\) and equals half the chord length \(QQ'\). Thus, the maximum possible value is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त \(E: \frac{x^2}{16} + \frac{y^2}{9} = 1\), जिसका अर्ध-दीर्घ अक्ष \(a = 4\) और अर्ध-लघु अक्ष \(b = 3\) है। \(P, Q, Q'\), \(E\) पर तीन भिन्न बिंदु हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>बिंदुओं को उनके स्थिति सदिशों \(\vec{p}, \vec{q}, \vec{q}'\) से निरूपित करें।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. मध्य-बिंदु सूत्र: \(M(P, Q) = \frac{\vec{p} + \vec{q}}{2}\) तथा \(M(P, Q') = \frac{\vec{p} + \vec{q}'}{2}\)।<br/>2. \(M(P, Q)\) और \(M(P, Q')\) के बीच की दूरी:<br/>\[d = \left|\frac{\vec{p} + \vec{q}}{2} - \frac{\vec{p} + \vec{q}'}{2}\right| = \frac{1}{2}|\vec{q} - \vec{q}'| = \frac{1}{2} QQ'\]</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(Q\) और \(Q'\) दीर्घवृत्त \(E\) पर स्थित बिंदु हैं, अतः \(E\) पर किन्हीं दो बिंदुओं के बीच अधिकतम संभव दूरी \(QQ'\) इसके दीर्घ अक्ष की लंबाई के बराबर होती है:<br/>\[\max(QQ') = 2a = 2(4) = 8\]<br/>यह अधिकतम मान \(Q = (4, 0)\) और \(Q' = (-4, 0)\) लेने पर प्राप्त होता है (तथा \(P\), \(E\) पर कोई तीसरा भिन्न बिंदु हो सकता है, जैसे \((0, 3)\))।<br/>अतः \(M(P, Q)\) और \(M(P, Q')\) के बीच की दूरी का अधिकतम संभव मान:<br/>\[d_{\max} = \frac{1}{2} \times 8 = 4\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>यह दूरी \(P\) से स्वतंत्र है और जीवा \(QQ'\) की लंबाई की आधी है। अतः अधिकतम संभव मान \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2021_SECTION4_Q19 - Definite integral with greatest integer of sqrt(10x/(x+1))</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any real number \(x\), let \([x]\) denote the largest integer less than or equal to \(x\). If</p><p>\[I = \int_0^{10} \left[ \sqrt{\frac{10x}{x+1}} \right]\,dx,\]</p><p>then the value of \(9I\) is ___.</p><hr/><p>किसी भी वास्तविक संख्या \(x\) के लिए, माना \([x]\), \(x\) से कम या बराबर सबसे बड़े पूर्णांक को निरूपित करता है। यदि</p><p>\[I = \int_0^{10} \left[ \sqrt{\frac{10x}{x+1}} \right]\,dx,\]</p><p>तो \(9I\) का मान ___ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I = \int_0^{10} \left[\sqrt{\frac{10x}{x+1}}\right]\,dx\), where \([\cdot]\) is the greatest integer function.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(h(x) = \sqrt{\frac{10x}{x+1}} = \sqrt{10\left(1 - \frac{1}{x+1}\right)}\). On \([0, 10]\), \(h(x)\) is strictly increasing from \(h(0) = 0\) to \(h(10) = \sqrt{\frac{100}{11}}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(9 < \frac{100}{11} < 16\), we have \(3 < h(10) < 4\). Hence \([h(x)]\) takes the integer values \(0, 1, 2, 3\) on \([0, 10]\). Break the integral at the points where \(h(x) = k\) for \(k = 1, 2, 3\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Solve \(\frac{10x}{x+1} = k^2 \implies 10x = k^2 x + k^2 \implies x = \frac{k^2}{10 - k^2}\):<br/>- For \(k = 1\): \(x_1 = \frac{1}{9}\)<br/>- For \(k = 2\): \(x_2 = \frac{4}{6} = \frac{2}{3}\)<br/>- For \(k = 3\): \(x_3 = \frac{9}{1} = 9\)<br/>Splitting the integral at \(x_1, x_2, x_3\):<br/>\[I = \int_0^{1/9} 0\,dx + \int_{1/9}^{2/3} 1\,dx + \int_{2/3}^{9} 2\,dx + \int_{9}^{10} 3\,dx\]<br/>\[I = \left(\frac{2}{3} - \frac{1}{9}\right) + 2\left(9 - \frac{2}{3}\right) + 3(10 - 9) = \frac{5}{9} + \frac{50}{3} + 3 = \frac{5 + 150 + 27}{9} = \frac{182}{9}\]<br/>Multiply by \(9\):<br/>\[9I = 182\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(0 \leq \frac{1}{9} < \frac{2}{3} < 9 < 10\), and the sum of sub-interval lengths is \(\frac{1}{9} + \frac{5}{9} + \frac{25}{3} + 1 = 10\). Thus, \(9I = 182\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(I = \int_0^{10} \left[\sqrt{\frac{10x}{x+1}}\right]\,dx\), जहाँ \([\cdot]\) महत्तम पूर्णांक फलन है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(h(x) = \sqrt{\frac{10x}{x+1}} = \sqrt{10\left(1 - \frac{1}{x+1}\right)}\)। \([0, 10]\) पर \(h(x)\), \(h(0) = 0\) से \(h(10) = \sqrt{\frac{100}{11}}\) तक निरंतर वर्धमान है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>चूँकि \(9 < \frac{100}{11} < 16\), अतः \(3 < h(10) < 4\)। इसलिए \([h(x)]\), \([0, 10]\) पर पूर्णांक मान \(0, 1, 2, 3\) ग्रहण करता है। \(k = 1, 2, 3\) के लिए उन बिंदुओं पर समाकल को तोड़ें जहाँ \(h(x) = k\) है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\frac{10x}{x+1} = k^2 \implies 10x = k^2 x + k^2 \implies x = \frac{k^2}{10 - k^2}\) हल करने पर:<br/>- \(k = 1\) के लिए: \(x_1 = \frac{1}{9}\)<br/>- \(k = 2\) के लिए: \(x_2 = \frac{4}{6} = \frac{2}{3}\)<br/>- \(k = 3\) के लिए: \(x_3 = \frac{9}{1} = 9\)<br/>\(x_1, x_2, x_3\) पर समाकल को विभाजित करने पर:<br/>\[I = \int_0^{1/9} 0\,dx + \int_{1/9}^{2/3} 1\,dx + \int_{2/3}^{9} 2\,dx + \int_{9}^{10} 3\,dx\]<br/>\[I = \left(\frac{2}{3} - \frac{1}{9}\right) + 2\left(9 - \frac{2}{3}\right) + 3(10 - 9) = \frac{5}{9} + \frac{50}{3} + 3 = \frac{5 + 150 + 27}{9} = \frac{182}{9}\]<br/>\(9\) से गुणा करने पर:<br/>\[9I = 182\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(0 \leq \frac{1}{9} < \frac{2}{3} < 9 < 10\) है, तथा उप-अंतरालों की लंबाइयों का योग \(\frac{1}{9} + \frac{5}{9} + \frac{25}{3} + 1 = 10\) है। अतः \(9I = 182\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>182</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:integral-calculus</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

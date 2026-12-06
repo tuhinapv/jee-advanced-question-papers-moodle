@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q11 - Matrix properties of E, P, F, Q</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any \(3 \times 3\) matrix \(M\), let \(|M|\) denote the determinant of \(M\). Let</p>
+<p>\[E = \begin{bmatrix} 1 & 2 & 3 \\ 2 & 3 & 4 \\ 8 & 13 & 18 \end{bmatrix},\quad P = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{bmatrix}\quad \text{and}\quad F = \begin{bmatrix} 1 & 3 & 2 \\ 8 & 18 & 13 \\ 2 & 4 & 3 \end{bmatrix}\]</p>
+<p>If \(Q\) is a nonsingular matrix of order \(3 \times 3\), then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>किसी भी \(3 \times 3\) आव्यूह \(M\) के लिए, माना \(|M|\), \(M\) के सारणिक को दर्शाता है। माना</p>
+<p>\[E = \begin{bmatrix} 1 & 2 & 3 \\ 2 & 3 & 4 \\ 8 & 13 & 18 \end{bmatrix},\quad P = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 0 & 1 \\ 0 & 1 & 0 \end{bmatrix}\quad \text{तथा}\quad F = \begin{bmatrix} 1 & 3 & 2 \\ 8 & 18 & 13 \\ 2 & 4 & 3 \end{bmatrix}\]</p>
+<p>यदि \(Q\) कोटि \(3 \times 3\) का एक व्युत्क्रमणीय आव्यूह है, तो निम्नलिखित में से कौन सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three \(3 \times 3\) matrices \(E\), \(P\), \(F\) are given explicitly, and \(Q\) is an arbitrary \(3 \times 3\) nonsingular matrix (\(|Q| \neq 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(P\) is a permutation matrix that swaps the \(2\text{nd}\) and \(3\text{rd}\) rows when multiplied on the left, and swaps the \(2\text{nd}\) and \(3\text{rd}\) columns when multiplied on the right.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Determinant of a product: \(|AB| = |A||B|\).<br/>2. Trace linearity and cyclic invariance: \(\text{Tr}(A + B) = \text{Tr}(A) + \text{Tr}(B)\) and \(\text{Tr}(ABC) = \text{Tr}(CAB)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Check \(P^2\) and \(PEP\):<br/>Swapping rows \(2\) and \(3\) twice returns the identity, so \(P^2 = I\) (hence \(P^{-1} = P\)).<br/>Computing \(PEP\) swaps rows \(2, 3\) and columns \(2, 3\) of \(E\):<br/>\(PEP = \begin{bmatrix} 1 & 3 & 2 \\ 8 & 18 & 13 \\ 2 & 4 & 3 \end{bmatrix} = F\).<br/>Thus, \(F = PEP\) and \(P^2 = I\).<br/><br/>2. Compute \(|E|\) and \(|F|\):<br/>In \(E\), \(\text{Row } 3 = 2(\text{Row } 1) + 3(\text{Row } 2)\), so \(|E| = 0\). Since \(F = PEP\), \(|F| = |P|^2|E| = 0\).<br/>Also \(PF = P(PEP) = EP\), so:<br/>\(|EQ + PFQ^{-1}| = |EQ + EPQ^{-1}| = |E(Q + PQ^{-1})| = |E||Q + PQ^{-1}| = 0\).<br/>Meanwhile, \(|EQ| + |PFQ^{-1}| = |E||Q| + |P||F||Q^{-1}| = 0 + 0 = 0\).<br/>Hence \(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\).<br/><br/>3. Check \(|(EF)^3| > |EF|^2\):<br/>Since \(|E| = 0\), \(|EF| = 0\), so \(|(EF)^3| = 0 = |EF|^2\), which is not strictly greater.<br/><br/>4. Check the trace equality:<br/>Since \(P^{-1} = P\) and \(F = PEP\), \(\text{Tr}(P^{-1}EP + F) = \text{Tr}(F + F) = 2\text{Tr}(F)\).<br/>Also \(\text{Tr}(E + P^{-1}FP) = \text{Tr}(E + E) = 2\text{Tr}(E)\).<br/>Since \(\text{Tr}(F) = 1 + 18 + 3 = 22 = 1 + 3 + 18 = \text{Tr}(E)\), both traces equal \(44\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The statements \(F = PEP\) with \(P^2 = I\), \(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\), and the equality of the two diagonal sums (traces) are TRUE.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>तीन \(3 \times 3\) आव्यूह \(E\), \(P\), \(F\) स्पष्ट रूप से दिए गए हैं, और \(Q\) कोटि \(3 \times 3\) का एक स्वेच्छ व्युत्क्रमणीय आव्यूह (\(|Q| \neq 0\)) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(P\) एक क्रमचय आव्यूह है जो बाईं ओर गुणा करने पर \(2\text{री}\) और \(3\text{री}\) पंक्तियों को आपस में बदलता है, और दाईं ओर गुणा करने पर \(2\text{रे}\) और \(3\text{रे}\) स्तंभों को आपस में बदलता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. गुणनफल का सारणिक: \(|AB| = |A||B|\)।<br/>2. अनुरेख (Trace) की रैखिकता और चक्रीय निश्चरता: \(\text{Tr}(A + B) = \text{Tr}(A) + \text{Tr}(B)\) और \(\text{Tr}(ABC) = \text{Tr}(CAB)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. \(P^2\) और \(PEP\) की जाँच करें:<br/>पंक्तियों \(2\) और \(3\) को दो बार बदलने पर तत्समक आव्यूह प्राप्त होता है, अतः \(P^2 = I\) (अर्थात् \(P^{-1} = P\))।<br/>\(PEP\) की गणना करने पर \(E\) की पंक्तियाँ \(2, 3\) और स्तंभ \(2, 3\) आपस में बदल जाते हैं:<br/>\(PEP = \begin{bmatrix} 1 & 3 & 2 \\ 8 & 18 & 13 \\ 2 & 4 & 3 \end{bmatrix} = F\)।<br/>इस प्रकार, \(F = PEP\) और \(P^2 = I\) है।<br/><br/>2. \(|E|\) और \(|F|\) की गणना करें:<br/>\(E\) में, \(\text{पंक्ति } 3 = 2(\text{पंक्ति } 1) + 3(\text{पंक्ति } 2)\), अतः \(|E| = 0\)। चूँकि \(F = PEP\), \(|F| = |P|^2|E| = 0\)।<br/>साथ ही \(PF = P(PEP) = EP\), अतः:<br/>\(|EQ + PFQ^{-1}| = |EQ + EPQ^{-1}| = |E(Q + PQ^{-1})| = |E||Q + PQ^{-1}| = 0\)।<br/>वहीं, \(|EQ| + |PFQ^{-1}| = |E||Q| + |P||F||Q^{-1}| = 0 + 0 = 0\)।<br/>अतः \(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\) है।<br/><br/>3. \(|(EF)^3| > |EF|^2\) की जाँच करें:<br/>चूँकि \(|E| = 0\), \(|EF| = 0\), अतः \(|(EF)^3| = 0 = |EF|^2\), जो पूर्णतः बड़ा नहीं है।<br/><br/>4. अनुरेख समानता की जाँच करें:<br/>चूँकि \(P^{-1} = P\) और \(F = PEP\), \(\text{Tr}(P^{-1}EP + F) = \text{Tr}(F + F) = 2\text{Tr}(F)\)।<br/>साथ ही \(\text{Tr}(E + P^{-1}FP) = \text{Tr}(E + E) = 2\text{Tr}(E)\)।<br/>चूँकि \(\text{Tr}(F) = 1 + 18 + 3 = 22 = 1 + 3 + 18 = \text{Tr}(E)\), दोनों अनुरेख \(44\) के बराबर हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(F = PEP\) तथा \(P^2 = I\), \(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\), और दोनों विकर्ण अवयवों के योग (अनुरेख) की समानता वाले कथन सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(F = PEP\) and \(P^2 = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(|(EF)^3| > |EF|^2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Sum of the diagonal entries of \(P^{-1}EP + F\) is equal to the sum of diagonal entries of \(E + P^{-1}FP\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q12 - Monotonicity and range of rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by</p>
+<p>\[f(x) = \frac{x^2 - 3x - 6}{x^2 + 2x + 4}\]</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>माना \(f: \mathbb{R} \to \mathbb{R}\),</p>
+<p>\[f(x) = \frac{x^2 - 3x - 6}{x^2 + 2x + 4}\]</p>
+<p>द्वारा परिभाषित है। तब निम्नलिखित में से कौन सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Function \(f(x) = \frac{x^2 - 3x - 6}{x^2 + 2x + 4}\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x^2 + 2x + 4 = (x + 1)^2 + 3 > 0\) for all \(x \in \mathbb{R}\), \(f(x)\) is smooth everywhere on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Quotient rule for differentiation: \(f'(x) = \frac{u'v - uv'}{v^2}\).<br/>\(f\) is increasing where \(f'(x) > 0\) and decreasing where \(f'(x) < 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x)\):<br/>\(f'(x) = \frac{(2x - 3)(x^2 + 2x + 4) - (x^2 - 3x - 6)(2x + 2)}{(x^2 + 2x + 4)^2}\)<br/>\(= \frac{(2x^3 + x^2 + 2x - 12) - (2x^3 - 4x^2 - 18x - 12)}{(x^2 + 2x + 4)^2} = \frac{5x^2 + 20x}{(x^2 + 2x + 4)^2} = \frac{5x(x + 4)}{(x^2 + 2x + 4)^2}\)<br/><br/>Analyze the sign of \(f'(x)\):<br/>- For \(x \in (-4, 0)\), \(f'(x) < 0\), so \(f\) is decreasing on \((-4, 0)\), and hence decreasing on \((-2, -1)\).<br/>- For \(x \in (0, \infty)\), \(f'(x) > 0\), so \(f\) is increasing on \((0, \infty)\), and hence increasing on \((1, 2)\).<br/><br/>Find the range of \(f\):<br/>Local maximum at \(x = -4\): \(f(-4) = \frac{16 + 12 - 6}{16 - 8 + 4} = \frac{22}{12} = \frac{11}{6}\).<br/>Local minimum at \(x = 0\): \(f(0) = \frac{-6}{4} = -\frac{3}{2}\).<br/>Also \(\lim_{x \to \pm\infty} f(x) = 1\).<br/>Thus, the range of \(f\) is \(\left[-\frac{3}{2}, \frac{11}{6}\right]\), which is a proper subset of \(\mathbb{R}\), so \(f\) is neither onto nor has range \(\left[-\frac{3}{2}, 2\right]\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(f\) is decreasing on \((-2, -1)\) and increasing on \((1, 2)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x \in \mathbb{R}\) के लिए फलन \(f(x) = \frac{x^2 - 3x - 6}{x^2 + 2x + 4}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि सभी \(x \in \mathbb{R}\) के लिए \(x^2 + 2x + 4 = (x + 1)^2 + 3 > 0\) है, इसलिए \(f(x)\) सर्वत्र \(\mathbb{R}\) पर अवकलनीय है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अवकलन का भागफल नियम: \(f'(x) = \frac{u'v - uv'}{v^2}\)।<br/>जहाँ \(f'(x) > 0\) वहाँ \(f\) वर्धमान है और जहाँ \(f'(x) < 0\) वहाँ \(f\) ह्रासमान है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(f(x)\) का अवकलन करें:<br/>\(f'(x) = \frac{(2x - 3)(x^2 + 2x + 4) - (x^2 - 3x - 6)(2x + 2)}{(x^2 + 2x + 4)^2}\)<br/>\(= \frac{(2x^3 + x^2 + 2x - 12) - (2x^3 - 4x^2 - 18x - 12)}{(x^2 + 2x + 4)^2} = \frac{5x^2 + 20x}{(x^2 + 2x + 4)^2} = \frac{5x(x + 4)}{(x^2 + 2x + 4)^2}\)<br/><br/>\(f'(x)\) के चिह्न का विश्लेषण करें:<br/>- \(x \in (-4, 0)\) के लिए, \(f'(x) < 0\), अतः \(f\) अंतराल \((-4, 0)\) पर ह्रासमान है, और इसलिए \((-2, -1)\) पर भी ह्रासमान है।<br/>- \(x \in (0, \infty)\) के लिए, \(f'(x) > 0\), अतः \(f\) अंतराल \((0, \infty)\) पर वर्धमान है, और इसलिए \((1, 2)\) पर भी वर्धमान है।<br/><br/>\(f\) का परिसर ज्ञात करें:<br/>\(x = -4\) पर स्थानीय उच्चतम मान: \(f(-4) = \frac{16 + 12 - 6}{16 - 8 + 4} = \frac{22}{12} = \frac{11}{6}\)।<br/>\(x = 0\) पर स्थानीय निम्नतम मान: \(f(0) = \frac{-6}{4} = -\frac{3}{2}\)।<br/>साथ ही \(\lim_{x \to \pm\infty} f(x) = 1\)।<br/>अतः \(f\) का परिसर \(\left[-\frac{3}{2}, \frac{11}{6}\right]\) है, जो \(\mathbb{R}\) का एक उचित उपसमुच्चय है, इसलिए \(f\) न तो आच्छादक है और न ही इसका परिसर \(\left[-\frac{3}{2}, 2\right]\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(f\) अंतराल \((-2, -1)\) में ह्रासमान है और अंतराल \((1, 2)\) में वर्धमान है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is decreasing in the interval \((-2, -1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is increasing in the interval \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f\) is onto</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>Range of \(f\) is \(\left[-\frac{3}{2}, 2\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q13 - Probability bounds for three events E, F, G</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E\), \(F\) and \(G\) be three events having probabilities</p>
+<p>\[P(E) = \frac{1}{8},\quad P(F) = \frac{1}{6}\quad \text{and}\quad P(G) = \frac{1}{4},\quad \text{and let}\quad P(E \cap F \cap G) = \frac{1}{10}.\]</p>
+<p>For any event \(H\), if \(H^c\) denotes its complement, then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>माना \(E\), \(F\) और \(G\) तीन घटनाएँ हैं जिनकी प्रायिकताएँ</p>
+<p>\[P(E) = \frac{1}{8},\quad P(F) = \frac{1}{6}\quad \text{और}\quad P(G) = \frac{1}{4}\quad \text{हैं, तथा माना}\quad P(E \cap F \cap G) = \frac{1}{10}\text{ है।}\]</p>
+<p>किसी भी घटना \(H\) के लिए, यदि \(H^c\) उसके पूरक को दर्शाता है, तो निम्नलिखित में से कौन सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(E) = \frac{1}{8}\), \(P(F) = \frac{1}{6}\), \(P(G) = \frac{1}{4}\), and \(P(E \cap F \cap G) = \frac{1}{10}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard probability axioms and monotonicity of probability (\(A \subseteq B \implies P(A) \le P(B)\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(P(A \cap B^c) = P(A) - P(A \cap B)\).<br/>2. Union bound (Boole's inequality): \(P(E \cup F \cup G) \le P(E) + P(F) + P(G)\).<br/>3. De Morgan's Law: \(P(E^c \cap F^c \cap G^c) = 1 - P(E \cup F \cup G)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Check \(P(E \cap F \cap G^c)\):<br/>\(P(E \cap F \cap G^c) = P(E \cap F) - P(E \cap F \cap G) \le P(E) - P(E \cap F \cap G) = \frac{1}{8} - \frac{1}{10} = \frac{1}{40}\).<br/>So \(P(E \cap F \cap G^c) \le \frac{1}{40}\) is TRUE.<br/><br/>2. Check \(P(E^c \cap F \cap G)\):<br/>\(P(E^c \cap F \cap G) = P(F \cap G) - P(E \cap F \cap G) \le P(F) - P(E \cap F \cap G) = \frac{1}{6} - \frac{1}{10} = \frac{1}{15}\).<br/>So \(P(E^c \cap F \cap G) \le \frac{1}{15}\) is TRUE.<br/><br/>3. Check \(P(E \cup F \cup G)\):<br/>\(P(E \cup F \cup G) \le P(E) + P(F) + P(G) = \frac{1}{8} + \frac{1}{6} + \frac{1}{4} = \frac{3 + 4 + 6}{24} = \frac{13}{24}\).<br/>So \(P(E \cup F \cup G) \le \frac{13}{24}\) is TRUE.<br/><br/>4. Check \(P(E^c \cap F^c \cap G^c)\):<br/>\(P(E^c \cap F^c \cap G^c) = 1 - P(E \cup F \cup G) \ge 1 - \frac{13}{24} = \frac{11}{24} > \frac{5}{12}\) (since \(\frac{5}{12} = \frac{10}{24}\)).<br/>Hence \(P(E^c \cap F^c \cap G^c) \le \frac{5}{12}\) is FALSE.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The inequalities \(P(E \cap F \cap G^c) \le \frac{1}{40}\), \(P(E^c \cap F \cap G) \le \frac{1}{15}\), and \(P(E \cup F \cup G) \le \frac{13}{24}\) are TRUE.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(P(E) = \frac{1}{8}\), \(P(F) = \frac{1}{6}\), \(P(G) = \frac{1}{4}\), और \(P(E \cap F \cap G) = \frac{1}{10}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक प्रायिकता अभिगृहीत और प्रायिकता की एकदिष्टता (\(A \subseteq B \implies P(A) \le P(B)\))।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(P(A \cap B^c) = P(A) - P(A \cap B)\)।<br/>2. संघ परिसीमा (बूले की असमिका): \(P(E \cup F \cup G) \le P(E) + P(F) + P(G)\)।<br/>3. डी मॉर्गन का नियम: \(P(E^c \cap F^c \cap G^c) = 1 - P(E \cup F \cup G)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. \(P(E \cap F \cap G^c)\) की जाँच करें:<br/>\(P(E \cap F \cap G^c) = P(E \cap F) - P(E \cap F \cap G) \le P(E) - P(E \cap F \cap G) = \frac{1}{8} - \frac{1}{10} = \frac{1}{40}\)।<br/>अतः \(P(E \cap F \cap G^c) \le \frac{1}{40}\) सत्य है।<br/><br/>2. \(P(E^c \cap F \cap G)\) की जाँच करें:<br/>\(P(E^c \cap F \cap G) = P(F \cap G) - P(E \cap F \cap G) \le P(F) - P(E \cap F \cap G) = \frac{1}{6} - \frac{1}{10} = \frac{1}{15}\)।<br/>अतः \(P(E^c \cap F \cap G) \le \frac{1}{15}\) सत्य है।<br/><br/>3. \(P(E \cup F \cup G)\) की जाँच करें:<br/>\(P(E \cup F \cup G) \le P(E) + P(F) + P(G) = \frac{1}{8} + \frac{1}{6} + \frac{1}{4} = \frac{3 + 4 + 6}{24} = \frac{13}{24}\)।<br/>अतः \(P(E \cup F \cup G) \le \frac{13}{24}\) सत्य है।<br/><br/>4. \(P(E^c \cap F^c \cap G^c)\) की जाँच करें:<br/>\(P(E^c \cap F^c \cap G^c) = 1 - P(E \cup F \cup G) \ge 1 - \frac{13}{24} = \frac{11}{24} > \frac{5}{12}\) (चूँकि \(\frac{5}{12} = \frac{10}{24}\))।<br/>अतः \(P(E^c \cap F^c \cap G^c) \le \frac{5}{12}\) असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>असमिकाएँ \(P(E \cap F \cap G^c) \le \frac{1}{40}\), \(P(E^c \cap F \cap G) \le \frac{1}{15}\), और \(P(E \cup F \cup G) \le \frac{13}{24}\) सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(P(E \cap F \cap G^c) \le \frac{1}{40}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(P(E^c \cap F \cap G) \le \frac{1}{15}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(P(E \cup F \cup G) \le \frac{13}{24}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P(E^c \cap F^c \cap G^c) \le \frac{5}{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q14 - Matrix identities for G = (I - EF)^(-1)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any \(3 \times 3\) matrix \(M\), let \(|M|\) denote the determinant of \(M\). Let \(I\) be the \(3 \times 3\) identity matrix. Let \(E\) and \(F\) be two \(3 \times 3\) matrices such that \((I - EF)\) is invertible. If \(G = (I - EF)^{-1}\), then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>किसी भी \(3 \times 3\) आव्यूह \(M\) के लिए, माना \(|M|\), \(M\) के सारणिक को दर्शाता है। माना \(I\), \(3 \times 3\) तत्समक आव्यूह है। माना \(E\) और \(F\) दो \(3 \times 3\) आव्यूह हैं इस प्रकार कि \((I - EF)\) व्युत्क्रमणीय है। यदि \(G = (I - EF)^{-1}\) है, तो निम्नलिखित में से कौन सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E\), \(F\) are \(3 \times 3\) matrices, \((I - EF)\) is invertible, and \(G = (I - EF)^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard matrix algebra and determinant multiplicative property \(|AB| = |A||B|\) apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(G = (I - EF)^{-1}\), we have \((I - EF)G = I\) and \(G(I - EF) = I\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. From \((I - EF)G = I\) and \(G(I - EF) = I\):<br/>\(G - EFG = I \implies EFG = G - I\)<br/>\(G - GEF = I \implies GEF = G - I\)<br/>Therefore, \(EFG = GEF\).<br/><br/>2. Expand \((I - FE)(I + FGE)\):<br/>\((I - FE)(I + FGE) = I + FGE - FE - FEFGE = I + F(G - I - EFG)E\)<br/>Since \(G - I = EFG\), the term \(G - I - EFG = 0\), so:<br/>\((I - FE)(I + FGE) = I\)<br/>(Conversely, \((I - FE)(I - FGE) = I - 2FE + F(EFG - G + I)E\) is not \(I\) in general.)<br/><br/>3. Compute \((I - FE)(FGE)\):<br/>\((I - FE)(FGE) = FGE - FEFGE = F(G - EFG)E = F(I)E = FE\)<br/>Taking determinants on both sides gives:<br/>\(|I - FE||FGE| = |FE|\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The identities \(|FE| = |I - FE||FGE|\), \((I - FE)(I + FGE) = I\), and \(EFG = GEF\) are all TRUE.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(E\), \(F\) दो \(3 \times 3\) आव्यूह हैं, \((I - EF)\) व्युत्क्रमणीय है, और \(G = (I - EF)^{-1}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक आव्यूह बीजगणित और सारणिक का गुणन गुणधर्म \(|AB| = |A||B|\) लागू होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>चूँकि \(G = (I - EF)^{-1}\), इसलिए \((I - EF)G = I\) और \(G(I - EF) = I\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. \((I - EF)G = I\) और \(G(I - EF) = I\) से:<br/>\(G - EFG = I \implies EFG = G - I\)<br/>\(G - GEF = I \implies GEF = G - I\)<br/>अतः \(EFG = GEF\) है।<br/><br/>2. \((I - FE)(I + FGE)\) का प्रसार करें:<br/>\((I - FE)(I + FGE) = I + FGE - FE - FEFGE = I + F(G - I - EFG)E\)<br/>चूँकि \(G - I = EFG\), पद \(G - I - EFG = 0\) है, अतः:<br/>\((I - FE)(I + FGE) = I\)<br/>(इसके विपरीत, \((I - FE)(I - FGE)\) सामान्यतः \(I\) के बराबर नहीं होता है।)<br/><br/>3. \((I - FE)(FGE)\) की गणना करें:<br/>\((I - FE)(FGE) = FGE - FEFGE = F(G - EFG)E = F(I)E = FE\)<br/>दोनों पक्षों का सारणिक लेने पर:<br/>\(|I - FE||FGE| = |FE|\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सर्वसमिकाएँ \(|FE| = |I - FE||FGE|\), \((I - FE)(I + FGE) = I\), और \(EFG = GEF\) सभी सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|FE| = |I - FE||FGE|\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\((I - FE)(I + FGE) = I\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(EFG = GEF\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((I - FE)(I - FGE) = I\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q15 - Telescoping sum of inverse cotangent series</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any positive integer \(n\), let \(S_n: (0, \infty) \to \mathbb{R}\) be defined by</p>
+<p>\[S_n(x) = \sum_{k=1}^{n} \cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right),\]</p>
+<p>where for any \(x \in \mathbb{R}\), \(\cot^{-1}(x) \in (0, \pi)\) and \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Then which of the following statements is (are) <strong>TRUE</strong>?</p>
+<hr/>
+<p>किसी भी धनात्मक पूर्णांक \(n\) के लिए, माना \(S_n: (0, \infty) \to \mathbb{R}\),</p>
+<p>\[S_n(x) = \sum_{k=1}^{n} \cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right)\]</p>
+<p>द्वारा परिभाषित है, जहाँ किसी भी \(x \in \mathbb{R}\) के लिए, \(\cot^{-1}(x) \in (0, \pi)\) और \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) है। तब निम्नलिखित में से कौन सा/से कथन <strong>सत्य</strong> है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_n(x) = \sum_{k=1}^{n} \cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right)\) for \(x > 0\) and positive integer \(n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(y > 0\), \(\cot^{-1}(y) = \tan^{-1}(1/y) \in (0, \pi/2)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Difference formula: \(\tan^{-1}(A) - \tan^{-1}(B) = \tan^{-1}\left(\frac{A - B}{1 + AB}\right)\) for \(A, B > 0\).<br/>Complementary angle identity: \(\tan^{-1}(y) + \cot^{-1}(y) = \frac{\pi}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the \(k\)-th term for \(x > 0\):<br/>\(\cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right) = \tan^{-1}\left(\frac{(k+1)x - kx}{1 + (k+1)x \cdot kx}\right) = \tan^{-1}((k+1)x) - \tan^{-1}(kx)\)<br/><br/>Summing from \(k = 1\) to \(n\) (telescoping sum):<br/>\(S_n(x) = \tan^{-1}((n+1)x) - \tan^{-1}(x) = \tan^{-1}\left(\frac{nx}{1 + (n+1)x^2}\right)\)<br/><br/>1. For \(n = 10\):<br/>\(S_{10}(x) = \tan^{-1}\left(\frac{10x}{1 + 11x^2}\right) = \frac{\pi}{2} - \cot^{-1}\left(\frac{10x}{1 + 11x^2}\right) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1 + 11x^2}{10x}\right)\)<br/>So the expression for \(S_{10}(x)\) is TRUE.<br/><br/>2. As \(n \to \infty\) for \(x > 0\):<br/>\(\lim_{n\to\infty} S_n(x) = \frac{\pi}{2} - \tan^{-1}(x) = \cot^{-1}(x) \implies \lim_{n\to\infty} \cot(S_n(x)) = x\).<br/>So the limit statement is TRUE.<br/><br/>3. For \(S_3(x) = \frac{\pi}{4}\):<br/>\(\frac{3x}{1 + 4x^2} = 1 \implies 4x^2 - 3x + 1 = 0\), which has discriminant \(\Delta = 9 - 16 = -7 < 0\) (no real roots).<br/><br/>4. Check \(\tan(S_n(x)) \le \frac{1}{2}\):<br/>For \(n = 3\) and \(x = \frac{1}{2}\), \(\tan(S_3(1/2)) = \frac{3/2}{1 + 4(1/4)} = \frac{3}{4} > \frac{1}{2}\), so the bound \(\le \frac{1}{2}\) is FALSE.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(S_{10}(x) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1+11x^2}{10x}\right)\) and \(\lim_{n\to\infty} \cot(S_n(x)) = x\) for all \(x > 0\) are TRUE.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x > 0\) और धनात्मक पूर्णांक \(n\) के लिए \(S_n(x) = \sum_{k=1}^{n} \cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right)\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(y > 0\) के लिए, \(\cot^{-1}(y) = \tan^{-1}(1/y) \in (0, \pi/2)\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अंतर सूत्र: \(A, B > 0\) के लिए \(\tan^{-1}(A) - \tan^{-1}(B) = \tan^{-1}\left(\frac{A - B}{1 + AB}\right)\)।<br/>पूरक कोण सर्वसमिका: \(\tan^{-1}(y) + \cot^{-1}(y) = \frac{\pi}{2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(x > 0\) के लिए \(k\)-वें पद को पुनः लिखें:<br/>\(\cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right) = \tan^{-1}\left(\frac{(k+1)x - kx}{1 + (k+1)x \cdot kx}\right) = \tan^{-1}((k+1)x) - \tan^{-1}(kx)\)<br/><br/>\(k = 1\) से \(n\) तक योग करने पर (टेलिस्कोपिक योग):<br/>\(S_n(x) = \tan^{-1}((n+1)x) - \tan^{-1}(x) = \tan^{-1}\left(\frac{nx}{1 + (n+1)x^2}\right)\)<br/><br/>1. \(n = 10\) के लिए:<br/>\(S_{10}(x) = \tan^{-1}\left(\frac{10x}{1 + 11x^2}\right) = \frac{\pi}{2} - \cot^{-1}\left(\frac{10x}{1 + 11x^2}\right) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1 + 11x^2}{10x}\right)\)<br/>अतः \(S_{10}(x)\) का व्यंजक सत्य है।<br/><br/>2. \(x > 0\) के लिए जब \(n \to \infty\):<br/>\(\lim_{n\to\infty} S_n(x) = \frac{\pi}{2} - \tan^{-1}(x) = \cot^{-1}(x) \implies \lim_{n\to\infty} \cot(S_n(x)) = x\)।<br/>अतः सीमा कथन सत्य है।<br/><br/>3. \(S_3(x) = \frac{\pi}{4}\) के लिए:<br/>\(\frac{3x}{1 + 4x^2} = 1 \implies 4x^2 - 3x + 1 = 0\), जिसका विविक्तकर \(\Delta = 9 - 16 = -7 < 0\) है (कोई वास्तविक मूल नहीं)।<br/><br/>4. \(\tan(S_n(x)) \le \frac{1}{2}\) की जाँच करें:<br/>\(n = 3\) और \(x = \frac{1}{2}\) के लिए, \(\tan(S_3(1/2)) = \frac{3/2}{1 + 4(1/4)} = \frac{3}{4} > \frac{1}{2}\), अतः परिसीमा \(\le \frac{1}{2}\) असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी \(x > 0\) के लिए \(S_{10}(x) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1+11x^2}{10x}\right)\) और \(\lim_{n\to\infty} \cot(S_n(x)) = x\) दोनों सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(S_{10}(x) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1 + 11x^2}{10x}\right)\), for all \(x > 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\lim_{n \to \infty} \cot(S_n(x)) = x\), for all \(x > 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The equation \(S_3(x) = \frac{\pi}{4}\) has a root in \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\tan(S_n(x)) \le \frac{1}{2}\), for all \(n \ge 1\) and \(x > 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION3_Q16 - Complex locus arg((z+alpha)/(z+beta)) = pi/4</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any complex number \(w = c + id\), let \(\arg(w) \in (-\pi, \pi]\), where \(i = \sqrt{-1}\). Let \(\alpha\) and \(\beta\) be real numbers such that for all complex numbers \(z = x + iy\) satisfying \(\arg\left(\frac{z + \alpha}{z + \beta}\right) = \frac{\pi}{4}\), the ordered pair \((x, y)\) lies on the circle</p>
+<p>\[x^2 + y^2 + 5x - 3y + 4 = 0\]</p>
+<p>Then which of the following statements is (are) <strong>TRUE</strong>?</p>
+<hr/>
+<p>किसी भी सम्मिश्र संख्या \(w = c + id\) के लिए, माना \(\arg(w) \in (-\pi, \pi]\), जहाँ \(i = \sqrt{-1}\) है। माना \(\alpha\) और \(\beta\) वास्तविक संख्याएँ हैं इस प्रकार कि \(\arg\left(\frac{z + \alpha}{z + \beta}\right) = \frac{\pi}{4}\) को संतुष्ट करने वाली सभी सम्मिश्र संख्याओं \(z = x + iy\) के लिए, क्रमित युग्म \((x, y)\) वृत्त</p>
+<p>\[x^2 + y^2 + 5x - 3y + 4 = 0\]</p>
+<p>पर स्थित है। तब निम्नलिखित में से कौन सा/से कथन <strong>सत्य</strong> है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(z = x + iy\) satisfying \(\arg\left(\frac{z + \alpha}{z + \beta}\right) = \frac{\pi}{4}\) (\(\alpha, \beta \in \mathbb{R}\)) lie on the circle \(x^2 + y^2 + 5x - 3y + 4 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The locus \(\arg\left(\frac{z - z_1}{z - z_2}\right) = \frac{\pi}{4}\) is a circular arc with endpoints \(z_1 = -\alpha\) and \(z_2 = -\beta\) on the real axis (\(y = 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(z_1 = -\alpha\) and \(z_2 = -\beta\) are the \(x\)-intercepts of the given circle. The sign of the argument determines the order of \(\alpha\) and \(\beta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the \(x\)-intercepts of \(x^2 + y^2 + 5x - 3y + 4 = 0\) by setting \(y = 0\):<br/>\(x^2 + 5x + 4 = 0 \implies (x + 1)(x + 4) = 0 \implies x = -1, -4\)<br/>Thus \(\{-\alpha, -\beta\} = \{-1, -4\}\), so \(\{\alpha, \beta\} = \{1, 4\}\).<br/><br/>Test a point on the upper arc of the circle (where \(y > 0\)), such as \(z = -1 + 3i\) (since \((-1)^2 + 3^2 + 5(-1) - 3(3) + 4 = 0\)):<br/>- If \(\alpha = 1\) and \(\beta = 4\):<br/>\(\frac{z + \alpha}{z + \beta} = \frac{(-1 + 3i) + 1}{(-1 + 3i) + 4} = \frac{3i}{3 + 3i} = \frac{i}{1 + i} = \frac{1 + i}{2}\), which has argument \(+\frac{\pi}{4}\).<br/>- If \(\alpha = 4\) and \(\beta = 1\):<br/>\(\frac{z + \alpha}{z + \beta} = \frac{3 + 3i}{3i} = 1 - i\), which has argument \(-\frac{\pi}{4}\).<br/><br/>Hence \(\alpha = 1\) and \(\beta = 4\), giving \(\alpha\beta = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\beta = 4\) and \(\alpha\beta = 4\) are TRUE.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\arg\left(\frac{z + \alpha}{z + \beta}\right) = \frac{\pi}{4}\) (\(\alpha, \beta \in \mathbb{R}\)) को संतुष्ट करने वाले बिंदु \(z = x + iy\) वृत्त \(x^2 + y^2 + 5x - 3y + 4 = 0\) पर स्थित हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>बिंदुपथ \(\arg\left(\frac{z - z_1}{z - z_2}\right) = \frac{\pi}{4}\) एक वृत्ताकार चाप है जिसके अंत्य बिंदु वास्तविक अक्ष (\(y = 0\)) पर \(z_1 = -\alpha\) और \(z_2 = -\beta\) हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(z_1 = -\alpha\) और \(z_2 = -\beta\) दिए गए वृत्त के \(x\)-अंतःखंड हैं। कोणांक का चिह्न \(\alpha\) और \(\beta\) का क्रम निर्धारित करता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(y = 0\) रखकर \(x^2 + y^2 + 5x - 3y + 4 = 0\) के \(x\)-अंतःखंड ज्ञात करें:<br/>\(x^2 + 5x + 4 = 0 \implies (x + 1)(x + 4) = 0 \implies x = -1, -4\)<br/>अतः \(\{-\alpha, -\beta\} = \{-1, -4\}\), इसलिए \(\{\alpha, \beta\} = \{1, 4\}\)।<br/><br/>वृत्त के ऊपरी चाप (जहाँ \(y > 0\)) पर एक बिंदु, जैसे \(z = -1 + 3i\) (चूँकि \((-1)^2 + 3^2 + 5(-1) - 3(3) + 4 = 0\)), का परीक्षण करें:<br/>- यदि \(\alpha = 1\) और \(\beta = 4\):<br/>\(\frac{z + \alpha}{z + \beta} = \frac{(-1 + 3i) + 1}{(-1 + 3i) + 4} = \frac{3i}{3 + 3i} = \frac{i}{1 + i} = \frac{1 + i}{2}\), जिसका कोणांक \(+\frac{\pi}{4}\) है।<br/>- यदि \(\alpha = 4\) और \(\beta = 1\):<br/>\(\frac{z + \alpha}{z + \beta} = \frac{3 + 3i}{3i} = 1 - i\), जिसका कोणांक \(-\frac{\pi}{4}\) है।<br/><br/>अतः \(\alpha = 1\) और \(\beta = 4\) है, जिससे \(\alpha\beta = 4\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\beta = 4\) और \(\alpha\beta = 4\) दोनों सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\alpha = -1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\alpha\beta = 4\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\alpha\beta = -4\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\beta = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION4_Q17 - Number of real roots of absolute value equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in \mathbb{R}\), the number of real roots of the equation</p>
+<p>\[3x^2 - 4|x^2 - 1| + x - 1 = 0\]</p>
+<p>is ____.</p>
+<hr/>
+<p>\(x \in \mathbb{R}\) के लिए, समीकरण</p>
+<p>\[3x^2 - 4|x^2 - 1| + x - 1 = 0\]</p>
+<p>के वास्तविक मूलों की संख्या ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Equation: \(3x^2 - 4|x^2 - 1| + x - 1 = 0\), \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Split \(\mathbb{R}\) into two cases based on the sign of \(x^2 - 1\): \(|x| \ge 1\) and \(|x| < 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Quadratic formula: \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(|x| \ge 1\) (\(x^2 - 1 \ge 0\)):<br/>\(3x^2 - 4(x^2 - 1) + x - 1 = 0 \implies -x^2 + x + 3 = 0 \implies x^2 - x - 3 = 0\)<br/>Roots: \(x = \frac{1 \pm \sqrt{13}}{2}\).<br/>Since \(\sqrt{13} \approx 3.605\):<br/>- \(\frac{1 + \sqrt{13}}{2} \approx 2.30 \ge 1\) (valid).<br/>- \(\frac{1 - \sqrt{13}}{2} \approx -1.30 \le -1\) (valid).<br/>This gives \(2\) real roots.<br/><br/>Case 2: \(|x| < 1\) (\(x^2 - 1 < 0\)):<br/>\(3x^2 + 4(x^2 - 1) + x - 1 = 0 \implies 7x^2 + x - 5 = 0\)<br/>Roots: \(x = \frac{-1 \pm \sqrt{141}}{14}\).<br/>Since \(\sqrt{141} \approx 11.874\):<br/>- \(\frac{-1 + \sqrt{141}}{14} \approx 0.777 \in (-1, 1)\) (valid).<br/>- \(\frac{-1 - \sqrt{141}}{14} \approx -0.920 \in (-1, 1)\) (valid).<br/>This gives \(2\) real roots.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All \(4\) roots are distinct and satisfy their respective domain constraints. The number of real roots is \(4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समीकरण: \(3x^2 - 4|x^2 - 1| + x - 1 = 0\), \(x \in \mathbb{R}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x^2 - 1\) के चिह्न के आधार पर \(\mathbb{R}\) को दो स्थितियों में विभाजित करें: \(|x| \ge 1\) और \(|x| < 1\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>द्विघात सूत्र: \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>स्थिति 1: \(|x| \ge 1\) (\(x^2 - 1 \ge 0\)):<br/>\(3x^2 - 4(x^2 - 1) + x - 1 = 0 \implies -x^2 + x + 3 = 0 \implies x^2 - x - 3 = 0\)<br/>मूल: \(x = \frac{1 \pm \sqrt{13}}{2}\)।<br/>चूँकि \(\sqrt{13} \approx 3.605\):<br/>- \(\frac{1 + \sqrt{13}}{2} \approx 2.30 \ge 1\) (मान्य)।<br/>- \(\frac{1 - \sqrt{13}}{2} \approx -1.30 \le -1\) (मान्य)।<br/>इससे \(2\) वास्तविक मूल प्राप्त होते हैं।<br/><br/>स्थिति 2: \(|x| < 1\) (\(x^2 - 1 < 0\)):<br/>\(3x^2 + 4(x^2 - 1) + x - 1 = 0 \implies 7x^2 + x - 5 = 0\)<br/>मूल: \(x = \frac{-1 \pm \sqrt{141}}{14}\)।<br/>चूँकि \(\sqrt{141} \approx 11.874\):<br/>- \(\frac{-1 + \sqrt{141}}{14} \approx 0.777 \in (-1, 1)\) (मान्य)।<br/>- \(\frac{-1 - \sqrt{141}}{14} \approx -0.920 \in (-1, 1)\) (मान्य)।<br/>इससे \(2\) वास्तविक मूल प्राप्त होते हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी \(4\) मूल भिन्न हैं और अपनी-अपनी प्रांत शर्तों को संतुष्ट करते हैं। वास्तविक मूलों की संख्या \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION4_Q18 - Ratio of cotangents in triangle ABC</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(ABC\), let \(AB = \sqrt{23}\), \(BC = 3\) and \(CA = 4\). Then the value of</p>
+<p>\[\frac{\cot A + \cot C}{\cot B}\]</p>
+<p>is ____.</p>
+<hr/>
+<p>एक त्रिभुज \(ABC\) में, माना \(AB = \sqrt{23}\), \(BC = 3\) और \(CA = 4\) है। तब</p>
+<p>\[\frac{\cot A + \cot C}{\cot B}\]</p>
+<p>का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), side lengths are \(a = BC = 3\), \(b = CA = 4\), and \(c = AB = \sqrt{23}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\Delta\) be the area of \(\triangle ABC\). Since \(3 + 4 > \sqrt{23}\), the triangle is valid.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the cosine rule and area formula \(\Delta = \frac{1}{2}bc\sin A\):<br/>\(\cot A = \frac{b^2 + c^2 - a^2}{4\Delta}\), \(\cot B = \frac{a^2 + c^2 - b^2}{4\Delta}\), \(\cot C = \frac{a^2 + b^2 - c^2}{4\Delta}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Add \(\cot A\) and \(\cot C\):<br/>\(\cot A + \cot C = \frac{(b^2 + c^2 - a^2) + (a^2 + b^2 - c^2)}{4\Delta} = \frac{2b^2}{4\Delta}\)<br/><br/>Divide by \(\cot B\):<br/>\(\frac{\cot A + \cot C}{\cot B} = \frac{2b^2}{a^2 + c^2 - b^2}\)<br/><br/>Substitute \(a = 3\), \(b = 4\), \(c = \sqrt{23}\):<br/>\(\frac{\cot A + \cot C}{\cot B} = \frac{2(4^2)}{3^2 + (\sqrt{23})^2 - 4^2} = \frac{32}{9 + 23 - 16} = \frac{32}{16} = 2\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(a^2 + c^2 - b^2 = 16 > 0\), so \(\angle B\) is acute and \(\cot B > 0\). The value of \(\frac{\cot A + \cot C}{\cot B}\) is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\triangle ABC\) में, भुजाओं की लंबाइयाँ \(a = BC = 3\), \(b = CA = 4\), और \(c = AB = \sqrt{23}\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(\Delta\), \(\triangle ABC\) का क्षेत्रफल है। चूँकि \(3 + 4 > \sqrt{23}\), त्रिभुज मान्य है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>कोसाइन नियम और क्षेत्रफल सूत्र \(\Delta = \frac{1}{2}bc\sin A\) का उपयोग करने पर:<br/>\(\cot A = \frac{b^2 + c^2 - a^2}{4\Delta}\), \(\cot B = \frac{a^2 + c^2 - b^2}{4\Delta}\), \(\cot C = \frac{a^2 + b^2 - c^2}{4\Delta}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(\cot A\) और \(\cot C\) को जोड़ें:<br/>\(\cot A + \cot C = \frac{(b^2 + c^2 - a^2) + (a^2 + b^2 - c^2)}{4\Delta} = \frac{2b^2}{4\Delta}\)<br/><br/>\(\cot B\) से विभाजित करें:<br/>\(\frac{\cot A + \cot C}{\cot B} = \frac{2b^2}{a^2 + c^2 - b^2}\)<br/><br/>\(a = 3\), \(b = 4\), \(c = \sqrt{23}\) प्रतिस्थापित करें:<br/>\(\frac{\cot A + \cot C}{\cot B} = \frac{2(4^2)}{3^2 + (\sqrt{23})^2 - 4^2} = \frac{32}{9 + 23 - 16} = \frac{32}{16} = 2\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(a^2 + c^2 - b^2 = 16 > 0\), अतः \(\angle B\) न्यूनकोण है और \(\cot B > 0\)। \(\frac{\cot A + \cot C}{\cot B}\) का मान \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2021_SECTION4_Q19 - Magnitude of linear combination of unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{u}\), \(\vec{v}\) and \(\vec{w}\) be vectors in three-dimensional space, where \(\vec{u}\) and \(\vec{v}\) are unit vectors which are not perpendicular to each other and</p>
+<p>\[\vec{u} \cdot \vec{w} = 1,\quad \vec{v} \cdot \vec{w} = 1,\quad \vec{w} \cdot \vec{w} = 4\]</p>
+<p>If the volume of the parallelopiped, whose adjacent sides are represented by the vectors \(\vec{u}\), \(\vec{v}\) and \(\vec{w}\), is \(\sqrt{2}\), then the value of \(|3\vec{u} + 5\vec{v}|\) is ____.</p>
+<hr/>
+<p>माना \(\vec{u}\), \(\vec{v}\) और \(\vec{w}\) त्रिविमीय समष्टि में सदिश हैं, जहाँ \(\vec{u}\) और \(\vec{v}\) ऐसे एकांक सदिश हैं जो एक-दूसरे के लंबवत नहीं हैं तथा</p>
+<p>\[\vec{u} \cdot \vec{w} = 1,\quad \vec{v} \cdot \vec{w} = 1,\quad \vec{w} \cdot \vec{w} = 4\]</p>
+<p>यदि उस समांतरषट्फलक का आयतन \(\sqrt{2}\) है जिसकी आसन्न भुजाएँ सदिशों \(\vec{u}\), \(\vec{v}\) और \(\vec{w}\) द्वारा निरूपित हैं, तो \(|3\vec{u} + 5\vec{v}|\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{u}| = |\vec{v}| = 1\), \(\vec{u} \cdot \vec{v} = c \neq 0\), \(\vec{u} \cdot \vec{w} = 1\), \(\vec{v} \cdot \vec{w} = 1\), \(\vec{w} \cdot \vec{w} = 4\). The volume of the parallelepiped is \(|[\vec{u}\ \vec{v}\ \vec{w}]| = \sqrt{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(c = \vec{u} \cdot \vec{v} \in (-1, 1) \setminus \{0\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Scalar triple product squared (Gram determinant):<br/>\([\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} & \vec{u}\cdot\vec{v} & \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} & \vec{v}\cdot\vec{v} & \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} & \vec{w}\cdot\vec{v} & \vec{w}\cdot\vec{w} \end{vmatrix}\)<br/>Magnitude squared: \(|3\vec{u} + 5\vec{v}|^2 = 9|\vec{u}|^2 + 25|\vec{v}|^2 + 30(\vec{u}\cdot\vec{v})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Set \([\vec{u}\ \vec{v}\ \vec{w}]^2 = (\sqrt{2})^2 = 2\):<br/>\(\begin{vmatrix} 1 & c & 1 \\ c & 1 & 1 \\ 1 & 1 & 4 \end{vmatrix} = 2\)<br/>Expand the determinant:<br/>\(1(4 - 1) - c(4c - 1) + 1(c - 1) = 3 - 4c^2 + c + c - 1 = 2 + 2c - 4c^2 = 2\)<br/>\(2c(1 - 2c) = 0\)<br/>Since \(c \neq 0\), we obtain \(c = \frac{1}{2}\).<br/><br/>Now compute \(|3\vec{u} + 5\vec{v}|\):<br/>\(|3\vec{u} + 5\vec{v}|^2 = 9(1) + 25(1) + 30\left(\frac{1}{2}\right) = 9 + 25 + 15 = 49\)<br/>\(|3\vec{u} + 5\vec{v}| = \sqrt{49} = 7\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(c = \frac{1}{2}\) (angle \(60^\circ\)), the vectors form a valid non-degenerate 3D parallelepiped of volume \(\sqrt{2}\). The value of \(|3\vec{u} + 5\vec{v}|\) is \(7\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(|\vec{u}| = |\vec{v}| = 1\), \(\vec{u} \cdot \vec{v} = c \neq 0\), \(\vec{u} \cdot \vec{w} = 1\), \(\vec{v} \cdot \vec{w} = 1\), \(\vec{w} \cdot \vec{w} = 4\)। समांतरषट्फलक का आयतन \(|[\vec{u}\ \vec{v}\ \vec{w}]| = \sqrt{2}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(c = \vec{u} \cdot \vec{v} \in (-1, 1) \setminus \{0\}\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अदिश त्रिक गुणनफल का वर्ग (ग्राम सारणिक):<br/>\([\vec{u}\ \vec{v}\ \vec{w}]^2 = \begin{vmatrix} \vec{u}\cdot\vec{u} & \vec{u}\cdot\vec{v} & \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} & \vec{v}\cdot\vec{v} & \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} & \vec{w}\cdot\vec{v} & \vec{w}\cdot\vec{w} \end{vmatrix}\)<br/>परिमाण का वर्ग: \(|3\vec{u} + 5\vec{v}|^2 = 9|\vec{u}|^2 + 25|\vec{v}|^2 + 30(\vec{u}\cdot\vec{v})\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\([\vec{u}\ \vec{v}\ \vec{w}]^2 = (\sqrt{2})^2 = 2\) रखने पर:<br/>\(\begin{vmatrix} 1 & c & 1 \\ c & 1 & 1 \\ 1 & 1 & 4 \end{vmatrix} = 2\)<br/>सारणिक का प्रसार करें:<br/>\(1(4 - 1) - c(4c - 1) + 1(c - 1) = 3 - 4c^2 + c + c - 1 = 2 + 2c - 4c^2 = 2\)<br/>\(2c(1 - 2c) = 0\)<br/>चूँकि \(c \neq 0\), हमें \(c = \frac{1}{2}\) प्राप्त होता है।<br/><br/>अब \(|3\vec{u} + 5\vec{v}|\) की गणना करें:<br/>\(|3\vec{u} + 5\vec{v}|^2 = 9(1) + 25(1) + 30\left(\frac{1}{2}\right) = 9 + 25 + 15 = 49\)<br/>\(|3\vec{u} + 5\vec{v}| = \sqrt{49} = 7\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(c = \frac{1}{2}\) (कोण \(60^\circ\)) के साथ, सदिश \(\sqrt{2}\) आयतन का एक मान्य 3D समांतरषट्फलक बनाते हैं। \(|3\vec{u} + 5\vec{v}|\) का मान \(7\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

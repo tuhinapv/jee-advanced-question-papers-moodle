@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q01 - Principal argument properties and loci in complex plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a non-zero complex number \(z\), let \(\arg(z)\) denote the principal argument with \(-\pi &lt; \arg(z) \leq \pi\). Then, which of the following statement(s) is (are) FALSE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The principal argument \(\arg(z)\) lies in \((-\pi, \pi]\), with a branch cut along the negative real axis where \(\arg(x + i0^+) = \pi\) and \(\arg(x + i0^-) = -\pi\) for \(x &lt; 0\).</p>
+<p><strong>Step 2: Evaluation of Each Statement</strong><br/>1) For \(z = -1 - i\), which lies in the third quadrant, \(\arg(-1 - i) = -\pi + \frac{\pi}{4} = -\frac{3\pi}{4} \neq \frac{\pi}{4}\). Hence, the first statement is FALSE.<br/>2) For \(f(t) = \arg(-1 + it)\), we have \(f(0) = \arg(-1) = \pi\), whereas \(\lim_{t \to 0^-} \arg(-1 + it) = -\pi \neq f(0)\). Thus \(f\) is discontinuous at \(t = 0\), making the second statement FALSE.<br/>3) Because \(\frac{z_1}{z_2} = \frac{|z_1|}{|z_2|}e^{i(\arg(z_1) - \arg(z_2))}\), the principal argument \(\arg(z_1/z_2)\) differs from \(\arg(z_1) - \arg(z_2)\) by an integer multiple of \(2\pi\), so the third statement is TRUE.<br/>4) The condition \(\arg\left(\frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)}\right) = \pi\) implies that the cross-ratio is a negative real number, so \(z, z_1, z_2, z_3\) are concyclic (or collinear only when \(z_1, z_2, z_3\) are collinear). In general, \(z\) lies on an arc of a circle rather than a straight line, making the fourth statement FALSE.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the FALSE statements are \(\arg(-1 - i) = \frac{\pi}{4}\), continuity of \(f(t) = \arg(-1 + it)\) on \(\mathbb{R}\), and that the cross-ratio locus lies on a straight line.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\arg(-1 - i) = \frac{\pi}{4}\), where \(i = \sqrt{-1}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>The function \(f: \mathbb{R} \to (-\pi, \pi]\), defined by \(f(t) = \arg(-1 + it)\) for all \(t \in \mathbb{R}\), is continuous at all points of \(\mathbb{R}\), where \(i = \sqrt{-1}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>For any two non-zero complex numbers \(z_1\) and \(z_2\), \(\arg\left(\frac{z_1}{z_2}\right) - \arg(z_1) + \arg(z_2)\) is an integer multiple of \(2\pi\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>For any three given distinct complex numbers \(z_1\), \(z_2\) and \(z_3\), the locus of the point \(z\) satisfying the condition \(\arg\left(\frac{(z - z_1)(z_2 - z_3)}{(z - z_3)(z_2 - z_1)}\right) = \pi\), lies on a straight line</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q02 - Properties of triangle PQR with given sides and angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(PQR\), let \(\angle PQR = 30^\circ\) and the sides \(PQ\) and \(QR\) have lengths \(10\sqrt{3}\) and \(10\), respectively. Then, which of the following statement(s) is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), \(\angle Q = 30^\circ\), \(PQ = 10\sqrt{3}\), and \(QR = 10\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean triangle geometry with area \(\Delta\), semiperimeter \(s\), inradius \(r = \frac{\Delta}{s}\), and circumradius \(R = \frac{PR}{2\sin Q}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Law of cosines: \(PR^2 = PQ^2 + QR^2 - 2(PQ)(QR)\cos Q\). Area: \(\Delta = \frac{1}{2}(PQ)(QR)\sin Q\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>By the law of cosines, \(PR^2 = (10\sqrt{3})^2 + 10^2 - 2(10\sqrt{3})(10)\cos 30^\circ = 300 + 100 - 300 = 100\), so \(PR = 10\). Since \(PR = QR = 10\), \(\triangle PQR\) is isosceles with \(\angle QPR = \angle PQR = 30^\circ\) and \(\angle QRP = 180^\circ - 60^\circ = 120^\circ\). The area is \(\Delta = \frac{1}{2}(10\sqrt{3})(10)\sin 30^\circ = 25\sqrt{3}\). The semiperimeter is \(s = \frac{10 + 10 + 10\sqrt{3}}{2} = 10 + 5\sqrt{3}\), so the inradius is \(r = \frac{25\sqrt{3}}{10 + 5\sqrt{3}} = \frac{5\sqrt{3}}{2 + \sqrt{3}} = 5\sqrt{3}(2 - \sqrt{3}) = 10\sqrt{3} - 15\). The circumradius is \(R = \frac{PR}{2\sin 30^\circ} = \frac{10}{1} = 10\), so the area of the circumcircle is \(\pi R^2 = 100\pi\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All triangle invariants are consistent. Therefore, the true statements are: area is \(25\sqrt{3}\) and \(\angle QRP = 120^\circ\); inradius is \(10\sqrt{3} - 15\); and area of circumcircle is \(100\pi\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\angle QPR = 45^\circ\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>The area of the triangle \(PQR\) is \(25\sqrt{3}\) and \(\angle QRP = 120^\circ\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>The radius of the incircle of the triangle \(PQR\) is \(10\sqrt{3} - 15\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>The area of the circumcircle of the triangle \(PQR\) is \(100\pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q03 - Planes, line of intersection, and distance in 3D geometry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P_1: 2x + y - z = 3\) and \(P_2: x + 2y + z = 2\) be two planes. Then, which of the following statement(s) is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Plane \(P_1: 2x + y - z = 3\) with normal \(\vec{n}_1 = (2, 1, -1)\), and plane \(P_2: x + 2y + z = 2\) with normal \(\vec{n}_2 = (1, 2, 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The acute angle \(\theta\) between two planes satisfies \(\cos\theta = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}\). The direction of the line of intersection is parallel to \(\vec{n}_1 \times \vec{n}_2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance of point \((x_0, y_0, z_0)\) from plane \(ax + by + cz + d = 0\) is \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1) Direction of the line of intersection: \(\vec{n}_1 \times \vec{n}_2 = (1 - (-2),\,-1 - 2,\,4 - 1) = (3, -3, 3)\), which is proportional to \((1, -1, 1)\), not \((1, 2, -1)\).<br/>2) Rewriting the given line \(\frac{3x - 4}{9} = \frac{1 - 3y}{9} = \frac{z}{3}\) in symmetric form gives \(\frac{x - 4/3}{3} = \frac{y - 1/3}{-3} = \frac{z}{3}\), which has direction \((3, -3, 3) \parallel (1, -1, 1)\); hence it is parallel, not perpendicular, to the line of intersection.<br/>3) Acute angle between \(P_1\) and \(P_2\): \(\cos\theta = \frac{|2(1) + 1(2) + (-1)(1)|}{\sqrt{2^2 + 1^2 + (-1)^2}\sqrt{1^2 + 2^2 + 1^2}} = \frac{3}{\sqrt{6}\sqrt{6}} = \frac{1}{2}\), so \(\theta = 60^\circ\).<br/>4) Plane \(P_3\) passing through \((4, 2, -2)\) with normal \((1, -1, 1)\) has equation \(1(x - 4) - 1(y - 2) + 1(z + 2) = 0 \implies x - y + z = 0\). The distance of \((2, 1, 1)\) from \(P_3\) is \(\frac{|2 - 1 + 1|}{\sqrt{1^2 + (-1)^2 + 1^2}} = \frac{2}{\sqrt{3}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are that the acute angle between \(P_1\) and \(P_2\) is \(60^\circ\), and the distance of \((2, 1, 1)\) from \(P_3\) is \(\frac{2}{\sqrt{3}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The line of intersection of \(P_1\) and \(P_2\) has direction ratios \(1, 2, -1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The line \(\frac{3x - 4}{9} = \frac{1 - 3y}{9} = \frac{z}{3}\) is perpendicular to the line of intersection of \(P_1\) and \(P_2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The acute angle between \(P_1\) and \(P_2\) is \(60^\circ\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(P_3\) is the plane passing through the point \((4, 2, -2)\) and perpendicular to the line of intersection of \(P_1\) and \(P_2\), then the distance of the point \((2, 1, 1)\) from the plane \(P_3\) is \(\frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q04 - Bounded twice-differentiable function with energy condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For every twice differentiable function \(f: \mathbb{R} \to [-2, 2]\) with \((f(0))^2 + (f'(0))^2 = 85\), which of the following statement(s) is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to [-2, 2]\) is twice differentiable, so \(|f(x)| \le 2\) for all \(x \in \mathbb{R}\), and \((f(0))^2 + (f'(0))^2 = 85\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f\) and \(f'\) are continuous on \(\mathbb{R}\), and \(f\) is differentiable on every closed interval.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lagrange's Mean Value Theorem (LMVT) and the Extreme Value Theorem for the auxiliary function \(g(x) = (f(x))^2 + (f'(x))^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1) Since \((f(0))^2 \le 4\), \((f'(0))^2 = 85 - (f(0))^2 \ge 81\), so \(|f'(0)| \ge 9 &gt; 0\). By continuity of \(f'\), there exists an open interval \((r, s)\) containing \(0\) on which \(f'(x)\) has constant non-zero sign, so \(f\) is strictly monotonic and hence one-one on \((r, s)\).<br/>2) Applying LMVT on \([-4, 0]\), there exists \(x_0 \in (-4, 0)\) such that \(|f'(x_0)| = \left|\frac{f(0) - f(-4)}{4}\right| \le \frac{|f(0)| + |f(-4)|}{4} \le \frac{2 + 2}{4} = 1\).<br/>3) Taking \(f(x) = 2\sin\left(\frac{\sqrt{85}}{2}x\right)\) satisfies all hypotheses, yet \(\lim_{x \to \infty} f(x)\) does not exist, so \(\lim_{x \to \infty} f(x) = 1\) need not hold.<br/>4) Let \(g(x) = (f(x))^2 + (f'(x))^2\). By LMVT on \([-4, 0]\) and \([0, 4]\), there exist \(x_1 \in (-4, 0)\) and \(x_2 \in (0, 4)\) with \(|f'(x_1)| \le 1\) and \(|f'(x_2)| \le 1\), so \(g(x_1) \le 4 + 1 = 5\) and \(g(x_2) \le 5\). Since \(g(0) = 85 &gt; 5\), \(g\) attains its maximum on \([x_1, x_2]\) at an interior point \(\alpha \in (x_1, x_2) \subset (-4, 4)\). At \(\alpha\), \(g(\alpha) \ge 85\) implies \((f'(\alpha))^2 \ge 81 \implies f'(\alpha) \neq 0\), and \(g'(\alpha) = 2f'(\alpha)(f(\alpha) + f''(\alpha)) = 0 \implies f(\alpha) + f''(\alpha) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are: there exists \((r, s)\) on which \(f\) is one-one; there exists \(x_0 \in (-4, 0)\) with \(|f'(x_0)| \le 1\); and there exists \(\alpha \in (-4, 4)\) with \(f(\alpha) + f''(\alpha) = 0\) and \(f'(\alpha) \neq 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>There exist \(r, s \in \mathbb{R}\), where \(r &lt; s\), such that \(f\) is one-one on the open interval \((r, s)\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>There exists \(x_0 \in (-4, 0)\) such that \(|f'(x_0)| \leq 1\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\lim_{x \to \infty} f(x) = 1\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>There exists \(\alpha \in (-4, 4)\) such that \(f(\alpha) + f''(\alpha) = 0\) and \(f'(\alpha) \neq 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q05 - Coupled differential equation for f(x) and g(x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be two non-constant differentiable functions. If</p><p>\[f'(x) = \left(e^{(f(x) - g(x))}\right)g'(x) \text{ for all } x \in \mathbb{R},\]</p><p>and \(f(1) = g(2) = 1\), then which of the following statement(s) is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f'(x) = e^{f(x) - g(x)} g'(x)\) for all \(x \in \mathbb{R}\), with \(f(1) = 1\) and \(g(2) = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f\) and \(g\) are differentiable on \(\mathbb{R}\), and \(e^u &gt; 0\) for all \(u \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Separation of exponentials and direct integration: \(\int e^{-f(x)} f'(x)\,dx = -e^{-f(x)} + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying both sides by \(e^{-f(x)}\) gives \(e^{-f(x)} f'(x) = e^{-g(x)} g'(x)\). Integrating with respect to \(x\) yields \(-e^{-f(x)} = -e^{-g(x)} + C\), or \(e^{-g(x)} - e^{-f(x)} = C\) for a constant \(C\). Evaluating at \(x = 1\) (using \(f(1) = 1\)) gives \(e^{-g(1)} - e^{-1} = C\). Evaluating at \(x = 2\) (using \(g(2) = 1\)) gives \(e^{-1} - e^{-f(2)} = C\). Equating the two expressions for \(C\) yields \(e^{-g(1)} + e^{-f(2)} = \frac{2}{e}\). Since \(e^{-g(1)} &gt; 0\) and \(e^{-f(2)} &gt; 0\), both terms are strictly less than \(\frac{2}{e} = e^{-(1 - \log_e 2)}\). Because \(e^{-u}\) is strictly decreasing, \(e^{-f(2)} &lt; e^{-(1 - \log_e 2)} \implies f(2) &gt; 1 - \log_e 2\), and \(e^{-g(1)} &lt; e^{-(1 - \log_e 2)} \implies g(1) &gt; 1 - \log_e 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are \(f(2) &gt; 1 - \log_e 2\) and \(g(1) &gt; 1 - \log_e 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(f(2) &lt; 1 - \log_e 2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(2) &gt; 1 - \log_e 2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(g(1) &gt; 1 - \log_e 2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(g(1) &lt; 1 - \log_e 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q06 - Integral equation and area bounded by curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f:[0, \infty) \to \mathbb{R}\) be a continuous function such that</p><p>\[f(x) = 1 - 2x + \int_0^x e^{x - t}f(t)\,dt\]</p><p>for all \(x \in [0, \infty)\). Then, which of the following statement(s) is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = 1 - 2x + e^x \int_0^x e^{-t}f(t)\,dt\) for \(x \ge 0\), with \(f\) continuous on \([0, \infty)\). At \(x = 0\), \(f(0) = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(f\) is continuous, the integral \(e^x \int_0^x e^{-t}f(t)\,dt\) is differentiable, so \(f\) is differentiable on \([0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental Theorem of Calculus and integrating factor for first-order linear differential equations.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating with respect to \(x\) gives \(f'(x) = -2 + e^x\int_0^x e^{-t}f(t)\,dt + f(x) = -2 + (f(x) - 1 + 2x) + f(x) = 2f(x) + 2x - 3\), so \(f'(x) - 2f(x) = 2x - 3\). Multiplying by the integrating factor \(e^{-2x}\) gives \(\frac{d}{dx}\left(f(x)e^{-2x}\right) = (2x - 3)e^{-2x}\). Integrating yields \(f(x)e^{-2x} = (1 - x)e^{-2x} + C\). Using \(f(0) = 1\) gives \(C = 0\), so \(f(x) = 1 - x\). At \(x = 1\), \(f(1) = 0 \neq 2\); at \(x = 2\), \(f(2) = -1\), so \((2, -1)\) lies on the curve. For \(x \in [0, 1]\), \(\sqrt{1 - x^2} \ge 1 - x\), so the area of the region \(\{(x, y) \in [0, 1] \times \mathbb{R} : 1 - x \le y \le \sqrt{1 - x^2}\}\) is \(\int_0^1 \sqrt{1 - x^2}\,dx - \int_0^1 (1 - x)\,dx = \frac{\pi}{4} - \frac{1}{2} = \frac{\pi - 2}{4}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statements are that \(y = f(x)\) passes through \((2, -1)\) and the area of the region is \(\frac{\pi - 2}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The curve \(y = f(x)\) passes through the point \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The curve \(y = f(x)\) passes through the point \((2, -1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) \in [0, 1] \times \mathbb{R} : f(x) \leq y \leq \sqrt{1 - x^2}\}\) is \(\frac{\pi - 2}{4}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) \in [0, 1] \times \mathbb{R} : f(x) \leq y \leq \sqrt{1 - x^2}\}\) is \(\frac{\pi - 1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q07 - Logarithmic and exponential numerical evaluation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of</p><p>\[\left((\log_2 9)^2\right)^{\frac{1}{\log_2(\log_2 9)}} \times (\sqrt{7})^{\frac{1}{\log_4 7}}\]</p><p>is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Evaluate the expression \(\left((\log_2 9)^2\right)^{\frac{1}{\log_2(\log_2 9)}} \times (\sqrt{7})^{\frac{1}{\log_4 7}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All logarithms are well-defined with positive arguments not equal to \(1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Change of base identity: \(\frac{1}{\log_a b} = \log_b a\), and \(a^{\log_a c} = c\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = \log_2 9\). The first factor becomes \((u^2)^{\frac{1}{\log_2 u}} = u^{2\log_u 2} = (u^{\log_u 2})^2 = 2^2 = 4\). For the second factor, \((\sqrt{7})^{\frac{1}{\log_4 7}} = 7^{\frac{1}{2}\log_7 4} = (7^{\log_7 4})^{1/2} = 4^{1/2} = 2\). Multiplying the two factors gives \(4 \times 2 = 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The value of the expression is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q08 - Five-digit numbers divisible by 4 with repetition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of \(5\) digit numbers which are divisible by \(4\), with digits from the set \(\{1, 2, 3, 4, 5\}\) and the repetition of digits is allowed, is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Form \(5\)-digit numbers divisible by \(4\) using digits from \(\{1, 2, 3, 4, 5\}\) with repetition allowed.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A positive integer is divisible by \(4\) if and only if the \(2\)-digit number formed by its last two digits (tens and units places) is divisible by \(4\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental principle of counting (multiplication rule).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The first three digits (ten-thousands, thousands, and hundreds places) can each be chosen independently in \(5\) ways, giving \(5 \times 5 \times 5 = 125\) ways. Using digits from \(\{1, 2, 3, 4, 5\}\), the \(2\)-digit endings divisible by \(4\) are \(12, 24, 32, 44, 52\), which gives \(5\) valid choices for the last two digits. Total number of \(5\)-digit numbers \(= 125 \times 5 = 625\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Out of \(5^5 = 3125\) total numbers, exactly \(\frac{5}{25} = \frac{1}{5}\) are divisible by \(4\), giving \(625\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>625</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q09 - Cardinality of union of two arithmetic progressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be the set consisting of the first \(2018\) terms of the arithmetic progression \(1, 6, 11, \ldots\), and \(Y\) be the set consisting of the first \(2018\) terms of the arithmetic progression \(9, 16, 23, \ldots\) Then, the number of elements in the set \(X \cup Y\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Set \(X\) has \(2018\) terms of the AP \(1, 6, 11, \ldots\) (common difference \(d_1 = 5\)), and set \(Y\) has \(2018\) terms of the AP \(9, 16, 23, \ldots\) (common difference \(d_2 = 7\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(n(X \cup Y) = n(X) + n(Y) - n(X \cap Y)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>General term of an AP: \(t_n = a + (n - 1)d\). Common terms of two APs form an AP with common difference \(\text{lcm}(d_1, d_2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The largest term in \(X\) is \(1 + 2017 \times 5 = 10086\), and the largest term in \(Y\) is \(9 + 2017 \times 7 = 14128\). By inspection, the first common term in both progressions is \(16\). The common difference of \(X \cap Y\) is \(\text{lcm}(5, 7) = 35\), so the \(k\)-th common term is \(16 + (k - 1)35\). Since every common term must not exceed \(\min(10086, 14128) = 10086\), we have \(16 + 35(k - 1) \le 10086 \implies 35(k - 1) \le 10070 \implies k - 1 \le \lfloor 287.71 \rfloor = 287\), so \(k = 288\). Thus \(n(X \cap Y) = 288\), and \(n(X \cup Y) = 2018 + 2018 - 288 = 3748\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(16 + 287 \times 35 = 10061 \le 10086\) and \(16 + 288 \times 35 = 10096 &gt; 10086\). Therefore, the number of elements in \(X \cup Y\) is \(3748\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3748</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q10 - Number of real solutions of inverse trigonometric series equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of real solutions of the equation</p><p>\[\sin^{-1}\left(\sum_{i=1}^{\infty} x^{i+1} - x\sum_{i=1}^{\infty}\left(\frac{x}{2}\right)^i\right) = \frac{\pi}{2} - \cos^{-1}\left(\sum_{i=1}^{\infty}\left(-\frac{x}{2}\right)^i - \sum_{i=1}^{\infty}(-x)^i\right)\]</p><p>lying in the interval \(\left(-\frac{1}{2}, \frac{1}{2}\right)\) is ____.</p><p>(Here, the inverse trigonometric functions \(\sin^{-1}x\) and \(\cos^{-1}x\) assume values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \([0, \pi]\), respectively.)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We seek real solutions \(x \in \left(-\frac{1}{2}, \frac{1}{2}\right)\) of the given equation involving infinite geometric series and inverse trigonometric functions.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(|x| &lt; \frac{1}{2}\), all four infinite geometric series converge absolutely. Also, \(\frac{\pi}{2} - \cos^{-1} u = \sin^{-1} u\) for all \(u \in [-1, 1]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of an infinite geometric series: \(\sum_{i=1}^\infty r^i = \frac{r}{1 - r}\) for \(|r| &lt; 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the left-hand argument \(A(x)\): \(\sum_{i=1}^\infty x^{i+1} - x\sum_{i=1}^\infty \left(\frac{x}{2}\right)^i = \frac{x^2}{1 - x} - \frac{x^2/2}{1 - x/2} = \frac{x^2}{1 - x} - \frac{x^2}{2 - x} = \frac{x^2}{(1 - x)(2 - x)}\). Evaluating the right-hand argument \(B(x)\): \(\sum_{i=1}^\infty \left(-\frac{x}{2}\right)^i - \sum_{i=1}^\infty (-x)^i = \frac{-x/2}{1 + x/2} - \frac{-x}{1 + x} = \frac{x}{1 + x} - \frac{x}{2 + x} = \frac{x}{(1 + x)(2 + x)}\). Since \(|x| &lt; \frac{1}{2}\), both \(A(x), B(x) \in [-1, 1]\), so \(\sin^{-1} A(x) = \sin^{-1} B(x) \iff A(x) = B(x)\). Clearly \(x = 0\) is a solution. For \(x \neq 0\), \(\frac{x}{(1 - x)(2 - x)} = \frac{1}{(1 + x)(2 + x)} \implies x(x^2 + 3x + 2) = x^2 - 3x + 2 \implies x^3 + 2x^2 + 5x - 2 = 0\). Let \(g(x) = x^3 + 2x^2 + 5x - 2\). Since \(g'(x) = 3x^2 + 4x + 5 &gt; 0\) everywhere, \(g\) is strictly increasing. As \(g(0) = -2 &lt; 0\) and \(g\left(\frac{1}{2}\right) = \frac{1}{8} + \frac{1}{2} + \frac{5}{2} - 2 = \frac{9}{8} &gt; 0\), \(g(x) = 0\) has a unique root in \(\left(0, \frac{1}{2}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, there are exactly \(2\) real solutions in \(\left(-\frac{1}{2}, \frac{1}{2}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q11 - Limit of product via Riemann sum and greatest integer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For each positive integer \(n\), let</p><p>\[y_n = \frac{1}{n}\big((n+1)(n+2)\cdots(n+n)\big)^{\frac{1}{n}}.\]</p><p>For \(x \in \mathbb{R}\), let \([x]\) be the greatest integer less than or equal to \(x\). If \(\lim_{n\to\infty} y_n = L\), then the value of \([L]\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y_n = \frac{1}{n}\big((n+1)(n+2)\cdots(2n)\big)^{1/n}\) for \(n \in \mathbb{Z}^+\), and \(L = \lim_{n\to\infty} y_n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y_n &gt; 0\), we may take natural logarithms and convert the limit of the sum into a definite integral.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Riemann sum limit: \(\lim_{n\to\infty} \frac{1}{n}\sum_{k=1}^n f\left(\frac{k}{n}\right) = \int_0^1 f(x)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting \(y_n\) gives \(y_n = \left(\prod_{k=1}^n \left(1 + \frac{k}{n}\right)\right)^{1/n}\). Taking logarithms: \(\ln y_n = \frac{1}{n}\sum_{k=1}^n \ln\left(1 + \frac{k}{n}\right)\). As \(n \to \infty\), \(\ln L = \int_0^1 \ln(1 + x)\,dx = \big[(1 + x)\ln(1 + x) - (1 + x)\big]_0^1 = (2\ln 2 - 2) - (0 - 1) = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right)\). Therefore, \(L = \frac{4}{e}\). Since \(e \approx 2.718\), \(1 &lt; \frac{4}{e} &lt; 2\), so \([L] = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(L \approx 1.4715\), so the greatest integer \([L]\) is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q12 - Vector inclination angle in orthonormal basis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors such that \(\vec{a} \cdot \vec{b} = 0\). For some \(x, y \in \mathbb{R}\), let \(\vec{c} = x\vec{a} + y\vec{b} + (\vec{a} \times \vec{b})\). If \(|\vec{c}| = 2\) and the vector \(\vec{c}\) is inclined at the same angle \(\alpha\) to both \(\vec{a}\) and \(\vec{b}\), then the value of \(8\cos^2\alpha\) is _____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{a}| = |\vec{b}| = 1\), \(\vec{a} \cdot \vec{b} = 0\), \(\vec{c} = x\vec{a} + y\vec{b} + (\vec{a} \times \vec{b})\) with \(|\vec{c}| = 2\), and \(\vec{c}\) makes the same angle \(\alpha\) with both \(\vec{a}\) and \(\vec{b}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{a}\) and \(\vec{b}\) are orthogonal unit vectors, \(\{\vec{a}, \vec{b}, \vec{a} \times \vec{b}\}\) forms a mutually orthogonal set of unit vectors.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\cos\alpha = \frac{\vec{c} \cdot \vec{a}}{|\vec{c}||\vec{a}|} = \frac{\vec{c} \cdot \vec{b}}{|\vec{c}||\vec{b}|}\), and \(|\vec{c}|^2 = x^2 + y^2 + |\vec{a} \times \vec{b}|^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking dot products gives \(\vec{c} \cdot \vec{a} = x\) and \(\vec{c} \cdot \vec{b} = y\). Thus \(\cos\alpha = \frac{x}{2} = \frac{y}{2}\), which gives \(x = y = 2\cos\alpha\). Since \(|\vec{a} \times \vec{b}| = 1\), the squared magnitude condition \(|\vec{c}|^2 = 4\) yields \(x^2 + y^2 + 1 = 4 \implies 2(4\cos^2\alpha) + 1 = 4 \implies 8\cos^2\alpha = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(\cos^2\alpha = \frac{3}{8} \le 1\), which is valid. Thus, \(8\cos^2\alpha = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q13 - Trigonometric equation with given sum of two roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be three non-zero real numbers such that the equation</p><p>\[\sqrt{3}a\cos x + 2b\sin x = c, \quad x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right],\]</p><p>has two distinct real roots \(\alpha\) and \(\beta\) with \(\alpha + \beta = \frac{\pi}{3}\). Then, the value of \(\frac{b}{a}\) is _____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\sqrt{3}a\cos x + 2b\sin x = c\) has two distinct roots \(\alpha, \beta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) satisfying \(\alpha + \beta = \frac{\pi}{3}\), with \(a, b, c \neq 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(\sqrt{3}a\cos x + 2b\sin x\) in phase-shifted cosine form \(R\cos(x - \phi)\) where \(R = \sqrt{3a^2 + 4b^2}\) and \(\tan\phi = \frac{2b}{\sqrt{3}a}\) with \(\phi \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Symmetry of \(\cos(x - \phi) = \frac{c}{R}\): two distinct roots in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) are symmetric about \(x = \phi\), so \(\frac{\alpha + \beta}{2} = \phi\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\alpha + \beta = \frac{\pi}{3}\), we have \(\phi = \frac{\alpha + \beta}{2} = \frac{\pi}{6}\). Therefore, \(\tan\frac{\pi}{6} = \frac{2b}{\sqrt{3}a} \implies \frac{1}{\sqrt{3}} = \frac{2b}{\sqrt{3}a} \implies \frac{b}{a} = \frac{1}{2} = 0.5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(b = \frac{a}{2}\) gives \(\sqrt{3}a\cos x + a\sin x = 2a\cos\left(x - \frac{\pi}{6}\right) = c\), whose two roots in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) satisfy \(\alpha + \beta = \frac{\pi}{3}\). Thus, \(\frac{b}{a} = 0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q14 - Area between triangle side and power curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A farmer \(F_1\) has a land in the shape of a triangle with vertices at \(P(0,0)\), \(Q(1,1)\) and \(R(2,0)\). From this land, a neighbouring farmer \(F_2\) takes away the region which lies between the side \(PQ\) and a curve of the form \(y = x^n\) (\(n &gt; 1\)). If the area of the region taken away by the farmer \(F_2\) is exactly \(30\%\) of the area of \(\Delta PQR\), then the value of \(n\) is _____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\Delta PQR\) has vertices \(P(0,0)\), \(Q(1,1)\), and \(R(2,0)\). The region taken away lies between segment \(PQ\) (\(y = x\) for \(x \in [0, 1]\)) and \(y = x^n\) (\(n &gt; 1\)), and its area is \(30\%\) of the area of \(\Delta PQR\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [0, 1]\) and \(n &gt; 1\), \(x \ge x^n\), so the curve \(y = x^n\) lies below \(PQ\) and inside \(\Delta PQR\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area of \(\Delta PQR\): \(\frac{1}{2} \times \text{base} \times \text{height}\). Area between two curves: \(\int_0^1 (x - x^n)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The base \(PR\) has length \(2\) and height from \(Q(1,1)\) is \(1\), so \(\text{Area}(\Delta PQR) = \frac{1}{2}(2)(1) = 1\). The area taken away is \(\int_0^1 (x - x^n)\,dx = \left[\frac{x^2}{2} - \frac{x^{n+1}}{n+1}\right]_0^1 = \frac{1}{2} - \frac{1}{n+1}\). Setting this equal to \(30\%\) of \(1\): \(\frac{1}{2} - \frac{1}{n+1} = 0.3 \implies \frac{1}{n+1} = 0.2 = \frac{1}{5} \implies n + 1 = 5 \implies n = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(n = 4\), \(\int_0^1 (x - x^4)\,dx = \frac{1}{2} - \frac{1}{5} = 0.3\), which is \(30\%\) of \(1\). Thus, \(n = 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

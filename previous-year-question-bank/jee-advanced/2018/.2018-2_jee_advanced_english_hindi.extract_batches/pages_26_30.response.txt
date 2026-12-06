@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION1_Q06 - Limit and properties of twice differentiable function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: (0, \pi) \to \mathbb{R}\) be a twice differentiable function such that</p>
+\[
+\lim_{t \to x} \frac{f(x) \sin t - f(t) \sin x}{t - x} = \sin^2 x \text{ for all } x \in (0, \pi).
+\]
+<p>If \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\), then which of the following statement(s) is (are) TRUE?</p>
+<hr/>
+<p>माना \(f: (0, \pi) \to \mathbb{R}\) एक दो बार अवकलनीय फलन है जो कि सभी \(x \in (0, \pi)\) के लिए</p>
+\[
+\lim_{t \to x} \frac{f(x) \sin t - f(t) \sin x}{t - x} = \sin^2 x
+\]
+<p>को संतुष्ट करता है। यदि \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\) है, तो निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a twice differentiable function \(f: (0, \pi) \to \mathbb{R}\) satisfying \(\lim_{t \to x} \frac{f(x) \sin t - f(t) \sin x}{t - x} = \sin^2 x\) for all \(x \in (0, \pi)\), and the initial condition \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0, \pi)\), we have \(\sin x &gt; 0\) throughout the domain, which allows division by \(\sin^2 x\) without division by zero. The limit is taken with respect to \(t\) while \(x\) is treated as a fixed parameter.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. L'Hôpital's rule (or definition of derivative) for \(0/0\) indeterminate forms.<br/>2. Quotient rule for differentiation: \(\frac{d}{dx}\left(\frac{f(x)}{\sin x}\right) = \frac{f'(x)\sin x - f(x)\cos x}{\sin^2 x}\).<br/>3. Standard inequality \(\sin x &gt; x - \frac{x^3}{6}\) for all \(x &gt; 0\).<br/>4. Intermediate Value Theorem for continuous functions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the limit as \(t \to x\) using L'Hôpital's rule with respect to \(t\):<br/>\[
+\lim_{t \to x} \frac{f(x) \cos t - f'(t) \sin x}{1} = f(x)\cos x - f'(x)\sin x = \sin^2 x.
+\]
+Dividing both sides by \(\sin^2 x &gt; 0\):<br/>\[
+\frac{f(x)\cos x - f'(x)\sin x}{\sin^2 x} = 1 \implies -\frac{d}{dx}\left(\frac{f(x)}{\sin x}\right) = 1.
+\]
+Integrating both sides with respect to \(x\):<br/>\[
+\frac{f(x)}{\sin x} = -x + C \implies f(x) = (-x + C)\sin x.
+\]
+Using \(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\):<br/>\[
+\left(-\frac{\pi}{6} + C\right)\sin\left(\frac{\pi}{6}\right) = -\frac{\pi}{12} \implies \left(-\frac{\pi}{6} + C\right)\frac{1}{2} = -\frac{\pi}{12} \implies C = 0.
+\]
+Thus, \(f(x) = -x\sin x\) for all \(x \in (0, \pi)\).<br/>Now evaluate the four properties:<br/>- At \(x = \frac{\pi}{4}\), \(f\left(\frac{\pi}{4}\right) = -\frac{\pi}{4}\sin\left(\frac{\pi}{4}\right) = -\frac{\pi}{4\sqrt{2}}\), which is negative, not \(\frac{\pi}{4\sqrt{2}}\).<br/>- For \(x \in (0, \pi)\), since \(\sin x &gt; x - \frac{x^3}{6}\) and \(-x &lt; 0\), multiplying by \(-x\) reverses the inequality: \(f(x) = -x\sin x &lt; -x\left(x - \frac{x^3}{6}\right) = \frac{x^4}{6} - x^2\).<br/>- Differentiating \(f(x)\), we get \(f'(x) = -\sin x - x\cos x\). At \(x = \frac{\pi}{2}\), \(f'\left(\frac{\pi}{2}\right) = -1 &lt; 0\), and as \(x \to \pi^-\), \(f'(x) \to \pi &gt; 0\). Since \(f'(x)\) is continuous on \((0, \pi)\), by the Intermediate Value Theorem there exists \(\alpha \in \left(\frac{\pi}{2}, \pi\right) \subset (0, \pi)\) such that \(f'(\alpha) = 0\).<br/>- Differentiating again, \(f''(x) = -2\cos x + x\sin x = -2\cos x - f(x)\), so \(f''(x) + f(x) = -2\cos x\). At \(x = \frac{\pi}{2}\), \(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = -2\cos\left(\frac{\pi}{2}\right) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(f(x) = -x\sin x\) in the original limit confirms \(f(x)\cos x - f'(x)\sin x = -x\sin x\cos x - (-\sin x - x\cos x)\sin x = \sin^2 x\). Therefore, the true statements are: \(f(x) &lt; \frac{x^4}{6} - x^2\) for all \(x \in (0, \pi)\), there exists \(\alpha \in (0, \pi)\) such that \(f'(\alpha) = 0\), and \(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = 0\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें एक दो बार अवकलनीय फलन \(f: (0, \pi) \to \mathbb{R}\) दिया गया है जो सभी \(x \in (0, \pi)\) के लिए \(\lim_{t \to x} \frac{f(x) \sin t - f(t) \sin x}{t - x} = \sin^2 x\) तथा प्रारंभिक शर्त \(f\\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\) को संतुष्ट करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(x \in (0, \pi)\), इसलिए पूरे प्रांत में \(\sin x &gt; 0\) है, जिससे शून्य से विभाजन के बिना \(\sin^2 x\) से भाग दिया जा सकता है। सीमा \(t\) के सापेक्ष ली गई है जबकि \(x\) को एक स्थिर प्राचल माना गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(0/0\) अनिर्धार्य रूपों के लिए ल'हॉस्पिटल (L'Hôpital) नियम (या अवकलज की परिभाषा)।<br/>2. अवकलन का भागफल नियम: \(\frac{d}{dx}\left(\frac{f(x)}{\sin x}\right) = \frac{f'(x)\sin x - f(x)\cos x}{\sin^2 x}\)।<br/>3. सभी \(x &gt; 0\) के लिए मानक असमिका \(\sin x &gt; x - \frac{x^3}{6}\)।<br/>4. संतत फलनों के लिए मध्यवर्ती मान प्रमेय।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(t\) के सापेक्ष ल'हॉस्पिटल नियम का उपयोग करके \(t \to x\) पर सीमा का मान निकालने पर:<br/>\[
+\lim_{t \to x} \frac{f(x) \cos t - f'(t) \sin x}{1} = f(x)\cos x - f'(x)\sin x = \sin^2 x.
+\]
+दोनों पक्षों को \(\sin^2 x &gt; 0\) से भाग देने पर:<br/>\[
+\frac{f(x)\cos x - f'(x)\sin x}{\sin^2 x} = 1 \implies -\frac{d}{dx}\left(\frac{f(x)}{\sin x}\right) = 1.
+\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:<br/>\[
+\frac{f(x)}{\sin x} = -x + C \implies f(x) = (-x + C)\sin x.
+\]
+\(f\left(\frac{\pi}{6}\right) = -\frac{\pi}{12}\) का उपयोग करने पर:<br/>\[
+\left(-\frac{\pi}{6} + C\right)\sin\left(\frac{\pi}{6}\right) = -\frac{\pi}{12} \implies \left(-\frac{\pi}{6} + C\right)\frac{1}{2} = -\frac{\pi}{12} \implies C = 0.
+\]
+अतः सभी \(x \in (0, \pi)\) के लिए \(f(x) = -x\sin x\) है।<br/>अब चारों गुणधर्मों का मूल्यांकन करते हैं:<br/>- \(x = \frac{\pi}{4}\) पर, \(f\left(\frac{\pi}{4}\right) = -\frac{\pi}{4}\sin\left(\frac{\pi}{4}\right) = -\frac{\pi}{4\sqrt{2}}\), जो ऋणात्मक है, न कि \(\frac{\pi}{4\sqrt{2}}\)।<br/>- \(x \in (0, \pi)\) के लिए, चूँकि \(\sin x &gt; x - \frac{x^3}{6}\) और \(-x &lt; 0\), अतः \(-x\) से गुणा करने पर असमिका का चिह्न उलट जाता है: \(f(x) = -x\sin x &lt; -x\left(x - \frac{x^3}{6}\right) = \frac{x^4}{6} - x^2\)।<br/>- \(f(x)\) का अवकलन करने पर \(f'(x) = -\sin x - x\cos x\) प्राप्त होता है। \(x = \frac{\pi}{2}\) पर, \(f'\left(\frac{\pi}{2}\right) = -1 &lt; 0\), और \(x \to \pi^-\) पर, \(f'(x) \to \pi &gt; 0\)। चूँकि \(f'(x)\), \((0, \pi)\) पर संतत है, इसलिए मध्यवर्ती मान प्रमेय से एक ऐसा \(\alpha \in \left(\frac{\pi}{2}, \pi\right) \subset (0, \pi)\) विद्यमान है जिसके लिए \(f'(\alpha) = 0\)।<br/>- पुनः अवकलन करने पर, \(f''(x) = -2\cos x + x\sin x = -2\cos x - f(x)\), इसलिए \(f''(x) + f(x) = -2\cos x\)। \(x = \frac{\pi}{2}\) पर, \(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = -2\cos\left(\frac{\pi}{2}\right) = 0\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>मूल सीमा में \(f(x) = -x\sin x\) रखकर जाँच करने पर \(f(x)\cos x - f'(x)\sin x = -x\sin x\cos x - (-\sin x - x\cos x)\sin x = \sin^2 x\) की पुष्टि होती है। अतः सत्य कथन हैं: सभी \(x \in (0, \pi)\) के लिए \(f(x) &lt; \frac{x^4}{6} - x^2\), एक ऐसा \(\alpha \in (0, \pi)\) विद्यमान है जिसके लिए \(f'(\alpha) = 0\), तथा \(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = 0\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f\left(\frac{\pi}{4}\right) = \frac{\pi}{4\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x) &lt; \frac{x^4}{6} - x^2\) for all \(x \in (0, \pi)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists \(\alpha \in (0, \pi)\) such that \(f'(\alpha) = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f''\left(\frac{\pi}{2}\right) + f\left(\frac{\pi}{2}\right) = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q07 - Definite integral with algebraic substitution</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The value of the integral</p>
+\[
+\int_{0}^{\frac{1}{2}} \frac{1 + \sqrt{3}}{((x + 1)^2 (1 - x)^6)^{\frac{1}{4}}} dx
+\]
+<p>is _____.</p>
+<hr/>
+<p>समाकल</p>
+\[
+\int_{0}^{\frac{1}{2}} \frac{1 + \sqrt{3}}{((x + 1)^2 (1 - x)^6)^{\frac{1}{4}}} dx
+\]
+<p>का मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_{0}^{\frac{1}{2}} \frac{1 + \sqrt{3}}{((x + 1)^2 (1 - x)^6)^{\frac{1}{4}}} dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \(x \in \left[0, \frac{1}{2}\right]\), both \(x + 1 &gt; 0\) and \(1 - x &gt; 0\), so fractional powers are positive real numbers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Exponent simplification: \((a^2 b^6)^{1/4} = a^{1/2} b^{3/2} = b^2 \left(\frac{a}{b}\right)^{1/2}\) for \(a, b &gt; 0\).<br/>2. Substitution rule for definite integrals and \(\int t^{-1/2} dt = 2\sqrt{t} + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the denominator:<br/>\[
+((x + 1)^2 (1 - x)^6)^{\frac{1}{4}} = (x + 1)^{\frac{1}{2}} (1 - x)^{\frac{3}{2}} = (1 - x)^2 \sqrt{\frac{1 + x}{1 - x}}.
+\]
+Let \(t = \frac{1 + x}{1 - x}\). Differentiating with respect to \(x\):<br/>\[
+dt = \frac{(1 - x)(1) - (1 + x)(-1)}{(1 - x)^2} dx = \frac{2}{(1 - x)^2} dx \implies \frac{dx}{(1 - x)^2} = \frac{dt}{2}.
+\]
+Change the limits of integration: when \(x = 0\), \(t = 1\); when \(x = \frac{1}{2}\), \(t = \frac{3/2}{1/2} = 3\).<br/>Substituting into the integral:<br/>\[
+I = (1 + \sqrt{3}) \int_{1}^{3} \frac{dt}{2\sqrt{t}} = (1 + \sqrt{3}) \left[ \sqrt{t} \right]_{1}^{3} = (1 + \sqrt{3})(\sqrt{3} - 1) = 3 - 1 = 2.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand is positive on \(\left[0, \frac{1}{2}\right]\) and bounded near \(2.73\), an integral value of \(2\) over an interval of length \(0.5\) is physically and numerically consistent. The final answer is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें निश्चित समाकल \(I = \int_{0}^{\frac{1}{2}} \frac{1 + \sqrt{3}}{((x + 1)^2 (1 - x)^6)^{\frac{1}{4}}} dx\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अंतराल \(x \in \left[0, \frac{1}{2}\right]\) पर \(x + 1 &gt; 0\) तथा \(1 - x &gt; 0\) दोनों धनात्मक हैं, इसलिए भिन्नात्मक घातें धनात्मक वास्तविक संख्याएँ हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. घातांक सरलीकरण: \(a, b &gt; 0\) के लिए \((a^2 b^6)^{1/4} = a^{1/2} b^{3/2} = b^2 \left(\frac{a}{b}\right)^{1/2}\)।<br/>2. निश्चित समाकलों के लिए प्रतिस्थापन नियम तथा \(\int t^{-1/2} dt = 2\sqrt{t} + C\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>हर को पुनः लिखने पर:<br/>\[
+((x + 1)^2 (1 - x)^6)^{\frac{1}{4}} = (x + 1)^{\frac{1}{2}} (1 - x)^{\frac{3}{2}} = (1 - x)^2 \sqrt{\frac{1 + x}{1 - x}}.
+\]
+माना \(t = \frac{1 + x}{1 - x}\)। \(x\) के सापेक्ष अवकलन करने पर:<br/>\[
+dt = \frac{(1 - x)(1) - (1 + x)(-1)}{(1 - x)^2} dx = \frac{2}{(1 - x)^2} dx \implies \frac{dx}{(1 - x)^2} = \frac{dt}{2}.
+\]
+समाकलन की सीमाएँ बदलने पर: जब \(x = 0\), तब \(t = 1\); जब \(x = \frac{1}{2}\), तब \(t = \frac{3/2}{1/2} = 3\)।<br/>समाकल में मान रखने पर:<br/>\[
+I = (1 + \sqrt{3}) \int_{1}^{3} \frac{dt}{2\sqrt{t}} = (1 + \sqrt{3}) \left[ \sqrt{t} \right]_{1}^{3} = (1 + \sqrt{3})(\sqrt{3} - 1) = 3 - 1 = 2.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\left[0, \frac{1}{2}\right]\) पर समाकल्य धनात्मक है और \(2.73\) के आसपास परिबद्ध है, इसलिए \(0.5\) लंबाई के अंतराल पर समाकल का मान \(2\) आना संख्यात्मक रूप से संगत है। अंतिम उत्तर \(2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q08 - Maximum determinant of 3x3 matrix</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(P\) be a matrix of order \(3 \times 3\) such that all the entries in \(P\) are from the set \(\{-1, 0, 1\}\). Then, the maximum possible value of the determinant of \(P\) is _____.</p>
+<hr/>
+<p>माना \(P\) कोटि \(3 \times 3\) का एक आव्यूह (matrix) है जिसके सभी अवयव समुच्चय \(\{-1, 0, 1\}\) से हैं। तब, \(P\) के सारणिक (determinant) का अधिकतम संभव मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P = [a_{ij}]_{3 \times 3}\) is a \(3 \times 3\) matrix with every entry \(a_{ij} \in \{-1, 0, 1\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We seek the maximum integer value of \(\det(P)\) over all \(3^9\) such matrices.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Expansion of a \(3 \times 3\) determinant into 6 signed products: \(\det(P) = (a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32}) - (a_{13}a_{22}a_{31} + a_{12}a_{21}a_{33} + a_{11}a_{23}a_{32})\).<br/>2. Hadamard's inequality: \(|\det(P)| \le \prod_{i=1}^3 \|R_i\|_2\), where \(R_i\) are the rows of \(P\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since each entry \(a_{ij} \in \{-1, 0, 1\}\), the Euclidean norm of each row satisfies \(\|R_i\|_2 = \sqrt{a_{i1}^2 + a_{i2}^2 + a_{i3}^2} \le \sqrt{3}\).<br/>By Hadamard's inequality, \(|\det(P)| \le (\sqrt{3})^3 = 3\sqrt{3} \approx 5.196\), so \(\det(P) \le 5\) since \(\det(P)\) is an integer.<br/>Now check if \(\det(P) = 5\) is possible. In the 6-term expansion of \(\det(P)\), each term belongs to \(\{-1, 0, 1\}\). To achieve a sum of \(5\), at least 5 of the 6 terms must be non-zero. However, if any entry in \(P\) is \(0\), at least two of the six terms become \(0\), leaving at most 4 non-zero terms (so \(|\det(P)| \le 4\)). Thus, all 9 entries must be in \(\{-1, 1\}\), making all 6 terms \(\pm 1\). The sum of six \(\pm 1\) values is always an even integer (\(-6, -4, -2, 0, 2, 4, 6\)), so \(\det(P) = 5\) is impossible.<br/>Therefore, \(\det(P) \le 4\). The value \(4\) is achieved by<br/>\[
+P = \begin{pmatrix} 1 &amp; -1 &amp; 1 \\ 1 &amp; 1 &amp; -1 \\ -1 &amp; 1 &amp; 1 \end{pmatrix},
+\]
+for which \(\det(P) = 1(1 - (-1)) - (-1)(1 - 1) + 1(1 - (-1)) = 2 + 0 + 2 = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Direct evaluation confirms \(\det(P) = 4\), and parity plus Hadamard's bound proves no larger value exists. The final answer is \(4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(P = [a_{ij}]_{3 \times 3}\) एक \(3 \times 3\) आव्यूह है जिसका प्रत्येक अवयव \(a_{ij} \in \{-1, 0, 1\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हमें ऐसे सभी \(3^9\) आव्यूहों में से \(\det(P)\) का अधिकतम पूर्णांक मान ज्ञात करना है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(3 \times 3\) सारणिक का 6 चिह्नित गुणनफलों में प्रसार: \(\det(P) = (a_{11}a_{22}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32}) - (a_{13}a_{22}a_{31} + a_{12}a_{21}a_{33} + a_{11}a_{23}a_{32})\)।<br/>2. हाडामार्ड (Hadamard) की असमिका: \(|\det(P)| \le \prod_{i=1}^3 \|R_i\|_2\), जहाँ \(R_i\), \(P\) की पंक्तियाँ हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि प्रत्येक अवयव \(a_{ij} \in \{-1, 0, 1\}\) है, इसलिए प्रत्येक पंक्ति का यूक्लिडीय मानक \(\|R_i\|_2 = \sqrt{a_{i1}^2 + a_{i2}^2 + a_{i3}^2} \le \sqrt{3}\) होता है।<br/>हाडामार्ड की असमिका से, \(|\det(P)| \le (\sqrt{3})^3 = 3\sqrt{3} \approx 5.196\), इसलिए \(\det(P) \le 5\) क्योंकि \(\det(P)\) एक पूर्णांक है।<br/>अब जाँचते हैं कि क्या \(\det(P) = 5\) संभव है। \(\det(P)\) के 6-पदीय प्रसार में प्रत्येक पद \(\{-1, 0, 1\}\) में से होता है। योग \(5\) प्राप्त करने के लिए 6 में से कम से कम 5 पदों का अशून्य होना आवश्यक है। किंतु यदि \(P\) का कोई भी अवयव \(0\) है, तो कम से कम दो पद \(0\) हो जाते हैं, जिससे अधिकतम 4 अशून्य पद बचते हैं (अर्थात \(|\det(P)| \le 4\))। अतः सभी 9 अवयव \(\{-1, 1\}\) में होने चाहिए, जिससे सभी 6 पद \(\pm 1\) होंगे। छह \(\pm 1\) मानों का योग सदैव एक सम पूर्णांक (\(-6, -4, -2, 0, 2, 4, 6\)) होता है, इसलिए \(\det(P) = 5\) असंभव है।<br/>अतः \(\det(P) \le 4\)। मान \(4\) आव्यूह<br/>\[
+P = \begin{pmatrix} 1 &amp; -1 &amp; 1 \\ 1 &amp; 1 &amp; -1 \\ -1 &amp; 1 &amp; 1 \end{pmatrix}
+\]
+द्वारा प्राप्त होता है, जिसके लिए \(\det(P) = 1(1 - (-1)) - (-1)(1 - 1) + 1(1 - (-1)) = 2 + 0 + 2 = 4\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सीधी गणना से \(\det(P) = 4\) की पुष्टि होती है, तथा समता और हाडामार्ड सीमा से सिद्ध होता है कि इससे बड़ा मान संभव नहीं है। अंतिम उत्तर \(4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q09 - Number of one-one and onto functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(X\) be a set with exactly 5 elements and \(Y\) be a set with exactly 7 elements. If \(\alpha\) is the number of one-one functions from \(X\) to \(Y\) and \(\beta\) is the number of onto functions from \(Y\) to \(X\), then the value of \(\frac{1}{5!} (\beta - \alpha)\) is _____.</p>
+<hr/>
+<p>माना \(X\) एक समुच्चय है जिसमें ठीक 5 अवयव हैं और \(Y\) एक समुच्चय है जिसमें ठीक 7 अवयव हैं। यदि \(X\) से \(Y\) में एकैकी (one-one) फलनों की संख्या \(\alpha\) है और \(Y\) से \(X\) में आच्छादक (onto) फलनों की संख्या \(\beta\) है, तो \(\frac{1}{5!} (\beta - \alpha)\) का मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(|X| = 5\) and \(|Y| = 7\). \(\alpha\) is the number of injective (one-one) functions \(X \to Y\), and \(\beta\) is the number of surjective (onto) functions \(Y \to X\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Elements in \(X\) and \(Y\) are distinct. A function \(Y \to X\) is onto if every element of \(X\) has at least one pre-image in \(Y\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Number of one-one functions from a set of size \(m\) to a set of size \(n\) (\(n \ge m\)): \({}^nP_m = \frac{n!}{(n-m)!} = \binom{n}{m} m!\).<br/>2. Number of onto functions from a set of size \(n\) to a set of size \(m\) (\(n \ge m\)) by partitioning \(n\) distinct objects into \(m\) non-empty groups and assigning them to \(m\) distinct targets.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(\alpha\):<br/>\[
+\alpha = {}^7P_5 = \binom{7}{5} \times 5! = 21 \times 5!.
+\]
+Next, compute \(\beta\), the number of onto functions from \(Y\) (size 7) to \(X\) (size 5). We partition 7 distinct elements into 5 non-empty subsets. The possible group sizes summing to 7 with 5 positive integers are:<br/>- Case 1: \((3, 1, 1, 1, 1)\). Number of ways to form and assign groups is \(\frac{7!}{3! (1!)^4 4!} \times 5! = \binom{7}{3} \times 5! = 35 \times 5!\).<br/>- Case 2: \((2, 2, 1, 1, 1)\). Number of ways to form and assign groups is \(\frac{7!}{(2!)^2 (1!)^3 2! 3!} \times 5! = \frac{5040}{48} \times 5! = 105 \times 5!\).<br/>Adding both cases:<br/>\[
+\beta = (35 + 105) \times 5! = 140 \times 5!.
+\]
+Therefore:<br/>\[
+\frac{1}{5!}(\beta - \alpha) = 140 - 21 = 119.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Cross-checking via inclusion-exclusion: \(\beta = \sum_{k=0}^{5} (-1)^k \binom{5}{k} (5-k)^7 = 5^7 - 5\cdot 4^7 + 10\cdot 3^7 - 10\cdot 2^7 + 5\cdot 1^7 = 78125 - 81920 + 21870 - 1280 + 5 = 16800 = 140 \times 120\). Then \((16800 - 2520)/120 = 14280/120 = 119\). The final answer is \(119\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(|X| = 5\) और \(|Y| = 7\) दिया गया है। \(\alpha\), \(X \to Y\) में एकैकी फलनों की संख्या है तथा \(\beta\), \(Y \to X\) में आच्छादक फलनों की संख्या है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(X\) और \(Y\) के अवयव भिन्न हैं। कोई फलन \(Y \to X\) आच्छादक होता है यदि \(X\) के प्रत्येक अवयव का \(Y\) में कम से कम एक पूर्व-प्रतिबिंब हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(m\) अवयवों वाले समुच्चय से \(n\) अवयवों वाले समुच्चय (\(n \ge m\)) में एकैकी फलनों की संख्या: \({}^nP_m = \frac{n!}{(n-m)!} = \binom{n}{m} m!\)।<br/>2. \(n\) अवयवों वाले समुच्चय से \(m\) अवयवों वाले समुच्चय (\(n \ge m\)) में आच्छादक फलनों की संख्या, \(n\) भिन्न वस्तुओं को \(m\) अरिक्त समूहों में विभाजित करके \(m\) भिन्न लक्ष्यों को आवंटित करके प्राप्त की जाती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, \(\alpha\) की गणना करते हैं:<br/>\[
+\alpha = {}^7P_5 = \binom{7}{5} \times 5! = 21 \times 5!.
+\]
+अब \(Y\) (7 अवयव) से \(X\) (5 अवयव) में आच्छादक फलनों की संख्या \(\beta\) की गणना करते हैं। हम 7 भिन्न अवयवों को 5 अरिक्त उपसमुच्चयों में विभाजित करते हैं। 5 धनात्मक पूर्णांकों के रूप में 7 के संभावित विभाजन हैं:<br/>- स्थिति 1: \((3, 1, 1, 1, 1)\)। समूह बनाने और आवंटित करने के तरीकों की संख्या \(\frac{7!}{3! (1!)^4 4!} \times 5! = \binom{7}{3} \times 5! = 35 \times 5!\) है।<br/>- स्थिति 2: \((2, 2, 1, 1, 1)\)। समूह बनाने और आवंटित करने के तरीकों की संख्या \(\frac{7!}{(2!)^2 (1!)^3 2! 3!} \times 5! = \frac{5040}{48} \times 5! = 105 \times 5!\) है।<br/>दोनों स्थितियों को जोड़ने पर:<br/>\[
+\beta = (35 + 105) \times 5! = 140 \times 5!.
+\]
+अतः:<br/>\[
+\frac{1}{5!}(\beta - \alpha) = 140 - 21 = 119.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>समावेशन-अपवर्जन (inclusion-exclusion) सिद्धांत से जाँच करने पर: \(\beta = \sum_{k=0}^{5} (-1)^k \binom{5}{k} (5-k)^7 = 78125 - 81920 + 21870 - 1280 + 5 = 16800 = 140 \times 120\)। तब \((16800 - 2520)/120 = 14280/120 = 119\)। अंतिम उत्तर \(119\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>119</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q10 - Limit of solution to differential equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be a differentiable function with \(f(0) = 0\). If \(y = f(x)\) satisfies the differential equation</p>
+\[
+\frac{dy}{dx} = (2 + 5y)(5y - 2),
+\]
+<p>then the value of \(\lim_{x \to -\infty} f(x)\) is _____.</p>
+<hr/>
+<p>माना \(f: \mathbb{R} \to \mathbb{R}\) एक अवकलनीय फलन है जहाँ \(f(0) = 0\) है। यदि \(y = f(x)\) अवकल समीकरण</p>
+\[
+\frac{dy}{dx} = (2 + 5y)(5y - 2)
+\]
+<p>को संतुष्ट करता है, तो \(\lim_{x \to -\infty} f(x)\) का मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable with \(f(0) = 0\), and \(y = f(x)\) satisfies \(\frac{dy}{dx} = (2 + 5y)(5y - 2) = 25y^2 - 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At \(x = 0\), \(y = 0\), so \(5y - 2 = -2 &lt; 0\) and \(2 + 5y = 2 &gt; 0\). Since \(y(x)\) cannot cross the equilibrium solutions \(y = \pm \frac{2}{5}\) by uniqueness of solutions to first-order ODEs, we have \(-\frac{2}{5} &lt; y &lt; \frac{2}{5}\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Variable separable differential equation method.<br/>2. Partial fractions: \(\frac{1}{25y^2 - 4} = \frac{1}{20}\left(\frac{5}{5y - 2} - \frac{5}{5y + 2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Separating variables:<br/>\[
+\frac{dy}{25y^2 - 4} = dx \implies \frac{1}{20}\left(\frac{5}{5y - 2} - \frac{5}{5y + 2}\right) dy = dx.
+\]
+Integrating both sides:<br/>\[
+\frac{1}{20} \ln\left|\frac{5y - 2}{5y + 2}\right| = x + C.
+\]
+Using \(y(0) = 0\), we get \(\frac{1}{20} \ln|-1| = 0 + C \implies C = 0\).<br/>Since \(-\frac{2}{5} &lt; y &lt; \frac{2}{5}\), we have \(\frac{5y - 2}{5y + 2} &lt; 0\), so \(\left|\frac{5y - 2}{5y + 2}\right| = \frac{2 - 5y}{2 + 5y}\). Thus:<br/>\[
+\frac{2 - 5y}{2 + 5y} = e^{20x}.
+\]
+Solving for \(y\):<br/>\[
+2 - 5y = e^{20x}(2 + 5y) \implies 5y(1 + e^{20x}) = 2(1 - e^{20x}) \implies f(x) = \frac{2}{5}\left(\frac{1 - e^{20x}}{1 + e^{20x}}\right).
+\]
+Taking the limit as \(x \to -\infty\), since \(\lim_{x \to -\infty} e^{20x} = 0\):<br/>\[
+\lim_{x \to -\infty} f(x) = \frac{2}{5}\left(\frac{1 - 0}{1 + 0}\right) = \frac{2}{5} = 0.4.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(f(0) = \frac{2}{5}(0) = 0\), and since \(\frac{dy}{dx} = 25y^2 - 4 &lt; 0\) for \(|y| &lt; \frac{2}{5}\), \(f(x)\) is strictly decreasing, so as \(x \to -\infty\), \(f(x)\) increases toward the upper equilibrium \(\frac{2}{5} = 0.4\). The final answer is \(0.4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) अवकलनीय है जहाँ \(f(0) = 0\) है, और \(y = f(x)\) अवकल समीकरण \(\frac{dy}{dx} = (2 + 5y)(5y - 2) = 25y^2 - 4\) को संतुष्ट करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x = 0\) पर \(y = 0\) है, अतः \(5y - 2 = -2 &lt; 0\) तथा \(2 + 5y = 2 &gt; 0\) है। प्रथम कोटि के अवकल समीकरण के हल की अद्वितीयता के कारण \(y(x)\) संतुलन हलों \(y = \pm \frac{2}{5}\) को पार नहीं कर सकता, इसलिए सभी \(x \in \mathbb{R}\) के लिए \(-\frac{2}{5} &lt; y &lt; \frac{2}{5}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. चर पृथक्करणीय अवकल समीकरण विधि।<br/>2. आंशिक भिन्न: \(\frac{1}{25y^2 - 4} = \frac{1}{20}\left(\frac{5}{5y - 2} - \frac{5}{5y + 2}\right)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चरों को पृथक करने पर:<br/>\[
+\frac{dy}{25y^2 - 4} = dx \implies \frac{1}{20}\left(\frac{5}{5y - 2} - \frac{5}{5y + 2}\right) dy = dx.
+\]
+दोनों पक्षों का समाकलन करने पर:<br/>\[
+\frac{1}{20} \ln\left|\frac{5y - 2}{5y + 2}\right| = x + C.
+\]
+\(y(0) = 0\) रखने पर, \(\frac{1}{20} \ln|-1| = 0 + C \implies C = 0\) प्राप्त होता है।<br/>चूँकि \(-\frac{2}{5} &lt; y &lt; \frac{2}{5}\), इसलिए \(\frac{5y - 2}{5y + 2} &lt; 0\), अतः \(\left|\frac{5y - 2}{5y + 2}\right| = \frac{2 - 5y}{2 + 5y}\)। इस प्रकार:<br/>\[
+\frac{2 - 5y}{2 + 5y} = e^{20x}.
+\]
+\(y\) के लिए हल करने पर:<br/>\[
+2 - 5y = e^{20x}(2 + 5y) \implies 5y(1 + e^{20x}) = 2(1 - e^{20x}) \implies f(x) = \frac{2}{5}\left(\frac{1 - e^{20x}}{1 + e^{20x}}\right).
+\]
+\(x \to -\infty\) पर सीमा लेने पर, चूँकि \(\lim_{x \to -\infty} e^{20x} = 0\):<br/>\[
+\lim_{x \to -\infty} f(x) = \frac{2}{5}\left(\frac{1 - 0}{1 + 0}\right) = \frac{2}{5} = 0.4.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 0\) पर \(f(0) = 0\) है, और चूँकि \(|y| &lt; \frac{2}{5}\) के लिए \(\frac{dy}{dx} = 25y^2 - 4 &lt; 0\) है, अतः \(f(x)\) निरंतर ह्रासमान है; इसलिए \(x \to -\infty\) पर \(f(x)\) ऊपरी संतुलन \(\frac{2}{5} = 0.4\) की ओर अग्रसर होता है। अंतिम उत्तर \(0.4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q11 - Functional equation with derivative</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be a differentiable function with \(f(0) = 1\) and satisfying the equation</p>
+\[
+f(x + y) = f(x)f'(y) + f'(x)f(y) \text{ for all } x, y \in \mathbb{R}.
+\]
+<p>Then, the value of \(\log_e(f(4))\) is _____.</p>
+<hr/>
+<p>माना \(f: \mathbb{R} \to \mathbb{R}\) एक अवकलनीय फलन है जहाँ \(f(0) = 1\) है और जो सभी \(x, y \in \mathbb{R}\) के लिए समीकरण</p>
+\[
+f(x + y) = f(x)f'(y) + f'(x)f(y)
+\]
+<p>को संतुष्ट करता है। तब, \(\log_e(f(4))\) का मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable, \(f(0) = 1\), and \(f(x + y) = f(x)f'(y) + f'(x)f(y)\) for all \(x, y \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The functional equation holds for every real pair \((x, y)\), so we may substitute specific values such as \(x = 0\) and \(y = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Substitution in functional equations.<br/>2. Solution of linear first-order differential equation \(f'(x) = k f(x)\) with initial condition \(f(0) = 1\) is \(f(x) = e^{kx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Set \(x = 0\) and \(y = 0\) in the given equation:<br/>\[
+f(0) = f(0)f'(0) + f'(0)f(0) = 2 f(0) f'(0).
+\]
+Since \(f(0) = 1\), we obtain:<br/>\[
+1 = 2(1)f'(0) \implies f'(0) = \frac{1}{2}.
+\]
+Now set \(y = 0\) for arbitrary \(x \in \mathbb{R}\):<br/>\[
+f(x) = f(x)f'(0) + f'(x)f(0) = \frac{1}{2}f(x) + f'(x)(1).
+\]
+Rearranging gives the differential equation:<br/>\[
+f'(x) = \frac{1}{2}f(x).
+\]
+Solving this with \(f(0) = 1\):<br/>\[
+f(x) = e^{\frac{x}{2}}.
+\]
+Evaluating at \(x = 4\):<br/>\[
+f(4) = e^{\frac{4}{2}} = e^2 \implies \log_e(f(4)) = \log_e(e^2) = 2.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(x) = e^{x/2}\) back into the functional equation gives \(e^{x/2}\left(\frac{1}{2}e^{y/2}\right) + \left(\frac{1}{2}e^{x/2}\right)e^{y/2} = e^{(x+y)/2} = f(x+y)\), which holds identically. The final answer is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) अवकलनीय है, \(f(0) = 1\) है, और सभी \(x, y \in \mathbb{R}\) के लिए \(f(x + y) = f(x)f'(y) + f'(x)f(y)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यह फलनीय समीकरण प्रत्येक वास्तविक युग्म \((x, y)\) के लिए सत्य है, इसलिए हम \(x = 0\) और \(y = 0\) जैसे विशिष्ट मान प्रतिस्थापित कर सकते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. फलनीय समीकरणों में प्रतिस्थापन।<br/>2. प्रारंभिक शर्त \(f(0) = 1\) के साथ रैखिक प्रथम-कोटि अवकल समीकरण \(f'(x) = k f(x)\) का हल \(f(x) = e^{kx}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए समीकरण में \(x = 0\) और \(y = 0\) रखने पर:<br/>\[
+f(0) = f(0)f'(0) + f'(0)f(0) = 2 f(0) f'(0).
+\]
+चूँकि \(f(0) = 1\) है, इसलिए:<br/>\[
+1 = 2(1)f'(0) \implies f'(0) = \frac{1}{2}.
+\]
+अब किसी भी \(x \in \mathbb{R}\) के लिए \(y = 0\) रखने पर:<br/>\[
+f(x) = f(x)f'(0) + f'(x)f(0) = \frac{1}{2}f(x) + f'(x)(1).
+\]
+पुनर्व्यवस्थित करने पर अवकल समीकरण प्राप्त होता है:<br/>\[
+f'(x) = \frac{1}{2}f(x).
+\]
+\(f(0) = 1\) के साथ इसे हल करने पर:<br/>\[
+f(x) = e^{\frac{x}{2}}.
+\]
+\(x = 4\) पर मान निकालने पर:<br/>\[
+f(4) = e^{\frac{4}{2}} = e^2 \implies \log_e(f(4)) = \log_e(e^2) = 2.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>फलनीय समीकरण में \(f(x) = e^{x/2}\) वापस रखने पर \(e^{x/2}\left(\frac{1}{2}e^{y/2}\right) + \left(\frac{1}{2}e^{x/2}\right)e^{y/2} = e^{(x+y)/2} = f(x+y)\) प्राप्त होता है, जो सर्वसमिका के रूप में सत्य है। अंतिम उत्तर \(2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q12 - Image of point in plane and xy-plane</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(P\) be a point in the first octant, whose image \(Q\) in the plane \(x + y = 3\) (that is, the line segment \(PQ\) is perpendicular to the plane \(x + y = 3\) and the mid-point of \(PQ\) lies in the plane \(x + y = 3\)) lies on the \(z\)-axis. Let the distance of \(P\) from the \(x\)-axis be 5. If \(R\) is the image of \(P\) in the \(xy\)-plane, then the length of \(PR\) is _____.</p>
+<hr/>
+<p>माना प्रथम अष्टांश (first octant) में \(P\) एक बिंदु है, जिसका समतल \(x + y = 3\) में प्रतिबिंब \(Q\) (अर्थात रेखाखंड \(PQ\) समतल \(x + y = 3\) के लंबवत है और \(PQ\) का मध्य-बिंदु समतल \(x + y = 3\) में स्थित है) \(z\)-अक्ष पर स्थित है। माना \(x\)-अक्ष से \(P\) की दूरी 5 है। यदि \(xy\)-समतल में \(P\) का प्रतिबिंब \(R\) है, तो \(PR\) की लंबाई _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P(x_0, y_0, z_0)\) lies in the first octant (\(x_0, y_0, z_0 &gt; 0\)). Its reflection \(Q\) across the plane \(x + y = 3\) lies on the \(z\)-axis, so \(Q = (0, 0, c)\). The distance of \(P\) from the \(x\)-axis is \(5\). \(R\) is the reflection of \(P\) across the \(xy\)-plane (\(z = 0\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard 3D Cartesian coordinate system. Since \(P\) is in the first octant, all coordinates \(x_0, y_0, z_0\) are positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Normal vector to the plane \(x + y = 3\) is \(\vec{n} = (1, 1, 0)\).<br/>2. Distance of a point \((x_0, y_0, z_0)\) from the \(x\)-axis is \(\sqrt{y_0^2 + z_0^2}\).<br/>3. Reflection of \((x_0, y_0, z_0)\) in the \(xy\)-plane is \((x_0, y_0, -z_0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(PQ\) is perpendicular to the plane \(x + y = 3\), the vector \(\overrightarrow{QP} = (x_0, y_0, z_0 - c)\) is parallel to the normal \((1, 1, 0)\). Hence:<br/>\[
+x_0 = \lambda, \quad y_0 = \lambda, \quad z_0 - c = 0 \implies z_0 = c.
+\]
+The mid-point of \(PQ\) is \(\left(\frac{x_0}{2}, \frac{y_0}{2}, \frac{z_0 + c}{2}\right) = \left(\frac{\lambda}{2}, \frac{\lambda}{2}, z_0\right)\), which lies on the plane \(x + y = 3\):<br/>\[
+\frac{\lambda}{2} + \frac{\lambda}{2} = 3 \implies \lambda = 3.
+\]
+Thus, \(x_0 = 3\) and \(y_0 = 3\), so \(P = (3, 3, z_0)\).<br/>The distance of \(P\) from the \(x\)-axis is \(5\):<br/>\[
+\sqrt{y_0^2 + z_0^2} = 5 \implies\sqrt{3^2 + z_0^2} = 5 \implies 9 + z_0^2 = 25 \implies z_0^2 = 16 \implies z_0 = 4 \quad (z_0 &gt; 0).
+\]
+Since \(R\) is the image of \(P(3, 3, 4)\) in the \(xy\)-plane, \(R = (3, 3, -4)\).<br/>Therefore, the length of \(PR\) is:<br/>\[
+PR = |4 - (-4)| = 8.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(P(3, 3, 4)\) and \(Q(0, 0, 4)\), the mid-point is \((1.5, 1.5, 4)\), which satisfies \(1.5 + 1.5 = 3\), and \(\overrightarrow{QP} = (3, 3, 0)\) is parallel to \((1, 1, 0)\). The distance from the \(x\)-axis is \(\sqrt{3^2 + 4^2} = 5\). The final answer is \(8\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>बिंदु \(P(x_0, y_0, z_0)\) प्रथम अष्टांश (\(x_0, y_0, z_0 &gt; 0\)) में स्थित है। समतल \(x + y = 3\) में इसका प्रतिबिंब \(Q\), \(z\)-अक्ष पर स्थित है, अतः \(Q = (0, 0, c)\) है। \(x\)-अक्ष से \(P\) की दूरी \(5\) है। \(R\), \(xy\)-समतल (\(z = 0\)) में \(P\) का प्रतिबिंब है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक 3D कार्तीय निर्देशांक प्रणाली। चूँकि \(P\) प्रथम अष्टांश में है, इसलिए सभी निर्देशांक \(x_0, y_0, z_0\) धनात्मक हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. समतल \(x + y = 3\) का अभिलंब सदिश \(\vec{n} = (1, 1, 0)\) है।<br/>2. \(x\)-अक्ष से बिंदु \((x_0, y_0, z_0)\) की दूरी \(\sqrt{y_0^2 + z_0^2}\) होती है।<br/>3. \(xy\)-समतल में \((x_0, y_0, z_0)\) का प्रतिबिंब \((x_0, y_0, -z_0)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(PQ\) समतल \(x + y = 3\) के लंबवत है, इसलिए सदिश \(\overrightarrow{QP} = (x_0, y_0, z_0 - c)\) अभिलंब \((1, 1, 0)\) के समानांतर है। अतः:<br/>\[
+x_0 = \lambda, \quad y_0 = \lambda, \quad z_0 - c = 0 \implies z_0 = c.
+\]
+\(PQ\) का मध्य-बिंदु \(\left(\frac{x_0}{2}, \frac{y_0}{2}, \frac{z_0 + c}{2}\right) = \left(\frac{\lambda}{2}, \frac{\lambda}{2}, z_0\right)\) है, जो समतल \(x + y = 3\) पर स्थित है:<br/>\[
+\frac{\lambda}{2} + \frac{\lambda}{2} = 3 \implies \lambda = 3.
+\]
+इस प्रकार, \(x_0 = 3\) और \(y_0 = 3\), अतः \(P = (3, 3, z_0)\) है।<br/>\(x\)-अक्ष से \(P\) की दूरी \(5\) है:<br/>\[
+\sqrt{y_0^2 + z_0^2} = 5 \implies \sqrt{3^2 + z_0^2} = 5 \implies 9 + z_0^2 = 25 \implies z_0^2 = 16 \implies z_0 = 4 \quad (z_0 &gt; 0).
+\]
+चूँकि \(R\), \(xy\)-समतल में \(P(3, 3, 4)\) का प्रतिबिंब है, इसलिए \(R = (3, 3, -4)\) है।<br/>अतः \(PR\) की लंबाई:<br/>\[
+PR = |4 - (-4)| = 8.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(P(3, 3, 4)\) और \(Q(0, 0, 4)\) के लिए मध्य-बिंदु \((1.5, 1.5, 4)\) है, जो \(1.5 + 1.5 = 3\) को संतुष्ट करता है, और \(\overrightarrow{QP} = (3, 3, 0)\), \((1, 1, 0)\) के समानांतर है। \(x\)-अक्ष से दूरी \(\sqrt{3^2 + 4^2} = 5\) है। अंतिम उत्तर \(8\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q13 - Vector cross product in unit cube</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the cube in the first octant with sides \(OP\), \(OQ\) and \(OR\) of length 1, along the \(x\)-axis, \(y\)-axis and \(z\)-axis, respectively, where \(O(0,0,0)\) is the origin. Let \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\) be the centre of the cube and \(T\) be the vertex of the cube opposite to the origin \(O\) such that \(S\) lies on the diagonal \(OT\). If \(\vec{p} = \overrightarrow{SP}\), \(\vec{q} = \overrightarrow{SQ}\), \(\vec{r} = \overrightarrow{SR}\) and \(\vec{t} = \overrightarrow{ST}\), then the value of</p>
+\[
+\left| (\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t}) \right| \text{ is } \_\_\_\_ .
+\]
+<hr/>
+<p>प्रथम अष्टांश में एक घन पर विचार कीजिए जिसकी भुजाएँ \(OP\), \(OQ\) और \(OR\) लंबाई 1 की हैं तथा क्रमशः \(x\)-अक्ष, \(y\)-अक्ष और \(z\)-अक्ष के अनुदिश हैं, जहाँ \(O(0,0,0)\) मूल बिंदु है। माना \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\) घन का केंद्र है और \(T\) मूल बिंदु \(O\) के विपरीत घन का शीर्ष है ताकि \(S\) विकर्ण \(OT\) पर स्थित हो। यदि \(\vec{p} = \overrightarrow{SP}\), \(\vec{q} = \overrightarrow{SQ}\), \(\vec{r} = \overrightarrow{SR}\) और \(\vec{t} = \overrightarrow{ST}\) हैं, तो</p>
+\[
+\left| (\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t}) \right|
+\]
+<p>का मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A unit cube in the first octant has \(O(0,0,0)\), \(P(1,0,0)\), \(Q(0,1,0)\), \(R(0,0,1)\), centre \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\), and opposite vertex \(T(1,1,1)\). We are given \(\vec{p} = \overrightarrow{SP}\), \(\vec{q} = \overrightarrow{SQ}\), \(\vec{r} = \overrightarrow{SR}\), and \(\vec{t} = \overrightarrow{ST}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard right-handed Cartesian basis \(\{\hat{i}, \hat{j}, \hat{k}\}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Position vector difference: \(\overrightarrow{AB} = \vec{B} - \vec{A}\).<br/>2. Vector cross product in component form.<br/>3. Magnitude of a vector: \(|(x, y, z)| = \sqrt{x^2 + y^2 + z^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute each vector from \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\):<br/>\[
+\vec{p} = \left(\frac{1}{2}, -\frac{1}{2}, -\frac{1}{2}\right), \quad \vec{q} = \left(-\frac{1}{2}, \frac{1}{2}, -\frac{1}{2}\right), \quad \vec{r} = \left(-\frac{1}{2}, -\frac{1}{2}, \frac{1}{2}\right), \quad \vec{t} = \left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right).
+\]
+Compute \(\vec{p} \times \vec{q}\):<br/>\[
+\vec{p} \times \vec{q} = \frac{1}{4}\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; -1 &amp; -1 \\ -1 &amp; 1 &amp; -1 \end{vmatrix} = \frac{1}{4}\left(2\hat{i} + 2\hat{j} + 0\hat{k}\right) = \left(\frac{1}{2}, \frac{1}{2}, 0\right).
+\]
+Compute \(\vec{r} \times \vec{t}\):<br/>\[
+\vec{r} \times \vec{t} = \frac{1}{4}\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ -1 &amp; -1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = \frac{1}{4}\left(-2\hat{i} + 2\hat{j} + 0\hat{k}\right) = \left(-\frac{1}{2}, \frac{1}{2}, 0\right).
+\]
+Now compute the cross product \((\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t})\):<br/>\[
+\left(\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j}\right) \times \left(-\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j}\right) = \left(\frac{1}{4} - \left(-\frac{1}{4}\right)\right)\hat{k} = \frac{1}{2}\hat{k}.
+\]
+Taking the magnitude:<br/>\[
+\left|(\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t})\right| = \left|\frac{1}{2}\hat{k}\right| = \frac{1}{2} = 0.5.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(\vec{p} \times \vec{q}\) and \(\vec{r} \times \vec{t}\) are orthogonal vectors in the \(xy\)-plane, each of magnitude \(\frac{1}{\sqrt{2}}\), so the magnitude of their cross product is \(\frac{1}{\sqrt{2}} \times \frac{1}{\sqrt{2}} \times \sin 90^\circ = \frac{1}{2} = 0.5\). The final answer is \(0.5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रथम अष्टांश में एक इकाई घन के शीर्ष \(O(0,0,0)\), \(P(1,0,0)\), \(Q(0,1,0)\), \(R(0,0,1)\), केंद्र \(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\), तथा विपरीत शीर्ष \(T(1,1,1)\) हैं। हमें \(\vec{p} = \overrightarrow{SP}\), \(\vec{q} = \overrightarrow{SQ}\), \(\vec{r} = \overrightarrow{SR}\) और \(\vec{t} = \overrightarrow{ST}\) दिए गए हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम मानक दक्षिणावर्ती कार्तीय आधार \(\{\hat{i}, \hat{j}, \hat{k}\}\) का उपयोग करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. स्थिति सदिश अंतर: \(\overrightarrow{AB} = \vec{B} - \vec{A}\)।<br/>2. घटक रूप में सदिश गुणनफल (cross product)।<br/>3. सदिश का परिमाण: \(|(x, y, z)| = \sqrt{x^2 + y^2 + z^2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(S\left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right)\) से प्रत्येक सदिश की गणना करने पर:<br/>\[
+\vec{p} = \left(\frac{1}{2}, -\frac{1}{2}, -\frac{1}{2}\right), \quad \vec{q} = \left(-\frac{1}{2}, \frac{1}{2}, -\frac{1}{2}\right), \quad \vec{r} = \left(-\frac{1}{2}, -\frac{1}{2}, \frac{1}{2}\right), \quad \vec{t} = \left(\frac{1}{2}, \frac{1}{2}, \frac{1}{2}\right).
+\]
+\(\vec{p} \times \vec{q}\) की गणना:<br/>\[
+\vec{p} \times \vec{q} = \frac{1}{4}\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; -1 &amp; -1 \\ -1 &amp; 1 &amp; -1 \end{vmatrix} = \frac{1}{4}\left(2\hat{i} + 2\hat{j} + 0\hat{k}\right) = \left(\frac{1}{2}, \frac{1}{2}, 0\right).
+\]
+\(\vec{r} \times \vec{t}\) की गणना:<br/>\[
+\vec{r} \times \vec{t} = \frac{1}{4}\begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ -1 &amp; -1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{vmatrix} = \frac{1}{4}\left(-2\hat{i} + 2\hat{j} + 0\hat{k}\right) = \left(-\frac{1}{2}, \frac{1}{2}, 0\right).
+\]
+अब सदिश गुणनफल \((\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t})\) की गणना:<br/>\[
+\left(\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j}\right) \times \left(-\frac{1}{2}\hat{i} + \frac{1}{2}\hat{j}\right) = \left(\frac{1}{4} - \left(-\frac{1}{4}\right)\right)\hat{k} = \frac{1}{2}\hat{k}.
+\]
+परिमाण लेने पर:<br/>\[
+\left|(\vec{p} \times \vec{q}) \times (\vec{r} \times \vec{t})\right| = \left|\frac{1}{2}\hat{k}\right| = \frac{1}{2} = 0.5.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(\vec{p} \times \vec{q}\) और \(\vec{r} \times \vec{t}\), \(xy\)-समतल में लंबवत सदिश हैं जिनमें से प्रत्येक का परिमाण \(\frac{1}{\sqrt{2}}\) है, अतः उनके सदिश गुणनफल का परिमाण \(\frac{1}{\sqrt{2}} \times \frac{1}{\sqrt{2}} \times \sin 90^\circ = \frac{1}{2} = 0.5\) है। अंतिम उत्तर \(0.5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION2_Q14 - Sum of weighted squared binomial coefficients</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let</p>
+\[
+X = \left( {}^{10}C_1 \right)^2 + 2 \left( {}^{10}C_2 \right)^2 + 3 \left( {}^{10}C_3 \right)^2 + \cdots + 10 \left( {}^{10}C_{10} \right)^2,
+\]
+<p>where \({}^{10}C_r\), \(r \in \{1, 2, \cdots, 10\}\) denote binomial coefficients. Then, the value of</p>
+\[
+\frac{1}{1430} X \text{ is } \_\_\_\_ .
+\]
+<hr/>
+<p>माना</p>
+\[
+X = \left( {}^{10}C_1 \right)^2 + 2 \left( {}^{10}C_2 \right)^2 + 3 \left( {}^{10}C_3 \right)^2 + \cdots + 10 \left( {}^{10}C_{10} \right)^2,
+\]
+<p>जहाँ \({}^{10}C_r\), \(r \in \{1, 2, \cdots, 10\}\) द्विपद गुणांकों को दर्शाता है। तब,</p>
+\[
+\frac{1}{1430} X
+\]
+<p>का मान _____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(X = \sum_{r=1}^{10} r \left({}^{10}C_r\right)^2\), and we need to find \(\frac{X}{1430}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \({}^nC_r = \binom{n}{r} = \frac{n!}{r!(n-r)!}\) for \(0 \le r \le n\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Symmetry property of binomial coefficients: \({}^nC_r = {}^nC_{n-r}\).<br/>2. Sum of squares of binomial coefficients (Vandermonde's identity): \(\sum_{r=0}^{n} \left({}^nC_r\right)^2 = {}^{2n}C_n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Write \(X\) as:<br/>\[
+X = \sum_{r=0}^{10} r \left({}^{10}C_r\right)^2.
+\]
+Using \({}^{10}C_r = {}^{10}C_{10-r}\) and replacing \(r\) by \(10 - r\):<br/>\[
+X = \sum_{r=0}^{10} (10 - r) \left({}^{10}C_{10-r}\right)^2 = \sum_{r=0}^{10} (10 - r) \left({}^{10}C_r\right)^2.
+\]
+Adding the two expressions for \(X\):<br/>\[
+2X = \sum_{r=0}^{10} 10 \left({}^{10}C_r\right)^2 = 10 \cdot {}^{20}C_{10} \implies X = 5 \cdot {}^{20}C_{10}.
+\]
+Now compute \(\frac{X}{1430}\):<br/>\[
+{}^{20}C_{10} = \frac{20 \times 19 \times 18 \times 17 \times 16 \times 15 \times 14 \times 13 \times 12 \times 11}{10 \times 9 \times 8 \times 7 \times 6 \times 5 \times 4 \times 3 \times 2 \times 1} = 184756.
+\]
+Note that \(1430 = 10 \times 11 \times 13\). Cancelling \(5 \times 1430\) or dividing directly:<br/>\[
+\frac{X}{1430} = \frac{5 \times 184756}{1430} = \frac{184756}{286} = 646.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Factoring \({}^{20}C_{10} = 2^2 \times 11 \times 13 \times 17 \times 19\), we get \(\frac{5 \times 4 \times 11 \times 13 \times 17 \times 19}{10 \times 11 \times 13} = 2 \times 17 \times 19 = 646\). The final answer is \(646\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(X = \sum_{r=1}^{10} r \left({}^{10}C_r\right)^2\) दिया गया है, और हमें \(\frac{X}{1430}\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यहाँ \(0 \le r \le n\) के लिए \({}^nC_r = \binom{n}{r} = \frac{n!}{r!(n-r)!}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. द्विपद गुणांकों का सममिति गुणधर्म: \({}^nC_r = {}^nC_{n-r}\)।<br/>2. द्विपद गुणांकों के वर्गों का योग (वांडरमोंड की सर्वसमिका): \(\sum_{r=0}^{n} \left({}^nC_r\right)^2 = {}^{2n}C_n\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(X\) को इस प्रकार लिखने पर:<br/>\[
+X = \sum_{r=0}^{10} r \left({}^{10}C_r\right)^2.
+\]
+\({}^{10}C_r = {}^{10}C_{10-r}\) का उपयोग करते हुए और \(r\) को \(10 - r\) से प्रतिस्थापित करने पर:<br/>\[
+X = \sum_{r=0}^{10} (10 - r) \left({}^{10}C_{10-r}\right)^2 = \sum_{r=0}^{10} (10 - r) \left({}^{10}C_r\right)^2.
+\]
+\(X\) के दोनों व्यंजकों को जोड़ने पर:<br/>\[
+2X = \sum_{r=0}^{10} 10 \left({}^{10}C_r\right)^2 = 10 \cdot {}^{20}C_{10} \implies X = 5 \cdot {}^{20}C_{10}.
+\]
+अब \(\frac{X}{1430}\) की गणना करने पर:<br/>\[
+{}^{20}C_{10} = \frac{20 \times 19 \times 18 \times 17 \times 16 \times 15 \times 14 \times 13 \times 12 \times 11}{10 \times 9 \times 8 \times 7 \times 6 \times 5 \times 4 \times 3 \times 2 \times 1} = 184756.
+\]
+ध्यान दें कि \(1430 = 10 \times 11 \times 13\) है। अतः:<br/>\[
+\frac{X}{1430} = \frac{5 \times 184756}{1430} = \frac{184756}{286} = 646.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\({}^{20}C_{10} = 2^2 \times 11 \times 13 \times 17 \times 19\) के अभाज्य गुणनखंड करने पर, \(\frac{5 \times 4 \times 11 \times 13 \times 17 \times 19}{10 \times 11 \times 13} = 2 \times 17 \times 19 = 646\) प्राप्त होता है। अंतिम उत्तर \(646\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>646</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION3_Q15 - Domain and range of logarithmic and inverse sine functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(E_1 = \left\{x \in \mathbb{R} : x \neq 1 \text{ and } \frac{x}{x-1} &gt; 0\right\}\) and \(E_2 = \left\{x \in E_1 : \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right) \text{ is a real number}\right\}\).</p>
+<p>(Here, the inverse trigonometric function \(\sin^{-1} x\) assumes values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right].\))</p>
+<p>Let \(f: E_1 \to \mathbb{R}\) be the function defined by \(f(x) = \log_e\left(\frac{x}{x-1}\right)\) and \(g: E_2 \to \mathbb{R}\) be the function defined by \(g(x) = \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right).\)</p>
+<table>
+  <thead>
+    <tr>
+      <th>LIST-I</th>
+      <th>LIST-II</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> The range of \(f\) is</td>
+      <td><strong>1.</strong> \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\)</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> The range of \(g\) contains</td>
+      <td><strong>2.</strong> \((0, 1)\)</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> The domain of \(f\) contains</td>
+      <td><strong>3.</strong> \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> The domain of \(g\) is</td>
+      <td><strong>4.</strong> \((-\infty, 0) \cup (0, \infty)\)</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>5.</strong> \(\left(-\infty, \frac{e}{e-1}\right]\)</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>6.</strong> \((-\infty, 0) \cup \left(\frac{1}{2}, \frac{e}{e-1}\right]\)</td>
+    </tr>
+  </tbody>
+</table>
+<p>The correct option is:</p>
+<hr/>
+<p>माना \(E_1 = \left\{x \in \mathbb{R} : x \neq 1 \text{ और } \frac{x}{x-1} &gt; 0\right\}\) तथा \(E_2 = \left\{x \in E_1 : \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right) \text{ एक वास्तविक संख्या है}\right\}\) है।</p>
+<p>(यहाँ, प्रतिलोम त्रिकोणमितीय फलन \(\sin^{-1} x\) के मान \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) में हैं।)</p>
+<p>माना \(f: E_1 \to \mathbb{R}\) एक फलन है जो \(f(x) = \log_e\left(\frac{x}{x-1}\right)\) द्वारा परिभाषित है और \(g: E_2 \to \mathbb{R}\) एक फलन है जो \(g(x) = \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right)\) द्वारा परिभाषित है।</p>
+<table>
+  <thead>
+    <tr>
+      <th>सूची-I (LIST-I)</th>
+      <th>सूची-II (LIST-II)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> \(f\) का परिसर (range) है</td>
+      <td><strong>1.</strong> \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\)</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> \(g\) के परिसर (range) में समाहित है</td>
+      <td><strong>2.</strong> \((0, 1)\)</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> \(f\) के प्रांत (domain) में समाहित है</td>
+      <td><strong>3.</strong> \(\left[-\frac{1}{2}, \frac{1}{2}\right]\)</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> \(g\) का प्रांत (domain) है</td>
+      <td><strong>4.</strong> \((-\infty, 0) \cup (0, \infty)\)</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>5.</strong> \(\left(-\infty, \frac{e}{e-1}\right]\)</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>6.</strong> \((-\infty, 0) \cup \left(\frac{1}{2}, \frac{e}{e-1}\right]\)</td>
+    </tr>
+  </tbody>
+</table>
+<p>सही विकल्प है:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(E_1 = \left\{x \in \mathbb{R} : x \neq 1 \text{ and } \frac{x}{x-1} &gt; 0\right\}\) as the domain of \(f(x) = \log_e\left(\frac{x}{x-1}\right)\), and \(E_2 = \left\{x \in E_1 : \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right) \in \mathbb{R}\right\}\) as the domain of \(g(x) = \sin^{-1}(f(x))\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value branch of \(\sin^{-1} u\) is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), defined for \(u \in [-1, 1]\). Note that \(\frac{1}{1-e} &lt; 0\) and \(\frac{e}{e-1} &gt; 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sign analysis of rational inequalities \(\frac{x}{x-1} &gt; 0\).<br/>2. Monotonicity of \(\log_e u\) for \(u &gt; 0\).<br/>3. Domain of \(\sin^{-1}(u)\) is \([-1, 1]\), and its range is \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the domain \(E_1\) of \(f\):<br/>\[
+\frac{x}{x-1} &gt; 0 \implies x \in (-\infty, 0) \cup (1, \infty).
+\]
+Since \(\frac{1}{1-e} &lt; 0\) and \(\frac{e}{e-1} &gt; 1\), the set \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\) is a subset of \(E_1\), so the domain of \(f\) contains \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\).<br/>Next, find the range of \(f\):<br/>\[
+\frac{x}{x-1} = 1 + \frac{1}{x-1}.
+\]
+For \(x \in (-\infty, 0)\), \(\frac{1}{x-1} \in (-1, 0)\), so \(\frac{x}{x-1} \in (0, 1)\), giving \(\log_e\left(\frac{x}{x-1}\right) \in (-\infty, 0)\).<br/>For \(x \in (1, \infty)\), \(\frac{1}{x-1} \in (0, \infty)\), so \(\frac{x}{x-1} \in (1, \infty)\), giving \(\log_e\left(\frac{x}{x-1}\right) \in (0, \infty)\).<br/>Hence, the range of \(f\) is \((-\infty, 0) \cup (0, \infty)\).<br/>Next, find the domain \(E_2\) of \(g\):<br/>We need \(-1 \le \log_e\left(\frac{x}{x-1}\right) \le 1\), which means \(\frac{1}{e} \le \frac{x}{x-1} \le e\).<br/>- For \(x &lt; 0\), \(\frac{x}{x-1} &lt; 1 &lt; e\) holds automatically, and \(\frac{x}{x-1} \ge \frac{1}{e} \implies \frac{(e-1)x + 1}{e(x-1)} \ge 0\). Since \(x - 1 &lt; 0\), we need \((e-1)x + 1 \le 0 \implies x \le \frac{1}{1-e}\).<br/>- For \(x &gt; 1\), \(\frac{x}{x-1} &gt; 1 &gt; \frac{1}{e}\) holds automatically, and \(\frac{x}{x-1} \le e \implies x \le ex - e \implies (e-1)x \ge e \implies x \ge \frac{e}{e-1}\).<br/>Thus, the domain of \(g\) is \(E_2 = \left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\).<br/>Finally, find the range of \(g\):<br/>On \(E_2\), \(f(x)\) takes all values in \([-1, 0) \cup (0, 1]\). Applying \(\sin^{-1}\), the range of \(g\) is \(\left[-\frac{\pi}{2}, 0\right) \cup \left(0, \frac{\pi}{2}\right]\). Since \(\frac{\pi}{2} &gt; 1\), this range contains \((0, 1)\) (and does not contain \(\left[-\frac{1}{2}, \frac{1}{2}\right]\) because \(0\) is excluded).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the four correspondences: the range of \(f\) is \((-\infty, 0) \cup (0, \infty)\); the range of \(g\) contains \((0, 1)\); the domain of \(f\) contains \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\); and the domain of \(g\) is \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(f(x) = \log_e\left(\frac{x}{x-1}\right)\) के प्रांत के रूप में \(E_1 = \left\{x \in \mathbb{R} : x \neq 1 \text{ और } \frac{x}{x-1} &gt; 0\right\}\) तथा \(g(x) = \sin^{-1}(f(x))\) के प्रांत के रूप में \(E_2 = \left\{x \in E_1 : \sin^{-1}\left(\log_e\left(\frac{x}{x-1}\right)\right) \in \mathbb{R}\right\}\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\sin^{-1} u\) की मुख्य मान शाखा \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) है, जो \(u \in [-1, 1]\) के लिए परिभाषित है। ध्यान दें कि \(\frac{1}{1-e} &lt; 0\) और \(\frac{e}{e-1} &gt; 1\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. परिमेय असमिकाओं \(\frac{x}{x-1} &gt; 0\) का चिह्न विश्लेषण।<br/>2. \(u &gt; 0\) के लिए \(\log_e u\) की एकदिष्टता।<br/>3. \(\sin^{-1}(u)\) का प्रांत \([-1, 1]\) तथा इसका परिसर \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, \(f\) का प्रांत \(E_1\) ज्ञात करते हैं:<br/>\[
+\frac{x}{x-1} &gt; 0 \implies x \in (-\infty, 0) \cup (1, \infty).
+\]
+चूँकि \(\frac{1}{1-e} &lt; 0\) और \(\frac{e}{e-1} &gt; 1\) है, इसलिए समुच्चय \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\), \(E_1\) का एक उपसमुच्चय है, अतः \(f\) के प्रांत में \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\) समाहित है।<br/>अब, \(f\) का परिसर ज्ञात करते हैं:<br/>\[
+\frac{x}{x-1} = 1 + \frac{1}{x-1}.
+\]
+\(x \in (-\infty, 0)\) के लिए \(\frac{1}{x-1} \in (-1, 0)\), इसलिए \(\frac{x}{x-1} \in (0, 1)\), जिससे \(\log_e\left(\frac{x}{x-1}\right) \in (-\infty, 0)\) प्राप्त होता है।<br/>\(x \in (1, \infty)\) के लिए \(\frac{1}{x-1} \in (0, \infty)\), इसलिए \(\frac{x}{x-1} \in (1, \infty)\), जिससे \(\log_e\left(\frac{x}{x-1}\right) \in (0, \infty)\) प्राप्त होता है।<br/>अतः \(f\) का परिसर \((-\infty, 0) \cup (0, \infty)\) है।<br/>अब, \(g\) का प्रांत \(E_2\) ज्ञात करते हैं:<br/>हमें \(-1 \le \log_e\left(\frac{x}{x-1}\right) \le 1\) चाहिए, जिसका अर्थ \(\frac{1}{e} \le \frac{x}{x-1} \le e\) है।<br/>- \(x &lt; 0\) के लिए, \(\frac{x}{x-1} &lt; 1 &lt; e\) स्वतः सत्य है, और \(\frac{x}{x-1} \ge \frac{1}{e} \implies \frac{(e-1)x + 1}{e(x-1)} \ge 0\)। चूँकि \(x - 1 &lt; 0\), इसलिए \((e-1)x + 1 \le 0 \implies x \le \frac{1}{1-e}\)।<br/>- \(x &gt; 1\) के लिए, \(\frac{x}{x-1} &gt; 1 &gt; \frac{1}{e}\) स्वतः सत्य है, और \(\frac{x}{x-1} \le e \implies x \le ex - e \implies (e-1)x \ge e \implies x \ge \frac{e}{e-1}\)।<br/>इस प्रकार, \(g\) का प्रांत \(E_2 = \left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\) है।<br/>अंत में, \(g\) का परिसर ज्ञात करते हैं:<br/>\(E_2\) पर \(f(x)\), \([-1, 0) \cup (0, 1]\) में सभी मान ग्रहण करता है। \(\sin^{-1}\) लगाने पर \(g\) का परिसर \(\left[-\frac{\pi}{2}, 0\right) \cup \left(0, \frac{\pi}{2}\right]\) प्राप्त होता है। चूँकि \(\frac{\pi}{2} &gt; 1\), इस परिसर में \((0, 1)\) समाहित है (और \(\left[-\frac{1}{2}, \frac{1}{2}\right]\) समाहित नहीं है क्योंकि \(0\) अपवर्जित है)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चारों संगतियों की जाँच करने पर: \(f\) का परिसर \((-\infty, 0) \cup (0, \infty)\) है; \(g\) के परिसर में \((0, 1)\) समाहित है; \(f\) के प्रांत में \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\) समाहित है; तथा \(g\) का प्रांत \(\left(-\infty, \frac{1}{1-e}\right] \cup \left[\frac{e}{e-1}, \infty\right)\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 2; \mathbf{R} \to 1; \mathbf{S} \to 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 3; \mathbf{Q} \to 3; \mathbf{R} \to 6; \mathbf{S} \to 5\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 2; \mathbf{R} \to 1; \mathbf{S} \to 6\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 3; \mathbf{R} \to 6; \mathbf{S} \to 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q01 - Charge and current in switched circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>At time \(t = 0\), terminal \(A\) in the circuit shown in the figure is connected to \(B\) by a key and an alternating current \(I(t) = I_0 \cos(\omega t)\), with \(I_0 = 1\text{ A}\) and \(\omega = 500\text{ rad s}^{-1}\) starts flowing in it with the initial direction shown in the figure. At \(t = \frac{7\pi}{6\omega}\), the key is switched from \(B\) to \(D\). Now onwards only \(A\) and \(D\) are connected. A total charge \(Q\) flows from the battery to charge the capacitor fully. If \(C = 20\ \mu\text{F}\), \(R = 10\ \Omega\) and the battery is ideal with emf of \(50\text{ V}\), identify the correct statement(s).</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Circuit diagram with AC source, switch, capacitor, 50V battery, and resistor" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Peak alternating current \(I_0 = 1\text{ A}\), angular frequency \(\omega = 500\text{ rad s}^{-1}\), capacitance \(C = 20\ \mu\text{F} = 20 \times 10^{-6}\text{ F}\), resistance \(R = 10\ \Omega\), battery emf \(V = 50\text{ V}\). The switch connects \(A\) to \(B\) for \(0 \le t &lt; \frac{7\pi}{6\omega}\) and connects \(A\) to \(D\) at \(t = \frac{7\pi}{6\omega}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the initial current direction shown in the diagram (clockwise in the left loop, flowing into the upper plate of the capacitor) as positive. Let \(q(t)\) be the charge on the upper plate of the capacitor, with \(q(0) = 0\). In the right loop, the positive terminal of the \(50\text{ V}\) battery is connected to \(D\) (and hence to the upper plate when switched).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Charge from current: \(q(t) = \int_0^t I(t')\,dt'\).<br/>2. Capacitor voltage: \(V_C = \frac{q}{C}\).<br/>3. Kirchhoff's voltage law (KVL) in the \(RC\) loop: \(V - V_C - I R = 0\).<br/>4. Charge conservation: \(Q = q_f - q_i\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(0 \le t \le \frac{7\pi}{6\omega}\), the charge on the upper plate is:<br/>\[q(t) = \int_0^t I_0 \cos(\omega t')\,dt' = \frac{I_0}{\omega}\sin(\omega t)\]<br/>The maximum magnitude of charge on the capacitor before switching is:<br/>\[q_{\max} = \frac{I_0}{\omega} = \frac{1}{500} = 2 \times 10^{-3}\text{ C}\]<br/>Just before \(t = \frac{7\pi}{6\omega}\), the current is:<br/>\[I\left(\frac{7\pi}{6\omega}\right) = I_0 \cos\left(\frac{7\pi}{6}\right) = 1 \cdot \left(-\frac{\sqrt{3}}{2}\right) = -\frac{\sqrt{3}}{2}\text{ A}\]<br/>Because the current is negative, it flows anticlockwise in the left part of the circuit just before switching.<br/>At \(t = \frac{7\pi}{6\omega}\), the charge on the upper plate is:<br/>\[q_i = \frac{I_0}{\omega}\sin\left(\frac{7\pi}{6}\right) = 2 \times 10^{-3} \left(-\frac{1}{2}\right) = -1 \times 10^{-3}\text{ C}\]<br/>The potential difference across the capacitor (upper plate relative to lower plate) is:<br/>\[V_C = \frac{q_i}{C} = \frac{-1 \times 10^{-3}\text{ C}}{20 \times 10^{-6}\text{ F}} = -50\text{ V}\]<br/>Immediately after \(A\) is connected to \(D\), applying KVL to the right loop gives:<br/>\[I = \frac{V - V_C}{R} = \frac{50 - (-50)}{10} = \frac{100}{10} = 10\text{ A}\]<br/>When the capacitor is fully charged by the \(50\text{ V}\) battery, the final charge on the upper plate is:<br/>\[q_f = C V = (20 \times 10^{-6}\text{ F})(50\text{ V}) = +1 \times 10^{-3}\text{ C}\]<br/>The total charge flowing from the battery is:<br/>\[Q = q_f - q_i = 1 \times 10^{-3}\text{ C} - (-1 \times 10^{-3}\text{ C}) = 2 \times 10^{-3}\text{ C}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Units are consistent (\(\text{C}\) for charge and \(\text{A}\) for current). The maximum charge before switching is \(2 \times 10^{-3}\text{ C}\), the current just before switching is anticlockwise, the immediate current through \(R\) after switching is \(10\text{ A}\), and the total charge supplied by the battery is \(Q = 2 \times 10^{-3}\text{ C}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Magnitude of the maximum charge on the capacitor before \(t = \frac{7\pi}{6\omega}\) is \(1 \times 10^{-3}\text{ C}\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The current in the left part of the circuit just before \(t = \frac{7\pi}{6\omega}\) is clockwise.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Immediately after \(A\) is connected to \(D\), the current in \(R\) is \(10\text{ A}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(Q = 2 \times 10^{-3}\text{ C}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q02 - Interference fringes with two wavelengths</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A light source, which emits two wavelengths \(\lambda_1 = 400\text{ nm}\) and \(\lambda_2 = 600\text{ nm}\), is used in a Young's double slit experiment. If recorded fringe widths for \(\lambda_1\) and \(\lambda_2\) are \(\beta_1\) and \(\beta_2\) and number of fringes for them within a distance \(y\) on one side of the central maximum are \(m_1\) and \(m_2\), respectively, then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two wavelengths are \(\lambda_1 = 400\text{ nm}\) and \(\lambda_2 = 600\text{ nm}\) in a Young's double slit experiment with fixed slit separation \(d\) and screen distance \(D\). Fringe widths are \(\beta_1\) and \(\beta_2\), and the numbers of fringes within a distance \(y\) on one side of the central maximum are \(m_1\) and \(m_2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard small-angle approximation (\(D \gg d\)) applies, where fringe width is uniform across the screen.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Fringe width: \(\beta = \frac{\lambda D}{d}\).<br/>2. Angular fringe separation: \(\theta = \frac{\lambda}{d}\).<br/>3. Number of fringes in distance \(y\): \(m = \frac{y}{\beta}\).<br/>4. Position of \(n\)-th maximum: \(y_n^{\max} = n \frac{\lambda D}{d}\).<br/>5. Position of \(k\)-th minimum: \(y_k^{\min} = \left(k - \frac{1}{2}\right) \frac{\lambda D}{d}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\beta \propto \lambda\) and \(\lambda_2 &gt; \lambda_1\) (\(600\text{ nm} &gt; 400\text{ nm}\)), we have \(\beta_2 &gt; \beta_1\).<br/>Since \(m = \frac{y}{\beta} \propto \frac{1}{\beta}\) for a given distance \(y\), \(\beta_1 &lt; \beta_2\) implies \(m_1 &gt; m_2\).<br/>For the angular separation \(\theta = \frac{\lambda}{d}\), since \(\lambda_1 &lt; \lambda_2\), the angular separation for \(\lambda_1\) is smaller than that for \(\lambda_2\).<br/>Checking the overlap of the 3rd maximum of \(\lambda_2\) and the 5th minimum of \(\lambda_1\):<br/>\[y_3^{\max}(\lambda_2) = 3 \frac{\lambda_2 D}{d} = 3 \times 600\text{ nm} \cdot \frac{D}{d} = 1800\text{ nm} \cdot \frac{D}{d}\]<br/>\[y_5^{\min}(\lambda_1) = \left(5 - \frac{1}{2}\right) \frac{\lambda_1 D}{d} = 4.5 \times 400\text{ nm} \cdot \frac{D}{d} = 1800\text{ nm} \cdot \frac{D}{d}\]<br/>Since both positions are equal, the 3rd maximum of \(\lambda_2\) overlaps with the 5th minimum of \(\lambda_1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All relations hold consistently: \(\beta_2 &gt; \beta_1\), \(m_1 &gt; m_2\), and the 3rd maximum of \(\lambda_2\) overlaps with the 5th minimum of \(\lambda_1\), while the angular separation for \(\lambda_1\) is less than that for \(\lambda_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\beta_2 &gt; \beta_1\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(m_1 &gt; m_2\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>From the central maximum, 3rd maximum of \(\lambda_2\) overlaps with 5th minimum of \(\lambda_1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The angular separation of fringes for \(\lambda_1\) is greater than \(\lambda_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q03 - Stationary waves on a taut string</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One end of a taut string of length \(3\text{ m}\) along the \(x\) axis is fixed at \(x = 0\). The speed of the waves in the string is \(100\text{ m s}^{-1}\). The other end of the string is vibrating in the \(y\) direction so that stationary waves are set up in the string. The possible waveform(s) of these stationary waves is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of the string \(L = 3\text{ m}\) along the \(x\)-axis, fixed at \(x = 0\). Wave speed \(v = 100\text{ m s}^{-1}\). The other end at \(x = 3\text{ m}\) is vibrating in the \(y\)-direction.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A stationary wave on the string has the form \(y(x,t) = A \sin(kx) \cos(\omega t)\). Since \(x = 0\) is fixed, \(y(0,t) = 0\) is satisfied. Since \(x = 3\text{ m}\) is vibrating, it cannot be a permanent node, which requires \(\sin(kL) \neq 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Wave speed relation: \(v = \frac{\omega}{k} = 100\text{ m s}^{-1}\).<br/>2. Boundary condition at the vibrating end \(x = 3\text{ m}\): \(\sin(3k) \neq 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let us evaluate \(v = \frac{\omega}{k}\) and \(\sin(3k)\) for each candidate waveform:<br/>1. For \(k = \frac{\pi}{6}\text{ m}^{-1}\) and \(\omega = \frac{50\pi}{3}\text{ rad s}^{-1}\):<br/>\[v = \frac{50\pi/3}{\pi/6} = 100\text{ m s}^{-1}, \quad \sin(3k) = \sin\left(\frac{3\pi}{6}\right) = \sin\left(\frac{\pi}{2}\right) = 1 \neq 0\]<br/>This satisfies both conditions.<br/>2. For \(k = \frac{\pi}{3}\text{ m}^{-1}\) and \(\omega = \frac{100\pi}{3}\text{ rad s}^{-1}\):<br/>\[v = \frac{100\pi/3}{\pi/3} = 100\text{ m s}^{-1}, \quad \sin(3k) = \sin\left(\frac{3\pi}{3}\right) = \sin(\pi) = 0\]<br/>This places a node at \(x = 3\text{ m}\), which contradicts the condition that the end at \(x = 3\text{ m}\) is vibrating.<br/>3. For \(k = \frac{5\pi}{6}\text{ m}^{-1}\) and \(\omega = \frac{250\pi}{3}\text{ rad s}^{-1}\):<br/>\[v = \frac{250\pi/3}{5\pi/6} = 100\text{ m s}^{-1}, \quad \sin(3k) = \sin\left(\frac{15\pi}{6}\right) = \sin\left(\frac{5\pi}{2}\right) = 1 \neq 0\]<br/>This satisfies both conditions.<br/>4. For \(k = \frac{5\pi}{2}\text{ m}^{-1}\) and \(\omega = 250\pi\text{ rad s}^{-1}\):<br/>\[v = \frac{250\pi}{5\pi/2} = 100\text{ m s}^{-1}, \quad \sin(3k) = \sin\left(\frac{15\pi}{2}\right) = -1 \neq 0\]<br/>This satisfies both conditions.</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three valid waveforms have wave speed \(100\text{ m s}^{-1}\) and non-zero amplitude at \(x = 3\text{ m}\). The waveform with \(k = \frac{\pi}{3}\text{ m}^{-1}\) is excluded because it has a node at \(x = 3\text{ m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{\pi x}{6} \cos \frac{50\pi t}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{\pi x}{3} \cos \frac{100\pi t}{3}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{5\pi x}{6} \cos \frac{250\pi t}{3}\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(y(t) = A \sin \frac{5\pi x}{2} \cos 250\pi t\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q04 - Parallel plate capacitor with partial dielectric</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A parallel plate capacitor has a dielectric slab of dielectric constant \(K\) between its plates that covers \(1/3\) of the area of its plates, as shown in the figure. The total capacitance of the capacitor is \(C\) while that of the portion with dielectric in between is \(C_1\). When the capacitor is charged, the plate area covered by the dielectric gets charge \(Q_1\) and the rest of the area gets charge \(Q_2\). The electric field in the dielectric is \(E_1\) and that in the other portion is \(E_2\). Choose the correct option/options, ignoring edge effects.</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Parallel plate capacitor partially filled with dielectric slab" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A parallel plate capacitor of plate area \(A\) and separation \(d\) has a dielectric slab of dielectric constant \(K\) covering area \(A_1 = \frac{A}{3}\), while the remaining area \(A_2 = \frac{2A}{3}\) is air-filled. Total capacitance is \(C\), dielectric-portion capacitance is \(C_1\), charges on the two portions are \(Q_1\) and \(Q_2\), and electric fields are \(E_1\) and \(E_2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Ignoring edge effects, the two conducting plates are each equipotential surfaces, so the potential difference \(V\) across both portions is identical. Thus, the two portions behave as two capacitors connected in parallel.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Uniform electric field between parallel plates: \(E = \frac{V}{d}\).<br/>2. Parallel plate capacitance: \(C_{\text{part}} = \frac{K \varepsilon_0 A_{\text{part}}}{d}\).<br/>3. Equivalent capacitance in parallel: \(C = C_1 + C_2\).<br/>4. Charge on a capacitor: \(Q = C_{\text{part}} V\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since both portions share the same potential difference \(V\) and plate separation \(d\):<br/>\[E_1 = \frac{V}{d}, \quad E_2 = \frac{V}{d} \implies \frac{E_1}{E_2} = 1\]<br/>The capacitances of the two portions are:<br/>\[C_1 = \frac{K \varepsilon_0 (A/3)}{d} = \frac{K \varepsilon_0 A}{3d}\]<br/>\[C_2 = \frac{\varepsilon_0 (2A/3)}{d} = \frac{2\varepsilon_0 A}{3d}\]<br/>The total capacitance is:<br/>\[C = C_1 + C_2 = \frac{(K + 2)\varepsilon_0 A}{3d}\]<br/>Taking the ratio \(\frac{C}{C_1}\):<br/>\[\frac{C}{C_1} = \frac{(K + 2)\varepsilon_0 A / (3d)}{K \varepsilon_0 A / (3d)} = \frac{2 + K}{K}\]<br/>The ratio of charges is:<br/>\[\frac{Q_1}{Q_2} = \frac{C_1 V}{C_2 V} = \frac{C_1}{C_2} = \frac{K}{2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(K = 1\), \(\frac{C}{C_1} = 3\) and \(\frac{Q_1}{Q_2} = \frac{1}{2}\), which matches a uniform air capacitor split in a \(1:2\) area ratio. Thus, \(\frac{E_1}{E_2} = 1\) and \(\frac{C}{C_1} = \frac{2 + K}{K}\) are correct.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{E_1}{E_2} = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{E_1}{E_2} = \frac{1}{K}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{Q_1}{Q_2} = \frac{3}{K}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{C}{C_1} = \frac{2 + K}{K}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q05 - Electric fields of point, line, and plane charges</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E_1(r)\), \(E_2(r)\) and \(E_3(r)\) be the respective electric fields at a distance \(r\) from a point charge \(Q\), an infinitely long wire with constant linear charge density \(\lambda\), and an infinite plane with uniform surface charge density \(\sigma\). If \(E_1(r_0) = E_2(r_0) = E_3(r_0)\) at a given distance \(r_0\), then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Electric field magnitudes at distance \(r\) are \(E_1(r)\) (point charge \(Q\)), \(E_2(r)\) (infinitely long wire with linear charge density \(\lambda\)), and \(E_3(r)\) (infinite plane with surface charge density \(\sigma\)). At \(r = r_0\), \(E_1(r_0) = E_2(r_0) = E_3(r_0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All charges are in free space (permittivity \(\varepsilon_0\)) and \(Q, \lambda, \sigma\) are taken as positive magnitudes.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Point charge: \(E_1(r) = \frac{Q}{4\pi\varepsilon_0 r^2}\).<br/>2. Infinite line charge: \(E_2(r) = \frac{\lambda}{2\pi\varepsilon_0 r}\).<br/>3. Infinite plane sheet of charge: \(E_3(r) = \frac{\sigma}{2\varepsilon_0}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating \(E_1(r_0) = E_3(r_0)\):<br/>\[\frac{Q}{4\pi\varepsilon_0 r_0^2} = \frac{\sigma}{2\varepsilon_0} \implies Q = 2\sigma\pi r_0^2\]<br/>Equating \(E_2(r_0) = E_3(r_0)\):<br/>\[\frac{\lambda}{2\pi\varepsilon_0 r_0} = \frac{\sigma}{2\varepsilon_0} \implies r_0 = \frac{\lambda}{\pi\sigma}\]<br/>Now evaluate the fields at \(r = \frac{r_0}{2}\):<br/>\[E_1\left(\frac{r_0}{2}\right) = \frac{Q}{4\pi\varepsilon_0 (r_0/2)^2} = 4 E_1(r_0)\]<br/>\[E_2\left(\frac{r_0}{2}\right) = \frac{\lambda}{2\pi\varepsilon_0 (r_0/2)} = 2 E_2(r_0)\]<br/>\[E_3\left(\frac{r_0}{2}\right) = E_3(r_0)\]<br/>Since \(E_1(r_0) = E_2(r_0) = E_3(r_0)\), we obtain:<br/>\[E_1\left(\frac{r_0}{2}\right) = 2 E_2\left(\frac{r_0}{2}\right) \quad \text{and} \quad E_2\left(\frac{r_0}{2}\right) = 2 E_3\left(\frac{r_0}{2}\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(E_1 \propto r^{-2}\), \(E_2 \propto r^{-1}\), and \(E_3 \propto r^0\), halving the distance multiplies \(E_1\) by \(4\), \(E_2\) by \(2\), and \(E_3\) by \(1\). Therefore, \(E_1(r_0/2) = 2E_2(r_0/2)\) is the only correct relation.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q = 4\sigma\pi r_0^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(r_0 = \frac{\lambda}{2\pi\sigma}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(E_1(r_0/2) = 2E_2(r_0/2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(E_2(r_0/2) = 4E_3(r_0/2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q06 - Resonance column experiment to identify gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student is performing an experiment using a resonance column and a tuning fork of frequency \(244\text{ s}^{-1}\). He is told that the air in the tube has been replaced by another gas (assume that the column remains filled with the gas). If the minimum height at which resonance occurs is \((0.350 \pm 0.005)\text{ m}\), the gas in the tube is</p><p>(Useful information: \(\sqrt{167RT} = 640\text{ J}^{1/2}\text{ mole}^{-1/2}\); \(\sqrt{140RT} = 590\text{ J}^{1/2}\text{ mole}^{-1/2}\). The molar masses \(M\) in grams are given in the options. Take the values of \(\sqrt{\frac{10}{M}}\) for each gas as given there.)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Tuning fork frequency \(f = 244\text{ s}^{-1}\), minimum resonance length \(L_1 = (0.350 \pm 0.005)\text{ m}\), \(\sqrt{167RT} = 640\text{ J}^{1/2}\text{ mol}^{-1/2}\), \(\sqrt{140RT} = 590\text{ J}^{1/2}\text{ mol}^{-1/2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The resonance column acts as a closed organ pipe, so the fundamental (minimum) resonance height corresponds to \(L_1 = \frac{\lambda}{4}\) (neglecting end correction). Monatomic gases (Neon, Argon) have \(\gamma = \frac{5}{3} \approx 1.67\), and diatomic gases (Nitrogen, Oxygen) have \(\gamma = \frac{7}{5} = 1.40\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Fundamental resonance in a closed pipe: \(v = 4 f L_1\).<br/>2. Speed of sound in an ideal gas: \(v = \sqrt{\frac{\gamma R T}{M_{\text{kg}}}} = \sqrt{\frac{1000\gamma R T}{M}} = \sqrt{100\gamma R T} \cdot \sqrt{\frac{10}{M}}\), where \(M\) is the molar mass in \(\text{g mol}^{-1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the experimental measurement, the speed of sound in the gas is:<br/>\[v = 4 \times 244 \times (0.350 \pm 0.005) = (341.6 \pm 4.9)\text{ m s}^{-1}\]<br/>Thus, \(v\) lies in the range \([336.7\text{ m s}^{-1},\ 346.5\text{ m s}^{-1}]\).<br/>Now calculate the theoretical speed of sound for each gas:<br/>1. Neon (monatomic, \(\gamma = 1.67\), \(M = 20\), \(\sqrt{\frac{10}{20}} = \frac{7}{10}\)):<br/>\[v_{\text{Ne}} = 640 \times \frac{7}{10} = 448\text{ m s}^{-1}\]<br/>2. Nitrogen (diatomic, \(\gamma = 1.40\), \(M = 28\), \(\sqrt{\frac{10}{28}} = \frac{3}{5}\)):<br/>\[v_{\text{N}_2} = 590 \times \frac{3}{5} = 354\text{ m s}^{-1}\]<br/>3. Oxygen (diatomic, \(\gamma = 1.40\), \(M = 32\), \(\sqrt{\frac{10}{32}} = \frac{9}{16}\)):<br/>\[v_{\text{O}_2} = 590 \times \frac{9}{16} = 331.9\text{ m s}^{-1}\]<br/>4. Argon (monatomic, \(\gamma = 1.67\), \(M = 36\), \(\sqrt{\frac{10}{36}} = \frac{17}{32}\)):<br/>\[v_{\text{Ar}} = 640 \times \frac{17}{32} = 340\text{ m s}^{-1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Only \(340\text{ m s}^{-1}\) lies within the experimental range \([336.7\text{ m s}^{-1},\ 346.5\text{ m s}^{-1}]\). Therefore, the gas in the tube is Argon (\(M = 36\), \(\sqrt{\frac{10}{36}} = \frac{17}{32}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Neon (\(M = 20\), \(\sqrt{\frac{10}{20}} = \frac{7}{10}\))</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Nitrogen (\(M = 28\), \(\sqrt{\frac{10}{28}} = \frac{3}{5}\))</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Oxygen (\(M = 32\), \(\sqrt{\frac{10}{32}} = \frac{9}{16}\))</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Argon (\(M = 36\), \(\sqrt{\frac{10}{36}} = \frac{17}{32}\))</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q07 - Heating water with series and parallel wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Heater of an electric kettle is made of a wire of length \(L\) and diameter \(d\). It takes \(4\text{ minutes}\) to raise the temperature of \(0.5\text{ kg}\) water by \(40\text{ K}\). This heater is replaced by a new heater having two wires of the same material, each of length \(L\) and diameter \(2d\). The way these wires are connected is given in the options. How much time in minutes will it take to raise the temperature of the same amount of water by \(40\text{ K}\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Original heater wire: length \(L\), diameter \(d\), heating time \(t = 4\text{ minutes}\) for \(0.5\text{ kg}\) of water by \(\Delta T = 40\text{ K}\). New heater: two wires of the same material, each of length \(L\) and diameter \(2d\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The kettle operates at the same constant supply voltage \(V\), and the heat required \(H = m s \Delta T\) is identical in all cases with negligible heat loss.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Resistance of a cylindrical wire: \(R = \rho \frac{L}{A} = \frac{4\rho L}{\pi d^2}\).<br/>2. Joule heating at constant voltage: \(H = \frac{V^2}{R_{\text{eq}}} t\).<br/>3. Series resistance: \(R_{\text{series}} = R_1 + R_2\).<br/>4. Parallel resistance: \(R_{\text{parallel}} = \frac{R_1 R_2}{R_1 + R_2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let the resistance of the original wire be \(R = \frac{4\rho L}{\pi d^2}\).<br/>Each new wire has diameter \(2d\), so its resistance is:<br/>\[R' = \frac{4\rho L}{\pi (2d)^2} = \frac{R}{4}\]<br/>Since \(H = \frac{V^2}{R_{\text{eq}}} t_{\text{new}} = \frac{V^2}{R} t\), the new time is \(t_{\text{new}} = \frac{R_{\text{eq}}}{R} t\).<br/>1. When the two wires are connected in series:<br/>\[R_{\text{eq}} = R' + R' = \frac{R}{4} + \frac{R}{4} = \frac{R}{2}\]<br/>\[t_{\text{series}} = \frac{1}{2} \times 4\text{ min} = 2\text{ min}\]<br/>2. When the two wires are connected in parallel:<br/>\[R_{\text{eq}} = \frac{R'}{2} = \frac{R}{8}\]<br/>\[t_{\text{parallel}} = \frac{1}{8} \times 4\text{ min} = 0.5\text{ min}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Doubling the diameter reduces resistance by a factor of \(4\). Two such wires in series give \(R/2\) (halving the time to \(2\text{ minutes}\)), while in parallel they give \(R/8\) (reducing the time to \(0.5\text{ minutes}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\) if wires are in parallel</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\) if wires are in series</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\) if wires are in series</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(0.5\) if wires are in parallel</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q08 - Static equilibrium of a ladder about to slip</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the figure, a ladder of mass \(m\) is shown leaning against a wall. It is in static equilibrium making an angle \(\theta\) with the horizontal floor. The coefficient of friction between the wall and the ladder is \(\mu_1\) and that between the floor and the ladder is \(\mu_2\). The normal reaction of the wall on the ladder is \(N_1\) and that of the floor is \(N_2\). If the ladder is about to slip, then</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Ladder leaning against a vertical wall and horizontal floor" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform ladder of mass \(m\) and length \(L\) leans against a vertical wall at an angle \(\theta\) to the horizontal floor. Coefficients of friction are \(\mu_1\) (wall) and \(\mu_2\) (floor). Normal reactions are \(N_1\) (wall) and \(N_2\) (floor). The ladder is on the verge of slipping.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>When the ladder is about to slip, its bottom moves away from the wall and its top moves downward. Therefore, the floor friction \(f_2 = \mu_2 N_2\) acts horizontally toward the wall, and the wall friction \(f_1 = \mu_1 N_1\) acts vertically upward. The weight \(mg\) acts downward at the midpoint \(L/2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Horizontal force equilibrium: \(\sum F_x = 0\).<br/>2. Vertical force equilibrium: \(\sum F_y = 0\).<br/>3. Rotational equilibrium about the floor contact point: \(\sum \tau = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying horizontal and vertical force balance:<br/>\[N_1 = f_2 = \mu_2 N_2\]<br/>\[N_2 + f_1 = mg \implies N_2 + \mu_1 N_1 = mg\]<br/>Substituting \(N_1 = \mu_2 N_2\) into the vertical equation:<br/>\[N_2 + \mu_1 \mu_2 N_2 = mg \implies N_2 = \frac{mg}{1 + \mu_1 \mu_2}\]<br/>This holds whenever \(\mu_1 \neq 0\) and \(\mu_2 \neq 0\).<br/>Taking torques about the bottom end of the ladder:<br/>\[N_1 L \sin\theta + f_1 L \cos\theta = mg \frac{L}{2} \cos\theta\]<br/>Dividing by \(L \cos\theta\):<br/>\[N_1 \tan\theta + \mu_1 N_1 = \frac{mg}{2}\]<br/>Let us check the special cases:<br/>- If \(\mu_1 = 0\) and \(\mu_2 \neq 0\): the torque equation gives \(N_1 \tan\theta = \frac{mg}{2}\), while \(N_2 = mg\) gives \(N_2 \tan\theta = mg \tan\theta \neq \frac{mg}{2}\) in general.<br/>- If \(\mu_2 = 0\): then \(N_1 = \mu_2 N_2 = 0\), which makes the left-hand side of \(N_1 \tan\theta + \mu_1 N_1 = \frac{mg}{2}\) zero, so equilibrium is impossible on a frictionless floor.</p><p><strong>Step 5: Check and Final Answer</strong><br/>When both surfaces have friction (\(\mu_1 \neq 0, \mu_2 \neq 0\)), \(N_2 = \frac{mg}{1 + \mu_1 \mu_2}\). When the wall is smooth (\(\mu_1 = 0, \mu_2 \neq 0\)), \(N_1 \tan\theta = \frac{mg}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu_1 = 0,\ \mu_2 \neq 0\) and \(N_2 \tan\theta = \frac{mg}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu_1 \neq 0,\ \mu_2 = 0\) and \(N_1 \tan\theta = \frac{mg}{2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\mu_1 \neq 0,\ \mu_2 \neq 0\) and \(N_2 = \frac{mg}{1 + \mu_1\mu_2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\mu_1 = 0,\ \mu_2 \neq 0\) and \(N_1 \tan\theta = \frac{mg}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_Q09 - Refraction through thin film on glass cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A transparent thin film of uniform thickness and refractive index \(n_1 = 1.4\) is coated on the convex spherical surface of radius \(R\) at one end of a long solid glass cylinder of refractive index \(n_2 = 1.5\), as shown in the figure. Rays of light parallel to the axis of the cylinder traversing through the film from air to glass get focused at distance \(f_1\) from the film, while rays of light traversing from glass to air get focused at distance \(f_2\) from the film. Then</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Thin transparent film on convex spherical end of a long glass cylinder" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Thin uniform film of refractive index \(n_1 = 1.4\) on a convex spherical surface of radius \(R\) at the end of a long glass cylinder of refractive index \(n_2 = 1.5\). Refractive index of air is \(n_0 = 1\). Focal distances from the film are \(f_1\) (air to glass) and \(f_2\) (glass to air).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Paraxial rays are assumed. Because the film is thin and of uniform thickness, both interfaces have the same radius of curvature \(R\) and the separation between them is negligible. Using the standard Cartesian sign convention in the direction of incident light: for air to glass, the surface is convex so radius of curvature is \(+R\); for glass to air, the surface is concave toward the incident light so radius of curvature is \(-R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Refraction at a single spherical surface:<br/>\[\frac{n_{\text{final}}}{v} - \frac{n_{\text{initial}}}{u} = \frac{n_{\text{final}} - n_{\text{initial}}}{R_{\text{curv}}}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For rays traversing from air (\(n_0 = 1\)) to glass (\(n_2 = 1.5\)) through the thin film (\(n_1 = 1.4\)), with \(u = \infty\):<br/>First refraction (air to film):<br/>\[\frac{n_1}{v_1} - \frac{1}{\infty} = \frac{n_1 - 1}{+R}\]<br/>Second refraction (film to glass, with \(u_2 = v_1\) since the film is thin):<br/>\[\frac{n_2}{f_1} - \frac{n_1}{v_1} = \frac{n_2 - n_1}{+R}\]<br/>Adding the two equations eliminates \(n_1\) and \(v_1\):<br/>\[\frac{n_2}{f_1} = \frac{n_1 - 1}{R} + \frac{n_2 - n_1}{R} = \frac{n_2 - 1}{R}\]<br/>Substituting \(n_2 = 1.5\):<br/>\[\frac{1.5}{f_1} = \frac{1.5 - 1}{R} = \frac{0.5}{R} \implies f_1 = 3R \implies |f_1| = 3R\]<br/>2. For rays traversing from glass (\(n_2 = 1.5\)) to air (\(n_0 = 1\)) through the thin film (\(n_1 = 1.4\)), with \(u = \infty\) and \(R_{\text{curv}} = -R\):<br/>First refraction (glass to film):<br/>\[\frac{n_1}{v_1'} - \frac{n_2}{\infty} = \frac{n_1 - n_2}{-R}\]<br/>Second refraction (film to air, \(u_2' = v_1'\)):<br/>\[\frac{1}{f_2} - \frac{n_1}{v_1'} = \frac{1 - n_1}{-R}\]<br/>Adding the two equations:<br/>\[\frac{1}{f_2} = \frac{n_1 - n_2}{-R} + \frac{1 - n_1}{-R} = \frac{1 - n_2}{-R} = \frac{n_2 - 1}{R}\]<br/>Substituting \(n_2 = 1.5\):<br/>\[\frac{1}{f_2} = \frac{1.5 - 1}{R} = \frac{0.5}{R} \implies f_2 = 2R \implies |f_2| = 2R\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\frac{f_1}{f_2} = \frac{n_2}{1} = 1.5\), as expected for the two focal lengths of a single spherical refracting surface separating media of refractive indices \(1\) and \(n_2\), because a thin uniform film does not change the net optical power. Thus, \(|f_1| = 3R\) and \(|f_2| = 2R\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|f_1| = 3R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(|f_1| = 2.8R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|f_2| = 2R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(|f_2| = 1.4R\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

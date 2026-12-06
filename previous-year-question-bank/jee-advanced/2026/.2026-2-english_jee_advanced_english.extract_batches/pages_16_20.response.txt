@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q12 - Brewster angle polarization through parallel slabs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>As shown in the figure, a ray \(AB\) of unpolarized light enters from water of refractive index \(n_{w} = 4/3\) into a medium of refractive index \(n_{p} = 4/\sqrt{3}\) after passing through a glass plate of refractive index \(n_{g} = 1.5\) and a layer of water. At a particular incident angle \(i\) the reflected ray \(CD\) is polarized in the direction as shown in the figure. The value of \(i\) (in degrees) is:</p>
+<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Unpolarized ray entering water, glass, water, and reflecting from medium p" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An unpolarized ray \(AB\) is incident from water (\(n_w = \frac{4}{3}\)) at angle \(i\) onto a glass plate (\(n_g = 1.5\)), passes into another layer of water (\(n_w = \frac{4}{3}\)), and reflects off a medium of refractive index \(n_p = \frac{4}{\sqrt{3}}\). The reflected ray \(CD\) is completely linearly polarized perpendicular to the plane of incidence.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All interfaces are parallel to each other. Complete polarization upon reflection occurs at Brewster's angle.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Brewster's law at the interface from medium \(1\) to medium \(2\): \(\tan\theta_B = \frac{n_2}{n_1}\).<br/>2. Snell's law across parallel interfaces: \(n_1 \sin\theta_1 = n_2 \sin\theta_2 = n_3 \sin\theta_3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At the interface between water (\(n_w = \frac{4}{3}\)) and medium \(p\) (\(n_p = \frac{4}{\sqrt{3}}\)), the angle of incidence \(\theta_B\) must equal Brewster's angle for the reflected ray to be completely polarized:<br/>\[\tan\theta_B = \frac{n_p}{n_w} = \frac{4/\sqrt{3}}{4/3} = \sqrt{3} \implies \theta_B = 60^\circ\]<br/>Since all boundaries are parallel, applying Snell's law across the water–glass–water stack gives:<br/>\[n_w \sin i = n_g \sin r_g = n_w \sin\theta_B\]<br/>Therefore:<br/>\[\sin i = \sin\theta_B \implies i = \theta_B = 60^\circ\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check for total internal reflection at the glass–water interface: \(n_w \sin 60^\circ = \frac{4}{3}\left(\frac{\sqrt{3}}{2}\right) = \frac{2}{\sqrt{3}} \approx 1.155 &lt; n_g = 1.5\), so the ray refracts normally without total internal reflection. Thus, \(i = 60^\circ\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>60</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q13 - Current in half-deflection galvanometer circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>As shown in the figure, the resistance of a galvanometer \(G\) can be found by the half-deflection method. Here the resistance \(R_{2}\) is adjusted such that when the key \(K\) is closed the deflection in the galvanometer becomes half of the value as compared to when \(K\) is open. Half-deflection is obtained at \(R_{2} = 4\,\Omega\) and thus the galvanometer resistance is found to be \(6\,\Omega\). In this half-deflection condition the current (in \(\text{mA}\)) through the resistor \(R_{1}\) is:</p>
+<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Half-deflection galvanometer circuit with 10 V battery, R1, G, R2, and key K" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Battery e.m.f. \(V = 10\,\text{V}\), shunt resistance \(R_2 = 4\,\Omega\) at half-deflection, and galvanometer resistance \(G = 6\,\Omega\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The battery has negligible internal resistance, and galvanometer deflection is directly proportional to the current passing through it.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Current through \(G\) with \(K\) open: \(I_g = \frac{V}{R_1 + G}\).<br/>2. Current through \(R_1\) with \(K\) closed: \(I_1 = \frac{V}{R_1 + \frac{G R_2}{G + R_2}}\).<br/>3. Current division in parallel branches: \(I_g' = I_1 \frac{R_2}{G + R_2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>With \(K\) open, \(I_g = \frac{10}{R_1 + 6}\).<br/>With \(K\) closed, the parallel combination of \(G = 6\,\Omega\) and \(R_2 = 4\,\Omega\) has equivalent resistance:<br/>\[R_{eq} = \frac{6 \times 4}{6 + 4} = 2.4\,\Omega\]<br/>The current through \(R_1\) is \(I_1 = \frac{10}{R_1 + 2.4}\), and the galvanometer current is:<br/>\[I_g' = \frac{10}{R_1 + 2.4} \cdot \frac{4}{6 + 4} = \frac{4}{R_1 + 2.4}\]<br/>Since \(I_g' = \frac{1}{2} I_g\):<br/>\[\frac{4}{R_1 + 2.4} = \frac{5}{R_1 + 6} \implies 4(R_1 + 6) = 5(R_1 + 2.4) \implies 4R_1 + 24 = 5R_1 + 12 \implies R_1 = 12\,\Omega\]<br/>Therefore, in the half-deflection condition (with \(K\) closed), the current through \(R_1\) is:<br/>\[I_1 = \frac{10}{12 + 2.4} = \frac{10}{14.4}\,\text{A} = \frac{25}{36}\,\text{A} \approx 0.69444\,\text{A} = 694.44\,\text{mA}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the standard exact half-deflection relation \(G = \frac{R_1 R_2}{R_1 - R_2}\): \(6 = \frac{4R_1}{R_1 - 4} \implies R_1 = 12\,\Omega\), confirming our value. Thus, the current through \(R_1\) is \(694.44\,\text{mA}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>694.44</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION3_Q14 - Unit conversion of free space impedance</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a new system of units, the units of mass, length, time and current are \(5\,\text{kg}\), \(5\,\text{m}\), \(5\,\text{s}\) and \(5\,\text{A}\), respectively. If \(\mu_{0}\) and \(\epsilon_{0}\) are the permeability and permittivity of free space, respectively, then in this new system of units, the magnitude of one SI unit of \(\sqrt{\mu_{0}/\epsilon_{0}}\), is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In the new system of units: \(M' = 5\,\text{kg}\), \(L' = 5\,\text{m}\), \(T' = 5\,\text{s}\), and \(I' = 5\,\text{A}\). We need the magnitude of \(1\) SI unit of \(\sqrt{\mu_0/\epsilon_0}\) in the new system.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard dimensional analysis in the MKSA (SI) system is used.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sqrt{\mu_0/\epsilon_0}\) is the impedance of free space, which has the dimensions of electrical resistance \(R = \frac{V}{I} = \frac{W}{q I}\).<br/>2. Dimensional formula of resistance: \([R] = \frac{[M L^2 T^{-2}]}{[I T][I]} = [M^1 L^2 T^{-3} I^{-2}]\).<br/>3. Conversion relation: \(n_1 [M_1^a L_1^b T_1^c I_1^d] = n_2 [M_2^a L_2^b T_2^c I_2^d]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expressing \(1\) SI unit of \(\sqrt{\mu_0/\epsilon_0}\) in terms of the new base units:<br/>\[1\,\text{SI unit} = (1\,\text{kg})^1 (1\,\text{m})^2 (1\,\text{s})^{-3} (1\,\text{A})^{-2}\]<br/>Since \(1\,\text{kg} = \frac{1}{5}M'\), \(1\,\text{m} = \frac{1}{5}L'\), \(1\,\text{s} = \frac{1}{5}T'\), and \(1\,\text{A} = \frac{1}{5}I'\):<br/>\[1\,\text{SI unit} = \left(\frac{1}{5}M'\right)^1 \left(\frac{1}{5}L'\right)^2 \left(\frac{1}{5}T'\right)^{-3} \left(\frac{1}{5}I'\right)^{-2} = \left(\frac{1}{5}\right)^{1 + 2 - 3 - 2} M' L'^2 T'^{-3} I'^{-2}\]<br/>\[= \left(\frac{1}{5}\right)^{-2}\,\text{new units} = 25\,\text{new units}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions directly: \([\mu_0] = [M L T^{-2} I^{-2}]\) and \([\epsilon_0] = [M^{-1} L^{-3} T^4 I^2]\), so \([\mu_0/\epsilon_0] = [M^2 L^4 T^{-6} I^{-4}]\), whose square root is \([M L^2 T^{-3} I^{-2}]\). Sum of exponents is \(1 + 2 - 3 - 2 = -2\), giving \(5^2 = 25\). Therefore, the magnitude is \(25\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q15 - Liquid height in two-chamber draining container</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A container of height \(2\,\text{m}\), length \(2\,\text{m}\) and breadth \(1\,\text{m}\) is made of insulating vertical walls and two large area horizontal metal plates (\(M_1\) and \(M_2\)) which extend far beyond the vertical walls in all directions. The container is partitioned into two equal chambers with a thin insulating vertical wall. The partition wall contains a small hole of cross-sectional area \(\sqrt{10}\,\text{cm}^2\) near its bottom edge. Initially the hole is closed and the left chamber of the container is completely filled with a liquid of dielectric constant \(\varepsilon_r = 15\) and the right chamber is empty (\(\varepsilon_r = 1\)). At time \(t = 0\), the hole is opened and the liquid flows from the left chamber to the right chamber. In both the chambers, the space above the liquid has \(\varepsilon_r = 1\) and is maintained at atmospheric pressure. The schematic of the container at a time \(t &gt; 0\) is shown in the figure.</p>
+<p>[Given: acceleration due to gravity is \(10\,\text{ms}^{-2}\).]</p>
+<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Partitioned two-chamber container with dielectric liquid between metal plates M1 and M2" /></p>
+<p>The height (in \(\text{m}\)) of the liquid in left chamber at \(t = 500\,\text{s}\) is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Container height \(H = 2\,\text{m}\), total length \(L = 2\,\text{m}\), breadth \(b = 1\,\text{m}\). Each equal chamber has horizontal cross-sectional area \(A = 1\,\text{m} \times 1\,\text{m} = 1\,\text{m}^2\). Hole area \(a = \sqrt{10}\,\text{cm}^2 = \sqrt{10} \times 10^{-4}\,\text{m}^2\). Initially \(h_1(0) = 2\,\text{m}\) and \(h_2(0) = 0\,\text{m}\). Acceleration due to gravity \(g = 10\,\text{m}\,\text{s}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The liquid is incompressible and non-viscous; since \(a \ll A\), Torricelli's theorem applies quasi-statically with atmospheric pressure above both free surfaces.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Volume conservation: \(h_1(t) + h_2(t) = 2\,\text{m}\).<br/>2. Efflux speed through the hole: \(v = \sqrt{2g(h_1 - h_2)}\).<br/>3. Continuity equation: \(A\frac{dh_1}{dt} = -a\sqrt{2g(h_1 - h_2)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(u = h_1 - h_2 = 2h_1 - 2\), so \(u(0) = 2\,\text{m}\) and \(\frac{du}{dt} = 2\frac{dh_1}{dt}\). Substituting into the continuity equation:<br/>\[\frac{du}{dt} = -2\frac{a}{A}\sqrt{2gu} \implies u^{-1/2}\,du = -2\frac{a}{A}\sqrt{2g}\,dt\]<br/>Integrating from \(t = 0\) to \(t\):<br/>\[2\left(\sqrt{u(t)} - \sqrt{u(0)}\right) = -2\frac{a}{A}\sqrt{2g}\,t \implies \sqrt{u(t)} = \sqrt{u(0)} - \frac{a}{A}\sqrt{2g}\,t\]<br/>At \(t = 500\,\text{s}\), with \(a = \sqrt{10}\times 10^{-4}\,\text{m}^2\), \(A = 1\,\text{m}^2\), and \(\sqrt{2g} = \sqrt{20}\):<br/>\[\frac{a}{A}\sqrt{2g}\,t = \left(\sqrt{10} \times 10^{-4}\right)\left(\sqrt{20}\right)(500) = 10\sqrt{2} \times 500 \times 10^{-4} = 0.5\sqrt{2}\]<br/>Since \(\sqrt{u(0)} = \sqrt{2}\):<br/>\[\sqrt{u(500)} = \sqrt{2} - 0.5\sqrt{2} = 0.5\sqrt{2} \implies u(500) = \left(\frac{\sqrt{2}}{2}\right)^2 = 0.5\,\text{m}\]<br/>Solving \(h_1 + h_2 = 2\) and \(h_1 - h_2 = 0.5\):<br/>\[h_1(500) = \frac{2 + 0.5}{2} = 1.25\,\text{m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 500\,\text{s}\), \(h_1 = 1.25\,\text{m}\) and \(h_2 = 0.75\,\text{m}\), with \(h_1 + h_2 = 2\,\text{m}\) and \(h_1 &gt; h_2\). Thus, the height of the liquid in the left chamber at \(t = 500\,\text{s}\) is \(1.25\,\text{m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.25</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q16 - Change in capacitance of two-chamber dielectric capacitor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A container of height \(2\,\text{m}\), length \(2\,\text{m}\) and breadth \(1\,\text{m}\) is made of insulating vertical walls and two large area horizontal metal plates (\(M_1\) and \(M_2\)) which extend far beyond the vertical walls in all directions. The container is partitioned into two equal chambers with a thin insulating vertical wall. The partition wall contains a small hole of cross-sectional area \(\sqrt{10}\,\text{cm}^2\) near its bottom edge. Initially the hole is closed and the left chamber of the container is completely filled with a liquid of dielectric constant \(\varepsilon_r = 15\) and the right chamber is empty (\(\varepsilon_r = 1\)). At time \(t = 0\), the hole is opened and the liquid flows from the left chamber to the right chamber. In both the chambers, the space above the liquid has \(\varepsilon_r = 1\) and is maintained at atmospheric pressure. The schematic of the container at a time \(t &gt; 0\) is shown in the figure.</p>
+<p>[Given: acceleration due to gravity is \(10\,\text{ms}^{-2}\).]</p>
+<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Partitioned two-chamber container with dielectric liquid between metal plates M1 and M2" /></p>
+<p>The difference in the capacitance (in \(\text{F}\)) between the metal plates at \(t = 0\) and that at \(t = 500\,\text{s}\) is \((8 - n)\varepsilon_0\), where \(\varepsilon_0\) is the permittivity of free space. The value of \(n\) is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Plate separation \(d = 2\,\text{m}\). Each chamber has plate area \(A = 1\,\text{m}^2\). Dielectric constants are \(\varepsilon_r = 15\) (liquid) and \(\varepsilon_r = 1\) (air). At \(t = 0\): \(h_1 = 2\,\text{m}\), \(h_2 = 0\,\text{m}\). At \(t = 500\,\text{s}\): \(h_1 = 1.25\,\text{m}\), \(h_2 = 0.75\,\text{m}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the metal plates extend far beyond the vertical walls in all directions, the electric field outside the container cancels in the difference \(C(0) - C(500)\). Within the container, the two chambers act as capacitors in parallel, and in each chamber the liquid layer and air layer act as capacitors in series.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Capacitance of a chamber of area \(A = 1\,\text{m}^2\), total height \(d = 2\,\text{m}\), and liquid height \(h\):<br/>\[\frac{1}{C(h)} = \frac{h}{15\varepsilon_0 A} + \frac{2 - h}{\varepsilon_0 A} = \frac{30 - 14h}{15\varepsilon_0} \implies C(h) = \frac{15\varepsilon_0}{30 - 14h}\]<br/>2. Total container capacitance: \(C_{\text{container}} = C(h_1) + C(h_2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 0\) (\(h_1 = 2\,\text{m}, h_2 = 0\,\text{m}\)):<br/>\[C_{\text{container}}(0) = \frac{15\varepsilon_0}{30 - 28} + \frac{15\varepsilon_0}{30 - 0} = 7.5\varepsilon_0 + 0.5\varepsilon_0 = 8\varepsilon_0\]<br/>At \(t = 500\,\text{s}\) (\(h_1 = 1.25\,\text{m}, h_2 = 0.75\,\text{m}\)):<br/>\[C_1(500) = \frac{15\varepsilon_0}{30 - 14(1.25)} = \frac{15\varepsilon_0}{12.5} = 1.2\varepsilon_0\]<br/>\[C_2(500) = \frac{15\varepsilon_0}{30 - 14(0.75)} = \frac{15\varepsilon_0}{19.5} = \frac{10}{13}\varepsilon_0 \approx 0.7692\varepsilon_0\]<br/>Thus:<br/>\[C_{\text{container}}(500) = \left(1.2 + \frac{10}{13}\right)\varepsilon_0 = \frac{128}{65}\varepsilon_0 \approx 1.9692\varepsilon_0\]<br/>The difference in capacitance between the plates is:<br/>\[C(0) - C(500) = C_{\text{container}}(0) - C_{\text{container}}(500) = (8 - 1.9692)\varepsilon_0\]<br/>Comparing with \((8 - n)\varepsilon_0\), we obtain \(n \approx 1.97\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(C_{\text{container}}(0) = 8\varepsilon_0\) matches the coefficient \(8\) in the problem statement \((8 - n)\varepsilon_0\). Rounding \(\frac{128}{65} = 1.9692\ldots\) to two decimal places gives \(n = 1.97\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.97</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q17 - Maximum height rise of pivoted disk after collision</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform circular disk of radius \(0.2\,\text{m}\) and mass \(1\,\text{kg}\) is pivoted at its top point \(C\) such that it can rotate freely around \(C\) in the \(XY\) plane, as shown in the figure. Initially, when the disk is at rest, a particle of mass \(20\,\text{g}\), travelling along negative \(x\) direction in the \(XY\) plane with speed \(100\,\text{ms}^{-1}\), hits the circumference of the disk at a point \(P\). After collision the particle moves along negative \(y\) direction at a speed of \(90\,\text{ms}^{-1}\).</p>
+<p>[Given: the acceleration due to gravity \((g) = -10\hat{j}\,\text{ms}^{-2}\)]</p>
+<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Uniform circular disk pivoted at C struck by particle at P" /></p>
+<p>After the collision the disk starts to rotate around point \(C\) in the \(XY\) plane. The maximum change in the height (in \(\text{m}\)) of its center \(O\) is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Uniform disk of radius \(R = 0.2\,\text{m}\) and mass \(M = 1\,\text{kg}\), pivoted at its top point \(C\). Point \(P\) on the circumference is at \(45^\circ\) to the right of the downward vertical from center \(O\). Particle of mass \(m = 20\,\text{g} = 0.02\,\text{kg}\) has initial velocity \(\vec{v}_i = -100\hat{i}\,\text{m}\,\text{s}^{-1}\) and post-collision velocity \(\vec{v}_f = -90\hat{j}\,\text{m}\,\text{s}^{-1}\). \(g = 10\,\text{m}\,\text{s}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The collision is instantaneous, so gravity produces no impulse; the pivot impulse acts through \(C\), conserving angular momentum of the disk–particle system about \(C\). Counterclockwise rotation is positive (\(+\hat{k}\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of the disk about \(C\) (parallel axis theorem): \(I_C = \frac{1}{2}MR^2 + MR^2 = \frac{3}{2}MR^2\).<br/>2. Angular momentum about \(C\): \(\vec{L} = \vec{r}_{CP} \times m\vec{v} + I_C\vec{\omega}\).<br/>3. Conservation of mechanical energy of the disk after collision: \(\frac{1}{2}I_C\omega^2 = Mg\Delta h\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>With \(C\) as origin, the coordinates of \(P\) are:<br/>\[x_P = R\sin 45^\circ = \frac{0.2}{\sqrt{2}}\,\text{m}, \quad y_P = -R(1 + \cos 45^\circ) = -0.2\left(1 + \frac{1}{\sqrt{2}}\right)\,\text{m}\]<br/>Moment of inertia of the disk about \(C\):<br/>\[I_C = \frac{3}{2}(1)(0.2)^2 = 0.06\,\text{kg}\,\text{m}^2\]<br/>Initial angular momentum about \(C\) (z-component):<br/>\[L_{i,z} = m(x_P v_{i,y} - y_P v_{i,x}) = m(-y_P)(-100) = 100 m y_P = 2 \times \left(-0.2\left(1 + \frac{1}{\sqrt{2}}\right)\right) = -0.4\left(1 + \frac{1}{\sqrt{2}}\right)\,\text{kg}\,\text{m}^2\text{s}^{-1}\]<br/>Final angular momentum of the particle about \(C\):<br/>\[L_{f,p,z} = m(x_P v_{f,y} - y_P v_{f,x}) = m x_P(-90) = -1.8 \times \frac{0.2}{\sqrt{2}} = -\frac{0.36}{\sqrt{2}}\,\text{kg}\,\text{m}^2\text{s}^{-1}\]<br/>By conservation of angular momentum about \(C\), \(L_{i,z} = L_{f,p,z} + I_C\omega\):<br/>\[I_C\omega = -0.4 - \frac{0.4}{\sqrt{2}} + \frac{0.36}{\sqrt{2}} = -0.4 - \frac{0.04}{\sqrt{2}} \approx -0.428284\,\text{kg}\,\text{m}^2\text{s}^{-1}\]<br/>Thus:<br/>\[\omega = \frac{-0.428284}{0.06} \approx -7.1381\,\text{rad}\,\text{s}^{-1}\]<br/>Rotational kinetic energy of the disk immediately after collision:<br/>\[K_{\text{disk}} = \frac{1}{2}I_C\omega^2 = \frac{(I_C\omega)^2}{2I_C} = \frac{(-0.428284)^2}{0.12} \approx 1.5286\,\text{J}\]<br/>Maximum change in height \(\Delta h\) of center \(O\):<br/>\[\Delta h = \frac{K_{\text{disk}}}{Mg} = \frac{1.5286}{1 \times 10} \approx 0.1529\,\text{m} \approx 0.15\,\text{m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\Delta h \approx 0.153\,\text{m} &lt; 2R = 0.4\,\text{m}\), the disk swings up to a maximum angle less than \(180^\circ\) and reverses. Rounding to two decimal places gives \(0.15\,\text{m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.15</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2026_SECTION4_Q18 - Energy loss in particle-disk collision</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform circular disk of radius \(0.2\,\text{m}\) and mass \(1\,\text{kg}\) is pivoted at its top point \(C\) such that it can rotate freely around \(C\) in the \(XY\) plane, as shown in the figure. Initially, when the disk is at rest, a particle of mass \(20\,\text{g}\), travelling along negative \(x\) direction in the \(XY\) plane with speed \(100\,\text{ms}^{-1}\), hits the circumference of the disk at a point \(P\). After collision the particle moves along negative \(y\) direction at a speed of \(90\,\text{ms}^{-1}\).</p>
+<p>[Given: the acceleration due to gravity \((g) = -10\hat{j}\,\text{ms}^{-2}\)]</p>
+<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Uniform circular disk pivoted at C struck by particle at P" /></p>
+<p>Amount of energy loss (in \(\text{J}\)) in the collision is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Disk: \(R = 0.2\,\text{m}\), \(M = 1\,\text{kg}\), \(I_C = \frac{3}{2}MR^2 = 0.06\,\text{kg}\,\text{m}^2\), initially at rest. Particle: \(m = 0.02\,\text{kg}\), \(v_i = 100\,\text{m}\,\text{s}^{-1}\), \(v_f = 90\,\text{m}\,\text{s}^{-1}\). From angular momentum conservation about \(C\), the disk's post-collision kinetic energy is \(K_{\text{disk}} \approx 1.5286\,\text{J}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Energy loss is \(\Delta E_{\text{loss}} = K_{\text{initial}} - K_{\text{final}}\), where \(K_{\text{final}} = K_{\text{particle}, f} + K_{\text{disk}}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Particle kinetic energy: \(K = \frac{1}{2}mv^2\).<br/>2. Disk rotational kinetic energy: \(K_{\text{disk}} = \frac{1}{2}I_C\omega^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Initial kinetic energy of the system:<br/>\[K_i = \frac{1}{2}m v_i^2 = \frac{1}{2}(0.02)(100)^2 = 100\,\text{J}\]<br/>Final kinetic energy of the particle:<br/>\[K_{p,f} = \frac{1}{2}m v_f^2 = \frac{1}{2}(0.02)(90)^2 = 81\,\text{J}\]<br/>Kinetic energy gained by the disk:<br/>\[K_{\text{disk}} = \frac{(I_C\omega)^2}{2I_C} = \frac{\left(0.4 + \frac{0.04}{\sqrt{2}}\right)^2}{0.12} \approx 1.5286\,\text{J}\]<br/>Total energy loss in the collision:<br/>\[\Delta E_{\text{loss}} = K_i - (K_{p,f} + K_{\text{disk}}) = 100 - (81 + 1.5286) = 17.4714\,\text{J} \approx 17.47\,\text{J}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\Delta E_{\text{loss}} &gt; 0\), the collision is inelastic, which is physically consistent. Rounding to two decimal places gives \(17.47\,\text{J}\).</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>17.47</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q01 - Solubility of AgCl from Kohlrausch law</text></name>
+    <questiontext format="html"><text><![CDATA[<p>At \(300\,\text{K}\), the molar conductivities of the aqueous solutions of three salts at two different concentrations are given below:</p>
+<table>
+  <thead>
+    <tr>
+      <th>Salt</th>
+      <th>Concentration (\(\text{M}\))</th>
+      <th>Molar conductivity (\(\text{S}\,\text{cm}^{2}\,\text{mol}^{-1}\))</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2">\(\text{NaNO}_{3}\)</td>
+      <td>\(0.01\)</td>
+      <td>\(111\)</td>
+    </tr>
+    <tr>
+      <td>\(0.04\)</td>
+      <td>\(101\)</td>
+    </tr>
+    <tr>
+      <td rowspan="2">\(\text{NaCl}\)</td>
+      <td>\(0.01\)</td>
+      <td>\(117\)</td>
+    </tr>
+    <tr>
+      <td>\(0.04\)</td>
+      <td>\(107\)</td>
+    </tr>
+    <tr>
+      <td rowspan="2">\(\text{AgNO}_{3}\)</td>
+      <td>\(0.01\)</td>
+      <td>\(125\)</td>
+    </tr>
+    <tr>
+      <td>\(0.04\)</td>
+      <td>\(116\)</td>
+    </tr>
+  </tbody>
+</table>
+<p>The conductivity of a saturated aqueous solution of \(\text{AgCl}\) is \(1.40 \times 10^{-6}\,\text{S}\,\text{cm}^{-1}\) at \(300\,\text{K}\). If the solubility of \(\text{AgCl}\) in water at \(300\,\text{K}\) is \(X\,\text{mol}\,\text{L}^{-1}\), then \(\log_{10}(X^{-1})\) is</p>
+<p>(Assume that \(\text{AgCl}\) dissolved in water ionizes completely and that the molar conductivity of saturated \(\text{AgCl}\) solution is equal to its limiting molar conductivity.)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>At \(300\,\text{K}\), molar conductivities \(\Lambda_m\) at \(c = 0.01\,\text{M}\) and \(c = 0.04\,\text{M}\) are: \(\text{NaNO}_3\) (\(111, 101\)), \(\text{NaCl}\) (\(117, 107\)), and \(\text{AgNO}_3\) (\(125, 116\)) in \(\text{S}\,\text{cm}^2\,\text{mol}^{-1}\). Saturated \(\text{AgCl}\) has conductivity \(\kappa = 1.40 \times 10^{-6}\,\text{S}\,\text{cm}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Strong electrolytes obey the Debye–Hückel–Onsager equation \(\Lambda_m = \Lambda_m^\circ - A\sqrt{c}\), and \(\text{AgCl}\) at saturation has \(\Lambda_m(\text{AgCl}) = \Lambda_m^\circ(\text{AgCl})\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Extrapolation to infinite dilution: since \(\sqrt{0.01} = 0.1\) and \(\sqrt{0.04} = 0.2\), \(\Lambda_m^\circ = \Lambda_m(0.01) + \big(\Lambda_m(0.01) - \Lambda_m(0.04)\big)\).<br/>2. Kohlrausch's law of independent migration of ions: \(\Lambda_m^\circ(\text{AgCl}) = \Lambda_m^\circ(\text{AgNO}_3) + \Lambda_m^\circ(\text{NaCl}) - \Lambda_m^\circ(\text{NaNO}_3)\).<br/>3. Molar conductivity–conductivity relation: \(\Lambda_m = \frac{1000\,\kappa}{X}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Determine \(\Lambda_m^\circ\) for each strong electrolyte:<br/>\[\Lambda_m^\circ(\text{NaNO}_3) = 111 + (111 - 101) = 121\,\text{S}\,\text{cm}^2\,\text{mol}^{-1}\]<br/>\[\Lambda_m^\circ(\text{NaCl}) = 117 + (117 - 107) = 127\,\text{S}\,\text{cm}^2\,\text{mol}^{-1}\]<br/>\[\Lambda_m^\circ(\text{AgNO}_3) = 125 + (125 - 116) = 134\,\text{S}\,\text{cm}^2\,\text{mol}^{-1}\]<br/>By Kohlrausch's law:<br/>\[\Lambda_m^\circ(\text{AgCl}) = 134 + 127 - 121 = 140\,\text{S}\,\text{cm}^2\,\text{mol}^{-1}\]<br/>Now find the solubility \(X\):<br/>\[X = \frac{1000\,\kappa}{\Lambda_m^\circ(\text{AgCl})} = \frac{1000 \times 1.40 \times 10^{-6}}{140} = \frac{1.40 \times 10^{-3}}{140} = 10^{-5}\,\text{mol}\,\text{L}^{-1}\]<br/>Therefore:<br/>\[\log_{10}(X^{-1}) = \log_{10}(10^5) = 5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The solubility of \(\text{AgCl}\) in pure water at \(298\text{--}300\,\text{K}\) is famously around \(10^{-5}\,\text{mol}\,\text{L}^{-1}\), which is chemically consistent. Thus, \(\log_{10}(X^{-1}) = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q02 - Order of ONO bond angle in nitrogen oxides and oxyanions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The correct order of \(\text{ONO}\) bond angle in the given species is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to VSEPR theory, the bond angle around a central atom depends on its hybridization (steric number) and the number and nature of non-bonding electrons (lone pairs vs. unpaired electrons). Greater \(s\)-character increases the bond angle, while lone pair–bond pair repulsion compresses the bond angle more strongly than bond pair–bond pair repulsion or single unpaired electron repulsion.</p>
+<p><strong>Step 2: Evaluation of Each Species</strong><br/>1. \(\text{NO}_2^+\): Nitrogen has \(2\) \(\sigma\)-bonds and \(0\) lone pairs (steric number \(2\), \(sp\) hybridized). Its geometry is linear with an \(\text{ONO}\) bond angle of \(180^\circ\).<br/>2. \(\text{NO}_2\): Nitrogen has \(2\) \(\sigma\)-bonds and \(1\) unpaired electron in an \(sp^2\) hybrid orbital. Because a single unpaired electron exerts less repulsion than a full lone pair, the \(\text{ONO}\) bond angle is opened up to approximately \(134^\circ\).<br/>3. \(\text{NO}_3^-\): Nitrogen has \(3\) \(\sigma\)-bonds and \(0\) lone pairs (steric number \(3\), \(sp^2\) hybridized). Its geometry is trigonal planar with an \(\text{ONO}\) bond angle of \(120^\circ\).<br/>4. \(\text{NO}_2^-\): Nitrogen has \(2\) \(\sigma\)-bonds and \(1\) lone pair (steric number \(3\), \(sp^2\) hybridized). Lone pair–bond pair repulsion compresses the \(\text{ONO}\) bond angle below \(120^\circ\) to approximately \(115^\circ\).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Arranging the species in increasing order of \(\text{ONO}\) bond angle gives \(\text{NO}_2^- &lt; \text{NO}_3^- &lt; \text{NO}_2 &lt; \text{NO}_2^+\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NO}_2^+ &lt; \text{NO}_2 &lt; \text{NO}_3^- &lt; \text{NO}_2^-\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{NO}_2^- &lt; \text{NO}_3^- &lt; \text{NO}_2 &lt; \text{NO}_2^+\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NO}_3^- &lt; \text{NO}_2^- &lt; \text{NO}_2 &lt; \text{NO}_2^+\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{NO}_2^- &lt; \text{NO}_3^- &lt; \text{NO}_2^+ &lt; \text{NO}_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

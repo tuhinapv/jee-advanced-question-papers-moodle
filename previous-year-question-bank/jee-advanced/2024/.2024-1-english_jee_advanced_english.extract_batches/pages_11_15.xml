@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q01 - Dimensionless quantity from fundamental constants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A dimensionless quantity is constructed in terms of electronic charge \(e\), permittivity of free space \(\varepsilon_0\), Planck's constant \(h\), and speed of light \(c\). If the dimensionless quantity is written as \(e^\alpha \varepsilon_0^\beta h^\gamma c^\delta\) and \(n\) is a non-zero integer, then \((\alpha, \beta, \gamma, \delta)\) is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A dimensionless quantity is expressed as \(Q = e^\alpha \varepsilon_0^\beta h^\gamma c^\delta\), where \(e\) is electronic charge, \(\varepsilon_0\) is the permittivity of free space, \(h\) is Planck's constant, \(c\) is the speed of light, and \(n\) is a non-zero integer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the fundamental SI dimensions: mass \([M]\), length \([L]\), time \([T]\), and electric current \([A]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The dimensions of the physical quantities are:<br/>\[[e] = [AT], \quad [\varepsilon_0] = [M^{-1}L^{-3}T^4A^2], \quad [h] = [ML^2T^{-1}], \quad [c] = [LT^{-1}]\]<br/>For \(Q\) to be dimensionless, the net exponent of each fundamental dimension \(M, L, T, A\) must be zero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Writing the dimensional formula of \(Q\):<br/>\[[Q] = [AT]^\alpha [M^{-1}L^{-3}T^4A^2]^\beta [ML^2T^{-1}]^\gamma [LT^{-1}]^\delta\]<br/>\[[Q] = M^{-\beta + \gamma} L^{-3\beta + 2\gamma + \delta} T^{\alpha + 4\beta - \gamma - \delta} A^{\alpha + 2\beta}\]<br/>Equating the exponents to zero:<br/>1. From \(M\): \(-\beta + \gamma = 0 \implies \gamma = \beta\).<br/>2. From \(A\): \(\alpha + 2\beta = 0 \implies \alpha = -2\beta\).<br/>3. From \(L\): \(-3\beta + 2\gamma + \delta = 0 \implies -3\beta + 2\beta + \delta = 0 \implies \delta = \beta\).<br/>4. Checking \(T\): \(\alpha + 4\beta - \gamma - \delta = -2\beta + 4\beta - \beta - \beta = 0\), which is automatically satisfied.<br/>Setting \(\beta = -n\) (where \(n\) is a non-zero integer), we obtain:<br/>\[\alpha = 2n, \quad \beta = -n, \quad \gamma = -n, \quad \delta = -n\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>This corresponds to \(\left(\frac{e^2}{\varepsilon_0 h c}\right)^n\), which is proportional to the \(n\)-th power of the dimensionless fine-structure constant. Therefore, \((\alpha, \beta, \gamma, \delta) = (2n, -n, -n, -n)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2n, -n, -n, -n)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((n, -n, -2n, -n)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((n, -n, -n, -2n)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\((2n, -n, -2n, -2n)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q02 - Line integral of magnetic field of wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An infinitely long wire, located on the \(z\)-axis, carries a current \(I\) along the \(+z\)-direction and produces the magnetic field \(\vec{B}\). The magnitude of the line integral \(\int \vec{B} \cdot \vec{dl}\) along a straight line from the point \((-\sqrt{3}a, a, 0)\) to \((a, a, 0)\) is given by</p><p>[\(\mu_0\) is the magnetic permeability of free space.]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An infinitely long wire along the \(z\)-axis carries current \(I\) in the \(+z\)-direction. The path is a straight line in the \(z = 0\) plane from \(P_1(-\sqrt{3}a, a, 0)\) to \(P_2(a, a, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use cylindrical coordinates \((r, \phi, z)\) with \(\phi\) measured counterclockwise from the \(+x\)-axis in the \(xy\)-plane. Assume \(a &gt; 0\) (the magnitude is identical for \(a &lt; 0\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Ampere's circuital law, the magnetic field of an infinitely long straight wire along the \(+z\)-axis is:<br/>\[\vec{B} = \frac{\mu_0 I}{2\pi r} \hat{\phi}\]<br/>In cylindrical coordinates in the \(z = 0\) plane, \(\vec{dl} = dr\,\hat{r} + r\,d\phi\,\hat{\phi}\), so:<br/>\[\vec{B} \cdot \vec{dl} = \frac{\mu_0 I}{2\pi} d\phi\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating along the path from \(P_1\) to \(P_2\):<br/>\[\int_{P_1}^{P_2} \vec{B} \cdot \vec{dl} = \frac{\mu_0 I}{2\pi} (\phi_2 - \phi_1)\]<br/>At \(P_1(-\sqrt{3}a, a, 0)\) (second quadrant):<br/>\[\tan\phi_1 = \frac{a}{-\sqrt{3}a} = -\frac{1}{\sqrt{3}} \implies \phi_1 = \frac{5\pi}{6}\]<br/>At \(P_2(a, a, 0)\) (first quadrant):<br/>\[\tan\phi_2 = \frac{a}{a} = 1 \implies \phi_2 = \frac{\pi}{4}\]<br/>The change in azimuthal angle is:<br/>\[|\Delta\phi| = \left|\frac{\pi}{4} - \frac{5\pi}{6}\right| = \frac{7\pi}{12}\]<br/>Therefore, the magnitude of the line integral is:<br/>\[\left|\int_{P_1}^{P_2} \vec{B} \cdot \vec{dl}\right| = \frac{\mu_0 I}{2\pi} \cdot \frac{7\pi}{12} = \frac{7\mu_0 I}{24}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The angle subtended by the segment at the origin is \(150^\circ - 45^\circ = 105^\circ = \frac{7}{24}\) of a full circle (\(360^\circ\)). By Ampere's law, a full circle gives \(\mu_0 I\), so this segment gives \(\frac{7\mu_0 I}{24}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(7\mu_0 I / 24\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(7\mu_0 I / 12\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mu_0 I / 8\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mu_0 I / 6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q03 - Small oscillations of charged bead on hoop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two beads, each with charge \(q\) and mass \(m\), are on a horizontal, frictionless, non-conducting, circular hoop of radius \(R\). One of the beads is glued to the hoop at some point, while the other one performs small oscillations about its equilibrium position along the hoop. The square of the angular frequency of the small oscillations is given by</p><p>[\(\varepsilon_0\) is the permittivity of free space.]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two beads, each of charge \(q\) and mass \(m\), lie on a horizontal, frictionless, non-conducting circular hoop of radius \(R\). One bead is fixed at a point on the hoop, and the other performs small oscillations about its equilibrium position.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the two beads have like charges, the stable equilibrium position of the movable bead is diametrically opposite to the fixed bead. Let \(\phi\) be the small angular displacement of the movable bead from this equilibrium position, so the central angle between the two beads is \(\pi - \phi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electrostatic repulsive force between the beads at separation \(d\) is \(F_e = \frac{q^2}{4\pi \varepsilon_0 d^2}\). For small oscillations of angular displacement \(\phi\), the tangential equation of motion is \(mR\ddot{\phi} = F_t\), and comparing with \(\ddot{\phi} = -\omega^2 \phi\) yields \(\omega^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The chord distance between the two beads is:<br/>\[d = 2R \sin\left(\frac{\pi - \phi}{2}\right) = 2R \cos\left(\frac{\phi}{2}\right)\]<br/>In the isosceles triangle formed by the center of the hoop and the two beads (with apex angle \(\pi - \phi\)), the angle between the chord and the radial outward direction at the movable bead is \(\frac{\phi}{2}\). Thus, the tangential component of the repulsive force directed back toward equilibrium is:<br/>\[F_t = -F_e \sin\left(\frac{\phi}{2}\right) = -\frac{q^2}{4\pi \varepsilon_0 \left(2R \cos(\phi/2)\right)^2} \sin\left(\frac{\phi}{2}\right)\]<br/>For small \(\phi\) (\(\phi \ll 1\)), using \(\cos(\phi/2) \approx 1\) and \(\sin(\phi/2) \approx \frac{\phi}{2}\):<br/>\[F_t \approx -\frac{q^2}{4\pi \varepsilon_0 (4R^2)} \cdot \frac{\phi}{2} = -\frac{q^2}{32\pi \varepsilon_0 R^2} \phi\]<br/>Applying Newton's second law in the tangential direction (\(a_t = R\ddot{\phi}\)):<br/>\[mR\ddot{\phi} = -\frac{q^2}{32\pi \varepsilon_0 R^2} \phi \implies \ddot{\phi} = -\left(\frac{q^2}{32\pi \varepsilon_0 R^3 m}\right) \phi\]<br/>Hence, the square of the angular frequency is:<br/>\[\omega^2 = \frac{q^2}{32\pi \varepsilon_0 R^3 m}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\left[\frac{q^2}{\varepsilon_0 R^3 m}\right] = \frac{[F \cdot L^2]}{[L^3 M]} = \frac{[M L T^{-2} L^2]}{[L^3 M]} = [T^{-2}]\), which matches \([\omega^2]\). Therefore, \(\omega^2 = \frac{q^2}{32\pi \varepsilon_0 R^3 m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q^2 / (4\pi \varepsilon_0 R^3 m)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(q^2 / (32\pi \varepsilon_0 R^3 m)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q^2 / (8\pi \varepsilon_0 R^3 m)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q^2 / (16\pi \varepsilon_0 R^3 m)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION1_Q04 - Simple harmonic motion position and momentum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A block of mass 5 kg moves along the \(x\)-direction subject to the force \(F = (-20x + 10)\) N, with the value of \(x\) in metre. At time \(t = 0\) s, it is at rest at position \(x = 1\) m. The position and momentum of the block at \(t = (\pi/4)\) s are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass \(m = 5\text{ kg}\), restoring force \(F(x) = (-20x + 10)\text{ N}\), initial position \(x(0) = 1\text{ m}\), and initial velocity \(v(0) = 0\text{ m/s}\). We need \(x(t)\) and momentum \(p(t) = m v(t)\) at \(t = \frac{\pi}{4}\text{ s}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The motion is one-dimensional along the \(+x\)-axis, with positive momentum corresponding to motion in the \(+x\)-direction.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton's second law, \(m\ddot{x} = F(x)\). For simple harmonic motion about an equilibrium position \(x_0\) starting from rest at \(x(0) = x_0 + A\), the solution is \(x(t) = x_0 + A\cos(\omega t)\) and \(v(t) = -A\omega\sin(\omega t)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the force:<br/>\[F = -20\left(x - \frac{1}{2}\right)\text{ N}\]<br/>The equilibrium position is \(x_0 = 0.5\text{ m}\). From \(5\ddot{x} = -20(x - 0.5)\):<br/>\[\ddot{x} = -4(x - 0.5) \implies \omega = \sqrt{4} = 2\text{ rad/s}\]<br/>At \(t = 0\), the block is at rest at \(x = 1\text{ m}\), so the amplitude is \(A = 1 - 0.5 = 0.5\text{ m}\).<br/>Thus:<br/>\[x(t) = 0.5 + 0.5\cos(2t), \quad v(t) = -0.5(2)\sin(2t) = -\sin(2t)\]<br/>At \(t = \frac{\pi}{4}\text{ s}\), \(2t = \frac{\pi}{2}\):<br/>\[x\left(\frac{\pi}{4}\right) = 0.5 + 0.5\cos\left(\frac{\pi}{2}\right) = 0.5\text{ m}\]<br/>\[v\left(\frac{\pi}{4}\right) = -\sin\left(\frac{\pi}{2}\right) = -1\text{ m/s}\]<br/>The momentum is:<br/>\[p\left(\frac{\pi}{4}\right) = m v\left(\frac{\pi}{4}\right) = 5 \times (-1) = -5\text{ kg m/s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The time period is \(T = \frac{2\pi}{\omega} = \pi\text{ s}\), so \(t = \frac{\pi}{4}\text{ s} = \frac{T}{4}\) is a quarter period, when the block passes through the mean position \(x_0 = 0.5\text{ m}\) moving in the \(-x\)-direction at maximum speed \(A\omega = 1\text{ m/s}\). Therefore, the position is \(0.5\text{ m}\) and the momentum is \(-5\text{ kg m/s}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-0.5\) m, 5 kg m/s</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0.5 m, 0 kg m/s</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0.5 m, \(-5\) kg m/s</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-1\) m, 5 kg m/s</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION2_Q05 - Bohr quantization for harmonic central force</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\) is moving in a circular orbit under the influence of the central force \(F(r) = -kr\), corresponding to the potential energy \(V(r) = kr^2 / 2\), where \(k\) is a positive force constant and \(r\) is the radial distance from the origin. According to the Bohr's quantization rule, the angular momentum of the particle is given by \(L = n\hbar\), where \(\hbar = h / (2\pi)\), \(h\) is the Planck's constant, and \(n\) a positive integer. If \(v\) and \(E\) are the speed and total energy of the particle, respectively, then which of the following expression(s) is(are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A particle of mass \(m\) moves in a circular orbit of radius \(r\) under the central force \(F(r) = -kr\) with potential energy \(V(r) = \frac{1}{2}kr^2\) (\(k &gt; 0\)), and angular momentum \(L = mvr = n\hbar\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The orbit is circular with constant speed \(v &gt; 0\) and radius \(r &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For circular motion, the centripetal force equals the magnitude of the central force: \(\frac{mv^2}{r} = kr\). Total mechanical energy is \(E = K + V = \frac{1}{2}mv^2 + \frac{1}{2}kr^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the centripetal force equation:<br/>\[\frac{mv^2}{r} = kr \implies mv^2 = kr^2 \implies v = r\sqrt{\frac{k}{m}}\]<br/>1. Substituting \(v = r\sqrt{\frac{k}{m}}\) into the Bohr quantization rule \(mvr = n\hbar\):<br/>\[m\left(r\sqrt{\frac{k}{m}}\right)r = n\hbar \implies r^2\sqrt{mk} = n\hbar \implies r^2 = n\hbar\sqrt{\frac{1}{mk}}\]<br/>2. Computing \(v^2\):<br/>\[v^2 = \frac{k}{m} r^2 = \frac{k}{m} \cdot n\hbar\sqrt{\frac{1}{mk}} = n\hbar\sqrt{\frac{k}{m^3}}\]<br/>3. Computing \(\frac{L}{mr^2}\):<br/>\[\frac{L}{mr^2} = \frac{mvr}{mr^2} = \frac{v}{r} = \sqrt{\frac{k}{m}}\]<br/>4. Computing the total energy \(E\):<br/>\[E = \frac{1}{2}mv^2 + \frac{1}{2}kr^2 = \frac{1}{2}kr^2 + \frac{1}{2}kr^2 = kr^2 = k\left(n\hbar\sqrt{\frac{1}{mk}}\right) = n\hbar\sqrt{\frac{k}{m}}\]<br/>Thus \(E = n\hbar\sqrt{\frac{k}{m}}\), not \(\frac{n\hbar}{2}\sqrt{\frac{k}{m}}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The expressions \(r^2 = n\hbar\sqrt{\frac{1}{mk}}\), \(v^2 = n\hbar\sqrt{\frac{k}{m^3}}\), and \(\frac{L}{mr^2} = \sqrt{\frac{k}{m}}\) are all correct, whereas \(E = \frac{n\hbar}{2}\sqrt{\frac{k}{m}}\) is incorrect.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(r^2 = n\hbar \sqrt{\frac{1}{mk}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(v^2 = n\hbar \sqrt{\frac{k}{m^3}}\)</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>\(\frac{L}{mr^2} = \sqrt{\frac{k}{m}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(E = \frac{n\hbar}{2}\sqrt{\frac{k}{m}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION2_Q06 - Standing waves on composite stretched string</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two uniform strings of mass per unit length \(\mu\) and \(4\mu\), and length \(L\) and \(2L\), respectively, are joined at point O, and tied at two fixed ends P and Q, as shown in the figure. The strings are under a uniform tension \(T\). If we define the frequency \(\nu_0 = \frac{1}{2L} \sqrt{\frac{T}{\mu}}\), which of the following statement(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Segment PO has linear mass density \(\mu\) and length \(L\); segment OQ has linear mass density \(4\mu\) and length \(2L\). Both are under tension \(T\), with fixed ends at P and Q, and \(\nu_0 = \frac{1}{2L}\sqrt{\frac{T}{\mu}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The transverse wave speeds on the two segments are \(v_1 = \sqrt{\frac{T}{\mu}}\) (on PO) and \(v_2 = \sqrt{\frac{T}{4\mu}} = \frac{v_1}{2}\) (on OQ). Both segments must vibrate at the same frequency \(\nu\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a string segment of length \(\ell\) and wave speed \(v\) fixed at both ends, standing-wave frequencies are \(\nu = \frac{n v}{2\ell}\) (\(n = 1, 2, 3, \dots\)), with \(n\) loops and \(n + 1\) nodes (including the two ends). For a segment fixed at one end and having an antinode at the other end, \(\nu = \frac{(2m - 1)v}{4\ell}\) (\(m = 1, 2, 3, \dots\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Case of a node at O:<br/>Segment PO has both ends fixed, so \(\nu = \frac{n_1 v_1}{2L} = n_1 \nu_0\) (\(n_1 \in \mathbb{N}\)).<br/>Segment OQ has both ends fixed, so \(\nu = \frac{n_2 v_2}{2(2L)} = \frac{n_2 (v_1 / 2)}{4L} = \frac{n_2}{4} \nu_0\) (\(n_2 \in \mathbb{N}\)).<br/>Matching the frequencies gives \(n_1 = \frac{n_2}{4} \implies n_2 = 4n_1\).<br/>The minimum frequency occurs at \(n_1 = 1\) and \(n_2 = 4\), giving \(\nu_{\min} = \nu_0\).<br/>At this mode, PO has \(1\) loop (nodes at P and O only) and OQ has \(4\) loops (nodes at O, Q, and \(3\) internal nodes). Counting distinct nodes across P, O, Q: \(1\text{ (at P)} + 1\text{ (at O)} + 3\text{ (internal in OQ)} + 1\text{ (at Q)} = 6\) nodes.<br/>2. Case of an antinode at O:<br/>Segment PO (fixed at P, antinode at O) requires \(\nu = \frac{(2m_1 - 1)v_1}{4L} = \frac{2m_1 - 1}{2}\nu_0\) (\(m_1 \in \mathbb{N}\)).<br/>Segment OQ (antinode at O, fixed at Q) requires \(\nu = \frac{(2m_2 - 1)v_2}{4(2L)} = \frac{2m_2 - 1}{8}\nu_0\) (\(m_2 \in \mathbb{N}\)).<br/>Equating the two frequencies gives:<br/>\[\frac{2m_1 - 1}{2} = \frac{2m_2 - 1}{8} \implies 4(2m_1 - 1) = 2m_2 - 1\]<br/>Since the left-hand side is always even and the right-hand side is always odd, there are no positive integer solutions \((m_1, m_2)\). Hence, no vibrational mode with an antinode at O is possible.</p><p><strong>Step 5: Check and Final Answer</strong><br/>With a node at O, the minimum frequency is \(\nu_0\) and the composite string has \(6\) nodes (including P and Q); moreover, no vibrational mode with an antinode at O exists.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>With a node at O, the minimum frequency of vibration of the composite string is \(\nu_0\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>With an antinode at O, the minimum frequency of vibration of the composite string is \(2\nu_0\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>When the composite string vibrates at the minimum frequency with a node at O, it has 6 nodes, including the end nodes.</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>No vibrational mode with an antinode at O is possible for the composite string.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION2_Q07 - Refraction and reflection in plano-convex beaker</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A glass beaker has a solid, plano-convex base of refractive index 1.60, as shown in the figure. The radius of curvature of the convex surface (SPU) is 9 cm, while the planar surface (STU) acts as a mirror. This beaker is filled with a liquid of refractive index \(n\) up to the level QPR. If the image of a point object O at a height of \(h\) (OT in the figure) is formed onto itself, then, which of the following option(s) is(are) correct?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The solid plano-convex glass base has refractive index \(n_g = 1.60\) and convex surface SPU of radius of curvature \(R = 9\text{ cm}\), with planar mirror STU at the bottom. Liquid of refractive index \(n\) fills the space up to the horizontal level QPR passing through P. The point object O is in air at height \(h\) above the base (with the thickness PT negligible in the paraxial/thin-base limit), and its image is formed onto itself.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Taking the direction of incident light (downward, from O into the liquid and glass) as positive, the object distance in air above the planar air-liquid surface QPR is \(u_1 = -h\), and the radius of curvature of the convex surface SPU is \(R = +9\text{ cm}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For paraxial refraction at a spherical interface separating media of refractive indices \(n_1\) and \(n_2\):<br/>\[\frac{n_2}{v} - \frac{n_1}{u} = \frac{n_2 - n_1}{R}\]<br/>For a point object's image to form onto itself after reflection from the planar mirror STU, the rays inside the glass must strike the planar mirror normally, meaning the refracted rays in the glass are parallel to the optical axis (\(v_2 = \infty\)).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Refraction at the planar air-liquid interface QPR (\(R_1 = \infty\), from air \(n_1 = 1\) to liquid \(n_2 = n\)):<br/>\[\frac{n}{v_1} - \frac{1}{-h} = 0 \implies v_1 = -nh\]<br/>2. Refraction at the convex liquid-glass interface SPU (from liquid \(n\) to glass \(n_g = 1.60\), with \(u_2 = v_1 = -nh\), \(v_2 = \infty\), and \(R = +9\text{ cm}\)):<br/>\[\frac{1.60}{\infty} - \frac{n}{-nh} = \frac{1.60 - n}{9} \implies \frac{1}{h} = \frac{1.60 - n}{9} \implies h = \frac{9}{1.60 - n}\text{ cm}\]<br/>Evaluating \(h\) for each given value of \(n\):<br/>- For \(n = 1.42\): \(h = \frac{9}{1.60 - 1.42} = \frac{9}{0.18} = 50\text{ cm}\).<br/>- For \(n = 1.35\): \(h = \frac{9}{1.60 - 1.35} = \frac{9}{0.25} = 36\text{ cm}\).<br/>- For \(n = 1.45\): \(h = \frac{9}{1.60 - 1.45} = \frac{9}{0.15} = 60\text{ cm}\) (not \(65\text{ cm}\)).<br/>- For \(n = 1.48\): \(h = \frac{9}{1.60 - 1.48} = \frac{9}{0.12} = 75\text{ cm}\) (not \(85\text{ cm}\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Only the pairs \((n = 1.42, h = 50\text{ cm})\) and \((n = 1.35, h = 36\text{ cm})\) satisfy \(h = \frac{9}{1.60 - n}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For \(n = 1.42\), \(h = 50\) cm.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For \(n = 1.35\), \(h = 36\) cm.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For \(n = 1.45\), \(h = 65\) cm.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For \(n = 1.48\), \(h = 85\) cm.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q08 - Heat required with temperature dependent specific heat</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The specific heat capacity of a substance is temperature dependent and is given by the formula \(C = kT\), where \(k\) is a constant of suitable dimensions in SI units, and \(T\) is the absolute temperature. If the heat required to raise the temperature of 1 kg of the substance from \(-73^{\circ}\text{C}\) to \(27^{\circ}\text{C}\) is \(nk\), the value of \(n\) is ____.</p><p>[Given: 0 K = \(-273^{\circ}\text{C}\).]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Specific heat capacity \(C(T) = kT\), mass \(m = 1\text{ kg}\), initial temperature \(t_1 = -73^{\circ}\text{C}\), and final temperature \(t_2 = 27^{\circ}\text{C}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The temperature \(T\) in the formula \(C = kT\) is the absolute temperature in kelvin, using \(T(\text{K}) = t(^{\circ}\text{C}) + 273\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a temperature-dependent specific heat capacity \(C(T)\), the heat required is:<br/>\[Q = \int_{T_1}^{T_2} m C(T)\,dT\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Converting the temperatures to kelvin:<br/>\[T_1 = -73 + 273 = 200\text{ K}, \quad T_2 = 27 + 273 = 300\text{ K}\]<br/>Integrating to find the heat \(Q\):<br/>\[Q = \int_{200}^{300} (1)(kT)\,dT = k\left[\frac{T^2}{2}\right]_{200}^{300} = \frac{k}{2}(300^2 - 200^2) = \frac{k}{2}(90000 - 40000) = 25000k\]<br/>Comparing with \(Q = nk\), we get \(n = 25000\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The average specific heat over \([200\text{ K}, 300\text{ K}]\) is \(250k\), and \(\Delta T = 100\text{ K}\), so \(Q = 1 \times 250k \times 100 = 25000k\). Therefore, \(n = 25000\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>25000</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q09 - Angular momentum conservation of two discs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A disc of mass \(M\) and radius \(R\) is free to rotate about its vertical axis as shown in the figure. A battery operated motor of negligible mass is fixed to this disc at a point on its circumference. Another disc of the same mass \(M\) and radius \(R/2\) is fixed to the motor's thin shaft. Initially, both the discs are at rest. The motor is switched on so that the smaller disc rotates at a uniform angular speed \(\omega\). If the angular speed at which the large disc rotates is \(\omega/n\), then the value of \(n\) is ____.</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A large disc of mass \(M\) and radius \(R\) is free to rotate about its vertical axis. A massless motor at its circumference (distance \(R\) from the center) drives a smaller disc of mass \(M\) and radius \(R/2\) at uniform angular speed \(\omega\). Both discs start from rest.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\Omega\) be the angular speed of the large disc in the lab frame. By conservation of angular momentum (starting from zero), the large disc rotates in the opposite sense to the smaller disc's spin \(\omega\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since there is no external torque about the vertical axis of the large disc, the total angular momentum about this axis is conserved and remains \(0\). For a rigid body rotating about a parallel axis, its angular momentum about the fixed axis is the sum of its orbital angular momentum \(M R^2 \Omega_{\text{orb}}\) and its spin angular momentum \(I_{\text{cm}}\omega_{\text{spin}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The moments of inertia about their respective centers of mass are:<br/>\[I_1 = \frac{1}{2}MR^2, \quad I_2 = \frac{1}{2}M\left(\frac{R}{2}\right)^2 = \frac{1}{8}MR^2\]<br/>About the vertical axis of the large disc:<br/>- Angular momentum of the large disc: \(-I_1 \Omega = -\frac{1}{2}MR^2\Omega\).<br/>- Orbital angular momentum of the small disc's center of mass (at radius \(R\) moving with angular speed \(\Omega\)): \(-MR^2\Omega\).<br/>- Spin angular momentum of the small disc about its own center of mass: \(+I_2 \omega = +\frac{1}{8}MR^2\omega\).<br/>By conservation of angular momentum (\(L_{\text{total}} = 0\)):<br/>\[-\frac{1}{2}MR^2\Omega - MR^2\Omega + \frac{1}{8}MR^2\omega = 0\]<br/>\[\frac{3}{2}\Omega = \frac{1}{8}\omega \implies \Omega = \frac{\omega}{12}\]<br/>Comparing with \(\Omega = \frac{\omega}{n}\), we get \(n = 12\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The effective moment of inertia opposing the spin of the smaller disc is \(\frac{1}{2}MR^2 + MR^2 = \frac{3}{2}MR^2\), which is \(12\) times \(\frac{1}{8}MR^2\). Therefore, \(n = 12\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>12</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q10 - Intensity ratio after passing through two polaroids</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A point source S emits unpolarized light uniformly in all directions. At two points A and B, the ratio \(r = I_A/I_B\) of the intensities of light is 2. If a set of two polaroids having \(45^{\circ}\) angle between their pass-axes is placed just before point B, then the new value of \(r\) will be ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point source S emits unpolarized light uniformly. Initially, the intensity ratio at points A and B is \(r = \frac{I_A}{I_B} = 2\). Two polaroids with a \(45^{\circ}\) angle between their pass-axes are placed just before point B.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume ideal polaroids with no absorption losses for the parallel component.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>When unpolarized light of intensity \(I_0\) passes through an ideal polaroid, the transmitted intensity is \(\frac{I_0}{2}\) and the light becomes linearly polarized. By Malus's law, when linearly polarized light of intensity \(I_1\) passes through a second polaroid at angle \(\theta\) to its polarization direction, the transmitted intensity is \(I_2 = I_1 \cos^2\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Passing through the first polaroid reduces the intensity at B from \(I_B\) to \(\frac{I_B}{2}\).<br/>Passing through the second polaroid at \(\theta = 45^{\circ}\) reduces the intensity further to:<br/>\[I_B' = \left(\frac{I_B}{2}\right)\cos^2(45^{\circ}) = \frac{I_B}{2} \cdot \left(\frac{1}{\sqrt{2}}\right)^2 = \frac{I_B}{4}\]<br/>Since the intensity \(I_A\) at point A is unchanged, the new ratio is:<br/>\[r_{\text{new}} = \frac{I_A}{I_B'} = \frac{I_A}{I_B / 4} = 4 \cdot \frac{I_A}{I_B} = 4 \times 2 = 8\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Each polaroid reduces the intensity (by \(1/2\) for unpolarized light, and by \(\cos^2 45^\circ = 1/2\) for the second), so \(I_B\) drops by a factor of \(4\), increasing the ratio \(I_A / I_B\) by a factor of \(4\) to \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q11 - Doppler effect for moving source and observer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A source (S) of sound has frequency 240 Hz. When the observer (O) and the source move towards each other at a speed \(v\) with respect to the ground (as shown in Case 1 in the figure), the observer measures the frequency of the sound to be 288 Hz. However, when the observer and the source move away from each other at the same speed \(v\) with respect to the ground (as shown in Case 2 in the figure), the observer measures the frequency of sound to be \(n\) Hz. The value of \(n\) is ____.</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The true frequency of the sound source is \(f_0 = 240\text{ Hz}\). In Case 1 (moving towards each other at speed \(v\)), the observed frequency is \(f_1 = 288\text{ Hz}\). In Case 2 (moving away from each other at speed \(v\)), the observed frequency is \(f_2 = n\text{ Hz}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(c\) be the speed of sound in still air, with \(0 &lt; v &lt; c\) and no wind.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Doppler effect for sound:<br/>- When source and observer move towards each other at speed \(v\): \(f_1 = f_0 \left(\frac{c + v}{c - v}\right)\).<br/>- When source and observer move away from each other at speed \(v\): \(f_2 = f_0 \left(\frac{c - v}{c + v}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From Case 1:<br/>\[288 = 240 \left(\frac{c + v}{c - v}\right) \implies \frac{c + v}{c - v} = \frac{288}{240} = \frac{6}{5}\]<br/>In Case 2, the ratio is inverted:<br/>\[\frac{c - v}{c + v} = \frac{5}{6}\]<br/>Therefore:<br/>\[n = f_2 = 240 \times \frac{5}{6} = 200\text{ Hz}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(f_1 f_2 = f_0^2\): \(288 \times 200 = 57600 = 240^2\), confirming the result. Therefore, \(n = 200\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>200</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q12 - Time to empty water tanks with pipe</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two large, identical water tanks, 1 and 2, kept on the top of a building of height \(H\), are filled with water up to height \(h\) in each tank. Both the tanks contain an identical hole of small radius on their sides, close to their bottom. A pipe of the same internal radius as that of the hole is connected to tank 2, and the pipe ends at the ground level. When the water flows from the tanks 1 and 2 through the holes, the times taken to empty the tanks are \(t_1\) and \(t_2\), respectively. If \(H = \left(\frac{16}{9}\right)h\), then the ratio \(t_1/t_2\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two identical large tanks of cross-sectional area \(A\) are on a building of height \(H = \frac{16}{9}h\), each filled to height \(h\), with identical small holes of area \(a \ll A\) at the bottom. Tank 1 empties directly at height \(H\); tank 2 has a pipe of area \(a\) extending down to ground level (height \(0\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Water is treated as an ideal, incompressible fluid, and the pipe in tank 2 remains completely filled with water during the outflow. Since \(a \ll A\), the speed of the free surface in each tank is negligible.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bernoulli's principle and continuity, when the water level above the bottom of the tank is \(y\), the exit speed is \(v_1(y) = \sqrt{2gy}\) for tank 1 and \(v_2(y) = \sqrt{2g(H + y)}\) for tank 2. Conservation of volume gives \(A\frac{dy}{dt} = -a v(y)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For tank 1:<br/>\[t_1 = \frac{A}{a\sqrt{2g}} \int_0^h \frac{dy}{\sqrt{y}} = \frac{A}{a\sqrt{2g}} \cdot 2\sqrt{h}\]<br/>2. For tank 2:<br/>\[t_2 = \frac{A}{a\sqrt{2g}} \int_0^h \frac{dy}{\sqrt{H + y}} = \frac{A}{a\sqrt{2g}} \cdot 2\left(\sqrt{H + h} - \sqrt{H}\right)\]<br/>3. Taking the ratio \(\frac{t_1}{t_2}\) and substituting \(H = \frac{16}{9}h\):<br/>\[\sqrt{H} = \frac{4}{3}\sqrt{h}, \quad \sqrt{H + h} = \sqrt{\frac{25}{9}h} = \frac{5}{3}\sqrt{h}\]<br/>\[\frac{t_1}{t_2} = \frac{\sqrt{h}}{\sqrt{H + h} - \sqrt{H}} = \frac{\sqrt{h}}{\frac{5}{3}\sqrt{h} - \frac{4}{3}\sqrt{h}} = \frac{1}{1/3} = 3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the effective pressure head driving the flow in tank 2 is larger than in tank 1, tank 2 empties faster, so \(t_1 / t_2 &gt; 1\). Therefore, \(t_1 / t_2 = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION3_Q13 - Impulse on rod attached to pivoted string</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin uniform rod of length \(L\) and certain mass is kept on a frictionless horizontal table with a massless string of length \(L\) fixed to one end (top view is shown in the figure). The other end of the string is pivoted to a point O. If a horizontal impulse \(P\) is imparted to the rod at a distance \(x = L/n\) from the mid-point of the rod (see figure), then the rod and string revolve together around the point O, with the rod remaining aligned with the string. In such a case, the value of \(n\) is ____.</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform rod of length \(L\) and mass \(m\) lies on a frictionless horizontal table, connected at one end to a taut massless string of length \(L\) pivoted at O. A transverse horizontal impulse \(P\) is applied to the rod at distance \(x = L/n\) beyond its mid-point (so at distance \(\frac{3L}{2} + x\) from O).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Immediately after the impulse, let the center of mass of the rod have transverse speed \(v_{\text{cm}}\) and the rod have angular speed \(\omega\). Since the string is radial and the impulse \(P\) is perpendicular to the rod, no radial impulse acts along the string at the instant of impact.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Linear impulse-momentum: \(P = m v_{\text{cm}}\).<br/>Angular impulse-momentum about the center of mass: \(P x = I_{\text{cm}} \omega\), where \(I_{\text{cm}} = \frac{1}{12}mL^2\).<br/>For the rod to remain aligned with the string while revolving around O, the rod and string must rotate as a single rigid body about O with angular speed \(\omega\), requiring \(v_{\text{cm}} = \omega r_{\text{cm}}\), where \(r_{\text{cm}} = L + \frac{L}{2} = \frac{3L}{2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(v_{\text{cm}} = \frac{3L}{2}\omega\) into \(P = m v_{\text{cm}}\) gives:<br/>\[P = \frac{3}{2} m L \omega\]<br/>Substituting this into the angular impulse equation \(P x = \frac{1}{12}mL^2 \omega\):<br/>\left(\frac{3}{2} m L \omega\right) x = \frac{1}{12} m L^2 \omega \implies \frac{3}{2} x = \frac{L}{12} \implies x = \frac{L}{18}<br/>Comparing with \(x = \frac{L}{n}\), we obtain \(n = 18\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, the center of percussion about O is at distance \(\frac{I_O}{m r_{\text{cm}}} = \frac{\frac{1}{12}mL^2 + m\left(\frac{3L}{2}\right)^2}{m\left(\frac{3L}{2}\right)} = \frac{\frac{7}{3}L^2}{\frac{3}{2}L} = \frac{14}{9}L\) from O, which is at distance \(x = \frac{14}{9}L - \frac{3}{2}L = \frac{L}{18}\) from the mid-point. Therefore, \(n = 18\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q45 - Area enclosed by sin x + cos x and |cos x - sin x|</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area enclosed by the curves \(y = \sin x + \cos x\) and \(y = |\cos x - \sin x|\) over the interval \(\left[0, \frac{\pi}{2}\right]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two curves: \(y_1 = \sin x + \cos x\) and \(y_2 = |\cos x - \sin x|\).<br/>Interval: \(x \in \left[0, \frac{\pi}{2}\right]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left[0, \frac{\pi}{2}\right]\), both \(\sin x \ge 0\) and \(\cos x \ge 0\), so \(\sin x + \cos x \ge |\cos x - \sin x|\) everywhere on the interval. The sign of \(\cos x - \sin x\) changes at \(x = \frac{\pi}{4}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area enclosed between \(y_1 \ge y_2\) on \([a, b]\):<br/>\(A = \int_a^b (y_1 - y_2)\,dx\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Split the interval at \(x = \frac{\pi}{4}\):<br/>- For \(x \in \left[0, \frac{\pi}{4}\right]\), \(\cos x \ge \sin x\), so \(|\cos x - \sin x| = \cos x - \sin x\):<br/>\(y_1 - y_2 = (\sin x + \cos x) - (\cos x - \sin x) = 2\sin x\)<br/>- For \(x \in \left[\frac{\pi}{4}, \frac{\pi}{2}\right]\), \(\sin x \ge \cos x\), so \(|\cos x - \sin x| = \sin x - \cos x\):<br/>\(y_1 - y_2 = (\sin x + \cos x) - (\sin x - \cos x) = 2\cos x\)<br/>Integrate over both sub-intervals:<br/>\(A = \int_0^{\pi/4} 2\sin x\,dx + \int_{\pi/4}^{\pi/2} 2\cos x\,dx\)<br/>\(A = \left[-2\cos x\right]_0^{\pi/4} + \left[2\sin x\right]_{\pi/4}^{\pi/2} = 2\left(1 - \frac{1}{\sqrt{2}}\right) + 2\left(1 - \frac{1}{\sqrt{2}}\right) = 4\left(1 - \frac{1}{\sqrt{2}}\right) = 2\sqrt{2}(\sqrt{2} - 1)\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Numerically, \(2\sqrt{2}(\sqrt{2} - 1) = 4 - 2\sqrt{2} \approx 1.172 &gt; 0\). Thus, the enclosed area is \(2\sqrt{2}(\sqrt{2} - 1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4(\sqrt{2} - 1)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2\sqrt{2}(\sqrt{2} - 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2(\sqrt{2} + 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\sqrt{2}(\sqrt{2} + 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q46 - Homogeneous differential equation of a curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A curve passes through the point \(\left(1, \frac{\pi}{6}\right)\). Let the slope of the curve at each point \((x, y)\) be \(\frac{y}{x} + \sec\left(\frac{y}{x}\right)\), \(x &gt; 0\). Then the equation of the curve is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation of the curve: \(\frac{dy}{dx} = \frac{y}{x} + \sec\left(\frac{y}{x}\right)\) for \(x &gt; 0\).<br/>Initial condition: the curve passes through \(\left(1, \frac{\pi}{6}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>This is a first-order homogeneous differential equation. Substitute \(y = vx\), where \(v = \frac{y}{x}\) is a differentiable function of \(x\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule for \(y = vx\): \(\frac{dy}{dx} = v + x\frac{dv}{dx}\)<br/>2. Standard integrals: \(\int \cos v\,dv = \sin v\) and \(\int \frac{dx}{x} = \log x\) (for \(x &gt; 0\), natural logarithm)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(y = vx\) and \(\frac{dy}{dx} = v + x\frac{dv}{dx}\) into the differential equation:<br/>\(v + x\frac{dv}{dx} = v + \sec v \implies x\frac{dv}{dx} = \sec v\)<br/>Separate the variables:<br/>\(\cos v\,dv = \frac{dx}{x}\)<br/>Integrate both sides:<br/>\(\sin v = \log x + C \implies \sin\left(\frac{y}{x}\right) = \log x + C\)<br/>Apply the initial condition \((x, y) = \left(1, \frac{\pi}{6}\right)\):<br/>\(\sin\left(\frac{\pi}{6}\right) = \log 1 + C \implies \frac{1}{2} = 0 + C \implies C = \frac{1}{2}\)<br/>Thus, the equation of the curve is:<br/>\(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\) gives \(\cos\left(\frac{y}{x}\right)\frac{xy' - y}{x^2} = \frac{1}{x} \implies y' = \frac{y}{x} + \sec\left(\frac{y}{x}\right)\), confirming the solution. Therefore, the equation of the curve is \(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sin\left(\frac{y}{x}\right) = \log x + \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\csc\left(\frac{y}{x}\right) = \log x + 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sec\left(\frac{2y}{x}\right) = \log x + 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\cos\left(\frac{2y}{x}\right) = \log x + \frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q47 - Telescoping sum of inverse cotangents</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of \(\cot\left(\sum_{n=1}^{23} \cot^{-1}\left(1 + \sum_{k=1}^n 2k\right)\right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Expression to evaluate: \(\cot\left(\sum_{n=1}^{23} \cot^{-1}\left(1 + \sum_{k=1}^n 2k\right)\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Principal values of \(\cot^{-1}\) and \(\tan^{-1}\) are used, so for any \(x &gt; 0\), \(\cot^{-1}(x) = \tan^{-1}\left(\frac{1}{x}\right)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of first \(n\) natural numbers: \(\sum_{k=1}^n k = \frac{n(n+1)}{2}\)<br/>2. Difference identity for \(\tan^{-1}\): \(\tan^{-1}\left(\frac{a - b}{1 + ab}\right) = \tan^{-1} a - \tan^{-1} b\) (for \(ab &gt; -1\))</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First simplify the inner sum:<br/>\(1 + \sum_{k=1}^n 2k = 1 + 2\cdot\frac{n(n+1)}{2} = 1 + n(n+1)\)<br/>Rewrite the inverse cotangent term as an inverse tangent:<br/>\(\cot^{-1}(1 + n(n+1)) = \tan^{-1}\left(\frac{1}{1 + n(n+1)}\right) = \tan^{-1}\left(\frac{(n+1) - n}{1 + n(n+1)}\right) = \tan^{-1}(n+1) - \tan^{-1}(n)\)<br/>Sum from \(n = 1\) to \(23\) (telescoping series):<br/>\(\sum_{n=1}^{23} \left[\tan^{-1}(n+1) - \tan^{-1}(n)\right] = \tan^{-1}(24) - \tan^{-1}(1)\)<br/>Combine into a single inverse tangent:<br/>\(\tan^{-1}(24) - \tan^{-1}(1) = \tan^{-1}\left(\frac{24 - 1}{1 + 24 \cdot 1}\right) = \tan^{-1}\left(\frac{23}{25}\right)\)<br/>Finally, take the cotangent:<br/>\({\cot\left(\tan^{-1}\left(\frac{23}{25}\right)\right)} = \frac{25}{23}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{23}{25} &gt; 0\), \(\cot(\tan^{-1}(23/25)) = \frac{25}{23} &gt; 1\). Thus, the value of the expression is \(\frac{25}{23}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{23}{25}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{25}{23}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{23}{24}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{24}{23}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q48 - Distance from (1, 1) to intersection of two lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(a &gt; b &gt; c &gt; 0\), the distance between \((1, 1)\) and the point of intersection of the lines \(ax + by + c = 0\) and \(bx + ay + c = 0\) is less than \(2\sqrt{2}\). Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parameters satisfy \(a &gt; b &gt; c &gt; 0\).<br/>Two lines: \(ax + by + c = 0\) and \(bx + ay + c = 0\).<br/>The distance \(d\) between \((1, 1)\) and their point of intersection satisfies \(d &lt; 2\sqrt{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a &gt; b\), \(a - b &gt; 0\) and \(a + b &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Euclidean distance between \((x_1, y_1)\) and \((x_2, y_2)\):<br/>\(d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Subtract the two line equations:<br/>\((a - b)x + (b - a)y = 0 \implies (a - b)(x - y) = 0\)<br/>Since \(a &gt; b\), we have \(x = y\). Substituting \(y = x\) into \(ax + by + c = 0\):<br/>\((a + b)x + c = 0 \implies x = y = -\frac{c}{a + b}\)<br/>So the point of intersection is \(\left(-\frac{c}{a+b}, -\frac{c}{a+b}\right)\).<br/>Its distance from \((1, 1)\) is:<br/>\(d = \sqrt{\left(1 + \frac{c}{a+b}\right)^2 + \left(1 + \frac{c}{a+b}\right)^2} = \sqrt{2}\left(1 + \frac{c}{a+b}\right)\)<br/>Applying the condition \(d &lt; 2\sqrt{2}\):<br/>\({\sqrt{2}}\left(1 + \frac{c}{a+b}\right) &lt; 2\sqrt{2} \implies 1 + \frac{c}{a+b} &lt; 2 \implies \frac{c}{a+b} &lt; 1\)<br/>Since \(a + b &gt; 0\), this gives \(c &lt; a + b\), or:<br/>\(a + b - c &gt; 0\)<br/>Furthermore, directly from the given inequality \(a &gt; b &gt; c &gt; 0\), we have \(a - b &gt; 0\) and \(c &gt; 0\), which also guarantees:<br/>\(a - b + c &gt; 0\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(a + b - c &gt; 0\) and \(a - b + c &gt; 0\) hold under the given conditions.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a + b - c &gt; 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a - b + c &lt; 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a - b + c &gt; 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a + b - c &lt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q49 - Line of feet of perpendiculars from a line to a plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Perpendiculars are drawn from points on the line \(\frac{x+2}{2} = \frac{y+1}{-1} = \frac{z}{3}\) to the plane \(x + y + z = 3\). The feet of perpendiculars lie on the line</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Given line \(L\): \(\frac{x+2}{2} = \frac{y+1}{-1} = \frac{z}{3}\).<br/>Given plane \(\Pi\): \(x + y + z = 3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The locus of the feet of perpendiculars from points on line \(L\) to plane \(\Pi\) is the orthogonal projection of \(L\) onto \(\Pi\). It is uniquely determined by one projected point and the projected direction vector.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Foot of perpendicular from \((x_1, y_1, z_1)\) to \(ax + by + cz = d\):<br/>\(\frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c} = -\frac{ax_1 + by_1 + cz_1 - d}{a^2 + b^2 + c^2}\)<br/>2. Projection of direction vector \(\vec{d}\) onto a plane with normal \(\vec{n}\):<br/>\(\vec{d}_{\perp} = \vec{d} - \frac{\vec{d}\cdot\vec{n}}{|\vec{n}|^2}\vec{n}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Take the point \(P_0(-2, -1, 0)\) on line \(L\). Find its foot of perpendicular \(Q_0(x, y, z)\) on the plane \(x + y + z = 3\):<br/>\(\frac{x + 2}{1} = \frac{y + 1}{1} = \frac{z - 0}{1} = -\frac{-2 - 1 + 0 - 3}{1^2 + 1^2 + 1^2} = \frac{6}{3} = 2\)<br/>Thus, \(Q_0 = (-2 + 2, -1 + 2, 0 + 2) = (0, 1, 2)\).<br/>Next, project the direction vector \(\vec{d} = (2, -1, 3)\) of \(L\) onto the plane with normal \(\vec{n} = (1, 1, 1)\):<br/>\(\vec{d}\cdot\vec{n} = 2(1) + (-1)(1) + 3(1) = 4\), \(|\vec{n}|^2 = 1^2 + 1^2 + 1^2 = 3\)<br/>\(\vec{d}_{\perp} = (2, -1, 3) - \frac{4}{3}(1, 1, 1) = \left(\frac{2}{3}, -\frac{7}{3}, \frac{5}{3}\right)\)<br/>Multiplying by \(3\), the direction ratios of the projected line are \((2, -7, 5)\).<br/>The equation of the line passing through \((0, 1, 2)\) with direction ratios \((2, -7, 5)\) is:<br/>\(\frac{x}{2} = \frac{y - 1}{-7} = \frac{z - 2}{5}\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \((2, -7, 5) \cdot (1, 1, 1) = 2 - 7 + 5 = 0\) and \(0 + 1 + 2 = 3\), confirming the line lies in the plane \(x + y + z = 3\). Thus, the feet of perpendiculars lie on \(\frac{x}{2} = \frac{y - 1}{-7} = \frac{z - 2}{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{x}{5} = \frac{y-1}{8} = \frac{z-2}{-13}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{x}{2} = \frac{y-1}{3} = \frac{z-2}{-5}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{x}{4} = \frac{y-1}{3} = \frac{z-2}{-7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{x}{2} = \frac{y-1}{-7} = \frac{z-2}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION1_Q50 - Volume of parallelepiped from diagonals of a parallelogram</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\overrightarrow{PR} = 3\hat{i} + \hat{j} - 2\hat{k}\) and \(\overrightarrow{SQ} = \hat{i} - 3\hat{j} - 4\hat{k}\) determine diagonals of a parallelogram \(PQRS\) and \(\overrightarrow{PT} = \hat{i} + 2\hat{j} + 3\hat{k}\) be another vector. Then the volume of the parallelepiped determined by the vectors \(\overrightarrow{PT}\), \(\overrightarrow{PQ}\) and \(\overrightarrow{PS}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Diagonals of parallelogram \(PQRS\): \(\overrightarrow{PR} = 3\hat{i} + \hat{j} - 2\hat{k}\) and \(\overrightarrow{SQ} = \hat{i} - 3\hat{j} - 4\hat{k}\).<br/>Third edge vector: \(\overrightarrow{PT} = \hat{i} + 2\hat{j} + 3\hat{k}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In parallelogram \(PQRS\) with vertices in cyclic order, \(\overrightarrow{PR} = \overrightarrow{PQ} + \overrightarrow{PS}\) and \(\overrightarrow{SQ} = \overrightarrow{PQ} - \overrightarrow{PS}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Vector area relation for a parallelogram: \(\overrightarrow{PQ} \times \overrightarrow{PS} = \frac{1}{2}\left(\overrightarrow{PR} \times \overrightarrow{SQ}\right)\)<br/>2. Volume of parallelepiped: \(V = \left|\overrightarrow{PT} \cdot \left(\overrightarrow{PQ} \times \overrightarrow{PS}\right)\right|\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the cross product \(\overrightarrow{PR} \times \overrightarrow{SQ}\):<br/>\(\overrightarrow{PR} \times \overrightarrow{SQ} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 3 &amp; 1 &amp; -2 \\ 1 &amp; -3 &amp; -4 \end{vmatrix}\)<br/>\(= \hat{i}(-4 - 6) - \hat{j}(-12 + 2) + \hat{k}(-9 - 1) = -10\hat{i} + 10\hat{j} - 10\hat{k}\)<br/>Divide by \(2\) to get \(\overrightarrow{PQ} \times \overrightarrow{PS}\):<br/>\(\overrightarrow{PQ} \times \overrightarrow{PS} = -5\hat{i} + 5\hat{j} - 5\hat{k}\)<br/>Now compute the volume \(V\):<br/>\(V = \left|(\hat{i} + 2\hat{j} + 3\hat{k}) \cdot (-5\hat{i} + 5\hat{j} - 5\hat{k})\right| = |1(-5) + 2(5) + 3(-5)| = |-5 + 10 - 15| = |-10| = 10\)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, solving directly gives \(\overrightarrow{PQ} = 2\hat{i} - \hat{j} - 3\hat{k}\) and \(\overrightarrow{PS} = \hat{i} + 2\hat{j} + \hat{k}\), whose scalar triple product with \(\overrightarrow{PT}\) has magnitude \(10\). Thus, the volume of the parallelepiped is \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(20\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(10\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(30\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q51 - Possible values of alternating sum of squares Sn</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S_n = \sum_{k=1}^{4n} (-1)^{\frac{k(k+1)}{2}} k^2\). Then \(S_n\) can take value(s)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_n = \sum_{k=1}^{4n} (-1)^{\frac{k(k+1)}{2}} k^2\), where \(n\) is a positive integer.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Group the \(4n\) terms into \(n\) consecutive blocks of \(4\) terms each, indexed by \(m = 0, 1, \dots, n - 1\), where \(k = 4m + 1, 4m + 2, 4m + 3, 4m + 4\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parity of \(\frac{k(k+1)}{2}\) repeats with period \(4\): for \(k \equiv 1, 2 \pmod{4}\), \(\frac{k(k+1)}{2}\) is odd (sign \(-1\)); for \(k \equiv 3, 4 \pmod{4}\), \(\frac{k(k+1)}{2}\) is even (sign \(+1\)).<br/>2. Sum of first \(n-1\) non-negative integers: \(\sum_{m=0}^{n-1} m = \frac{n(n-1)}{2}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate the \(m\)-th block of \(4\) terms:<br/>\(B_m = -(4m+1)^2 - (4m+2)^2 + (4m+3)^2 + (4m+4)^2\)<br/>\(= \left[(4m+3)^2 - (4m+1)^2\right] + \left[(4m+4)^2 - (4m+2)^2\right]\)<br/>\(= 2(8m + 4) + 2(8m + 6) = 32m + 20\)<br/>Sum over \(m = 0, 1, \dots, n - 1\):<br/>\(S_n = \sum_{m=0}^{n-1} (32m + 20) = 32\cdot\frac{n(n-1)}{2} + 20n = 16n^2 + 4n = 4n(4n + 1)\)<br/>Test positive integer values of \(n\):<br/>- For \(n = 8\): \(S_8 = 4(8)(33) = 32 \times 33 = 1056\).<br/>- For \(n = 9\): \(S_9 = 4(9)(37) = 36 \times 37 = 1332\).<br/>For \(1088 = 4 \times 272\), \(272 = 16 \times 17\), which is not of the form \(n(4n+1)\). For \(1120 = 4 \times 280\), \(n(4n+1) = 280\) has no integer solution.</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 1\), \(S_1 = -1 - 4 + 9 + 16 = 20 = 4(1)(5)\), confirming the formula \(S_n = 4n(4n + 1)\). Therefore, \(S_n\) can take the values \(1056\) and \(1332\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(1056\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1088\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(1120\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(1332\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2013_SECTION2_Q52 - Properties of symmetric, skew-symmetric, and adjugate matrices</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(3 \times 3\) matrices \(M\) and \(N\), which of the following statement(s) is (are) <strong>NOT</strong> correct ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A matrix \(A\) is symmetric if \(A^T = A\) and skew-symmetric if \(A^T = -A\). For transposes and adjugates of products, the reversal law holds: \((AB)^T = B^T A^T\) and \(\text{adj}(AB) = (\text{adj } B)(\text{adj } A)\).</p><p><strong>Step 2: Evaluation</strong><br/>1. Statement regarding \(N^T M N\): Taking the transpose gives \((N^T M N)^T = N^T M^T (N^T)^T = N^T M^T N\). If \(M^T = M\), this equals \(N^T M N\) (symmetric); if \(M^T = -M\), this equals \(-N^T M N\) (skew-symmetric). Thus, this statement is correct.<br/>2. Statement regarding \(MN - NM\) for symmetric \(M, N\): \((MN - NM)^T = N^T M^T - M^T N^T = NM - MN = -(MN - NM)\). Hence \(MN - NM\) is always skew-symmetric, so this statement is correct.<br/>3. Statement regarding \(MN\) for symmetric \(M, N\): \((MN)^T = N^T M^T = NM\), which equals \(MN\) if and only if \(M\) and \(N\) commute (\(MN = NM\)). Since matrix multiplication is not commutative in general, \(MN\) is not necessarily symmetric. Thus, this statement is NOT correct.<br/>4. Statement regarding \((\text{adj } M)(\text{adj } N) = \text{adj}(MN)\): By the reversal law for adjugates, \(\text{adj}(MN) = (\text{adj } N)(\text{adj } M)\), which does not equal \((\text{adj } M)(\text{adj } N)\) unless \(\text{adj } M\) and \(\text{adj } N\) commute. Thus, this statement is NOT correct.</p><p><strong>Step 3: Application</strong><br/>The question asks for the statement(s) that are NOT correct.</p><p><strong>Step 4: Final Conclusion</strong><br/>The statements that are NOT correct are that \(MN\) is symmetric for all symmetric matrices \(M\) and \(N\), and that \((\text{adj } M)(\text{adj } N) = \text{adj}(MN)\) for all invertible matrices \(M\) and \(N\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(N^T M N\) is symmetric or skew symmetric, according as \(M\) is symmetric or skew symmetric</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(M N - N M\) is skew symmetric for all symmetric matrices \(M\) and \(N\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(M N\) is symmetric for all symmetric matrices \(M\) and \(N\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((\text{adj } M)(\text{adj } N) = \text{adj}(M N)\) for all invertible matrices \(M\) and \(N\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

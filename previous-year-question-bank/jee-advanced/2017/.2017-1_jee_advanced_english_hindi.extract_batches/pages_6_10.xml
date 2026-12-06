@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q06 - Series LCR circuit resonance and frequency behavior</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In the circuit shown, \(L = 1\text{ }\mu\text{H}\), \(C = 1\text{ }\mu\text{F}\) and \(R = 1\text{ k}\Omega\). They are connected in series with an a.c. source \(V = V_0 \sin \omega t\) as shown. Which of the following options is/are correct?</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Series LCR circuit connected to AC source V0 sin omega t" /></p><hr/><p>दर्शाए गए परिपथ में, \(L = 1\text{ }\mu\text{H}\), \(C = 1\text{ }\mu\text{F}\) तथा \(R = 1\text{ k}\Omega\) हैं। इन्हें दर्शाए अनुसार एक प्रत्यावर्ती धारा स्रोत \(V = V_0 \sin \omega t\) के साथ श्रेणीक्रम में जोड़ा गया है। निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Series LCR circuit connected to AC source V0 sin omega t" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Inductance \(L = 1\text{ }\mu\text{H} = 10^{-6}\text{ H}\), capacitance \(C = 1\text{ }\mu\text{F} = 10^{-6}\text{ F}\), and resistance \(R = 1\text{ k}\Omega = 10^3\text{ }\Omega\) are connected in series with an AC source \(V = V_0 \sin \omega t\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume ideal circuit elements in steady-state sinusoidal AC operation. The phase angle \(\phi\) between current and voltage satisfies \(\tan\phi = \frac{X_L - X_C}{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Inductive reactance: \(X_L = \omega L\), Capacitive reactance: \(X_C = \frac{1}{\omega C}\).<br/>2. Impedance of series LCR circuit: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\).<br/>3. Resonance condition (current in phase with voltage): \(X_L = X_C \implies \omega_0 = \frac{1}{\sqrt{LC}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The resonant angular frequency is:<br/>\[\omega_0 = \frac{1}{\sqrt{LC}} = \frac{1}{\sqrt{10^{-6} \times 10^{-6}}} = 10^6\text{ rad s}^{-1}\]<br/>Since \(\omega_0 = \frac{1}{\sqrt{LC}}\) depends only on \(L\) and \(C\), the frequency at which the current is in phase with the voltage is independent of \(R\). At \(\omega = 10^4\text{ rad s}^{-1}\), \(\omega \neq \omega_0\), so the current is not in phase with the voltage.<br/>When \(\omega \sim 0\), the capacitive reactance \(X_C = \frac{1}{\omega C} \to \infty\), so the impedance \(Z \to \infty\) and the current \(I = \frac{V_0}{Z} \to 0\) (becomes nearly zero).<br/>When \(\omega \gg 10^6\text{ rad s}^{-1}\) (i.e., \(\omega \gg \omega_0\)), we have \(X_L = \omega L \gg \frac{1}{\omega C} = X_C\), so the circuit behaves like an inductor (inductive), not like a capacitor.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The frequency at which current is in phase with voltage is independent of \(R\), and at \(\omega \sim 0\) the current becomes nearly zero.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रेरकत्व \(L = 1\text{ }\mu\text{H} = 10^{-6}\text{ H}\), धारिता \(C = 1\text{ }\mu\text{F} = 10^{-6}\text{ F}\) तथा प्रतिरोध \(R = 1\text{ k}\Omega = 10^3\text{ }\Omega\) को एक प्रत्यावर्ती स्रोत \(V = V_0 \sin \omega t\) के साथ श्रेणीक्रम में जोड़ा गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>स्थायी ज्यावक्रीय प्रत्यावर्ती अवस्था में आदर्श परिपथ अवयव माने गए हैं। धारा और वोल्टता के बीच कलांतर \(\phi\) के लिए \(\tan\phi = \frac{X_L - X_C}{R}\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. प्रेरकीय प्रतिघात: \(X_L = \omega L\), धारितीय प्रतिघात: \(X_C = \frac{1}{\omega C}\)।<br/>2. श्रेणी LCR परिपथ की प्रतिबाधा: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\)।<br/>3. अनुनाद की शर्त (धारा और वोल्टता समान कला में): \(X_L = X_C \implies \omega_0 = \frac{1}{\sqrt{LC}}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>अनुनादी कोणीय आवृत्ति है:<br/>\[\omega_0 = \frac{1}{\sqrt{LC}} = \frac{1}{\sqrt{10^{-6} \times 10^{-6}}} = 10^6\text{ rad s}^{-1}\]<br/>चूँकि \(\omega_0 = \frac{1}{\sqrt{LC}}\) केवल \(L\) और \(C\) पर निर्भर करती है, अतः वह आवृत्ति जिस पर धारा वोल्टता के समान कला में होगी, \(R\) से स्वतंत्र है। \(\omega = 10^4\text{ rad s}^{-1}\) पर \(\omega \neq \omega_0\) होने से धारा वोल्टता के समान कला में नहीं होगी।<br/>जब \(\omega \sim 0\) हो, तो धारितीय प्रतिघात \(X_C = \frac{1}{\omega C} \to \infty\), जिससे प्रतिबाधा \(Z \to \infty\) और धारा \(I = \frac{V_0}{Z} \to 0\) (लगभग शून्य) हो जाती है।<br/>जब \(\omega \gg 10^6\text{ rad s}^{-1}\) (अर्थात् \(\omega \gg \omega_0\)) हो, तब \(X_L = \omega L \gg \frac{1}{\omega C} = X_C\) होता है, अतः परिपथ एक प्रेरक की भाँति व्यवहार करता है, न कि संधारित्र की भाँति।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जिस आवृत्ति पर धारा वोल्टता के समान कला में होती है वह \(R\) से स्वतंत्र है, और \(\omega \sim 0\) पर परिपथ में प्रवाहित धारा लगभग शून्य हो जाती है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>The current will be in phase with the voltage if \(\omega = 10^{4}\text{ rad s}^{-1}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>The frequency at which the current will be in phase with the voltage is independent of \(R\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>At \(\omega \sim 0\) the current flowing through the circuit becomes nearly zero</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>At \(\omega \gg 10^{6}\text{ rad s}^{-1}\), the circuit behaves like a capacitor</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:alternating-current</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION1_Q07 - Isosceles prism with minimum deviation equal to prism angle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For an isosceles prism of angle \(A\) and refractive index \(\mu\), it is found that the angle of minimum deviation \(\delta_m = A\). Which of the following options is/are correct?</p><hr/><p>कोण \(A\) और अपवर्तनांक \(\mu\) वाले एक समद्विबाहु प्रिज़्म के लिए यह पाया जाता है कि न्यूनतम विचलन कोण \(\delta_m = A\) है। निम्नलिखित में से कौन-सा/कौन-से विकल्प सही है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An isosceles prism has refracting angle \(A\), refractive index \(\mu\), and angle of minimum deviation \(\delta_m = A\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The prism is placed in air (refractive index \(1\)). Angles of incidence and emergence \(i_1, i_2\) and angles of refraction \(r_1, r_2\) are measured with respect to the normals at the first and second refracting faces, respectively.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Prism geometry: \(r_1 + r_2 = A\) and deviation \(\delta = i_1 + i_2 - A\).<br/>2. At minimum deviation: \(i_1 = i_2\), \(r_1 = r_2 = \frac{A}{2}\), and \(\delta_m = 2i_1 - A\).<br/>3. Prism formula: \(\mu = \frac{\sin\left(\frac{A + \delta_m}{2}\right)}{\sin\left(\frac{A}{2}\right)}\).<br/>4. Snell's law: \(\sin i_1 = \mu \sin r_1\) and \(\mu \sin r_2 = \sin i_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At minimum deviation, \(\delta_m = A\) gives:<br/>\[2i_1 - A = A \implies i_1 = A\]<br/>Since \(r_1 = r_2 = \frac{A}{2}\) at minimum deviation and the prism is isosceles, the ray inside the prism is parallel to the base when \(i_1 = A\). Also, \(r_1 = \frac{A}{2} = \frac{i_1}{2}\).<br/>Using the prism formula with \(\delta_m = A\):<br/>\[\mu = \frac{\sin\left(\frac{A + A}{2}\right)}{\sin\left(\frac{A}{2}\right)} = \frac{\sin A}{\sin\left(\frac{A}{2}\right)} = \frac{2\sin\left(\frac{A}{2}\right)\cos\left(\frac{A}{2}\right)}{\sin\left(\frac{A}{2}\right)} = 2\cos\left(\frac{A}{2}\right)\]<br/>Thus \(A = 2\cos^{-1}\left(\frac{\mu}{2}\right)\), not \(\frac{1}{2}\cos^{-1}\left(\frac{\mu}{2}\right)\).<br/>For the emergent ray at the second surface to be tangential to the surface (\(i_2 = 90^\circ\)), we have \(\mu \sin r_2 = \sin 90^\circ = 1 \implies \sin r_2 = \frac{1}{\mu}\), and \(\cos r_2 = \frac{\sqrt{\mu^2 - 1}}{\mu}\).<br/>Using \(r_1 = A - r_2\) and Snell's law at the first surface:<br/>\[\sin i_1 = \mu \sin(A - r_2) = \mu(\sin A \cos r_2 - \cos A \sin r_2) = \sin A \sqrt{\mu^2 - 1} - \cos A\]<br/>Substituting \(\mu = 2\cos\frac{A}{2}\):<br/>\[i_1 = \sin^{-1}\left[\sin A \sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(i_1 = A\) the ray inside is parallel to the base, at minimum deviation \(r_1 = i_1/2\), and for tangential emergence \(i_1 = \sin^{-1}\left[\sin A \sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक समद्विबाहु प्रिज़्म का अपवर्तक कोण \(A\), अपवर्तनांक \(\mu\) तथा न्यूनतम विचलन कोण \(\delta_m = A\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रिज़्म वायु (अपवर्तनांक \(1\)) में स्थित है। आपतन व निर्गमन कोण \(i_1, i_2\) तथा अपवर्तन कोण \(r_1, r_2\) क्रमशः प्रथम और द्वितीय अपवर्तक पृष्ठों के अभिलम्बों के सापेक्ष मापे गए हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. प्रिज़्म ज्यामिति: \(r_1 + r_2 = A\) तथा विचलन \(\delta = i_1 + i_2 - A\)।<br/>2. न्यूनतम विचलन पर: \(i_1 = i_2\), \(r_1 = r_2 = \frac{A}{2}\), तथा \(\delta_m = 2i_1 - A\)।<br/>3. प्रिज़्म सूत्र: \(\mu = \frac{\sin\left(\frac{A + \delta_m}{2}\right)}{\sin\left(\frac{A}{2}\right)}\)।<br/>4. स्नेल का नियम: \(\sin i_1 = \mu \sin r_1\) तथा \(\mu \sin r_2 = \sin i_2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>न्यूनतम विचलन पर \(\delta_m = A\) से:<br/>\[2i_1 - A = A \implies i_1 = A\]<br/>चूँकि न्यूनतम विचलन पर \(r_1 = r_2 = \frac{A}{2}\) है और प्रिज़्म समद्विबाहु है, अतः \(i_1 = A\) के लिए प्रिज़्म के अंदर किरण आधार के समानांतर होती है। साथ ही, \(r_1 = \frac{A}{2} = \frac{i_1}{2}\) है।<br/>\(\delta_m = A\) के साथ प्रिज़्म सूत्र का उपयोग करने पर:<br/>\[\mu = \frac{\sin\left(\frac{A + A}{2}\right)}{\sin\left(\frac{A}{2}\right)} = \frac{\sin A}{\sin\left(\frac{A}{2}\right)} = \frac{2\sin\left(\frac{A}{2}\right)\cos\left(\frac{A}{2}\right)}{\sin\left(\frac{A}{2}\right)} = 2\cos\left(\frac{A}{2}\right)\]<br/>अतः \(A = 2\cos^{-1}\left(\frac{\mu}{2}\right)\) होगा, न कि \(\frac{1}{2}\cos^{-1}\left(\frac{\mu}{2}\right)\)।<br/>द्वितीय पृष्ठ पर निर्गत किरण के स्पर्शीय होने (\(i_2 = 90^\circ\)) के लिए, \(\mu \sin r_2 = \sin 90^\circ = 1 \implies \sin r_2 = \frac{1}{\mu}\) और \(\cos r_2 = \frac{\sqrt{\mu^2 - 1}}{\mu}\)।<br/>\(r_1 = A - r_2\) तथा प्रथम पृष्ठ पर स्नेल के नियम से:<br/>\[\sin i_1 = \mu \sin(A - r_2) = \mu(\sin A \cos r_2 - \cos A \sin r_2) = \sin A \sqrt{\mu^2 - 1} - \cos A\]<br/>\(\mu = 2\cos\frac{A}{2}\) रखने पर:<br/>\[i_1 = \sin^{-1}\left[\sin A \sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>आपतन कोण \(i_1 = A\) के लिए प्रिज़्म के अंदर किरण आधार के समानांतर होती है, न्यूनतम विचलन पर \(r_1 = i_1/2\) होता है, तथा स्पर्शीय निर्गमन के लिए \(i_1 = \sin^{-1}\left[\sin A \sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\) होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>For the angle of incidence \(i_1 = A\), the ray inside the prism is parallel to the base of the prism</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>For this prism, the refractive index \(\mu\) and the angle of prism \(A\) are related as \(A = \frac{1}{2}\cos^{-1}\left(\frac{\mu}{2}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>At minimum deviation, the incident angle \(i_1\) and the refracting angle \(r_1\) at the first refracting surface are related by \(r_1 = (i_1 / 2)\)</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>For this prism, the emergent ray at the second surface will be tangential to the surface when the angle of incidence at the first surface is \(i_1 = \sin^{-1}\left[\sin A\sqrt{4\cos^2\frac{A}{2} - 1} -\cos A\right]\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION2_Q08 - Liquid drop dividing into K identical drops</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A drop of liquid of radius \(R = 10^{-2}\text{ m}\) having surface tension \(S = \frac{0.1}{4\pi}\text{ N m}^{-1}\) divides itself into \(K\) identical drops. In this process the total change in the surface energy \(\Delta U = 10^{-3}\text{ J}\). If \(K = 10^\alpha\) then the value of \(\alpha\) is</p><hr/><p>त्रिज्या \(R = 10^{-2}\text{ m}\) तथा पृष्ठ तनाव \(S = \frac{0.1}{4\pi}\text{ N m}^{-1}\) वाली द्रव की एक बूँद स्वयं को \(K\) समरूप बूँदों में विभाजित करती है। इस प्रक्रिया में पृष्ठ ऊर्जा में कुल परिवर्तन \(\Delta U = 10^{-3}\text{ J}\) है। यदि \(K = 10^\alpha\) है, तो \(\alpha\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the initial liquid drop \(R = 10^{-2}\text{ m}\), surface tension \(S = \frac{0.1}{4\pi}\text{ N m}^{-1}\), number of identical smaller drops \(K = 10^\alpha\), and total change in surface energy \(\Delta U = 10^{-3}\text{ J}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The liquid is incompressible, so total volume is conserved during the division. Temperature and surface tension remain constant.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conservation of volume: \(\frac{4}{3}\pi R^3 = K \cdot \frac{4}{3}\pi r^3\), where \(r\) is the radius of each small drop.<br/>2. Change in surface energy: \(\Delta U = S \Delta A = S (K \cdot 4\pi r^2 - 4\pi R^2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From volume conservation:<br/>\[r = R K^{-1/3}\]<br/>Substituting \(r\) into the change in surface energy:<br/>\[\Delta U = S \cdot 4\pi R^2 (K \cdot K^{-2/3} - 1) = 4\pi R^2 S (K^{1/3} - 1)\]<br/>Substituting the given values:<br/>\[10^{-3} = 4\pi (10^{-2})^2 \left(\frac{0.1}{4\pi}\right) (K^{1/3} - 1) = 10^{-5} (K^{1/3} - 1)\]<br/>\[K^{1/3} - 1 = \frac{10^{-3}}{10^{-5}} = 100 \implies K^{1/3} = 101 \approx 10^2\]<br/>Thus \(K \approx (10^2)^3 = 10^6\), giving \(\alpha = 6\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \(\text{m}^2 \times \text{N m}^{-1} = \text{N m} = \text{J}\). The value of \(\alpha\) is \(6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रारम्भिक द्रव बूँद की त्रिज्या \(R = 10^{-2}\text{ m}\), पृष्ठ तनाव \(S = \frac{0.1}{4\pi}\text{ N m}^{-1}\), समरूप छोटी बूँदों की संख्या \(K = 10^\alpha\), तथा पृष्ठ ऊर्जा में कुल परिवर्तन \(\Delta U = 10^{-3}\text{ J}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>द्रव असंपीड्य है, अतः विभाजन के दौरान कुल आयतन संरक्षित रहता है। ताप और पृष्ठ तनाव नियत रहते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. आयतन संरक्षण: \(\frac{4}{3}\pi R^3 = K \cdot \frac{4}{3}\pi r^3\), जहाँ \(r\) प्रत्येक छोटी बूँद की त्रिज्या है।<br/>2. पृष्ठ ऊर्जा में परिवर्तन: \(\Delta U = S \Delta A = S (K \cdot 4\pi r^2 - 4\pi R^2)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>आयतन संरक्षण से:<br/>\[r = R K^{-1/3}\]<br/>पृष्ठ ऊर्जा में परिवर्तन के सूत्र में \(r\) का मान रखने पर:<br/>\[\Delta U = S \cdot 4\pi R^2 (K \cdot K^{-2/3} - 1) = 4\pi R^2 S (K^{1/3} - 1)\]<br/>दिए गए मान रखने पर:<br/>\[10^{-3} = 4\pi (10^{-2})^2 \left(\frac{0.1}{4\pi}\right) (K^{1/3} - 1) = 10^{-5} (K^{1/3} - 1)\]<br/>\[K^{1/3} - 1 = \frac{10^{-3}}{10^{-5}} = 100 \implies K^{1/3} = 101 \approx 10^2\]<br/>अतः \(K \approx (10^2)^3 = 10^6\), जिससे \(\alpha = 6\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>मात्रक जाँच: \(\text{m}^2 \times \text{N m}^{-1} = \text{N m} = \text{J}\)। \(\alpha\) का मान \(6\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:surface-tension</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION2_Q09 - Electron transition potential energy ratio in hydrogen</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An electron in a hydrogen atom undergoes a transition from an orbit with quantum number \(n_i\) to another with quantum number \(n_f\). \(V_i\) and \(V_f\) are respectively the initial and final potential energies of the electron. If \(\frac{V_i}{V_f} = 6.25\), then the <em>smallest possible</em> \(n_f\) is</p><hr/><p>हाइड्रोजन परमाणु में एक इलेक्ट्रॉन क्वांटम संख्या \(n_i\) की कक्षा से क्वांटम संख्या \(n_f\) की दूसरी कक्षा में संक्रमण करता है। \(V_i\) तथा \(V_f\) क्रमशः इलेक्ट्रॉन की प्रारम्भिक और अंतिम स्थितिज ऊर्जाएँ हैं। यदि \(\frac{V_i}{V_f} = 6.25\) है, तो <em>न्यूनतम संभव</em> \(n_f\) है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electron in a hydrogen atom transitions from principal quantum number \(n_i\) to \(n_f\). The ratio of initial to final potential energies is \(\frac{V_i}{V_f} = 6.25\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the Bohr model of the hydrogen atom, taking the electrostatic potential energy to be zero at infinite separation. Both \(n_i\) and \(n_f\) must be positive integers (\(1, 2, 3, \dots\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In the \(n\)-th Bohr orbit of a hydrogen atom, the radius is \(r_n \propto n^2\), and the electrostatic potential energy of the electron is:<br/>\[V_n = -\frac{e^2}{4\pi \varepsilon_0 r_n} \propto -\frac{1}{n^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio of initial to final potential energies:<br/>\[\frac{V_i}{V_f} = \frac{-1/n_i^2}{-1/n_f^2} = \left(\frac{n_f}{n_i}\right)^2 = 6.25 = \frac{25}{4}\]<br/>Taking the positive square root (since \(n_i, n_f > 0\)):<br/>\[\frac{n_f}{n_i} = \frac{5}{2}\]<br/>Since \(n_i\) and \(n_f\) are positive integers and \(\frac{5}{2}\) is in lowest terms, the smallest possible integer values are \(n_i = 2\) and \(n_f = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking with \(n_i = 2, n_f = 5\): \((5/2)^2 = 25/4 = 6.25\). The smallest possible value of \(n_f\) is \(5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हाइड्रोजन परमाणु में एक इलेक्ट्रॉन मुख्य क्वांटम संख्या \(n_i\) से \(n_f\) में संक्रमण करता है। प्रारम्भिक और अंतिम स्थितिज ऊर्जाओं का अनुपात \(\frac{V_i}{V_f} = 6.25\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हाइड्रोजन परमाणु के बोर मॉडल का उपयोग करते हुए, अनंत दूरी पर स्थिरवैद्युत स्थितिज ऊर्जा को शून्य माना गया है। \(n_i\) और \(n_f\) दोनों धनात्मक पूर्णांक (\(1, 2, 3, \dots\)) होने चाहिए।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>हाइड्रोजन परमाणु की \(n\)-वीं बोर कक्षा में त्रिज्या \(r_n \propto n^2\) होती है, तथा इलेक्ट्रॉन की स्थिरवैद्युत स्थितिज ऊर्जा:<br/>\[V_n = -\frac{e^2}{4\pi \varepsilon_0 r_n} \propto -\frac{1}{n^2}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>प्रारम्भिक और अंतिम स्थितिज ऊर्जाओं का अनुपात लेने पर:<br/>\[\frac{V_i}{V_f} = \frac{-1/n_i^2}{-1/n_f^2} = \left(\frac{n_f}{n_i}\right)^2 = 6.25 = \frac{25}{4}\]<br/>धनात्मक वर्गमूल लेने पर (चूँकि \(n_i, n_f > 0\)):<br/>\[\frac{n_f}{n_i} = \frac{5}{2}\]<br/>चूँकि \(n_i\) और \(n_f\) धनात्मक पूर्णांक हैं और \(\frac{5}{2}\) अपने सरलतम रूप में है, अतः न्यूनतम संभव पूर्णांक मान \(n_i = 2\) और \(n_f = 5\) हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n_i = 2, n_f = 5\) से जाँच करने पर: \((5/2)^2 = 25/4 = 6.25\)। \(n_f\) का न्यूनतम संभव मान \(5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:atomic-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION2_Q10 - Light refraction through stack of decreasing index glass layers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A monochromatic light is travelling in a medium of refractive index \(n = 1.6\). It enters a stack of glass layers from the bottom side at an angle \(\theta = 30^\circ\). The interfaces of the glass layers are parallel to each other. The refractive indices of different glass layers are monotonically decreasing as \(n_m = n - m\Delta n\), where \(n_m\) is the refractive index of the \(m^{\text{th}}\) slab and \(\Delta n = 0.1\) (see the figure). The ray is refracted out parallel to the interface between the \((m - 1)^{\text{th}}\) and \(m^{\text{th}}\) slabs from the right side of the stack. What is the value of \(m\)?</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Monochromatic light ray refracting through parallel glass slabs with decreasing refractive index" /></p><hr/><p>एकवर्णी प्रकाश अपवर्तनांक \(n = 1.6\) के माध्यम में संचरण कर रहा है। यह नीचे की ओर से \(\theta = 30^\circ\) कोण पर काँच की परतों के एक चट्टे में प्रवेश करता है। काँच की परतों के अंतरापृष्ठ एक-दूसरे के समानांतर हैं। विभिन्न काँच की परतों के अपवर्तनांक एकदिष्ट रूप से \(n_m = n - m\Delta n\) के अनुसार घट रहे हैं, जहाँ \(n_m\), \(m\)-वीं पट्टिका का अपवर्तनांक है और \(\Delta n = 0.1\) है (चित्र देखिए)। किरण चट्टे के दाईं ओर से \((m - 1)\)-वीं तथा \(m\)-वीं पट्टिकाओं के बीच के अंतरापृष्ठ के समानांतर अपवर्तित होकर बाहर निकलती है। \(m\) का मान क्या है?</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Monochromatic light ray refracting through parallel glass slabs with decreasing refractive index" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Refractive index of the initial medium \(n = 1.6\), angle of incidence at the bottom interface \(\theta = 30^\circ\), refractive index of the \(m^{\text{th}}\) slab \(n_m = n - m\Delta n\) with \(\Delta n = 0.1\). The ray emerges parallel to the interface between the \((m - 1)^{\text{th}}\) and \(m^{\text{th}}\) slabs.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All interfaces are parallel, so the normal at every interface is parallel. When the ray refracts parallel to the interface entering the \(m^{\text{th}}\) slab, the angle of refraction in the \(m^{\text{th}}\) slab is \(90^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For refraction across a sequence of parallel-sided slabs, Snell's law gives \(n \sin\theta = \text{constant}\):<br/>\[n \sin\theta = n_1 \sin\theta_1 = n_2 \sin\theta_2 = \dots = n_m \sin\theta_m\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At the interface between the \((m - 1)^{\text{th}}\) and \(m^{\text{th}}\) slabs, the refracted ray travels along the interface, so \(\theta_m = 90^\circ\).<br/>Applying Snell's law between the initial medium and the \(m^{\text{th}}\) slab:<br/>\[n \sin\theta = n_m \sin 90^\circ\]<br/>\[1.6 \sin 30^\circ = (1.6 - m \cdot 0.1) \times 1\]<br/>\[1.6 \times 0.5 = 1.6 - 0.1 m\]<br/>\[0.8 = 1.6 - 0.1 m \implies 0.1 m = 0.8 \implies m = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(m = 8\), \(n_8 = 1.6 - 8(0.1) = 0.8\), and \(n_8 \sin 90^\circ = 0.8 = 1.6 \sin 30^\circ\). Thus, the value of \(m\) is \(8\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रारम्भिक माध्यम का अपवर्तनांक \(n = 1.6\), निचले अंतरापृष्ठ पर आपतन कोण \(\theta = 30^\circ\), \(m\)-वीं पट्टिका का अपवर्तनांक \(n_m = n - m\Delta n\) जहाँ \(\Delta n = 0.1\) है। किरण \((m - 1)\)-वीं और \(m\)-वीं पट्टिकाओं के बीच के अंतरापृष्ठ के समानांतर बाहर निकलती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी अंतरापृष्ठ समानांतर हैं, अतः प्रत्येक अंतरापृष्ठ पर अभिलम्ब समानांतर है। जब किरण \(m\)-वीं पट्टिका में प्रवेश करते समय अंतरापृष्ठ के समानांतर अपवर्तित होती है, तो \(m\)-वीं पट्टिका में अपवर्तन कोण \(90^\circ\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समानांतर पट्टिकाओं के अनुक्रम से अपवर्तन के लिए स्नेल के नियम से \(n \sin\theta = \text{नियतांक}\):<br/>\[n \sin\theta = n_1 \sin\theta_1 = n_2 \sin\theta_2 = \dots = n_m \sin\theta_m\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\((m - 1)\)-वीं तथा \(m\)-वीं पट्टिकाओं के बीच के अंतरापृष्ठ पर अपवर्तित किरण अंतरापृष्ठ के अनुदिश जाती है, अतः \(\theta_m = 90^\circ\) है।<br/>प्रारम्भिक माध्यम और \(m\)-वीं पट्टिका के बीच स्नेल का नियम लगाने पर:<br/>\[n \sin\theta = n_m \sin 90^\circ\]<br/>\[1.6 \sin 30^\circ = (1.6 - m \cdot 0.1) \times 1\]<br/>\[1.6 \times 0.5 = 1.6 - 0.1 m\]<br/>\[0.8 = 1.6 - 0.1 m \implies 0.1 m = 0.8 \implies m = 8\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(m = 8\) पर \(n_8 = 1.6 - 8(0.1) = 0.8\), और \(n_8 \sin 90^\circ = 0.8 = 1.6 \sin 30^\circ\)। अतः \(m\) का मान \(8\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION2_Q11 - Beat frequency of sound reflected by approaching car</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A stationary source emits sound of frequency \(f_0 = 492\text{ Hz}\). The sound is reflected by a large car approaching the source with a speed of \(2\text{ m s}^{-1}\). The reflected signal is received by the source and superposed with the original. What will be the beat frequency of the resulting signal in Hz? (Given that the speed of sound in air is \(330\text{ m s}^{-1}\) and the car reflects the sound at the frequency it has received).</p><hr/><p>एक स्थिर स्रोत \(f_0 = 492\text{ Hz}\) आवृत्ति की ध्वनि उत्सर्जित करता है। यह ध्वनि \(2\text{ m s}^{-1}\) की चाल से स्रोत की ओर आ रही एक बड़ी कार द्वारा परावर्तित होती है। परावर्तित संकेत स्रोत द्वारा प्राप्त किया जाता है और मूल ध्वनि के साथ अध्यारोपित होता है। परिणामी संकेत की विस्पंद आवृत्ति Hz में क्या होगी? (दिया है कि वायु में ध्वनि की चाल \(330\text{ m s}^{-1}\) है तथा कार प्राप्त की गई आवृत्ति पर ही ध्वनि को परावर्तित करती है)।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Frequency of stationary source \(f_0 = 492\text{ Hz}\), speed of approaching car \(v_c = 2\text{ m s}^{-1}\), speed of sound in air \(v = 330\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air is at rest. In the first stage, the car acts as an observer moving toward a stationary source. In the second stage, the car acts as a moving source emitting at the received frequency toward a stationary observer at the source position.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Doppler effect formula: \(f' = f \left(\frac{v \pm v_o}{v \mp v_s}\right)\).<br/>2. Beat frequency: \(\Delta f = |f_2 - f_0|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Frequency received by the approaching car:<br/>\[f_1 = f_0 \left(\frac{v + v_c}{v}\right)\]<br/>Frequency reflected by the car and received at the stationary source:<br/>\[f_2 = f_1 \left(\frac{v}{v - v_c}\right) = f_0 \left(\frac{v + v_c}{v - v_c}\right)\]<br/>The beat frequency between the reflected and original signals is:<br/>\[\Delta f = f_2 - f_0 = f_0 \left(\frac{v + v_c}{v - v_c} - 1\right) = f_0 \left(\frac{2v_c}{v - v_c}\right)\]<br/>Substituting the given numerical values:<br/>\[\Delta f = 492 \times \frac{2 \times 2}{330 - 2} = 492 \times \frac{4}{328} = \frac{492}{82} = 6\text{ Hz}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(v_c \ll v\), \(\Delta f \approx \frac{2 v_c}{v} f_0 = \frac{4}{330} \times 492 \approx 5.96\text{ Hz}\), confirming the exact value \(6\text{ Hz}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>स्थिर स्रोत की आवृत्ति \(f_0 = 492\text{ Hz}\), स्रोत की ओर आती कार की चाल \(v_c = 2\text{ m s}^{-1}\), तथा वायु में ध्वनि की चाल \(v = 330\text{ m s}^{-1}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>वायु स्थिर है। प्रथम चरण में कार एक स्थिर स्रोत की ओर गतिमान प्रेक्षक की भाँति व्यवहार करती है। द्वितीय चरण में कार प्राप्त आवृत्ति पर ध्वनि उत्सर्जित करने वाले गतिमान स्रोत की भाँति स्रोत स्थान पर स्थित स्थिर प्रेक्षक की ओर गति करती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. डॉप्लर प्रभाव सूत्र: \(f' = f \left(\frac{v \pm v_o}{v \mp v_s}\right)\)।<br/>2. विस्पंद आवृत्ति: \(\Delta f = |f_2 - f_0|\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>स्रोत की ओर आती कार द्वारा प्राप्त आवृत्ति:<br/>\[f_1 = f_0 \left(\frac{v + v_c}{v}\right)\]<br/>कार द्वारा परावर्तित और स्थिर स्रोत पर प्राप्त आवृत्ति:<br/>\[f_2 = f_1 \left(\frac{v}{v - v_c}\right) = f_0 \left(\frac{v + v_c}{v - v_c}\right)\]<br/>परावर्तित और मूल संकेतों के बीच विस्पंद आवृत्ति:<br/>\[\Delta f = f_2 - f_0 = f_0 \left(\frac{v + v_c}{v - v_c} - 1\right) = f_0 \left(\frac{2v_c}{v - v_c}\right)\]<br/>दिए गए संख्यात्मक मान रखने पर:<br/>\[\Delta f = 492 \times \frac{2 \times 2}{330 - 2} = 492 \times \frac{4}{328} = \frac{492}{82} = 6\text{ Hz}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(v_c \ll v\), अतः \(\Delta f \approx \frac{2 v_c}{v} f_0 = \frac{4}{330} \times 492 \approx 5.96\text{ Hz}\), जो सटीक मान \(6\text{ Hz}\) की पुष्टि करता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:doppler-effect</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2017_SECTION2_Q12 - Volume of blood using radioactive Iodine-131</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(^{131}\text{I}\) is an isotope of Iodine that \(\beta\) decays to an isotope of Xenon with a half-life of \(8\text{ days}\). A small amount of a serum labelled with \(^{131}\text{I}\) is injected into the blood of a person. The activity of the amount of \(^{131}\text{I}\) injected was \(2.4 \times 10^5\text{ Becquerel (Bq)}\). It is known that the injected serum will get distributed uniformly in the blood stream in less than half an hour. After \(11.5\text{ hours}\), \(2.5\text{ ml}\) of blood is drawn from the person's body, and gives an activity of \(115\text{ Bq}\). The total volume of blood in the person's body, in liters is approximately (you may use \(e^x \approx 1 + x\) for \(|x| \ll 1\) and \(\ln 2 \approx 0.7\)).</p><hr/><p>\(^{131}\text{I}\) आयोडीन का एक समस्थानिक है जो \(8\text{ दिन}\) की अर्ध-आयु के साथ \(\beta\) क्षय द्वारा ज़ेनॉन के एक समस्थानिक में क्षयित होता है। \(^{131}\text{I}\) से चिह्नित सीरम की एक अल्प मात्रा किसी व्यक्ति के रक्त में अंतःक्षेपित की जाती है। अंतःक्षेपित \(^{131}\text{I}\) की सक्रियता \(2.4 \times 10^5\text{ Becquerel (Bq)}\) थी। यह ज्ञात है कि अंतःक्षेपित सीरम आधे घंटे से भी कम समय में रक्त प्रवाह में एकसमान रूप से वितरित हो जाता है। \(11.5\text{ घंटे}\) के पश्चात्, व्यक्ति के शरीर से \(2.5\text{ ml}\) रक्त निकाला जाता है, जो \(115\text{ Bq}\) की सक्रियता देता है। व्यक्ति के शरीर में रक्त का कुल आयतन लीटर में लगभग है (आप \(|x| \ll 1\) के लिए \(e^x \approx 1 + x\) तथा \(\ln 2 \approx 0.7\) का उपयोग कर सकते हैं)।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Half-life of \(^{131}\text{I}\): \(T_{1/2} = 8\text{ days} = 8 \times 24 = 192\text{ hours}\). Initial injected activity: \(A_0 = 2.4 \times 10^5\text{ Bq}\). Time elapsed: \(t = 11.5\text{ hours}\). Activity of \(V_{\text{sample}} = 2.5\text{ ml}\) of blood at time \(t\): \(A_{\text{sample}} = 115\text{ Bq}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The radioactive serum is uniformly distributed throughout the total blood volume \(V\) (in liters) before the sample is drawn, and no \(^{131}\text{I}\) is lost from the bloodstream except by radioactive decay.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Radioactive decay law: \(A(t) = A_0 e^{-\lambda t}\), where \(\lambda = \frac{\ln 2}{T_{1/2}}\).<br/>2. Uniform concentration: \(\frac{A(t)}{V} = \frac{A_{\text{sample}}}{V_{\text{sample}}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\lambda t\):<br/>\[\lambda t = \frac{\ln 2}{T_{1/2}} t \approx \frac{0.7 \times 11.5}{192} = \frac{8.05}{192} \approx 0.0419 \ll 1\]<br/>Using \(e^{-\lambda t} \approx 1 - \lambda t\):<br/>\[A(t) \approx 2.4 \times 10^5 (1 - 0.0419) \approx 2.4 \times 10^5 \times 0.958 \approx 2.30 \times 10^5\text{ Bq}\]<br/>The activity per liter of blood at time \(t\) is:<br/>\[\frac{A_{\text{sample}}}{V_{\text{sample}}} = \frac{115\text{ Bq}}{2.5 \times 10^{-3}\text{ L}} = 4.6 \times 10^4\text{ Bq L}^{-1}\]<br/>Therefore, the total blood volume \(V\) is:<br/>\[V = \frac{A(t)}{A_{\text{sample}}/V_{\text{sample}}} = \frac{2.30 \times 10^5}{4.6 \times 10^4} = 5\text{ L}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>A total blood volume of \(5\text{ L}\) is physiologically realistic for an adult human. The approximate volume of blood is \(5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(^{131}\text{I}\) की अर्ध-आयु: \(T_{1/2} = 8\text{ दिन} = 8 \times 24 = 192\text{ घंटे}\)। प्रारम्भिक अंतःक्षेपित सक्रियता: \(A_0 = 2.4 \times 10^5\text{ Bq}\)। व्यतीत समय: \(t = 11.5\text{ घंटे}\)। समय \(t\) पर \(V_{\text{sample}} = 2.5\text{ ml}\) रक्त की सक्रियता: \(A_{\text{sample}} = 115\text{ Bq}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>नमूना निकालने से पहले रेडियोधर्मी सीरम कुल रक्त आयतन \(V\) (लीटर में) में एकसमान रूप से वितरित हो जाता है, तथा रेडियोधर्मी क्षय के अतिरिक्त रक्त प्रवाह से \(^{131}\text{I}\) की कोई हानि नहीं होती।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. रेडियोधर्मी क्षय नियम: \(A(t) = A_0 e^{-\lambda t}\), जहाँ \(\lambda = \frac{\ln 2}{T_{1/2}}\) है।<br/>2. एकसमान सांद्रता: \(\frac{A(t)}{V} = \frac{A_{\text{sample}}}{V_{\text{sample}}}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(\lambda t\) की गणना करने पर:<br/>\[\lambda t = \frac{\ln 2}{T_{1/2}} t \approx \frac{0.7 \times 11.5}{192} = \frac{8.05}{192} \approx 0.0419 \ll 1\]<br/>\(e^{-\lambda t} \approx 1 - \lambda t\) का उपयोग करने पर:<br/>\[A(t) \approx 2.4 \times 10^5 (1 - 0.0419) \approx 2.4 \times 10^5 \times 0.958 \approx 2.30 \times 10^5\text{ Bq}\]<br/>समय \(t\) पर प्रति लीटर रक्त की सक्रियता है:<br/>\[\frac{A_{\text{sample}}}{V_{\text{sample}}} = \frac{115\text{ Bq}}{2.5 \times 10^{-3}\text{ L}} = 4.6 \times 10^4\text{ Bq L}^{-1}\]<br/>अतः रक्त का कुल आयतन \(V\) है:<br/>\[V = \frac{A(t)}{A_{\text{sample}}/V_{\text{sample}}} = \frac{2.30 \times 10^5}{4.6 \times 10^4} = 5\text{ L}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>एक वयस्क मानव के लिए \(5\text{ L}\) कुल रक्त आयतन शारीरिक रूप से भी यथार्थवादी है। रक्त का लगभग आयतन \(5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION3_Q11 - Matrix identities, determinants, and traces for E, P, F</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any \(3 \times 3\) matrix \(M\), let \(|M|\) denote the determinant of \(M\). Let</p><p>\[E = \left[\begin{array}{ccc} 1 &amp; 2 &amp; 3 \\ 2 &amp; 3 &amp; 4 \\ 8 &amp; 13 &amp; 18 \end{array}\right], \quad P = \left[\begin{array}{ccc} 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \\ 0 &amp; 1 &amp; 0 \end{array}\right] \quad \text{and} \quad F = \left[\begin{array}{ccc} 1 &amp; 3 &amp; 2 \\ 8 &amp; 18 &amp; 13 \\ 2 &amp; 4 &amp; 3 \end{array}\right]\]</p><p>If \(Q\) is a nonsingular matrix of order \(3 \times 3\), then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Matrices \(E\), \(P\), and \(F\) are given, and \(Q\) is an invertible \(3 \times 3\) matrix.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Left-multiplication by \(P\) swaps rows \(2\) and \(3\); right-multiplication by \(P\) swaps columns \(2\) and \(3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Multiplicative property of determinants: \(|AB| = |A||B|\).<br/>Cyclic invariance of trace: \(\text{tr}(ABC) = \text{tr}(BCA)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Direct multiplication gives \(P^2 = I\), so \(P^{-1} = P\). Swapping rows \(2\) and \(3\) of \(E\) and then columns \(2\) and \(3\) yields \(PEP = F\).<br/>2. In \(E\), Row \(3\) equals \(2(\text{Row } 1) + 3(\text{Row } 2)\), so \(|E| = 0\). Consequently \(|F| = |PEP| = 0\). Thus \(|EQ| = 0\) and \(|PFQ^{-1}| = 0\). Moreover, since \(F = PEP\) and \(P^2 = I\), we have \(PF = EP\), so \(EQ + PFQ^{-1} = E(Q + PQ^{-1})\), whose determinant is \(|E||Q + PQ^{-1}| = 0\). Hence \(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\) holds.<br/>3. Since \(|EF| = |E||F| = 0\), \(|(EF)^3| = 0\) and \(|EF|^2 = 0\), so \(|(EF)^3| &gt; |EF|^2\) is false.<br/>4. Because \(P^{-1} = P\), \(\text{tr}(P^{-1}EP + F) = \text{tr}(F + F) = 2\text{tr}(F)\), and \(\text{tr}(E + P^{-1}FP) = \text{tr}(E + E) = 2\text{tr}(E)\). Since \(\text{tr}(F) = \text{tr}(P^{-1}EP) = \text{tr}(E) = 22\), the two traces are equal.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are: \(F = PEP\) and \(P^2 = I\); \(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\); and the sum of diagonal entries of \(P^{-1}EP + F\) equals that of \(E + P^{-1}FP\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(F = PEP\) and \(P^2 = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|EQ + PFQ^{-1}| = |EQ| + |PFQ^{-1}|\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(|(EF)^3| &gt; |EF|^2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Sum of the diagonal entries of \(P^{-1}EP + F\) is equal to the sum of diagonal entries of \(E + P^{-1}FP\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION3_Q12 - Monotonicity and range of rational function f</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by</p><p>\[f(x) = \frac{x^2 - 3x - 6}{x^2 + 2x + 4}\]</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Function \(f(x) = \frac{x^2 - 3x - 6}{x^2 + 2x + 4}\) for \(x \in \mathbb{R}\). Note that \(x^2 + 2x + 4 = (x + 1)^2 + 3 \ge 3 &gt; 0\), so \(f\) is differentiable everywhere on \(\mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f\) is increasing where \(f'(x) &gt; 0\) and decreasing where \(f'(x) &lt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Quotient rule for differentiation.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\):<br/>\(f'(x) = \frac{(2x - 3)(x^2 + 2x + 4) - (x^2 - 3x - 6)(2x + 2)}{(x^2 + 2x + 4)^2} = \frac{(2x^3 + x^2 + 2x - 12) - (2x^3 - 4x^2 - 18x - 12)}{(x^2 + 2x + 4)^2} = \frac{5x(x + 4)}{(x^2 + 2x + 4)^2}\).<br/>Thus \(f'(x) &lt; 0\) on \((-4, 0)\), so \(f\) is decreasing on \((-2, -1) \subset (-4, 0)\).<br/>Also \(f'(x) &gt; 0\) on \((0, \infty)\), so \(f\) is increasing on \((1, 2) \subset (0, \infty)\).<br/>For the range: \(f\) has a local maximum at \(x = -4\) with \(f(-4) = \frac{16 + 12 - 6}{16 - 8 + 4} = \frac{22}{12} = \frac{11}{6}\), a local minimum at \(x = 0\) with \(f(0) = -\frac{3}{2}\), and \(\lim_{x \to \pm\infty} f(x) = 1\). Thus the range of \(f\) is \(\left[-\frac{3}{2}, \frac{11}{6}\right]\), which is neither \(\mathbb{R}\) nor \(\left[-\frac{3}{2}, 2\right]\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(f\) is decreasing in \((-2, -1)\) and increasing in \((1, 2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is decreasing in the interval \((-2, -1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is increasing in the interval \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f\) is onto</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>Range of \(f\) is \(\left[-\frac{3}{2}, 2\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION3_Q13 - Probability bounds for three events E, F, G</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(E\), \(F\) and \(G\) be three events having probabilities</p><p>\[P(E) = \frac{1}{8}, \quad P(F) = \frac{1}{6} \quad \text{and} \quad P(G) = \frac{1}{4}, \quad \text{and let} \quad P(E \cap F \cap G) = \frac{1}{10}.\]</p><p>For any event \(H\), if \(H^c\) denotes its complement, then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(E) = \frac{1}{8}\), \(P(F) = \frac{1}{6}\), \(P(G) = \frac{1}{4}\), and \(P(E \cap F \cap G) = \frac{1}{10}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use monotonicity of probability (\(A \subseteq B \implies P(A) \le P(B)\)) and inclusion–exclusion.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(P(A \cap B \cap C^c) = P(A \cap B) - P(A \cap B \cap C)\).<br/>\(P(E \cup F \cup G) \le P(E) + P(F) + P(G)\).<br/>\(P(E^c \cap F^c \cap G^c) = 1 - P(E \cup F \cup G)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. \(P(E \cap F \cap G^c) = P(E \cap F) - P(E \cap F \cap G) \le P(E) - P(E \cap F \cap G) = \frac{1}{8} - \frac{1}{10} = \frac{1}{40}\). This holds.<br/>2. \(P(E^c \cap F \cap G) = P(F \cap G) - P(E \cap F \cap G) \le P(F) - P(E \cap F \cap G) = \frac{1}{6} - \frac{1}{10} = \frac{1}{15}\). This holds.<br/>3. \(P(E \cup F \cup G) \le P(E) + P(F) + P(G) = \frac{1}{8} + \frac{1}{6} + \frac{1}{4} = \frac{13}{24}\). This holds.<br/>4. Because \(P(E \cup F \cup G) \le \frac{13}{24}\), we have \(P(E^c \cap F^c \cap G^c) = 1 - P(E \cup F \cup G) \ge 1 - \frac{13}{24} = \frac{11}{24} &gt; \frac{5}{12}\), so \(P(E^c \cap F^c \cap G^c) \le \frac{5}{12}\) is impossible.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The true inequalities are \(P(E \cap F \cap G^c) \le \frac{1}{40}\), \(P(E^c \cap F \cap G) \le \frac{1}{15}\), and \(P(E \cup F \cup G) \le \frac{13}{24}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(P(E \cap F \cap G^c) \leq \frac{1}{40}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(P(E^c \cap F \cap G) \leq \frac{1}{15}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(P(E \cup F \cup G) \leq \frac{13}{24}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P(E^c \cap F^c \cap G^c) \leq \frac{5}{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION3_Q14 - Matrix identities involving G equals (I - EF) inverse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any \(3 \times 3\) matrix \(M\), let \(|M|\) denote the determinant of \(M\). Let \(I\) be the \(3 \times 3\) identity matrix. Let \(E\) and \(F\) be two \(3 \times 3\) matrices such that \((I - EF)\) is invertible. If \(G = (I - EF)^{-1}\), then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E\) and \(F\) are \(3 \times 3\) matrices such that \(I - EF\) is invertible, with \(G = (I - EF)^{-1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use standard matrix algebra and determinant multiplicativity.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\((I - EF)G = I = G(I - EF) \implies G - EFG = I = G - GEF\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. From \(G - EFG = I\) and \(G - GEF = I\), we immediately obtain \(EFG = G - I = GEF\), so \(EFG = GEF\) is true.<br/>2. Expanding \((I - FE)(I + FGE)\):<br/>\((I - FE)(I + FGE) = I + FGE - FE - FEFGE = I + F(G - I - EFG)E = I + F(0)E = I\).<br/>Hence \((I - FE)(I + FGE) = I\) is true, while \((I - FE)(I - FGE) = I\) is false.<br/>3. Using \((I - FE)F = F(I - EF)\) and \((I - EF)G = I\):<br/>\((I - FE)FGE = F(I - EF)GE = F \cdot I \cdot E = FE\).<br/>Taking determinants of both sides yields \(|I - FE||FGE| = |FE|\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are \(|FE| = |I - FE||FGE|\), \((I - FE)(I + FGE) = I\), and \(EFG = GEF\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|FE| = |I - FE||FGE|\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\((I - FE)(I + FGE) = I\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(EFG = GEF\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((I - FE)(I - FGE) = I\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION3_Q15 - Telescoping sum of inverse cotangent series Sn(x)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any positive integer \(n\), let \(S_n: (0, \infty) \rightarrow \mathbb{R}\) be defined by</p><p>\[S_n(x) = \sum_{k=1}^n \cot^{-1}\left(\frac{1+k(k+1)x^2}{x}\right),\]</p><p>where for any \(x \in \mathbb{R}\), \(\cot^{-1}(x) \in (0, \pi)\) and \(\tan^{-1}(x) \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Then which of the following statements is (are) <strong>TRUE</strong>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S_n(x) = \sum_{k=1}^n \cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right)\) for \(x &gt; 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x &gt; 0\), \(\frac{1 + k(k+1)x^2}{x} &gt; 0\), so \(\cot^{-1}(u) = \tan^{-1}(1/u)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\tan^{-1} a - \tan^{-1} b = \tan^{-1}\left(\frac{a - b}{1 + ab}\right)\) for \(a, b &gt; 0\); \(\tan^{-1}(y) + \tan^{-1}(1/y) = \frac{\pi}{2}\) for \(y &gt; 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the \(k\)-th term:<br/>\(\cot^{-1}\left(\frac{1 + k(k+1)x^2}{x}\right) = \tan^{-1}\left(\frac{(k+1)x - kx}{1 + (kx)((k+1)x)}\right) = \tan^{-1}((k+1)x) - \tan^{-1}(kx)\).<br/>Summing from \(k = 1\) to \(n\) telescopes to:<br/>\(S_n(x) = \tan^{-1}((n+1)x) - \tan^{-1}(x) = \tan^{-1}\left(\frac{nx}{1 + (n+1)x^2}\right)\).<br/>1. For \(n = 10\): \(S_{10}(x) = \tan^{-1}\left(\frac{10x}{1 + 11x^2}\right) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1 + 11x^2}{10x}\right)\) for all \(x &gt; 0\). This is true.<br/>2. \(\lim_{n \to \infty} \cot(S_n(x)) = \lim_{n \to \infty} \frac{1 + (n+1)x^2}{nx} = x\) for all \(x &gt; 0\). This is true.<br/>3. For \(S_3(x) = \frac{\pi}{4}\), we need \(\frac{3x}{1 + 4x^2} = 1 \implies 4x^2 - 3x + 1 = 0\), which has discriminant \(9 - 16 = -7 &lt; 0\) and hence no real root.<br/>4. By AM–GM, \(\tan(S_n(x)) = \frac{nx}{1 + (n+1)x^2} \le \frac{n}{2\sqrt{n+1}}\). For \(n = 2\) and \(x = \frac{1}{\sqrt{3}}\), \(\tan(S_2(x)) = \frac{1}{\sqrt{3}} &gt; \frac{1}{2}\), so the upper bound \(\frac{1}{2}\) is false.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are \(S_{10}(x) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1+11x^2}{10x}\right)\) for all \(x &gt; 0\), and \(\lim_{n \to \infty} \cot(S_n(x)) = x\) for all \(x &gt; 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(S_{10}(x) = \frac{\pi}{2} - \tan^{-1}\left(\frac{1+11x^2}{10x}\right)\), for all \(x &gt; 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\lim_{n \rightarrow \infty} \cot(S_n(x)) = x\), for all \(x &gt; 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The equation \(S_3(x) = \frac{\pi}{4}\) has a root in \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\tan(S_n(x)) \leq \frac{1}{2}\), for all \(n \geq 1\) and \(x &gt; 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_2021_SECTION3_Q16 - Complex locus arg((z+alpha)/(z+beta)) equals pi/4</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For any complex number \(w = c + id\), let \(\arg(w) \in (-\pi, \pi]\), where \(i = \sqrt{-1}\). Let \(\alpha\) and \(\beta\) be real numbers such that for all complex numbers \(z = x + iy\) satisfying \(\arg\left(\frac{z+\alpha}{z+\beta}\right) = \frac{\pi}{4}\), the ordered pair \((x, y)\) lies on the circle</p><p>\[x^2 + y^2 + 5x - 3y + 4 = 0\]</p><p>Then which of the following statements is (are) <strong>TRUE</strong>?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in \mathbb{R}\). All \(z = x + iy\) with \(\arg\left(\frac{z + \alpha}{z + \beta}\right) = \frac{\pi}{4}\) lie on the circle \(x^2 + y^2 + 5x - 3y + 4 = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The endpoints of the circular arc defined by \(\arg\left(\frac{z + \alpha}{z + \beta}\right) = \frac{\pi}{4}\) lie on the real axis at \(z = -\alpha\) and \(z = -\beta\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The intersection of the circle with the real axis (\(y = 0\)) gives \(-\alpha\) and \(-\beta\). Testing a point on the arc fixes the sign of the argument.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Setting \(y = 0\) in \(x^2 + y^2 + 5x - 3y + 4 = 0\) gives:<br/>\(x^2 + 5x + 4 = 0 \implies (x + 1)(x + 4) = 0 \implies x = -1 \text{ or } x = -4\).<br/>Thus \(\{-\alpha, -\beta\} = \{-1, -4\}\), so \(\{\alpha, \beta\} = \{1, 4\}\).<br/>To distinguish \(\alpha\) and \(\beta\), test the point \((-1, 3)\) on the circle (\(1 + 9 - 5 - 9 + 4 = 0\)), i.e., \(z = -1 + 3i\):<br/>If \(\alpha = 1\) and \(\beta = 4\), then \(\frac{z + 1}{z + 4} = \frac{3i}{3 + 3i} = \frac{i}{1 + i} = \frac{1 + i}{2}\), which has argument \(+\frac{\pi}{4}\).<br/>If \(\alpha = 4\) and \(\beta = 1\), then \(\frac{z + 4}{z + 1} = 1 - i\), which has argument \(-\frac{\pi}{4}\).<br/>Hence \(\alpha = 1\) and \(\beta = 4\), so \(\alpha\beta = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(\alpha\beta = 4\) and \(\beta = 4\) are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\alpha = -1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\alpha\beta = 4\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\alpha\beta = -4\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\beta = 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION4_Q17 - Number of real roots of absolute value quadratic equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in \mathbb{R}\), the number of real roots of the equation</p><p>\[3x^2 - 4|x^2 - 1| + x - 1 = 0\]</p><p>is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Equation: \(3x^2 - 4|x^2 - 1| + x - 1 = 0\) for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Split into two cases according to the sign of \(x^2 - 1\): Case 1 (\(|x| \ge 1\)) and Case 2 (\(|x| &lt; 1\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Quadratic formula: \(x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1 (\(|x| \ge 1\)): \(|x^2 - 1| = x^2 - 1\), so:<br/>\(3x^2 - 4(x^2 - 1) + x - 1 = 0 \implies -x^2 + x + 3 = 0 \implies x^2 - x - 3 = 0\).<br/>Roots: \(x = \frac{1 \pm \sqrt{13}}{2}\). Since \(\sqrt{13} \approx 3.606\), we get \(x_1 \approx 2.303 \ge 1\) and \(x_2 \approx -1.303 \le -1\), so both \(2\) roots are valid.<br/>Case 2 (\(|x| &lt; 1\)): \(|x^2 - 1| = 1 - x^2\), so:<br/>\(3x^2 + 4(x^2 - 1) + x - 1 = 0 \implies 7x^2 + x - 5 = 0\).<br/>Roots: \(x = \frac{-1 \pm \sqrt{141}}{14}\). Since \(\sqrt{141} \approx 11.874\), we get \(x_3 \approx 0.777 \in (-1, 1)\) and \(x_4 \approx -0.920 \in (-1, 1)\), so both \(2\) roots are valid.<br/>Total number of real roots \(= 2 + 2 = 4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The number of real roots of the equation is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION4_Q18 - Ratio of cotangents in triangle ABC</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(ABC\), let \(AB = \sqrt{23}\), \(BC = 3\) and \(CA = 4\). Then the value of</p><p>\[\frac{\cot A + \cot C}{\cot B}\]</p><p>is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle ABC\), side lengths are \(c = AB = \sqrt{23}\), \(a = BC = 3\), and \(b = CA = 4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\Delta\) be the area of \(\triangle ABC\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the cosine rule and area formula \(\Delta = \frac{1}{2}bc\sin A\):<br/>\(\cot A = \frac{b^2 + c^2 - a^2}{4\Delta}\), \(\cot B = \frac{a^2 + c^2 - b^2}{4\Delta}\), \(\cot C = \frac{a^2 + b^2 - c^2}{4\Delta}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Adding \(\cot A\) and \(\cot C\):<br/>\(\cot A + \cot C = \frac{(b^2 + c^2 - a^2) + (a^2 + b^2 - c^2)}{4\Delta} = \frac{2b^2}{4\Delta}\).<br/>Dividing by \(\cot B\):<br/>\(\frac{\cot A + \cot C}{\cot B} = \frac{2b^2}{a^2 + c^2 - b^2} = \frac{2(4^2)}{3^2 + (\sqrt{23})^2 - 4^2} = \frac{32}{9 + 23 - 16} = \frac{32}{16} = 2\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The triangle inequality \(3 + 4 &gt; \sqrt{23}\) holds, and \(a^2 + c^2 - b^2 = 16 &gt; 0\) confirms \(\angle B\) is acute. The value of \(\frac{\cot A + \cot C}{\cot B}\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_2021_SECTION4_Q19 - Magnitude of 3u + 5v from parallelepiped volume</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{u}\), \(\vec{v}\) and \(\vec{w}\) be vectors in three-dimensional space, where \(\vec{u}\) and \(\vec{v}\) are unit vectors which are not perpendicular to each other and</p><p>\[\vec{u} \cdot \vec{w} = 1, \quad \vec{v} \cdot \vec{w} = 1, \quad \vec{w} \cdot \vec{w} = 4\]</p><p>If the volume of the parallelopiped, whose adjacent sides are represented by the vectors \(\vec{u}\), \(\vec{v}\) and \(\vec{w}\), is \(\sqrt{2}\), then the value of \(|3\vec{u}+5\vec{v}|\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{u}| = |\vec{v}| = 1\), \(\vec{u} \cdot \vec{v} = c \ne 0\), \(\vec{u} \cdot \vec{w} = 1\), \(\vec{v} \cdot \vec{w} = 1\), \(\vec{w} \cdot \vec{w} = 4\), and \(|[\vec{u}\ \vec{v}\ \vec{w}]| = \sqrt{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the Gram determinant identity for the squared scalar triple product.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\([\vec{u}\ \vec{v}\ \vec{w}]^2 = \det \begin{bmatrix} \vec{u}\cdot\vec{u} &amp; \vec{u}\cdot\vec{v} &amp; \vec{u}\cdot\vec{w} \\ \vec{v}\cdot\vec{u} &amp; \vec{v}\cdot\vec{v} &amp; \vec{v}\cdot\vec{w} \\ \vec{w}\cdot\vec{u} &amp; \vec{w}\cdot\vec{v} &amp; \vec{w}\cdot\vec{w} \end{bmatrix}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the given dot products:<br/>\((\sqrt{2})^2 = \det \begin{bmatrix} 1 &amp; c &amp; 1 \\ c &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 4 \end{bmatrix} = 1(4 - 1) - c(4c - 1) + 1(c - 1) = -4c^2 + 2c + 2\).<br/>Equating to \(2\):<br/>\(-4c^2 + 2c + 2 = 2 \implies 2c(1 - 2c) = 0\).<br/>Since \(\vec{u}\) and \(\vec{v}\) are not perpendicular (\(c \ne 0\)), we get \(c = \vec{u}\cdot\vec{v} = \frac{1}{2}\).<br/>Now compute \(|3\vec{u} + 5\vec{v}|^2\):<br/>\(|3\vec{u} + 5\vec{v}|^2 = 9|\vec{u}|^2 + 25|\vec{v}|^2 + 30(\vec{u}\cdot\vec{v}) = 9 + 25 + 30\left(\frac{1}{2}\right) = 49\).<br/>Therefore, \(|3\vec{u} + 5\vec{v}| = 7\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>By the triangle inequality, \(5 - 3 = 2 \le |3\vec{u} + 5\vec{v}| \le 8\), and \(7\) lies in this range. The value of \(|3\vec{u} + 5\vec{v}|\) is \(7\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2021</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

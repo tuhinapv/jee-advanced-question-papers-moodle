@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q41 - Counting 3x3 matrices with trace of M^T M equal to 5</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>How many \(3 \times 3\) matrices \(M\) with entries from \(\{0, 1, 2\}\) are there, for which the sum of the diagonal entries of \(M^T M\) is \(5\)?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = [a_{ij}]\) is a \(3 \times 3\) matrix with each entry \(a_{ij} \in \{0, 1, 2\}\), and the trace of \(M^T M\) is \(\text{tr}(M^T M) = 5\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All nine entries \(a_{ij}\) (\(1 \le i, j \le 3\)) are chosen independently from \(\{0, 1, 2\}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of the diagonal entries of \(M^T M\) equals the sum of the squares of all entries of \(M\): \[\text{tr}(M^T M) = \sum_{i=1}^{3} \sum_{j=1}^{3} a_{ij}^2 = 5\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(a_{ij} \in \{0, 1, 2\}\), we have \(a_{ij}^2 \in \{0, 1, 4\}\). We need nine numbers from \(\{0, 1, 4\}\) to sum to \(5\). This gives two mutually exclusive cases:<br/>- Case 1: Five entries equal to \(1\) (contributing \(5 \times 1^2 = 5\)) and four entries equal to \(0\). The number of such matrices is \[\binom{9}{5} = \frac{9 \times 8 \times 7 \times 6}{4 \times 3 \times 2 \times 1} = 126\]<br/>- Case 2: One entry equal to \(2\) (contributing \(2^2 = 4\)), one entry equal to \(1\) (contributing \(1^2 = 1\)), and seven entries equal to \(0\). The number of ways to choose the position of \(2\) and then the position of \(1\) is \[9 \times 8 = 72\]<br/>Summing both cases gives the total number of matrices: \[126 + 72 = 198\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>No other combination of squares from \(\{0, 1, 4\}\) can sum to \(5\) (two \(2\)'s give \(8 > 5\)). Thus, there are \(198\) such matrices.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>126</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>198</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>162</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>135</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q42 - Counting five-element subsets with odd elements</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S = \{1, 2, 3, \dots, 9\}\). For \(k = 1, 2, \dots, 5\), let \(N_k\) be the number of subsets of \(S\), each containing five elements out of which exactly \(k\) are odd. Then \(N_1 + N_2 + N_3 + N_4 + N_5 =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \{1, 2, 3, \dots, 9\}\) has \(9\) elements, consisting of \(5\) odd integers \(\{1, 3, 5, 7, 9\}\) and \(4\) even integers \(\{2, 4, 6, 8\}\). \(N_k\) denotes the number of \(5\)-element subsets of \(S\) containing exactly \(k\) odd elements, for \(k = 1, 2, 3, 4, 5\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Subsets are unordered selections without repetition.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total number of \(r\)-element subsets of an \(n\)-element set is \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(S\) contains only \(4\) even integers, any \(5\)-element subset of \(S\) cannot consist solely of even integers; it must contain at least \(5 - 4 = 1\) odd integer. Therefore, every \(5\)-element subset of \(S\) has \(k \in \{1, 2, 3, 4, 5\}\) odd elements. Consequently, the sum \(N_1 + N_2 + N_3 + N_4 + N_5\) counts all \(5\)-element subsets of \(S\): \[N_1 + N_2 + N_3 + N_4 + N_5 = \binom{9}{5} = \binom{9}{4} = \frac{9 \times 8 \times 7 \times 6}{4 \times 3 \times 2 \times 1} = 126\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Computing each term individually confirms: \(N_1 = \binom{5}{1}\binom{4}{4} = 5\), \(N_2 = \binom{5}{2}\binom{4}{3} = 40\), \(N_3 = \binom{5}{3}\binom{4}{2} = 60\),\(N_4 = \binom{5}{4}\binom{4}{1} = 20\), and \(N_5 = \binom{5}{5}\binom{4}{0} = 1\), so \(5 + 40 + 60 + 20 + 1 = 126\). Thus, the sum is \(126\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>210</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>252</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>125</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>126</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION1_Q43 - Probability that z is even in x + y + z = 10</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Three randomly chosen nonnegative integers \(x, y\) and \(z\) are found to satisfy the equation \(x + y + z = 10\). Then the probability that \(z\) is even, is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x, y, z \ge 0\) are integers satisfying \(x + y + z = 10\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All nonnegative integer solutions \((x, y, z)\) to \(x + y + z = 10\) are equally likely.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of nonnegative integer solutions to \(x_1 + x_2 + \dots + x_r = n\) is \(\binom{n + r - 1}{r - 1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The total number of nonnegative integer solutions to \(x + y + z = 10\) is \[\binom{10 + 3 - 1}{3 - 1} = \binom{12}{2} = \frac{12 \times 11}{2} = 66\] For \(z\) to be even, \(z \in \{0, 2, 4, 6, 8, 10\}\). For each fixed \(z\), the equation \(x + y = 10 - z\) has \((10 - z) + 1 = 11 - z\) nonnegative integer solutions for \((x, y)\). Summing over the even values of \(z\): \[\text{Favorable outcomes} = 11 + 9 + 7 + 5 + 3 + 1 = 36\] Therefore, the required probability is \[P(z\text{ is even}) = \frac{36}{66} = \frac{6}{11}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The remaining solutions correspond to odd \(z \in \{1, 3, 5, 7, 9\}\), giving \(10 + 8 + 6 + 4 + 2 = 30\) solutions, and \(36 + 30 = 66\). Thus, the probability is \(\frac{6}{11}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{36}{55}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{6}{11}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="-33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{5}{11}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q44 - Derivative of definite integral with trigonometric limits</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t) \, dt\), then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\), and we evaluate \(g'\left(\frac{\pi}{2}\right)\) and \(g'\left(-\frac{\pi}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\sin^{-1}(t)\) denotes the principal inverse sine function taking values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), which is continuous on \([-1, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Leibniz rule for differentiation under the integral sign: \[\frac{d}{dx}\int_{u(x)}^{v(x)} h(t)\,dt = h(v(x))v'(x) - h(u(x))u'(x)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the Leibniz rule to \(g(x)\): \[g'(x) = \sin^{-1}(\sin(2x)) \cdot 2\cos(2x) - \sin^{-1}(\sin x) \cdot \cos x\] Evaluating at \(x = \frac{\pi}{2}\): \[g'\left(\frac{\pi}{2}\right) = \sin^{-1}(\sin \pi) \cdot 2\cos\pi - \sin^{-1}\left(\sin\frac{\pi}{2}\right) \cdot \cos\frac{\pi}{2} = \sin^{-1}(0) \cdot (-2) - \frac{\pi}{2} \cdot 0 = 0\] Evaluating at \(x = -\frac{\pi}{2}\): \[g'\left(-\frac{\pi}{2}\right) = \sin^{-1}(\sin(-\pi)) \cdot 2\cos(-\pi) - \sin^{-1}\left(\sin\left(-\frac{\pi}{2}\right)\right) \cdot \cos\left(-\frac{\pi}{2}\right) = \sin^{-1}(0) \cdot (-2) - \left(-\frac{\pi}{2}\right) \cdot 0 = 0\] Since both \(g'\left(\frac{\pi}{2}\right) = 0\) and \(g'\left(-\frac{\pi}{2}\right) = 0\), none of the four original options (\(-2\pi\) or \(2\pi\)) is correct (which is why all candidates were awarded full marks in the official review).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because none of the original choices equals \(0\), the appended editorial choice ("None of the original options is correct.", not part of the source paper) is marked as correct.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = -2\pi\)</p>]]></text>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = 2\pi\)</p>]]></text>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = 2\pi\)</p>]]></text>
+    </answer>
+    <answer fraction="-50" format="html">
+      <text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = -2\pi\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>None of the original options is correct.</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag><tag><text>grading:unsupported</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q45 - Trigonometric relation between half-angle tangents</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be nonzero real numbers such that \(2(\cos \beta - \cos \alpha) + \cos \alpha \cos \beta = 1\). Then which of the following is/are true?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in \mathbb{R} \setminus \{0\}\) satisfy \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\).</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>Using the half-angle substitution \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) and \(t_2 = \tan\left(\frac{\beta}{2}\right)\), we have \[\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}, \qquad \cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\]</p><p><strong>Step 3: Step-by-Step Working</strong><br/>Substituting into \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta - 1 = 0\) and multiplying by \((1 + t_1^2)(1 + t_2^2)\): \[2\left[(1 - t_2^2)(1 + t_1^2) - (1 - t_1^2)(1 + t_2^2)\right] + (1 - t_1^2)(1 - t_2^2) - (1 + t_1^2)(1 + t_2^2) = 0\] Simplifying each bracket: \[2\left[2(t_1^2 - t_2^2)\right] - 2(t_1^2 + t_2^2) = 0 \implies 2t_1^2 - 6t_2^2 = 0 \implies t_1^2 = 3t_2^2\] Hence, \(\tan\left(\frac{\alpha}{2}\right) = \pm\sqrt{3}\tan\left(\frac{\beta}{2}\right)\).</p><p><strong>Step 4: Issue Requiring Manual Review</strong><br/>Because both signs \(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) and \(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) are valid branches for different pairs \((\alpha, \beta)\) (neither holds universally for all solutions, and the question was bonused with \(+4\) marks to all candidates in the official review), the intended interpretation and scoring cannot be resolved uniquely. The appended choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary placeholder, not part of the source paper.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) + \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) - \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    <tag><text>grading:unsupported</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q46 - Monotonicity and lower bound from differential inequality</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(f: \mathbb{R} \to \mathbb{R}\) is a differentiable function such that \(f'(x) > 2f(x)\) for all \(x \in \mathbb{R}\), and \(f(0) = 1\), then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to \mathbb{R}\) is differentiable everywhere, \(f'(x) > 2f(x)\) for all \(x \in \mathbb{R}\), and \(f(0) = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We introduce the auxiliary function \(h(x) = e^{-2x} f(x)\), which is differentiable on \(\mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the product rule, \[h'(x) = e^{-2x}\left(f'(x) - 2f(x)\right)\] If \(h'(x) > 0\) on \(\mathbb{R}\), then \(h(x)\) is strictly increasing on \(\mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(e^{-2x} > 0\) and \(f'(x) - 2f(x) > 0\) for all \(x \in \mathbb{R}\), we have \(h'(x) > 0\) for all \(x \in \mathbb{R}\). For any \(x \in (0, \infty)\), since \(x > 0\): \[h(x) > h(0) \implies e^{-2x}f(x) > e^0 f(0) = 1 \implies f(x) > e^{2x}\] Furthermore, for \(x \in (0, \infty)\), since \(f(x) > e^{2x} > 0\), we have \[f'(x) > 2f(x) > 2e^{2x} > e^{2x} > 0\] Because \(f'(x) > 0\) on \((0, \infty)\), \(f(x)\) is strictly increasing on \((0, \infty)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Testing \(f(x) = e^{3x}\) satisfies \(f(0) = 1\), \(f'(x) = 3e^{3x} > 2e^{3x} = 2f(x)\), \(f(x) > e^{2x}\) on \((0, \infty)\), \(f\) is increasing on \((0, \infty)\), and \(f'(x) > e^{2x}\) on \((0, \infty)\). Thus, \(f(x)\) is increasing in \((0, \infty)\) and \(f(x) > e^{2x}\) in \((0, \infty)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(f(x)\) is increasing in \((0, \infty)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f(x)\) is decreasing in \((0, \infty)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(f(x) > e^{2x}\) in \((0, \infty)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f'(x) < e^{2x}\) in \((0, \infty)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q47 - Left and right limits of an oscillating function at x = 1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f(x) = \frac{1 - x(1 + |1 - x|)}{|1 - x|} \cos \left( \frac{1}{1 - x} \right)\) for \(x \neq 1\). Then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(x \neq 1\), \(f(x) = \frac{1 - x(1 + |1 - x|)}{|1 - x|} \cos \left( \frac{1}{1 - x} \right)\). We investigate the left-hand limit \(\lim_{x \to 1^-} f(x)\) and right-hand limit \(\lim_{x \to 1^+} f(x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x < 1\), \(1 - x > 0\) so \(|1 - x| = 1 - x\). For \(x > 1\), \(1 - x < 0\) so \(|1 - x| = x - 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The Squeeze Theorem applies when a bounded oscillating factor (here \(\left|\cos\left(\frac{1}{1-x}\right)\right| \le 1\)) is multiplied by a factor tending to \(0\). If the multiplying factor tends to a nonzero constant while \(\cos\left(\frac{1}{1-x}\right)\) oscillates between \(-1\) and \(1\), the limit does not exist.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Left-hand limit (\(x \to 1^-\)): Since \(|1 - x| = 1 - x\), \[f(x) = \frac{1 - x(1 + 1 - x)}{1 - x}\cos\left(\frac{1}{1 - x}\right) = \frac{1 - 2x + x^2}{1 - x}\cos\left(\frac{1}{1 - x}\right) = (1 - x)\cos\left(\frac{1}{1 - x}\right)\] Since \(-|1 - x| \le (1 - x)\cos\left(\frac{1}{1 - x}\right) \le |1 - x|\) and \(\lim_{x \to 1^-} (1 - x) = 0\), by the Squeeze Theorem: \[\lim_{x \to 1^-} f(x) = 0\]<br/>2. Right-hand limit (\(x \to 1^+\)): Since \(|1 - x| = x - 1\), \[f(x) = \frac{1 - x(1 + x - 1)}{x - 1}\cos\left(\frac{1}{1 - x}\right) = \frac{1 - x^2}{x - 1}\cos\left(\frac{1}{1 - x}\right) = -(1 + x)\cos\left(\frac{1}{1 - x}\right)\] As \(x \to 1^+\), \(-(1 + x) \to -2 \neq 0\) while \(\cos\left(\frac{1}{1 - x}\right)\) oscillates infinitely between \(-1\) and \(1\). Hence \(\lim_{x \to 1^+} f(x)\) does not exist.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\lim_{x \to 1^-} f(x) = 0\) and \(\lim_{x \to 1^+} f(x)\) does not exist.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\lim_{x \to 1^-} f(x) = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\lim_{x \to 1^-} f(x)\) does not exist</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\lim_{x \to 1^+} f(x) = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\lim_{x \to 1^+} f(x)\) does not exist</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q48 - Critical points and maximum of a trigonometric determinant</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(f(x) = \begin{vmatrix} \cos(2x) & \cos(2x) & \sin(2x) \\ -\cos x & \cos x & -\sin x \\ \sin x & \sin x & \cos x \end{vmatrix}\), then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \begin{vmatrix} \cos(2x) & \cos(2x) & \sin(2x) \\ -\cos x & \cos x & -\sin x \\ \sin x & \sin x & \cos x \end{vmatrix}\) on \((-\pi, \pi)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We simplify the determinant using elementary column operations before differentiating.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Subtracting column 1 from column 2 (\(C_2 \to C_2 - C_1\)) preserves the determinant value. Also, \(\cos(A + B) = \cos A \cos B - \sin A \sin B\) and \(2\cos x \cos(3x) = \cos(4x) + \cos(2x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying \(C_2 \to C_2 - C_1\): \[f(x) = \begin{vmatrix} \cos(2x) & 0 & \sin(2x) \\ -\cos x & 2\cos x & -\sin x \\ \sin x & 0 & \cos x \end{vmatrix}\] Expanding along the second column: \[f(x) = 2\cos x \left(\cos(2x)\cos x - \sin(2x)\sin x\right) = 2\cos x \cos(3x) = \cos(4x) + \cos(2x)\] Differentiating with respect to \(x\): \[f'(x) = -4\sin(4x) - 2\sin(2x) = -2\sin(2x)\left(4\cos(2x) + 1\right)\] Setting \(f'(x) = 0\) in \((-\pi, \pi)\):<br/>- \(\sin(2x) = 0 \implies x = -\frac{\pi}{2}, 0, \frac{\pi}{2}\) (\(3\) points).<br/>- \(\cos(2x) = -\frac{1}{4}\): since \(2x \in (-2\pi, 2\pi)\), \(\cos(2x) = -\frac{1}{4}\) has \(4\) distinct solutions in \((-\pi, \pi)\).<br/>Thus \(f'(x) = 0\) at \(3 + 4 = 7\) points (more than three points) in \((-\pi, \pi)\).<br/>At \(x = 0\), \(f(0) = \cos 0 + \cos 0 = 2\). Since \(\cos(4x) \le 1\) and \(\cos(2x) \le 1\) for all \(x\), \(f(x) \le 2\) everywhere, so \(f(x)\) attains its maximum at \(x = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(f'(x) = 0\) at more than three points in \((-\pi, \pi)\) and \(f(x)\) attains its maximum at \(x = 0\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f'(x) = 0\) at exactly three points in \((-\pi, \pi)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(f'(x) = 0\) at more than three points in \((-\pi, \pi)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(f(x)\) attains its maximum at \(x = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f(x)\) attains its minimum at \(x = 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q49 - Vertical line bisecting the area between y = x and y = x^3</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the line \(x = \alpha\) divides the area of region \(R = \{(x, y) \in \mathbb{R}^2 : x^3 \leq y \leq x, 0 \leq x \leq 1\}\) into two equal parts, then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Region \(R = \{(x, y) \in \mathbb{R}^2 : x^3 \le y \le x, 0 \le x \le 1\}\), and the vertical line \(x = \alpha\) (\(0 < \alpha < 1\)) divides the area of \(R\) into two equal parts.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \([0, 1]\), \(x \ge x^3\), so the vertical cross-sectional height of \(R\) at \(x\) is \(x - x^3 \ge 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of \(R\) over \([0, x_0]\) is \(A(x_0) = \int_0^{x_0} (x - x^3)\,dx\). Equal division requires \(A(\alpha) = \frac{1}{2} A(1)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute the total area of \(R\): \[A(1) = \int_0^1 (x - x^3)\,dx = \left[\frac{x^2}{2} - \frac{x^4}{4}\right]_0^1 = \frac{1}{2} - \frac{1}{4} = \frac{1}{4}\] Setting \(A(\alpha) = \frac{1}{2} A(1) = \frac{1}{8}\): \[\int_0^\alpha (x - x^3)\,dx = \frac{\alpha^2}{2} - \frac{\alpha^4}{4} = \frac{1}{8}\] Multiplying through by \(8\): \[4\alpha^2 - 2\alpha^4 = 1 \implies 2\alpha^4 - 4\alpha^2 + 1 = 0\] Solving this quadratic in \(\alpha^2\): \[\alpha^2 = \frac{4 \pm \sqrt{16 - 8}}{4} = 1 \pm \frac{1}{\sqrt{2}}\] Since \(0 < \alpha < 1\), we must have \(0 < \alpha^2 < 1\), so \[\alpha^2 = 1 - \frac{1}{\sqrt{2}} \approx 1 - 0.7071 = 0.2929 > 0.25 = \left(\frac{1}{2}\right)^2\] Taking the positive square root gives \(\frac{1}{2} < \alpha < 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\frac{1}{2} < \alpha < 1\) and \(2\alpha^4 - 4\alpha^2 + 1 = 0\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(0 < \alpha \leq \frac{1}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\frac{1}{2} < \alpha < 1\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(2\alpha^4 - 4\alpha^2 + 1 = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\alpha^4 + 4\alpha^2 - 1 = 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q50 - Upper and lower bounds for a sum of definite integrals</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(I = \sum_{k=1}^{98} \int_k^{k+1} \frac{k+1}{x(x+1)} \, dx\), then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(I = \sum_{k=1}^{98} \int_k^{k+1} \frac{k+1}{x(x+1)}\,dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For each integer \(k \in \{1, 2, \dots, 98\}\) and \(x \in (k, k+1)\), we have \(k < x < k+1\) and \(k+1 < x+1 < k+2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(x) < h(x)\) on \((a, b)\), then \(\int_a^b g(x)\,dx < \int_a^b h(x)\,dx\). Also, \(\sum_{k=1}^{98} \ln\left(\frac{k+1}{k}\right)\) telescopes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Upper bound: For \(x \in (k, k+1)\), since \(x + 1 > k + 1\), we have \(\frac{k+1}{x+1} < 1\), so \[\frac{k+1}{x(x+1)} < \frac{1}{x}\] Integrating from \(k\) to \(k+1\) and summing over \(k = 1, \dots, 98\): \[I < \sum_{k=1}^{98} \int_k^{k+1} \frac{1}{x}\,dx = \int_1^{99} \frac{1}{x}\,dx = \log_e 99\]<br/>2. Lower bound: For \(x \in (k, k+1)\), since \(x < k + 1\), we have \(\frac{k+1}{x} > 1\), so \[\frac{k+1}{x(x+1)} > \frac{1}{x+1}\] Integrating from \(k\) to \(k+1\) and summing over \(k = 1, \dots, 98\): \[I > \sum_{k=1}^{98} \int_k^{k+1} \frac{1}{x+1}\,dx = \int_1^{99} \frac{1}{x+1}\,dx = \log_e \left(\frac{100}{2}\right) = \log_e 50 > 1 > \frac{49}{50}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\frac{49}{50} < I < \log_e 99\), so \(I < \log_e 99\) and \(I > \frac{49}{50}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(I > \log_e 99\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(I < \log_e 99\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(I < \frac{49}{50}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(I > \frac{49}{50}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q51 - Magnitude of cross product of unit vectors along triangle sides</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>PARAGRAPH 1</strong></p><p>Let \(O\) be the origin, and \(\overrightarrow{OX}\), \(\overrightarrow{OY}\), \(\overrightarrow{OZ}\) be three unit vectors in the directions of the sides \(\overrightarrow{QR}\), \(\overrightarrow{RP}\), \(\overrightarrow{PQ}\), respectively, of a triangle \(PQR\).</p><p>\(\left|\overrightarrow{OX} \times \overrightarrow{OY}\right| =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\overrightarrow{OX}\) and \(\overrightarrow{OY}\) are unit vectors in the directions of the sides \(\overrightarrow{QR}\) and \(\overrightarrow{RP}\), respectively, of \(\triangle PQR\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P, Q, R\) denote the interior angles of \(\triangle PQR\) at vertices \(P, Q, R\), respectively, so \(P + Q + R = \pi\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The magnitude of the cross product of two unit vectors \(\hat{u}\) and \(\hat{v}\) separated by angle \(\theta\) is \(|\hat{u} \times \hat{v}| = \sin\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When \(\overrightarrow{QR}\) and \(\overrightarrow{RP}\) are placed tail-to-tail at a common origin \(O\), the angle between \(\overrightarrow{OX}\) (direction of \(\overrightarrow{QR}\)) and \(\overrightarrow{OY}\) (direction of \(\overrightarrow{RP}\)) is the exterior angle at vertex \(R\), which is \(\pi - R\). Therefore, \[\left|\overrightarrow{OX} \times \overrightarrow{OY}\right| = |\overrightarrow{OX}|\,|\overrightarrow{OY}|\sin(\pi - R) = \sin(\pi - R) = \sin R\] Since \(P + Q + R = \pi\), we have \(R = \pi - (P + Q)\), so \[\sin R = \sin(\pi - (P + Q)) = \sin(P + Q)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 < P + Q < \pi\), \(\sin(P + Q) > 0\), matching a non-negative cross-product magnitude. Thus, \(\left|\overrightarrow{OX} \times \overrightarrow{OY}\right| = \sin(P + Q)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\sin(P + Q)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sin 2R\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sin(P + R)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sin(Q + R)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION3_Q52 - Minimum value of sum of cosines in a triangle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>PARAGRAPH 1</strong></p><p>Let \(O\) be the origin, and \(\overrightarrow{OX}\), \(\overrightarrow{OY}\), \(\overrightarrow{OZ}\) be three unit vectors in the directions of the sides \(\overrightarrow{QR}\), \(\overrightarrow{RP}\), \(\overrightarrow{PQ}\), respectively, of a triangle \(PQR\).</p><p>If the triangle \(PQR\) varies, then the minimum value of \(\cos(P + Q) + \cos(Q + R) + \cos(R + P)\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P, Q, R\) are the interior angles of a variable triangle \(PQR\), so \(P, Q, R > 0\) and \(P + Q + R = \pi\). We seek the minimum value of \(S = \cos(P + Q) + \cos(Q + R) + \cos(R + P)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using \(P + Q + R = \pi\), we express pairwise sums in terms of the third angle.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\cos(\pi - \theta) = -\cos\theta\). For any triangle, \(\cos P + \cos Q + \cos R \le \frac{3}{2}\), which can be proved via \(\left|\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ}\right|^2 \ge 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting \(S\): \[S = \cos(\pi - R) + \cos(\pi - P) + \cos(\pi - Q) = -(\cos P + \cos Q + \cos R)\] Now consider the sum of the three unit vectors \(\overrightarrow{OX}, \overrightarrow{OY}, \overrightarrow{OZ}\). Since the angles between pairs of these unit vectors are \(\pi - R\), \(\pi - P\), and \(\pi - Q\): \[\left|\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ}\right|^2 = 3 + 2\left[\cos(\pi - R) + \cos(\pi - P) + \cos(\pi - Q)\right] = 3 + 2S \ge 0\] Solving for \(S\): \[S \ge -\frac{3}{2}\] Equality \(S = -\frac{3}{2}\) is achieved when \(\overrightarrow{OX} + \overrightarrow{OY} + \overrightarrow{OZ} = \vec{0}\), which corresponds to an equilateral triangle (\(P = Q = R = \frac{\pi}{3}\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For an equilateral triangle, \(\cos\left(\frac{2\pi}{3}\right) + \cos\left(\frac{2\pi}{3}\right) + \cos\left(\frac{2\pi}{3}\right) = -\frac{1}{2} - \frac{1}{2} - \frac{1}{2} = -\frac{3}{2}\). Thus, the minimum value is \(-\frac{3}{2}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{5}{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(-\frac{3}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{5}{3}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

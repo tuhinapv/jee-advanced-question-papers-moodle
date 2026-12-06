@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q01 - Area of triangle OPR using vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a},\vec{b}\) be two vectors, and let \(P,Q\) and \(R\) be the points with position vectors \(\vec{a},\vec{b}\) and \(\vec{a} +\vec{b}\), respectively, with respect to the origin \(O\). If \(|\vec{a} +\vec{b}| = \sqrt{21}\), \(|\vec{a} -\vec{b}| = 3\), and \(\vec{a}\) and \((\vec{a} -\vec{b})\) are perpendicular to each other, then the area of the triangle \(OPR\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vectors of points \(P\), \(Q\), and \(R\) with respect to the origin \(O\) are \(\vec{a}\), \(\vec{b}\), and \(\vec{a}+\vec{b}\), respectively. We are given \(|\vec{a}+\vec{b}| = \sqrt{21}\), \(|\vec{a}-\vec{b}| = 3\), and \(\vec{a} \perp (\vec{a}-\vec{b})\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean vector dot product and cross product conventions apply. Since \(|\vec{a}|\) and \(|\vec{b}|\) represent magnitudes, they are non-negative real numbers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Perpendicularity condition: \(\vec{a} \cdot (\vec{a}-\vec{b}) = 0 \implies |\vec{a}|^2 = \vec{a}\cdot\vec{b}\).<br/>2. Magnitude squared identities: \(|\vec{a} \pm \vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 \pm 2(\vec{a}\cdot\vec{b})\).<br/>3. Area of \(\triangle OPR\): \(\text{Area} = \frac{1}{2}|\vec{OP} \times \vec{OR}| = \frac{1}{2}|\vec{a} \times (\vec{a}+\vec{b})| = \frac{1}{2}|\vec{a} \times \vec{b}|\).<br/>4. Lagrange's identity: \(|\vec{a} \times \vec{b}|^2 = |\vec{a}|^2|\vec{b}|^2 - (\vec{a}\cdot\vec{b})^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the perpendicularity condition, \(\vec{a}\cdot\vec{b} = |\vec{a}|^2\).<br/>Squaring the given magnitudes:<br/>\[|\vec{a}+\vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + 2\vec{a}\cdot\vec{b} = 3|\vec{a}|^2 + |\vec{b}|^2 = 21\]<br/>\[|\vec{a}-\vec{b}|^2 = |\vec{a}|^2 + |\vec{b}|^2 - 2\vec{a}\cdot\vec{b} = |\vec{b}|^2 - |\vec{a}|^2 = 9\]<br/>Subtracting the second equation from the first gives:<br/>\[4|\vec{a}|^2 = 12 \implies |\vec{a}|^2 = 3\]<br/>Substituting \(|\vec{a}|^2 = 3\) back gives \(|\vec{b}|^2 = 9 + 3 = 12\) and \(\vec{a}\cdot\vec{b} = 3\).<br/>Now compute \(|\vec{a}\times\vec{b}|\):<br/>\[|\vec{a}\times\vec{b}|^2 = (3)(12) - 3^2 = 36 - 9 = 27 \implies |\vec{a}\times\vec{b}| = 3\sqrt{3}\]<br/>Since \(\vec{a} \times \vec{a} = \vec{0}\), the area of \(\triangle OPR\) is:<br/>\[\text{Area} = \frac{1}{2}|\vec{a} \times (\vec{a}+\vec{b})| = \frac{1}{2}|\vec{a} \times \vec{b}| = \frac{3\sqrt{3}}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the magnitudes: \(3(3) + 12 = 21\) and \(12 - 3 = 9\), both consistent. Also \(|\vec{a}\cdot\vec{b}| = 3 \le |\vec{a}||\vec{b}| = 6\), which satisfies the Cauchy-Schwarz inequality. Therefore, the area of the triangle \(OPR\) is \(\frac{3\sqrt{3}}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3\sqrt{3}}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q02 - Focal distance of perpendicular tangent to parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(T\) be the tangent to the parabola \(y^{2} = 16x\) at the point \((64, 32)\). Let \(L\) be the tangent to the same parabola at another point \((x_{1}, y_{1})\) on the parabola. If \(L\) and \(T\) are perpendicular to each other, then the distance between the point \((x_{1}, y_{1})\) and the focus of the parabola, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = 16x\). Tangent \(T\) touches the parabola at \((64, 32)\). Tangent \(L\) touches the parabola at \((x_1, y_1)\) and is perpendicular to \(T\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The parabola \(y^2 = 4ax\) opens to the right along the positive \(x\)-axis, with \(4a = 16 \implies a = 4\), vertex at \((0, 0)\), and focus at \((a, 0) = (4, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Tangent at \((x_0, y_0)\) to \(y^2 = 4ax\): \(y y_0 = 2a(x + x_0)\).<br/>2. Condition for perpendicular lines with slopes \(m_1, m_2\): \(m_1 m_2 = -1\).<br/>3. Point of contact on \(y^2 = 4ax\) for a tangent with slope \(m\): \(\left(\frac{a}{m^2}, \frac{2a}{m}\right)\).<br/>4. Focal distance of a point \((x_1, y_1)\) on \(y^2 = 4ax\): \(x_1 + a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the parabola \(y^2 = 16x\), we have \(a = 4\).<br/>The tangent \(T\) at \((64, 32)\) is:<br/>\[32y = 8(x + 64) \implies y = \frac{1}{4}x + 16\]<br/>Thus, the slope of \(T\) is \(m_T = \frac{1}{4}\).<br/>Since \(L \perp T\), the slope of \(L\) is:<br/>\[m_L = -\frac{1}{m_T} = -4\]<br/>The point of contact \((x_1, y_1)\) corresponding to slope \(m_L = -4\) is:<br/>\[x_1 = \frac{a}{m_L^2} = \frac{4}{(-4)^2} = \frac{4}{16} = \frac{1}{4}, \quad y_1 = \frac{2a}{m_L} = \frac{8}{-4} = -2\]<br/>The distance between \((x_1, y_1)\) and the focus \((4, 0)\) is the focal distance:<br/>\[d = x_1 + a = \frac{1}{4} + 4 = \frac{17}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Direct distance formula verification: \(\sqrt{\left(\frac{1}{4} - 4\right)^2 + (-2 - 0)^2} = \sqrt{\frac{225}{16} + 4} = \sqrt{\frac{289}{16}} = \frac{17}{4}\). Therefore, the required distance is \(\frac{17}{4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{15}{4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{17}{4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q03 - Solution of separable differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y: (-\infty, \infty) \to (0, \infty)\) be the solution of the differential equation</p>
+\[{\frac {d y}{d x}} = {\frac {e ^ {5 x} y ^ {3} + y ^ {3}}{e ^ {x} + e ^ {x} y ^ {4}}},\]
+<p>satisfying \(y(0) = \frac{1}{\sqrt{2}}\). Then the value of \(y(\log_e 2)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a function \(y: (-\infty, \infty) \to (0, \infty)\) satisfying \(\frac{dy}{dx} = \frac{e^{5x}y^3 + y^3}{e^x + e^x y^4}\) and the initial condition \(y(0) = \frac{1}{\sqrt{2}}\). We need to find \(y(\log_e 2)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the codomain of \(y\) is \((0, \infty)\), \(y(x) &gt; 0\) for all \(x \in \mathbb{R}\), so \(y^3 \neq 0\) and \(1 + y^4 &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Variable-separable differential equation method: factor the numerator and denominator to separate \(x\) and \(y\), integrate both sides, determine the integration constant using the initial condition, and solve the resulting quadratic in \(y^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring numerator and denominator:<br/>\[\frac{dy}{dx} = \frac{y^3(e^{5x} + 1)}{e^x(1 + y^4)}\]<br/>Separating variables:<br/>\[\frac{1 + y^4}{y^3}\,dy = \frac{e^{5x} + 1}{e^x}\,dx \implies (y^{-3} + y)\,dy = (e^{4x} + e^{-x})\,dx\]<br/>Integrating both sides:<br/>\[-\frac{1}{2y^2} + \frac{y^2}{2} = \frac{e^{4x}}{4} - e^{-x} + C\]<br/>Using \(y(0) = \frac{1}{\sqrt{2}}\) (so \(y(0)^2 = \frac{1}{2}\)):<br/>\[-\frac{1}{2(1/2)} + \frac{1/2}{2} = \frac{1}{4} - 1 + C \implies -1 + \frac{1}{4} = -\frac{3}{4} + C \implies C = 0\]<br/>Thus, the particular solution satisfies:<br/>\[\frac{y^2}{2} - \frac{1}{2y^2} = \frac{e^{4x}}{4} - e^{-x}\]<br/>At \(x = \log_e 2\), we have \(e^x = 2\), so \(e^{4x} = 16\) and \(e^{-x} = \frac{1}{2}\). Substituting:<br/>\[\frac{y^2}{2} - \frac{1}{2y^2} = \frac{16}{4} - \frac{1}{2} = \frac{7}{2} \implies y^2 - \frac{1}{y^2} = 7\]<br/>Let \(u = y^2 &gt; 0\). Then \(u^2 - 7u - 1 = 0\), which gives:<br/>\[u = \frac{7 \pm \sqrt{49 + 4}}{2} = \frac{7 \pm \sqrt{53}}{2}\]<br/>Since \(u = y^2 &gt; 0\), we take the positive root \(u = \frac{7 + \sqrt{53}}{2}\). Since \(y &gt; 0\):<br/>\[y(\log_e 2) = \sqrt{\frac{7 + \sqrt{53}}{2}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sqrt{53} &gt; 7\), \(\frac{7 - \sqrt{53}}{2} &lt; 0\), confirming that \(\frac{7 + \sqrt{53}}{2}\) is the unique positive root for \(y^2\). Thus, \(y(\log_e 2) = \sqrt{\frac{7 + \sqrt{53}}{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5 + \sqrt{35}}{2}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{7 + \sqrt{53}}{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{7 + \sqrt{53}}{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5 + \sqrt{35}}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_2026_SECTION1_Q04 - Definite integral involving exponential function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the definite integral</p>
+\[\int_0^2 \frac{1}{3^x + 3}\,dx\]
+<p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral \(I = \int_0^2 \frac{1}{3^x + 3}\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The integrand \(\frac{1}{3^x + 3}\) is continuous and strictly positive on \([0, 2]\), so the integral exists and is positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Algebraic rewriting: \(\frac{1}{3^x + 3} = \frac{1}{3}\left(1 - \frac{3^x}{3^x + 3}\right)\).<br/>2. Standard integral: \(\int \frac{f'(x)}{f(x)}\,dx = \log_e |f(x)| + C\), with \(\frac{d}{dx}(3^x) = 3^x \log_e 3\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the integral as:<br/>\[I = \frac{1}{3} \int_0^2 \frac{(3^x + 3) - 3^x}{3^x + 3}\,dx = \frac{1}{3}\left(\int_0^2 1\,dx - \int_0^2 \frac{3^x}{3^x + 3}\,dx\right)\]<br/>For the second integral, let \(u = 3^x + 3\), so \(du = 3^x \log_e 3\,dx\). When \(x = 0\), \(u = 4\); when \(x = 2\), \(u = 12\). Thus:<br/>\[\int_0^2 \frac{3^x}{3^x + 3}\,dx = \frac{1}{\log_e 3} \int_4^{12} \frac{du}{u} = \frac{\log_e 12 - \log_e 4}{\log_e 3} = \frac{\log_e 3}{\log_e 3} = 1\]<br/>Substituting back:<br/>\[I = \frac{1}{3}(2 - 1) = \frac{1}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>On \([0, 2]\), \(3^x + 3\) increases from \(4\) to \(12\), so \(\frac{1}{12} \le \frac{1}{3^x + 3} \le \frac{1}{4}\), bounding the integral between \(\frac{2}{12} = \frac{1}{6}\) and \(\frac{2}{4} = \frac{1}{2}\). The value \(\frac{1}{3}\) lies comfortably within this bound. Therefore, the value of the definite integral is \(\frac{1}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\log_e 3}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\log_e 3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2026_SECTION2_Q05 - Properties of tenth derivative polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Consider the polynomial function \(f\colon \mathbb{R}\to \mathbb{R}\) defined by</p>
+\[f (x) = \frac {d ^ {1 0}}{d x ^ {1 0}} ((x ^ {2} - 1) ^ {1 0}), \quad \text {   for   all   } x \in \mathbb {R}.\]
+<p>Here \(\frac{d^{10}}{dx^{10}}((x^2 - 1)^{10})\) is the \(10^{\text{th}}\) order derivative of the function \((x^2 - 1)^{10}\).</p>
+<p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the polynomial \(f(x) = \frac{d^{10}}{dx^{10}}((x^2 - 1)^{10})\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard binomial expansion and higher-order differentiation rules apply for polynomials over \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Binomial theorem: \((x^2 - 1)^{10} = \sum_{k=0}^{10} \binom{10}{k} (-1)^{10-k} x^{2k}\).<br/>2. \(n\)-th derivative of \(x^m\): \(\frac{d^n}{dx^n}(x^m) = \frac{m!}{(m-n)!} x^{m-n}\) for \(m \ge n\), and \(0\) for \(m &lt; n\).<br/>3. General Leibniz rule: \(\frac{d^n}{dx^n}(u v) = \sum_{j=0}^n \binom{n}{j} u^{(j)} v^{(n-j)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \((x^2 - 1)^{10}\) and differentiating \(10\) times, all terms with \(2k &lt; 10\) (i.e., \(k &lt; 5\)) vanish. Thus:<br/>\[f(x) = \sum_{k=5}^{10} \binom{10}{k} (-1)^{10-k} \frac{(2k)!}{(2k-10)!} x^{2k-10}\]<br/>1. <strong>Degree of \(f(x)\):</strong> The highest power in \((x^2 - 1)^{10}\) is \(x^{20}\) (for \(k = 10\)). Differentiating \(10\) times gives a leading term \(\frac{20!}{10!} x^{10}\), so the degree of \(f(x)\) is \(10\).<br/>2. <strong>Coefficient of \(x^8\):</strong> Setting \(2k - 10 = 8\) gives \(k = 9\). The coefficient is \(\binom{10}{9}(-1)^{10-9}\frac{18!}{8!} = (-10)\left(\frac{18!}{8!}\right)\).<br/>3. <strong>Constant term of \(f(x)\):</strong> Setting \(2k - 10 = 0\) gives \(k = 5\). The constant term is \(\binom{10}{5}(-1)^5 \frac{10!}{0!} = -\frac{10!}{5!5!} \cdot 10!\), which is not equal to \(-\left(\frac{10!}{5!}\right)\).<br/>4. <strong>Value of \(f(1) + f(-1)\):</strong> Since \((x^2 - 1)^{10}\) is an even function, its \(10^{\text{th}}\) derivative \(f(x)\) is also an even function, so \(f(-1) = f(1)\). Writing \((x^2 - 1)^{10} = (x - 1)^{10}(x + 1)^{10}\) and applying the Leibniz rule:<br/>\[f(x) = \sum_{j=0}^{10} \binom{10}{j} \frac{d^j}{dx^j}\big((x-1)^{10}\big) \frac{d^{10-j}}{dx^{10-j}}\big((x+1)^{10}\big)\]<br/>At \(x = 1\), \(\frac{d^j}{dx^j}\big((x-1)^{10}\big)\big|_{x=1} = 0\) for all \(j &lt; 10\), and equals \(10!\) for \(j = 10\). Hence:<br/>\[f(1) = \binom{10}{10} (10!) (1 + 1)^{10} = 10!\,2^{10}\]<br/>Therefore, \(f(1) + f(-1) = 2 f(1) = 10!\,2^{11}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are that the coefficient of \(x^8\) in \(f(x)\) is \((-10)\left(\frac{18!}{8!}\right)\), \(f(1)+f(-1) = 10!\,2^{11}\), and the degree of \(f(x)\) is \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The coefficient of \(x^{8}\) in the polynomial \(f(x)\) is \((-10)\left(\frac{18!}{8!}\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The value of \(f(1)+f(-1)\) is equal to \(10!\,2^{11}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The degree of the polynomial \(f(x)\) is \(10\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The constant term of the polynomial \(f(x)\) is \(-\left(\frac{10!}{5!}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2026_SECTION2_Q06 - Quadratic equation with positive integer AP coefficients</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be positive integers in arithmetic progression such that the equation</p>
+\[ax^2 + bx + c = 0\]
+<p>has only integer solutions.</p>
+<p>Then which of the following statements is (are) TRUE ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c \in \mathbb{Z}^+\) are in arithmetic progression, so \(2b = a + c\). The quadratic equation \(ax^2 + bx + c = 0\) has only integer roots.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b, c &gt; 0\), any real root of \(ax^2 + bx + c = 0\) must be negative. Let the two integer roots be \(-r\) and \(-s\), where \(r, s \in \mathbb{Z}^+\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Vieta's formulas: sum of roots \((-r) + (-s) = -\frac{b}{a} \implies r + s = \frac{b}{a}\); product of roots \((-r)(-s) = \frac{c}{a} \implies rs = \frac{c}{a}\).<br/>2. Arithmetic progression relation: \(2b = a + c \implies \frac{c}{a} = \frac{2b}{a} - 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting Vieta's relations into the AP condition:<br/>\[rs = 2(r + s) - 1 \implies rs - 2r - 2s = -1 \implies (r - 2)(s - 2) = 3\]<br/>Since \(r, s \in \mathbb{Z}^+\), we have \(r - 2 \ge -1\) and \(s - 2 \ge -1\). The only integer factorization of \(3\) with both factors at least \(-1\) is \(1 \times 3\) (or \(3 \times 1\)).<br/>Thus, \(\{r - 2, s - 2\} = \{1, 3\}\), which gives \(\{r, s\} = \{3, 5\}\).<br/>Hence, the roots of \(ax^2 + bx + c = 0\) are \(-3\) and \(-5\) (both are odd integers).<br/>From Vieta's formulas:<br/>\[\frac{b}{a} = 3 + 5 = 8 \implies b = 8a\]<br/>\[\frac{c}{a} = 3 \times 5 = 15 \implies c = 15a\]<br/>Evaluating each statement:<br/>- \(c - b = 15a - 8a = 7a\), which is an integer multiple of \(a\).<br/>- Both roots, \(-3\) and \(-5\), are odd integers.<br/>- If \(c = 15\), then \(15a = 15 \implies a = 1\) and \(b = 8(1) = 8\), so \(ab = 8\).<br/>- If \(b = 8\), then \(8a = 8 \implies a = 1\) and \(c = 15\), giving \(x^2 + 8x + 15 = 0\), whose roots are \(-3\) and \(-5\), so \(x = 3\) is not a root.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(a, 8a, 15a\): they form an arithmetic progression with common difference \(7a\), and \(ax^2 + 8ax + 15a = a(x+3)(x+5) = 0\) has integer roots \(-3, -5\). Thus, the true statements are that \(c - b\) is an integer multiple of \(a\), both roots are odd integers, and if \(c = 15\) then \(ab = 8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(c - b\) is an integer multiple of \(a\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Both the roots of the equation \(ax^2 + bx + c = 0\) are odd integers</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(c = 15\), then \(ab = 8\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(b = 8\), then \(x = 3\) is a root of the equation \(ax^2 + bx + c = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2026_SECTION2_Q07 - Orthocentre and area of triangle in 3D geometry</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(L\) be the straight line joining the points \(P(1, 2, -1)\) and \(Q(2, 3, 1)\). Let \(S\) be the foot of the perpendicular drawn from the point \(R(4, -1, 5)\) to the line \(L\). Another line passing through \(R\) intersects \(L\) at a point \(T\) such that the point \(S\) divides the line segment \(PT\) internally in the ratio \(|PS| : |ST| = 1 : 2\), where \(|PS|\) and \(|ST|\) are the lengths of the line segments \(PS\) and \(ST\), respectively.</p>
+<p>Then which of the following statements is (are) TRUE ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L\) passes through \(P(1, 2, -1)\) and \(Q(2, 3, 1)\). \(S\) is the foot of the perpendicular from \(R(4, -1, 5)\) to \(L\). Point \(T\) lies on \(L\) such that \(S\) divides \(PT\) internally in the ratio \(|PS| : |ST| = 1 : 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard 3D Cartesian coordinate geometry is used. Since \(S\) divides \(PT\) internally in the ratio \(1 : 2\), \(\vec{PT} = 3\vec{PS}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parametric equation of line \(L\): \(\vec{r}(t) = \vec{P} + t\vec{d}\), where \(\vec{d} = \vec{PQ}\).<br/>2. Foot of perpendicular condition: \(\vec{RS} \cdot \vec{d} = 0\).<br/>3. Area of \(\triangle PRT\): \(\frac{1}{2}|PT|\,|RS|\) (since \(RS \perp PT\)).<br/>4. Orthocentre \(H\) of \(\triangle PRT\): lies on the altitude \(RS\) and satisfies \(\vec{PH} \cdot \vec{RT} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Direction vector of \(L\) is \(\vec{d} = \vec{PQ} = (2-1, 3-2, 1-(-1)) = (1, 1, 2)\).<br/>Let \(S = (1 + t, 2 + t, -1 + 2t)\). Then \(\vec{RS} = (t - 3, t + 3, 2t - 6)\).<br/>Since \(\vec{RS} \cdot \vec{d} = 0\):<br/>\[(t - 3)(1) + (t + 3)(1) + (2t - 6)(2) = 0 \implies 6t - 12 = 0 \implies t = 2\]<br/>Thus, \(S = (3, 4, 3)\).<br/>Then \(\vec{PS} = (2, 2, 4)\), so \(|PS| = \sqrt{2^2 + 2^2 + 4^2} = \sqrt{24} = 2\sqrt{6}\).<br/>Since \(\vec{PT} = 3\vec{PS}\), we get \(T = P + 3\vec{PS} = (1 + 6, 2 + 6, -1 + 12) = (7, 8, 11)\), and \(|PT| = 3|PS| = 6\sqrt{6}\).<br/>Also, \(\vec{RS} = (-1, 5, -2)\), so \(|RS| = \sqrt{(-1)^2 + 5^2 + (-2)^2} = \sqrt{30}\).<br/>1. <strong>Area of \(\triangle PRT\):</strong><br/>\[\text{Area} = \frac{1}{2}|PT|\,|RS| = \frac{1}{2}(6\sqrt{6})(\sqrt{30}) = 3\sqrt{180} = 18\sqrt{5}\]<br/>2. <strong>Orthocentre \(H\) of \(\triangle PRT\):</strong><br/>Since \(RS\) is the altitude from \(R\) to \(PT\), \(H\) lies on the line \(RS\):<br/>\[H = S + k\,\vec{SR} = (3 + k, 4 - 5k, 3 + 2k)\]<br/>We require \(\vec{PH} \perp \vec{RT}\). Here \(\vec{PH} = (2 + k, 2 - 5k, 4 + 2k)\) and \(\vec{RT} = (7 - 4, 8 - (-1), 11 - 5) = (3, 9, 6)\).<br/>Setting \(\vec{PH} \cdot \vec{RT} = 0\):<br/>\[3(2 + k) + 9(2 - 5k) + 6(4 + 2k) = 0 \implies 6 + 3k + 18 - 45k + 24 + 12k = 0 \implies 48 - 30k = 0 \implies k = \frac{8}{5}\]<br/>Substituting \(k = \frac{8}{5}\):<br/>\[H = \left(3 + \frac{8}{5}, 4 - 8, 3 + \frac{16}{5}\right) = \left(\frac{23}{5}, -4, \frac{31}{5}\right)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verify \(\vec{TH} \cdot \vec{PR} = 0\): \(\vec{TH} = \left(-\frac{12}{5}, -12, -\frac{24}{5}\right)\) and \(\vec{PR} = (3, -3, 6)\); their dot product is \(-\frac{36}{5} + 36 - \frac{144}{5} = 0\). Therefore, the orthocentre of \(\triangle PRT\) is \(\left(\frac{23}{5}, -4, \frac{31}{5}\right)\) and its area is \(18\sqrt{5}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The orthocentre of the triangle \(PRT\) is \(\left(\frac{23}{5}, -4, \frac{31}{5}\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The orthocentre of the triangle \(PRT\) is \((4, 3, 5)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The area of the triangle \(PRT\) is \(6\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The area of the triangle \(PRT\) is \(18\sqrt{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2026_SECTION2_Q08 - Linear differential equation and extrema analysis</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y = f(x)\) be the real valued function defined on the interval \((0, \infty)\), satisfying \(y(1) = 0\) and the differential equation</p>
+\[x \frac{dy}{dx} = y - x^3.\]
+<p>Then which of the following statements is (are) TRUE ?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Function \(y = f(x)\) is defined on \((0, \infty)\), satisfies \(y(1) = 0\), and obeys \(x \frac{dy}{dx} = y - x^3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0, \infty)\), we can divide by \(x\) and \(x^2\) without division by zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. First-order linear differential equation: \(\frac{dy}{dx} - \frac{1}{x}y = -x^2\), or equivalently \(\frac{d}{dx}\left(\frac{y}{x}\right) = -x\).<br/>2. First and second derivative tests for local extrema and monotonicity.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the differential equation:<br/>\[\frac{x \frac{dy}{dx} - y}{x^2} = -x \implies \frac{d}{dx}\left(\frac{y}{x}\right) = -x\]<br/>Integrating both sides with respect to \(x\):<br/>\[\frac{y}{x} = -\frac{x^2}{2} + C \implies y = -\frac{x^3}{2} + Cx\]<br/>Using \(y(1) = 0\):<br/>\[0 = -\frac{1}{2} + C \implies C = \frac{1}{2}\]<br/>Thus, \(f(x) = \frac{x - x^3}{2}\) for \(x \in (0, \infty)\).<br/>Differentiating:<br/>\[f'(x) = \frac{1 - 3x^2}{2}, \quad f''(x) = -3x\]<br/>1. <strong>Extrema:</strong> Setting \(f'(x) = 0\) on \((0, \infty)\) gives \(x = \frac{1}{\sqrt{3}}\). Since \(f''\left(\frac{1}{\sqrt{3}}\right) = -\sqrt{3} &lt; 0\), \(f\) has a local maximum at \(x = \frac{1}{\sqrt{3}}\).<br/>2. <strong>Monotonicity on \((1, 2)\):</strong> For \(x \in (1, 2)\), \(3x^2 &gt; 3 &gt; 1\), so \(f'(x) &lt; 0\), meaning \(f\) is strictly decreasing on \((1, 2)\).<br/>3. <strong>Intersections with \(g(x) = 4x^3 - 5x^2 + \frac{3}{2}x\):</strong><br/>Setting \(f(x) = g(x)\):<br/>\[-\frac{x^3}{2} + \frac{x}{2} = 4x^3 - 5x^2 + \frac{3}{2}x \implies \frac{9}{2}x^3 - 5x^2 + x = 0\]<br/>Since \(x &gt; 0\), we divide by \(x\) and multiply by \(2\):<br/>\[9x^2 - 10x + 2 = 0\]<br/>The discriminant is \(\Delta = (-10)^2 - 4(9)(2) = 100 - 72 = 28 &gt; 0\). Since the sum of roots is \(\frac{10}{9} &gt; 0\) and the product of roots is \(\frac{2}{9} &gt; 0\), both roots are positive and distinct. Thus, the set \(\{x \in (0, \infty) : f(x) = g(x)\}\) has \(2\) elements.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(f(x) = \frac{x - x^3}{2}\): \(x f'(x) = \frac{x - 3x^3}{2} = \frac{x - x^3}{2} - x^3 = y - x^3\), and \(f(1) = 0\). Therefore, the true statements are that \(f\) has a local maximum at \(x = \frac{1}{\sqrt{3}}\) and the number of elements in \(\{x \in (0, \infty) : f(x) = g(x)\}\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(f\) has a local minimum at \(x = \frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The function \(f\) has a local maximum at \(x = \frac{1}{\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(f\) is increasing in the interval \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g(x) = 4x^3 - 5x^2 + \frac{3}{2}x\) for \(x &gt; 0\), then the number of elements in the set \(\{x \in (0, \infty) : f(x) = g(x)\}\) is \(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_2026_SECTION2_Q09 - Matrix product and Mobius transformation on upper half plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers and let \(i = \sqrt{-1}\). Consider the matrices</p>
+\[S = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \quad \text{and} \quad T = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}.\]
+<p>Let \(a, b, c, d\) be real numbers such that</p>
+\[ST = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}.\]
+<p>Let</p>
+\[H = \{ x + iy : x, y \in \mathbb{R} \text{ and } y &gt; 0 \}.\]
+<p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(S = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\), \(T = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\), \(ST = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\), and the upper half-plane \(H = \{x + iy : x, y \in \mathbb{R}, y &gt; 0\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard \(2 \times 2\) matrix multiplication and complex arithmetic apply, with \(\omega = \frac{-1 + i\sqrt{3}}{2}\) being a primitive cube root of unity (\(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Matrix multiplication to find \(a, b, c, d\) and powers of \(ST\).<br/>2. Complex rationalization: \(\frac{1}{z} = \frac{\bar{z}}{|z|^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(ST\):<br/>\[ST = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 1 \end{bmatrix}\]<br/>Hence \(a = 0\), \(b = -1\), \(c = 1\), \(d = 1\).<br/>1. <strong>Evaluating \(\frac{b+ia}{d+ic}\):</strong><br/>\[\frac{b + ia}{d + ic} = \frac{-1 + 0}{1 + i} = \frac{-1(1 - i)}{2} = \frac{-1 + i}{2} \neq i\]<br/>2. <strong>Evaluating \(\frac{a\omega+b}{c\omega+d}\):</strong><br/>\[\frac{a\omega + b}{c\omega + d} = \frac{-1}{\omega + 1}\]<br/>Since \(1 + \omega + \omega^2 = 0\), we have \(\omega + 1 = -\omega^2\), and since \(\omega^3 = 1\), we get:<br/>\[\frac{-1}{-\omega^2} = \frac{1}{\omega^2} = \omega\]<br/>3. <strong>Powers of \(ST\):</strong><br/>\[(ST)^2 = \begin{bmatrix} -1 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}, \quad (ST)^3 = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{bmatrix} = -I, \quad (ST)^6 = I\]<br/>Therefore, \((ST)^m = (ST)^2\) whenever \(m \equiv 2 \pmod{6}\). For instance, \(m = 14 &gt; 2\) satisfies \((ST)^{14} = (ST)^2\), but \(14\) is not an integer multiple of \(8\).<br/>4. <strong>Image of \(z \in H\):</strong><br/>Let \(z = x + iy\) with \(y &gt; 0\). Then:<br/>\[\frac{az + b}{cz + d} = \frac{-1}{z + 1} = \frac{-((x + 1) - iy)}{(x + 1)^2 + y^2} = \frac{-(x + 1)}{(x + 1)^2 + y^2} + i\frac{y}{(x + 1)^2 + y^2}\]<br/>Since \(y &gt; 0\) and \((x + 1)^2 + y^2 &gt; 0\), the imaginary part \(\frac{y}{(x + 1)^2 + y^2}\) is strictly positive, so \(\frac{az + b}{cz + d} \in H\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\det(ST) = 1\), so the Möbius transformation \(z \mapsto \frac{az+b}{cz+d}\) preserves the upper half-plane \(H\). Thus, the true statements are \(\frac{a\omega+b}{c\omega+d} = \omega\) and that \(z \in H \implies \frac{az+b}{cz+d} \in H\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{b+ia}{d+ic} = i\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\omega = \frac{-1+i\sqrt{3}}{2}\), then \(\frac{a\omega+b}{c\omega+d} = \omega\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(m\) is an integer greater than \(2\) such that \((ST)^2 = (ST)^m\), then \(m\) is an integer multiple of \(8\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(z \in H\), then \(\frac{az+b}{cz+d} \in H\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

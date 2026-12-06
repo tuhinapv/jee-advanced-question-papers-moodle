@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q01 - Limit involving exponential and linear function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(x_0\) be the real number such that \(e^{x_0} + x_0 = 0\). For a given real number \(\alpha\), define</p>
+<p>\[g(x) = \frac{3xe^x + 3x - \alpha e^x - \alpha x}{3(e^x + 1)}\]</p>
+<p>for all real numbers \(x\).</p>
+<p>Then which one of the following statements is TRUE?</p>
+<hr/>
+<p>मान लीजिए \(x_0\) वह वास्तविक संख्या है जिसके लिए \(e^{x_0} + x_0 = 0\) है। किसी दी गई वास्तविक संख्या \(\alpha\) के लिए, सभी वास्तविक संख्याओं \(x\) हेतु</p>
+<p>\[g(x) = \frac{3xe^x + 3x - \alpha e^x - \alpha x}{3(e^x + 1)}\]</p>
+<p>परिभाषित है।</p>
+<p>तब निम्नलिखित में से कौन-सा कथन सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a real number \(x_0\) satisfying \(e^{x_0} + x_0 = 0\), and a function \(g(x) = \frac{3xe^x + 3x - \alpha e^x - \alpha x}{3(e^x + 1)}\) defined for all \(x \in \mathbb{R}\). We need to evaluate \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right|\) for \(\alpha = 2\) and \(\alpha = 3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{x_0} > 0\) for all real \(x_0\) and \(e^{x_0} + x_0 = 0\), we have \(x_0 = -e^{x_0} < 0\). Hence \(e^{x_0} + 1 > 1 \neq 0\), so \(g(x)\) is infinitely differentiable in a neighborhood of \(x_0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(x_0) + e^{x_0} = 0\), then by the definition of the derivative, \(\lim_{x \to x_0} \frac{g(x) + e^{x_0}}{x - x_0} = \lim_{x \to x_0} \frac{g(x) - g(x_0)}{x - x_0} = g'(x_0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(g(x)\) by grouping terms in the numerator:<br/>\[g(x) = \frac{3x(e^x + 1) - \alpha(e^x + x)}{3(e^x + 1)} = x - \frac{\alpha}{3}\left(\frac{e^x + x}{e^x + 1}\right)\]<br/>Evaluate \(g(x_0)\) using \(e^{x_0} + x_0 = 0\):<br/>\[g(x_0) = x_0 - \frac{\alpha}{3}\left(\frac{0}{e^{x_0} + 1}\right) = x_0\]<br/>Therefore, \(g(x_0) + e^{x_0} = x_0 + e^{x_0} = 0\).<br/>Now differentiate \(g(x)\) with respect to \(x\):<br/>\[g'(x) = 1 - \frac{\alpha}{3} \cdot \frac{(e^x + 1)(e^x + 1) - (e^x + x)e^x}{(e^x + 1)^2}\]<br/>Substitute \(x = x_0\) and use \(e^{x_0} + x_0 = 0\):<br/>\[g'(x_0) = 1 - \frac{\alpha}{3} \cdot \frac{(e^{x_0} + 1)^2 - 0}{(e^{x_0} + 1)^2} = 1 - \frac{\alpha}{3}\]<br/>Thus, \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = |g'(x_0)| = \left|1 - \frac{\alpha}{3}\right|\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\alpha = 2\), the limit equals \(\left|1 - \frac{2}{3}\right| = \frac{1}{3}\). For \(\alpha = 3\), the limit equals \(\left|1 - \frac{3}{3}\right| = 0\). Hence, the true statement is that for \(\alpha = 3\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें एक वास्तविक संख्या \(x_0\) दी गई है जो \(e^{x_0} + x_0 = 0\) को संतुष्ट करती है, और सभी \(x \in \mathbb{R}\) के लिए फलन \(g(x) = \frac{3xe^x + 3x - \alpha e^x - \alpha x}{3(e^x + 1)}\) परिभाषित है। हमें \(\alpha = 2\) और \(\alpha = 3\) के लिए \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right|\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि सभी वास्तविक \(x_0\) के लिए \(e^{x_0} > 0\) तथा \(e^{x_0} + x_0 = 0\) है, इसलिए \(x_0 = -e^{x_0} < 0\) होगा। अतः \(e^{x_0} + 1 > 1 \neq 0\), जिससे \(g(x)\) बिंदु \(x_0\) के सामीप्य में अवकलनीय है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि \(g(x_0) + e^{x_0} = 0\) है, तो अवकलज की परिभाषा के अनुसार \(\lim_{x \to x_0} \frac{g(x) + e^{x_0}}{x - x_0} = \lim_{x \to x_0} \frac{g(x) - g(x_0)}{x - x_0} = g'(x_0)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अंश के पदों को समूहित करके \(g(x)\) को पुनः लिखने पर:<br/>\[g(x) = \frac{3x(e^x + 1) - \alpha(e^x + x)}{3(e^x + 1)} = x - \frac{\alpha}{3}\left(\frac{e^x + x}{e^x + 1}\right)\]<br/>\(e^{x_0} + x_0 = 0\) का उपयोग करके \(g(x_0)\) का मान निकालने पर:<br/>\[g(x_0) = x_0 - \frac{\alpha}{3}\left(\frac{0}{e^{x_0} + 1}\right) = x_0\]<br/>अतः \(g(x_0) + e^{x_0} = x_0 + e^{x_0} = 0\)।<br/>अब \(x\) के सापेक्ष \(g(x)\) का अवकलन करने पर:<br/>\[g'(x) = 1 - \frac{\alpha}{3} \cdot \frac{(e^x + 1)(e^x + 1) - (e^x + x)e^x}{(e^x + 1)^2}\]<br/>\(x = x_0\) और \(e^{x_0} + x_0 = 0\) रखने पर:<br/>\[g'(x_0) = 1 - \frac{\alpha}{3} \cdot \frac{(e^{x_0} + 1)^2 - 0}{(e^{x_0} + 1)^2} = 1 - \frac{\alpha}{3}\]<br/>इस प्रकार, \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = |g'(x_0)| = \left|1 - \frac{\alpha}{3}\right|\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\alpha = 2\) के लिए सीमा का मान \(\left|1 - \frac{2}{3}\right| = \frac{1}{3}\) है। \(\alpha = 3\) के लिए सीमा का मान \(\left|1 - \frac{3}{3}\right| = 0\) है। अतः सत्य कथन यह है कि \(\alpha = 3\) के लिए \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For \(\alpha = 2\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For \(\alpha = 2\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>For \(\alpha = 3\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = 0\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>For \(\alpha = 3\), \(\lim_{x \to x_0} \left| \frac{g(x) + e^{x_0}}{x - x_0} \right| = \frac{2}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q02 - Area bounded by hyperbola and lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Then the area of the region</p>
+<p>\[\left\{ (x, y) \in \mathbb{R} \times \mathbb{R} : x > 0, y > \frac{1}{x}, 5x - 4y - 1 > 0, 4x + 4y - 17 < 0 \right\}\]</p>
+<p>is</p>
+<hr/>
+<p>मान लीजिए \(\mathbb{R}\) सभी वास्तविक संख्याओं के समुच्चय को निरूपित करता है। तब क्षेत्र</p>
+<p>\[\left\{ (x, y) \in \mathbb{R} \times \mathbb{R} : x > 0, y > \frac{1}{x}, 5x - 4y - 1 > 0, 4x + 4y - 17 < 0 \right\}\]</p>
+<p>का क्षेत्रफल है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region is defined by the inequalities \(x > 0\), \(y > \frac{1}{x}\), \(y < \frac{5x - 1}{4}\), and \(y < \frac{17 - 4x}{4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x > 0\) and \(y > \frac{1}{x} > 0\), the entire region lies in the first quadrant above the rectangular hyperbola \(xy = 1\) and below the two lines \(5x - 4y = 1\) and \(4x + 4y = 17\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area between an upper curve \(y_{\text{upper}}(x)\) and a lower curve \(y_{\text{lower}}(x)\) over \([a, b]\) is \(\int_a^b (y_{\text{upper}}(x) - y_{\text{lower}}(x))\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the points of intersection of the boundary curves in the first quadrant:<br/>1. \(y = \frac{1}{x}\) and \(y = \frac{5x - 1}{4}\):<br/>\[\frac{1}{x} = \frac{5x - 1}{4} \implies 5x^2 - x - 4 = 0 \implies (5x + 4)(x - 1) = 0\]<br/>Since \(x > 0\), we get \(x = 1, y = 1\).<br/>2. \(y = \frac{1}{x}\) and \(y = \frac{17 - 4x}{4}\):<br/>\[\frac{1}{x} = \frac{17 - 4x}{4} \implies 4x^2 - 17x + 4 = 0 \implies (4x - 1)(x - 4) = 0\]<br/>This gives \(x = \frac{1}{4}\) (where \(y = 4\)) and \(x = 4\) (where \(y = \frac{1}{4}\)).<br/>3. \(y = \frac{5x - 1}{4}\) and \(y = \frac{17 - 4x}{4}\):<br/>\[5x - 1 = 17 - 4x \implies 9x = 18 \implies x = 2, y = \frac{9}{4}\]<br/>For \(x \in (1, 2)\), \(\frac{5x - 1}{4} < \frac{17 - 4x}{4}\), so the upper boundary is \(y = \frac{5x - 1}{4}\). For \(x \in (2, 4)\), the upper boundary is \(y = \frac{17 - 4x}{4}\). Throughout \([1, 4]\), the lower boundary is \(y = \frac{1}{x}\).<br/>Thus, the required area is:<br/>\[A = \int_1^2 \left(\frac{5x - 1}{4} - \frac{1}{x}\right)dx + \int_2^4 \left(\frac{17 - 4x}{4} - \frac{1}{x}\right)dx\]<br/>\[A = \left[\frac{5x^2}{8} - \frac{x}{4}\right]_1^2 + \left[\frac{17x}{4} - \frac{x^2}{2}\right]_2^4 - \int_1^4 \frac{1}{x}\,dx\]<br/>\[A = \left(\left(\frac{5}{2} - \frac{1}{2}\right) - \left(\frac{5}{8} - \frac{1}{4}\right)\right) + \left((17 - 8) - \left(\frac{17}{2} - 2\right)\right) - \log_e 4\]<br/>\[A = \left(2 - \frac{3}{8}\right) + \left(9 - \frac{13}{2}\right) - \log_e 4 = \frac{13}{8} + \frac{5}{2} - \log_e 4 = \frac{33}{8} - \log_e 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\frac{33}{8} - \log_e 4 = 4.125 - 1.386 = 2.739 > 0\), which is physically plausible for the bounded region. Thus, the area is \(\frac{33}{8} - \log_e 4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>क्षेत्र असमिकाओं \(x > 0\), \(y > \frac{1}{x}\), \(y < \frac{5x - 1}{4}\), और \(y < \frac{17 - 4x}{4}\) द्वारा परिभाषित है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(x > 0\) और \(y > \frac{1}{x} > 0\) है, अतः संपूर्ण क्षेत्र प्रथम चतुर्थांश में आयताकार अतिपरवलय \(xy = 1\) के ऊपर तथा रेखाओं \(5x - 4y = 1\) और \(4x + 4y = 17\) के नीचे स्थित है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अंतराल \([a, b]\) पर ऊपरी वक्र \(y_{\text{upper}}(x)\) और निचले वक्र \(y_{\text{lower}}(x)\) के बीच का क्षेत्रफल \(\int_a^b (y_{\text{upper}}(x) - y_{\text{lower}}(x))\,dx\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रथम चतुर्थांश में सीमा वक्रों के प्रतिच्छेदन बिंदु ज्ञात करने पर:<br/>1. \(y = \frac{1}{x}\) और \(y = \frac{5x - 1}{4}\):<br/>\[\frac{1}{x} = \frac{5x - 1}{4} \implies 5x^2 - x - 4 = 0 \implies (5x + 4)(x - 1) = 0\]<br/>चूँकि \(x > 0\), इसलिए \(x = 1, y = 1\) प्राप्त होता है।<br/>2. \(y = \frac{1}{x}\) और \(y = \frac{17 - 4x}{4}\):<br/>\[\frac{1}{x} = \frac{17 - 4x}{4} \implies 4x^2 - 17x + 4 = 0 \implies (4x - 1)(x - 4) = 0\]<br/>इससे \(x = \frac{1}{4}\) (\(y = 4\)) और \(x = 4\) (\(y = \frac{1}{4}\)) प्राप्त होता है।<br/>3. \(y = \frac{5x - 1}{4}\) और \(y = \frac{17 - 4x}{4}\):<br/>\[5x - 1 = 17 - 4x \implies 9x = 18 \implies x = 2, y = \frac{9}{4}\]<br/>\(x \in (1, 2)\) के लिए \(\frac{5x - 1}{4} < \frac{17 - 4x}{4}\) है, अतः ऊपरी सीमा \(y = \frac{5x - 1}{4}\) है। \(x \in (2, 4)\) के लिए ऊपरी सीमा \(y = \frac{17 - 4x}{4}\) है। संपूर्ण \([1, 4]\) में निचली सीमा \(y = \frac{1}{x}\) है।<br/>अतः अभीष्ट क्षेत्रफल:<br/>\[A = \int_1^2 \left(\frac{5x - 1}{4} - \frac{1}{x}\right)dx + \int_2^4 \left(\frac{17 - 4x}{4} - \frac{1}{x}\right)dx\]<br/>\[A = \left[\frac{5x^2}{8} - \frac{x}{4}\right]_1^2 + \left[\frac{17x}{4} - \frac{x^2}{2}\right]_2^4 - \int_1^4 \frac{1}{x}\,dx\]<br/>\[A = \left(\left(\frac{5}{2} - \frac{1}{2}\right) - \left(\frac{5}{8} - \frac{1}{4}\right)\right) + \left((17 - 8) - \left(\frac{17}{2} - 2\right)\right) - \log_e 4\]<br/>\[A = \left(2 - \frac{3}{8}\right) + \left(9 - \frac{13}{2}\right) - \log_e 4 = \frac{13}{8} + \frac{5}{2} - \log_e 4 = \frac{33}{8} - \log_e 4\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{33}{8} - \log_e 4 \approx 4.125 - 1.386 = 2.739 > 0\), जो परिबद्ध क्षेत्र के लिए उपयुक्त है। अतः क्षेत्रफल \(\frac{33}{8} - \log_e 4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{16} - \log_e 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{33}{8} - \log_e 4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{57}{8} - \log_e 4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{2} - \log_e 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q03 - Real solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The total number of real solutions of the equation</p>
+<p>\[\theta = \tan^{-1}(2 \tan \theta) - \frac{1}{2} \sin^{-1} \left( \frac{6 \tan \theta}{9 + \tan^2 \theta} \right)\]</p>
+<p>is</p>
+<p>(Here, the inverse trigonometric functions \(\sin^{-1} x\) and \(\tan^{-1} x\) assume values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), respectively.)</p>
+<hr/>
+<p>समीकरण</p>
+<p>\[\theta = \tan^{-1}(2 \tan \theta) - \frac{1}{2} \sin^{-1} \left( \frac{6 \tan \theta}{9 + \tan^2 \theta} \right)\]</p>
+<p>के वास्तविक हलों की कुल संख्या है</p>
+<p>(यहाँ, प्रतिलोम त्रिकोणमितीय फलन \(\sin^{-1} x\) और \(\tan^{-1} x\) के मान क्रमशः \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) और \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) में हैं।)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The given equation is \(\theta = \tan^{-1}(2 \tan \theta) - \frac{1}{2} \sin^{-1} \left( \frac{6 \tan \theta}{9 + \tan^2 \theta} \right)\), with \(\sin^{-1} x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \(\tan^{-1} x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\tan \theta\) to be defined, \(\theta \neq (2k + 1)\frac{\pi}{2}\) for any integer \(k\). Let \(t = \tan \theta\). Notice that \(\frac{6t}{9 + t^2} = \frac{2(t/3)}{1 + (t/3)^2}\), so we consider cases based on \(|t| \le 3\) and \(|t| > 3\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\sin^{-1}\left(\frac{2u}{1+u^2}\right) = 2\tan^{-1} u\) for \(|u| \le 1\), and \(\sin^{-1}\left(\frac{2u}{1+u^2}\right) = \pi - 2\tan^{-1} u\) for \(u > 1\) (and \(-\pi - 2\tan^{-1} u\) for \(u < -1\)). Also, for \(A, B\) with \(AB > -1\), \(\tan^{-1} A - \tan^{-1} B = \tan^{-1}\left(\frac{A - B}{1 + AB}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Case 1: \(|t| \le 3\)</strong><br/>Here \(|t/3| \le 1\), so \(\frac{1}{2} \sin^{-1}\left(\frac{6t}{9 + t^2}\right) = \tan^{-1}\left(\frac{t}{3}\right)\).<br/>Thus, \(\theta = \tan^{-1}(2t) - \tan^{-1}\left(\frac{t}{3}\right)\).<br/>Since \((2t)\left(\frac{t}{3}\right) = \frac{2t^2}{3} \ge 0 > -1\), we get:<br/>\[\theta = \tan^{-1}\left(\frac{2t - \frac{t}{3}}{1 + \frac{2t^2}{3}}\right) = \tan^{-1}\left(\frac{5t}{3 + 2t^2}\right)\]<br/>This implies \(\theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\). Taking \(\tan\) on both sides:<br/>\[t = \frac{5t}{3 + 2t^2} \implies t(2t^2 - 2) = 0 \implies t = 0, 1, -1\]<br/>All three values satisfy \(|t| \le 3\), giving \(\theta = 0, \frac{\pi}{4}, -\frac{\pi}{4}\).</p>
+<p><strong>Case 2: \(t > 3\)</strong><br/>Here \(\frac{t}{3} > 1\), so \(\frac{1}{2}\sin^{-1}\left(\frac{6t}{9+t^2}\right) = \frac{\pi}{2} - \tan^{-1}\left(\frac{t}{3}\right)\).<br/>Then \(\theta = \tan^{-1}(2t) + \tan^{-1}\left(\frac{t}{3}\right) - \frac{\pi}{2}\).<br/>Since \(t > 3\), \(\tan^{-1}(2t) \in \left(\tan^{-1} 6, \frac{\pi}{2}\right)\) and \(\tan^{-1}\left(\frac{t}{3}\right) \in \left(\frac{\pi}{4}, \frac{\pi}{2}\right)\), so \(\theta \in \left(0, \frac{\pi}{2}\right)\).<br/>Taking \(\tan\) on both sides:<br/>\[t = -\cot\left(\tan^{-1}(2t) + \tan^{-1}\left(\frac{t}{3}\right)\right) = -\frac{1 - \frac{2t^2}{3}}{2t + \frac{t}{3}} = \frac{2t^2 - 3}{7t}\]<br/>This yields \(7t^2 = 2t^2 - 3 \implies 5t^2 = -3\), which has no real solution.<br/>By odd symmetry of the right-hand side in \(\theta\), the case \(t < -3\) also yields no real solution.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(\theta = 0, \pm\frac{\pi}{4}\) directly in the original equation confirms all three satisfy it. Therefore, the total number of real solutions is \(3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दिया गया समीकरण \(\theta = \tan^{-1}(2 \tan \theta) - \frac{1}{2} \sin^{-1} \left( \frac{6 \tan \theta}{9 + \tan^2 \theta} \right)\) है, जहाँ \(\sin^{-1} x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) और \(\tan^{-1} x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\tan \theta\) के परिभाषित होने के लिए किसी भी पूर्णांक \(k\) हेतु \(\theta \neq (2k + 1)\frac{\pi}{2}\) होना चाहिए। मान लीजिए \(t = \tan \theta\)। चूँकि \(\frac{6t}{9 + t^2} = \frac{2(t/3)}{1 + (t/3)^2}\) है, हम \(|t| \le 3\) और \(|t| > 3\) की स्थितियों पर विचार करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(|u| \le 1\) के लिए \(\sin^{-1}\left(\frac{2u}{1+u^2}\right) = 2\tan^{-1} u\), \(u > 1\) के लिए \(\pi - 2\tan^{-1} u\) तथा \(u < -1\) के लिए \(-\pi - 2\tan^{-1} u\) होता है। साथ ही \(AB > -1\) के लिए \(\tan^{-1} A - \tan^{-1} B = \tan^{-1}\left(\frac{A - B}{1 + AB}\right)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>स्थिति 1: \(|t| \le 3\)</strong><br/>यहाँ \(|t/3| \le 1\) है, अतः \(\frac{1}{2} \sin^{-1}\left(\frac{6t}{9 + t^2}\right) = \tan^{-1}\left(\frac{t}{3}\right)\)।<br/>इस प्रकार \(\theta = \tan^{-1}(2t) - \tan^{-1}\left(\frac{t}{3}\right)\)।<br/>चूँकि \((2t)\left(\frac{t}{3}\right) = \frac{2t^2}{3} \ge 0 > -1\) है, हमें प्राप्त होता है:<br/>\[\theta = \tan^{-1}\left(\frac{2t - \frac{t}{3}}{1 + \frac{2t^2}{3}}\right) = \tan^{-1}\left(\frac{5t}{3 + 2t^2}\right)\]<br/>अतः \(\theta \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\)। दोनों पक्षों का \(\tan\) लेने पर:<br/>\[t = \frac{5t}{3 + 2t^2} \implies t(2t^2 - 2) = 0 \implies t = 0, 1, -1\]<br/>ये तीनों मान \(|t| \le 3\) को संतुष्ट करते हैं, जिससे \(\theta = 0, \frac{\pi}{4}, -\frac{\pi}{4}\) प्राप्त होते हैं।</p>
+<p><strong>स्थिति 2: \(t > 3\)</strong><br/>यहाँ \(\frac{t}{3} > 1\) है, अतः \(\frac{1}{2}\sin^{-1}\left(\frac{6t}{9+t^2}\right) = \frac{\pi}{2} - \tan^{-1}\left(\frac{t}{3}\right)\)<br/>तब \(\theta = \tan^{-1}(2t) + \tan^{-1}\left(\frac{t}{3}\right) - \frac{\pi}{2}\)।<br/>\(t > 3\) के लिए \(\theta \in \left(0, \frac{\pi}{2}\right)\) है। दोनों पक्षों का \(\tan\) लेने पर:<br/>\[t = -\cot\left(\tan^{-1}(2t) + \tan^{-1}\left(\frac{t}{3}\right)\right) = -\frac{1 - \frac{2t^2}{3}}{2t + \frac{t}{3}} = \frac{2t^2 - 3}{7t}\]<br/>इससे \(7t^2 = 2t^2 - 3 \implies 5t^2 = -3\) प्राप्त होता है, जिसका कोई वास्तविक हल नहीं है।<br/>\(\theta\) में दाएँ पक्ष की विषम सममिति के कारण \(t < -3\) से भी कोई वास्तविक हल नहीं मिलता।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>मूल समीकरण में \(\theta = 0, \pm\frac{\pi}{4}\) रखने पर तीनों हल संतुष्ट होते हैं। अतः वास्तविक हलों की कुल संख्या \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION1_Q04 - Tangent to locus of intersecting lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) denote the locus of the point of intersection of the pair of lines</p>
+<p>\[4x - 3y = 12\alpha,\]</p>
+<p>\[4\alpha x + 3\alpha y = 12,\]</p>
+<p>where \(\alpha\) varies over the set of non-zero real numbers. Let \(T\) be the tangent to \(S\) passing through the points \((p, 0)\) and \((0, q)\), \(q > 0\), and parallel to the line \(4x - \frac{3}{\sqrt{2}}y = 0\).</p>
+<p>Then the value of \(pq\) is</p>
+<hr/>
+<p>मान लीजिए \(S\) रेखा-युग्म</p>
+<p>\[4x - 3y = 12\alpha,\]</p>
+<p>\[4\alpha x + 3\alpha y = 12,\]</p>
+<p>के प्रतिच्छेदन बिंदु का बिंदुपथ है, जहाँ \(\alpha\) शून्येतर वास्तविक संख्याओं के समुच्चय पर विचरण करता है। मान लीजिए \(T\), बिंदुओं \((p, 0)\) और \((0, q)\), \(q > 0\), से होकर जाने वाली तथा रेखा \(4x - \frac{3}{\sqrt{2}}y = 0\) के समांतर, \(S\) की स्पर्श रेखा है।</p>
+<p>तब \(pq\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The pair of lines is \(4x - 3y = 12\alpha\) and \(4\alpha x + 3\alpha y = 12\) with \(\alpha \in \mathbb{R} \setminus \{0\}\). The tangent \(T\) to the locus \(S\) passes through \((p, 0)\) and \((0, q)\) with \(q > 0\), and is parallel to \(4x - \frac{3}{\sqrt{2}}y = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\alpha \neq 0\), we can divide both equations by \(12\) and \(12\alpha\) respectively to eliminate \(\alpha\) cleanly.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The tangent with slope \(m\) to the standard hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) is given by \(y = mx \pm \sqrt{a^2 m^2 - b^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the two equations:<br/>\[\frac{x}{3} - \frac{y}{4} = \alpha \quad \text{and} \quad \frac{x}{3} + \frac{y}{4} = \frac{1}{\alpha}\]<br/>Multiplying the two equations eliminates \(\alpha\):<br/>\[\left(\frac{x}{3} - \frac{y}{4}\right)\left(\frac{x}{3} + \frac{y}{4}\right) = 1 \implies \frac{x^2}{9} - \frac{y^2}{16} = 1\]<br/>Hence \(S\) is a hyperbola with \(a^2 = 9\) and \(b^2 = 16\).<br/>The line \(4x - \frac{3}{\sqrt{2}}y = 0\) has slope \(m = \frac{4\sqrt{2}}{3}\). Since \(T\) is parallel to it, the equation of \(T\) is:<br/>\[y = \frac{4\sqrt{2}}{3}x \pm \sqrt{9 \cdot \left(\frac{4\sqrt{2}}{3}\right)^2 - 16} = \frac{4\sqrt{2}}{3}x \pm \sqrt{32 - 16} = \frac{4\sqrt{2}}{3}x \pm 4\]<br/>Since \(T\) passes through \((0, q)\) with \(q > 0\), we take the positive intercept, giving \(q = 4\) and the tangent equation:<br/>\[y = \frac{4\sqrt{2}}{3}x + 4\]<br/>Since \((p, 0)\) lies on \(T\):<br/>\[0 = \frac{4\sqrt{2}}{3}p + 4 \implies p = -\frac{3}{\sqrt{2}}\]<br/>Therefore, \(pq = \left(-\frac{3}{\sqrt{2}}\right) \cdot 4 = -6\sqrt{2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The condition \(a^2 m^2 > b^2\) holds (\(32 > 16\)), so the real tangent exists. Thus, the value of \(pq\) is \(-6\sqrt{2}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>रेखा-युग्म \(4x - 3y = 12\alpha\) और \(4\alpha x + 3\alpha y = 12\) हैं, जहाँ \(\alpha \in \mathbb{R} \setminus \{0\}\) है। बिंदुपथ \(S\) की स्पर्श रेखा \(T\) बिंदुओं \((p, 0)\) और \((0, q)\) (\(q > 0\)) से जाती है तथा रेखा \(4x - \frac{3}{\sqrt{2}}y = 0\) के समांतर है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\alpha \neq 0\) है, हम \(\alpha\) को विलुप्त करने के लिए दोनों समीकरणों को क्रमशः \(12\) और \(12\alpha\) से भाग दे सकते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>मानक अतिपरवलय \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) की प्रवणता \(m\) वाली स्पर्श रेखा का समीकरण \(y = mx \pm \sqrt{a^2 m^2 - b^2}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों समीकरणों को पुनः लिखने पर:<br/>\[\frac{x}{3} - \frac{y}{4} = \alpha \quad \text{तथा} \quad \frac{x}{3} + \frac{y}{4} = \frac{1}{\alpha}\]<br/>दोनों समीकरणों का गुणा करने पर \(\alpha\) विलुप्त हो जाता है:<br/>\[\left(\frac{x}{3} - \frac{y}{4}\right)\left(\frac{x}{3} + \frac{y}{4}\right) = 1 \implies \frac{x^2}{9} - \frac{y^2}{16} = 1\]<br/>अतः \(S\) एक अतिपरवलय है जिसमें \(a^2 = 9\) और \(b^2 = 16\) है।<br/>रेखा \(4x - \frac{3}{\sqrt{2}}y = 0\) की प्रवणता \(m = \frac{4\sqrt{2}}{3}\) है। चूँकि \(T\) इसके समांतर है, अतः \(T\) का समीकरण है:<br/>\[y = \frac{4\sqrt{2}}{3}x \pm \sqrt{9 \cdot \left(\frac{4\sqrt{2}}{3}\right)^2 - 16} = \frac{4\sqrt{2}}{3}x \pm \sqrt{32 - 16} = \frac{4\sqrt{2}}{3}x \pm 4\]<br/>चूँकि \(T\) बिंदु \((0, q)\) से होकर जाती है जहाँ \(q > 0\), इसलिए \(q = 4\) होगा और स्पर्श रेखा का समीकरण है:<br/>\[y = \frac{4\sqrt{2}}{3}x + 4\]<br/>चूँकि \((p, 0)\) भी \(T\) पर स्थित है:<br/>\[0 = \frac{4\sqrt{2}}{3}p + 4 \implies p = -\frac{3}{\sqrt{2}}\]<br/>अतः \(pq = \left(-\frac{3}{\sqrt{2}}\right) \cdot 4 = -6\sqrt{2}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>शर्त \(a^2 m^2 > b^2\) (\(32 > 16\)) संतुष्ट होती है, अतः वास्तविक स्पर्श रेखा विद्यमान है। इसलिए \(pq\) का मान \(-6\sqrt{2}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-6\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-3\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-9\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-12\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q05 - Matrix equation and eigenvalues of Q</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\) and \(P = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\). Let \(Q = \begin{pmatrix} x & y \\ z & 4 \end{pmatrix}\) for some non-zero real numbers \(x, y,\) and \(z\), for which there is a \(2 \times 2\) matrix \(R\) with all entries being non-zero real numbers, such that \(QR = RP\).</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\) और \(P = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\) हैं। मान लीजिए किन्हीं शून्येतर वास्तविक संख्याओं \(x, y,\) और \(z\) के लिए \(Q = \begin{pmatrix} x & y \\ z & 4 \end{pmatrix}\) है, जिसके लिए सभी प्रविष्टियों के शून्येतर वास्तविक संख्याएँ होने वाला एक ऐसा \(2 \times 2\) आव्यूह \(R\) विद्यमान है कि \(QR = RP\) है।</p>
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\), \(P = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\), \(Q = \begin{pmatrix} x & y \\ z & 4 \end{pmatrix}\) with \(x, y, z \neq 0\), and a \(2 \times 2\) matrix \(R = \begin{pmatrix} r_1 & r_2 \\ r_3 & r_4 \end{pmatrix}\) with all entries non-zero such that \(QR = RP\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the columns of \(R\) be \(v_1 = \begin{pmatrix} r_1 \\ r_3 \end{pmatrix}\) and \(v_2 = \begin{pmatrix} r_2 \\ r_4 \end{pmatrix}\). Since all entries of \(R\) are non-zero, both \(v_1\) and \(v_2\) are non-zero column vectors.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(Qv = \lambda v\) for a non-zero vector \(v\), then \(\lambda\) is an eigenvalue of \(Q\) and \(\det(Q - \lambda I) = 0\). Moreover, for any scalar \(\mu\), the eigenvalues of \(Q - \mu I\) are \(\lambda_1 - \mu\) and \(\lambda_2 - \mu\), and its determinant is \((\lambda_1 - \mu)(\lambda_2 - \mu)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Writing \(QR = RP\) column-wise:<br/>\[Q \begin{pmatrix} r_1 \\ r_3 \end{pmatrix} = 2 \begin{pmatrix} r_1 \\ r_3 \end{pmatrix} \quad \text{and} \quad Q \begin{pmatrix} r_2 \\ r_4 \end{pmatrix} = 3 \begin{pmatrix} r_2 \\ r_4 \end{pmatrix}\]<br/>Therefore, \(2\) and \(3\) are the eigenvalues of the \(2 \times 2\) matrix \(Q\).<br/>1. Since \(2\) is an eigenvalue of \(Q\), \(\det(Q - 2I) = 0\).<br/>2. Since \(3\) is an eigenvalue of \(Q\), \(\det(Q - 3I) = 0 \neq 15\).<br/>3. The eigenvalues of \(Q - 6I\) are \(2 - 6 = -4\) and \(3 - 6 = -3\). Thus, \(\det(Q - 6I) = (-4)(-3) = 12\).<br/>4. Using the trace and determinant of \(Q\):<br/>\[\text{tr}(Q) = x + 4 = 2 + 3 = 5 \implies x = 1\]<br/>\[\det(Q) = 4x - yz = 2 \times 3 = 6 \implies 4(1) - yz = 6 \implies yz = -2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(x = 1, yz = -2\), we see that \(\det(Q - 2I) = 0\) and \(\det(Q - 6I) = 12\) are true, while \(\det(Q - 3I) = 15\) and \(yz = 2\) are false.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}\), \(P = \begin{pmatrix} 2 & 0 \\ 0 & 3 \end{pmatrix}\), \(Q = \begin{pmatrix} x & y \\ z & 4 \end{pmatrix}\) (\(x, y, z \neq 0\)), और सभी शून्येतर प्रविष्टियों वाला एक \(2 \times 2\) आव्यूह \(R = \begin{pmatrix} r_1 & r_2 \\ r_3 & r_4 \end{pmatrix}\) दिया गया है ताकि \(QR = RP\) हो।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(R\) के स्तंभ \(v_1 = \begin{pmatrix} r_1 \\ r_3 \end{pmatrix}\) और \(v_2 = \begin{pmatrix} r_2 \\ r_4 \end{pmatrix}\) हैं। चूँकि \(R\) की सभी प्रविष्टियाँ शून्येतर हैं, अतः \(v_1\) और \(v_2\) दोनों शून्येतर स्तंभ सदिश हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि किसी शून्येतर सदिश \(v\) के लिए \(Qv = \lambda v\) है, तो \(\lambda\) आव्यूह \(Q\) का एक अभिलक्षणिक मान (eigenvalue) है और \(\det(Q - \lambda I) = 0\) होता है। किसी अदिश \(\mu\) के लिए \(Q - \mu I\) के अभिलक्षणिक मान \(\lambda_1 - \mu\) और \(\lambda_2 - \mu\) होते हैं तथा इसका सारणिक \((\lambda_1 - \mu)(\lambda_2 - \mu)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(QR = RP\) को स्तंभ रूप में लिखने पर:<br/>\[Q \begin{pmatrix} r_1 \\ r_3 \end{pmatrix} = 2 \begin{pmatrix} r_1 \\ r_3 \end{pmatrix} \quad \text{तथा} \quad Q \begin{pmatrix} r_2 \\ r_4 \end{pmatrix} = 3 \begin{pmatrix} r_2 \\ r_4 \end{pmatrix}\]<br/>अतः \(2\) और \(3\) आव्यूह \(Q\) के अभिलक्षणिक मान हैं।<br/>1. चूँकि \(2\), \(Q\) का अभिलक्षणिक मान है, इसलिए \(\det(Q - 2I) = 0\)।<br/>2. चूँकि \(3\), \(Q\) का अभिलक्षणिक मान है, इसलिए \(\det(Q - 3I) = 0 \neq 15\)।<br/>3. \(Q - 6I\) के अभिलक्षणिक मान \(2 - 6 = -4\) और \(3 - 6 = -3\) हैं। अतः \(\det(Q - 6I) = (-4)(-3) = 12\)।<br/>4. \(Q\) के अनुरेख (trace) और सारणिक का उपयोग करने पर:<br/>\[\text{tr}(Q) = x + 4 = 2 + 3 = 5 \implies x = 1\]<br/>\[\det(Q) = 4x - yz = 2 \times 3 = 6 \implies 4(1) - yz = 6 \implies yz = -2\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 1, yz = -2\) की जाँच करने पर, \(\det(Q - 2I) = 0\) तथा \(\det(Q - 6I) = 12\) सत्य हैं, जबकि \(\det(Q - 3I) = 15\) तथा \(yz = 2\) असत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The determinant of \(Q - 2I\) is zero</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The determinant of \(Q - 6I\) is 12</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The determinant of \(Q - 3I\) is 15</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(yz = 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q06 - Locus of chord midpoints and enclosed area</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) denote the locus of the mid-points of those chords of the parabola \(y^2 = x\), such that the area of the region enclosed between the parabola and the chord is \(\frac{4}{3}\). Let \(\mathcal{R}\) denote the region lying in the first quadrant, enclosed by the parabola \(y^2 = x\), the curve \(S\), and the lines \(x = 1\) and \(x = 4\).</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(S\) परवलय \(y^2 = x\) की उन जीवाओं के मध्य-बिंदुओं का बिंदुपथ है, जिनके लिए परवलय और जीवा के बीच घिरे क्षेत्र का क्षेत्रफल \(\frac{4}{3}\) है। मान लीजिए \(\mathcal{R}\) प्रथम चतुर्थांश में स्थित वह क्षेत्र है, जो परवलय \(y^2 = x\), वक्र \(S\), तथा रेखाओं \(x = 1\) और \(x = 4\) से घिरा है।</p>
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The parabola is \(y^2 = x\). The locus \(S\) consists of midpoints of chords of \(y^2 = x\) that enclose an area of \(\frac{4}{3}\) with the parabola. The region \(\mathcal{R}\) in the first quadrant is bounded by \(y^2 = x\), \(S\), \(x = 1\), and \(x = 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the endpoints of a chord on \(y^2 = x\) be \((t_1^2, t_1)\) and \((t_2^2, t_2)\) with \(t_2 > t_1\), and let its midpoint be \((h, k)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area enclosed between \(x = y^2\) and the chord joining \((t_1^2, t_1)\) and \((t_2^2, t_2)\) is \(\int_{t_1}^{t_2} \left(t_1^2 + (t_1 + t_2)(y - t_1) - y^2\right)dy = \frac{(t_2 - t_1)^3}{6}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the enclosed area to \(\frac{4}{3}\):<br/>\[\frac{(t_2 - t_1)^3}{6} = \frac{4}{3} \implies (t_2 - t_1)^3 = 8 \implies t_2 - t_1 = 2\]<br/>For the midpoint \((h, k)\):<br/>\[k = \frac{t_1 + t_2}{2} \implies t_1 + t_2 = 2k\]<br/>Solving for \(t_1\) and \(t_2\), we get \(t_1 = k - 1\) and \(t_2 = k + 1\).<br/>Then:<br/>\[h = \frac{t_1^2 + t_2^2}{2} = \frac{(k - 1)^2 + (k + 1)^2}{2} = k^2 + 1\]<br/>Thus, the locus \(S\) has the equation \(x = y^2 + 1\), or \(y^2 = x - 1\).<br/>Testing the candidate points on \(S\):<br/>- For \((4, \sqrt{3})\): \((\sqrt{3})^2 + 1 = 3 + 1 = 4\), so \((4, \sqrt{3}) \in S\).<br/>- For \((5, \sqrt{2})\): \((\sqrt{2})^2 + 1 = 2 + 1 = 3 \neq 5\), so \((5, \sqrt{2}) \notin S\).<br/>Now, in the first quadrant for \(x \in [1, 4]\), the parabola gives \(y = \sqrt{x}\) and the curve \(S\) gives \(y = \sqrt{x - 1}\), with \(\sqrt{x} > \sqrt{x - 1} \ge 0\).<br/>The area of \(\mathcal{R}\) is:<br/>\[\text{Area}(\mathcal{R}) = \int_1^4 \left(\sqrt{x} - \sqrt{x - 1}\right)dx = \left[\frac{2}{3}x^{3/2} - \frac{2}{3}(x - 1)^{3/2}\right]_1^4\]<br/>\[= \frac{2}{3}(8 - 1) - \frac{2}{3}(3\sqrt{3} - 0) = \frac{14}{3} - 2\sqrt{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(\frac{14}{3} - 2\sqrt{3} \approx 4.667 - 3.464 = 1.203 > 0\). Thus, the true statements are \((4, \sqrt{3}) \in S\) and the area of \(\mathcal{R}\) is \(\frac{14}{3} - 2\sqrt{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>परवलय \(y^2 = x\) है। बिंदुपथ \(S\) परवलय \(y^2 = x\) की उन जीवाओं के मध्य-बिंदुओं का समुच्चय है जो परवलय के साथ \(\frac{4}{3}\) क्षेत्रफल घेरती हैं। प्रथम चतुर्थांश में क्षेत्र \(\mathcal{R}\) वक्रों \(y^2 = x\), \(S\), तथा रेखाओं \(x = 1\) और \(x = 4\) से घिरा है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(y^2 = x\) पर किसी जीवा के सिरे \((t_1^2, t_1)\) और \((t_2^2, t_2)\) (\(t_2 > t_1\)) हैं, तथा इसका मध्य-बिंदु \((h, k)\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(x = y^2\) तथा बिंदुओं \((t_1^2, t_1)\) और \((t_2^2, t_2)\) को मिलाने वाली जीवा के बीच घिरा क्षेत्रफल \(\int_{t_1}^{t_2} \left(t_1^2 + (t_1 + t_2)(y - t_1) - y^2\right)dy = \frac{(t_2 - t_1)^3}{6}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>घिरे क्षेत्रफल को \(\frac{4}{3}\) के बराबर रखने पर:<br/>\[\frac{(t_2 - t_1)^3}{6} = \frac{4}{3} \implies (t_2 - t_1)^3 = 8 \implies t_2 - t_1 = 2\]<br/>मध्य-बिंदु \((h, k)\) के लिए:<br/>\[k = \frac{t_1 + t_2}{2} \implies t_1 + t_2 = 2k\]<br/>\(t_1\) और \(t_2\) के लिए हल करने पर, \(t_1 = k - 1\) और \(t_2 = k + 1\) प्राप्त होता है।<br/>तब:<br/>\[h = \frac{t_1^2 + t_2^2}{2} = \frac{(k - 1)^2 + (k + 1)^2}{2} = k^2 + 1\]<br/>अतः बिंदुपथ \(S\) का समीकरण \(x = y^2 + 1\), या \(y^2 = x - 1\) है।<br/>बिंदुओं की जाँच करने पर:<br/>- \((4, \sqrt{3})\) के लिए: \((\sqrt{3})^2 + 1 = 3 + 1 = 4\), अतः \((4, \sqrt{3}) \in S\)।<br/>- \((5, \sqrt{2})\) के लिए: \((\sqrt{2})^2 + 1 = 2 + 1 = 3 \neq 5\), अतः \((5, \sqrt{2}) \notin S\)।<br/>प्रथम चतुर्थांश में \(x \in [1, 4]\) के लिए, परवलय से \(y = \sqrt{x}\) और वक्र \(S\) से \(y = \sqrt{x - 1}\) प्राप्त होता है, जहाँ \(\sqrt{x} > \sqrt{x - 1} \ge 0\) है।<br/>\(\mathcal{R}\) का क्षेत्रफल:<br/>\[\text{Area}(\mathcal{R}) = \int_1^4 \left(\sqrt{x} - \sqrt{x - 1}\right)dx = \left[\frac{2}{3}x^{3/2} - \frac{2}{3}(x - 1)^{3/2}\right]_1^4\]<br/>\[= \frac{2}{3}(8 - 1) - \frac{2}{3}(3\sqrt{3} - 0) = \frac{14}{3} - 2\sqrt{3}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{14}{3} - 2\sqrt{3} \approx 4.667 - 3.464 = 1.203 > 0\) है। अतः सत्य कथन \((4, \sqrt{3}) \in S\) तथा \(\mathcal{R}\) का क्षेत्रफल \(\frac{14}{3} - 2\sqrt{3}\) हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((4, \sqrt{3}) \in S\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((5, \sqrt{2}) \in S\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Area of \(\mathcal{R}\) is \(\frac{14}{3} - 2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Area of \(\mathcal{R}\) is \(\frac{14}{3} - \sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q07 - Ellipse and auxiliary circle chord properties</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) be two distinct points on the ellipse</p>
+<p>\[\frac{x^2}{9} + \frac{y^2}{4} = 1\]</p>
+<p>such that \(y_1 > 0\), and \(y_2 > 0\). Let \(C\) denote the circle \(x^2 + y^2 = 9\), and \(M\) be the point \((3, 0)\).</p>
+<p>Suppose the line \(x = x_1\) intersects \(C\) at \(R\), and the line \(x = x_2\) intersects \(C\) at \(S\), such that the \(y\)-coordinates of \(R\) and \(S\) are positive. Let \(\angle ROM = \frac{\pi}{6}\) and \(\angle SOM = \frac{\pi}{3}\), where \(O\) denotes the origin \((0, 0)\). Let \(|XY|\) denote the length of the line segment \(XY\).</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए दीर्घवृत्त</p>
+<p>\[\frac{x^2}{9} + \frac{y^2}{4} = 1\]</p>
+<p>पर दो भिन्न बिंदु \(P(x_1, y_1)\) और \(Q(x_2, y_2)\) इस प्रकार हैं कि \(y_1 > 0\) और \(y_2 > 0\) है। मान लीजिए \(C\) वृत्त \(x^2 + y^2 = 9\) को निरूपित करता है, तथा \(M\) बिंदु \((3, 0)\) है।</p>
+<p>मान लीजिए रेखा \(x = x_1\) वृत्त \(C\) को \(R\) पर प्रतिच्छेद करती है, और रेखा \(x = x_2\) वृत्त \(C\) को \(S\) पर प्रतिच्छेद करती है, इस प्रकार कि \(R\) और \(S\) के \(y\)-निर्देशांक धनात्मक हैं। मान लीजिए \(\angle ROM = \frac{\pi}{6}\) और \(\angle SOM = \frac{\pi}{3}\), जहाँ \(O\) मूलबिंदु \((0, 0)\) को निरूपित करता है। मान लीजिए \(|XY|\) रेखाखंड \(XY\) की लंबाई को निरूपित करता है।</p>
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse: \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) (\(a = 3, b = 2\)). Auxiliary circle \(C\): \(x^2 + y^2 = 9\). Point \(M = (3, 0)\). Points \(R\) and \(S\) on \(C\) have positive \(y\)-coordinates, \(\angle ROM = \frac{\pi}{6}\), and \(\angle SOM = \frac{\pi}{3}\). Points \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) on the ellipse have \(y_1, y_2 > 0\) with the same \(x\)-coordinates as \(R\) and \(S\), respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(R, S, P, Q\) all lie in the upper half-plane (\(y > 0\)), the angles \(\frac{\pi}{6}\) and \(\frac{\pi}{3}\) are the eccentric angles of \(P\) and \(Q\) on the ellipse.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For an ellipse \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) and its auxiliary circle \(x^2 + y^2 = a^2\), if \((a\cos\theta, a\sin\theta)\) is on the circle, the corresponding point on the ellipse with the same \(x\)-coordinate and same sign of \(y\) is \((a\cos\theta, b\sin\theta)\), so the ratio of their ordinates is \(\frac{y_{\text{ellipse}}}{y_{\text{circle}}} = \frac{b}{a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find the coordinates of \(R, S, P, Q\):<br/>\[R = \left(3\cos\frac{\pi}{6}, 3\sin\frac{\pi}{6}\right) = \left(\frac{3\sqrt{3}}{2}, \frac{3}{2}\right), \quad S = \left(3\cos\frac{\pi}{3}, 3\sin\frac{\pi}{3}\right) = \left(\frac{3}{2}, \frac{3\sqrt{3}}{2}\right)\]<br/>\[P = \left(3\cos\frac{\pi}{6}, 2\sin\frac{\pi}{6}\right) = \left(\frac{3\sqrt{3}}{2}, 1\right), \quad Q = \left(3\cos\frac{\pi}{3}, 2\sin\frac{\pi}{3}\right) = \left(\frac{3}{2}, \sqrt{3}\right)\]<br/>Now find the equation of line \(PQ\):<br/>\[\text{Slope } m = \frac{\sqrt{3} - 1}{\frac{3}{2} - \frac{3\sqrt{3}}{2}} = \frac{\sqrt{3} - 1}{\frac{3}{2}(1 - \sqrt{3})} = -\frac{2}{3}\]<br/>Using point \(P\left(\frac{3\sqrt{3}}{2}, 1\right)\):<br/>\[y - 1 = -\frac{2}{3}\left(x - \frac{3\sqrt{3}}{2}\right) \implies 3y - 3 = -2x + 3\sqrt{3} \implies 2x + 3y = 3(1 + \sqrt{3})\]<br/>Next, check the segment lengths for \(N_1 = (x_1, 0)\) and \(N_2 = (x_2, 0)\):<br/>- For \(N_2\): \(|N_2 Q| = y_2 = \sqrt{3}\) and \(|N_2 S| = \frac{3\sqrt{3}}{2}\). Thus, \(3|N_2 Q| = 3\sqrt{3}\) and \(2|N_2 S| = 2\left(\frac{3\sqrt{3}}{2}\right) = 3\sqrt{3}\), so \(3|N_2 Q| = 2|N_2 S|\).<br/>- For \(N_1\): \(|N_1 P| = y_1 = 1\) and \(|N_1 R| = \frac{3}{2}\). Thus, \(9|N_1 P| = 9\) while \(4|N_1 R| = 6\), so \(9|N_1 P| \neq 4|N_1 R|\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(Q\left(\frac{3}{2}, \sqrt{3}\right)\) into \(2x + 3y = 3 + 3\sqrt{3}\) verifies the line equation. Therefore, the true statements are that the equation of the line joining \(P\) and \(Q\) is \(2x + 3y = 3(1 + \sqrt{3})\), and \(3|N_2 Q| = 2|N_2 S|\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त: \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) (\(a = 3, b = 2\))। सहायक वृत्त \(C\): \(x^2 + y^2 = 9\)। बिंदु \(M = (3, 0)\) है। वृत्त \(C\) पर बिंदु \(R\) और \(S\) के \(y\)-निर्देशांक धनात्मक हैं, \(\angle ROM = \frac{\pi}{6}\), और \(\angle SOM = \frac{\pi}{3}\) है। दीर्घवृत्त पर बिंदु \(P(x_1, y_1)\) और \(Q(x_2, y_2)\) के \(y_1, y_2 > 0\) हैं तथा उनके \(x\)-निर्देशांक क्रमशः \(R\) और \(S\) के समान हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(R, S, P, Q\) सभी ऊपरी अर्ध-तल (\(y > 0\)) में स्थित हैं, अतः कोण \(\frac{\pi}{6}\) और \(\frac{\pi}{3}\) दीर्घवृत्त पर \(P\) और \(Q\) के उत्केंद्र कोण (eccentric angles) हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दीर्घवृत्त \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) और इसके सहायक वृत्त \(x^2 + y^2 = a^2\) के लिए, यदि वृत्त पर बिंदु \((a\cos\theta, a\sin\theta)\) है, तो समान \(x\)-निर्देशांक और समान \(y\)-चिह्न वाला दीर्घवृत्त का संगत बिंदु \((a\cos\theta, b\sin\theta)\) होता है, अतः उनकी कोटियों का अनुपात \(\frac{y_{\text{ellipse}}}{y_{\text{circle}}} = \frac{b}{a}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(R, S, P, Q\) के निर्देशांक ज्ञात करने पर:<br/>\[R = \left(3\cos\frac{\pi}{6}, 3\sin\frac{\pi}{6}\right) = \left(\frac{3\sqrt{3}}{2}, \frac{3}{2}\right), \quad S = \left(3\cos\frac{\pi}{3}, 3\sin\frac{\pi}{3}\right) = \left(\frac{3}{2}, \frac{3\sqrt{3}}{2}\right)\]<br/>\[P = \left(3\cos\frac{\pi}{6}, 2\sin\frac{\pi}{6}\right) = \left(\frac{3\sqrt{3}}{2}, 1\right), \quad Q = \left(3\cos\frac{\pi}{3}, 2\sin\frac{\pi}{3}\right) = \left(\frac{3}{2}, \sqrt{3}\right)\]<br/>अब रेखा \(PQ\) का समीकरण ज्ञात करने पर:<br/>\[\text{प्रवणता } m = \frac{\sqrt{3} - 1}{\frac{3}{2} - \frac{3\sqrt{3}}{2}} = \frac{\sqrt{3} - 1}{\frac{3}{2}(1 - \sqrt{3})} = -\frac{2}{3}\]<br/>बिंदु \(P\left(\frac{3\sqrt{3}}{2}, 1\right)\) का उपयोग करने पर:<br/>\[y - 1 = -\frac{2}{3}\left(x - \frac{3\sqrt{3}}{2}\right) \implies 3y - 3 = -2x + 3\sqrt{3} \implies 2x + 3y = 3(1 + \sqrt{3})\]<br/>अब \(N_1 = (x_1, 0)\) और \(N_2 = (x_2, 0)\) के लिए रेखाखंडों की लंबाइयों की जाँच करने पर:<br/>- \(N_2\) के लिए: \(|N_2 Q| = y_2 = \sqrt{3}\) और \(|N_2 S| = \frac{3\sqrt{3}}{2}\)। अतः \(3|N_2 Q| = 3\sqrt{3}\) और \(2|N_2 S| = 2\left(\frac{3\sqrt{3}}{2}\right) = 3\sqrt{3}\), इसलिए \(3|N_2 Q| = 2|N_2 S|\) है।<br/>- \(N_1\) के लिए: \(|N_1 P| = y_1 = 1\) और \(|N_1 R| = \frac{3}{2}\)। अतः \(9|N_1 P| = 9\) जबकि \(4|N_1 R| = 6\), इसलिए \(9|N_1 P| \neq 4|N_1 R|\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(Q\left(\frac{3}{2}, \sqrt{3}\right)\) को \(2x + 3y = 3 + 3\sqrt{3}\) में रखने पर समीकरण संतुष्ट होता है। अतः सत्य कथन यह हैं कि \(P\) और \(Q\) को मिलाने वाली रेखा का समीकरण \(2x + 3y = 3(1 + \sqrt{3})\) है, तथा \(3|N_2 Q| = 2|N_2 S|\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The equation of the line joining \(P\) and \(Q\) is \(2x + 3y = 3(1 + \sqrt{3})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The equation of the line joining \(P\) and \(Q\) is \(2x + y = 3(1 + \sqrt{3})\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(N_2 = (x_2, 0)\), then \(3|N_2 Q| = 2|N_2 S|\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(N_1 = (x_1, 0)\), then \(9|N_1 P| = 4|N_1 R|\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION2_Q08 - Local maxima and minima of trigonometric rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Let \(f: \mathbb{R} \to \mathbb{R}\) be defined by</p>
+<p>\[f(x) = \begin{cases} \frac{6x + \sin x}{2x + \sin x} & \text{if } x \neq 0, \\ \frac{7}{3} & \text{if } x = 0. \end{cases}\]</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(\mathbb{R}\) सभी वास्तविक संख्याओं के समुच्चय को निरूपित करता है। मान लीजिए \(f: \mathbb{R} \to \mathbb{R}\) निम्न प्रकार से परिभाषित है:</p>
+<p>\[f(x) = \begin{cases} \frac{6x + \sin x}{2x + \sin x} & \text{यदि } x \neq 0, \\ \frac{7}{3} & \text{यदि } x = 0. \end{cases}\]</p>
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f: \mathbb{R} \to \mathbb{R}\) is given by \(f(x) = \frac{6x + \sin x}{2x + \sin x}\) for \(x \neq 0\), and \(f(0) = \frac{7}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \neq 0\), \(2x + \sin x \neq 0\) (since \(|\sin x| < |x| < 2|x|\)), so \(f(x)\) is well-defined and smooth on \(\mathbb{R} \setminus \{0\}\). We analyze \(f(x)\) near \(x = 0\) and on \((0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(x \neq 0\), we can rewrite \(f(x) = 1 + \frac{4}{2 + \frac{\sin x}{x}}\). Thus, \(f(x)\) is a strictly decreasing function of \(h(x) = \frac{\sin x}{x}\) wherever \(2 + h(x) > 0\) (which holds for all \(x \neq 0\) since \(|\frac{\sin x}{x}| < 1\)). Consequently, local maxima of \(f\) correspond to local minima of \(h(x)\), and local minima of \(f\) correspond to local maxima of \(h(x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Behavior at \(x = 0\):</strong><br/>For \(x \neq 0\) in a neighborhood of \(0\), \(\frac{\sin x}{x} < 1\), so \(2 + \frac{\sin x}{x} < 3\). Hence:<br/>\[f(x) = 1 + \frac{4}{2 + \frac{\sin x}{x}} > 1 + \frac{4}{3} = \frac{7}{3} = f(0)\]<br/>Therefore, \(x = 0\) is a point of local minimum of \(f\).<br/><strong>Behavior for \(x > 0\):</strong><br/>Differentiate \(h(x) = \frac{\sin x}{x}\):<br/>\[h'(x) = \frac{x\cos x - \sin x}{x^2}\]<br/>Critical points satisfy \(x\cos x - \sin x = 0 \implies \tan x = x\).<br/>In each interval \(\left(k\pi, k\pi + \frac{\pi}{2}\right)\) for \(k = 1, 2, 3, \dots\), \(\tan x\) increases continuously from \(0\) to \(+\infty\), so there is a unique root \(c_k \in \left(k\pi, k\pi + \frac{\pi}{2}\right)\).<br/>At \(x = c_k\), the second derivative of \(h\) is:<br/>\[h''(c_k) = \frac{-c_k \sin c_k}{c_k^2} = -\frac{\sin c_k}{c_k}\]<br/>- For odd \(k\) (\(k = 1, 3, 5, \dots\)), \(c_k\) lies in the third quadrant, so \(\sin c_k < 0 \implies h''(c_k) > 0\). Thus \(c_k\) is a local minimum of \(h\), which is a <strong>local maximum</strong> of \(f\).<br/>- For even \(k\) (\(k = 2, 4, 6, \dots\)), \(c_k\) lies in the first quadrant, so \(\sin c_k > 0 \implies h''(c_k) < 0\). Thus \(c_k\) is a local maximum of \(h\), which is a <strong>local minimum</strong> of \(f\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>1. \(x = 0\) is a point of local minimum of \(f\).<br/>2. In \([\pi, 6\pi]\), the local maxima of \(f\) are \(c_1 \in (\pi, \frac{3\pi}{2})\), \(c_3 \in (3\pi, \frac{7\pi}{2})\), and \(c_5 \in (5\pi, \frac{11\pi}{2})\), giving \(3\) points.<br/>3. In \([2\pi, 4\pi]\), the only local minimum of \(f\) is \(c_2 \in (2\pi, \frac{5\pi}{2})\) (since \(c_4 > 4\pi\)), giving \(1\) point.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>फलन \(f: \mathbb{R} \to \mathbb{R}\) इस प्रकार परिभाषित है कि \(x \neq 0\) के लिए \(f(x) = \frac{6x + \sin x}{2x + \sin x}\) तथा \(f(0) = \frac{7}{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x \neq 0\) के लिए \(2x + \sin x \neq 0\) (क्योंकि \(|\sin x| < |x| < 2|x|\)), अतः \(f(x)\) समुच्चय \(\mathbb{R} \setminus \{0\}\) पर परिभाषित एवं अवकलनीय है। हम \(x = 0\) के सामीप्य में और \((0, \infty)\) पर \(f(x)\) का विश्लेषण करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(x \neq 0\) के लिए, \(f(x) = 1 + \frac{4}{2 + \frac{\sin x}{x}}\) लिखा जा सकता है। चूँकि सभी \(x \neq 0\) के लिए \(|\frac{\sin x}{x}| < 1\) है, इसलिए \(2 + h(x) > 0\) जहाँ \(h(x) = \frac{\sin x}{x}\) है। इस प्रकार \(f(x)\), \(h(x)\) का एक निरंतर ह्रासमान फलन है। फलतः \(f\) के स्थानीय उच्चिष्ठ \(h(x)\) के स्थानीय निम्निष्ठ के संगत हैं, और \(f\) के स्थानीय निम्निष्ठ \(h(x)\) के स्थानीय उच्चिष्ठ के संगत हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>\(x = 0\) पर व्यवहार:</strong><br/>\(0\) के सामीप्य में \(x \neq 0\) के लिए \(\frac{\sin x}{x} < 1\), अतः \(2 + \frac{\sin x}{x} < 3\) है। इसलिए:<br/>\[f(x) = 1 + \frac{4}{2 + \frac{\sin x}{x}} > 1 + \frac{4}{3} = \frac{7}{3} = f(0)\]<br/>अतः \(x = 0\), \(f\) का एक स्थानीय निम्निष्ठ बिंदु है।<br/><strong>\(x > 0\) के लिए व्यवहार:</strong><br/>\(h(x) = \frac{\sin x}{x}\) का अवकलन करने पर:<br/>\[h'(x) = \frac{x\cos x - \sin x}{x^2}\]<br/>क्रांतिक बिंदु \(x\cos x - \sin x = 0 \implies \tan x = x\) को संतुष्ट करते हैं।<br/>प्रत्येक अंतराल \(\left(k\pi, k\pi + \frac{\pi}{2}\right)\) (\(k = 1, 2, 3, \dots\)) में \(\tan x\) मान \(0\) से \(+\infty\) तक सतत रूप से बढ़ता है, अतः एक अद्वितीय मूल \(c_k \in \left(k\pi, k\pi + \frac{\pi}{2}\right)\) विद्यमान है।<br/>\(x = c_k\) पर \(h\) का द्वितीय अवकलज:<br/>\[h''(c_k) = \frac{-c_k \sin c_k}{c_k^2} = -\frac{\sin c_k}{c_k}\]<br/>- विषम \(k\) (\(k = 1, 3, 5, \dots\)) के लिए \(c_k\) तृतीय चतुर्थांश में है, अतः \(\sin c_k < 0 \implies h''(c_k) > 0\)। इसलिए \(c_k\), \(h\) का स्थानीय निम्निष्ठ है, जो \(f\) का <strong>स्थानीय उच्चिष्ठ</strong> है।<br/>- सम \(k\) (\(k = 2, 4, 6, \dots\)) के लिए \(c_k\) प्रथम चतुर्थांश में है, अतः \(\sin c_k > 0 \implies h''(c_k) < 0\)। इसलिए \(c_k\), \(h\) का स्थानीय उच्चिष्ठ है, जो \(f\) का <strong>स्थानीय निम्निष्ठ</strong> है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>1. \(x = 0\), \(f\) का स्थानीय निम्निष्ठ बिंदु है।<br/>2. \([\pi, 6\pi]\) में \(f\) के स्थानीय उच्चिष्ठ \(c_1 \in (\pi, \frac{3\pi}{2})\), \(c_3 \in (3\pi, \frac{7\pi}{2})\), और \(c_5 \in (5\pi, \frac{11\pi}{2})\) हैं, जिनकी संख्या \(3\) है।<br/>3. \([2\pi, 4\pi]\) में \(f\) का एकमात्र स्थानीय निम्निष्ठ \(c_2 \in (2\pi, \frac{5\pi}{2})\) है (क्योंकि \(c_4 > 4\pi\)), अतः इनकी संख्या \(1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The point \(x = 0\) is a point of local maxima of \(f\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The point \(x = 0\) is a point of local minima of \(f\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Number of points of local maxima of \(f\) in the interval \([\pi, 6\pi]\) is 3</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Number of points of local minima of \(f\) in the interval \([2\pi, 4\pi]\) is 1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q09 - Homogeneous differential equation initial value problem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y(x)\) be the solution of the differential equation</p>
+<p>\[x^2 \frac{dy}{dx} + xy = x^2 + y^2, \quad x > \frac{1}{e},\]</p>
+<p>satisfying \(y(1) = 0\). Then the value of \(2\frac{(y(e))^2}{y(e^2)}\) is ____.</p>
+<hr/>
+<p>मान लीजिए \(y(x)\) अवकल समीकरण</p>
+<p>\[x^2 \frac{dy}{dx} + xy = x^2 + y^2, \quad x > \frac{1}{e},\]</p>
+<p>का वह हल है जो \(y(1) = 0\) को संतुष्ट करता है। तब \(2\frac{(y(e))^2}{y(e^2)}\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(x^2 \frac{dy}{dx} + xy = x^2 + y^2\) for \(x > \frac{1}{e}\), with the initial condition \(y(1) = 0\). We need to find \(2\frac{(y(e))^2}{y(e^2)}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x > \frac{1}{e} > 0\), we can divide both sides of the equation by \(x^2\) and substitute \(y = vx\), where \(v = \frac{y}{x}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(y = vx\), \(\frac{dy}{dx} = v + x\frac{dv}{dx}\). Separating variables allows direct integration.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Dividing by \(x^2\):<br/>\[\frac{dy}{dx} + \frac{y}{x} = 1 + \left(\frac{y}{x}\right)^2\]<br/>Substituting \(y = vx\):<br/>\[v + x\frac{dv}{dx} + v = 1 + v^2 \implies x\frac{dv}{dx} = v^2 - 2v + 1 = (v - 1)^2\]<br/>Separating variables and integrating:<br/>\[\int \frac{dv}{(v - 1)^2} = \int \frac{dx}{x} \implies -\frac{1}{v - 1} = \log_e x + C\]<br/>Using \(y(1) = 0\), at \(x = 1\) we have \(v = 0\):<br/>\[-\frac{1}{0 - 1} = \log_e 1 + C \implies C = 1\]<br/>Thus:<br/>\[-\frac{1}{v - 1} = 1 + \log_e x \implies v - 1 = -\frac{1}{1 + \log_e x} \implies v = \frac{\log_e x}{1 + \log_e x}\]<br/>Hence, \(y(x) = \frac{x \log_e x}{1 + \log_e x}\) (which is well-defined for \(x > \frac{1}{e}\) since \(1 + \log_e x > 0\)).<br/>Evaluating at \(x = e\) and \(x = e^2\):<br/>\[y(e) = \frac{e \cdot 1}{1 + 1} = \frac{e}{2}, \quad y(e^2) = \frac{e^2 \cdot 2}{1 + 2} = \frac{2e^2}{3}\]<br/>Therefore:<br/>\[2\frac{(y(e))^2}{y(e^2)} = 2 \cdot \frac{e^2 / 4}{2e^2 / 3} = 2 \cdot \frac{3}{8} = \frac{3}{4} = 0.75\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(y(1) = \frac{1 \cdot 0}{1 + 0} = 0\) confirms the initial condition. The final numerical value is \(0.75\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x > \frac{1}{e}\) के लिए अवकल समीकरण \(x^2 \frac{dy}{dx} + xy = x^2 + y^2\) है, तथा प्रारंभिक शर्त \(y(1) = 0\) है। हमें \(2\frac{(y(e))^2}{y(e^2)}\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(x > \frac{1}{e} > 0\) है, हम समीकरण के दोनों पक्षों को \(x^2\) से भाग दे सकते हैं और \(y = vx\) (जहाँ \(v = \frac{y}{x}\)) प्रतिस्थापित कर सकते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(y = vx\) के लिए \(\frac{dy}{dx} = v + x\frac{dv}{dx}\) होता है। चरों को पृथक करके समाकलन किया जा सकता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x^2\) से भाग देने पर:<br/>\[\frac{dy}{dx} + \frac{y}{x} = 1 + \left(\frac{y}{x}\right)^2\]<br/>\(y = vx\) रखने पर:<br/>\[v + x\frac{dv}{dx} + v = 1 + v^2 \implies x\frac{dv}{dx} = v^2 - 2v + 1 = (v - 1)^2\]<br/>चरों को पृथक करके समाकलन करने पर:<br/>\[\int \frac{dv}{(v - 1)^2} = \int \frac{dx}{x} \implies -\frac{1}{v - 1} = \log_e x + C\]<br/>\(y(1) = 0\) का उपयोग करने पर, \(x = 1\) पर \(v = 0\) है:<br/>\[-\frac{1}{0 - 1} = \log_e 1 + C \implies C = 1\]<br/>अतः:<br/>\[-\frac{1}{v - 1} = 1 + \log_e x \implies v - 1 = -\frac{1}{1 + \log_e x} \implies v = \frac{\log_e x}{1 + \log_e x}\]<br/>इस प्रकार \(y(x) = \frac{x \log_e x}{1 + \log_e x}\) है (जो \(x > \frac{1}{e}\) के लिए सुपरिभाषित है क्योंकि \(1 + \log_e x > 0\))।<br/>\(x = e\) और \(x = e^2\) पर मान निकालने पर:<br/>\[y(e) = \frac{e \cdot 1}{1 + 1} = \frac{e}{2}, \quad y(e^2) = \frac{e^2 \cdot 2}{1 + 2} = \frac{2e^2}{3}\]<br/>अतः:<br/>\[2\frac{(y(e))^2}{y(e^2)} = 2 \cdot \frac{e^2 / 4}{2e^2 / 3} = 2 \cdot \frac{3}{8} = \frac{3}{4} = 0.75\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(y(1) = \frac{1 \cdot 0}{1 + 0} = 0\) प्रारंभिक शर्त को संतुष्ट करता है। अंतिम संख्यात्मक मान \(0.75\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q10 - Largest coefficient in binomial expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a_0, a_1, \ldots, a_{23}\) be real numbers such that</p>
+<p>\[\left(1 + \frac{2}{5}x\right)^{23} = \sum_{i=0}^{23} a_i x^i\]</p>
+<p>for every real number \(x\). Let \(a_r\) be the largest among the numbers \(a_j\) for \(0 \le j \le 23\). Then the value of \(r\) is ____.</p>
+<hr/>
+<p>मान लीजिए \(a_0, a_1, \ldots, a_{23}\) वास्तविक संख्याएँ हैं इस प्रकार कि प्रत्येक वास्तविक संख्या \(x\) के लिए</p>
+<p>\[\left(1 + \frac{2}{5}x\right)^{23} = \sum_{i=0}^{23} a_i x^i\]</p>
+<p>है। मान लीजिए \(0 \le j \le 23\) के लिए संख्याओं \(a_j\) में से \(a_r\) सबसे बड़ी है। तब \(r\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\left(1 + \frac{2}{5}x\right)^{23} = \sum_{i=0}^{23} a_i x^i\) for all \(x \in \mathbb{R}\), and \(a_r = \max_{0 \le j \le 23} a_j\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the binomial theorem, every coefficient \(a_i\) is positive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \(i\)-th coefficient is \(a_i = \binom{23}{i} \left(\frac{2}{5}\right)^i\). The sequence increases as long as \(\frac{a_i}{a_{i-1}} > 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the ratio of consecutive coefficients for \(1 \le i \le 23\):<br/>\[\frac{a_i}{a_{i-1}} = \frac{\binom{23}{i}\left(\frac{2}{5}\right)^i}{\binom{23}{i-1}\left(\frac{2}{5}\right)^{i-1}} = \frac{24 - i}{i} \cdot \frac{2}{5}\]<br/>Set \(\frac{a_i}{a_{i-1}} \ge 1\):<br/>\[\frac{2(24 - i)}{5i} \ge 1 \implies 48 - 2i \ge 5i \implies 7i \le 48 \implies i \le \frac{48}{7} = 6\frac{6}{7}\]<br/>Hence, \(a_0 < a_1 < a_2 < a_3 < a_4 < a_5 < a_6\), and for \(i \ge 7\), \(\frac{a_i}{a_{i-1}} < 1\), so \(a_6 > a_7 > \dots > a_{23}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The maximum is uniquely attained at \(r = 6\). Therefore, the value of \(r\) is \(6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(\left(1 + \frac{2}{5}x\right)^{23} = \sum_{i=0}^{23} a_i x^i\) दिया गया है, तथा \(a_r = \max_{0 \le j \le 23} a_j\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>द्विपद प्रमेय के अनुसार प्रत्येक गुणांक \(a_i\) धनात्मक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(i\)-वाँ गुणांक \(a_i = \binom{23}{i} \left(\frac{2}{5}\right)^i\) है। अनुक्रम तब तक बढ़ता है जब तक \(\frac{a_i}{a_{i-1}} > 1\) हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(1 \le i \le 23\) के लिए क्रमागत गुणांकों का अनुपात ज्ञात करने पर:<br/>\[\frac{a_i}{a_{i-1}} = \frac{\binom{23}{i}\left(\frac{2}{5}\right)^i}{\binom{23}{i-1}\left(\frac{2}{5}\right)^{i-1}} = \frac{24 - i}{i} \cdot \frac{2}{5}\]<br/>\(\frac{a_i}{a_{i-1}} \ge 1\) रखने पर:<br/>\[\frac{2(24 - i)}{5i} \ge 1 \implies 48 - 2i \ge 5i \implies 7i \le 48 \implies i \le \frac{48}{7} = 6\frac{6}{7}\]<br/>अतः \(a_0 < a_1 < a_2 < a_3 < a_4 < a_5 < a_6\), तथा \(i \ge 7\) के लिए \(\frac{a_i}{a_{i-1}} < 1\) है, जिससे \(a_6 > a_7 > \dots > a_{23}\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अधिकतम मान अद्वितीय रूप से \(r = 6\) पर प्राप्त होता है। अतः \(r\) का मान \(6\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q11 - Conditional probability of defective bulb production</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A factory has a total of three manufacturing units, \(M_1\), \(M_2\), and \(M_3\), which produce bulbs independent of each other. The units \(M_1\), \(M_2\), and \(M_3\) produce bulbs in the proportions of \(2:2:1\), respectively. It is known that \(20\%\) of the bulbs produced in the factory are defective. It is also known that, of all the bulbs produced by \(M_1\), \(15\%\) are defective. Suppose that, if a randomly chosen bulb produced in the factory is found to be defective, the probability that it was produced by \(M_2\) is \(\frac{2}{5}\).</p>
+<p>If a bulb is chosen randomly from the bulbs produced by \(M_3\), then the probability that it is defective is ____.</p>
+<hr/>
+<p>एक कारखाने में कुल तीन निर्माण इकाइयाँ \(M_1\), \(M_2\), और \(M_3\) हैं, जो एक-दूसरे से स्वतंत्र रूप से बल्बों का निर्माण करती हैं। इकाइयाँ \(M_1\), \(M_2\), और \(M_3\) क्रमशः \(2:2:1\) के अनुपात में बल्बों का निर्माण करती हैं। यह ज्ञात है कि कारखाने में निर्मित \(20\%\) बल्ब खराब हैं। यह भी ज्ञात है कि \(M_1\) द्वारा निर्मित सभी बल्बों में से \(15\%\) खराब हैं। मान लीजिए कि यदि कारखाने में निर्मित एक यादृच्छिक रूप से चुना गया बल्ब खराब पाया जाता है, तो इसके \(M_2\) द्वारा निर्मित होने की प्रायिकता \(\frac{2}{5}\) है।</p>
+<p>यदि \(M_3\) द्वारा निर्मित बल्बों में से यादृच्छिक रूप से एक बल्ब चुना जाता है, तो इसके खराब होने की प्रायिकता ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Production proportions of \(M_1, M_2, M_3\) are \(2:2:1\). Total defective probability \(P(D) = 0.20\). Defective rate of \(M_1\) is \(P(D \mid M_1) = 0.15\). Conditional probability \(P(M_2 \mid D) = \frac{2}{5} = 0.40\). We need \(P(D \mid M_3)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(D\) denote the event that a chosen bulb is defective, and \(M_1, M_2, M_3\) denote the events that it was produced by units \(M_1, M_2, M_3\), respectively, forming a partition of the sample space.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Law of Total Probability:<br/>\[P(D) = P(M_1 \cap D) + P(M_2 \cap D) + P(M_3 \cap D)\]<br/>and by the definition of conditional probability, \(P(A \cap B) = P(A \mid B)P(B)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the production ratio \(2:2:1\):<br/>\[P(M_1) = \frac{2}{5} = 0.4, \quad P(M_2) = \frac{2}{5} = 0.4, \quad P(M_3) = \frac{1}{5} = 0.2\]<br/>Compute the joint probabilities:<br/>\[P(M_1 \cap D) = P(D \mid M_1)P(M_1) = 0.15 \times 0.4 = 0.06\]<br/>\[P(M_2 \cap D) = P(M_2 \mid D)P(D) = 0.40 \times 0.20 = 0.08\]<br/>Using the Law of Total Probability:<br/>\[P(D) = 0.20 = 0.06 + 0.08 + P(M_3 \cap D) \implies P(M_3 \cap D) = 0.06\]<br/>Therefore, the probability that a bulb from \(M_3\) is defective is:<br/>\[P(D \mid M_3) = \frac{P(M_3 \cap D)}{P(M_3)} = \frac{0.06}{0.2} = 0.3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(0.4(0.15) + 0.4(0.20) + 0.2(0.30) = 0.06 + 0.08 + 0.06 = 0.20\), which matches \(P(D)\). Thus, the required probability is \(0.3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(M_1, M_2, M_3\) के निर्माण का अनुपात \(2:2:1\) है। कुल खराब बल्ब की प्रायिकता \(P(D) = 0.20\) है। \(M_1\) में खराब बल्ब की दर \(P(D \mid M_1) = 0.15\) है। सप्रतिबंध प्रायिकता \(P(M_2 \mid D) = \frac{2}{5} = 0.40\) है। हमें \(P(D \mid M_3)\) ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(D\) चुने गए बल्ब के खराब होने की घटना है, तथा \(M_1, M_2, M_3\) क्रमशः इकाइयों \(M_1, M_2, M_3\) द्वारा निर्मित होने की घटनाएँ हैं, जो प्रतिदर्श समष्टि का विभाजन करती हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>संपूर्ण प्रायिकता प्रमेय से:<br/>\[P(D) = P(M_1 \cap D) + P(M_2 \cap D) + P(M_3 \cap D)\]<br/>तथा सप्रतिबंध प्रायिकता की परिभाषा से \(P(A \cap B) = P(A \mid B)P(B)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>निर्माण अनुपात \(2:2:1\) से:<br/>\[P(M_1) = \frac{2}{5} = 0.4, \quad P(M_2) = \frac{2}{5} = 0.4, \quad P(M_3) = \frac{1}{5} = 0.2\]<br/>संयुक्त प्रायिकताएँ ज्ञात करने पर:<br/>\[P(M_1 \cap D) = P(D \mid M_1)P(M_1) = 0.15 \times 0.4 = 0.06\]<br/>\[P(M_2 \cap D) = P(M_2 \mid D)P(D) = 0.40 \times 0.20 = 0.08\]<br/>संपूर्ण प्रायिकता प्रमेय का उपयोग करने पर:<br/>\[P(D) = 0.20 = 0.06 + 0.08 + P(M_3 \cap D) \implies P(M_3 \cap D) = 0.06\]<br/>अतः \(M_3\) से चुने गए बल्ब के खराब होने की प्रायिकता:<br/>\[P(D \mid M_3) = \frac{P(M_3 \cap D)}{P(M_3)} = \frac{0.06}{0.2} = 0.3\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच: \(0.4(0.15) + 0.4(0.20) + 0.2(0.30) = 0.06 + 0.08 + 0.06 = 0.20\), जो \(P(D)\) से मेल खाता है। अतः अभीष्ट प्रायिकता \(0.3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.3</text>
+      <tolerance>0.03</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q12 - Coplanar vectors and determinant condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the vectors</p>
+<p>\[\vec{x} = \hat{\imath} + 2\hat{\jmath} + 3\hat{k}, \quad \vec{y} = 2\hat{\imath} + 3\hat{\jmath} + \hat{k}, \quad \text{and} \quad \vec{z} = 3\hat{\imath} + \hat{\jmath} + 2\hat{k}.\]</p>
+<p>For two distinct positive real numbers \(\alpha\) and \(\beta\), define</p>
+<p>\[\vec{X} = \alpha \vec{x} + \beta \vec{y} - \vec{z}, \quad \vec{Y} = \alpha \vec{y} + \beta \vec{z} - \vec{x}, \quad \text{and} \quad \vec{Z} = \alpha \vec{z} + \beta \vec{x} - \vec{y}.\]</p>
+<p>If the vectors \(\vec{X}, \vec{Y},\) and \(\vec{Z}\) lie in a plane, then the value of \(\alpha + \beta - 3\) is ____.</p>
+<hr/>
+<p>सदिशों</p>
+<p>\[\vec{x} = \hat{\imath} + 2\hat{\jmath} + 3\hat{k}, \quad \vec{y} = 2\hat{\imath} + 3\hat{\jmath} + \hat{k}, \quad \text{तथा} \quad \vec{z} = 3\hat{\imath} + \hat{\jmath} + 2\hat{k}\]</p>
+<p>पर विचार कीजिए। दो भिन्न धनात्मक वास्तविक संख्याओं \(\alpha\) और \(\beta\) के लिए,</p>
+<p>\[\vec{X} = \alpha \vec{x} + \beta \vec{y} - \vec{z}, \quad \vec{Y} = \alpha \vec{y} + \beta \vec{z} - \vec{x}, \quad \text{तथा} \quad \vec{Z} = \alpha \vec{z} + \beta \vec{x} - \vec{y}\]</p>
+<p>परिभाषित कीजिए। यदि सदिश \(\vec{X}, \vec{Y},\) और \(\vec{Z}\) एक ही समतल में स्थित हैं, तो \(\alpha + \beta - 3\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The vectors are \(\vec{x} = \hat{\imath} + 2\hat{\jmath} + 3\hat{k}\), \(\vec{y} = 2\hat{\imath} + 3\hat{\jmath} + \hat{k}\), and \(\vec{z} = 3\hat{\imath} + \hat{\jmath} + 2\hat{k}\). The scalars \(\alpha, \beta > 0\) are distinct, and \(\vec{X}, \vec{Y}, \vec{Z}\) are coplanar.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>First check whether \(\vec{x}, \vec{y}, \vec{z}\) are linearly independent by computing their scalar triple product \([\vec{x}\ \vec{y}\ \vec{z}]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three linear combinations of three linearly independent vectors are coplanar if and only if the determinant of the coefficient matrix is zero. Also, \(\det\begin{pmatrix} a & b & c \\ c & a & b \\ b & c & a \end{pmatrix} = \frac{1}{2}(a + b + c)\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \([\vec{x}\ \vec{y}\ \vec{z}]\):<br/>\[[\vec{x}\ \vec{y}\ \vec{z}] = \begin{vmatrix} 1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 1 & 2 \end{vmatrix} = 1(6 - 1) - 2(4 - 3) + 3(2 - 9) = 5 - 2 - 21 = -18 \neq 0\]<br/>Thus, \(\vec{x}, \vec{y}, \vec{z}\) are non-coplanar (linearly independent).<br/>Since \(\vec{X}, \vec{Y}, \vec{Z}\) are coplanar, we must have:<br/>\[\begin{vmatrix} \alpha & \beta & -1 \\ -1 & \alpha & \beta \\ \beta & -1 & \alpha \end{vmatrix} = 0\]<br/>Expanding this circulant determinant gives:<br\[\frac{1}{2}(\alpha + \beta - 1)\left[(\alpha - \beta)^2 + (\beta + 1)^2 + (-1 - \alpha)^2\right] = 0\]<br/>Since \(\alpha\) and \(\beta\) are distinct positive real numbers, \((\alpha - \beta)^2 > 0\), so the bracketed factor is strictly positive.<br/>Therefore:<br/>\[\alpha + \beta - 1 = 0 \implies \alpha + \beta = 1\]<br/>Hence, \(\alpha + \beta - 3 = 1 - 3 = -2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(\vec{X} + \vec{Y} + \vec{Z} = (\alpha + \beta - 1)(\vec{x} + \vec{y} + \vec{z}) = \vec{0}\) when \(\alpha + \beta = 1\), confirming coplanarity. The value of \(\alpha + \beta - 3\) is \(-2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>सदिश \(\vec{x} = \hat{\imath} + 2\hat{\jmath} + 3\hat{k}\), \(\vec{y} = 2\hat{\imath} + 3\hat{\jmath} + \hat{k}\), तथा \(\vec{z} = 3\hat{\imath} + \hat{\jmath} + 2\hat{k}\) हैं। अदिश \(\alpha, \beta > 0\) भिन्न हैं, और \(\vec{X}, \vec{Y}, \vec{Z}\) समतलीय हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सर्वप्रथम अदिश त्रिक गुणनफल \([\vec{x}\ \vec{y}\ \vec{z}]\) की गणना करके जाँचते हैं कि \(\vec{x}, \vec{y}, \vec{z}\) रैखिकतः स्वतंत्र हैं या नहीं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>तीन रैखिकतः स्वतंत्र सदिशों के तीन रैखिक संचय समतलीय होते हैं यदि और केवल यदि गुणांक आव्यूह का सारणिक शून्य हो। साथ ही, \(\det\begin{pmatrix} a & b & c \\ c & a & b \\ b & c & a \end{pmatrix} = \frac{1}{2}(a + b + c)\left[(a - b)^2 + (b - c)^2 + (c - a)^2\right]\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\([\vec{x}\ \vec{y}\ \vec{z}]\) का मान ज्ञात करने पर:<br/>\[[\vec{x}\ \vec{y}\ \vec{z}] = \begin{vmatrix} 1 & 2 & 3 \\ 2 & 3 & 1 \\ 3 & 1 & 2 \end{vmatrix} = 1(6 - 1) - 2(4 - 3) + 3(2 - 9) = 5 - 2 - 21 = -18 \neq 0\]<br/>अतः \(\vec{x}, \vec{y}, \vec{z}\) असमतलीय (रैखिकतः स्वतंत्र) हैं।<br/>चूँकि \(\vec{X}, \vec{Y}, \vec{Z}\) समतलीय हैं, इसलिए:<br/>\[\begin{vmatrix} \alpha & \beta & -1 \\ -1 & \alpha & \beta \\ \beta & -1 & \alpha \end{vmatrix} = 0\]<br/>इस चक्रीय सारणिक का प्रसार करने पर:<br/>\[\frac{1}{2}(\alpha + \beta - 1)\left[(\alpha - \beta)^2 + (\beta + 1)^2 + (-1 - \alpha)^2\right] = 0\]<br/>चूँकि \(\alpha\) और \(\beta\) भिन्न धनात्मक वास्तविक संख्याएँ हैं, इसलिए \((\alpha - \beta)^2 > 0\) है, जिससे कोष्ठक वाला गुणनखंड सदैव धनात्मक है।<br/>अतः:<br/>\[\alpha + \beta - 1 = 0 \implies \alpha + \beta = 1\]<br/>इसलिए \(\alpha + \beta - 3 = 1 - 3 = -2\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जब \(\alpha + \beta = 1\), तब \(\vec{X} + \vec{Y} + \vec{Z} = (\alpha + \beta - 1)(\vec{x} + \vec{y} + \vec{z}) = \vec{0}\), जो समतलीयता की पुष्टि करता है। अतः \(\alpha + \beta - 3\) का मान \(-2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

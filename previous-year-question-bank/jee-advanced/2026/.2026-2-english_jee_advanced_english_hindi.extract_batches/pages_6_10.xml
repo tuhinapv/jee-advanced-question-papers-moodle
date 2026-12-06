@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q10 - Counting injective functions with restrictions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{N}\) denote the set of all positive integers. Consider the sets</p>
+\[A = \{1, 2, 3, 4, 5\} \quad \text{and} \quad B = \{1, 2, 3, 4, 5, 6, 7\}.\]
+<p>Let \(S\) be the set of all functions \(f: A \to B\) such that \(f(2) \neq 2\) and \(f(4) \neq 4\). Consider the set</p>
+\[T = \left\{f \in S : \text{there exists a function } g: B \to \mathbb{N} \text{ such that } g(f(x)) = 2^x \text{ for all } x \in A \right\}.\]
+<p>Then the number of elements in the set \(T\) is ____.</p><hr/><p>माना \(\mathbb{N}\) सभी धनात्मक पूर्णांकों के समुच्चय को निरूपित करता है। समुच्चयों</p>
+\[A = \{1, 2, 3, 4, 5\} \quad \text{और} \quad B = \{1, 2, 3, 4, 5, 6, 7\}\]
+<p>पर विचार कीजिए। माना \(S\) उन सभी फलनों \(f: A \to B\) का समुच्चय है इस प्रकार कि \(f(2) \neq 2\) और \(f(4) \neq 4\) है। समुच्चय</p>
+\[T = \left\{f \in S : \text{एक फलन } g: B \to \mathbb{N} \text{ का अस्तित्व है इस प्रकार कि सभी } x \in A \text{ के लिए } g(f(x)) = 2^x \right\}\]
+<p>पर विचार कीजिए। तब समुच्चय \(T\) में अवयवों की संख्या ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(A = \{1, 2, 3, 4, 5\}\), \(B = \{1, 2, 3, 4, 5, 6, 7\}\). Functions \(f \in S\) satisfy \(f(2) \neq 2\) and \(f(4) \neq 4\). Set \(T\) consists of those \(f \in S\) for which there exists \(g: B \to \mathbb{N}\) with \(g(f(x)) = 2^x\) for all \(x \in A\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard set-theoretic definitions of functions, injectivity, and inclusion-exclusion counting apply.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Left-invertibility condition: If \(g \circ f\) is injective, then \(f\) must be injective.<br/>2. Number of injective functions from a \(k\)-element set to an \(n\)-element set is \(^nP_k = \frac{n!}{(n-k)!}\).<br/>3. Principle of Inclusion-Exclusion for two properties \(P_1\) and \(P_2\): \(|U \setminus (P_1 \cup P_2)| = |U| - |P_1| - |P_2| + |P_1 \cap P_2|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(h(x) = 2^x\) is strictly increasing on \(A\), \(g(f(x)) = 2^x\) is an injective function. If \(f(x_1) = f(x_2)\) for some \(x_1, x_2 \in A\), then \(2^{x_1} = g(f(x_1)) = g(f(x_2)) = 2^{x_2}\), which implies \(x_1 = x_2\). Thus, \(f\) must be injective.<br/>Conversely, if \(f: A \to B\) is injective, we can define \(g: B \to \mathbb{N}\) by \(g(f(x)) = 2^x\) for \(x \in A\) and \(g(y) = 1\) for \(y \in B \setminus f(A)\). Hence, \(T\) is precisely the set of all injective functions \(f: A \to B\) satisfying \(f(2) \neq 2\) and \(f(4) \neq 4\).<br/><br/>Let \(U\) be the set of all injective functions from \(A\) to \(B\):<br/>\[|U| = {}^7P_5 = 7 \times 6 \times 5 \times 4 \times 3 = 2520.\]<br/>Let \(P_1\) be the subset of \(U\) where \(f(2) = 2\). The remaining \(4\) elements of \(A\) map injectively to the remaining \(6\) elements of \(B\):<br/>\[|P_1| = {}^6P_4 = 6 \times 5 \times 4 \times 3 = 360.\]<br/>Similarly, let \(P_2\) be the subset of \(U\) where \(f(4) = 4\):<br/>\[|P_2| = {}^6P_4 = 360.\]<br/>For \(P_1 \cap P_2\), both \(f(2) = 2\) and \(f(4) = 4\) hold, so the remaining \(3\) elements of \(A\) map injectively to the remaining \(5\) elements of \(B\):<br/>\[|P_1 \cap P_2| = {}^5P_3 = 5 \times 4 \times 3 = 60.\]<br/>By Inclusion-Exclusion:<br/>\[|T| = 2520 - 360 - 360 + 60 = 1860.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, casework on \(f(2)\): if \(f(2) = 4\) (\(1\) choice), \(f(4) \neq 4\) is automatic, giving \(6 \times 5 \times 4 \times 3 = 360\) functions; if \(f(2) \in \{1, 3, 5, 6, 7\}\) (\(5\) choices), \(f(4)\) has \(5\) choices (excluding \(4\) and \(f(2)\)), and the rest have \(5 \times 4 \times 3 = 60\) ways, giving \(5 \times 5 \times 60 = 1500\) functions. Total \(= 360 + 1500 = 1860\). Hence, the number of elements in \(T\) is \(1860\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(A = \{1, 2, 3, 4, 5\}\), \(B = \{1, 2, 3, 4, 5, 6, 7\}\)। फलन \(f \in S\) शर्तों \(f(2) \neq 2\) और \(f(4) \neq 4\) को संतुष्ट करते हैं। समुच्चय \(T\) में वे \(f \in S\) शामिल हैं जिनके लिए एक फलन \(g: B \to \mathbb{N}\) इस प्रकार मौजूद है कि सभी \(x \in A\) के लिए \(g(f(x)) = 2^x\) हो।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>फलनों, एकैकी (injective) फलनों और समावेशन-अपवर्जन (inclusion-exclusion) सिद्धांत की मानक परिभाषाएँ लागू होती हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. यदि \(g \circ f\) एकैकी है, तो \(f\) का एकैकी होना आवश्यक है।<br/>2. \(k\)-अवयवी समुच्चय से \(n\)-अवयवी समुच्चय में एकैकी फलनों की संख्या \({}^nP_k = \frac{n!}{(n-k)!}\) होती है।<br/>3. दो गुणों \(P_1\) और \(P_2\) के लिए समावेशन-अपवर्जन सिद्धांत: \(|U \setminus (P_1 \cup P_2)| = |U| - |P_1| - |P_2| + |P_1 \cap P_2|\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(h(x) = 2^x\), \(A\) पर पूर्णतः वर्धमान है, इसलिए \(g(f(x)) = 2^x\) एक एकैकी फलन है। यदि किन्हीं \(x_1, x_2 \in A\) के लिए \(f(x_1) = f(x_2)\) हो, तो \(2^{x_1} = g(f(x_1)) = g(f(x_2)) = 2^{x_2}\), जिससे \(x_1 = x_2\) प्राप्त होता है। अतः \(f\) को एकैकी होना चाहिए।<br/>विलोमतः, यदि \(f: A \to B\) एकैकी है, तो हम \(g: B \to \mathbb{N}\) को \(x \in A\) के लिए \(g(f(x)) = 2^x\) और \(y \in B \setminus f(A)\) के लिए \(g(y) = 1\) के रूप में परिभाषित कर सकते हैं। अतः \(T\) ठीक उन्हीं सभी एकैकी फलनों \(f: A \to B\) का समुच्चय है जो \(f(2) \neq 2\) और \(f(4) \neq 4\) को संतुष्ट करते हैं।<br/><br/>माना \(U\), \(A\) से \(B\) में सभी एकैकी फलनों का समुच्चय है:<br/>\[|U| = {}^7P_5 = 7 \times 6 \times 5 \times 4 \times 3 = 2520।\]<br/>माना \(P_1\), \(U\) का वह उपसमुच्चय है जहाँ \(f(2) = 2\) है। \(A\) के शेष \(4\) अवयव \(B\) के शेष \(6\) अवयवों पर एकैकी रूप से प्रतिचित्रित होते हैं:<br/>\[|P_1| = {}^6P_4 = 6 \times 5 \times 4 \times 3 = 360।\]<br/>इसी प्रकार, माना \(P_2\), \(U\) का वह उपसमुच्चय है जहाँ \(f(4) = 4\) है:<br/>\[|P_2| = {}^6P_4 = 360।\]<br/>\(P_1 \cap P_2\) के लिए \(f(2) = 2\) और \(f(4) = 4\) दोनों सत्य हैं, अतः \(A\) के शेष \(3\) अवयव \(B\) के शेष \(5\) अवयवों पर एकैकी रूप से प्रतिचित्रित होते हैं:<br/>\[|P_1 \cap P_2| = {}^5P_3 = 5 \times 4 \times 3 = 60।\]<br/>समावेशन-अपवर्जन सिद्धांत से:<br/>\[|T| = 2520 - 360 - 360 + 60 = 1860।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>वैकल्पिक रूप से \(f(2)\) पर स्थितियाँ लेने पर: यदि \(f(2) = 4\) (\(1\) विकल्प), तो \(f(4) \neq 4\) स्वतः संतुष्ट होता है, जिससे \(6 \times 5 \times 4 \times 3 = 360\) फलन मिलते हैं; यदि \(f(2) \in \{1, 3, 5, 6, 7\}\) (\(5\) विकल्प), तो \(f(4)\) के पास \(5\) विकल्प हैं (\(4\) और \(f(2)\) को छोड़कर), और शेष के लिए \(5 \times 4 \times 3 = 60\) तरीके हैं, जिससे \(5 \times 5 \times 60 = 1500\) फलन मिलते हैं। कुल \(= 360 + 1500 = 1860\)। अतः \(T\) में अवयवों की संख्या \(1860\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1860</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q11 - Mean of absolute difference of selected books</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A bookshelf contains 6 distinct books of Mathematics and 5 distinct books of Physics. From these 11 books, 6 books are chosen at random. Let \(X\) be the absolute value of the difference between the number of Mathematics books chosen and the number of Physics books chosen. If \(\alpha\) is the mean of the random variable \(X\), then the value of \(77\alpha\) is ____.</p><hr/><p>एक किताबों की अलमारी में गणित की 6 भिन्न पुस्तकें और भौतिक विज्ञान की 5 भिन्न पुस्तकें हैं। इन 11 पुस्तकों में से 6 पुस्तकें यादृच्छिक रूप से चुनी जाती हैं। माना \(X\) चुनी गई गणित की पुस्तकों की संख्या और चुनी गई भौतिक विज्ञान की पुस्तकों की संख्या के बीच के अंतर का निरपेक्ष मान है। यदि यादृच्छिक चर \(X\) का माध्य \(\alpha\) है, तो \(77\alpha\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total books \(= 11\) (\(6\) Mathematics, \(5\) Physics). Number of books chosen \(= 6\). Random variable \(X = |M - P|\), where \(M\) is the number of Mathematics books chosen and \(P = 6 - M\) is the number of Physics books chosen. \(\alpha = E[X]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(\binom{11}{6}\) selections are equally likely (hypergeometric distribution).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(P(M = m) = \frac{\binom{6}{m}\binom{5}{6-m}}{\binom{11}{6}}\) for \(1 \le m \le 6\).<br/>2. Expectation \(E[X] = \sum_{m=1}^{6} |2m - 6| P(M = m)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of ways to choose 6 books out of 11:<br/>\[\binom{11}{6} = \frac{11 \times 10 \times 9 \times 8 \times 7}{5 \times 4 \times 3 \times 2 \times 1} = 462.\]<br/>Since \(P = 6 - M\), we have \(X = |M - (6 - M)| = |2M - 6|\).<br/>Computing \(X \cdot \binom{6}{m}\binom{5}{6-m}\) for each possible value of \(m \in \{1, 2, 3, 4, 5, 6\}\):<br/>- \(m = 1\) (\(P = 5\)): \(X = |2 - 6| = 4\), ways \(= \binom{6}{1}\binom{5}{5} = 6 \times 1 = 6\), product \(= 4 \times 6 = 24\).<br/>- \(m = 2\) (\(P = 4\)): \(X = |4 - 6| = 2\), ways \(= \binom{6}{2}\binom{5}{4} = 15 \times 5 = 75\), product \(= 2 \times 75 = 150\).<br/>- \(m = 3\) (\(P = 3\)): \(X = |6 - 6| = 0\), ways \(= \binom{6}{3}\binom{5}{3} = 20 \times 10 = 200\), product \(= 0 \times 200 = 0\).<br/>- \(m = 4\) (\(P = 2\)): \(X = |8 - 6| = 2\), ways \(= \binom{6}{4}\binom{5}{2} = 15 \times 10 = 150\), product \(= 2 \times 150 = 300\).<br/>- \(m = 5\) (\(P = 1\)): \(X = |10 - 6| = 4\), ways \(= \binom{6}{5}\binom{5}{1} = 6 \times 5 = 30\), product \(= 4 \times 30 = 120\).<br/>- \(m = 6\) (\(P = 0\)): \(X = |12 - 6| = 6\), ways \(= \binom{6}{6}\binom{5}{0} = 1 \times 1 = 1\), product \(= 6 \times 1 = 6\).<br/><br/>Summing the products:<br/>\[\sum_{m=1}^{6} |2m - 6| \binom{6}{m}\binom{5}{6-m} = 24 + 150 + 0 + 300 + 120 + 6 = 600.\]<br/>Thus, the mean is:<br/>\[\alpha = E[X] = \frac{600}{462} = \frac{100}{77}.\]<br/>Therefore:<br/>\[77\alpha = 77 \times \frac{100}{77} = 100.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check sum of ways: \(6 + 75 + 200 + 150 + 30 + 1 = 462 = \binom{11}{6}\). Thus, the value of \(77\alpha\) is \(100\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>कुल पुस्तकें \(= 11\) (\(6\) गणित, \(5\) भौतिक विज्ञान)। चुनी गई पुस्तकों की संख्या \(= 6\)। यादृच्छिक चर \(X = |M - P|\), जहाँ \(M\) चुनी गई गणित की पुस्तकों की संख्या और \(P = 6 - M\) चुनी गई भौतिक विज्ञान की पुस्तकों की संख्या है। \(\alpha = E[X]\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी \(\binom{11}{6}\) चयन समसंभावी हैं (हाइपरज्यामितीय बंटन)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(1 \le m \le 6\) के लिए \(P(M = m) = \frac{\binom{6}{m}\binom{5}{6-m}}{\binom{11}{6}}\)।<br/>2. प्रत्याशा \(E[X] = \sum_{m=1}^{6} |2m - 6| P(M = m)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>11 में से 6 पुस्तकें चुनने के कुल तरीके:<br/>\[\binom{11}{6} = \frac{11 \times 10 \times 9 \times 8 \times 7}{5 \times 4 \times 3 \times 2 \times 1} = 462।\]<br/>चूँकि \(P = 6 - M\), इसलिए \(X = |M - (6 - M)| = |2M - 6|\) है।<br/>\(m \in \{1, 2, 3, 4, 5, 6\}\) के प्रत्येक मान के लिए \(X \cdot \binom{6}{m}\binom{5}{6-m}\) की गणना करने पर:<br/>- \(m = 1\) (\(P = 5\)): \(X = |2 - 6| = 4\), तरीके \(= \binom{6}{1}\binom{5}{5} = 6\), गुणनफल \(= 4 \times 6 = 24\)।<br/>- \(m = 2\) (\(P = 4\)): \(X = |4 - 6| = 2\), तरीके \(= \binom{6}{2}\binom{5}{4} = 15 \times 5 = 75\), गुणनफल \(= 2 \times 75 = 150\)।<br/>- \(m = 3\) (\(P = 3\)): \(X = |6 - 6| = 0\), तरीके \(= \binom{6}{3}\binom{5}{3} = 20 \times 10 = 200\), गुणनफल \(= 0 \times 200 = 0\)।<br/>- \(m = 4\) (\(P = 2\)): \(X = |8 - 6| = 2\), तरीके \(= \binom{6}{4}\binom{5}{2} = 15 \times 10 = 150\), गुणनफल \(= 2 \times 150 = 300\)।<br/>- \(m = 5\) (\(P = 1\)): \(X = |10 - 6| = 4\), तरीके \(= \binom{6}{5}\binom{5}{1} = 6 \times 5 = 30\), गुणनफल \(= 4 \times 30 = 120\)।<br/>- \(m = 6\) (\(P = 0\)): \(X = |12 - 6| = 6\), तरीके \(= \binom{6}{6}\binom{5}{0} = 1 \times 1 = 1\), गुणनफल \(= 6 \times 1 = 6\)।<br/><br/>गुणनफलों का योग:<br/>\[\sum_{m=1}^{6} |2m - 6| \binom{6}{m}\binom{5}{6-m} = 24 + 150 + 0 + 300 + 120 + 6 = 600।\]<br/>अतः माध्य है:<br/>\[\alpha = E[X] = \frac{600}{462} = \frac{100}{77}।\]<br/>इसलिए:<br/>\[77\alpha = 77 \times \frac{100}{77} = 100।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>तरीकों के योग की जाँच: \(6 + 75 + 200 + 150 + 30 + 1 = 462 = \binom{11}{6}\)। अतः \(77\alpha\) का मान \(100\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>100</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q12 - Finding remaining observations from mean and variance</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a data consisting of 10 observations \(x_{1}, x_{2}, \ldots, x_{10}\), whose mean is 5 and variance is 7. If the mean and the variance of the first 8 observations \(x_{1}, x_{2}, \ldots, x_{8}\) are 4 and 3.5, respectively, and \(x_{9} &lt; x_{10}\), then the value of \(3x_{9} + 2x_{10}\) is ____.</p><hr/><p>10 प्रेक्षणों \(x_{1}, x_{2}, \ldots, x_{10}\) वाले एक आँकड़े पर विचार कीजिए, जिसका माध्य 5 और प्रसरण 7 है। यदि प्रथम 8 प्रेक्षणों \(x_{1}, x_{2}, \ldots, x_{8}\) का माध्य और प्रसरण क्रमशः 4 और 3.5 है, तथा \(x_{9} &lt; x_{10}\) है, तो \(3x_{9} + 2x_{10}\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(n = 10\) observations \(x_1, \dots, x_{10}\): mean \(\bar{x}_{10} = 5\), variance \(\sigma_{10}^2 = 7\). For the first \(8\) observations \(x_1, \dots, x_8\): mean \(\bar{x}_8 = 4\), variance \(\sigma_8^2 = 3.5\). Also \(x_9 &lt; x_{10}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Population variance formula \(\sigma^2 = \frac{1}{n}\sum_{i=1}^n x_i^2 - (\bar{x})^2\) is used.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sum_{i=1}^n x_i = n\bar{x}\).<br/>2. \(\sum_{i=1}^n x_i^2 = n(\sigma^2 + \bar{x}^2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For all 10 observations:<br/>\[\sum_{i=1}^{10} x_i = 10 \times 5 = 50,\]<br/>\[\sum_{i=1}^{10} x_i^2 = 10(7 + 5^2) = 10(32) = 320.\]<br/>For the first 8 observations:<br/>\[\sum_{i=1}^{8} x_i = 8 \times 4 = 32,\]<br/>\[\sum_{i=1}^{8} x_i^2 = 8(3.5 + 4^2) = 8(19.5) = 156.\]<br/>Subtracting to find the sum and sum of squares of \(x_9\) and \(x_{10}\):<br/>\[x_9 + x_{10} = 50 - 32 = 18,\]<br/>\[x_9^2 + x_{10}^2 = 320 - 156 = 164.\]<br/>Using \((x_9 + x_{10})^2 = x_9^2 + x_{10}^2 + 2x_9 x_{10}\):<br/>\[18^2 = 164 + 2x_9 x_{10} \implies 324 - 164 = 2x_9 x_{10} \implies x_9 x_{10} = 80.\]<br/>Thus, \(x_9\) and \(x_{10}\) are the roots of \(t^2 - 18t + 80 = 0\):<br/>\[(t - 8)(t - 10) = 0 \implies t = 8, 10.\]<br/>Since \(x_9 &lt; x_{10}\), we have \(x_9 = 8\) and \(x_{10} = 10\).<br/>Therefore:<br/>\[3x_9 + 2x_{10} = 3(8) + 2(10) = 24 + 20 = 44.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verify: \(8 + 10 = 18\), \(8^2 + 10^2 = 64 + 100 = 164\), and \(8 &lt; 10\). Hence, the value of \(3x_9 + 2x_{10}\) is \(44\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(n = 10\) प्रेक्षणों \(x_1, \dots, x_{10}\) के लिए: माध्य \(\bar{x}_{10} = 5\), प्रसरण \(\sigma_{10}^2 = 7\)। प्रथम \(8\) प्रेक्षणों \(x_1, \dots, x_8\) के लिए: माध्य \(\bar{x}_8 = 4\), प्रसरण \(\sigma_8^2 = 3.5\)। साथ ही \(x_9 &lt; x_{10}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रसरण का मानक सूत्र \(\sigma^2 = \frac{1}{n}\sum_{i=1}^n x_i^2 - (\bar{x})^2\) उपयोग किया गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\sum_{i=1}^n x_i = n\bar{x}\)।<br/>2. \(\sum_{i=1}^n x_i^2 = n(\sigma^2 + \bar{x}^2)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सभी 10 प्रेक्षणों के लिए:<br/>\[\sum_{i=1}^{10} x_i = 10 \times 5 = 50,\]<br/>\[\sum_{i=1}^{10} x_i^2 = 10(7 + 5^2) = 10(32) = 320।\]<br/>प्रथम 8 प्रेक्षणों के लिए:<br/>\[\sum_{i=1}^{8} x_i = 8 \times 4 = 32,\]<br/>\[\sum_{i=1}^{8} x_i^2 = 8(3.5 + 4^2) = 8(19.5) = 156।\]<br/>\(x_9\) और \(x_{10}\) का योग तथा वर्गों का योग निकालने के लिए घटाने पर:<br/>\[x_9 + x_{10} = 50 - 32 = 18,\]<br/>\[x_9^2 + x_{10}^2 = 320 - 156 = 164।\]<br/>\((x_9 + x_{10})^2 = x_9^2 + x_{10}^2 + 2x_9 x_{10}\) का उपयोग करने पर:<br/>\[18^2 = 164 + 2x_9 x_{10} \implies 324 - 164 = 2x_9 x_{10} \implies x_9 x_{10} = 80।\]<br/>अतः \(x_9\) और \(x_{10}\) समीकरण \(t^2 - 18t + 80 = 0\) के मूल हैं:<br/>\[(t - 8)(t - 10) = 0 \implies t = 8, 10।\]<br/>चूँकि \(x_9 &lt; x_{10}\), इसलिए \(x_9 = 8\) और \(x_{10} = 10\) है।<br/>इसलिए:<br/>\[3x_9 + 2x_{10} = 3(8) + 2(10) = 24 + 20 = 44।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच: \(8 + 10 = 18\), \(8^2 + 10^2 = 64 + 100 = 164\), और \(8 &lt; 10\)। अतः \(3x_9 + 2x_{10}\) का मान \(44\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>44</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:statistics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q13 - Distance between intersections of hyperbola and parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipse \(E\) given by \(\frac{x^2}{18} + \frac{y^2}{12} = 1\). Let \(H\) be the hyperbola whose eccentricity is the reciprocal of the eccentricity of \(E\) and whose foci are the same as that of \(E\). Let \(P\) and \(Q\) be the points of intersection of \(H\) and the parabola \(\sqrt{5} y = x^2\) in the first quadrant. Let \(d\) be the distance between \(P\) and \(Q\).</p>
+<p>If \(a\) and \(b\) are the integers such that \(d^2 = a + b\sqrt{5}\), then the value of \(a - b\) is ____.</p><hr/><p>\(\frac{x^2}{18} + \frac{y^2}{12} = 1\) द्वारा दिए गए दीर्घवृत्त \(E\) पर विचार कीजिए। माना \(H\) एक अतिपरवलय है जिसकी उत्केंद्रता, \(E\) की उत्केंद्रता की व्युत्क्रम है और जिसकी नाभियाँ \(E\) की नाभियों के समान हैं। माना \(P\) और \(Q\) प्रथम चतुर्थांश में \(H\) और परवलय \(\sqrt{5} y = x^2\) के प्रतिच्छेदन बिंदु हैं। माना \(P\) और \(Q\) के बीच की दूरी \(d\) है।</p>
+<p>यदि \(a\) और \(b\) ऐसे पूर्णांक हैं कि \(d^2 = a + b\sqrt{5}\) है, तो \(a - b\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse \(E: \frac{x^2}{18} + \frac{y^2}{12} = 1\). Hyperbola \(H\) has \(e_H = \frac{1}{e_E}\) and the same foci as \(E\). Parabola: \(\sqrt{5}y = x^2\). \(P\) and \(Q\) are their intersections in the first quadrant (\(x &gt; 0, y &gt; 0\)), and \(d = |PQ|\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard conics centered at the origin with foci on the \(x\)-axis. In the first quadrant, \(x &gt; 0\) and \(y &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For ellipse \(\frac{x^2}{a_E^2} + \frac{y^2}{b_E^2} = 1\) (\(a_E &gt; b_E\)): \(e_E = \sqrt{1 - \frac{b_E^2}{a_E^2}}\), foci \(= (\pm a_E e_E, 0)\).<br/>2. For hyperbola \(\frac{x^2}{a_H^2} - \frac{y^2}{b_H^2} = 1\): foci \(= (\pm a_H e_H, 0)\) and \(b_H^2 = a_H^2(e_H^2 - 1)\).<br/>3. Distance formula: \(d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For ellipse \(E\): \(a_E^2 = 18\), \(b_E^2 = 12\).<br/>\[e_E = \sqrt{1 - \frac{12}{18}} = \sqrt{\frac{1}{3}} = \frac{1}{\sqrt{3}}.\]<br/>Foci of \(E\) are \((\pm \sqrt{18} \cdot \frac{1}{\sqrt{3}}, 0) = (\pm \sqrt{6}, 0)\).<br/><br/>For hyperbola \(H\): \(e_H = \frac{1}{e_E} = \sqrt{3}\), and foci are \((\pm \sqrt{6}, 0)\).<br/>Thus, \(a_H e_H = \sqrt{6} \implies a_H \sqrt{3} = \sqrt{6} \implies a_H^2 = 2\).<br/>Then \(b_H^2 = a_H^2(e_H^2 - 1) = 2(3 - 1) = 4\).<br/>So the equation of \(H\) is:<br/>\[\frac{x^2}{2} - \frac{y^2}{4} = 1 \implies 2x^2 - y^2 = 4.\]<br/><br/>Substituting \(x^2 = \sqrt{5}y\) from the parabola into \(H\):<br/>\[2\sqrt{5}y - y^2 = 4 \implies y^2 - 2\sqrt{5}y + 4 = 0.\]<br/>Solving for \(y\):<br/>\[y = \frac{2\sqrt{5} \pm \sqrt{20 - 16}}{2} = \sqrt{5} \pm 1.\]<br/>Let \(P(x_1, y_1)\) and \(Q(x_2, y_2)\) have \(y_1 = \sqrt{5} - 1 &gt; 0\) and \(y_2 = \sqrt{5} + 1 &gt; 0\).<br/>Then:<br/>\[x_1^2 = \sqrt{5}(\sqrt{5} - 1) = 5 - \sqrt{5}, \quad x_2^2 = \sqrt{5}(\sqrt{5} + 1) = 5 + \sqrt{5}.\]<br/>Since \(x_1, x_2 &gt; 0\):<br/>\[(x_2 - x_1)^2 = x_2^2 + x_1^2 - 2\sqrt{x_1^2 x_2^2} = (5 + \sqrt{5}) + (5 - \sqrt{5}) - 2\sqrt{25 - 5} = 10 - 2\sqrt{20} = 10 - 4\sqrt{5}.\]<br/>Also:<br/>\[(y_2 - y_1)^2 = ((\sqrt{5} + 1) - (\sqrt{5} - 1))^2 = 2^2 = 4.\]<br/>Therefore:<br/>\[d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2 = (10 - 4\sqrt{5}) + 4 = 14 - 4\sqrt{5}.\]<br/>Comparing with \(d^2 = a + b\sqrt{5}\) (\(a, b \in \mathbb{Z}\)), we get \(a = 14\) and \(b = -4\).<br/>Hence, \(a - b = 14 - (-4) = 18\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Check \(14 - 4\sqrt{5} &gt; 0\): \(14^2 = 196 &gt; 80 = (4\sqrt{5})^2\), which is positive. Thus, \(a - b = 18\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त \(E: \frac{x^2}{18} + \frac{y^2}{12} = 1\)। अतिपरवलय \(H\) की उत्केंद्रता \(e_H = \frac{1}{e_E}\) है और इसकी नाभियाँ \(E\) के समान हैं। परवलय: \(\sqrt{5}y = x^2\)। \(P\) और \(Q\) प्रथम चतुर्थांश (\(x &gt; 0, y &gt; 0\)) में इनके प्रतिच्छेदन बिंदु हैं, तथा \(d = |PQ|\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मूल बिंदु पर केंद्रित मानक शांकव जिनकी नाभियाँ \(x\)-अक्ष पर हैं। प्रथम चतुर्थांश में \(x &gt; 0\) और \(y &gt; 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. दीर्घवृत्त \(\frac{x^2}{a_E^2} + \frac{y^2}{b_E^2} = 1\) (\(a_E &gt; b_E\)) के लिए: \(e_E = \sqrt{1 - \frac{b_E^2}{a_E^2}}\), नाभियाँ \(= (\pm a_E e_E, 0)\)।<br/>2. अतिपरवलय \(\frac{x^2}{a_H^2} - \frac{y^2}{b_H^2} = 1\) के लिए: नाभियाँ \(= (\pm a_H e_H, 0)\) और \(b_H^2 = a_H^2(e_H^2 - 1)\)।<br/>3. दूरी सूत्र: \(d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दीर्घवृत्त \(E\) के लिए: \(a_E^2 = 18\), \(b_E^2 = 12\)।<br/>\[e_E = \sqrt{1 - \frac{12}{18}} = \sqrt{\frac{1}{3}} = \frac{1}{\sqrt{3}}।\]<br/>\(E\) की नाभियाँ \((\pm \sqrt{18} \cdot \frac{1}{\sqrt{3}}, 0) = (\pm \sqrt{6}, 0)\) हैं।<br/><br/>अतिपरवलय \(H\) के लिए: \(e_H = \frac{1}{e_E} = \sqrt{3}\), और नाभियाँ \((\pm \sqrt{6}, 0)\) हैं।<br/>अतः \(a_H e_H = \sqrt{6} \implies a_H \sqrt{3} = \sqrt{6} \implies a_H^2 = 2\)।<br/>तब \(b_H^2 = a_H^2(e_H^2 - 1) = 2(3 - 1) = 4\)।<br/>अतः \(H\) का समीकरण है:<br/>\[\frac{x^2}{2} - \frac{y^2}{4} = 1 \implies 2x^2 - y^2 = 4।\]<br/><br/>परवलय से \(x^2 = \sqrt{5}y\) को \(H\) में रखने पर:<br/>\[2\sqrt{5}y - y^2 = 4 \implies y^2 - 2\sqrt{5}y + 4 = 0।\]<br/>\(y\) के लिए हल करने पर:<br/>\[y = \frac{2\sqrt{5} \pm \sqrt{20 - 16}}{2} = \sqrt{5} \pm 1।\]<br/>माना \(P(x_1, y_1)\) और \(Q(x_2, y_2)\) में \(y_1 = \sqrt{5} - 1 &gt; 0\) और \(y_2 = \sqrt{5} + 1 &gt; 0\) हैं।<br/>तब:<br/>\[x_1^2 = \sqrt{5}(\sqrt{5} - 1) = 5 - \sqrt{5}, \quad x_2^2 = \sqrt{5}(\sqrt{5} + 1) = 5 + \sqrt{5}।\]<br/>चूँकि \(x_1, x_2 &gt; 0\):<br/>\[(x_2 - x_1)^2 = x_2^2 + x_1^2 - 2\sqrt{x_1^2 x_2^2} = (5 + \sqrt{5}) + (5 - \sqrt{5}) - 2\sqrt{25 - 5} = 10 - 2\sqrt{20} = 10 - 4\sqrt{5}।\]<br/>साथ ही:<br/>\[(y_2 - y_1)^2 = ((\sqrt{5} + 1) - (\sqrt{5} - 1))^2 = 2^2 = 4।\]<br/>इसलिए:<br/>\[d^2 = (x_2 - x_1)^2 + (y_2 - y_1)^2 = (10 - 4\sqrt{5}) + 4 = 14 - 4\sqrt{5}।\]<br/>\(d^2 = a + b\sqrt{5}\) (\(a, b \in \mathbb{Z}\)) से तुलना करने पर \(a = 14\) और \(b = -4\) प्राप्त होता है।<br/>अतः \(a - b = 14 - (-4) = 18\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(14 - 4\sqrt{5} &gt; 0\) की जाँच: \(14^2 = 196 &gt; 80 = (4\sqrt{5})^2\), जो धनात्मक है। अतः \(a - b = 18\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION3_Q14 - Counting points of discontinuity with greatest integer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a real number \(\alpha\), let \([\alpha]\) denote the greatest integer less than or equal to \(\alpha\). For a finite set \(S\), let \(|S|\) denote the number of elements in the set \(S\).</p>
+<p>Consider the functions \(f: (-3, 3) \to (-\infty, \infty)\) and \(g: (-3, 3) \to (-\infty, \infty)\) defined by</p>
+\[f(x) = [x^3] \log_e(1 + \sin^2(\pi(x - [x])))\]
+<p>and</p>
+\[g(x) = x^3 \sin^2(\pi \log_e(1 + x - [x])).\]
+<p>Let</p>
+\[A = \{x \in (-3, 3) : f \text{ is discontinuous at } x\}\]
+<p>and</p>
+\[B = \{x \in (-3, 3) : g \text{ is discontinuous at } x\}.\]
+<p>Then the value of \(|A| + 2|B| - |A \cap B|\) is ____.</p><hr/><p>किसी वास्तविक संख्या \(\alpha\) के लिए, माना \([\alpha]\), \(\alpha\) से कम या बराबर महत्तम पूर्णांक को निरूपित करता है। किसी परिमित समुच्चय \(S\) के लिए, माना \(|S|\) समुच्चय \(S\) में अवयवों की संख्या को निरूपित करता है।</p>
+<p>फलनों \(f: (-3, 3) \to (-\infty, \infty)\) और \(g: (-3, 3) \to (-\infty, \infty)\) पर विचार कीजिए जो</p>
+\[f(x) = [x^3] \log_e(1 + \sin^2(\pi(x - [x])))\]
+<p>और</p>
+\[g(x) = x^3 \sin^2(\pi \log_e(1 + x - [x]))\]
+<p>द्वारा परिभाषित हैं। माना</p>
+\[A = \{x \in (-3, 3) : f, \, x \text{ पर असंतत है}\}\]
+<p>और</p>
+\[B = \{x \in (-3, 3) : g, \, x \text{ पर असंतत है}\}\]
+<p>है। तब \(|A| + 2|B| - |A \cap B|\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f, g: (-3, 3) \to \mathbb{R}\) with \(f(x) = [x^3]\log_e(1 + \sin^2(\pi(x - [x])))\) and \(g(x) = x^3\sin^2(\pi\log_e(1 + x - [x]))\). \(A\) and \(B\) are the sets of discontinuity points of \(f\) and \(g\) in \((-3, 3)\), respectively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\([\alpha]\) is the greatest integer function, which has jump discontinuities at every integer \(\alpha \in \mathbb{Z}\). Let \(\{x\} = x - [x] \in [0, 1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sin^2(\pi(x - [x])) = \sin^2(\pi x)\) because \([x] \in \mathbb{Z}\) and \(\sin(\theta - k\pi) = (-1)^k\sin\theta\).<br/>2. A product \(u(x)v(x)\) where \(u\) has a jump discontinuity at \(x_0\) and \(v\) is continuous at \(x_0\) is continuous at \(x_0\) if and only if \(v(x_0) = 0\).<br/>3. A function is continuous at \(x_0\) iff \(\lim_{x \to x_0^-} h(x) = \lim_{x \to x_0^+} h(x) = h(x_0)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Analysis of \(f(x)\):</strong><br/>Using \(\sin^2(\pi(x - [x])) = \sin^2(\pi x)\), we write:<br/>\[f(x) = [x^3] \log_e(1 + \sin^2(\pi x)).\]<br/>Here, \(v(x) = \log_e(1 + \sin^2(\pi x))\) is continuous everywhere on \((-3, 3)\), and \(v(x) = 0\) if and only if \(\sin(\pi x) = 0\), i.e., \(x \in \mathbb{Z}\).<br/>Meanwhile, \([x^3]\) is discontinuous precisely when \(x^3 \in \mathbb{Z}\). For \(x \in (-3, 3)\), we have \(x^3 \in (-27, 27)\), so \(x^3 = k\) for integers \(k \in \{-26, -25, \dots, 25, 26\}\). This gives \(26 - (-26) + 1 = 53\) candidate points \(x = k^{1/3}\).<br/>- If \(x \in \mathbb{Z} \cap (-3, 3) = \{-2, -1, 0, 1, 2\}\) (5 points), then \(v(x) = 0\), and since \([x^3]\) is bounded near \(x\), both one-sided limits of \(f\) equal \(0 = f(x)\). Thus \(f\) is continuous at all 5 integers.<br/>- If \(x = k^{1/3} \notin \mathbb{Z}\), then \(v(x) &gt; 0\), so the jump discontinuity of \([x^3]\) makes \(f\) discontinuous at \(x\).<br/>Hence, \(|A| = 53 - 5 = 48\).<br/><br/><strong>Analysis of \(g(x)\):</strong><br/>\(g(x) = x^3 \sin^2(\pi\log_e(1 + \{x\}))\).<br/>For non-integers \(x \in (-3, 3) \setminus \mathbb{Z}\), \(\{x\}\) is continuous, so \(g(x)\) is continuous.<br/>At an integer \(m \in \{-2, -1, 0, 1, 2\}\):<br/>- As \(x \to m^+\), \(\{x\} \to 0^+\), so \(\log_e(1 + \{x\}) \to 0\), giving \(\lim_{x \to m^+} g(x) = m^3 \sin^2(0) = 0 = g(m)\).<br/>- As \(x \to m^-\), \(\{x\} \to 1^-\), so \(\log_e(1 + \{x\}) \to \log_e 2\), giving \(\lim_{x \to m^-} g(x) = m^3 \sin^2(\pi \log_e 2)\).<br/>Since \(1 &lt; 2 &lt; e\), we have \(0 &lt; \pi\log_e 2 &lt; \pi\), so \(\sin^2(\pi\log_e 2) \neq 0\).<br/>Therefore, \(\lim_{x \to m^-} g(x) = 0\) if and only if \(m = 0\).<br/>Thus, \(g\) is continuous at \(0\) and discontinuous at \(B = \{-2, -1, 1, 2\}\), giving \(|B| = 4\).<br/><br/><strong>Intersection \(A \cap B\):</strong><br/>Since \(A\) contains no integers and \(B \subset \mathbb{Z}\), we have \(A \cap B = \emptyset\), so \(|A \cap B| = 0\).<br/><br/>Therefore:<br/>\[|A| + 2|B| - |A \cap B| = 48 + 2(4) - 0 = 56.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All boundary and integer points in \((-3, 3)\) are accounted for. Hence, the value of \(|A| + 2|B| - |A \cap B|\) is \(56\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f, g: (-3, 3) \to \mathbb{R}\) जहाँ \(f(x) = [x^3]\log_e(1 + \sin^2(\pi(x - [x])))\) और \(g(x) = x^3\sin^2(\pi\log_e(1 + x - [x]))\) है। \(A\) और \(B\) क्रमशः \((-3, 3)\) में \(f\) और \(g\) के असांतत्य बिंदुओं के समुच्चय हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\([\alpha]\) महत्तम पूर्णांक फलन है, जिसमें प्रत्येक पूर्णांक \(\alpha \in \mathbb{Z}\) पर प्लुति असांतत्य (jump discontinuity) होता है। माना \(\{x\} = x - [x] \in [0, 1)\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\sin^2(\pi(x - [x])) = \sin^2(\pi x)\) क्योंकि \([x] \in \mathbb{Z}\) और \(\sin(\theta - k\pi) = (-1)^k\sin\theta\)।<br/>2. एक गुणनफल \(u(x)v(x)\) जहाँ \(u\) में \(x_0\) पर प्लुति असांतत्य है और \(v\), \(x_0\) पर संतत है, \(x_0\) पर संतत होता है यदि और केवल यदि \(v(x_0) = 0\) हो।<br/>3. कोई फलन \(x_0\) पर संतत होता है यदि \(\lim_{x \to x_0^-} h(x) = \lim_{x \to x_0^+} h(x) = h(x_0)\) हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>\(f(x)\) का विश्लेषण:</strong><br/>\(\sin^2(\pi(x - [x])) = \sin^2(\pi x)\) का उपयोग करने पर:<br/>\[f(x) = [x^3] \log_e(1 + \sin^2(\pi x))।\]<br/>यहाँ \(v(x) = \log_e(1 + \sin^2(\pi x))\), \((-3, 3)\) पर सर्वत्र संतत है, और \(v(x) = 0\) होता है यदि और केवल यदि \(\sin(\pi x) = 0\), अर्थात् \(x \in \mathbb{Z}\)।<br/>वहीं \([x^3]\) ठीक तब असंतत होता है जब \(x^3 \in \mathbb{Z}\)। \(x \in (-3, 3)\) के लिए \(x^3 \in (-27, 27)\), अतः पूर्णांक \(k \in \{-26, -25, \dots, 25, 26\}\) के लिए \(x^3 = k\)। इससे \(26 - (-26) + 1 = 53\) संभावित बिंदु \(x = k^{1/3}\) मिलते हैं।<br/>- यदि \(x \in \mathbb{Z} \cap (-3, 3) = \{-2, -1, 0, 1, 2\}\) (5 बिंदु), तो \(v(x) = 0\) है, और चूँकि \(x\) के निकट \([x^3]\) परिबद्ध है, इसलिए \(f\) की दोनों एक-पक्षीय सीमाएँ \(0 = f(x)\) के बराबर हैं। अतः \(f\) सभी 5 पूर्णांकों पर संतत है।<br/>- यदि \(x = k^{1/3} \notin \mathbb{Z}\), तो \(v(x) &gt; 0\) है, अतः \([x^3]\) का प्लुति असांतत्य \(f\) को \(x\) पर असंतत बनाता है।<br/>इसलिए \(|A| = 53 - 5 = 48\) है।<br/><br/><strong>\(g(x)\) का विश्लेषण:</strong><br/>\(g(x) = x^3 \sin^2(\pi\log_e(1 + \{x\}))\)।<br/>अपूर्णांक \(x \in (-3, 3) \setminus \mathbb{Z}\) के लिए \(\{x\}\) संतत है, अतः \(g(x)\) संतत है।<br/>पूर्णांक \(m \in \{-2, -1, 0, 1, 2\}\) पर:<br/>- जब \(x \to m^+\), \(\{x\} \to 0^+\), अतः \(\log_e(1 + \{x\}) \to 0\), जिससे \(\lim_{x \to m^+} g(x) = m^3 \sin^2(0) = 0 = g(m)\)।<br/>- जब \(x \to m^-\), \(\{x\} \to 1^-\), अतः \(\log_e(1 + \{x\}) \to \log_e 2\), जिससे \(\lim_{x \to m^-} g(x) = m^3 \sin^2(\pi \log_e 2)\)।<br/>चूँकि \(1 &lt; 2 &lt; e\), इसलिए \(0 &lt; \pi\log_e 2 &lt; \pi\), अतः \(\sin^2(\pi\log_e 2) \neq 0\)।<br/>इसलिए \(\lim_{x \to m^-} g(x) = 0\) केवल \(m = 0\) पर होता है।<br/>अतः \(g\), \(0\) पर संतत है और \(B = \{-2, -1, 1, 2\}\) पर असंतत है, जिससे \(|B| = 4\) मिलता है।<br/><br/><strong>सर्वनिष्ठ \(A \cap B\):</strong><br/>चूँकि \(A\) में कोई पूर्णांक नहीं है और \(B \subset \mathbb{Z}\), इसलिए \(A \cap B = \emptyset\), अतः \(|A \cap B| = 0\)।<br/><br/>इसलिए:<br/>\[|A| + 2|B| - |A \cap B| = 48 + 2(4) - 0 = 56।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\((-3, 3)\) में सभी पूर्णांक और अपूर्णांक बिंदुओं की जाँच कर ली गई है। अतः \(|A| + 2|B| - |A \cap B|\) का मान \(56\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>56</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q15 - Number of intersection points of exponential trigonometric curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the curve \(C_1\) given by</p>
+\[y = e^{-x} \quad \text{for } x \in [0, 10\pi],\]
+<p>and the curve \(C_2\) given by</p>
+\[y = e^{-x} (\sin x + \cos x) \quad \text{for } x \in [0, 10\pi].\]
+<p>Let \(n\) be the total number of points of intersection of the curves \(C_1\) and \(C_2\). Suppose that \(\alpha_1, \alpha_2, \ldots, \alpha_n \in [0, 10\pi]\) are the \(x\)-coordinates of the points of intersection of the curves \(C_1\) and \(C_2\) such that \(\alpha_1 &lt; \alpha_2 &lt; \dots &lt; \alpha_n\).</p>
+<p>The value of \(n\) is ____.</p><hr/><p>\(x \in [0, 10\pi]\) के लिए \(y = e^{-x}\) द्वारा दिए गए वक्र \(C_1\) और \(x \in [0, 10\pi]\) के लिए \(y = e^{-x}(\sin x + \cos x)\) द्वारा दिए गए वक्र \(C_2\) पर विचार कीजिए। माना \(n\) वक्रों \(C_1\) और \(C_2\) के प्रतिच्छेदन बिंदुओं की कुल संख्या है। मान लीजिए कि \(\alpha_1, \alpha_2, \ldots, \alpha_n \in [0, 10\pi]\) वक्रों \(C_1\) और \(C_2\) के प्रतिच्छेदन बिंदुओं के \(x\)-निर्देशांक हैं इस प्रकार कि \(\alpha_1 &lt; \alpha_2 &lt; \dots &lt; \alpha_n\) है।</p>
+<p>\(n\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(C_1: y = e^{-x}\) and \(C_2: y = e^{-x}(\sin x + \cos x)\) for \(x \in [0, 10\pi]\). \(n\) is the number of intersection points.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{-x} &gt; 0\) for all \(x \in [0, 10\pi]\), we can divide both sides of the intersection equation by \(e^{-x}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\).<br/>2. General solution of \(\sin\theta = \sin\alpha\) is \(\theta = 2k\pi + \alpha\) or \(\theta = 2k\pi + \pi - \alpha\), \(k \in \mathbb{Z}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At points of intersection:<br/>\[e^{-x} = e^{-x}(\sin x + \cos x) \implies \sin x + \cos x = 1.\]<br/>Writing \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\):<br/>\[\sin\left(x + \frac{\pi}{4}\right) = \frac{1}{\sqrt{2}} = \sin\left(\frac{\pi}{4}\right).\]<br/>Thus, either:<br/>1. \(x + \frac{\pi}{4} = 2k\pi + \frac{\pi}{4} \implies x = 2k\pi\), or<br/>2. \(x + \frac{\pi}{4} = 2k\pi + \frac{3\pi}{4} \implies x = 2k\pi + \frac{\pi}{2}\).<br/><br/>Counting solutions in \([0, 10\pi]\):<br/>- From \(x = 2k\pi\): \(k = 0, 1, 2, 3, 4, 5\) give \(0, 2\pi, 4\pi, 6\pi, 8\pi, 10\pi\) (\(6\) solutions).<br/>- From \(x = 2k\pi + \frac{\pi}{2}\): \(k = 0, 1, 2, 3, 4\) give \(\frac{\pi}{2}, \frac{5\pi}{2}, \frac{9\pi}{2}, \frac{13\pi}{2}, \frac{17\pi}{2}\) (\(5\) solutions).<br/><br/>All 11 values are distinct. Therefore, \(n = 6 + 5 = 11\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In each \(2\pi\) period \([2k\pi, 2(k+1)\pi)\), there are 2 intersections (\(2k\pi\) and \(2k\pi + \frac{\pi}{2}\)). Across 5 full periods \([0, 10\pi)\), there are \(5 \times 2 = 10\) intersections, plus the endpoint \(x = 10\pi\), totaling \(11\). Hence, \(n = 11\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(x \in [0, 10\pi]\) के लिए \(C_1: y = e^{-x}\) और \(C_2: y = e^{-x}(\sin x + \cos x)\) है। \(n\) प्रतिच्छेदन बिंदुओं की संख्या है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि सभी \(x \in [0, 10\pi]\) के लिए \(e^{-x} &gt; 0\) है, हम प्रतिच्छेदन समीकरण के दोनों पक्षों को \(e^{-x}\) से भाग दे सकते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\)।<br/>2. \(\sin\theta = \sin\alpha\) का व्यापक हल \(\theta = 2k\pi + \alpha\) या \(\theta = 2k\pi + \pi - \alpha\), \(k \in \mathbb{Z}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रतिच्छेदन बिंदुओं पर:<br/>\[e^{-x} = e^{-x}(\sin x + \cos x) \implies \sin x + \cos x = 1।\]<br/>\(\sin x + \cos x = \sqrt{2}\sin\left(x + \frac{\pi}{4}\right)\) लिखने पर:<br/>\[\sin\left(x + \frac{\pi}{4}\right) = \frac{1}{\sqrt{2}} = \sin\left(\frac{\pi}{4}\right)।\]<br/>अतः या तो:<br/>1. \(x + \frac{\pi}{4} = 2k\pi + \frac{\pi}{4} \implies x = 2k\pi\), या<br/>2. \(x + \frac{\pi}{4} = 2k\pi + \frac{3\pi}{4} \implies x = 2k\pi + \frac{\pi}{2}\)।<br/><br/>\([0, 10\pi]\) में हलों की गिनती करने पर:<br/>- \(x = 2k\pi\) से: \(k = 0, 1, 2, 3, 4, 5\) से \(0, 2\pi, 4\pi, 6\pi, 8\pi, 10\pi\) (\(6\) हल) प्राप्त होते हैं।<br/>- \(x = 2k\pi + \frac{\pi}{2}\) से: \(k = 0, 1, 2, 3, 4\) से \(\frac{\pi}{2}, \frac{5\pi}{2}, \frac{9\pi}{2}, \frac{13\pi}{2}, \frac{17\pi}{2}\) (\(5\) हल) प्राप्त होते हैं।<br/><br/>सभी 11 मान भिन्न हैं। अतः \(n = 6 + 5 = 11\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रत्येक \(2\pi\) आवर्त \([2k\pi, 2(k+1)\pi)\) में 2 प्रतिच्छेदन बिंदु (\(2k\pi\) और \(2k\pi + \frac{\pi}{2}\)) होते हैं। 5 पूर्ण आवर्तों \([0, 10\pi)\) में \(5 \times 2 = 10\) प्रतिच्छेदन बिंदु हैं, और अंत बिंदु \(x = 10\pi\) को मिलाकर कुल \(11\) बिंदु हैं। अतः \(n = 11\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>11</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:trigonometric-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q16 - Area enclosed between exponential trigonometric curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the curve \(C_1\) given by</p>
+\[y = e^{-x} \quad \text{for } x \in [0, 10\pi],\]
+<p>and the curve \(C_2\) given by</p>
+\[y = e^{-x} (\sin x + \cos x) \quad \text{for } x \in [0, 10\pi].\]
+<p>Let \(n\) be the total number of points of intersection of the curves \(C_1\) and \(C_2\). Suppose that \(\alpha_1, \alpha_2, \ldots, \alpha_n \in [0, 10\pi]\) are the \(x\)-coordinates of the points of intersection of the curves \(C_1\) and \(C_2\) such that \(\alpha_1 &lt; \alpha_2 &lt; \dots &lt; \alpha_n\).</p>
+<p>Let \(\beta\) be the area of the region enclosed between the curves \(C_1, C_2\), and the lines \(x = \alpha_1\) and \(x = \alpha_4\). Then the value of</p>
+\[-\frac{1}{\pi} \log_e \left(\beta - 2e^{-\frac{\pi}{2}}\right)\]
+<p>is ____.</p><hr/><p>\(x \in [0, 10\pi]\) के लिए \(y = e^{-x}\) द्वारा दिए गए वक्र \(C_1\) और \(x \in [0, 10\pi]\) के लिए \(y = e^{-x}(\sin x + \cos x)\) द्वारा दिए गए वक्र \(C_2\) पर विचार कीजिए। माना \(n\) वक्रों \(C_1\) और \(C_2\) के प्रतिच्छेदन बिंदुओं की कुल संख्या है। मान लीजिए कि \(\alpha_1, \alpha_2, \ldots, \alpha_n \in [0, 10\pi]\) वक्रों \(C_1\) और \(C_2\) के प्रतिच्छेदन बिंदुओं के \(x\)-निर्देशांक हैं इस प्रकार कि \(\alpha_1 &lt; \alpha_2 &lt; \dots &lt; \alpha_n\) है।</p>
+<p>माना \(\beta\), वक्रों \(C_1, C_2\) तथा रेखाओं \(x = \alpha_1\) और \(x = \alpha_4\) के बीच घिरे क्षेत्र का क्षेत्रफल है। तब</p>
+\[-\frac{1}{\pi} \log_e \left(\beta - 2e^{-\frac{\pi}{2}}\right)\]
+<p>का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(C_1: y = e^{-x}\) and \(C_2: y = e^{-x}(\sin x + \cos x)\). The ordered intersection \(x\)-coordinates are \(\alpha_1 &lt; \alpha_2 &lt; \alpha_3 &lt; \alpha_4 &lt; \dots\). \(\beta\) is the area enclosed between \(C_1, C_2\) from \(x = \alpha_1\) to \(x = \alpha_4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Area is always non-negative, given by \(\beta = \int_{\alpha_1}^{\alpha_4} |e^{-x}(\sin x + \cos x - 1)|\,dx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. From \(\sin x + \cos x = 1\), the first four roots in \([0, 10\pi]\) are \(\alpha_1 = 0\), \(\alpha_2 = \frac{\pi}{2}\), \(\alpha_3 = 2\pi\), and \(\alpha_4 = \frac{5\pi}{2}\).<br/>2. Antiderivative identity: \(\frac{d}{dx}\left(e^{-x}(1 - \cos x)\right) = -e^{-x}(1 - \cos x) + e^{-x}\sin x = e^{-x}(\sin x + \cos x - 1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(F(x) = e^{-x}(1 - \cos x)\), so \(F'(x) = e^{-x}(\sin x + \cos x - 1)\).<br/>Check the sign of \(\sin x + \cos x - 1\) on each subinterval:<br/>- On \((0, \frac{\pi}{2})\): \(\sin x + \cos x &gt; 1\).<br/>- On \((\frac{\pi}{2}, 2\pi)\): \(\sin x + \cos x &lt; 1\).<br/>- On \((2\pi, \frac{5\pi}{2})\): \(\sin x + \cos x &gt; 1\).<br/><br/>Therefore, the area \(\beta\) is:<br/>\[\beta = \int_0^{\pi/2} F'(x)\,dx - \int_{\pi/2}^{2\pi} F'(x)\,dx + \int_{2\pi}^{5\pi/2} F'(x)\,dx\]<br/>\[= \left(F\left(\frac{\pi}{2}\right) - F(0)\right) - \left(F(2\pi) - F\left(\frac{\pi}{2}\right)\right) + \left(F\left(\frac{5\pi}{2}\right) - F(2\pi)\right).\]<br/>Evaluating \(F\) at the endpoints:<br/>\[F(0) = e^0(1 - 1) = 0, \quad F\left(\frac{\pi}{2}\right) = e^{-\pi/2}(1 - 0) = e^{-\pi/2},\]<br/>\[F(2\pi) = e^{-2\pi}(1 - 1) = 0, \quad F\left(\frac{5\pi}{2}\right) = e^{-5\pi/2}(1 - 0) = e^{-5\pi/2}.\]<br/>Substituting these values:<br/>\[\beta = e^{-\pi/2} + e^{-\pi/2} + e^{-5\pi/2} = 2e^{-\pi/2} + e^{-5\pi/2}.\]<br/>Now compute the required expression:<br/>\[-\frac{1}{\pi}\log_e\left(\beta - 2e^{-\pi/2}\right) = -\frac{1}{\pi}\log_e\left(e^{-5\pi/2}\right) = -\frac{1}{\pi}\left(-\frac{5\pi}{2}\right) = 2.5.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Each piece of the integral is strictly positive: \(e^{-\pi/2} &gt; 0\), \(e^{-\pi/2} &gt; 0\), and \(e^{-5\pi/2} &gt; 0\). Thus, the required value is \(2.5\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(C_1: y = e^{-x}\) और \(C_2: y = e^{-x}(\sin x + \cos x)\)। प्रतिच्छेदन बिंदुओं के क्रमित \(x\)-निर्देशांक \(\alpha_1 &lt; \alpha_2 &lt; \alpha_3 &lt; \alpha_4 &lt; \dots\) हैं। \(\beta\), \(x = \alpha_1\) से \(x = \alpha_4\) तक \(C_1\) और \(C_2\) के बीच घिरा क्षेत्रफल है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>क्षेत्रफल सदैव ऋणेतर होता है, जो \(\beta = \int_{\alpha_1}^{\alpha_4} |e^{-x}(\sin x + \cos x - 1)|\,dx\) द्वारा दिया जाता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\sin x + \cos x = 1\) से, \([0, 10\pi]\) में प्रथम चार मूल \(\alpha_1 = 0\), \(\alpha_2 = \frac{\pi}{2}\), \(\alpha_3 = 2\pi\), और \(\alpha_4 = \frac{5\pi}{2}\) हैं।<br/>2. प्रतिअवकलज सर्वसमिका: \(\frac{d}{dx}\left(e^{-x}(1 - \cos x)\right) = -e^{-x}(1 - \cos x) + e^{-x}\sin x = e^{-x}(\sin x + \cos x - 1)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>माना \(F(x) = e^{-x}(1 - \cos x)\), अतः \(F'(x) = e^{-x}(\sin x + \cos x - 1)\) है।<br/>प्रत्येक उप-अंतराल पर \(\sin x + \cos x - 1\) के चिह्न की जाँच करने पर:<br/>- \((0, \frac{\pi}{2})\) पर: \(\sin x + \cos x &gt; 1\)।<br/>- \((\frac{\pi}{2}, 2\pi)\) पर: \(\sin x + \cos x &lt; 1\)।<br/>- \((2\pi, \frac{5\pi}{2})\) पर: \(\sin x + \cos x &gt; 1\)।<br/><br/>अतः क्षेत्रफल \(\beta\) है:<br/>\[\beta = \int_0^{\pi/2} F'(x)\,dx - \int_{\pi/2}^{2\pi} F'(x)\,dx + \int_{2\pi}^{5\pi/2} F'(x)\,dx\]<br/>\[= \left(F\left(\frac{\pi}{2}\right) - F(0)\right) - \left(F(2\pi) - F\left(\frac{\pi}{2}\right)\right) + \left(F\left(\frac{5\pi}{2}\right) - F(2\pi)\right)।\]<br/>अंत बिंदुओं पर \(F\) का मान निकालने पर:<br/>\[F(0) = e^0(1 - 1) = 0, \quad F\left(\frac{\pi}{2}\right) = e^{-\pi/2}(1 - 0) = e^{-\pi/2},\]<br/>\[F(2\pi) = e^{-2\pi}(1 - 1) = 0, \quad F\left(\frac{5\pi}{2}\right) = e^{-5\pi/2}(1 - 0) = e^{-5\pi/2}।\]<br/>इन मानों को रखने पर:<br/>\[\beta = e^{-\pi/2} + e^{-\pi/2} + e^{-5\pi/2} = 2e^{-\pi/2} + e^{-5\pi/2}।\]<br/>अब अभीष्ट व्यंजक की गणना करने पर:<br/>\[-\frac{1}{\pi}\log_e\left(\beta - 2e^{-\pi/2}\right) = -\frac{1}{\pi}\log_e\left(e^{-5\pi/2}\right) = -\frac{1}{\pi}\left(-\frac{5\pi}{2}\right) = 2.5।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>समाकल का प्रत्येक भाग पूर्णतः धनात्मक है: \(e^{-\pi/2} &gt; 0\), \(e^{-\pi/2} &gt; 0\), और \(e^{-5\pi/2} &gt; 0\)। अतः अभीष्ट मान \(2.5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q17 - Angle between tangents of intersecting ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipses given by</p>
+\[x^2 + 4y^2 = 1 \quad \text{and} \quad 4x^2 + y^2 = 1.\]
+<p>Let \(P\) be the point in the first quadrant where the given ellipses intersect. If \(\theta\) is the acute angle between the tangents to the given ellipses at the point \(P\), then the value of \(4 \tan \theta\) is ____.</p><hr/><p>समीकरणों</p>
+\[x^2 + 4y^2 = 1 \quad \text{और} \quad 4x^2 + y^2 = 1\]
+<p>द्वारा दिए गए दीर्घवृत्तों पर विचार कीजिए। माना \(P\) प्रथम चतुर्थांश में वह बिंदु है जहाँ दिए गए दीर्घवृत्त प्रतिच्छेद करते हैं। यदि बिंदु \(P\) पर दिए गए दीर्घवृत्तों की स्पर्श रेखाओं के बीच का न्यून कोण \(\theta\) है, तो \(4 \tan \theta\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipses \(E_1: x^2 + 4y^2 = 1\) and \(E_2: 4x^2 + y^2 = 1\). \(P\) is their intersection in the first quadrant (\(x &gt; 0, y &gt; 0\)). \(\theta\) is the acute angle between their tangents at \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian plane; \(\theta \in (0, \frac{\pi}{2})\) so \(\tan\theta &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Implicit differentiation for tangent slope \(\frac{dy}{dx}\).<br/>2. Acute angle \(\theta\) between two lines with slopes \(m_1\) and \(m_2\): \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Find \(P\) by subtracting \(x^2 + 4y^2 = 1\) from \(4x^2 + y^2 = 1\):<br/>\[3x^2 - 3y^2 = 0 \implies x^2 = y^2.\]<br/>In the first quadrant (\(x, y &gt; 0\)), \(x = y\). Substituting into \(x^2 + 4y^2 = 1\):<br/>\[5x^2 = 1 \implies x = y = \frac{1}{\sqrt{5}}.\]<br/>So \(P = \left(\frac{1}{\sqrt{5}}, \frac{1}{\sqrt{5}}\right)\).<br/><br/>Differentiating \(E_1: x^2 + 4y^2 = 1\):<br/>\[2x + 8y\frac{dy}{dx} = 0 \implies m_1 = \left.\frac{dy}{dx}\right|_P = -\frac{x}{4y} = -\frac{1}{4}.\]<br/>Differentiating \(E_2: 4x^2 + y^2 = 1\):<br/>\[8x + 2y\frac{dy}{dx} = 0 \implies m_2 = \left.\frac{dy}{dx}\right|_P = -\frac{4x}{y} = -4.\]<br/>Now compute \(\tan\theta\):<br/>\[\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right| = \left|\frac{-\frac{1}{4} - (-4)}{1 + \left(-\frac{1}{4}\right)(-4)}\right| = \frac{\frac{15}{4}}{2} = \frac{15}{8}.\]<br/>Therefore:<br/>\[4\tan\theta = 4 \times \frac{15}{8} = \frac{15}{2} = 7.5.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m_1 m_2 = 1 &gt; 0\), both tangents have negative slopes and are not perpendicular. Hence, \(4\tan\theta = 7.5\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त \(E_1: x^2 + 4y^2 = 1\) और \(E_2: 4x^2 + y^2 = 1\) हैं। \(P\) प्रथम चतुर्थांश (\(x &gt; 0, y &gt; 0\)) में इनका प्रतिच्छेदन बिंदु है। \(\theta\), \(P\) पर इनकी स्पर्श रेखाओं के बीच का न्यून कोण है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक कार्तीय तल; \(\theta \in (0, \frac{\pi}{2})\) ताकि \(\tan\theta &gt; 0\) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. स्पर्श रेखा की ढाल \(\frac{dy}{dx}\) के लिए अस्पष्ट अवकलन।<br/>2. ढालों \(m_1\) और \(m_2\) वाली दो रेखाओं के बीच न्यून कोण \(\theta\): \(\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right|\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(4x^2 + y^2 = 1\) में से \(x^2 + 4y^2 = 1\) घटाकर \(P\) ज्ञात करने पर:<br/>\[3x^2 - 3y^2 = 0 \implies x^2 = y^2।\]<br/>प्रथम चतुर्थांश (\(x, y &gt; 0\)) में \(x = y\) है। \(x^2 + 4y^2 = 1\) में रखने पर:<br/>\[5x^2 = 1 \implies x = y = \frac{1}{\sqrt{5}}।\]<br/>अतः \(P = \left(\frac{1}{\sqrt{5}}, \frac{1}{\sqrt{5}}\right)\) है।<br/><br/>\(E_1: x^2 + 4y^2 = 1\) का अवकलन करने पर:<br/>\[2x + 8y\frac{dy}{dx} = 0 \implies m_1 = \left.\frac{dy}{dx}\right|_P = -\frac{x}{4y} = -\frac{1}{4}।\]<br/>\(E_2: 4x^2 + y^2 = 1\) का अवकलन करने पर:<br/>\[8x + 2y\frac{dy}{dx} = 0 \implies m_2 = \left.\frac{dy}{dx}\right|_P = -\frac{4x}{y} = -4।\]<br/>अब \(\tan\theta\) की गणना करने पर:<br/>\[\tan\theta = \left|\frac{m_1 - m_2}{1 + m_1 m_2}\right| = \left|\frac{-\frac{1}{4} - (-4)}{1 + \left(-\frac{1}{4}\right)(-4)}\right| = \frac{\frac{15}{4}}{2} = \frac{15}{8}।\]<br/>इसलिए:<br/>\[4\tan\theta = 4 \times \frac{15}{8} = \frac{15}{2} = 7.5।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(m_1 m_2 = 1 &gt; 0\), दोनों स्पर्श रेखाओं की ढाल ऋणात्मक है और वे लंबवत नहीं हैं। अतः \(4\tan\theta = 7.5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2026_SECTION4_Q18 - Area of common region inside two ellipses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipses given by</p>
+\[x^2 + 4y^2 = 1 \quad \text{and} \quad 4x^2 + y^2 = 1.\]
+<p>If \(\alpha\) is the area of the common region that lies inside both the given ellipses, then the value of \(\cot \alpha\) is ____.</p><hr/><p>समीकरणों</p>
+\[x^2 + 4y^2 = 1 \quad \text{और} \quad 4x^2 + y^2 = 1\]
+<p>द्वारा दिए गए दीर्घवृत्तों पर विचार कीजिए। यदि \(\alpha\) दोनों दिए गए दीर्घवृत्तों के अंदर स्थित उभयनिष्ठ क्षेत्र का क्षेत्रफल है, तो \(\cot \alpha\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipses \(E_1: x^2 + 4y^2 = 1\) and \(E_2: 4x^2 + y^2 = 1\). \(\alpha\) is the area of the region inside both \(E_1\) and \(E_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Polar coordinates \(x = r\cos\phi\), \(y = r\sin\phi\) with \(r \ge 0\). Both ellipses are symmetric about the \(x\)-axis, \(y\)-axis, and the lines \(y = \pm x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area in polar coordinates: \(A = \frac{1}{2}\int_{\phi_1}^{\phi_2} r^2(\phi)\,d\phi\).<br/>2. Standard integral: \(\int \frac{du}{u^2 + a^2} = \frac{1}{a}\arctan\left(\frac{u}{a}\right) + C\).<br/>3. Double-angle identity: \(\tan(2\gamma) = \frac{2\tan\gamma}{1 - \tan^2\gamma}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>By 8-fold symmetry (across the coordinate axes and the lines \(y = \pm x\)), the total common area \(\alpha\) is \(8\) times the area in the sector \(0 \le \phi \le \frac{\pi}{4}\).<br/>For \(\phi \in [0, \frac{\pi}{4}]\), we have \(\cos\phi \ge \sin\phi\), so \(4\cos^2\phi + \sin^2\phi \ge \cos^2\phi + 4\sin^2\phi\). Thus, the inner boundary is \(4x^2 + y^2 = 1\), which in polar coordinates is:<br/>\[r^2(4\cos^2\phi + \sin^2\phi) = 1 \implies r^2 = \frac{1}{4\cos^2\phi + \sin^2\phi}.\]<br/>Therefore:<br/>\[\alpha = 8 \cdot \frac{1}{2} \int_0^{\pi/4} \frac{d\phi}{4\cos^2\phi + \sin^2\phi} = 4 \int_0^{\pi/4} \frac{\sec^2\phi}{4 + \tan^2\phi}\,d\phi.\]<br/>Substitute \(u = \tan\phi\), so \(du = \sec^2\phi\,d\phi\), with limits \(u = 0\) to \(u = 1\):<br/>\[\alpha = 4 \int_0^1 \frac{du}{u^2 + 2^2} = 4 \left[\frac{1}{2}\arctan\left(\frac{u}{2}\right)\right]_0^1 = 2\arctan\left(\frac{1}{2}\right).\]<br/>Let \(\gamma = \arctan\left(\frac{1}{2}\right)\), so \(\tan\gamma = \frac{1}{2}\) and \(\alpha = 2\gamma\).<br/>Then:<br/>\[\tan\alpha = \tan(2\gamma) = \frac{2\tan\gamma}{1 - \tan^2\gamma} = \frac{2\left(\frac{1}{2}\right)}{1 - \frac{1}{4}} = \frac{1}{\frac{3}{4}} = \frac{4}{3}.\]<br/>Therefore:<br/>\[\cot\alpha = \frac{1}{\tan\alpha} = \frac{3}{4} = 0.75.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\alpha = 2\arctan(0.5) \approx 0.9273\) radians, which is less than the area of a single ellipse \(\pi(1)(0.5) = \frac{\pi}{2} \approx 1.5708\) and greater than the area of the inscribed square \(\frac{4}{5} = 0.8\). Thus, \(\cot\alpha = 0.75\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त \(E_1: x^2 + 4y^2 = 1\) और \(E_2: 4x^2 + y^2 = 1\) हैं। \(\alpha\), \(E_1\) और \(E_2\) दोनों के अंदर स्थित उभयनिष्ठ क्षेत्र का क्षेत्रफल है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ध्रुवीय निर्देशांक \(x = r\cos\phi\), \(y = r\sin\phi\) जहाँ \(r \ge 0\) है। दोनों दीर्घवृत्त \(x\)-अक्ष, \(y\)-अक्ष और रेखाओं \(y = \pm x\) के परितः सममित हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. ध्रुवीय निर्देशांक में क्षेत्रफल: \(A = \frac{1}{2}\int_{\phi_1}^{\phi_2} r^2(\phi)\,d\phi\)।<br/>2. मानक समाकल: \(\int \frac{du}{u^2 + a^2} = \frac{1}{a}\arctan\left(\frac{u}{a}\right) + C\)।<br/>3. द्विकोन सर्वसमिका: \(\tan(2\gamma) = \frac{2\tan\gamma}{1 - \tan^2\gamma}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>8-गुना सममिति (निर्देशांक अक्षों और रेखाओं \(y = \pm x\) के परितः) द्वारा, कुल उभयनिष्ठ क्षेत्रफल \(\alpha\), त्रिज्यखंड \(0 \le \phi \le \frac{\pi}{4}\) में क्षेत्रफल का \(8\) गुना है।<br/>\(\phi \in [0, \frac{\pi}{4}]\) के लिए \(\cos\phi \ge \sin\phi\), अतः \(4\cos^2\phi + \sin^2\phi \ge \cos^2\phi + 4\sin^2\phi\)। इसलिए आंतरिक परिसीमा \(4x^2 + y^2 = 1\) है, जो ध्रुवीय निर्देशांक में है:<br/>\[r^2(4\cos^2\phi + \sin^2\phi) = 1 \implies r^2 = \frac{1}{4\cos^2\phi + \sin^2\phi}।\]<br/>अतः:<br/>\[\alpha = 8 \cdot \frac{1}{2} \int_0^{\pi/4} \frac{d\phi}{4\cos^2\phi + \sin^2\phi} = 4 \int_0^{\pi/4} \frac{\sec^2\phi}{4 + \tan^2\phi}\,d\phi।\]<br/>\(u = \tan\phi\) रखने पर \(du = \sec^2\phi\,d\phi\), और सीमाएँ \(u = 0\) से \(u = 1\) तक हैं:<br/>\[\alpha = 4 \int_0^1 \frac{du}{u^2 + 2^2} = 4 \left[\frac{1}{2}\arctan\left(\frac{u}{2}\right)\right]_0^1 = 2\arctan\left(\frac{1}{2}\right)।\]<br/>माना \(\gamma = \arctan\left(\frac{1}{2}\right)\), अतः \(\tan\gamma = \frac{1}{2}\) और \(\alpha = 2\gamma\)।<br/>तब:<br/>\[\tan\alpha = \tan(2\gamma) = \frac{2\tan\gamma}{1 - \tan^2\gamma} = \frac{2\left(\frac{1}{2}\right)}{1 - \frac{1}{4}} = \frac{1}{\frac{3}{4}} = \frac{4}{3}।\]<br/>इसलिए:<br/>\[\cot\alpha = \frac{1}{\tan\alpha} = \frac{3}{4} = 0.75।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(\alpha = 2\arctan(0.5) \approx 0.9273\) रेडियन है, जो एक दीर्घवृत्त के क्षेत्रफल \(\pi(1)(0.5) = \frac{\pi}{2} \approx 1.5708\) से कम और अंतर्निहित वर्ग के क्षेत्रफल \(\frac{4}{5} = 0.8\) से अधिक है। अतः \(\cot\alpha = 0.75\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>2.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q01 - Drift velocity of electrons in metal wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A metal wire of cross-sectional area \(0.5\,\text{mm}^{2}\) and length \(100\text{ m}\) is connected across a battery of e.m.f. \(2\text{ V}\) and internal resistance \(1\ \Omega\). The density, atomic mass and electrical conductivity of the metal are \(6.35 \times 10^{3}\text{ kg m}^{-3}\), \(63.5\text{ gm/mole}\) and \(2 \times 10^{8}\text{ mho m}^{-1}\), respectively. Assuming one conduction electron per atom of the metal, the drift velocity (in \(\text{mm s}^{-1}\)) of the electrons in the wire is:</p>
+<p>[Take Avogadro's number as \(6 \times 10^{23}\) and charge of the electron as \(1.6 \times 10^{-19}\text{ C}\).]</p><hr/><p>\(0.5\,\text{mm}^{2}\) अनुप्रस्थ काट क्षेत्रफल और \(100\text{ m}\) लंबाई के एक धातु के तार को \(2\text{ V}\) विद्युत वाहक बल और \(1\ \Omega\) आंतरिक प्रतिरोध वाली एक बैटरी से जोड़ा जाता है। धातु का घनत्व, परमाणु द्रव्यमान और विद्युत चालकता क्रमशः \(6.35 \times 10^{3}\text{ kg m}^{-3}\), \(63.5\text{ gm/mole}\) और \(2 \times 10^{8}\text{ mho m}^{-1}\) हैं। धातु के प्रत्येक परमाणु में एक चालन इलेक्ट्रॉन मानते हुए, तार में इलेक्ट्रॉनों का अपवाह वेग (\(\text{mm s}^{-1}\) में) है:</p>
+<p>[आवोगाद्रो संख्या \(6 \times 10^{23}\) और इलेक्ट्रॉन का आवेश \(1.6 \times 10^{-19}\text{ C}\) लीजिए।]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Cross-sectional area \(A = 0.5\text{ mm}^2 = 0.5 \times 10^{-6}\text{ m}^2\), length \(L = 100\text{ m}\), EMF \(\mathcal{E} = 2\text{ V}\), internal resistance \(r = 1\ \Omega\), density \(\rho = 6.35 \times 10^3\text{ kg m}^{-3}\), molar mass \(M = 63.5\text{ g/mol} = 63.5 \times 10^{-3}\text{ kg/mol}\), conductivity \(\sigma = 2 \times 10^8\ \Omega^{-1}\text{m}^{-1}\), \(N_A = 6 \times 10^{23}\text{ mol}^{-1}\), \(e = 1.6 \times 10^{-19}\text{ C}\), and \(1\) conduction electron per atom.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Steady-state DC circuit with uniform current density across the wire cross-section.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Resistance of the wire: \(R = \frac{L}{\sigma A}\).<br/>2. Ohm's law for a complete circuit: \(I = \frac{\mathcal{E}}{R + r}\).<br/>3. Free electron number density: \(n = \frac{\rho N_A}{M}\).<br/>4. Drift velocity: \(v_d = \frac{I}{n e A}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate the resistance of the wire:<br/>\[R = \frac{100}{(2 \times 10^8)(0.5 \times 10^{-6})} = \frac{100}{100} = 1\ \Omega.\]<br/>Calculate the current in the circuit:<br/>\[I = \frac{2}{1 + 1} = 1\text{ A}.\]<br/>Calculate the number density of conduction electrons:<br/>\[n = \frac{(6.35 \times 10^3)(6 \times 10^{23})}{63.5 \times 10^{-3}} = \frac{6.35}{63.5} \times 6 \times 10^{29} = 6 \times 10^{28}\text{ m}^{-3}.\]<br/>Calculate the drift velocity:<br/>\[v_d = \frac{1}{(6 \times 10^{28})(1.6 \times 10^{-19})(0.5 \times 10^{-6})} = \frac{1}{4.8 \times 10^3}\text{ m s}^{-1} \approx 2.083 \times 10^{-4}\text{ m s}^{-1}.\]<br/>Converting to \(\text{mm s}^{-1}\):<br/>\[v_d = 2.083 \times 10^{-4} \times 10^3\text{ mm s}^{-1} \approx 0.208\text{ mm s}^{-1}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All SI units cancel consistently to yield \(\text{m s}^{-1}\), and typical drift velocities in metals are on the order of \(0.1\text{ mm s}^{-1}\). Thus, the drift velocity is \(0.208\text{ mm s}^{-1}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अनुप्रस्थ काट क्षेत्रफल \(A = 0.5\text{ mm}^2 = 0.5 \times 10^{-6}\text{ m}^2\), लंबाई \(L = 100\text{ m}\), विद्युत वाहक बल \(\mathcal{E} = 2\text{ V}\), आंतरिक प्रतिरोध \(r = 1\ \Omega\), घनत्व \(\rho = 6.35 \times 10^3\text{ kg m}^{-3}\), मोलर द्रव्यमान \(M = 63.5\text{ g/mol} = 63.5 \times 10^{-3}\text{ kg/mol}\), चालकता \(\sigma = 2 \times 10^8\ \Omega^{-1}\text{m}^{-1}\), \(N_A = 6 \times 10^{23}\text{ mol}^{-1}\), \(e = 1.6 \times 10^{-19}\text{ C}\), और प्रति परमाणु \(1\) चालन इलेक्ट्रॉन है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>तार के अनुप्रस्थ काट पर एकसमान धारा घनत्व के साथ स्थायी-अवस्था DC परिपथ माना गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. तार का प्रतिरोध: \(R = \frac{L}{\sigma A}\)।<br/>2. पूर्ण परिपथ के लिए ओम का नियम: \(I = \frac{\mathcal{E}}{R + r}\)।<br/>3. मुक्त इलेक्ट्रॉन संख्या घनत्व: \(n = \frac{\rho N_A}{M}\)।<br/>4. अपवाह वेग: \(v_d = \frac{I}{n e A}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>तार के प्रतिरोध की गणना:<br/>\[R = \frac{100}{(2 \times 10^8)(0.5 \times 10^{-6})} = \frac{100}{100} = 1\ \Omega।\]<br/>परिपथ में धारा की गणना:<br/>\[I = \frac{2}{1 + 1} = 1\text{ A}।\]<br/>चालन इलेक्ट्रॉनों के संख्या घनत्व की गणना:<br/>\[n = \frac{(6.35 \times 10^3)(6 \times 10^{23})}{63.5 \times 10^{-3}} = \frac{6.35}{63.5} \times 6 \times 10^{29} = 6 \times 10^{28}\text{ m}^{-3}।\]<br/>अपवाह वेग की गणना:<br/>\[v_d = \frac{1}{(6 \times 10^{28})(1.6 \times 10^{-19})(0.5 \times 10^{-6})} = \frac{1}{4.8 \times 10^3}\text{ m s}^{-1} \approx 2.083 \times 10^{-4}\text{ m s}^{-1}।\]<br/>\(\text{mm s}^{-1}\) में बदलने पर:<br/>\[v_d = 2.083 \times 10^{-4} \times 10^3\text{ mm s}^{-1} \approx 0.208\text{ mm s}^{-1}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी SI मात्रक सुसंगत रूप से \(\text{m s}^{-1}\) देते हैं, और धातुओं में विशिष्ट अपवाह वेग \(0.1\text{ mm s}^{-1}\) की कोटि का होता है। अतः अपवाह वेग \(0.208\text{ mm s}^{-1}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0.052</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0.104</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>0.208</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>0.156</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q02 - Rate of temperature rise from radioactive decay</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A nuclear reactor starts producing a radioactive nuclide \(X\) from \(t = 0\), at a constant rate of \(\alpha\) per second. Each decay of \(X\) produces energy \(E_0\), which is utilized to heat a liquid of mass \(m\) and specific heat \(s\). Assuming no heat loss from the liquid and taking \(\lambda\) as the decay constant of \(X\), the rate of increase in the temperature of the liquid is:</p><hr/><p>एक नाभिकीय रिएक्टर \(t = 0\) से \(\alpha\) प्रति सेकंड की नियत दर से एक रेडियोसक्रिय नाभिक \(X\) का उत्पादन शुरू करता है। \(X\) के प्रत्येक क्षय से ऊर्जा \(E_0\) उत्पन्न होती है, जिसका उपयोग द्रव्यमान \(m\) और विशिष्ट ऊष्मा \(s\) वाले एक द्रव को गर्म करने के लिए किया जाता है। द्रव से कोई ऊष्मा हानि न मानते हुए और \(X\) का क्षय नियतांक \(\lambda\) लेते हुए, द्रव के ताप में वृद्धि की दर है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Production rate of nuclide \(X\) is \(\alpha\text{ s}^{-1}\) starting at \(t = 0\) (so \(N(0) = 0\)). Decay constant is \(\lambda\). Energy per decay is \(E_0\). Liquid mass is \(m\), specific heat is \(s\), and there is no heat loss.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All decay energy is instantaneously absorbed by the liquid without phase change.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Rate equation for nuclide population: \(\frac{dN}{dt} = \alpha - \lambda N\).<br/>2. Activity (decay rate): \(A(t) = \lambda N(t)\).<br/>3. Calorimetry heat rate: \(\frac{dQ}{dt} = m s \frac{dT}{dt}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Solving the first-order linear ODE \(\frac{dN}{dt} + \lambda N = \alpha\) with \(N(0) = 0\):<br/>\[\int_0^N \frac{dN'}{\alpha - \lambda N'} = \int_0^t dt' \implies -\frac{1}{\lambda}\log_e\left(\frac{\alpha - \lambda N}{\alpha}\right) = t\]<br/>\[\implies N(t) = \frac{\alpha}{\lambda}\left(1 - e^{-\lambda t}\right).\]<br/>The rate of decay of \(X\) at time \(t\) is:<br/>\[\text{Activity} = \lambda N(t) = \alpha\left(1 - e^{-\lambda t}\right).\]<br/>Hence, the rate of heat supplied to the liquid is:<br/>\[^\frac{dQ}{dt} = E_0 \cdot \lambda N(t) = \alpha E_0\left(1 - e^{-\lambda t}\right).\]<br/>Equating this to \(m s \frac{dT}{dt}\):<br/>\[m s \frac{dT}{dt} = \alpha E_0\left(1 - e^{-\lambda t}\right) \implies \frac{dT}{dt} = \frac{\alpha E_0}{m s}\left(1 - e^{-\lambda t}\right).\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(N = 0\) so \(\frac{dT}{dt} = 0\). As \(t \to \infty\), secular equilibrium is reached (\(\lambda N \to \alpha\)), so \(\frac{dT}{dt} \to \frac{\alpha E_0}{ms}\). Both limits are physically consistent. Thus, the rate of increase in temperature is \(\frac{\alpha E_0}{ms}(1 - e^{-\lambda t})\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>नाभिक \(X\) के उत्पादन की दर \(t = 0\) से \(\alpha\text{ s}^{-1}\) है (अतः \(N(0) = 0\))। क्षय नियतांक \(\lambda\) है। प्रति क्षय ऊर्जा \(E_0\) है। द्रव का द्रव्यमान \(m\), विशिष्ट ऊष्मा \(s\) है, और कोई ऊष्मा हानि नहीं होती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>क्षय की संपूर्ण ऊर्जा बिना किसी प्रावस्था परिवर्तन के तुरंत द्रव द्वारा अवशोषित हो जाती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. नाभिकों की संख्या के लिए दर समीकरण: \(\frac{dN}{dt} = \alpha - \lambda N\)।<br/>2. सक्रियता (क्षय दर): \(A(t) = \lambda N(t)\)।<br/>3. कैलोरीमिति ऊष्मा दर: \(\frac{dQ}{dt} = m s \frac{dT}{dt}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(N(0) = 0\) के साथ प्रथम कोटि रैखिक अवकल समीकरण \(\frac{dN}{dt} + \lambda N = \alpha\) को हल करने पर:<br/>\[\int_0^N \frac{dN'}{\alpha - \lambda N'} = \int_0^t dt' \implies -\frac{1}{\lambda}\log_e\left(\frac{\alpha - \lambda N}{\alpha}\right) = t\]<br/>\[\implies N(t) = \frac{\alpha}{\lambda}\left(1 - e^{-\lambda t}\right)।\]<br/>समय \(t\) पर \(X\) के क्षय की दर है:<br/>\[\text{सक्रियता} = \lambda N(t) = \alpha\left(1 - e^{-\lambda t}\right)।\]<br/>अतः द्रव को दी गई ऊष्मा की दर है:<br/>\[\frac{dQ}{dt} = E_0 \cdot \lambda N(t) = \alpha E_0\left(1 - e^{-\lambda t}\right)।\]<br/>इसे \(m s \frac{dT}{dt}\) के बराबर रखने पर:<br/>\[m s \frac{dT}{dt} = \alpha E_0\left(1 - e^{-\lambda t}\right) \implies \frac{dT}{dt} = \frac{\alpha E_0}{m s}\left(1 - e^{-\lambda t}\right)।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(t = 0\) पर \(N = 0\) है, अतः \(\frac{dT}{dt} = 0\)। जैसे \(t \to \infty\), स्थायी साम्य प्राप्त होता है (\(\lambda N \to \alpha\)), अतः \(\frac{dT}{dt} \to \frac{\alpha E_0}{ms}\)। दोनों सीमाएँ भौतिक रूप से संगत हैं। अतः ताप में वृद्धि की दर \(\frac{\alpha E_0}{ms}(1 - e^{-\lambda t})\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\alpha E_0}{m s}(1 - e^{-\lambda t})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\alpha E_0}{m s}(e^{\lambda t} - 1)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\lambda E_0}{m s}(1 - e^{-\lambda t})\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{E_0}{m s}(\alpha - \lambda e^{-\lambda t})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q03 - Minimum deviation through thin dispersive prism</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A beam of polychromatic light passes through a thin prism of prism angle \(6^{\circ}\). The refractive index of the material of the prism varies with wavelength (\(\lambda\)) as \(n(\lambda) = \alpha\lambda + \frac{\beta}{\lambda^{2}}\), where \(\alpha = 3\,\mu\text{m}^{-1}\) and \(\beta = 0.096\,\mu\text{m}^{2}\). If \(\lambda_{\text{min}}\) is the wavelength at which the angle of minimum deviation \(D_{m}\) is smallest, then the correct value of \(D_{m}\) at \(\lambda_{\text{min}}\) is</p><hr/><p>बहुवर्णी प्रकाश की एक किरण \(6^{\circ}\) प्रिज्म कोण वाले एक पतले प्रिज्म से गुजरती है। प्रिज्म के पदार्थ का अपवर्तनांक तरंगदैर्ध्य (\(\lambda\)) के साथ \(n(\lambda) = \alpha\lambda + \frac{\beta}{\lambda^{2}}\) के अनुसार परिवर्तित होता है, जहाँ \(\alpha = 3\,\mu\text{m}^{-1}\) और \(\beta = 0.096\,\mu\text{m}^{2}\) है। यदि \(\lambda_{\text{min}}\) वह तरंगदैर्ध्य है जिस पर न्यूनतम विचलन कोण \(D_{m}\) सबसे छोटा है, तो \(\lambda_{\text{min}}\) पर \(D_{m}\) का सही मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Thin prism angle \(A = 6^\circ\). Refractive index \(n(\lambda) = \alpha\lambda + \frac{\beta}{\lambda^2}\) with \(\alpha = 3\ \mu\text{m}^{-1}\) and \(\beta = 0.096\ \mu\text{m}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a thin prism (\(A = 6^\circ\) is small), the angle of minimum deviation is approximated by \(D_m = (n - 1)A\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Thin prism deviation: \(D_m(\lambda) = (n(\lambda) - 1)A\).<br/>2. Minimum of \(D_m(\lambda)\) occurs where \(\frac{dn}{d\lambda} = 0\) and \(\frac{d^2n}{d\lambda^2} &gt; 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(n(\lambda)\) with respect to \(\lambda\):<br/>\[\frac{dn}{d\lambda} = \alpha - \frac{2\beta}{\lambda^3}.\]<br/>Setting \(\frac{dn}{d\lambda} = 0\) at \(\lambda = \lambda_{\text{min}}\):<br/>\[\lambda_{\text{min}}^3 = \frac{2\beta}{\alpha} = \frac{2 \times 0.096}{3} = 0.064\ \mu\text{m}^3 \implies \lambda_{\text{min}} = 0.4\ \mu\text{m}.\]<br/>Since \(\frac{d^2n}{d\lambda^2} = \frac{6\beta}{\lambda^4} &gt; 0\), this is indeed a minimum.<br/>Evaluate \(n(\lambda_{\text{min}})\):<br/>\[n(0.4) = 3(0.4) + \frac{0.096}{(0.4)^2} = 1.2 + \frac{0.096}{0.16} = 1.2 + 0.6 = 1.8.\]<br/>Now calculate \(D_m\) at \(\lambda_{\text{min}}\):<br/>\[D_m = (1.8 - 1) \times 6^\circ = 0.8 \times 6^\circ = 4.8^\circ.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\lambda_{\text{min}} = 0.4\ \mu\text{m} = 400\text{ nm}\) lies in the visible spectrum, and \(n = 1.8\) is a physically reasonable refractive index. Thus, the correct value of \(D_m\) at \(\lambda_{\text{min}}\) is \(4.8^\circ\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>पतले प्रिज्म का कोण \(A = 6^\circ\) है। अपवर्तनांक \(n(\lambda) = \alpha\lambda + \frac{\beta}{\lambda^2}\), जहाँ \(\alpha = 3\ \mu\text{m}^{-1}\) और \(\beta = 0.096\ \mu\text{m}^2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>पतले प्रिज्म (\(A = 6^\circ\) छोटा है) के लिए, न्यूनतम विचलन कोण का सन्निकट सूत्र \(D_m = (n - 1)A\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. पतले प्रिज्म का विचलन: \(D_m(\lambda) = (n(\lambda) - 1)A\)।<br/>2. \(D_m(\lambda)\) का न्यूनतम मान वहाँ होता है जहाँ \(\frac{dn}{d\lambda} = 0\) और \(\frac{d^2n}{d\lambda^2} &gt; 0\) हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\lambda\) के सापेक्ष \(n(\lambda)\) का अवकलन करने पर:<br/>\[\frac{dn}{d\lambda} = \alpha - \frac{2\beta}{\lambda^3}।\]<br/>\(\lambda = \lambda_{\text{min}}\) पर \(\frac{dn}{d\lambda} = 0\) रखने पर:<br/>\[\lambda_{\text{min}}^3 = \frac{2\beta}{\alpha} = \frac{2 \times 0.096}{3} = 0.064\ \mu\text{m}^3 \implies \lambda_{\text{min}} = 0.4\ \mu\text{m}।\]<br/>चूँकि \(\frac{d^2n}{d\lambda^2} = \frac{6\beta}{\lambda^4} &gt; 0\), यह वास्तव में एक निम्निष्ठ है।<br/>\(n(\lambda_{\text{min}})\) का मान निकालने पर:<br/>\[n(0.4) = 3(0.4) + \frac{0.096}{(0.4)^2} = 1.2 + \frac{0.096}{0.16} = 1.2 + 0.6 = 1.8।\]<br/>अब \(\lambda_{\text{min}}\) पर \(D_m\) की गणना करने पर:<br/>\[D_m = (1.8 - 1) \times 6^\circ = 0.8 \times 6^\circ = 4.8^\circ।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि \(\lambda_{\text{min}} = 0.4\ \mu\text{m} = 400\text{ nm}\) दृश्य स्पेक्ट्रम में स्थित है, और \(n = 1.8\) एक भौतिक रूप से उचित अपवर्तनांक है। अतः \(\lambda_{\text{min}}\) पर \(D_m\) का सही मान \(4.8^\circ\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(6.4^\circ\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4.8^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3.2^\circ\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2.4^\circ\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION3_Q17 - Error propagation in dimensionless ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "A"</strong></p><p>If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation \(z = x/y\). If the errors in \(x\), \(y\) and \(z\) are \(\Delta x\), \(\Delta y\) and \(\Delta z\), respectively, then</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>The series expansion for \(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\), to first power in \(\Delta y/y\), is \(1 \mp (\Delta y/y)\). The relative errors in independent variables are always added. So the error in \(z\) will be</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>The above derivation makes the assumption that \(\Delta x/x \ll 1\), \(\Delta y/y \ll<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION3_Q17 - Error propagation in dimensionless ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "A"</strong></p><p>If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation \(z = x/y\). If the errors in \(x\), \(y\) and \(z\) are \(\Delta x\), \(\Delta y\) and \(\Delta z\), respectively, then</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>The series expansion for \(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\), to first power in \(\Delta y/y\), is \(1 \mp (\Delta y/y)\). The relative errors in independent variables are always added. So the error in \(z\) will be</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>The above derivation makes the assumption that \(\Delta x/x \ll 1\), \(\Delta y/y \ll 1\). Therefore, the higher powers of these quantities are neglected.</p><p>Consider the ratio \(r = \frac{(1 - a)}{(1 + a)}\) to be determined by measuring a dimensionless quantity \(a\). If the error in the measurement of \(a\) is \(\Delta a\) (\(\Delta a/a \ll 1\)), then what is the error \(\Delta r\) in determining \(r\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The dependent quantity is \(r = \frac{1 - a}{1 + a}\), where \(a\) is a dimensionless measured quantity with measurement error \(\Delta a\) satisfying \(\Delta a / a \ll 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because both numerator \((1 - a)\) and denominator \((1 + a)\) depend on the same variable \(a\), their errors are completely correlated (opposite in sign when \(a\) shifts by \(+\Delta a\)) rather than independent. We expand to first order in \(\Delta a\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First-order Taylor/binomial expansion: \(\Delta r = \left|\frac{dr}{da}\right|\Delta a\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Replacing \(a\) by \(a - \Delta a\) to maximize \(r\): \(r + \Delta r = \frac{1 - (a - \Delta a)}{1 + (a - \Delta a)} = \frac{(1 - a)\left(1 + \frac{\Delta a}{1 - a}\right)}{(1 + a)\left(1 - \frac{\Delta a}{1 + a}\right)}\). Expanding \(\left(1 - \frac{\Delta a}{1 + a}\right)^{-1} \approx 1 + \frac{\Delta a}{1 + a}\) to first order in \(\Delta a\) gives \(r + \Delta r \approx r\left(1 + \frac{\Delta a}{1 - a} + \frac{\Delta a}{1 + a}\right) = r + \frac{1 - a}{1 + a}\Delta a \left(\frac{2}{(1 - a)(1 + a)}\right) = r + \frac{2\Delta a}{(1 + a)^2}\). Hence, \(\Delta r = \frac{2\Delta a}{(1 + a)^2}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Direct differentiation gives \(\left|\frac{dr}{da}\right| = \left|\frac{-(1 + a) - (1 - a)}{(1 + a)^2}\right| = \frac{2}{(1 + a)^2}\), confirming \(\Delta r = \frac{2\Delta a}{(1 + a)^2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{\Delta a}{(1 + a)^2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\Delta a}{(1 + a)^2}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{2\Delta a}{(1 - a^2)}\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(\frac{2a\Delta a}{(1 - a^2)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION3_Q18 - Error in decay constant from decayed nuclei count</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH "A"</strong></p><p>If the measurement errors in all the independent quantities are known, then it is possible to determine the error in any dependent quantity. This is done by the use of series expansion and truncating the expansion at the first power of the error. For example, consider the relation \(z = x/y\). If the errors in \(x\), \(y\) and \(z\) are \(\Delta x\), \(\Delta y\) and \(\Delta z\), respectively, then</p><p>\[z \pm \Delta z = \frac{x \pm \Delta x}{y \pm \Delta y} = \frac{x}{y}\left(1 \pm \frac{\Delta x}{x}\right)\left(1 \pm \frac{\Delta y}{y}\right)^{-1}.\]</p><p>The series expansion for \(\left(1 \pm \frac{\Delta y}{y}\right)^{-1}\), to first power in \(\Delta y/y\), is \(1 \mp (\Delta y/y)\). The relative errors in independent variables are always added. So the error in \(z\) will be</p><p>\[\Delta z = z\left(\frac{\Delta x}{x} + \frac{\Delta y}{y}\right).\]</p><p>The above derivation makes the assumption that \(\Delta x/x \ll 1\), \(\Delta y/y \ll 1\). Therefore, the higher powers of these quantities are neglected.</p><p>In an experiment the initial number of radioactive nuclei is \(3000\). It is found that \(1000 \pm 40\) nuclei decayed in the first \(1.0\,\text{s}\). For \(|x| \ll 1\), \(\ln(1 + x) = x\) up to first power in \(x\). The error \(\Delta\lambda\), in the determination of the decay constant \(\lambda\), in \(\text{s}^{-1}\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial number of nuclei \(N_0 = 3000\) (exact). Number of nuclei decayed in \(t = 1.0\,\text{s}\) is \(N_{\text{decayed}} = 1000 \pm 40\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The time \(t = 1.0\,\text{s}\) and \(N_0\) have zero error. The error in the remaining number of nuclei \(N = N_0 - N_{\text{decayed}}\) has magnitude \(\Delta N = 40\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Radioactive decay law: \(N = N_0 e^{-\lambda t}\), so \(\lambda = \frac{1}{t}\ln\left(\frac{N_0}{N}\right)\). For \(|x| \ll 1\), \(\ln(1 + x) \approx x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The remaining number of nuclei at \(t = 1.0\,\text{s}\) is \(N = 3000 - 1000 = 2000\) with error \(\Delta N = 40\). Substituting into the decay constant formula gives \(\lambda \pm \Delta\lambda = \frac{1}{1.0}\ln\left(\frac{3000}{2000 \mp 40}\right) = \ln\left(\frac{3}{2}\right) - \ln\left(1 \mp \frac{40}{2000}\right)\). Using \(\ln(1 + x) \approx x\) for \(|x| = \frac{40}{2000} = 0.02 \ll 1\), we get \(\Delta\lambda = \frac{40}{2000} = 0.02\,\text{s}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\lambda = \frac{1}{t}(\ln N_0 - \ln N)\) gives \(|\Delta\lambda| = \frac{1}{t}\frac{\Delta N}{N} = \frac{40}{2000 \times 1.0} = 0.02\,\text{s}^{-1}\). Thus, the error in \(\lambda\) is \(0.02\,\text{s}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(0.04\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(0.03\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0.02\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(0.01\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q01 - Thermal decomposition generating nitrogen gas below 300 C</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The compound(s) which generate(s) \(\text{N}_2\) gas upon thermal decomposition below \(300^\circ\text{C}\) is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Thermal decomposition products of nitrogen-containing inorganic salts depend on the oxidation states of nitrogen and the thermal stability of the crystal lattice.</p>
+<p><strong>Step 2: Evaluation of Each Compound</strong><br/>1) \(\text{NH}_4\text{NO}_3\) decomposes around \(210^\circ\text{C}\) to give nitrous oxide and water: \(\text{NH}_4\text{NO}_3 \xrightarrow{\Delta} \text{N}_2\text{O} + 2\text{H}_2\text{O}\), so it does not generate \(\text{N}_2\) below \(300^\circ\text{C}\).<br/>2) \((\text{NH}_4)_2\text{Cr}_2\text{O}_7\) undergoes an exothermic redox decomposition around \(180^\circ\text{C}\): \((\text{NH}_4)_2\text{Cr}_2\text{O}_7 \xrightarrow{\Delta} \text{N}_2\uparrow + \text{Cr}_2\text{O}_3 + 4\text{H}_2\text{O}\), generating \(\text{N}_2\) below \(300^\circ\text{C}\).<br/>3) \(\text{Ba}(\text{N}_3)_2\) (barium azide) decomposes cleanly below \(200^\circ\text{C}\): \(\text{Ba}(\text{N}_3)_2 \xrightarrow{\Delta} \text{Ba} + 3\text{N}_2\uparrow\), generating pure \(\text{N}_2\).<br/>4) \(\text{Mg}_3\text{N}_2\) is an ionic nitride with high lattice energy and is thermally stable well above \(300^\circ\text{C}\).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the compounds that generate \(\text{N}_2\) gas upon thermal decomposition below \(300^\circ\text{C}\) are \((\text{NH}_4)_2\text{Cr}_2\text{O}_7\) and \(\text{Ba}(\text{N}_3)_2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\text{NH}_4\text{NO}_3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((\text{NH}_4)_2\text{Cr}_2\text{O}_7\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{Ba}(\text{N}_3)_2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\text{Mg}_3\text{N}_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q02 - Properties and bonding in binary transition metal carbonyls</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The correct statement(s) regarding the binary transition metal carbonyl compounds is (are) (Atomic numbers: \(\text{Fe} = 26, \text{Ni} = 28\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Binary transition metal carbonyls obey the 18-electron rule and feature synergistic \(\sigma\)-donation from \(\text{CO}\) to the metal and \(\pi\)-backbonding from filled metal \(d\) orbitals into empty \(\pi^*\) antibonding orbitals of \(\text{CO}\).</p>
+<p><strong>Step 2: Evaluation of Each Statement</strong><br/>1) In \(\text{Fe}(\text{CO})_5\), \(\text{Fe}\) contributes \(8\) valence electrons and five \(\text{CO}\) ligands contribute \(10\), totaling \(18\) valence electrons (not \(16\)). Similarly, \(\text{Ni}(\text{CO})_4\) has \(10 + 4(2) = 18\) valence electrons.<br/>2) Because \(\text{CO}\) is a strong-field \(\pi\)-acceptor ligand, it produces a large crystal-field splitting \(\Delta\), making binary metal carbonyls predominantly low spin.<br/>3) Lowering the oxidation state of the metal increases electron density on the metal centre, enhancing \(\pi\)-backbonding into the \(\pi^*\) orbital of \(\text{CO}\), which strengthens the \(\text{M}-\text{C}\) bond.<br/>4) Increasing the oxidation state of the metal reduces \(\pi\)-backbonding into the \(\text{CO}\) \(\pi^*\) orbital, which strengthens (not weakens) the \(\text{C}-\text{O}\) bond.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the correct statements are that binary transition metal carbonyls are predominantly low spin in nature, and the metal–carbon bond strengthens when the oxidation state of the metal is lowered.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Total number of valence shell electrons at metal centre in \(\text{Fe}(\text{CO})_5\) or \(\text{Ni}(\text{CO})_4\) is \(16\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>These are predominantly low spin in nature</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Metal–carbon bond strengthens when the oxidation state of the metal is lowered</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The carbonyl \(\text{C}-\text{O}\) bond weakens when the oxidation state of the metal is increased</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q03 - Periodic trends in compounds of group 15 elements</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Based on the compounds of group 15 elements, the correct statement(s) is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Down group 15 (\(\text{N}, \text{P}, \text{As}, \text{Sb}, \text{Bi}\)), atomic size and metallic character increase while electronegativity decreases.</p>
+<p><strong>Step 2: Evaluation of Each Statement</strong><br/>1) \(\text{Bi}_2\text{O}_5\) vs \(\text{N}_2\text{O}_5\): As metallic character increases down the group, oxide basicity increases; \(\text{N}_2\text{O}_5\) is strongly acidic whereas \(\text{Bi}_2\text{O}_5\) is more basic.<br/>2) \(\text{NF}_3\) vs \(\text{BiF}_3\): Due to the much smaller electronegativity difference between \(\text{N}\) and \(\text{F}\) than between \(\text{Bi}\) and \(\text{F}\) (and Fajans' rules / metallic nature of \(\text{Bi}\)), \(\text{NF}_3\) is covalent while \(\text{BiF}_3\) is predominantly ionic.<br/>3) \(\text{PH}_3\) vs \(\text{NH}_3\): \(\text{NH}_3\) forms strong intermolecular hydrogen bonds, so its boiling point is significantly higher than that of \(\text{PH}_3\) (which lacks hydrogen bonding).<br/>4) \(\text{N}-\text{N}\) vs \(\text{P}-\text{P}\) single bond: Because of the small atomic radius of nitrogen and strong lone-pair–lone-pair repulsion along the short \(\text{N}-\text{N}\) bond, the \(\text{N}-\text{N}\) single bond is weaker than the \(\text{P}-\text{P}\) single bond.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the correct statements are that \(\text{Bi}_2\text{O}_5\) is more basic than \(\text{N}_2\text{O}_5\), \(\text{NF}_3\) is more covalent than \(\text{BiF}_3\), and \(\text{PH}_3\) boils at lower temperature than \(\text{NH}_3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\text{Bi}_2\text{O}_5\) is more basic than \(\text{N}_2\text{O}_5\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\text{NF}_3\) is more covalent than \(\text{BiF}_3\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(\text{PH}_3\) boils at lower temperature than \(\text{NH}_3\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The \(\text{N}-\text{N}\) single bond is stronger than the \(\text{P}-\text{P}\) single bond</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q04 - Stereochemical outcome of three sequential SN2 reactions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the following reaction sequence, the correct structure(s) of \(\text{X}\) is (are)</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Reaction sequence from X via PBr3, NaI, and NaN3 to enantiomerically pure trans-1-azido-3-methylcyclopentane" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each step in the sequence proceeds via an \(\text{S}_\text{N}2\) substitution at the carbon bearing the leaving group, causing one inversion of configuration per step.</p>
+<p><strong>Step 2: Step-by-Step Stereochemical Analysis</strong><br/>1) \(\text{ROH} \xrightarrow{\text{PBr}_3, \text{Et}_2\text{O}} \text{RBr}\): First \(\text{S}_\text{N}2\) inversion.<br/>2) \(\text{RBr} \xrightarrow{\text{NaI}, \text{Me}_2\text{CO}} \text{RI}\): Second \(\text{S}_\text{N}2\) inversion (Finkelstein reaction).<br/>3) \(\text{RI} \xrightarrow{\text{NaN}_3, \text{HCONMe}_2} \text{RN}_3\): Third \(\text{S}_\text{N}2\) inversion.<br/>Three consecutive inversions result in a net inversion of configuration at the \(\text{C}-\text{OH}\) stereocentre, while the methyl-bearing stereocentre remains unchanged. In the product, with the cyclopentane apex at the top, the methyl group on the left is on a wedge (\(3R\)) and the azido group on the right is on a dash (\(1R\)). Thus, \(\text{X}\) must have the \((1S, 3R)\) configuration: with the apex at the top and the methyl group on the left on a wedge, the \(-\text{OH}\) group on the right must also be on a wedge.</p>
+<p><strong>Step 3: Evaluation of Candidate Structures</strong><br/>Checking the candidates with the apex at the bottom: a wedge methyl on the left gives the \((3S)\) configuration rather than \((3R)\), so neither of those matches \((1S, 3R)\). Only the <em>cis</em>-3-methylcyclopentanol drawn with the apex at the top and both \(-\text{Me}\) and \(-\text{OH}\) on wedges has the \((1S, 3R)\) configuration.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the only correct structure for \(\text{X}\) is \((1S, 3R)\)-3-methylcyclopentanol (the <em>cis</em> isomer with both substituents on wedges in the top-apex orientation).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="trans-3-methylcyclopentanol with Me wedge and OH dash" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="cis-3-methylcyclopentanol with Me wedge and OH wedge" /></p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="3-methylcyclopentanol inverted ring with Me wedge and OH dash" /></p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="3-methylcyclopentanol inverted ring with Me wedge and OH wedge" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2018_SECTION1_Q05 - Reactions forming 1,3,5-trimethylbenzene</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The reaction(s) leading to the formation of 1,3,5-trimethylbenzene is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>1,3,5-Trimethylbenzene (mesitylene) can be synthesized by symmetrical trimerization of acetone or propyne, or by complete reduction of three symmetrically placed carbonyl substituents at the 1, 3, and 5 positions.</p>
+<p><strong>Step 2: Evaluation of Each Reaction</strong><br/>1) Heating acetone with concentrated \(\text{H}_2\text{SO}_4\) causes self-condensation and cyclization of three acetone molecules to yield 1,3,5-trimethylbenzene.<br/>2) Passing propyne through a heated iron tube at \(873\,\text{K}\) results in cyclic trimerization to form 1,3,5-trimethylbenzene.<br/>3) Treating 1,3,5-triacetylbenzene with \(\text{Br}_2/\text{NaOH}\) followed by \(\text{H}_3\text{O}^+\) (haloform reaction) converts all three acetyl groups into carboxylic acid groups (benzene-1,3,5-tricarboxylic acid), and heating with sodalime decarboxylates all three \(-\text{COOH}\) groups to yield benzene, not 1,3,5-trimethylbenzene.<br/>4) Treating benzene-1,3,5-tricarbaldehyde with \(\text{Zn/Hg}\) and \(\text{HCl}\) (Clemmensen reduction) reduces each \(-\text{CHO}\) group to a \(-\text{CH}_3\) group, yielding 1,3,5-trimethylbenzene.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the reactions leading to the formation of 1,3,5-trimethylbenzene are the acid-catalyzed condensation of acetone, the thermal trimerization of propyne, and the Clemmensen reduction of benzene-1,3,5-tricarbaldehyde.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Acetone heated with concentrated H2SO4" /></p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Propyne passed through heated iron tube at 873 K" /></p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="1,3,5-triacetylbenzene treated with Br2/NaOH, H3O+, and sodalime heat" /></p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Benzene-1,3,5-tricarbaldehyde treated with Zn/Hg and HCl" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

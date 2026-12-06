@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION3_Q10 - Arrhenius plot and backward rate constant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The plot of \(\log k_f\) versus \(1/T\) for a reversible reaction \(\text{A (g)} \rightleftharpoons \text{P (g)}\) is shown.</p><p><img src="@@PLUGINFILE@@/img-14.jpeg" alt="Plot of log kf versus 1/T showing log kf = 9 at 1/T = 0.002 K^-1" /></p><p>Pre-exponential factors for the forward and backward reactions are \(10^{15}\text{ s}^{-1}\) and \(10^{11}\text{ s}^{-1}\), respectively. If the value of \(\log K\) for the reaction at \(500\text{ K}\) is \(6\), the value of \(|\log k_b|\) at \(250\text{ K}\) is ____.</p><p>[K = equilibrium constant of the reaction<br/>\(k_f =\) rate constant of forward reaction<br/>\(k_b =\) rate constant of backward reaction]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For the reversible reaction \(\text{A (g)} \rightleftharpoons \text{P (g)}\): pre-exponential factors \(A_f = 10^{15}\text{ s}^{-1}\) and \(A_b = 10^{11}\text{ s}^{-1}\). At \(T = 500\text{ K}\) (so \(1/T = 0.002\text{ K}^{-1}\)), the plot gives \(\log k_f = 9\) and \(\log K = 6\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both forward and backward reactions obey the Arrhenius equation with temperature-independent activation energies \(E_{a,f}\) and \(E_{a,b}\). Logarithms are base \(10\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equilibrium constant: \(K = \frac{k_f}{k_b} \implies \log K = \log k_f - \log k_b\).<br/>2. Arrhenius equation: \(\log k = \log A - \frac{E_a}{2.303 R T}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(T = 500\text{ K}\):<br/>\(\log K = \log k_f - \log k_b \implies 6 = 9 - \log k_b(500) \implies \log k_b(500) = 3\).<br/>Applying the Arrhenius equation to the backward reaction at \(T = 500\text{ K}\):<br/>\(\log k_b(500) = \log A_b - \frac{E_{a,b}}{2.303 R (500)}\)<br/>\(3 = \log(10^{11}) - \frac{E_{a,b}}{2.303 R (500)} = 11 - \frac{E_{a,b}}{2.303 R (500)}\)<br/>\(\frac{E_{a,b}}{2.303 R (500)} = 11 - 3 = 8\).<br/>Now, at \(T = 250\text{ K}\), since \(250\text{ K} = \frac{500\text{ K}}{2}\):<br/>\(\frac{E_{a,b}}{2.303 R (250)} = 2 \times \frac{E_{a,b}}{2.303 R (500)} = 2 \times 8 = 16\).<br/>Therefore, at \(T = 250\text{ K}\):<br/>\(\log k_b(250) = 11 - 16 = -5\).<br/>Taking the absolute value:<br/>\(|\log k_b| = |-5| = 5\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Decreasing temperature from \(500\text{ K}\) to \(250\text{ K}\) doubles \(1/T\) and decreases \(\log k_b\) by \(8\) units from \(3\) to \(-5\), giving \(|\log k_b| = 5\). The final answer is \(5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION3_Q11 - Adiabatic and isothermal processes of monoatomic gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of an ideal monoatomic gas undergoes two reversible processes (\(\text{A} \to \text{B}\) and \(\text{B} \to \text{C}\)) as shown in the given figure:</p><p><img src="@@PLUGINFILE@@/img-15.jpeg" alt="Temperature versus Volume graph showing adiabatic process A to B and isothermal process B to C" /></p><p>\(\text{A} \to \text{B}\) is an adiabatic process. If the total heat absorbed in the entire process (\(\text{A} \to \text{B}\) and \(\text{B} \to \text{C}\)) is \(R T_2 \ln 10\), the value of \(2 \log V_3\) is ____.</p><p>[Use, molar heat capacity of the gas at constant pressure, \(C_{p,m} = \frac{5}{2} R\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Moles of ideal monatomic gas: \(n = 1\text{ mol}\). From the \(T\text{–}V\) diagram: state A has \(V_1 = 10\text{ m}^3, T_1 = 600\text{ K}\); state B has \(V_2, T_2 = 60\text{ K}\); state C has \(V_3, T_2 = 60\text{ K}\). Process \(\text{A} \to \text{B}\) is reversible adiabatic, and \(\text{B} \to \text{C}\) is reversible isothermal. Total heat absorbed: \(q_{\text{total}} = R T_2 \ln 10\). Molar heat capacity \(C_{p,m} = \frac{5}{2} R\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The gas behaves ideally with constant heat capacities, and \(\log\) denotes the base-10 logarithm.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mayer's relation: \(C_{V,m} = C_{p,m} - R = \frac{3}{2} R\), so \(\gamma = \frac{C_{p,m}}{C_{V,m}} = \frac{5}{3}\) and \(\gamma - 1 = \frac{2}{3}\).<br/>2. Reversible adiabatic relation: \(T_1 V_1^{\gamma - 1} = T_2 V_2^{\gamma - 1}\), with \(q_{AB} = 0\).<br/>3. Reversible isothermal heat absorbed for \(1\text{ mol}\): \(q_{BC} = R T_2 \ln\left(\frac{V_3}{V_2}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the adiabatic process \(\text{A} \to \text{B}\):<br/>\(T_1 V_1^{2/3} = T_2 V_2^{2/3}\)<br/>\(\left(\frac{V_2}{V_1}\right)^{2/3} = \frac{T_1}{T_2} = \frac{600}{60} = 10\)<br/>\(\frac{V_2}{10} = 10^{3/2} \implies V_2 = 10^{5/2}\text{ m}^3\).<br/>For the total heat absorbed:<br/>\(q_{\text{total}} = q_{AB} + q_{BC} = 0 + R T_2 \ln\left(\frac{V_3}{V_2}\right) = R T_2 \ln 10\).<br/>Equating the arguments of the logarithm:<br/>\(\frac{V_3}{V_2} = 10 \implies V_3 = 10 V_2 = 10 \times 10^{5/2} = 10^{7/2}\text{ m}^3\).<br/>Therefore:<br/>\(2 \log V_3 = 2 \log_{10}(10^{7/2}) = 2 \times \frac{7}{2} = 7\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(V_2 = 10^{2.5}\text{ m}^3\) and \(V_3 = 10^{3.5}\text{ m}^3\) represent expansion steps consistent with cooling in adiabatic expansion and heat absorption in isothermal expansion. The value of \(2 \log V_3\) is \(7\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION3_Q12 - Standard Gibbs free energy change from equilibrium plot</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a one-litre flask, \(6\text{ moles}\) of \(\text{A}\) undergoes the reaction \(\text{A (g)} \rightleftharpoons \text{P (g)}\). The progress of product formation at two temperatures (in Kelvin), \(T_1\) and \(T_2\), is shown in the figure:</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Concentration of P versus Time at temperatures T1 and T2" /></p><p>If \(T_1 = 2T_2\) and \((\Delta G_2^\circ - \Delta G_1^\circ) = R T_2 \ln x\), then the value of \(x\) is ___.</p><p>[\(\Delta G_1^\circ\) and \(\Delta G_2^\circ\) are standard Gibb's free energy change for the reaction at temperatures \(T_1\) and \(T_2\), respectively.]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Flask volume: \(V = 1\text{ L}\). Initial moles of \(\text{A}\): \(6\text{ mol}\), so \([\text{A}]_0 = 6\text{ mol L}^{-1}\). From the graph, at equilibrium: \([\text{P}]_{\text{eq}} = 4\text{ mol L}^{-1}\) at \(T_1\), and \([\text{P}]_{\text{eq}} = 2\text{ mol L}^{-1}\) at \(T_2\). Given \(T_1 = 2T_2\) and \(\Delta G_2^\circ - \Delta G_1^\circ = R T_2 \ln x\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For the \(1:1\) gas-phase isomerization \(\text{A (g)} \rightleftharpoons \text{P (g)}\) with \(\Delta n_g = 0\), \(K_p = K_c = \frac{[\text{P}]_{\text{eq}}}{[\text{A}]_{\text{eq}}}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equilibrium constant: \(K = \frac{[\text{P}]_{\text{eq}}}{[\text{A}]_{\text{eq}}}\).<br/>2. Standard Gibbs free energy change: \(\Delta G^\circ = -R T \ln K\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At temperature \(T_1\):<br/>\([\text{P}]_{\text{eq}} = 4\text{ mol L}^{-1}\) and \([\text{A}]_{\text{eq}} = 6 - 4 = 2\text{ mol L}^{-1}\).<br/>\(K_1 = \frac{4}{2} = 2\).<br/>\(\Delta G_1^\circ = -R T_1 \ln K_1 = -R (2T_2) \ln 2 = -R T_2 \ln 4\).<br/>At temperature \(T_2\):<br/>\([\text{P}]_{\text{eq}} = 2\text{ mol L}^{-1}\) and \([\text{A}]_{\text{eq}} = 6 - 2 = 4\text{ mol L}^{-1}\).<br/>\(K_2 = \frac{2}{4} = \frac{1}{2}\).<br/>\(\Delta G_2^\circ = -R T_2 \ln K_2 = -R T_2 \ln\left(\frac{1}{2}\right) = R T_2 \ln 2\).<br/>Taking the difference:<br/>\(\Delta G_2^\circ - \Delta G_1^\circ = R T_2 \ln 2 - (-R T_2 \ln 4) = R T_2 (\ln 2 + \ln 4) = R T_2 \ln 8\).<br/>Comparing with \(R T_2 \ln x\), we obtain \(x = 8\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(K_1 = 2 > 1\) (\(\Delta G_1^\circ &lt; 0\)) and \(K_2 = 1/2 &lt; 1\) (\(\Delta G_2^\circ &gt; 0\)), \(\Delta G_2^\circ - \Delta G_1^\circ\) is positive, consistent with \(x = 8 &gt; 1\). The value of \(x\) is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION3_Q13 - Number of sp2 carbons in tetra-imine product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The total number of \(sp^2\) hybridised carbon atoms in the major product <strong>P</strong> (a non-heterocyclic compound) of the following reaction is ___.</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Reaction of 1,1,2,2-tetracyanoethane with excess LiAlH4 then H2O, followed by excess acetophenone" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Starting compound: 1,1,2,2-tetracyanoethane, \((\text{NC})_2\text{CH–CH}(\text{CN})_2\). Reagents: (i) excess \(\mathrm{LiAlH}_4\) followed by \(\mathrm{H}_2\mathrm{O}\); (ii) excess acetophenone (\(\mathrm{PhCOCH}_3\)). The major product <strong>P</strong> is specified to be non-heterocyclic.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Excess \(\mathrm{LiAlH}_4\) completely reduces all four nitrile groups to primary amines, and excess acetophenone condenses with all four primary amine groups to form a tetra-imine (Schiff base).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Reduction of nitrile: \(-\text{CN} \xrightarrow{\mathrm{LiAlH}_4, \mathrm{H}_2\mathrm{O}} -\text{CH}_2\text{NH}_2\).<br/>2. Imine formation: \(-\text{CH}_2\text{NH}_2 + \text{PhCOCH}_3 \to -\text{CH}_2\text{N}=\text{C}(\text{CH}_3)\text{Ph} + \text{H}_2\text{O}\).<br/>3. A carbon atom with one \(\pi\) bond (double bond, as in an aromatic ring or an imine \(\text{C}=\text{N}\)) is \(sp^2\) hybridized.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In step (i), reduction yields the tetra-amine \((\text{H}_2\text{NCH}_2)_2\text{CH–CH}(\text{CH}_2\text{NH}_2)_2\).<br/>In step (ii), condensation of all four \(-\text{NH}_2\) groups with four equivalents of acetophenone yields the non-heterocyclic tetra-imine <strong>P</strong>:<br/>\(\left[\text{Ph}(\text{CH}_3)\text{C}=\text{NCH}_2\right]_2\text{CH–CH}\left[\text{CH}_2\text{N}=\text{C}(\text{CH}_3)\text{Ph}\right]_2\).<br/>Count the \(sp^2\) hybridized carbons in <strong>P</strong>:<br/>- Central ethane carbons (\(-\text{CH–CH}-\)) and the four \(-\text{CH}_2-\) carbons: \(6\) carbons, all \(sp^3\) hybridized.<br/>- In each of the \(4\) imine branches \(-\text{N}=\text{C}(\text{CH}_3)\text{Ph}\): the imine carbon (\(>\text{C}=\text{N}-\)) is \(sp^2\) (\(1\) carbon), the phenyl ring has \(6\) \(sp^2\) carbons, and the methyl carbon (\(-\text{CH}_3\)) is \(sp^3\).<br/>- Thus, each branch contains \(1 + 6 = 7\) \(sp^2\) hybridized carbons.<br/>- Across all \(4\) branches: \(4 \times 7 = 28\) \(sp^2\) hybridized carbon atoms.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Total carbons in <strong>P</strong> = \(6 + 4 \times 8 = 38\), of which \(6 + 4 = 10\) are \(sp^3\) and \(28\) are \(sp^2\). The total number of \(sp^2\) hybridized carbon atoms is \(28\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>28</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION4_Q14 - Phosphorus compounds and their reaction products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the reactions (in the given stoichiometry of the reactants) in List-I with one of their products given in List-II and choose the correct option.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) \(\mathrm{P}_2\mathrm{O}_3 + 3\mathrm{H}_2\mathrm{O} \to\)</td><td>(1) \(\mathrm{P(O)(OCH}_3)\mathrm{Cl}_2\)</td></tr><tr><td>(Q) \(\mathrm{P}_4 + 3\mathrm{NaOH} + 3\mathrm{H}_2\mathrm{O} \to\)</td><td>(2) \(\mathrm{H}_3\mathrm{PO}_3\)</td></tr><tr><td>(R) \(\mathrm{PCl}_5 + \mathrm{CH}_3\mathrm{COOH} \to\)</td><td>(3) \(\mathrm{PH}_3\)</td></tr><tr><td>(S) \(\mathrm{H}_3\mathrm{PO}_2 + 2\mathrm{H}_2\mathrm{O} + 4\mathrm{AgNO}_3 \to\)</td><td>(4) \(\mathrm{POCl}_3\)</td></tr><tr><td></td><td>(5) \(\mathrm{H}_3\mathrm{PO}_4\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Oxides and halides of phosphorus undergo characteristic hydrolysis, disproportionation, and chlorination reactions, while hypophosphorous acid acts as a strong reducing agent.</p><p><strong>Step 2: Evaluation</strong><br/>1. Hydrolysis of phosphorus trioxide: \(\mathrm{P}_2\mathrm{O}_3 + 3\mathrm{H}_2\mathrm{O} \to 2\mathrm{H}_3\mathrm{PO}_3\) (phosphorous acid).<br/>2. Disproportionation of white phosphorus in aqueous alkali: \(\mathrm{P}_4 + 3\mathrm{NaOH} + 3\mathrm{H}_2\mathrm{O} \to \mathrm{PH}_3 + 3\mathrm{NaH}_2\mathrm{PO}_2\) (phosphine and sodium hypophosphite).<br/>3. Reaction of phosphorus pentachloride with acetic acid: \(\mathrm{PCl}_5 + \mathrm{CH}_3\mathrm{COOH} \to \mathrm{CH}_3\mathrm{COCl} + \mathrm{POCl}_3 + \mathrm{HCl}\) (phosphoryl chloride is formed).<br/>4. Reduction of silver nitrate by hypophosphorous acid: \(\mathrm{H}_3\mathrm{PO}_2 + 2\mathrm{H}_2\mathrm{O} + 4\mathrm{AgNO}_3 \to 4\mathrm{Ag} + 4\mathrm{HNO}_3 + \mathrm{H}_3\mathrm{PO}_4\) (orthophosphoric acid is produced).</p><p><strong>Step 3: Application</strong><br/>Each balanced reaction uniquely identifies one product: \(\mathrm{H}_3\mathrm{PO}_3\), \(\mathrm{PH}_3\), \(\mathrm{POCl}_3\), and \(\mathrm{H}_3\mathrm{PO}_4\), respectively.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is \(P \to 2; Q \to 3; R \to 4; S \to 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 2;\ Q \to 3;\ R \to 1;\ S \to 5\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 3;\ Q \to 5;\ R \to 4;\ S \to 2\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 5;\ Q \to 2;\ R \to 1;\ S \to 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P \to 2;\ Q \to 3;\ R \to 4;\ S \to 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION4_Q15 - Crystal field electronic configurations of metal complexes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the electronic configurations in List-I with appropriate metal complex ions in List-II and choose the correct option.</p><p>[Atomic Number: \(\mathrm{Fe} = 26, \mathrm{Mn} = 25, \mathrm{Co} = 27\)]</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) \(t_{2g}^6 e_g^0\)</td><td>(1) \([\mathrm{Fe(H}_2\mathrm{O})_6]^{2+}\)</td></tr><tr><td>(Q) \(t_{2g}^3 e_g^2\)</td><td>(2) \([\mathrm{Mn(H}_2\mathrm{O})_6]^{2+}\)</td></tr><tr><td>(R) \(e^2 t_2^3\)</td><td>(3) \([\mathrm{Co(NH}_3)_6]^{3+}\)</td></tr><tr><td>(S) \(t_{2g}^4 e_g^2\)</td><td>(4) \([\mathrm{FeCl}_4]^-\)</td></tr><tr><td></td><td>(5) \([\mathrm{CoCl}_4]^{2-}\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to crystal field theory, octahedral complexes split \(d\)-orbitals into lower-energy \(t_{2g}\) and higher-energy \(e_g\) sets, whereas tetrahedral complexes split them into lower-energy \(e\) and higher-energy \(t_2\) sets (always high-spin due to small \(\Delta_t\)).</p><p><strong>Step 2: Evaluation</strong><br/>1. Configuration \(t_{2g}^6 e_g^0\) corresponds to an octahedral low-spin \(d^6\) complex. In \([\mathrm{Co(NH}_3)_6]^{3+}\), \(\mathrm{Co}^{3+}\) is \(3d^6\) and \(\mathrm{NH}_3\) acts as a strong-field ligand, giving \(t_{2g}^6 e_g^0\).<br/>2. Configuration \(t_{2g}^3 e_g^2\) corresponds to an octahedral high-spin \(d^5\) complex. In \([\mathrm{Mn(H}_2\mathrm{O})_6]^{2+}\), \(\mathrm{Mn}^{2+}\) is \(3d^5\) with weak-field \(\mathrm{H}_2\mathrm{O}\) ligands, giving \(t_{2g}^3 e_g^2\).<br/>3. Configuration \(e^2 t_2^3\) corresponds to a tetrahedral \(d^5\) complex. In \([\mathrm{FeCl}_4]^-\), \(\mathrm{Fe}^{3+}\) is \(3d^5\) in tetrahedral coordination, giving \(e^2 t_2^3\) (whereas \([\mathrm{CoCl}_4]^{2-}\) has \(\mathrm{Co}^{2+}\), \(3d^7\), giving \(e^4 t_2^3\)).<br/>4. Configuration \(t_{2g}^4 e_g^2\) corresponds to an octahedral high-spin \(d^6\) complex. In \([\mathrm{Fe(H}_2\mathrm{O})_6]^{2+}\), \(\mathrm{Fe}^{2+}\) is \(3d^6\) with weak-field \(\mathrm{H}_2\mathrm{O}\) ligands, giving \(t_{2g}^4 e_g^2\).</p><p><strong>Step 3: Application</strong><br/>Matching each crystal field configuration to its metal ion, oxidation state, geometry, and ligand field strength yields a unique correspondence.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is \(P \to 3; Q \to 2; R \to 4; S \to 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 1;\ Q \to 4;\ R \to 2;\ S \to 3\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 1;\ Q \to 2;\ R \to 4;\ S \to 5\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 3;\ Q \to 2;\ R \to 5;\ S \to 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P \to 3;\ Q \to 2;\ R \to 4;\ S \to 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION4_Q16 - Stereochemical outcomes of SN1 and SN2 reactions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Match the reactions in List-I with the features of their products in List-II and choose the correct option.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) \((-)\)-1-Bromo-2-ethylpentane (single enantiomer) \(\xrightarrow{\text{aq. NaOH,\ S}_\text{N}2\text{ reaction}}\)</td><td>(1) Inversion of configuration</td></tr><tr><td>(Q) \((-)\)-2-Bromopentane (single enantiomer) \(\xrightarrow{\text{aq. NaOH,\ S}_\text{N}2\text{ reaction}}\)</td><td>(2) Retention of configuration</td></tr><tr><td>(R) \((-)\)-3-Bromo-3-methylhexane (single enantiomer) \(\xrightarrow{\text{aq. NaOH,\ S}_\text{N}1\text{ reaction}}\)</td><td>(3) Mixture of enantiomers</td></tr><tr><td>(S) \(\mathrm{Me\ H\ Me\ Br}\) (single enantiomer) \(\xrightarrow{\text{aq. NaOH,\ S}_\text{N}1\text{ reaction}}\)</td><td>(4) Mixture of structural isomers</td></tr><tr><td></td><td>(5) Mixture of diastereomers</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In an \(\mathrm{S_N2}\) reaction, backside nucleophilic attack inverts the configuration at the reacting carbon; if the reacting carbon is not the stereocenter, the stereocenter's configuration is retained. In an \(\mathrm{S_N1}\) reaction, formation of a planar carbocation intermediate leads to nucleophilic attack from both faces, producing enantiomers if there is only one stereocenter, or diastereomers if a second stereocenter remains intact.</p><p><strong>Step 2: Evaluation</strong><br/>1. In \((-)\)-1-bromo-2-ethylpentane, the bromine atom is on C-1 (achiral), while the stereocenter is at C-2. Substitution at C-1 via \(\mathrm{S_N2}\) does not break any bond to C-2, resulting in retention of configuration at the stereocenter.<br/>2. In \((-)\)-2-bromopentane, the bromine atom is directly attached to the chiral center C-2. An \(\mathrm{S_N2}\) reaction proceeds with inversion of configuration.<br/>3. In \((-)\)-3-bromo-3-methylhexane, C-3 is the sole stereocenter. Solvolysis via \(\mathrm{S_N1}\) forms a planar carbocation at C-3, yielding a racemic mixture (mixture of enantiomers).<br/>4. When a single enantiomer containing two stereocenters undergoes an \(\mathrm{S_N1}\) reaction at one stereocenter, the planar carbocation intermediate generates both \(R\) and \(S\) configurations at the reacting center while the other stereocenter retains its original configuration, producing a mixture of diastereomers.</p><p><strong>Step 3: Application</strong><br/>Matching each reaction mechanism and substrate stereochemistry to its product outcome gives the unique combination.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is \(P \to 2; Q \to 1; R \to 3; S \to 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 1;\ Q \to 2;\ R \to 5;\ S \to 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P \to 2;\ Q \to 1;\ R \to 3;\ S \to 5\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 1;\ Q \to 2;\ R \to 5;\ S \to 4\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 2;\ Q \to 4;\ R \to 3;\ S \to 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2023_SECTION4_Q17 - Named organic reactions and starting reactants</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The major products obtained from the reactions in List-II are the reactants for the named reactions mentioned in List-I. Match List-I with List-II and choose the correct option.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) Etard reaction</td><td>(1) Acetophenone \(\xrightarrow{\text{Zn-Hg, HCl}}\)</td></tr><tr><td>(Q) Gattermann reaction</td><td>(2) Toluene \(\xrightarrow[\text{(ii) SOCl}_2]{\text{(i) KMnO}_4,\ \text{KOH},\ \Delta}\)</td></tr><tr><td>(R) Gattermann-Koch reaction</td><td>(3) Benzene \(\xrightarrow[\text{anhyd. AlCl}_3]{\text{CH}_3\text{Cl}}\)</td></tr><tr><td>(S) Rosenmund reduction</td><td>(4) Aniline \(\xrightarrow[\text{273–278 K}]{\text{NaNO}_2/\text{HCl}}\)</td></tr><tr><td></td><td>(5) Phenol \(\xrightarrow{\text{Zn},\ \Delta}\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each named reaction in aromatic chemistry requires a specific starting functional group: Etard reaction uses toluene, Gattermann reaction uses a diazonium salt, Gattermann-Koch reaction uses benzene (or an arene), and Rosenmund reduction uses an acyl chloride.</p><p><strong>Step 2: Evaluation</strong><br/>First, identify the major products of the reactions in the second column:<br/>- Clemmensen reduction of acetophenone with \(\mathrm{Zn\text{-}Hg/HCl}\) gives ethylbenzene.<br/>- Oxidation of toluene with \(\mathrm{KMnO}_4/\mathrm{KOH}, \Delta\) gives benzoic acid (after workup), and treatment with \(\mathrm{SOCl}_2\) yields benzoyl chloride (\(\mathrm{PhCOCl}\)).<br/>- Friedel-Crafts alkylation of benzene with \(\mathrm{CH}_3\mathrm{Cl}/\text{anhyd. }\mathrm{AlCl}_3\) yields toluene.<br/>- Diazotization of aniline with \(\mathrm{NaNO}_2/\mathrm{HCl}\) at \(273\text{–}278\text{ K}\) yields benzenediazonium chloride.<br/>- Distillation of phenol with zinc dust (\(\mathrm{Zn}, \Delta\)) yields benzene.<br/>Now match each named reaction with its required reactant:<br/>- Etard reaction oxidizes toluene to benzaldehyde using \(\mathrm{CrO}_2\mathrm{Cl}_2\), so it uses the product from Friedel-Crafts methylation of benzene.<br/>- Gattermann reaction converts benzenediazonium chloride into chlorobenzene or bromobenzene using \(\mathrm{Cu}/\mathrm{HCl}\) or \(\mathrm{Cu}/\mathrm{HBr}\), so it uses the product from diazotization of aniline.<br/>- Gattermann-Koch reaction formylates benzene using \(\mathrm{CO}, \mathrm{HCl}/\text{anhyd. }\mathrm{AlCl}_3\) to give benzaldehyde, so it uses the product from zinc-dust reduction of phenol.<br/>- Rosenmund reduction hydrogenates benzoyl chloride over \(\mathrm{Pd\text{-}BaSO}_4\) to benzaldehyde, so it uses the product from oxidation of toluene followed by \(\mathrm{SOCl}_2\).</p><p><strong>Step 3: Application</strong><br/>Connecting each named reaction to the synthesis of its starting material gives a one-to-one correspondence.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is \(P \to 3; Q \to 4; R \to 5; S \to 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 2;\ Q \to 4;\ R \to 1;\ S \to 3\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 1;\ Q \to 3;\ R \to 5;\ S \to 2\)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>\(P \to 3;\ Q \to 2;\ R \to 1;\ S \to 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P \to 3;\ Q \to 4;\ R \to 5;\ S \to 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2023</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q01 - Greatest integer of squared trigonometric sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be real numbers such that \(-\frac{\pi}{4} &lt; \beta &lt; 0 &lt; \alpha &lt; \frac{\pi}{4}\). If \(\sin(\alpha + \beta) = \frac{1}{3}\) and \(\cos(\alpha - \beta) = \frac{2}{3}\), then the greatest integer less than or equal to</p>
+<p>\[\left( \frac{\sin \alpha}{\cos \beta} + \frac{\cos \beta}{\sin \alpha} + \frac{\cos \alpha}{\sin \beta} + \frac{\sin \beta}{\cos \alpha} \right)^2\]</p>
+<p>is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given real numbers \(\alpha\) and \(\beta\) satisfying \(-\frac{\pi}{4} &lt; \beta &lt; 0 &lt; \alpha &lt; \frac{\pi}{4}\), with \(\sin(\alpha + \beta) = \frac{1}{3}\) and \(\cos(\alpha - \beta) = \frac{2}{3}\). We need to find \(\lfloor E^2 \rfloor\), where \(E = \frac{\sin \alpha}{\cos \beta} + \frac{\cos \beta}{\sin \alpha} + \frac{\cos \alpha}{\sin \beta} + \frac{\sin \beta}{\cos \alpha}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>From the given bounds, \(-\frac{\pi}{4} &lt; \alpha + \beta &lt; \frac{\pi}{4}\) and \(0 &lt; \alpha - \beta &lt; \frac{\pi}{2}\). Also, \(\sin \alpha &gt; 0\), \(\cos \alpha &gt; 0\), \(\cos \beta &gt; 0\), and \(\sin \beta &lt; 0\), so all denominators in \(E\) are non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the trigonometric identities:
+\(\sin \alpha \cos \alpha + \sin \beta \cos \beta = \frac{1}{2}(\sin 2\alpha + \sin 2\beta) = \sin(\alpha + \beta)\cos(\alpha - \beta)\),
+\(\sin \alpha \sin \beta + \cos \alpha \cos \beta = \cos(\alpha - \beta)\), and
+\(\sin 2\alpha \sin 2\beta = \frac{1}{2}[\cos 2(\alpha - \beta) - \cos 2(\alpha + \beta)] = \cos^2(\alpha - \beta) + \sin^2(\alpha + \beta) - 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Grouping the first and fourth terms, and the second and third terms of \(E\):
+\[E = \left(\frac{\sin \alpha}{\cos \beta} + \frac{\sin \beta}{\cos \alpha}\right) + \left(\frac{\cos \beta}{\sin \alpha} + \frac{\cos \alpha}{\sin \beta}\right)\]
+\[E = \frac{\sin \alpha \cos \alpha + \sin \beta \cos \beta}{\cos \alpha \cos \beta} + \frac{\sin \beta \cos \beta + \sin \alpha \cos \alpha}{\sin \alpha \sin \beta}\]
+\[E = \sin(\alpha + \beta)\cos(\alpha - \beta) \left(\frac{1}{\cos \alpha \cos \beta} + \frac{1}{\sin \alpha \sin \beta}\right)\]
+\[E = \sin(\alpha + \beta)\cos(\alpha - \beta) \left(\frac{\sin \alpha \sin \beta + \cos \alpha \cos \beta}{\sin \alpha \cos \alpha \sin \beta \cos \beta}\right) = \frac{4 \sin(\alpha + \beta) \cos^2(\alpha - \beta)}{\sin 2\alpha \sin 2\beta}\]
+Now compute the denominator:
+\[\sin 2\alpha \sin 2\beta = \cos^2(\alpha - \beta) + \sin^2(\alpha + \beta) - 1 = \left(\frac{2}{3}\right)^2 + \left(\frac{1}{3}\right)^2 - 1 = \frac{4}{9} + \frac{1}{9} - 1 = -\frac{4}{9}\]
+Substituting the values into \(E\):
+\[E = \frac{4 \cdot \frac{1}{3} \cdot \left(\frac{2}{3}\right)^2}{-\frac{4}{9}} = \frac{\frac{16}{27}}{-\frac{4}{9}} = -\frac{4}{3}\]
+Therefore, \(E^2 = \left(-\frac{4}{3}\right)^2 = \frac{16}{9} \approx 1.778\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(1 \le \frac{16}{9} &lt; 2\), the greatest integer less than or equal to \(E^2\) is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q02 - Solution of first order differential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If \(y(x)\) is the solution of the differential equation</p>
+<p>\[x\,dy - (y^2 - 4y)\,dx = 0 \text{ for } x &gt; 0, \quad y(1) = 2,\]</p>
+<p>and the slope of the curve \(y = y(x)\) is never zero, then the value of \(10\,y(\sqrt{2})\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(x\,dy - (y^2 - 4y)\,dx = 0\) for \(x &gt; 0\), with initial condition \(y(1) = 2\). The slope \(\frac{dy}{dx}\) is never zero. We need to find \(10\,y(\sqrt{2})\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{dy}{dx} = \frac{y(y - 4)}{x}\) is never zero, \(y(x)\) can never equal \(0\) or \(4\). Because \(y(1) = 2 \in (0, 4)\) and \(y(x)\) is continuous for \(x &gt; 0\), we must have \(0 &lt; y(x) &lt; 4\) for all \(x &gt; 0\), so \(y &gt; 0\) and \(y - 4 &lt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Separating variables and using partial fractions:
+\[\frac{1}{y(y - 4)} = \frac{1}{4}\left(\frac{1}{y - 4} - \frac{1}{y}\right), \qquad \int \frac{du}{u} = \ln|u| + C.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Separating variables:
+\[\frac{dy}{y(y - 4)} = \frac{dx}{x}\]
+Integrating both sides:
+\[\frac{1}{4}\int \left(\frac{1}{y - 4} - \frac{1}{y}\right) dy = \int \frac{dx}{x}\]
+\[\frac{1}{4}\ln\left|\frac{y - 4}{y}\right| = \ln x + C_1 \implies \ln\left|\frac{y - 4}{y}\right| = 4\ln x + C\]
+Since \(0 &lt; y &lt; 4\), \(\left|\frac{y - 4}{y}\right| = \frac{4 - y}{y}\). Applying the initial condition \(y(1) = 2\):
+\[\ln\left(\frac{4 - 2}{2}\right) = 4\ln(1) + C \implies \ln(1) = 0 + C \implies C = 0\]
+Thus:
+\[\frac{4 - y}{y} = x^4 \implies \frac{4}{y} - 1 = x^4 \implies y(x) = \frac{4}{1 + x^4}\]
+Evaluating at \(x = \sqrt{2}\):
+\[y(\sqrt{2}) = \frac{4}{1 + (\sqrt{2})^4} = \frac{4}{1 + 4} = \frac{4}{5}\]
+Therefore, \(10\,y(\sqrt{2}) = 10 \times \frac{4}{5} = 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(y(x) = \frac{4}{1 + x^4}\), \(y(1) = \frac{4}{2} = 2\), \(0 &lt; y(x) &lt; 4\) for all \(x &gt; 0\), and \(y'(x) = \frac{-16x^3}{(1 + x^4)^2} \neq 0\) for \(x &gt; 0\). The value of \(10\,y(\sqrt{2})\) is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q03 - Sum of definite integrals of inverse functions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The greatest integer less than or equal to</p>
+<p>\[\int_1^2 \log_2(x^3 + 1)\,dx + \int_1^{\log_2 9} (2^x - 1)^{\frac{1}{3}}\,dx\]</p>
+<p>is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the greatest integer less than or equal to \(I = \int_1^2 \log_2(x^3 + 1)\,dx + \int_1^{\log_2 9} (2^x - 1)^{\frac{1}{3}}\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(f(x) = \log_2(x^3 + 1)\) for \(x \in [1, 2]\). Since \(x^3 + 1\) is strictly increasing and \(\log_2\) is strictly increasing, \(f\) is continuous and strictly increasing on \([1, 2]\), hence invertible.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a strictly increasing, continuous function \(f : [a, b] \to [f(a), f(b)]\) with inverse \(f^{-1}\):
+\[\int_a^b f(x)\,dx + \int_{f(a)}^{f(b)} f^{-1}(y)\,dy = b\,f(b) - a\,f(a).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(y = f(x) = \log_2(x^3 + 1)\). Solving for \(x\) in terms of \(y\):
+\[2^y = x^3 + 1 \implies x = (2^y - 1)^{\frac{1}{3}} = f^{-1}(y)\]
+At the endpoints:
+\[f(1) = \log_2(1^3 + 1) = \log_2(2) = 1, \qquad f(2) = \log_2(2^3 + 1) = \log_2(9)\]
+Applying the inverse integral identity with \(a = 1\) and \(b = 2\):
+\[I = 2 \cdot f(2) - 1 \cdot f(1) = 2\log_2 9 - 1 \cdot 1 = \log_2(81) - \log_2(2) = \log_2\left(\frac{81}{2}\right) = \log_2(40.5)\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(2^5 = 32 &lt; 40.5 &lt; 64 = 2^6\), we have \(5 &lt; \log_2(40.5) &lt; 6\). Thus, the greatest integer less than or equal to \(I\) is \(5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q04 - Product of roots of logarithmic exponential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The product of all positive real values of \(x\) satisfying the equation</p>
+<p>\[x^{\left(16(\log_5 x)^3 - 68\log_5 x\right)} = 5^{-16}\]</p>
+<p>is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the equation \(x^{\left(16(\log_5 x)^3 - 68\log_5 x\right)} = 5^{-16}\) for \(x &gt; 0\), and we need the product of all positive real solutions \(x\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x &gt; 0\), \(\log_5 x\) is well-defined and real. Let \(t = \log_5 x\), so \(x = 5^t\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Taking logarithm to base \(5\) on both sides uses \(\log_5(a^b) = b\log_5 a\) and \(\log_5(5^k) = k\). If \(t_1, t_2, \dots, t_n\) are the real roots for \(t\), the product of corresponding \(x_i = 5^{t_i}\) is \(5^{\sum t_i}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking \(\log_5\) on both sides:
+\[\left(16(\log_5 x)^3 - 68\log_5 x\right)\log_5 x = -16\]
+Substituting \(t = \log_5 x\):
+\[16t^4 - 68t^2 + 16 = 0\]
+Dividing by \(4\):
+\[4t^4 - 17t^2 + 4 = 0\]
+Factoring the quadratic in \(t^2\):
+\[(4t^2 - 1)(t^2 - 4) = 0\]
+Thus \(t^2 = \frac{1}{4}\) or \(t^2 = 4\), giving four distinct real roots:
+\[t = \frac{1}{2},\ -\frac{1}{2},\ 2,\ -2\]
+The sum of these roots is:
+\[\sum t_i = \frac{1}{2} - \frac{1}{2} + 2 - 2 = 0\]
+Hence, the product of all positive real values of \(x\) is:
+\[\prod_{i=1}^4 x_i = 5^{\sum t_i} = 5^0 = 1.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The four solutions are \(x = 5^{1/2}, 5^{-1/2}, 5^2, 5^{-2}\), all of which are positive real numbers, and their product is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q05 - Limit using Maclaurin series expansions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p>
+<p>\[\beta = \lim_{x \to 0} \frac{e^{x^3} - (1 - x^3)^{\frac{1}{3}} + \left((1 - x^2)^{\frac{1}{2}} - 1\right)\sin x}{x\sin^2 x},\]</p>
+<p>then the value of \(6\beta\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\beta = \lim_{x \to 0} \frac{e^{x^3} - (1 - x^3)^{\frac{1}{3}} + \left((1 - x^2)^{\frac{1}{2}} - 1\right)\sin x}{x\sin^2 x}\), and we need to find \(6\beta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), both numerator and denominator approach \(0\) (an indeterminate form \(\frac{0}{0}\)). Since the denominator \(x\sin^2 x \sim x^3\), we expand each term in the numerator up to \(O(x^3)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard Maclaurin expansions as \(u \to 0\):
+\(e^u = 1 + u + O(u^2)\),
+\((1 + u)^n = 1 + nu + O(u^2)\),
+\(\sin x = x + O(x^3)\), and \(\lim_{x \to 0} \frac{\sin x}{x} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding the terms in the numerator:
+\[e^{x^3} = 1 + x^3 + O(x^6)\]
+\[(1 - x^3)^{\frac{1}{3}} = 1 - \frac{1}{3}x^3 + O(x^6)\]
+So:
+\[e^{x^3} - (1 - x^3)^{\frac{1}{3}} = \frac{4}{3}x^3 + O(x^6)\]
+Next, for the third term:
+\[(1 - x^2)^{\frac{1}{2}} - 1 = \left(1 - \frac{1}{2}x^2 + O(x^4)\right) - 1 = -\frac{1}{2}x^2 + O(x^4)\]
+Multiplying by \(\sin x = x + O(x^3)\):
+\[\left((1 - x^2)^{\frac{1}{2}} - 1\right)\sin x = -\frac{1}{2}x^3 + O(x^5)\]
+Combining all terms in the numerator:
+\[\text{Numerator} = \left(\frac{4}{3} - \frac{1}{2}\right)x^3 + O(x^5) = \frac{5}{6}x^3 + O(x^5)\]
+Dividing by \(x\sin^2 x = x^3\left(\frac{\sin x}{x}\right)^2\):
+\[\beta = \lim_{x \to 0} \frac{\frac{5}{6}x^3 + O(x^5)}{x^3} \cdot \left(\frac{x}{\sin x}\right)^2 = \frac{5}{6} \cdot 1 = \frac{5}{6}\]
+Therefore, \(6\beta = 6 \times \frac{5}{6} = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All \(x^3\) coefficients are exact and higher-order terms vanish as \(x \to 0\). Hence \(6\beta = 5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q06 - Singularity condition for matrix polynomial</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\beta\) be a real number. Consider the matrix</p>
+<p>\[A = \begin{pmatrix} \beta &amp; 0 &amp; 1 \\ 2 &amp; 1 &amp; -2 \\ 3 &amp; 1 &amp; -2 \end{pmatrix}.\]</p>
+<p>If \(A^7 - (\beta - 1)A^6 - \beta A^5\) is a singular matrix, then the value of \(9\beta\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(3 \times 3\) matrix \(A = \begin{pmatrix} \beta &amp; 0 &amp; 1 \\ 2 &amp; 1 &amp; -2 \\ 3 &amp; 1 &amp; -2 \end{pmatrix}\) with \(\beta \in \mathbb{R}\), such that \(M = A^7 - (\beta - 1)A^6 - \beta A^5\) is singular (\(\det M = 0\)). We need to find \(9\beta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A square matrix \(M\) is singular if and only if \(\det(M) = 0\). We use the multiplicative property of determinants: \(\det(PQ) = \det(P)\det(Q)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factoring the matrix polynomial:
+\[A^7 - (\beta - 1)A^6 - \beta A^5 = A^5\left(A^2 - (\beta - 1)A - \beta I\right) = A^5(A - \beta I)(A + I),\]
+where \(I\) is the \(3 \times 3\) identity matrix.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the determinant of \(M\):
+\[\det(M) = (\det A)^5 \cdot \det(A - \beta I) \cdot \det(A + I) = 0\]
+Compute \(\det(A)\) by expanding along the first row:
+\[\det(A) = \beta(1(-2) - (-2)(1)) - 0 + 1(2(1) - 3(1)) = 0 + (-1) = -1 \neq 0\]
+Compute \(\det(A + I)\):
+\[A + I = \begin{pmatrix} \beta + 1 &amp; 0 &amp; 1 \\ 2 &amp; 2 &amp; -2 \\ 3 &amp; 1 &amp; -1 \end{pmatrix}\]
+\[\det(A + I) = (\beta + 1)(2(-1) - (-2)(1)) + 1(2(1) - 3(2)) = 0 + (2 - 6) = -4 \neq 0\]
+Since \(\det(A) \neq 0\) and \(\det(A + I) \neq 0\), we must have \(\det(A - \beta I) = 0\):
+\[A - \beta I = \begin{pmatrix} 0 &amp; 0 &amp; 1 \\ 2 &amp; 1 - \beta &amp; -2 \\ 3 &amp; 1 &amp; -2 - \beta \end{pmatrix}\]
+Expanding along the first row:
+\[\det(A - \beta I) = 1 \cdot (2(1) - 3(1 - \beta)) = 2 - 3 + 3\beta = 3\beta - 1 = 0\]
+Hence \(\beta = \frac{1}{3}\), and \(9\beta = 9 \times \frac{1}{3} = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\beta = \frac{1}{3}\), \(\det(A - \frac{1}{3}I) = 0\), so \(M\) is singular. Thus \(9\beta = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q07 - Reflection property and focal distances of hyperbola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the hyperbola</p>
+<p>\[\frac{x^2}{100} - \frac{y^2}{64} = 1\]</p>
+<p>with foci at \(S\) and \(S_1\), where \(S\) lies on the positive \(x\)-axis. Let \(P\) be a point on the hyperbola, in the first quadrant. Let \(\angle SPS_1 = \alpha\), with \(\alpha &lt; \frac{\pi}{2}\). The straight line passing through the point \(S\) and having the same slope as that of the tangent at \(P\) to the hyperbola, intersects the straight line \(S_1P\) at \(P_1\). Let \(\delta\) be the distance of \(P\) from the straight line \(SP_1\), and \(\beta = S_1P\). Then the greatest integer less than or equal to \(\frac{\beta\delta}{9} \sin \frac{\alpha}{2}\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola is \(\frac{x^2}{100} - \frac{y^2}{64} = 1\), so \(a^2 = 100\) (\(a = 10\)) and \(b^2 = 64\) (\(b = 8\)). The foci are \(S(c, 0)\) and \(S_1(-c, 0)\) where \(c^2 = a^2 + b^2 = 164\). Point \(P\) is on the hyperbola in the first quadrant, \(\angle SPS_1 = \alpha &lt; \frac{\pi}{2}\), \(SP_1\) is parallel to the tangent at \(P\) and meets \(S_1P\) at \(P_1\), \(\delta\) is the perpendicular distance from \(P\) to \(SP_1\), and \(\beta = S_1P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(r_1 = S_1P = \beta\) and \(r_2 = SP\). Since \(P\) is in the first quadrant, it lies on the right branch of the hyperbola, so \(r_1 &gt; r_2 &gt; 0\) and \(r_1 - r_2 = 2a = 20\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Reflection property of a hyperbola: The tangent at \(P\) bisects the interior angle \(\angle S_1PS = \alpha\).
+2. Law of Cosines in \(\triangle S_1PS\): \((2c)^2 = r_1^2 + r_2^2 - 2r_1r_2\cos\alpha\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since the tangent at \(P\) bisects \(\angle S_1PS = \alpha\), the angle between \(PS\) and the tangent at \(P\) is \(\frac{\alpha}{2}\). Because \(SP_1\) is parallel to the tangent at \(P\), by alternate interior angles with transversal \(PS\), we have \(\angle PSP_1 = \frac{\alpha}{2}\).
+Therefore, the perpendicular distance \(\delta\) from \(P\) to the line \(SP_1\) is:
+\[\delta = PS \sin\left(\angle PSP_1\right) = r_2 \sin\frac{\alpha}{2}\]
+Now apply the Law of Cosines in \(\triangle S_1PS\):
+\[4c^2 = r_1^2 + r_2^2 - 2r_1r_2\cos\alpha = (r_1 - r_2)^2 + 2r_1r_2(1 - \cos\alpha)\]
+Since \(r_1 - r_2 = 2a\) and \(1 - \cos\alpha = 2\sin^2\frac{\alpha}{2}\):
+\[4c^2 = 4a^2 + 4r_1r_2\sin^2\frac{\alpha}{2} \implies r_1r_2\sin^2\frac{\alpha}{2} = c^2 - a^2 = b^2 = 64\]
+Substituting \(\beta = r_1\) and \(\delta = r_2\sin\frac{\alpha}{2}\):
+\[\beta\delta\sin\frac{\alpha}{2} = r_1\left(r_2\sin\frac{\alpha}{2}\right)\sin\frac{\alpha}{2} = r_1r_2\sin^2\frac{\alpha}{2} = 64\]
+Thus:
+\[\frac{\beta\delta}{9}\sin\frac{\alpha}{2} = \frac{64}{9} = 7.\overline{1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(7 &lt; \frac{64}{9} &lt; 8\), the greatest integer less than or equal to \(\frac{\beta\delta}{9}\sin\frac{\alpha}{2}\) is \(7\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q08 - Area bounded by parabola and absolute value</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the functions \(f, g : \mathbb{R} \to \mathbb{R}\) defined by</p>
+<p>\[f(x) = x^2 + \frac{5}{12} \qquad \text{and} \qquad g(x) = \begin{cases} 2\left(1 - \frac{4|x|}{3}\right), &amp; |x| \le \frac{3}{4}, \\ 0, &amp; |x| &gt; \frac{3}{4}. \end{cases}\]</p>
+<p>If \(\alpha\) is the area of the region</p>
+<p>\[\left\{(x, y) \in \mathbb{R} \times \mathbb{R} : |x| \le \frac{3}{4},\ 0 \le y \le \min\{f(x), g(x)\}\right\},\]</p>
+<p>then the value of \(9\alpha\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(f(x) = x^2 + \frac{5}{12}\) and \(g(x) = 2\left(1 - \frac{4|x|}{3}\right)\) for \(|x| \le \frac{3}{4}\). We need \(9\alpha\), where \(\alpha\) is the area of the region \(\{(x,y) : |x| \le \frac{3}{4},\ 0 \le y \le \min\{f(x), g(x)\}\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f(x)\) and \(g(x)\) are even functions, so the region is symmetric about the \(y\)-axis. Also, for \(x \in [0, \frac{3}{4}]\), both \(f(x) &gt; 0\) and \(g(x) \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By symmetry, \(\alpha = 2\int_0^{3/4} \min\{f(x), g(x)\}\,dx\). We find the intersection point of \(f(x)\) and \(g(x)\) on \([0, \frac{3}{4}]\) to split the integral.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x \in [0, \frac{3}{4}]\), \(g(x) = 2 - \frac{8}{3}x\). At \(x = 0\), \(f(0) = \frac{5}{12} &lt; 2 = g(0)\). At \(x = \frac{3}{4}\), \(f(\frac{3}{4}) = \frac{9}{16} + \frac{5}{12} = \frac{47}{48} &gt; 0 = g(\frac{3}{4})\).
+Setting \(f(x) = g(x)\):
+\[x^2 + \frac{5}{12} = 2 - \frac{8}{3}x \implies 12x^2 + 32x - 19 = 0\]
+Using the quadratic formula for \(x \ge 0\):
+\[x = \frac{-32 + \sqrt{32^2 + 4(12)(19)}}{24} = \frac{-32 + \sqrt{1024 + 912}}{24} = \frac{-32 + 44}{24} = \frac{1}{2}\]
+Thus \(\min\{f(x), g(x)\} = f(x)\) on \([0, \frac{1}{2}]\) and \(g(x)\) on \([\frac{1}{2}, \frac{3}{4}]\).
+Computing the area \(\alpha\):
+\[\alpha = 2\left[\int_0^{1/2} \left(x^2 + \frac{5}{12}\right)dx + \int_{1/2}^{3/4} \left(2 - \frac{8}{3}x\right)dx\right]\]
+First integral:
+\[\left[\frac{x^3}{3} + \frac{5x}{12}\right]_0^{1/2} = \frac{1}{24} + \frac{5}{24} = \frac{6}{24} = \frac{1}{4}\]
+Second integral (area of a right triangle with base \(\frac{3}{4} - \frac{1}{2} = \frac{1}{4}\) and height \(g(\frac{1}{2}) = 2 - \frac{4}{3} = \frac{2}{3}\)):
+\[\frac{1}{2} \times \frac{1}{4} \times \frac{2}{3} = \frac{1}{12}\]
+Therefore:
+\[\alpha = 2\left(\frac{1}{4} + \frac{1}{12}\right) = 2\left(\frac{4}{12}\right) = \frac{2}{3}\]
+Hence \(9\alpha = 9 \times \frac{2}{3} = 6\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both integrals are positive and \(\alpha = \frac{2}{3}\) is well within the bounding rectangle \([-\frac{3}{4}, \frac{3}{4}] \times [0, 2]\). Thus \(9\alpha = 6\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q09 - Trigonometric area expression in a quadrilateral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(PQRS\) be a quadrilateral in a plane, where \(QR = 1\), \(\angle PQR = \angle QRS = 70^\circ\), \(\angle PQS = 15^\circ\) and \(\angle PRS = 40^\circ\). If \(\angle RPS = \theta^\circ\), \(PQ = \alpha\) and \(PS = \beta\), then the interval(s) that contain(s) the value of \(4\alpha\beta\sin\theta^\circ\) is/are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In quadrilateral \(PQRS\), \(QR = 1\), \(\angle PQR = \angle QRS = 70^\circ\), \(\angle PQS = 15^\circ\), and \(\angle PRS = 40^\circ\). Also \(\angle RPS = \theta^\circ\), \(PQ = \alpha\), and \(PS = \beta\). We need the interval(s) containing \(4\alpha\beta\sin\theta^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\angle PQR = \angle QRS = 70^\circ\), \(PQRS\) is a convex quadrilateral with diagonals \(QS\) and \(PR\) lying inside it. Thus \(\angle SQR = 70^\circ - 15^\circ = 55^\circ\) and \(\angle PRQ = 70^\circ - 40^\circ = 30^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Law of Sines in a triangle: \(\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}\).
+2. Area of \(\triangle PQS\): \(\Delta = \frac{1}{2}(PQ)(PS)\sin(\angle QPS) = \frac{1}{2}(PQ)(QS)\sin(\angle PQS)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Wait: \(\angle RPS = \theta^\circ\) is in \(\triangle PRS\), whereas in \(\triangle PQR\) we have \(\angle QPR = 180^\circ - 70^\circ - 30^\circ = 80^\circ\). Let us relate \(4\alpha\beta\sin\theta^\circ\) directly using \(\triangle PQR\), \(\triangle QRS\), and \(\triangle PRS\):
+In \(\triangle PQR\): \(\angle PQR = 70^\circ\), \(\angle PRQ = 30^\circ\), so \(\angle QPR = 80^\circ\). By the Law of Sines:
+\[\frac{\alpha}{\sin 30^\circ} = \frac{QR}{\sin 80^\circ} = \frac{1}{\sin 80^\circ} \implies \alpha = \frac{1}{2\sin 80^\circ} = \frac{1}{2\cos 10^\circ}\]
+In \(\triangle QRS\): \(\angle QRS = 70^\circ\), \(\angle SQR = 55^\circ\), so \(\angle QSR = 180^\circ - 70^\circ - 55^\circ = 55^\circ\). Hence \(\triangle QRS\) is isosceles with \(RS = QR = 1\).
+Now in \(\triangle PRS\), we have \(RS = 1\), \(\angle PRS = 40^\circ\), \(\angle RPS = \theta^\circ\), and \(PS = \beta\). By the Law of Sines in \(\triangle PRS\):
+\[\frac{\beta}{\sin 40^\circ} = \frac{RS}{\sin\theta^\circ} = \frac{1}{\sin\theta^\circ} \implies \beta\sin\theta^\circ = \sin 40^\circ\]
+Therefore:
+\[4\alpha\beta\sin\theta^\circ = 4 \cdot \left(\frac{1}{2\cos 10^\circ}\right) \cdot \sin 40^\circ = \frac{2\sin 40^\circ}{\cos 10^\circ}\]
+Note that \(\sin 40^\circ = \cos 50^\circ = \cos(40^\circ + 10^\circ)\), or simply:
+\[\frac{2\sin 40^\circ}{\cos 10^\circ} = \frac{2\sin 40^\circ}{\sin 80^\circ} = \frac{2\sin 40^\circ}{2\sin 40^\circ \cos 40^\circ} = \frac{1}{\cos 40^\circ} = \sec 40^\circ\]
+Since \(30^\circ &lt; 40^\circ &lt; 45^\circ\), we have \(\frac{1}{\sqrt{2}} &lt; \cos 40^\circ &lt; \frac{\sqrt{3}}{2}\), which implies:
+\[\frac{2}{\sqrt{3}} &lt; \sec 40^\circ &lt; \sqrt{2}\]
+Numerically, \(\frac{2}{\sqrt{3}} \approx 1.155\) and \(\sqrt{2} \approx 1.414\) (in fact \(\sec 40^\circ \approx 1.305\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The value \(\sec 40^\circ \approx 1.305\) lies in \((0, \sqrt{2})\) and \((1, 2)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((0, \sqrt{2})\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((1, 2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((\sqrt{2}, 3)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((2\sqrt{2}, 3\sqrt{2})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q10 - Extrema of exponential function on closed interval</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p>
+<p>\[\alpha = \sum_{k=1}^{\infty} \sin^{2k}\left(\frac{\pi}{6}\right).\]</p>
+<p>Let \(g : [0, 1] \to \mathbb{R}\) be the function defined by</p>
+<p>\[g(x) = 2^{\alpha x} + 2^{\alpha(1-x)}.\]</p>
+<p>Then, which of the following statements is/are TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\alpha = \sum_{k=1}^{\infty} \sin^{2k}\left(\frac{\pi}{6}\right)\) and \(g(x) = 2^{\alpha x} + 2^{\alpha(1-x)}\) on \([0, 1]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 &lt; \sin^2\left(\frac{\pi}{6}\right) &lt; 1\), the infinite geometric series converges.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Sum of an infinite geometric series: \(\sum_{k=1}^{\infty} r^k = \frac{r}{1 - r}\) for \(|r| &lt; 1\).
+2. AM-GM inequality and convexity of \(a^x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\), we have \(\sin^2\left(\frac{\pi}{6}\right) = \frac{1}{4}\). Thus:
+\[\alpha = \sum_{k=1}^{\infty} \left(\frac{1}{4}\right)^k = \frac{\frac{1}{4}}{1 - \frac{1}{4}} = \frac{1}{3}\]
+So \(g(x) = 2^{\frac{x}{3}} + 2^{\frac{1-x}{3}}\) for \(x \in [0, 1]\).
+Differentiating with respect to \(x\):
+\[g'(x) = \frac{\ln 2}{3}\left(2^{\frac{x}{3}} - 2^{\frac{1-x}{3}}\right)\]
+\[g''(x) = \left(\frac{\ln 2}{3}\right)^2\left(2^{\frac{x}{3}} + 2^{\frac{1-x}{3}}\right) &gt; 0 \quad \text{for all } x \in [0, 1]\]
+Setting \(g'(x) = 0\) gives \(2^{\frac{x}{3}} = 2^{\frac{1-x}{3}} \implies x = \frac{1}{2}\).
+Since \(g''(x) &gt; 0\) everywhere, \(g(x)\) is strictly convex on \([0, 1]\), so it attains its unique minimum at \(x = \frac{1}{2}\):
+\[g_{\min} = g\left(\frac{1}{2}\right) = 2^{\frac{1}{6}} + 2^{\frac{1}{6}} = 2 \cdot 2^{\frac{1}{6}} = 2^{\frac{7}{6}}\]
+Because \(g\) is strictly convex and symmetric about \(x = \frac{1}{2}\), it attains its maximum at both endpoints \(x = 0\) and \(x = 1\):
+\[g_{\max} = g(0) = g(1) = 2^0 + 2^{\frac{1}{3}} = 1 + 2^{\frac{1}{3}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the minimum value is \(2^{\frac{7}{6}}\) (attained uniquely at \(x = \frac{1}{2}\)), and the maximum value is \(1 + 2^{\frac{1}{3}}\) (attained at more than one point, namely \(x = 0\) and \(x = 1\)).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The minimum value of \(g(x)\) is \(2^{\frac{7}{6}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The maximum value of \(g(x)\) is \(1 + 2^{\frac{1}{3}}\)</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>The function \(g(x)\) attains its maximum at more than one point</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(g(x)\) attains its minimum at more than one point</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q11 - Possible modulus values of complex number</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\bar{z}\) denote the complex conjugate of a complex number \(z\). If \(z\) is a non-zero complex number for which both real and imaginary parts of</p>
+<p>\[(\bar{z})^2 + \frac{1}{z^2}\]</p>
+<p>are integers, then which of the following is/are possible value(s) of \(|z|\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a non-zero complex number \(z\) such that both the real and imaginary parts of \(w = (\bar{z})^2 + \frac{1}{z^2}\) are integers.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(z = r e^{i\theta}\) in polar form, where \(r = |z| &gt; 0\) and \(\theta \in \mathbb{R}\). Let \(w = m + in\) with \(m, n \in \mathbb{Z}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(\bar{z} = r e^{-i\theta}\) and \(\frac{1}{z} = r^{-1} e^{-i\theta}\), the modulus squared of \(w = m + in\) must satisfy \(|w|^2 = m^2 + n^2\), which is a sum of two squares of integers.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(z = r e^{i\theta}\) into \(w\):
+\[w = (\bar{z})^2 + \frac{1}{z^2} = r^2 e^{-2i\theta} + r^{-2} e^{-2i\theta} = \left(r^2 + \frac{1}{r^2}\right)e^{-2i\theta}\]
+Taking the squared modulus:
+\[|w|^2 = \left(r^2 + \frac{1}{r^2}\right)^2 = m^2 + n^2\]
+Thus \(S = \left(r^2 + \frac{1}{r^2}\right)^2 = r^4 + \frac{1}{r^4} + 2\) must be an integer expressible as \(m^2 + n^2\) for some \(m, n \in \mathbb{Z}\).
+Testing each candidate value of \(r^4\):
+1. For \(r^4 = \frac{43 + 3\sqrt{205}}{2}\):
+\[\frac{1}{r^4} = \frac{2}{43 + 3\sqrt{205}} = \frac{2(43 - 3\sqrt{205})}{43^2 - 9 \cdot 205} = \frac{2(43 - 3\sqrt{205})}{1849 - 1845} = \frac{43 - 3\sqrt{205}}{2}\]
+Then \(S = r^4 + \frac{1}{r^4} + 2 = 43 + 2 = 45 = 6^2 + 3^2\), which is a sum of two integer squares (for instance, choosing \(\theta\) with \(\cos 2\theta = \frac{6}{\sqrt{45}}\) and \(\sin 2\theta = -\frac{3}{\sqrt{45}}\) gives \(w = 6 + 3i\)).
+2. For \(r^4 = \frac{7 + \sqrt{33}}{4}\): \(\frac{1}{r^4} = \frac{4(7 - \sqrt{33})}{49 - 33} = \frac{7 - \sqrt{33}}{4}\), so \(S = \frac{7}{2} + 2 = \frac{11}{2} \notin \mathbb{Z}\).
+3. For \(r^4 = \frac{9 + \sqrt{65}}{4}\): \(\frac{1}{r^4} = \frac{4(9 - \sqrt{65})}{81 - 65} = \frac{9 - \sqrt{65}}{4}\), so \(S = \frac{9}{2} + 2 = \frac{13}{2} \notin \mathbb{Z}\).
+4. For \(r^4 = \frac{7 + \sqrt{13}}{6}\): \(\frac{1}{r^4} = \frac{6(7 - \sqrt{13})}{49 - 13} = \frac{7 - \sqrt{13}}{6}\), so \(S = \frac{7}{3} + 2 = \frac{13}{3} \notin \mathbb{Z}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only \(|z| = \left(\frac{43 + 3\sqrt{205}}{2}\right)^{\frac{1}{4}}\) yields an integer sum of two squares \(45 = 6^2 + 3^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(\frac{43 + 3\sqrt{205}}{2}\right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{7 + \sqrt{33}}{4}\right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{9 + \sqrt{65}}{4}\right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{7 + \sqrt{13}}{6}\right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q12 - Ring of tangent circles around a circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(G\) be a circle of radius \(R &gt; 0\). Let \(G_1, G_2, \ldots, G_n\) be \(n\) circles of equal radius \(r &gt; 0\). Suppose each of the \(n\) circles \(G_1, G_2, \ldots, G_n\) touches the circle \(G\) externally. Also, for \(i = 1, 2, \ldots, n - 1\), the circle \(G_i\) touches \(G_{i+1}\) externally, and \(G_n\) touches \(G_1\) externally. Then, which of the following statements is/are TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A central circle \(G\) of radius \(R &gt; 0\) is surrounded by \(n\) circles \(G_1, \dots, G_n\) of equal radius \(r &gt; 0\), each touching \(G\) externally, and consecutive circles \(G_i, G_{i+1}\) (and \(G_n, G_1\)) touching each other externally.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(O\) be the center of \(G\) and \(O_1, \dots, O_n\) be the centers of \(G_1, \dots, G_n\). Since all \(G_i\) have equal radius and touch \(G\) externally, \(OO_i = R + r\) for all \(i\), and \(O_i O_{i+1} = 2r\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The centers \(O_1, \dots, O_n\) form a regular \(n\)-gon inscribed in a circle of radius \(R + r\) with side length \(2r\). Each side subtends an angle \(\frac{2\pi}{n}\) at \(O\), so:
+\[r = (R + r)\sin\left(\frac{\pi}{n}\right) \implies \frac{R}{r} = \frac{1}{\sin(\pi/n)} - 1.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(\frac{R}{r} = \csc\left(\frac{\pi}{n}\right) - 1\) for each \(n\):
+1. For \(n = 4\): \(\frac{R}{r} = \csc\left(\frac{\pi}{4}\right) - 1 = \sqrt{2} - 1\). Thus \(R = (\sqrt{2} - 1)r\), so the strict inequality \((\sqrt{2} - 1)r &lt; R\) is false.
+2. For \(n = 5\): \(\frac{R}{r} = \csc\left(\frac{\pi}{5}\right) - 1\). Since \(\frac{\pi}{5} = 36^\circ &gt; 30^\circ\), \(\sin 36^\circ &gt; \sin 30^\circ = \frac{1}{2}\), so \(\csc 36^\circ &lt; 2\), meaning \(\frac{R}{r} &lt; 1\), i.e., \(R &lt; r\). Thus \(r &lt; R\) is false.
+3. For \(n = 8\): \(\frac{R}{r} = \csc\left(\frac{\pi}{8}\right) - 1\). Since \(\frac{\pi}{8} &lt; \frac{\pi}{4}\), \(\sin\left(\frac{\pi}{8}\right) &lt; \sin\left(\frac{\pi}{4}\right)\), so \(\csc\left(\frac{\pi}{8}\right) - 1 &gt; \sqrt{2} - 1\). Thus \((\sqrt{2} - 1)r &lt; R\) is true.
+4. For \(n = 12\): \(\sin\left(\frac{\pi}{12}\right) = \sin 15^\circ = \frac{\sqrt{3} - 1}{2\sqrt{2}}\), so:
+\[\frac{R}{r} = \frac{2\sqrt{2}}{\sqrt{3} - 1} - 1 = \sqrt{2}(\sqrt{3} + 1) - 1 &lt; \sqrt{2}(\sqrt{3} + 1)\]
+Thus \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\) is true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are \((\sqrt{2} - 1)r &lt; R\) for \(n = 8\) and \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\) for \(n = 12\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(n = 4\), then \((\sqrt{2} - 1)r &lt; R\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(n = 5\), then \(r &lt; R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(n = 8\), then \((\sqrt{2} - 1)r &lt; R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(n = 12\), then \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q13 - Vector cross product and orthogonality relations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\hat{i}\), \(\hat{j}\) and \(\hat{k}\) be the unit vectors along the three positive coordinate axes. Let</p>
+<p>\[\begin{aligned} \vec{a} &amp;= 3\hat{i} + \hat{j} - \hat{k}, \\ \vec{b} &amp;= \hat{i} + b_2\hat{j} + b_3\hat{k}, \quad b_2, b_3 \in \mathbb{R}, \\ \vec{c} &amp;= c_1\hat{i} + c_2\hat{j} + c_3\hat{k}, \quad c_1, c_2, c_3 \in \mathbb{R} \end{aligned}\]</p>
+<p>be three vectors such that \(b_2b_3 &gt; 0\), \(\vec{a} \cdot \vec{b} = 0\) and</p>
+<p>\[\begin{pmatrix} 0 &amp; -c_3 &amp; c_2 \\ c_3 &amp; 0 &amp; -c_1 \\ -c_2 &amp; c_1 &amp; 0 \end{pmatrix} \begin{pmatrix} 1 \\ b_2 \\ b_3 \end{pmatrix} = \begin{pmatrix} 3 - c_1 \\ 1 - c_2 \\ -1 - c_3 \end{pmatrix}.\]</p>
+<p>Then, which of the following is/are TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{a} = (3, 1, -1)\), \(\vec{b} = (1, b_2, b_3)\) with \(b_2b_3 &gt; 0\) and \(\vec{a} \cdot \vec{b} = 0\), and \(\vec{c} = (c_1, c_2, c_3)\) satisfying the given \(3 \times 3\) matrix equation.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Notice that the skew-symmetric matrix \(\begin{pmatrix} 0 &amp; -c_3 &amp; c_2 \\ c_3 &amp; 0 &amp; -c_1 \\ -c_2 &amp; c_1 &amp; 0 \end{pmatrix}\) represents the cross product operator \(\vec{c} \times (\cdot)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\vec{c} \times \vec{b}\) is orthogonal to both \(\vec{b}\) and \(\vec{c}\): \((\vec{c} \times \vec{b}) \cdot \vec{b} = 0\) and \((\vec{c} \times \vec{b}) \cdot \vec{c} = 0\).
+2. If \(\vec{u} \perp \vec{v}\), then \(|\vec{u} \times \vec{v}| = |\vec{u}||\vec{v}|\) and \(|\vec{u} + \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The matrix equation is equivalent to:
+\[\vec{c} \times \vec{b} = \vec{a} - \vec{c} \implies \vec{c} + (\vec{c} \times \vec{b}) = \vec{a}\]
+Taking the dot product with \(\vec{b}\):
+\[\vec{c} \cdot \vec{b} + (\vec{c} \times \vec{b}) \cdot \vec{b} = \vec{a} \cdot \vec{b} \implies \vec{b} \cdot \vec{c} + 0 = 0 \implies \vec{b} \cdot \vec{c} = 0\]
+Taking the dot product with \(\vec{c}\):
+\[|\vec{c}|^2 + (\vec{c} \times \vec{b}) \cdot \vec{c} = \vec{a} \cdot \vec{c} \implies \vec{a} \cdot \vec{c} = |\vec{c}|^2\]
+Since \(\vec{a} \neq \vec{0}\), \(\vec{c} \neq \vec{0}\) (otherwise \(\vec{0} = \vec{a}\)), so \(\vec{a} \cdot \vec{c} = |\vec{c}|^2 &gt; 0\), meaning \(\vec{a} \cdot \vec{c} \neq 0\).
+Next, from \(\vec{a} \cdot \vec{b} = 0\):
+\[3 + b_2 - b_3 = 0 \implies b_3 = b_2 + 3\]
+Compute \(|\vec{b}|^2\):
+\[|\vec{b}|^2 = 1 + b_2^2 + b_3^2 = 1 + (b_3 - b_2)^2 + 2b_2b_3 = 1 + 3^2 + 2b_2b_3 = 10 + 2b_2b_3\]
+Since \(b_2b_3 &gt; 0\), we have \(|\vec{b}|^2 &gt; 10\), so \(|\vec{b}| &gt; \sqrt{10}\).
+Finally, since \(\vec{c} \perp (\vec{c} \times \vec{b})\) and \(\vec{c} \perp \vec{b}\):
+\[|\vec{a}|^2 = |\vec{c}|^2 + |\vec{c} \times \vec{b}|^2 = |\vec{c}|^2 + |\vec{c}|^2|\vec{b}|^2 = |\vec{c}|^2(1 + |\vec{b}|^2)\]
+Since \(|\vec{a}|^2 = 3^2 + 1^2 + (-1)^2 = 11\) and \(|\vec{b}|^2 &gt; 10\):
+\[|\vec{c}|^2 = \frac{11}{1 + |\vec{b}|^2} &lt; \frac{11}{1 + 10} = 1 \implies |\vec{c}| &lt; 1 \le \sqrt{11}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus \(\vec{b} \cdot \vec{c} = 0\), \(|\vec{b}| &gt; \sqrt{10}\), and \(|\vec{c}| \le \sqrt{11}\) are all true, whereas \(\vec{a} \cdot \vec{c} = 0\) is false.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\vec{a} \cdot \vec{c} = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{b} \cdot \vec{c} = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\vec{b}| &gt; \sqrt{10}\)</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>\(|\vec{c}| \le \sqrt{11}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

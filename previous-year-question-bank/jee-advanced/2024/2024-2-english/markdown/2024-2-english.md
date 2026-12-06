@@ -6,8 +6,8 @@ Paper 2
 
 # SECTION 1 (Maximum Marks: 12)
 
-This section contains FOUR (04) questions.
-Each question has FOUR options (A), (B), (C) and (D). ONLY ONE of these four options is the correct answer.
+- This section contains FOUR (04) questions.
+- Each question has FOUR options (A), (B), (C) and (D). ONLY ONE of these four options is the correct answer.
 - For each question, choose the option corresponding to the correct answer.
 - Answer to each question will be evaluated according to the following marking scheme:
 
@@ -39,7 +39,7 @@ Q.2 Let $$S = \left\{ (x, y) \in \mathbb{R} \times \mathbb{R} : x \geq 0, y \geq
 
 (D) $$\frac{17}{5}$$
 
-Q.3 Let $$k \in \mathbb{R}$$. If $$\lim_{x \to 0+} \left( \sin(\sin kx) + \cos x + x \right)^{\frac{2}{k}} = e^6$$, then the value of $$k$$ is
+Q.3 Let $$k \in \mathbb{R}$$. If $$\lim_{x \to 0+} (\sin(\sin kx) + \cos x + x)^{\frac{2}{x}} = e^6$$, then the value of $$k$$ is
 
 (A) 1
 
@@ -571,7 +571,7 @@ Q.1 According to Bohr's model, the highest kinetic energy is associated with the
 - (C) second orbit of He⁺
 - (D) second orbit of Li²⁺
 
-Q.2 In a metal deficient oxide sample, MₓY₂O₄ (M and Y are metals), M is present in both +2 and +3 oxidation states and Y is in +3 oxidation state. If the fraction of M²⁺ ions present in M is 1/3, the value of X is ____.
+Q.2 In a metal deficient oxide sample, MₓY₂O₄ (M and Y are metals), M is present in both +2 and +3 oxidation states and Y is in +3 oxidation state. If the fraction of M²⁺ ions present in M is 1/3, the value of X is _____.
 
 (A) 0.25
 

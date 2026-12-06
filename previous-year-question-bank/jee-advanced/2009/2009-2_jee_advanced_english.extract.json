@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "status": "completed",
+  "operation": "full",
+  "preserve_existing_output": false,
+  "source_pdf": "2009-2.pdf",
+  "source_sha256": "950595581c1a4576d01eb18b9cc6af4e5919edb7fc9f2d9a36b280b3e74ddbec",
+  "configuration": {
+    "communicator": "AgentSessionBackend",
+    "model_name": "gemini-4-hydrogen",
+    "agent_name": "antigravity-preview-09-2026",
+    "agent_type": "antigravity",
+    "bucket_name": null,
+    "ocr_model": "mistral-ocr-latest",
+    "languages": [
+      "english"
+    ],
+    "standards": "jee_advanced",
+    "tags": "year:2009",
+    "page_range": null,
+    "no_instruction_page": false,
+    "instruction_page": 1,
+    "output_format": "xml",
+    "pdf_engine": "html",
+    "batch_size": 5,
+    "verify_online": false,
+    "rules_sha256": "94995b9c513d57da3d7c5fa12d4cf529063e9e0bc140621e1ebb93c59af87fdc",
+    "category_path": "$module$/top/previous-year-question-bank/previous-year-question-bank/jee-advanced/2009/2009-2/english",
+    "grading_profile_markdown_sha256": "704e9875e14cc612ceb28cfbbdd7e3bd3ac301490b15368d78e795bba2a03cdb"
+  },
+  "output_file": "2009-2_jee_advanced_english.xml",
+  "batch_ids": [
+    "pages_1_5",
+    "pages_6_10",
+    "pages_11_15",
+    "pages_16_17"
+  ],
+  "batches": [
+    {
+      "id": "pages_1_5",
+      "status": "completed",
+      "page_start": 1,
+      "page_end": 5,
+      "response_file": "pages_1_5.response.txt",
+      "questions_file": "pages_1_5.xml",
+      "question_count": 20,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_6_10",
+      "status": "completed",
+      "page_start": 6,
+      "page_end": 10,
+      "response_file": "pages_6_10.response.txt",
+      "questions_file": "pages_6_10.xml",
+      "question_count": 18,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_11_15",
+      "status": "completed",
+      "page_start": 11,
+      "page_end": 15,
+      "response_file": "pages_11_15.response.txt",
+      "questions_file": "pages_11_15.xml",
+      "question_count": 11,
+      "error": null,
+      "attempt_count": 1
+    },
+    {
+      "id": "pages_16_17",
+      "status": "completed",
+      "page_start": 16,
+      "page_end": 17,
+      "response_file": "pages_16_17.response.txt",
+      "questions_file": "pages_16_17.xml",
+      "question_count": 8,
+      "error": null,
+      "attempt_count": 1
+    }
+  ],
+  "final_sha256": "d0f78d2925e4acfc6cbd153f171b57a6aecd3a4d5686f73d33add0eb9583d122"
+}

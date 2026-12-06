@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_MULTIPLECORRECT_Q53 - Roots of derivative of x sin(pi x)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f(x) = x\sin\pi x\), \(x &gt; 0\). Then for all natural numbers \(n\), \(f'(x)\) vanishes at</p><hr/><p>माना कि \(f(x) = x\sin\pi x\), \(x &gt; 0\), तब सभी धन-पूर्णांकों \(n\) के लिए \(f'(x)\) निम्न पर शून्य होता है:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x\sin(\pi x)\) for \(x > 0\), and \(n \in \mathbb{N}\) is any natural number.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(f(x)\) is continuous and differentiable on \((0, \infty)\). On \((n, n+1)\), \(\sin(\pi x)\) does not change sign, whereas \(\cos(\pi x)\) changes sign at \(x = n + \frac{1}{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Product rule: \(f'(x) = \sin(\pi x) + \pi x \cos(\pi x)\).<br/>2. Rolle's Theorem guarantees at least one root of \(f'(x) = 0\) in \((n, n+1)\) since \(f(n) = f(n+1) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. On the half-open interval \(\left(n, n + \frac{1}{2}\right]\):<br/>- If \(n\) is even, \(\sin(\pi x) > 0\) and \(\cos(\pi x) \ge 0\), so \(f'(x) = \sin(\pi x) + \pi x\cos(\pi x) > 0\).<br/>- If \(n\) is odd, \(\sin(\pi x) < 0\) and \(\cos(\pi x) \le 0\), so \(f'(x) < 0\).<br/>Thus, \(f'(x)\) has no zero in \(\left(n, n + \frac{1}{2}\right]\).<br/>2. On the open interval \(\left(n + \frac{1}{2}, n + 1\right)\):<br/>Here \(\cos(\pi x) \neq 0\), so \(f'(x) = 0 \iff \tan(\pi x) = -\pi x\).<br/>- The function \(g(x) = \tan(\pi x)\) is continuous and strictly increasing from \(-\infty\) to \(0\) on \(\left(n + \frac{1}{2}, n + 1\right)\).<br/>- The function \(h(x) = -\pi x\) is continuous and strictly decreasing from \(-\pi\left(n + \frac{1}{2}\right)\) to \(-\pi(n + 1)\) on \(\left(n + \frac{1}{2}, n + 1\right)\).<br/>3. Since \(g(x) - h(x)\) is strictly increasing from \(-\infty\) to \(\pi(n + 1) > 0\), \(g(x) = h(x)\) has a unique solution in \(\left(n + \frac{1}{2}, n + 1\right)\).<br/>4. Because there are no solutions in \(\left(n, n + \frac{1}{2}\right]\), this is also the unique solution in \((n, n + 1)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For every natural number \(n\), \(f'(x)\) vanishes at a unique point in \(\left(n + \frac{1}{2}, n + 1\right)\) and therefore at a unique point in \((n, n + 1)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(x > 0\) के लिए \(f(x) = x\sin(\pi x)\) दिया गया है, और \(n \in \mathbb{N}\) कोई धन-पूर्णांक है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(f(x)\) अंतराल \((0, \infty)\) पर सतत और अवकलनीय है। \((n, n+1)\) पर \(\sin(\pi x)\) का चिह्न नहीं बदलता, जबकि \(\cos(\pi x)\) का चिह्न \(x = n + \frac{1}{2}\) पर बदलता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. गुणन नियम: \(f'(x) = \sin(\pi x) + \pi x \cos(\pi x)\)।<br/>2. रोले की प्रमेय से \((n, n+1)\) में \(f'(x) = 0\) का कम से कम एक मूल है क्योंकि \(f(n) = f(n+1) = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. अंतराल \(\left(n, n + \frac{1}{2}\right]\) पर:<br/>- यदि \(n\) सम है, तो \(\sin(\pi x) > 0\) तथा \(\cos(\pi x) \ge 0\), अतः \(f'(x) > 0\)।<br/>- यदि \(n\) विषम है, तो \(\sin(\pi x) < 0\) तथा \(\cos(\pi x) \le 0\), अतः \(f'(x) < 0\)।<br/>अतः \(\left(n, n + \frac{1}{2}\right]\) में \(f'(x)\) का कोई शून्य नहीं है।<br/>2. खुले अंतराल \(\left(n + \frac{1}{2}, n + 1\right)\) पर:<br/>यहाँ \(\cos(\pi x) \neq 0\), इसलिए \(f'(x) = 0 \iff \tan(\pi x) = -\pi x\)।<br/>- \(g(x) = \tan(\pi x)\) अंतराल \(\left(n + \frac{1}{2}, n + 1\right)\) पर \(-\infty\) से \(0\) तक निरंतर वर्धमान है।<br/>- \(h(x) = -\pi x\) इसी अंतराल पर निरंतर ह्रासमान तथा ऋणात्मक है।<br/>3. चूँकि \(g(x) - h(x)\) अंतराल पर \(-\infty\) से \(\pi(n + 1) > 0\) तक निरंतर बढ़ता है, इसलिए \(\left(n + \frac{1}{2}, n + 1\right)\) में इसका एक अद्वितीय हल है।<br/>4. चूँकि \(\left(n, n + \frac{1}{2}\right]\) में कोई हल नहीं है, अतः यह \((n, n + 1)\) में भी अद्वितीय हल है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रत्येक धन-पूर्णांक \(n\) के लिए \(f'(x)\) अंतराल \(\left(n + \frac{1}{2}, n + 1\right)\) में एक अद्वितीय बिंदु पर तथा \((n, n + 1)\) में एक अद्वितीय बिंदु पर शून्य होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>a unique point in the interval \(\left(n, n+\frac{1}{2}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>a unique point in the interval \(\left(n+\frac{1}{2}, n+1\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>a unique point in the interval \((n, n+1)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>two points in the interval \((n, n+1)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:rolles-theorem-and-monotonicity</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_MULTIPLECORRECT_Q54 - Maximum volume of open rectangular box</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A rectangular sheet of fixed perimeter with sides having their lengths in the ratio \(8 : 15\) is converted into an open rectangular box by folding after removing squares of equal area from all four corners. If the total area of removed squares is \(100\), the resulting box has maximum volume. Then the lengths of the sides of the rectangular sheet are</p><hr/><p>एक निश्चित परिमाप की आयताकार चादर को, जिसकी भुजाओं की लम्बाइयों \(8 : 15\) के अनुपात में हैं, सभी चारों किनारों से समान क्षेत्रफल के वर्ग निकाल कर एक खुली आयताकार पेटी में परिवर्तित किया जाता है। यदि निकाले गये वर्गों का कुल क्षेत्रफल \(100\) है, तब परिणामी पेटी का आयतन महत्तम है। तब आयताकार चादर की भुजाओं की लम्बाइयों निम्न हैं :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The sides of the rectangular sheet are in the ratio \(8 : 15\). Four equal squares are removed from the corners with total removed area \(100\), maximizing the volume of the resulting open box.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the side lengths of the rectangular sheet be \(8k\) and \(15k\) (\(k > 0\)), and let \(x > 0\) be the side length of each removed square. For the box to exist, \(2x < 8k \implies x < 4k\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The volume of the open box is:<br/>\[V(x) = (15k - 2x)(8k - 2x)x\]<br/>At maximum volume, \(\frac{dV}{dx} = 0\) and \(\frac{d^2V}{dx^2} < 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since the total area of the \(4\) removed squares is \(100\):<br/>\[4x^2 = 100 \implies x^2 = 25 \implies x = 5\]<br/>2. Expand \(V(x)\):<br/>\[V(x) = 4x^3 - 46kx^2 + 120k^2 x\]<br/>3. Differentiate with respect to \(x\) and set to zero:<br/>\[\frac{dV}{dx} = 12x^2 - 92kx + 120k^2 = 0\]<br/>Divide by \(4\):<br/>\[3x^2 - 23kx + 30k^2 = 0 \implies (3x - 5k)(x - 6k) = 0\]<br/>4. Since \(x < 4k\), \(x = 6k\) is invalid. Thus, maximum volume occurs at:<br/>\[x = \frac{5k}{3}\]<br/>(Check second derivative: \(\frac{d^2V}{dx^2} = 24x - 92k = 40k - 92k = -52k < 0\), confirming a maximum.)<br/>5. Substitute \(x = 5\):<br/>\[\frac{5k}{3} = 5 \implies k = 3\]<br/>6. Find the lengths of the sides of the rectangular sheet:<br/>\[8k = 8(3) = 24, \qquad 15k = 15(3) = 45\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The sides \(24\) and \(45\) are in the ratio \(8 : 15\), and \(2x = 10 < 24\). Thus, the lengths of the sides of the rectangular sheet are \(24\) and \(45\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>आयताकार चादर की भुजाओं की लम्बाइयों का अनुपात \(8 : 15\) है। चारों कोनों से समान वर्ग निकालने पर निकाले गए वर्गों का कुल क्षेत्रफल \(100\) है और पेटी का आयतन महत्तम है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए आयताकार चादर की भुजाएँ \(8k\) और \(15k\) (\(k > 0\)) हैं, तथा प्रत्येक निकाले गए वर्ग की भुजा \(x > 0\) है। पेटी बनने के लिए \(2x < 8k \implies x < 4k\) आवश्यक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>खुली पेटी का आयतन:<br/>\[V(x) = (15k - 2x)(8k - 2x)x\]<br/>महत्तम आयतन के लिए \(\frac{dV}{dx} = 0\) तथा \(\frac{d^2V}{dx^2} < 0\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. चूँकि \(4\) वर्गों का कुल क्षेत्रफल \(100\) है:<br/>\[4x^2 = 100 \implies x^2 = 25 \implies x = 5\]<br/>2. \(V(x)\) का प्रसार करने पर:<br/>\[V(x) = 4x^3 - 46kx^2 + 120k^2 x\]<br/>3. \(x\) के सापेक्ष अवकलन कर शून्य के बराबर रखने पर:<br/>\[\frac{dV}{dx} = 12x^2 - 92kx + 120k^2 = 0\]<br/>\(4\) से भाग देने पर:<br/>\[3x^2 - 23kx + 30k^2 = 0 \implies (3x - 5k)(x - 6k) = 0\]<br/>4. चूँकि \(x < 4k\), इसलिए \(x = 6k\) अमान्य है। अतः महत्तम आयतन \(x = \frac{5k}{3}\) पर प्राप्त होता है।<br/>5. \(x = 5\) रखने पर:<br/>\[\frac{5k}{3} = 5 \implies k = 3\]<br/>6. आयताकार चादर की भुजाओं की लम्बाइयाँ:<br/>\[8k = 8(3) = 24, \qquad 15k = 15(3) = 45\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>भुजाएँ \(24\) और \(45\) अनुपात \(8 : 15\) में हैं। अतः आयताकार चादर की भुजाओं की लम्बाइयाँ \(24\) और \(45\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(24\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(32\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(45\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(60\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:maxima-and-minima</text></tag>
+      <tag><text>chapter:applications-of-derivatives</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_MULTIPLECORRECT_Q55 - Points on line l2 at distance sqrt(17) from intersection</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A line \(l\) passing through the origin is perpendicular to the lines</p><p>\(l_1 : (3 + t)\hat{i} + (-1 + 2t)\hat{j} + (4 + 2t)\hat{k}, \ -\infty &lt; t &lt; \infty\)</p><p>\(l_2 : (3 + 2s)\hat{i} + (3 + 2s)\hat{j} + (2 + s)\hat{k}, \ -\infty &lt; s &lt; \infty\)</p><p>Then, the coordinate(s) of the point(s) on \(l_2\) at a distance of \(\sqrt{17}\) from the point of intersection of \(l\) and \(l_1\) is (are)</p><hr/><p>एक रेखा \(l\), जो मूलबिन्दु से गुजरती है, रेखाओं</p><p>\(l_1 : (3 + t)\hat{i} + (-1 + 2t)\hat{j} + (4 + 2t)\hat{k}, \ -\infty &lt; t &lt; \infty\)</p><p>\(l_2 : (3 + 2s)\hat{i} + (3 + 2s)\hat{j} + (2 + s)\hat{k}, \ -\infty &lt; s &lt; \infty\)</p><p>पर लम्बवत है। तब, \(l_2\) पर स्थित बिन्दु (बिन्दुओं) के निर्देशांक, जो रेखाओं \(l\) तथा \(l_1\) के प्रतिच्छेद बिन्दु से \(\sqrt{17}\) की दूरी पर है (हैं), निम्न है (हैं) :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(l\) passes through \((0, 0, 0)\) and is perpendicular to \(l_1\) (direction vector \(\vec{d}_1 = \hat{i} + 2\hat{j} + 2\hat{k}\)) and \(l_2\) (direction vector \(\vec{d}_2 = 2\hat{i} + 2\hat{j} + \hat{k}\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The direction vector of \(l\) is parallel to \(\vec{d}_1 \times \vec{d}_2\). Let \(P\) be the intersection of \(l\) and \(l_1\), and \(Q\) be a point on \(l_2\) at distance \(\sqrt{17}\) from \(P\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\vec{d} = \vec{d}_1 \times \vec{d}_2\).<br/>2. Distance squared between \(P(x_1, y_1, z_1)\) and \(Q(x_2, y_2, z_2)\) is \((x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute the direction vector of \(l\):<br/>\[\vec{d} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 2 \\ 2 & 2 & 1 \end{vmatrix} = -2\hat{i} + 3\hat{j} - 2\hat{k}\]<br/>So any point on \(l\) has coordinates \((-2\lambda, 3\lambda, -2\lambda)\).<br/>2. Find the intersection \(P\) of \(l\) and \(l_1\):<br/>\[-2\lambda = 3 + t, \qquad 3\lambda = -1 + 2t, \qquad -2\lambda = 4 + 2t\]<br/>Equating the first and third equations gives \(3 + t = 4 + 2t \implies t = -1\).<br/>Then \(-2\lambda = 2 \implies \lambda = -1\), and \(3(-1) = -3 = -1 + 2(-1)\) holds.<br/>Thus, \(P = (2, -3, 2)\).<br/>3. Let \(Q = (3 + 2s, 3 + 2s, 2 + s)\) be a point on \(l_2\). Using \(PQ^2 = 17\):<br/>\[(3 + 2s - 2)^2 + (3 + 2s + 3)^2 + (2 + s - 2)^2 = 17\]<br/>\[(2s + 1)^2 + (2s + 6)^2 + s^2 = 17\]<br/>\[4s^2 + 4s + 1 + 4s^2 + 24s + 36 + s^2 = 17\]<br/>\[9s^2 + 28s + 20 = 0 \implies (s + 2)(9s + 10) = 0\]<br/>So \(s = -2\) or \(s = -\frac{10}{9}\).<br/>4. Find the corresponding points on \(l_2\):<br/>- For \(s = -2\): \(Q = (3 - 4, 3 - 4, 2 - 2) = (-1, -1, 0)\).<br/>- For \(s = -\frac{10}{9}\): \(Q = \left(3 - \frac{20}{9}, 3 - \frac{20}{9}, 2 - \frac{10}{9}\right) = \left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \((-1, -1, 0)\) and \(\left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\) satisfy the equation of \(l_2\) and have squared distance \(17\) from \((2, -3, 2)\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>रेखा \(l\) मूलबिंदु \((0, 0, 0)\) से गुजरती है तथा \(l_1\) (दिक्-सदिश \(\vec{d}_1 = \hat{i} + 2\hat{j} + 2\hat{k}\)) और \(l_2\) (दिक्-सदिश \(\vec{d}_2 = 2\hat{i} + 2\hat{j} + \hat{k}\)) पर लम्बवत् है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>रेखा \(l\) का दिक्-सदिश \(\vec{d}_1 \times \vec{d}_2\) के समांतर है। मान लीजिए \(P\), \(l\) और \(l_1\) का प्रतिच्छेद बिंदु है, तथा \(Q\), \(l_2\) पर \(P\) से \(\sqrt{17}\) दूरी पर स्थित बिंदु है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\vec{d} = \vec{d}_1 \times \vec{d}_2\)।<br/>2. \(P(x_1, y_1, z_1)\) और \(Q(x_2, y_2, z_2)\) के बीच दूरी का वर्ग \((x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(l\) का दिक्-सदिश ज्ञात करें:<br/>\[\vec{d} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 1 & 2 & 2 \\ 2 & 2 & 1 \end{vmatrix} = -2\hat{i} + 3\hat{j} - 2\hat{k}\]<br/>अतः \(l\) पर कोई बिंदु \((-2\lambda, 3\lambda, -2\lambda)\) है।<br/>2. \(l\) और \(l_1\) का प्रतिच्छेद बिंदु \(P\) ज्ञात करें:<br/>\[-2\lambda = 3 + t, \qquad 3\lambda = -1 + 2t, \qquad -2\lambda = 4 + 2t\]<br/>पहले और तीसरे समीकरण से \(3 + t = 4 + 2t \implies t = -1\), जिससे \(\lambda = -1\) मिलता है। अतः \(P = (2, -3, 2)\) है।<br/>3. \(l_2\) पर स्थित बिंदु \(Q = (3 + 2s, 3 + 2s, 2 + s)\) के लिए \(PQ^2 = 17\) लगाने पर:<br/>\[(2s + 1)^2 + (2s + 6)^2 + s^2 = 17\]<br/>\[9s^2 + 28s + 20 = 0 \implies (s + 2)(9s + 10) = 0\]<br/>अतः \(s = -2\) या \(s = -\frac{10}{9}\) है।<br/>4. \(l_2\) पर संगत बिंदु ज्ञात करने पर:<br/>- \(s = -2\) के लिए: \(Q = (-1, -1, 0)\)।<br/>- \(s = -\frac{10}{9}\) के लिए: \(Q = \left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों बिंदु \((-1, -1, 0)\) तथा \(\left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\) अभीष्ट शर्तों को सन्तुष्ट करते हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\left(\frac{7}{3}, \frac{7}{3}, \frac{5}{3}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\((-1, -1, 0)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\((1, 1, 1)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\left(\frac{7}{9}, \frac{7}{9}, \frac{8}{9}\right)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:lines-in-space-and-distance</text></tag>
+      <tag><text>chapter:three-dimensional-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_NUMERICAL_Q56 - Consecutive binomial coefficients ratio</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The coefficients of three consecutive terms of \((1 + x)^{n+5}\) are in the ratio \(5 : 10 : 14\). Then \(n =\)</p><hr/><p>\((1 + x)^{n+5}\) के तीन क्रमागत पदों के गुणांक \(5 : 10 : 14\) के अनुपात में हैं। तब, \(n =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three consecutive binomial coefficients in the expansion of \((1 + x)^{n+5}\) are in the ratio \(5 : 10 : 14\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the three consecutive coefficients be \(\binom{n+5}{r-1}\), \(\binom{n+5}{r}\), and \(\binom{n+5}{r+1}\) for some integer \(r \ge 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\frac{\binom{N}{k}}{\binom{N}{k-1}} = \frac{N - k + 1}{k}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. From the first ratio \(\frac{\binom{n+5}{r}}{\binom{n+5}{r-1}} = \frac{10}{5} = 2\):<br/>\[\frac{n + 5 - r + 1}{r} = 2 \implies n + 6 - r = 2r \implies n + 6 = 3r \quad \text{--- (1)}\]<br/>2. From the second ratio \(\frac{\binom{n+5}{r+1}}{\binom{n+5}{r}} = \frac{14}{10} = \frac{7}{5}\):<br/>\[\frac{n + 5 - r}{r + 1} = \frac{7}{5} \implies 5n + 25 - 5r = 7r + 7 \implies 5n + 18 = 12r \quad \text{--- (2)}\]<br/>3. Multiply equation (1) by \(4\):<br/>\[12r = 4n + 24\]<br/>4. Equate to \(12r\) from equation (2):<br/>\[5n + 18 = 4n + 24 \implies n = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 6\), \(n + 5 = 11\) and \(r = \frac{6+6}{3} = 4\). The three consecutive coefficients are \(\binom{11}{3} = 165\), \(\binom{11}{4} = 330\), and \(\binom{11}{5} = 462\), whose ratio is \(165 : 330 : 462 = 5 : 10 : 14\). Hence, \(n = 6\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\((1 + x)^{n+5}\) के प्रसार में तीन क्रमागत पदों के गुणांक \(5 : 10 : 14\) के अनुपात में हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए तीन क्रमागत गुणांक \(\binom{n+5}{r-1}\), \(\binom{n+5}{r}\), तथा \(\binom{n+5}{r+1}\) हैं, जहाँ \(r \ge 1\) एक पूर्णांक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\[\frac{\binom{N}{k}}{\binom{N}{k-1}} = \frac{N - k + 1}{k}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. पहले अनुपात \(\frac{\binom{n+5}{r}}{\binom{n+5}{r-1}} = \frac{10}{5} = 2\) से:<br/>\[\frac{n + 6 - r}{r} = 2 \implies n + 6 = 3r \quad \text{--- (1)}\]<br/>2. दूसरे अनुपात \(\frac{\binom{n+5}{r+1}}{\binom{n+5}{r}} = \frac{14}{10} = \frac{7}{5}\) से:<br/>\[\frac{n + 5 - r}{r + 1} = \frac{7}{5} \implies 5n + 25 - 5r = 7r + 7 \implies 5n + 18 = 12r \quad \text{--- (2)}\]<br/>3. समीकरण (1) को \(4\) से गुणा करने पर:<br/>\[12r = 4n + 24\]<br/>4. समीकरण (2) से \(12r\) का मान बराबर करने पर:<br/>\[5n + 18 = 4n + 24 \implies n = 6\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 6\) और \(r = 4\) के लिए गुणांक \(\binom{11}{3} = 165\), \(\binom{11}{4} = 330\), और \(\binom{11}{5} = 462\) हैं, जिनका अनुपात \(5 : 10 : 14\) है। अतः \(n = 6\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:properties-of-binomial-coefficients</text></tag>
+      <tag><text>chapter:binomial-theorem</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_NUMERICAL_Q57 - Removing two consecutive numbered cards from a pack</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A pack contains \(n\) cards numbered from \(1\) to \(n\). Two consecutive numbered cards are removed from the pack and the sum of the numbers on the remaining cards is \(1224\). If the smaller of the numbers on the removed cards is \(k\), then \(k - 20 =\)</p><hr/><p>एक गड्डी में \(n\) कार्ड हैं जो संख्याओं \(1\) से \(n\) द्वारा चिन्हित हैं। दो क्रमागत संख्याओं वाले कार्ड गड्डी से निकाल दिये जाते हैं और अवशिष्ट कार्डों की संख्याओं का योग \(1224\) है। यदि निकाले गए कार्डों की चिन्हित संख्याओं में से लघुतर संख्या \(k\) है, तब \(k - 20 =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Cards are numbered \(1, 2, \dots, n\). Two consecutive cards \(k\) and \(k + 1\) are removed (\(1 \le k \le n - 1\)), and the sum of the remaining numbers is \(1224\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(n\) and \(k\) are positive integers with \(1 \le k \le n - 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of the first \(n\) natural numbers is \(\frac{n(n+1)}{2}\). Therefore:<br/>\[\frac{n(n+1)}{2} - (2k + 1) = 1224\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(1 \le k \le n - 1\), we have \(3 \le 2k + 1 \le 2n - 1\), and \(2k + 1\) must be an odd integer.<br/>2. Test values of \(n\) near \(\sqrt{2 \times 1224} \approx 49.5\):<br/>- For \(n = 49\): \(\frac{49 \times 50}{2} = 1225 \implies 2k + 1 = 1 \implies k = 0\) (invalid since \(k \ge 1\)).<br/>- For \(n = 50\): \(\frac{50 \times 51}{2} = 1275 \implies 2k + 1 = 1275 - 1224 = 51 \implies k = 25\) (valid since \(1 \le 25 \le 49\)).<br/>- For \(n = 51\): \(\frac{51 \times 52}{2} = 1326 \implies 2k + 1 = 102\) (impossible, even).<br/>- For \(n = 52\): \(\frac{52 \times 53}{2} = 1378 \implies 2k + 1 = 154\) (impossible, even).<br/>- For \(n \ge 53\): \(\frac{n(n+1)}{2} - 1224 > 2n - 1\), so \(k > n - 1\) (invalid).<br/>3. Therefore, \(n = 50\) and \(k = 25\).<br/>4. Compute \(k - 20 = 25 - 20 = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(n = 50\), removing \(25\) and \(26\) leaves a sum of \(1275 - 51 = 1224\). Thus, \(k - 20 = 5\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>कार्ड \(1, 2, \dots, n\) द्वारा चिन्हित हैं। दो क्रमागत कार्ड \(k\) और \(k + 1\) (\(1 \le k \le n - 1\)) निकाले जाते हैं, और शेष संख्याओं का योग \(1224\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(n\) और \(k\) दोनों धनात्मक पूर्णांक हैं जहाँ \(1 \le k \le n - 1\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>प्रथम \(n\) प्राकृत संख्याओं का योग \(\frac{n(n+1)}{2}\) होता है। अतः:<br/>\[\frac{n(n+1)}{2} - (2k + 1) = 1224\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. चूँकि \(1 \le k \le n - 1\), इसलिए \(3 \le 2k + 1 \le 2n - 1\) तथा \(2k + 1\) एक विषम पूर्णांक होना चाहिए।<br/>2. \(\sqrt{2 \times 1224} \approx 49.5\) के निकट \(n\) के मान जाँचने पर:<br/>- \(n = 49\) के लिए: \(1225 - 1224 = 1 \implies k = 0\) (अमान्य)।<br/>- \(n = 50\) के लिए: \(\frac{50 \times 51}{2} = 1275 \implies 2k + 1 = 1275 - 1224 = 51 \implies k = 25\) (मान्य, क्योंकि \(1 \le 25 \le 49\))।<br/>- \(n \ge 51\) के लिए कोई मान्य विषम \(2k + 1 \le 2n - 1\) प्राप्त नहीं होता।<br/>3. अतः \(n = 50\) तथा \(k = 25\) है।<br/>4. \(k - 20 = 25 - 20 = 5\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 50\) में से \(25\) और \(26\) निकालने पर शेष योग \(1275 - 51 = 1224\) होता है। अतः \(k - 20 = 5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:sum-of-natural-numbers</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_NUMERICAL_Q58 - Ratio of probabilities of independent events</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Of the three independent events \(E_1, E_2\) and \(E_3\), the probability that only \(E_1\) occurs is \(\alpha\), only \(E_2\) occurs is \(\beta\) and only \(E_3\) occurs is \(\gamma\). Let the probability \(p\) that none of events \(E_1, E_2\) or \(E_3\) occurs satisfy the equations \((\alpha - 2\beta)p = \alpha\beta\) and \((\beta - 3\gamma)p = 2\beta\gamma\). All the given probabilities are assumed to lie in the interval \((0, 1)\).</p><p>Then \(\frac{\text{Probability of occurrence of } E_1}{\text{Probability of occurrence of } E_3} =\)</p><hr/><p>तीन स्वतंत्र घटनाओं \(E_1, E_2\) तथा \(E_3\) में से केवल \(E_1\) के घटने की प्रायिकता \(\alpha\) है, केवल \(E_2\) के घटने की प्रायिकता \(\beta\) है तथा केवल \(E_3\) के घटने की प्रायिकता \(\gamma\) है। माना कि घटनाओं \(E_1, E_2\) या \(E_3\) में से किसी के भी न घटने की प्रायिकता \(p\), समीकरणों \((\alpha - 2\beta)p = \alpha\beta\) तथा \((\beta - 3\gamma)p = 2\beta\gamma\) को सन्तुष्ट करती है। सभी प्रायिकताएँ अन्तराल \((0, 1)\) में स्थित मानी जाती हैं, तब</p><p>\(\frac{E_1 \text{ के घटने की प्रायिकता}}{E_3 \text{ के घटने की प्रायिकता}} =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Events \(E_1, E_2, E_3\) are mutually independent, with all probabilities in \((0, 1)\). We are given \(P(\text{only } E_1) = \alpha\), \(P(\text{only } E_2) = \beta\), \(P(\text{only } E_3) = \gamma\), \(P(\text{none}) = p\), and the relations \((\alpha - 2\beta)p = \alpha\beta\) and \((\beta - 3\gamma)p = 2\beta\gamma\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x = P(E_1)\), \(y = P(E_2)\), and \(z = P(E_3)\), where \(x, y, z \in (0, 1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By independence:<br/>\[p = (1 - x)(1 - y)(1 - z)\]<br/>\[\alpha = x(1 - y)(1 - z) = \frac{x}{1 - x} p, \qquad \beta = \frac{y}{1 - y} p, \qquad \gamma = \frac{z}{1 - z} p\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substitute \(\alpha\) and \(\beta\) into \((\alpha - 2\beta)p = \alpha\beta\) and divide by \(p^2 > 0\):<br/>\[\frac{x}{1 - x} - \frac{2y}{1 - y} = \frac{xy}{(1 - x)(1 - y)}\]<br/>\[x(1 - y) - 2y(1 - x) = xy\]<br/>\[x - xy - 2y + 2xy = xy \implies x = 2y\]<br/>2. Substitute \(\beta\) and \(\gamma\) into \((\beta - 3\gamma)p = 2\beta\gamma\) and divide by \(p^2 > 0\):<br/>\[\frac{y}{1 - y} - \frac{3z}{1 - z} = \frac{2yz}{(1 - y)(1 - z)}\]<br/>\[y(1 - z) - 3z(1 - y) = 2yz\]<br/>\[y - yz - 3z + 3yz = 2yz \implies y = 3z\]<br/>3. Combine the two relations to find \(\frac{P(E_1)}{P(E_3)} = \frac{x}{z}\):<br/>\[\frac{x}{z} = \frac{2y}{z} = \frac{2(3z)}{z} = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For example, choosing \(z = \frac{1}{12} \in (0, 1)\) gives \(y = \frac{1}{4} \in (0, 1)\) and \(x = \frac{1}{2} \in (0, 1)\), which satisfy all given conditions. Hence, the required ratio is \(6\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>घटनाएँ \(E_1, E_2, E_3\) स्वतंत्र हैं तथा सभी प्रायिकताएँ \((0, 1)\) में हैं। दिया गया है कि \(P(\text{केवल } E_1) = \alpha\), \(P(\text{केवल } E_2) = \beta\), \(P(\text{केवल } E_3) = \gamma\), \(P(\text{कोई नहीं}) = p\), तथा \((\alpha - 2\beta)p = \alpha\beta\) और \((\beta - 3\gamma)p = 2\beta\gamma\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(x = P(E_1)\), \(y = P(E_2)\), तथा \(z = P(E_3)\), जहाँ \(x, y, z \in (0, 1)\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>स्वतंत्रता से:<br/>\[p = (1 - x)(1 - y)(1 - z)\]<br/>\[\alpha = x(1 - y)(1 - z) = \frac{x}{1 - x} p, \qquad \beta = \frac{y}{1 - y} p, \qquad \gamma = \frac{z}{1 - z} p\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \((\alpha - 2\beta)p = \alpha\beta\) में \(\alpha\) और \(\beta\) रखकर \(p^2 > 0\) से भाग देने पर:<br/>\[\frac{x}{1 - x} - \frac{2y}{1 - y} = \frac{xy}{(1 - x)(1 - y)}\]<br/>\[x(1 - y) - 2y(1 - x) = xy \implies x = 2y\]<br/>2. \((\beta - 3\gamma)p = 2\beta\gamma\) में \(\beta\) और \(\gamma\) रखकर \(p^2 > 0\) से भाग देने पर:<br/>\[\frac{y}{1 - y} - \frac{3z}{1 - z} = \frac{2yz}{(1 - y)(1 - z)}\]<br/>\[y(1 - z) - 3z(1 - y) = 2yz \implies y = 3z\]<br/>3. दोनों संबंधों को मिलाने पर:<br/>\[\frac{P(E_1)}{P(E_3)} = \frac{x}{z} = \frac{2y}{z} = \frac{2(3z)}{z} = 6\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः अभीष्ट अनुपात \(6\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:independent-events</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_NUMERICAL_Q59 - Extremum area of triangle formed by ellipse tangents</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A vertical line passing through the point \((h, 0)\) intersects the ellipse \(\frac{x^2}{4} + \frac{y^2}{3} = 1\) at the points \(P\) and \(Q\). Let the tangents to the ellipse at \(P\) and \(Q\) meet at the point \(R\). If \(\Delta(h) = \text{area of the triangle } PQR\), \(\Delta_1 = \max_{1/2 \leq h \leq 1} \Delta(h)\) and \(\Delta_2 = \min_{1/2 \leq h \leq 1} \Delta(h)\), then \(\frac{8}{\sqrt{5}} \Delta_1 - 8\Delta_2 =\)</p><hr/><p>बिन्दु \((h, 0)\) से गुजरने वाली एक ऊर्ध्वाधर रेखा दीर्घवृत्त \(\frac{x^2}{4} + \frac{y^2}{3} = 1\) को बिन्दुओं \(P\) तथा \(Q\) पर काटती है। माना कि बिन्दुओं \(P\) तथा \(Q\) पर दीर्घवृत्त की स्पर्शरेखाएँ बिन्दु \(R\) पर मिलती हैं। यदि \(\Delta(h) = \text{त्रिभुज } PQR\) का क्षेत्रफल, \(\Delta_1 = \max_{1/2 \leq h \leq 1} \Delta(h)\) और \(\Delta_2 = \min_{1/2 \leq h \leq 1} \Delta(h)\) है, तब \(\frac{8}{\sqrt{5}} \Delta_1 - 8\Delta_2 =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{4} + \frac{y^2}{3} = 1\). The vertical line \(x = h\) with \(h \in \left[\frac{1}{2}, 1\right]\) intersects the ellipse at \(P\) and \(Q\), and the tangents at \(P\) and \(Q\) meet at \(R\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P = (h, y_0)\) and \(Q = (h, -y_0)\) with \(y_0 > 0\). By symmetry about the \(x\)-axis, \(R\) lies on the \(x\)-axis at \((x_R, 0)\) with \(x_R > h\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{x x_1}{a^2} + \frac{y y_1}{b^2} = 1\).<br/>2. Area of \(\triangle PQR\) with vertical base \(PQ = 2y_0\) and horizontal altitude \(x_R - h\) is \(\Delta(h) = \frac{1}{2}(2y_0)(x_R - h) = y_0(x_R - h)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(P(h, y_0)\) lies on the ellipse:<br/>\[\frac{h^2}{4} + \frac{y_0^2}{3} = 1 \implies y_0 = \frac{\sqrt{3}}{2}\sqrt{4 - h^2}\]<br/>2. The tangent at \(P(h, y_0)\) is \(\frac{hx}{4} + \frac{y_0 y}{3} = 1\). Setting \(y = 0\) gives the \(x\)-coordinate of \(R\):<br/>\[x_R = \frac{4}{h}\]<br/>3. Compute the area \(\Delta(h)\):<br/>\[\Delta(h) = \frac{\sqrt{3}}{2}\sqrt{4 - h^2}\left(\frac{4}{h} - h\right) = \frac{\sqrt{3}}{2} \frac{(4 - h^2)^{3/2}}{h}\]<br/>4. On \(h \in \left[\frac{1}{2}, 1\right]\), both \((4 - h^2)^{3/2}\) and \(\frac{1}{h}\) are positive and strictly decreasing. Therefore, \(\Delta(h)\) is strictly decreasing on \(\left[\frac{1}{2}, 1\right]\).<br/>5. Find the maximum \(\Delta_1\) at \(h = \frac{1}{2}\) and minimum \(\Delta_2\) at \(h = 1\):<br/>\[\Delta_1 = \Delta\left(\frac{1}{2}\right) = \frac{\sqrt{3}}{2} \cdot \frac{\left(4 - \frac{1}{4}\right)^{3/2}}{\frac{1}{2}} = \sqrt{3} \left(\frac{15}{4}\right)^{3/2} = \sqrt{3} \cdot \frac{15\sqrt{15}}{8} = \frac{45\sqrt{5}}{8}\]<br/>\[\Delta_2 = \Delta(1) = \frac{\sqrt{3}}{2} \cdot \frac{(4 - 1)^{3/2}}{1} = \frac{\sqrt{3} \cdot 3\sqrt{3}}{2} = \frac{9}{2}\]<br/>6. Evaluate the target expression:<br/>\[\frac{8}{\sqrt{5}}\Delta_1 - 8\Delta_2 = \frac{8}{\sqrt{5}}\left(\frac{45\sqrt{5}}{8}\right) - 8\left(\frac{9}{2}\right) = 45 - 36 = 9\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\Delta_1\) and \(\Delta_2\) are positive with \(\Delta_1 > \Delta_2\), and the irrational factor \(\sqrt{5}\) cancels cleanly. Hence, the required value is \(9\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त \(\frac{x^2}{4} + \frac{y^2}{3} = 1\) है। ऊर्ध्वाधर रेखा \(x = h\) जहाँ \(h \in \left[\frac{1}{2}, 1\right]\) दीर्घवृत्त को \(P\) और \(Q\) पर काटती है, तथा \(P\) और \(Q\) पर स्पर्शरेखाएँ \(R\) पर मिलती हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(P = (h, y_0)\) तथा \(Q = (h, -y_0)\) जहाँ \(y_0 > 0\) है। \(x\)-अक्ष के सापेक्ष सममिति से \(R\), \(x\)-अक्ष पर \((x_R, 0)\) पर स्थित है जहाँ \(x_R > h\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) के बिंदु \((x_1, y_1)\) पर स्पर्शरेखा \(\frac{x x_1}{a^2} + \frac{y y_1}{b^2} = 1\) होती है।<br/>2. \(\triangle PQR\) का क्षेत्रफल \(\Delta(h) = \frac{1}{2}(2y_0)(x_R - h) = y_0(x_R - h)\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. चूँकि \(P(h, y_0)\) दीर्घवृत्त पर स्थित है:<br/>\[y_0 = \frac{\sqrt{3}}{2}\sqrt{4 - h^2}\]<br/>2. \(P\) पर स्पर्शरेखा \(\frac{hx}{4} + \frac{y_0 y}{3} = 1\) में \(y = 0\) रखने पर \(x_R = \frac{4}{h}\) मिलता है।<br/>3. क्षेत्रफल \(\Delta(h)\) ज्ञात करने पर:<br/>\[\Delta(h) = \frac{\sqrt{3}}{2} \frac{(4 - h^2)^{3/2}}{h}\]<br/>4. अंतराल \(h \in \left[\frac{1}{2}, 1\right]\) पर \((4 - h^2)^{3/2}\) तथा \(\frac{1}{h}\) दोनों धनात्मक और निरंतर ह्रासमान हैं, अतः \(\Delta(h)\) भी निरंतर ह्रासमान है।<br/>5. अतः अधिकतम मान \(\Delta_1\) बिंदु \(h = \frac{1}{2}\) पर तथा न्यूनतम मान \(\Delta_2\) बिंदु \(h = 1\) पर प्राप्त होता है:<br/>\[\Delta_1 = \Delta\left(\frac{1}{2}\right) = \frac{45\sqrt{5}}{8}, \qquad \Delta_2 = \Delta(1) = \frac{9}{2}\]<br/>6. अभीष्ट व्यंजक का मान:<br/>\[\frac{8}{\sqrt{5}}\Delta_1 - 8\Delta_2 = \frac{8}{\sqrt{5}}\left(\frac{45\sqrt{5}}{8}\right) - 8\left(\frac{9}{2}\right) = 45 - 36 = 9\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\frac{8}{\sqrt{5}} \Delta_1 - 8\Delta_2 = 9\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:tangents-to-ellipse-and-area</text></tag>
+      <tag><text>chapter:conic-sections</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION3_NUMERICAL_Q60 - Choosing three non-coplanar vectors from cube vertices</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the set of eight vectors \(V = \{a\hat{i} + b\hat{j} + c\hat{k} : a, b, c \in \{-1, 1\}\}\). Three non-coplanar vectors can be chosen from \(V\) in \(2^p\) ways. Then \(p\) is</p><hr/><p>आठ सदिशों का समुच्चय \(V = \{a\hat{i} + b\hat{j} + c\hat{k} : a, b, c \in \{-1, 1\}\}\) लीजिये। \(V\) से तीन असमतलीय सदिश \(2^p\) प्रकार से चुने जा सकते हैं। तब \(p\) का मान है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(V = \{a\hat{i} + b\hat{j} + c\hat{k} : a, b, c \in \{-1, 1\}\}\) consists of \(8\) vectors. The number of ways to choose \(3\) non-coplanar vectors from \(V\) is \(2^p\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(8\) vectors form \(4\) antipodal (opposite) pairs \(\{\vec{v}, -\vec{v}\}\), corresponding to the \(4\) body diagonals of a cube centered at the origin.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three vectors \(\vec{u}, \vec{v}, \vec{w}\) are coplanar if and only if their scalar triple product \([\vec{u} \ \vec{v} \ \vec{w}] = \det(\vec{u}, \vec{v}, \vec{w}) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Total number of ways to choose any \(3\) vectors from the \(8\) vectors in \(V\) is:<br/>\[\binom{8}{3} = \frac{8 \times 7 \times 6}{6} = 56\]<br/>2. If two of the three chosen vectors belong to the same antipodal pair (\(\vec{v}\) and \(-\vec{v}\)), they are collinear, so any third vector makes the triple coplanar. The number of such triples is:<br/>\[\binom{4}{1} \times \binom{6}{1} = 4 \times 6 = 24\]<br/>3. If the three chosen vectors come from three distinct antipodal pairs, then up to sign changes of the vectors (which only change the sign of the determinant, not whether it is zero), we may represent them by three distinct vectors from \(\{(1,1,1), (1,-1,-1), (-1,1,-1), (-1,-1,1)\}\). Any \(3\) of these \(4\) vectors have determinant \(\pm 4 \neq 0\), so they are always non-coplanar.<br/>4. Therefore, the number of ways to choose \(3\) non-coplanar vectors is:<br/>\[56 - 24 = 32 = 2^5\]<br/>Comparing with \(2^p\) gives \(p = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, choose \(3\) out of the \(4\) diagonal lines in \(\binom{4}{3} = 4\) ways, and then choose one of the \(2\) directions along each chosen line in \(2^3 = 8\) ways, giving \(4 \times 8 = 32 = 2^5\) ways. Hence, \(p = 5\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(V = \{a\hat{i} + b\hat{j} + c\hat{k} : a, b, c \in \{-1, 1\}\}\) में \(8\) सदिश हैं। \(V\) से \(3\) असमतलीय सदिश चुनने के तरीकों की संख्या \(2^p\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ये \(8\) सदिश \(4\) विपरीत युग्मों \(\{\vec{v}, -\vec{v}\}\) के रूप में हैं, जो मूलबिंदु पर केंद्रित एक घन के \(4\) काय-विकर्णों के संगत हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>तीन सदिश \(\vec{u}, \vec{v}, \vec{w}\) समतलीय होते हैं यदि और केवल यदि उनका अदिश त्रिक गुणनफल \([\vec{u} \ \vec{v} \ \vec{w}] = 0\) हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(8\) सदिशों में से कोई भी \(3\) सदिश चुनने के कुल तरीके:<br/>\[\binom{8}{3} = 56\]<br/>2. यदि चुने गए तीन सदिशों में से दो एक ही विपरीत युग्म (\(\vec{v}\) और \(-\vec{v}\)) से हों, तो वे संरेख होते हैं, जिससे तीनों सदिश समतलीय हो जाते हैं। ऐसे तरीकों की संख्या:<br/>\[\binom{4}{1} \times \binom{6}{1} = 4 \times 6 = 24\]<br/>3. यदि तीनों सदिश तीन भिन्न विपरीत युग्मों से चुने जाएँ, तो उनका सारणिक \(\pm 4 \neq 0\) होता है, अतः वे सदैव असमतलीय होते हैं।<br/>4. इसलिए \(3\) असमतलीय सदिश चुनने के तरीकों की संख्या:<br/>\[56 - 24 = 32 = 2^5\]<br/>\(2^p\) से तुलना करने पर \(p = 5\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>वैकल्पिक रूप से, \(4\) विकर्ण रेखाओं में से \(3\) चुनने के \(\binom{4}{3} = 4\) तरीके हैं तथा प्रत्येक पर \(2\) दिशाएँ चुनने के \(2^3 = 8\) तरीके हैं, जिससे \(4 \times 8 = 32 = 2^5\) मिलता है। अतः \(p = 5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:coplanarity-of-vectors</text></tag>
+      <tag><text>chapter:vectors</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

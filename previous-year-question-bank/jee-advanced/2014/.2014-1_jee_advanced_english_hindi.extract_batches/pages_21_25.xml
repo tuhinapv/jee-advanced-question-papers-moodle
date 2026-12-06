@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION1_MCQ_Q45 - Continuity and differentiability of piecewise integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [a, b] \to [1, \infty)\) be a continuous function and let \(g: \mathbb{R} \to \mathbb{R}\) be defined as</p><p>\[g(x) = \begin{cases} 0 &amp; \text{if } x &lt; a, \\ \int_{a}^{x} f(t)\,dt &amp; \text{if } a \le x \le b, \\ \int_{a}^{b} f(t)\,dt &amp; \text{if } x &gt; b. \end{cases}\]</p><p>Then</p><hr/><p>मान लीजिए कि \(f: [a, b] \to [1, \infty)\) एक सतत फलन है तथा \(g: \mathbb{R} \to \mathbb{R}\) निम्न प्रकार परिभाषित है:</p><p>\[g(x) = \begin{cases} 0 &amp; \text{यदि } x &lt; a, \\ \int_{a}^{x} f(t)\,dt &amp; \text{यदि } a \le x \le b, \\ \int_{a}^{b} f(t)\,dt &amp; \text{यदि } x &gt; b. \end{cases}\]</p><p>तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: [a, b] \to [1, \infty)\) is continuous, so \(f(t) \ge 1\) for all \(t \in [a, b]\). \(g(x)\) is defined piecewise on \((-\infty, a)\), \([a, b]\), and \((b, \infty)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the Fundamental Theorem of Calculus, \(\int_a^x f(t)\,dt\) is continuous and differentiable on \((a, b)\) with derivative \(f(x)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Continuity at \(c\): \(\lim_{x \to c^-} g(x) = \lim_{x \to c^+} g(x) = g(c)\). Differentiability at \(c\): left-hand derivative \(g'(c^-)\) equals right-hand derivative \(g'(c^+)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(x = a\):<br/>\(\lim_{x \to a^-} g(x) = 0\), \(g(a) = \int_a^a f(t)\,dt = 0\), and \(\lim_{x \to a^+} g(x) = 0\). So \(g(x)\) is continuous at \(a\).<br/>However, \(g'(a^-) = 0\) whereas \(g'(a^+) = f(a) \ge 1 \neq 0\). Thus \(g(x)\) is not differentiable at \(a\).<br/>At \(x = b\):<br/>\(\lim_{x \to b^-} g(x) = \int_a^b f(t)\,dt = g(b)\) and \(\lim_{x \to b^+} g(x) = \int_a^b f(t)\,dt\). So \(g(x)\) is continuous at \(b\).<br/>However, \(g'(b^-) = f(b) \ge 1\) whereas \(g'(b^+) = 0 \neq f(b)\). Thus \(g(x)\) is not differentiable at \(b\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Because \(f(x) \ge 1\), neither \(f(a)\) nor \(f(b)\) can be \(0\), so the derivative jumps at both \(a\) and \(b\). Therefore, \(g(x)\) is continuous but not differentiable at \(a\), and \(g(x)\) is continuous but not differentiable at \(b\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(f: [a, b] \to [1, \infty)\) सतत है, अतः सभी \(t \in [a, b]\) के लिए \(f(t) \ge 1\) है। \(g(x)\) को \((-\infty, a)\), \([a, b]\), तथा \((b, \infty)\) पर खंडशः परिभाषित किया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कलन के मूलभूत प्रमेय से, \(\int_a^x f(t)\,dt\) अंतराल \((a, b)\) पर सतत तथा अवकलनीय है और इसका अवकलज \(f(x)\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(c\) पर सांतत्य: \(\lim_{x \to c^-} g(x) = \lim_{x \to c^+} g(x) = g(c)\)। \(c\) पर अवकलनीयता: बायाँ अवकलज \(g'(c^-)\) दाएँ अवकलज \(g'(c^+)\) के बराबर होना चाहिए।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x = a\) पर:<br/>\(\lim_{x \to a^-} g(x) = 0\), \(g(a) = \int_a^a f(t)\,dt = 0\), तथा \(\lim_{x \to a^+} g(x) = 0\)। अतः \(g(x)\), \(a\) पर सतत है।<br/>परंतु \(g'(a^-) = 0\) जबकि \(g'(a^+) = f(a) \ge 1 \neq 0\)। अतः \(g(x)\), \(a\) पर अवकलनीय नहीं है।<br/>\(x = b\) पर:<br/>\(\lim_{x \to b^-} g(x) = \int_a^b f(t)\,dt = g(b)\) तथा \(\lim_{x \to b^+} g(x) = \int_a^b f(t)\,dt\)। अतः \(g(x)\), \(b\) पर सतत है।<br/>परंतु \(g'(b^-) = f(b) \ge 1\) जबकि \(g'(b^+) = 0 \neq f(b)\)। अतः \(g(x)\), \(b\) पर अवकलनीय नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(f(x) \ge 1\) है, न तो \(f(a)\) और न ही \(f(b)\) शून्य हो सकता है, अतः \(a\) और \(b\) दोनों पर अवकलज असतत है। इसलिए \(g(x)\), \(a\) पर सतत है परंतु अवकलनीय नहीं है, तथा \(g(x)\), \(b\) पर सतत है परंतु अवकलनीय नहीं है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(g(x)\) is continuous but not differentiable at \(a\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g(x)\) is differentiable on \(\mathbb{R}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(g(x)\) is continuous but not differentiable at \(b\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g(x)\) is continuous and differentiable at either \(a\) or \(b\) but not both</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION1_MCQ_Q46 - Parity, injectivity, and surjectivity of logarithmic-trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}\) be given by</p><p>\[f(x) = (\log(\sec x + \tan x))^3.\]</p><p>Then</p><hr/><p>मान लीजिए कि \(f: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}\) निम्न द्वारा दिया गया है:</p><p>\[f(x) = (\log(\sec x + \tan x))^3.\]</p><p>तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = (\log(\sec x + \tan x))^3\) for \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), with codomain \(\mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\sec x + \tan x &gt; 0\), so \(\log(\sec x + \tan x)\) is real-valued and smooth.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Trigonometric identity: \(\sec^2 x - \tan^2 x = 1 \implies \sec x - \tan x = \frac{1}{\sec x + \tan x}\). Derivative: \(\frac{d}{dx}\log(\sec x + \tan x) = \sec x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Parity</em>: \(f(-x) = (\log(\sec(-x) + \tan(-x)))^3 = (\log(\sec x - \tan x))^3 = \left(\log\frac{1}{\sec x + \tan x}\right)^3 = (-\log(\sec x + \tan x))^3 = -f(x)\). Hence \(f(x)\) is an odd function.<br/>2. <em>Injectivity</em>: Differentiating gives \(f'(x) = 3(\log(\sec x + \tan x))^2 \sec x\). On \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(\sec x \ge 1 &gt; 0\) and \((\log(\sec x + \tan x))^2 \ge 0\) (zero only at \(x = 0\)). Thus \(f'(x) \ge 0\) with isolated zero at \(x = 0\), so \(f(x)\) is strictly increasing and hence one-one.<br/>3. <em>Surjectivity</em>: As \(x \to \left(-\frac{\pi}{2}\right)^+\), \(\sec x + \tan x = \frac{1 + \sin x}{\cos x} \to 0^+\), so \(f(x) \to -\infty\). As \(x \to \left(\frac{\pi}{2}\right)^-\), \(\sec x + \tan x \to +\infty\), so \(f(x) \to +\infty\). By continuity, the range of \(f\) is \((-\infty, \infty) = \mathbb{R}\), so \(f(x)\) is onto.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(f(x)\) is odd, one-one, and onto (and therefore not even).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) के लिए \(f(x) = (\log(\sec x + \tan x))^3\), जिसका सहप्रांत \(\mathbb{R}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर \(\sec x + \tan x &gt; 0\) है, अतः \(\log(\sec x + \tan x)\) वास्तविक-मान और चिकना (smooth) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>त्रिकोणमितीय सर्वसमिका: \(\sec^2 x - \tan^2 x = 1 \implies \sec x - \tan x = \frac{1}{\sec x + \tan x}\)। अवकलज: \(\frac{d}{dx}\log(\sec x + \tan x) = \sec x\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <em>समता/विषमता</em>: \(f(-x) = (\log(\sec(-x) + \tan(-x)))^3 = (\log(\sec x - \tan x))^3 = \left(\log\frac{1}{\sec x + \tan x}\right)^3 = (-\log(\sec x + \tan x))^3 = -f(x)\)। अतः \(f(x)\) एक विषम फलन है।<br/>2. <em>एकैकी</em>: अवकलन करने पर \(f'(x) = 3(\log(\sec x + \tan x))^2 \sec x\)। \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) पर \(\sec x \ge 1 &gt; 0\) तथा \((\log(\sec x + \tan x))^2 \ge 0\) (केवल \(x = 0\) पर शून्य)। अतः \(f'(x) \ge 0\) केवल \(x = 0\) पर शून्य होता है, इसलिए \(f(x)\) निरंतर वर्धमान और एकैकी (one-one) है।<br/>3. <em>आच्छादक</em>: जब \(x \to \left(-\frac{\pi}{2}\right)^+\), \(\sec x + \tan x = \frac{1 + \sin x}{\cos x} \to 0^+\), अतः \(f(x) \to -\infty\)। जब \(x \to \left(\frac{\pi}{2}\right)^-\), \(\sec x + \tan x \to +\infty\), अतः \(f(x) \to +\infty\)। सांतत्य द्वारा \(f\) का परिसर \((-\infty, \infty) = \mathbb{R}\) है, अतः \(f(x)\) आच्छादक (onto) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(f(x)\) विषम, एकैकी और आच्छादक है (और इसलिए सम नहीं है)।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x)\) is an odd function</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x)\) is a one-one function</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(f(x)\) is an onto function</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is an even function</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION1_MCQ_Q47 - Perpendiculars from point to two skew lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From a point \(P(\lambda, \lambda, \lambda)\), perpendiculars \(PQ\) and \(PR\) are drawn respectively on the lines \(y = x\), \(z = 1\) and \(y = -x\), \(z = -1\). If \(P\) is such that \(\angle QPR\) is a right angle, then the possible value(s) of \(\lambda\) is(are)</p><hr/><p>एक बिंदु \(P(\lambda, \lambda, \lambda)\) से, रेखाओं \(y = x\), \(z = 1\) तथा \(y = -x\), \(z = -1\) पर क्रमशः लंब \(PQ\) और \(PR\) खींचे जाते हैं। यदि \(P\) इस प्रकार है कि \(\angle QPR\) एक समकोण है, तो \(\lambda\) का/के संभावित मान है/हैं</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P(\lambda, \lambda, \lambda)\). Line \(L_1\): \(y = x, z = 1\); Line \(L_2\): \(y = -x, z = -1\). Feet of perpendiculars from \(P\) are \(Q \in L_1\) and \(R \in L_2\), with \(\angle QPR = 90^\circ\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\angle QPR\) to be a well-defined right angle, \(Q \neq P\) and \(R \neq P\) must hold.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A general point on \(L_1\) is \((t, t, 1)\) with direction vector \(\vec{d}_1 = (1, 1, 0)\), and on \(L_2\) is \((s, -s, -1)\) with direction vector \(\vec{d}_2 = (1, -1, 0)\). Perpendicularity gives \(\vec{PQ}\cdot\vec{d}_1 = 0\), \(\vec{PR}\cdot\vec{d}_2 = 0\), and \(\vec{PQ}\cdot\vec{PR} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(Q(t, t, 1)\): \(\vec{PQ} = (t - \lambda, t - \lambda, 1 - \lambda)\).<br/>\(\vec{PQ}\cdot\vec{d}_1 = (t - \lambda) + (t - \lambda) = 0 \implies t = \lambda\). Thus \(Q = (\lambda, \lambda, 1)\) and \(\vec{PQ} = (0, 0, 1 - \lambda)\).<br/>For \(R(s, -s, -1)\): \(\vec{PR} = (s - \lambda, -s - \lambda, -1 - \lambda)\).<br/>\(\vec{PR}\cdot\vec{d}_2 = (s - \lambda) - (-s - \lambda) = 2s = 0 \implies s = 0\). Thus \(R = (0, 0, -1)\) and \(\vec{PR} = (-\lambda, -\lambda, -1 - \lambda)\).<br/>Since \(\angle QPR = 90^\circ\):<br/>\(\vec{PQ}\cdot\vec{PR} = (1 - \lambda)(-1 - \lambda) = \lambda^2 - 1 = 0 \implies \lambda = 1\) or \(\lambda = -1\).<br/>However, when \(\lambda = 1\), \(P = (1, 1, 1) = Q\), so \(\vec{PQ} = \vec{0}\) and \(\angle QPR\) is undefined.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\lambda = -1\), \(P(-1, -1, -1)\), \(Q(-1, -1, 1)\), and \(R(0, 0, -1)\) are all distinct and \(\vec{PQ}\cdot\vec{PR} = 0\). Therefore, the only possible value of \(\lambda\) is \(-1\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>बिंदु \(P(\lambda, \lambda, \lambda)\)। रेखा \(L_1\): \(y = x, z = 1\); रेखा \(L_2\): \(y = -x, z = -1\)। \(P\) से खींचे गए लंबों के पाद \(Q \in L_1\) तथा \(R \in L_2\) हैं, जहाँ \(\angle QPR = 90^\circ\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\angle QPR\) के सुपरिभाषित समकोण होने के लिए \(Q \neq P\) तथा \(R \neq P\) होना आवश्यक है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(L_1\) पर एक व्यापक बिंदु \((t, t, 1)\) है जिसका दिक्-सदिश \(\vec{d}_1 = (1, 1, 0)\) है, तथा \(L_2\) पर \((s, -s, -1)\) है जिसका दिक्-सदिश \(\vec{d}_2 = (1, -1, 0)\) है। लंबवतता से \(\vec{PQ}\cdot\vec{d}_1 = 0\), \(\vec{PR}\cdot\vec{d}_2 = 0\), तथा \(\vec{PQ}\cdot\vec{PR} = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(Q(t, t, 1)\) के लिए: \(\vec{PQ} = (t - \lambda, t - \lambda, 1 - \lambda)\)।<br/>\(\vec{PQ}\cdot\vec{d}_1 = (t - \lambda) + (t - \lambda) = 0 \implies t = \lambda\)। अतः \(Q = (\lambda, \lambda, 1)\) तथा \(\vec{PQ} = (0, 0, 1 - \lambda)\) है।<br/>\(R(s, -s, -1)\) के लिए: \(\vec{PR} = (s - \lambda, -s - \lambda, -1 - \lambda)\)।<br/>\(\vec{PR}\cdot\vec{d}_2 = (s - \lambda) - (-s - \lambda) = 2s = 0 \implies s = 0\)। अतः \(R = (0, 0, -1)\) तथा \(\vec{PR} = (-\lambda, -\lambda, -1 - \lambda)\) है।<br/>चूँकि \(\angle QPR = 90^\circ\):<br/>\(\vec{PQ}\cdot\vec{PR} = (1 - \lambda)(-1 - \lambda) = \lambda^2 - 1 = 0 \implies \lambda = 1\) या \(\lambda = -1\)।<br/>परंतु जब \(\lambda = 1\) होता है, तो \(P = (1, 1, 1) = Q\), जिससे \(\vec{PQ} = \vec{0}\) हो जाता है और \(\angle QPR\) अपरिभाषित रहता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\lambda = -1\) के लिए \(P(-1, -1, -1)\), \(Q(-1, -1, 1)\), तथा \(R(0, 0, -1)\) सभी भिन्न हैं और \(\vec{PQ}\cdot\vec{PR} = 0\) है। अतः \(\lambda\) का एकमात्र संभावित मान \(-1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\sqrt{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION1_MCQ_Q48 - Vector identities for three equal-angle vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{x}\), \(\vec{y}\) and \(\vec{z}\) be three vectors each of magnitude \(\sqrt{2}\) and the angle between each pair of them is \(\frac{\pi}{3}\). If \(\vec{a}\) is a nonzero vector perpendicular to \(\vec{x}\) and \(\vec{y} \times \vec{z}\) and \(\vec{b}\) is a nonzero vector perpendicular to \(\vec{y}\) and \(\vec{z} \times \vec{x}\), then</p><hr/><p>मान लीजिए कि \(\vec{x}\), \(\vec{y}\) और \(\vec{z}\) तीन सदिश हैं जिनमें से प्रत्येक का परिमाण \(\sqrt{2}\) है तथा उनके प्रत्येक युग्म के बीच का कोण \(\frac{\pi}{3}\) है। यदि \(\vec{a}\) एक अशून्य सदिश है जो \(\vec{x}\) और \(\vec{y} \times \vec{z}\) के लंबवत है, तथा \(\vec{b}\) एक अशून्य सदिश है जो \(\vec{y}\) और \(\vec{z} \times \vec{x}\) के लंबवत है, तो</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{x}| = |\vec{y}| = |\vec{z}| = \sqrt{2}\), and the angle between any two is \(\frac{\pi}{3}\). \(\vec{a} \neq \vec{0}\) is perpendicular to \(\vec{x}\) and \(\vec{y} \times \vec{z}\). \(\vec{b} \neq \vec{0}\) is perpendicular to \(\vec{y}\) and \(\vec{z} \times \vec{x}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A vector perpendicular to \(\vec{y} \times \vec{z}\) lies in the plane spanned by \(\vec{y}\) and \(\vec{z}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dot products: \(\vec{x}\cdot\vec{x} = \vec{y}\cdot\vec{y} = \vec{z}\cdot\vec{z} = 2\), and \(\vec{x}\cdot\vec{y} = \vec{y}\cdot\vec{z} = \vec{z}\cdot\vec{x} = \sqrt{2}\cdot\sqrt{2}\cos\frac{\pi}{3} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\vec{a} \perp (\vec{y} \times \vec{z})\), we can write \(\vec{a} = \alpha\vec{y} + \beta\vec{z}\).<br/>Using \(\vec{a}\cdot\vec{x} = 0\): \(\alpha(\vec{y}\cdot\vec{x}) + \beta(\vec{z}\cdot\vec{x}) = \alpha + \beta = 0 \implies \beta = -\alpha\). Thus \(\vec{a} = \alpha(\vec{y} - \vec{z})\).<br/>Taking the dot product with \(\vec{y}\): \(\vec{a}\cdot\vec{y} = \alpha(\vec{y}\cdot\vec{y} - \vec{z}\cdot\vec{y}) = \alpha(2 - 1) = \alpha\).<br/>Hence \(\vec{a} = (\vec{a}\cdot\vec{y})(\vec{y} - \vec{z})\).<br/>Similarly, since \(\vec{b} \perp (\vec{z} \times \vec{x})\) and \(\vec{b} \perp \vec{y}\), we obtain \(\vec{b} = \gamma(\vec{z} - \vec{x})\) with \(\vec{b}\cdot\vec{z} = \gamma(2 - 1) = \gamma\), so \(\vec{b} = (\vec{b}\cdot\vec{z})(\vec{z} - \vec{x})\).<br/>Now computing \(\vec{a}\cdot\vec{b}\):<br/>\(\vec{a}\cdot\vec{b} = (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(\vec{y} - \vec{z})\cdot(\vec{z} - \vec{x}) = (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(1 - 1 - 2 + 1) = -(\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All three relations \(\vec{b} = (\vec{b}\cdot\vec{z})(\vec{z} - \vec{x})\), \(\vec{a} = (\vec{a}\cdot\vec{y})(\vec{y} - \vec{z})\), and \(\vec{a}\cdot\vec{b} = -(\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})\) hold identically.</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(|\vec{x}| = |\vec{y}| = |\vec{z}| = \sqrt{2}\), तथा किन्हीं दो के बीच का कोण \(\frac{\pi}{3}\) है। \(\vec{a} \neq \vec{0}\), \(\vec{x}\) और \(\vec{y} \times \vec{z}\) के लंबवत है। \(\vec{b} \neq \vec{0}\), \(\vec{y}\) और \(\vec{z} \times \vec{x}\) के लंबवत है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\vec{y} \times \vec{z}\) के लंबवत कोई सदिश \(\vec{y}\) और \(\vec{z}\) द्वारा निर्मित तल में स्थित होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अदिश गुणनफल: \(\vec{x}\cdot\vec{x} = \vec{y}\cdot\vec{y} = \vec{z}\cdot\vec{z} = 2\), तथा \(\vec{x}\cdot\vec{y} = \vec{y}\cdot\vec{z} = \vec{z}\cdot\vec{x} = \sqrt{2}\cdot\sqrt{2}\cos\frac{\pi}{3} = 1\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(\vec{a} \perp (\vec{y} \times \vec{z})\), हम \(\vec{a} = \alpha\vec{y} + \beta\vec{z}\) लिख सकते हैं।<br/>\(\vec{a}\cdot\vec{x} = 0\) का उपयोग करने पर: \(\alpha(\vec{y}\cdot\vec{x}) + \beta(\vec{z}\cdot\vec{x}) = \alpha + \beta = 0 \implies \beta = -\alpha\)। अतः \(\vec{a} = \alpha(\vec{y} - \vec{z})\)।<br/>\(\vec{y}\) के साथ अदिश गुणनफल लेने पर: \(\vec{a}\cdot\vec{y} = \alpha(\vec{y}\cdot\vec{y} - \vec{z}\cdot\vec{y}) = \alpha(2 - 1) = \alpha\)।<br/>अतः \(\vec{a} = (\vec{a}\cdot\vec{y})(\vec{y} - \vec{z})\)।<br/>इसी प्रकार, चूँकि \(\vec{b} \perp (\vec{z} \times \vec{x})\) तथा \(\vec{b} \perp \vec{y}\), हमें \(\vec{b} = \gamma(\vec{z} - \vec{x})\) प्राप्त होता है जहाँ \(\vec{b}\cdot\vec{z} = \gamma(2 - 1) = \gamma\), अतः \(\vec{b} = (\vec{b}\cdot\vec{z})(\vec{z} - \vec{x})\)।<br/>अब \(\vec{a}\cdot\vec{b}\) की गणना करने पर:<br/>\(\vec{a}\cdot\vec{b} = (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(\vec{y} - \vec{z})\cdot(\vec{z} - \vec{x}) = (\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})(1 - 1 - 2 + 1) = -(\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>तीनों संबंध \(\vec{b} = (\vec{b}\cdot\vec{z})(\vec{z} - \vec{x})\), \(\vec{a} = (\vec{a}\cdot\vec{y})(\vec{y} - \vec{z})\), तथा \(\vec{a}\cdot\vec{b} = -(\vec{a}\cdot\vec{y})(\vec{b}\cdot\vec{z})\) सर्वसमिका के रूप में सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{b} = (\vec{b} \cdot \vec{z})(\vec{z} - \vec{x})\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{a} = (\vec{a} \cdot \vec{y})(\vec{y} - \vec{z})\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{a} \cdot \vec{b} = -(\vec{a} \cdot \vec{y})(\vec{b} \cdot \vec{z})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\vec{a} = (\vec{a} \cdot \vec{y})(\vec{z} - \vec{y})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION1_MCQ_Q49 - Circle orthogonal to two given circles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A circle \(S\) passes through the point \((0, 1)\) and is orthogonal to the circles \((x - 1)^2 + y^2 = 16\) and \(x^2 + y^2 = 1\). Then</p><hr/><p>एक वृत्त \(S\) बिंदु \((0, 1)\) से होकर जाता है तथा वृत्तों \((x - 1)^2 + y^2 = 16\) और \(x^2 + y^2 = 1\) के लांबिक (orthogonal) है। तब</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle \(S\) passes through \((0, 1)\) and is orthogonal to \(C_1: (x - 1)^2 + y^2 = 16\) (i.e., \(x^2 + y^2 - 2x - 15 = 0\)) and \(C_2: x^2 + y^2 - 1 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the equation of circle \(S\) be \(x^2 + y^2 + 2gx + 2fy + c = 0\), with centre \((-g, -f)\) and radius \(r = \sqrt{g^2 + f^2 - c}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Condition for orthogonality of two circles \(x^2 + y^2 + 2g_1 x + 2f_1 y + c_1 = 0\) and \(x^2 + y^2 + 2g_2 x + 2f_2 y + c_2 = 0\): \(2g_1 g_2 + 2f_1 f_2 = c_1 + c_2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(S\) passes through \((0, 1)\): \(0 + 1 + 0 + 2f + c = 0 \implies 2f + c = -1\).<br/>Orthogonality with \(C_2\) (\(g_2 = 0, f_2 = 0, c_2 = -1\)):<br/>\(2g(0) + 2f(0) = c + (-1) \implies c = 1\).<br/>Substituting \(c = 1\) into \(2f + c = -1\) gives \(2f = -2 \implies f = -1\).<br/>Orthogonality with \(C_1\) (\(g_1 = -1, f_1 = 0, c_1 = -15\)):<br/>\(2g(-1) + 2f(0) = c + (-15) \implies -2g = 1 - 15 = -14 \implies g = 7\).<br/>Thus, the centre of \(S\) is \((-g, -f) = (-7, 1)\), and its radius is \(r = \sqrt{7^2 + (-1)^2 - 1} = \sqrt{49} = 7\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Equation of \(S\) is \((x + 7)^2 + (y - 1)^2 = 49\), which passes through \((0, 1)\) since \(7^2 + 0^2 = 49\). Hence, the radius of \(S\) is \(7\) and the centre of \(S\) is \((-7, 1)\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>वृत्त \(S\) बिंदु \((0, 1)\) से गुजरता है तथा \(C_1: (x - 1)^2 + y^2 = 16\) (अर्थात \(x^2 + y^2 - 2x - 15 = 0\)) और \(C_2: x^2 + y^2 - 1 = 0\) के लांबिक है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए वृत्त \(S\) का समीकरण \(x^2 + y^2 + 2gx + 2fy + c = 0\) है, जिसका केंद्र \((-g, -f)\) तथा त्रिज्या \(r = \sqrt{g^2 + f^2 - c}\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>दो वृत्तों \(x^2 + y^2 + 2g_1 x + 2f_1 y + c_1 = 0\) और \(x^2 + y^2 + 2g_2 x + 2f_2 y + c_2 = 0\) की लांबिकता की शर्त: \(2g_1 g_2 + 2f_1 f_2 = c_1 + c_2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(S\), \((0, 1)\) से गुजरता है: \(0 + 1 + 0 + 2f + c = 0 \implies 2f + c = -1\)।<br/>\(C_2\) (\(g_2 = 0, f_2 = 0, c_2 = -1\)) के साथ लांबिकता:<br/>\(2g(0) + 2f(0) = c + (-1) \implies c = 1\)।<br/>\(2f + c = -1\) में \(c = 1\) रखने पर \(2f = -2 \implies f = -1\) प्राप्त होता है।<br/>\(C_1\) (\(g_1 = -1, f_1 = 0, c_1 = -15\)) के साथ लांबिकता:<br/>\(2g(-1) + 2f(0) = c + (-15) \implies -2g = 1 - 15 = -14 \implies g = 7\)।<br/>इस प्रकार, \(S\) का केंद्र \((-g, -f) = (-7, 1)\) है, तथा इसकी त्रिज्या \(r = \sqrt{7^2 + (-1)^2 - 1} = \sqrt{49} = 7\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(S\) का समीकरण \((x + 7)^2 + (y - 1)^2 = 49\) है, जो \((0, 1)\) से गुजरता है क्योंकि \(7^2 + 0^2 = 49\)। अतः \(S\) की त्रिज्या \(7\) है तथा \(S\) का केंद्र \((-7, 1)\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>radius of \(S\) is \(8\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>radius of \(S\) is \(7\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>centre of \(S\) is \((-7, 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>centre of \(S\) is \((-8, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION1_MCQ_Q50 - Invertibility of 2x2 symmetric integer matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(M\) be a \(2 \times 2\) symmetric matrix with integer entries. Then \(M\) is invertible if</p><hr/><p>मान लीजिए कि \(M\) पूर्णांक प्रविष्टियों वाला एक \(2 \times 2\) सममित आव्यूह है। तब \(M\) व्युत्क्रमणीय होगा यदि</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = \begin{pmatrix} a &amp; b \\ b &amp; c \end{pmatrix}\) is a \(2 \times 2\) symmetric matrix with \(a, b, c \in \mathbb{Z}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A square matrix \(M\) is invertible if and only if \(\det(M) = ac - b^2 \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\det(M) = ac - b^2\). Two columns (or rows) being identical implies \(\det(M) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>First column is transpose of second row</em>: \(\begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} b \\ c \end{pmatrix} \implies a = b = c\), so \(\det(M) = a^2 - a^2 = 0\) (not invertible).<br/>2. <em>Second row is transpose of first column</em>: \(\begin{pmatrix} b &amp; c \end{pmatrix} = \begin{pmatrix} a &amp; b \end{pmatrix} \implies a = b = c\), so \(\det(M) = 0\) (not invertible).<br/>3. <em>Diagonal matrix with nonzero main diagonal entries</em>: \(b = 0\) and \(a, c \neq 0 \implies \det(M) = ac \neq 0\) (invertible).<br/>4. <em>Product of main diagonal entries is not the square of an integer</em>: \(ac\) is not a perfect square, whereas \(b^2\) is the square of an integer \(b \in \mathbb{Z}\). Hence \(ac \neq b^2\), so \(\det(M) = ac - b^2 \neq 0\) (invertible).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(M\) is invertible if \(M\) is a diagonal matrix with nonzero entries in the main diagonal, or if the product of entries in the main diagonal of \(M\) is not the square of an integer.</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(M = \begin{pmatrix} a &amp; b \\ b &amp; c \end{pmatrix}\) एक \(2 \times 2\) सममित आव्यूह है जहाँ \(a, b, c \in \mathbb{Z}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>एक वर्ग आव्यूह \(M\) व्युत्क्रमणीय होता है यदि और केवल यदि \(\det(M) = ac - b^2 \neq 0\) हो।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(\det(M) = ac - b^2\)। दो स्तंभों (या पंक्तियों) के समान होने पर \(\det(M) = 0\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. <em>पहला स्तंभ दूसरी पंक्ति का परिवर्त है</em>: \(\begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} b \\ c \end{pmatrix} \implies a = b = c\), अतः \(\det(M) = a^2 - a^2 = 0\) (व्युत्क्रमणीय नहीं)।<br/>2. <em>दूसरी पंक्ति पहले स्तंभ का परिवर्त है</em>: \(\begin{pmatrix} b &amp; c \end{pmatrix} = \begin{pmatrix} a &amp; b \end{pmatrix} \implies a = b = c\), अतः \(\det(M) = 0\) (व्युत्क्रमणीय नहीं)।<br/>3. <em>मुख्य विकर्ण में अशून्य प्रविष्टियों वाला विकर्ण आव्यूह</em>: \(b = 0\) तथा \(a, c \neq 0 \implies \det(M) = ac \neq 0\) (व्युत्क्रमणीय)।<br/>4. <em>मुख्य विकर्ण की प्रविष्टियों का गुणनफल किसी पूर्णांक का वर्ग नहीं है</em>: \(ac\) पूर्ण वर्ग नहीं है, जबकि \(b^2\) एक पूर्णांक \(b \in \mathbb{Z}\) का वर्ग है। अतः \(ac \neq b^2\), इसलिए \(\det(M) = ac - b^2 \neq 0\) (व्युत्क्रमणीय)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(M\) व्युत्क्रमणीय होगा यदि \(M\) मुख्य विकर्ण में अशून्य प्रविष्टियों वाला विकर्ण आव्यूह हो, या \(M\) के मुख्य विकर्ण में प्रविष्टियों का गुणनफल किसी पूर्णांक का वर्ग न हो।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the first column of \(M\) is the transpose of the second row of \(M\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>the second row of \(M\) is the transpose of the first column of \(M\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(M\) is a diagonal matrix with nonzero entries in the main diagonal</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>the product of entries in the main diagonal of \(M\) is not the square of an integer</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q51 - Positive integers in geometric progression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be positive integers such that \(\frac{b}{a}\) is an integer. If \(a, b, c\) are in geometric progression and the arithmetic mean of \(a, b, c\) is \(b + 2\), then the value of</p><p>\[\frac{a^2 + a - 14}{a + 1}\]</p><p>is</p><hr/><p>मान लीजिए कि \(a, b, c\) धनात्मक पूर्णांक हैं जहाँ \(\frac{b}{a}\) एक पूर्णांक है। यदि \(a, b, c\) गुणोत्तर श्रेढ़ी में हैं तथा \(a, b, c\) का समांतर माध्य \(b + 2\) है, तो</p><p>\[\frac{a^2 + a - 14}{a + 1}\]</p><p>का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c \in \mathbb{Z}^+\) are in geometric progression with common ratio \(r = \frac{b}{a} \in \mathbb{Z}^+\), and \(\frac{a + b + c}{3} = b + 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(b = ar\) and \(c = ar^2\), where \(a \ge 1\) and \(r \ge 1\) are integers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Arithmetic mean condition: \(a + ar + ar^2 = 3(ar + 2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rearranging the arithmetic mean equation:<br/>\(a(1 - 2r + r^2) = 6 \implies a(r - 1)^2 = 6\).<br/>Since \(a\) and \(r - 1\) are integers and \(a \ge 1\), \((r - 1)^2\) must be a perfect square dividing \(6\). The only such square is \(1\), giving \((r - 1)^2 = 1 \implies r - 1 = 1\) (since \(r \ge 1\) and \(r = 0\) is not positive), so \(r = 2\) and \(a = 6\).<br/>Evaluating the target expression at \(a = 6\):<br/>\(\frac{6^2 + 6 - 14}{6 + 1} = \frac{36 + 6 - 14}{7} = \frac{28}{7} = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 6, b = 12, c = 24\), the arithmetic mean is \(\frac{6 + 12 + 24}{3} = 14 = b + 2\). The final answer is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(a, b, c \in \mathbb{Z}^+\) गुणोत्तर श्रेढ़ी में हैं जिनका सार्वअनुपात \(r = \frac{b}{a} \in \mathbb{Z}^+\) है, तथा \(\frac{a + b + c}{3} = b + 2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(b = ar\) तथा \(c = ar^2\) लिखिए, जहाँ \(a \ge 1\) और \(r \ge 1\) पूर्णांक हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>समांतर माध्य की शर्त: \(a + ar + ar^2 = 3(ar + 2)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>समीकरण को पुनर्व्यवस्थित करने पर:<br/>\(a(1 - 2r + r^2) = 6 \implies a(r - 1)^2 = 6\)।<br/>चूँकि \(a\) और \(r - 1\) पूर्णांक हैं तथा \(a \ge 1\), \((r - 1)^2\) को \(6\) का विभाजक एक पूर्ण वर्ग होना चाहिए। ऐसा एकमात्र वर्ग \(1\) है, जिससे \((r - 1)^2 = 1 \implies r - 1 = 1\) (चूँकि \(r \ge 1\)), अतः \(r = 2\) तथा \(a = 6\) प्राप्त होता है।<br/>\(a = 6\) पर व्यंजक का मान:<br/>\(\frac{6^2 + 6 - 14}{6 + 1} = \frac{36 + 6 - 14}{7} = \frac{28}{7} = 4\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = 6, b = 12, c = 24\) के लिए समांतर माध्य \(\frac{6 + 12 + 24}{3} = 14 = b + 2\) है। अंतिम उत्तर \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q52 - Equal number of red and blue segments on a circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n \ge 2\) be an integer. Take \(n\) distinct points on a circle and join each pair of points by a line segment. Colour the line segment joining every pair of adjacent points by blue and the rest by red. If the number of red and blue line segments are equal, then the value of \(n\) is</p><hr/><p>मान लीजिए कि \(n \ge 2\) एक पूर्णांक है। एक वृत्त पर \(n\) भिन्न बिंदु लीजिए तथा बिंदुओं के प्रत्येक युग्म को एक रेखाखंड से जोड़िए। आसन्न बिंदुओं के प्रत्येक युग्म को जोड़ने वाले रेखाखंड को नीले रंग से तथा शेष को लाल रंग से रंगिए। यदि लाल और नीले रेखाखंडों की संख्या बराबर है, तो \(n\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n \ge 2\) distinct points on a circle. Adjacent-pair segments are blue; non-adjacent-pair segments (diagonals) are red. Number of red segments equals number of blue segments.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(n \ge 3\), the \(n\) adjacent segments form the sides of an \(n\)-gon.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Total line segments joining \(n\) points: \(\binom{n}{2} = \frac{n(n - 1)}{2}\). Number of blue segments (sides): \(n\). Number of red segments (diagonals): \(\binom{n}{2} - n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the number of red and blue segments:<br/>\(\frac{n(n - 1)}{2} - n = n \implies \frac{n(n - 1)}{2} = 2n\).<br/>Since \(n \ge 2\), dividing both sides by \(n\) gives:<br/>\(\frac{n - 1}{2} = 2 \implies n - 1 = 4 \implies n = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For a pentagon (\(n = 5\)), there are \(5\) sides (blue) and \(\binom{5}{2} - 5 = 10 - 5 = 5\) diagonals (red). The final answer is \(5\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>एक वृत्त पर \(n \ge 2\) भिन्न बिंदु हैं। आसन्न युग्मों के रेखाखंड नीले हैं; गैर-आसन्न युग्मों के रेखाखंड (विकर्ण) लाल हैं। लाल रेखाखंडों की संख्या नीले रेखाखंडों की संख्या के बराबर है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(n \ge 3\) के लिए, \(n\) आसन्न रेखाखंड एक \(n\)-भुज की भुजाएँ बनाते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(n\) बिंदुओं को जोड़ने वाले कुल रेखाखंड: \(\binom{n}{2} = \frac{n(n - 1)}{2}\)। नीले रेखाखंडों (भुजाओं) की संख्या: \(n\)। लाल रेखाखंडों (विकर्णों) की संख्या: \(\binom{n}{2} - n\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>लाल और नीले रेखाखंडों की संख्या बराबर रखने पर:<br/>\(\frac{n(n - 1)}{2} - n = n \implies \frac{n(n - 1)}{2} = 2n\)।<br/>चूँकि \(n \ge 2\), दोनों पक्षों को \(n\) से भाग देने पर:<br/>\(\frac{n - 1}{2} = 2 \implies n - 1 = 4 \implies n = 5\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>पंचभुज (\(n = 5\)) के लिए, \(5\) भुजाएँ (नीली) तथा \(\binom{5}{2} - 5 = 10 - 5 = 5\) विकर्ण (लाल) होते हैं। अंतिम उत्तर \(5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q53 - Increasing 5-tuples of positive integers summing to 20</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n_1 &lt; n_2 &lt; n_3 &lt; n_4 &lt; n_5\) be positive integers such that \(n_1 + n_2 + n_3 + n_4 + n_5 = 20\). Then the number of such distinct arrangements \((n_1, n_2, n_3, n_4, n_5)\) is</p><hr/><p>मान लीजिए कि \(n_1 &lt; n_2 &lt; n_3 &lt; n_4 &lt; n_5\) ऐसे धनात्मक पूर्णांक हैं कि \(n_1 + n_2 + n_3 + n_4 + n_5 = 20\) है। तब ऐसे भिन्न विन्यासों \((n_1, n_2, n_3, n_4, n_5)\) की संख्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(1 \le n_1 &lt; n_2 &lt; n_3 &lt; n_4 &lt; n_5\) are positive integers with \(\sum_{k=1}^{5} n_k = 20\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the integers are strictly increasing, \(n_k \ge k\) for each \(k = 1, 2, 3, 4, 5\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Substitute \(x_k = n_k - k\) for \(k = 1, 2, 3, 4, 5\). Then \(0 \le x_1 \le x_2 \le x_3 \le x_4 \le x_5\) are non-negative integers.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Summing \(x_k\):<br/>\(\sum_{k=1}^{5} x_k = \sum_{k=1}^{5} n_k - (1 + 2 + 3 + 4 + 5) = 20 - 15 = 5\).<br/>Each non-decreasing 5-tuple \((x_1, x_2, x_3, x_4, x_5)\) summing to \(5\) corresponds to an integer partition of \(5\) into at most \(5\) parts (which is all partitions of \(5\)):<br/>1. \((0, 0, 0, 0, 5) \leftrightarrow (1, 2, 3, 4, 10)\)<br/>2. \((0, 0, 0, 1, 4) \leftrightarrow (1, 2, 3, 5, 9)\)<br/>3. \((0, 0, 0, 2, 3) \leftrightarrow (1, 2, 3, 6, 8)\)<br/>4. \((0, 0, 1, 1, 3) \leftrightarrow (1, 2, 4, 5, 8)\)<br/>5. \((0, 0, 1, 2, 2) \leftrightarrow (1, 2, 4, 6, 7)\)<br/>6. \((0, 1, 1, 1, 2) \leftrightarrow (1, 3, 4, 5, 7)\)<br/>7. \((1, 1, 1, 1, 1) \leftrightarrow (2, 3, 4, 5, 6)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every listed 5-tuple is strictly increasing and sums to \(20\), and there are \(p(5) = 7\) partitions in total. The final answer is \(7\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(1 \le n_1 &lt; n_2 &lt; n_3 &lt; n_4 &lt; n_5\) धनात्मक पूर्णांक हैं जहाँ \(\sum_{k=1}^{5} n_k = 20\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि पूर्णांक निरंतर वर्धमान हैं, प्रत्येक \(k = 1, 2, 3, 4, 5\) के लिए \(n_k \ge k\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(k = 1, 2, 3, 4, 5\) के लिए \(x_k = n_k - k\) प्रतिस्थापित करें। तब \(0 \le x_1 \le x_2 \le x_3 \le x_4 \le x_5\) ऋणेतर पूर्णांक हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x_k\) का योग करने पर:<br/>\(\sum_{k=1}^{5} x_k = \sum_{k=1}^{5} n_k - (1 + 2 + 3 + 4 + 5) = 20 - 15 = 5\)।<br/>\(5\) योगफल वाला प्रत्येक अह्रासमान 5-टपल \((x_1, x_2, x_3, x_4, x_5)\), \(5\) के अधिकतम \(5\) भागों में पूर्णांक विभाजन के संगत है:<br/>1. \((0, 0, 0, 0, 5) \leftrightarrow (1, 2, 3, 4, 10)\)<br/>2. \((0, 0, 0, 1, 4) \leftrightarrow (1, 2, 3, 5, 9)\)<br/>3. \((0, 0, 0, 2, 3) \leftrightarrow (1, 2, 3, 6, 8)\)<br/>4. \((0, 0, 1, 1, 3) \leftrightarrow (1, 2, 4, 5, 8)\)<br/>5. \((0, 0, 1, 2, 2) \leftrightarrow (1, 2, 4, 6, 7)\)<br/>6. \((0, 1, 1, 1, 2) \leftrightarrow (1, 3, 4, 5, 7)\)<br/>7. \((1, 1, 1, 1, 1) \leftrightarrow (2, 3, 4, 5, 6)\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सूचीबद्ध प्रत्येक 5-टपल निरंतर वर्धमान है और उसका योग \(20\) है, तथा कुल \(p(5) = 7\) विभाजन हैं। अंतिम उत्तर \(7\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q54 - Points of non-differentiability of piecewise max/min function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be respectively given by \(f(x) = |x| + 1\) and \(g(x) = x^2 + 1\). Define \(h: \mathbb{R} \to \mathbb{R}\) by</p><p>\[h(x) = \begin{cases} \max \{f(x), g(x)\} &amp; \text{if } x \le 0, \\ \min \{f(x), g(x)\} &amp; \text{if } x &gt; 0. \end{cases}\]</p><p>The number of points at which \(h(x)\) is not differentiable is</p><hr/><p>मान लीजिए कि \(f: \mathbb{R} \to \mathbb{R}\) तथा \(g: \mathbb{R} \to \mathbb{R}\) क्रमशः \(f(x) = |x| + 1\) और \(g(x) = x^2 + 1\) द्वारा दिए गए हैं। \(h: \mathbb{R} \to \mathbb{R}\) को निम्न प्रकार परिभाषित कीजिए:</p><p>\[h(x) = \begin{cases} \max \{f(x), g(x)\} &amp; \text{यदि } x \le 0, \\ \min \{f(x), g(x)\} &amp; \text{यदि } x &gt; 0. \end{cases}\]</p><p>उन बिंदुओं की संख्या जिन पर \(h(x)\) अवकलनीय नहीं है, है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = |x| + 1\), \(g(x) = x^2 + 1\), and \(h(x) = \max\{f(x), g(x)\}\) for \(x \le 0\), while \(h(x) = \min\{f(x), g(x)\}\) for \(x &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f\) and \(g\) are continuous everywhere, so \(h(x)\) is continuous on \(\mathbb{R}\) (at \(x = 0\), \(f(0) = g(0) = 1\)). Non-differentiability can occur only where the active branch switches or at \(x = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Compare \(|x|\) and \(x^2\): \(x^2 &gt; |x|\) for \(|x| &gt; 1\), and \(x^2 \le |x|\) for \(|x| \le 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Writing \(h(x)\) explicitly on each sub-interval:<br/>- For \(x \le -1\): \(x^2 \ge -x\), so \(h(x) = x^2 + 1\).<br/>- For \(-1 &lt; x \le 0\): \(-x &gt; x^2\), so \(h(x) = 1 - x\).<br/>- For \(0 &lt; x \le 1\): \(x^2 \le x\), so \(h(x) = x^2 + 1\).<br/>- For \(x &gt; 1\): \(x &lt; x^2\), so \(h(x) = 1 + x\).<br/>Checking left-hand and right-hand derivatives at the junction points \(x = -1, 0, 1\):<br/>1. At \(x = -1\): \(h'(-1^-) = 2(-1) = -2\), while \(h'(-1^+) = -1\). Since \(-2 \neq -1\), not differentiable.<br/>2. At \(x = 0\): \(h'(0^-) = -1\), while \(h'(0^+) = 2(0) = 0\). Since \(-1 \neq 0\), not differentiable.<br/>3. At \(x = 1\): \(h'(1^-) = 2(1) = 2\), while \(h'(1^+) = 1\). Since \(2 \neq 1\), not differentiable.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>On every open interval \((-\infty, -1)\), \((-1, 0)\), \((0, 1)\), and \((1, \infty)\), \(h(x)\) is a polynomial and hence differentiable. Thus, \(h(x)\) is not differentiable at exactly \(3\) points: \(x = -1, 0, 1\). The final answer is \(3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(f(x) = |x| + 1\), \(g(x) = x^2 + 1\), तथा \(x \le 0\) के लिए \(h(x) = \max\{f(x), g(x)\}\) और \(x &gt; 0\) के लिए \(h(x) = \min\{f(x), g(x)\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(f\) और \(g\) दोनों सर्वत्र सतत हैं, अतः \(h(x)\), \(\mathbb{R}\) पर सतत है (\(x = 0\) पर \(f(0) = g(0) = 1\))। अनवकलनीयता केवल वहीं हो सकती है जहाँ सक्रिय शाखा बदलती है या \(x = 0\) पर।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(|x|\) और \(x^2\) की तुलना: \(|x| &gt; 1\) के लिए \(x^2 &gt; |x|\), तथा \(|x| \le 1\) के लिए \(x^2 \le |x|\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रत्येक उप-अंतराल पर \(h(x)\) को स्पष्ट रूप से लिखने पर:<br/>- \(x \le -1\) के लिए: \(x^2 \ge -x\), अतः \(h(x) = x^2 + 1\)।<br/>- \(-1 &lt; x \le 0\) के लिए: \(-x &gt; x^2\), अतः \(h(x) = 1 - x\)।<br/>- \(0 &lt; x \le 1\) के लिए: \(x^2 \le x\), अतः \(h(x) = x^2 + 1\)।<br/>- \(x &gt; 1\) के लिए: \(x &lt; x^2\), अतः \(h(x) = 1 + x\)।<br/>संधि बिंदुओं \(x = -1, 0, 1\) पर बाएँ और दाएँ अवकलजों की जाँच:<br/>1. \(x = -1\) पर: \(h'(-1^-) = 2(-1) = -2\), जबकि \(h'(-1^+) = -1\)। चूँकि \(-2 \neq -1\), अवकलनीय नहीं है।<br/>2. \(x = 0\) पर: \(h'(0^-) = -1\), जबकि \(h'(0^+) = 2(0) = 0\)। चूँकि \(-1 \neq 0\), अवकलनीय नहीं है।<br/>3. \(x = 1\) पर: \(h'(1^-) = 2(1) = 2\), जबकि \(h'(1^+) = 1\)। चूँकि \(2 \neq 1\), अवकलनीय नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रत्येक विवृत अंतराल \((-\infty, -1)\), \((-1, 0)\), \((0, 1)\), तथा \((1, \infty)\) पर \(h(x)\) एक बहुपद है और अतः अवकलनीय है। इस प्रकार \(h(x)\) ठीक \(3\) बिंदुओं \(x = -1, 0, 1\) पर अवकलनीय नहीं है। अंतिम उत्तर \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q55 - Definite integral via integration by parts</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of</p><p>\[\int_0^1 4x^3 \left\{ \frac{d^2}{dx^2} (1 - x^2)^5 \right\} dx\]</p><p>is</p><hr/><p>\[\int_0^1 4x^3 \left\{ \frac{d^2}{dx^2} (1 - x^2)^5 \right\} dx\]</p><p>का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Definite integral \(I = \int_0^1 4x^3 \frac{d^2}{dx^2}(1 - x^2)^5\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P(x) = (1 - x^2)^5\). Note that \(P(1) = 0\) and \(P'(x) = -10x(1 - x^2)^4\) satisfies \(P'(1) = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integration by parts: \(\int_0^1 u\,v''\,dx = \left[u\,v'\right]_0^1 - \int_0^1 u'\,v'\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying integration by parts once with \(u = 4x^3\) and \(v'' = P''(x)\):<br/>\(I = \left[4x^3 P'(x)\right]_0^1 - \int_0^1 12x^2 P'(x)\,dx\).<br/>Since \(P'(1) = 0\) and \(4(0)^3 = 0\), the boundary term vanishes.<br/>Applying integration by parts a second time with \(u = 12x^2\) and \(v' = P'(x)\):<br/>\(I = -\left[12x^2 P(x)\right]_0^1 + \int_0^1 24x\,P(x)\,dx\).<br/>Since \(P(1) = 0\) and \(12(0)^2 = 0\), the boundary term vanishes again, leaving:<br/>\(I = \int_0^1 24x(1 - x^2)^5\,dx\).<br/>Substitute \(t = 1 - x^2\), so \(dt = -2x\,dx\); as \(x\) goes from \(0\) to \(1\), \(t\) goes from \(1\) to \(0\):<br/>\(I = \int_1^0 24 t^5 \left(-\frac{dt}{2}\right) = 12 \int_0^1 t^5\,dt = 12 \left[\frac{t^6}{6}\right]_0^1 = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both boundary terms vanish cleanly at \(0\) and \(1\), and the remaining substitution integral evaluates to \(2\). The final answer is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>निश्चित समाकल \(I = \int_0^1 4x^3 \frac{d^2}{dx^2}(1 - x^2)^5\,dx\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(P(x) = (1 - x^2)^5\)। ध्यान दें कि \(P(1) = 0\) तथा \(P'(x) = -10x(1 - x^2)^4\) के लिए \(P'(1) = 0\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>खंडशः समाकलन: \(\int_0^1 u\,v''\,dx = \left[u\,v'\right]_0^1 - \int_0^1 u'\,v'\,dx\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(u = 4x^3\) तथा \(v'' = P''(x)\) लेकर प्रथम बार खंडशः समाकलन करने पर:<br/>\(I = \left[4x^3 P'(x)\right]_0^1 - \int_0^1 12x^2 P'(x)\,dx\)।<br/>चूँकि \(P'(1) = 0\) और \(4(0)^3 = 0\), सीमा पद शून्य हो जाता है।<br/>\(u = 12x^2\) तथा \(v' = P'(x)\) लेकर दूसरी बार खंडशः समाकलन करने पर:<br/>\(I = -\left[12x^2 P(x)\right]_0^1 + \int_0^1 24x\,P(x)\,dx\)।<br/>चूँकि \(P(1) = 0\) और \(12(0)^2 = 0\), सीमा पद पुनः शून्य हो जाता है, जिससे प्राप्त होता है:<br/>\(I = \int_0^1 24x(1 - x^2)^5\,dx\)।<br/>\(t = 1 - x^2\) रखने पर \(dt = -2x\,dx\); जब \(x\), \(0\) से \(1\) जाता है, तब \(t\), \(1\) से \(0\) जाता है:<br/>\(I = \int_1^0 24 t^5 \left(-\frac{dt}{2}\right) = 12 \int_0^1 t^5\,dt = 12 \left[\frac{t^6}{6}\right]_0^1 = 2\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(0\) और \(1\) पर दोनों सीमा पद शून्य हो जाते हैं, तथा शेष प्रतिस्थापन समाकल का मान \(2\) आता है। अंतिम उत्तर \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q56 - Slope of tangent to implicit curve at (1, 3)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The slope of the tangent to the curve \((y - x^5)^2 = x(1 + x^2)^2\) at the point \((1, 3)\) is</p><hr/><p>बिंदु \((1, 3)\) पर वक्र \((y - x^5)^2 = x(1 + x^2)^2\) की स्पर्श रेखा की प्रवणता है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Curve equation: \((y - x^5)^2 = x(1 + x^2)^2\). Point of tangency: \((1, 3)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Verify \((1, 3)\) lies on the curve: \((3 - 1)^2 = 4\) and \(1(1 + 1)^2 = 4\). Implicit differentiation with respect to \(x\) applies near \((1, 3)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Chain rule and product rule: \(\frac{d}{dx}(y - x^5)^2 = 2(y - x^5)\left(\frac{dy}{dx} - 5x^4\right)\), and \(\frac{d}{dx}[x(1 + x^2)^2] = (1 + x^2)^2 + x \cdot 2(1 + x^2)(2x)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating both sides with respect to \(x\):<br/>\(2(y - x^5)\left(\frac{dy}{dx} - 5x^4\right) = (1 + x^2)^2 + 4x^2(1 + x^2)\).<br/>Substituting \(x = 1\) and \(y = 3\):<br/>\(2(3 - 1^5)\left(\frac{dy}{dx} - 5(1)^4\right) = (1 + 1^2)^2 + 4(1)^2(1 + 1^2)\).<br/>\(4\left(\frac{dy}{dx} - 5\right) = 4 + 8 = 12\).<br/>\(\frac{dy}{dx} - 5 = 3 \implies \frac{dy}{dx} = 8\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The slope of the tangent at \((1, 3)\) is \(8\). The final answer is \(8\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>वक्र का समीकरण: \((y - x^5)^2 = x(1 + x^2)^2\)। स्पर्श बिंदु: \((1, 3)\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>जाँच करें कि \((1, 3)\) वक्र पर स्थित है: \((3 - 1)^2 = 4\) तथा \(1(1 + 1)^2 = 4\)। \((1, 3)\) के निकट \(x\) के सापेक्ष अस्पष्ट अवकलन लागू होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>शृंखला नियम और गुणनफल नियम: \(\frac{d}{dx}(y - x^5)^2 = 2(y - x^5)\left(\frac{dy}{dx} - 5x^4\right)\), तथा \(\frac{d}{dx}[x(1 + x^2)^2] = (1 + x^2)^2 + x \cdot 2(1 + x^2)(2x)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर:<br/>\(2(y - x^5)\left(\frac{dy}{dx} - 5x^4\right) = (1 + x^2)^2 + 4x^2(1 + x^2)\)<br/>\(x = 1\) और \(y = 3\) प्रतिस्थापित करने पर:<br/>\(2(3 - 1^5)\left(\frac{dy}{dx} - 5(1)^4\right) = (1 + 1^2)^2 + 4(1)^2(1 + 1^2)\)<br/>\(4\left(\frac{dy}{dx} - 5\right) = 4 + 8 = 12\)<br/>\(\frac{dy}{dx} - 5 = 3 \implies \frac{dy}{dx} = 8\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\((1, 3)\) पर स्पर्श रेखा की प्रवणता \(8\) है। अंतिम उत्तर \(8\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q57 - Largest nonnegative integer for exponential limit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The largest value of the nonnegative integer \(a\) for which</p><p>\[\lim_{x \to 1} \left\{ \frac{-ax + \sin(x - 1) + a}{x + \sin(x - 1) - 1} \right\}^{\frac{1-x}{1-\sqrt{x}}} = \frac{1}{4}\]</p><p>is</p><hr/><p>ऋणेतर पूर्णांक \(a\) का वह अधिकतम मान जिसके लिए</p><p>\[\lim_{x \to 1} \left\{ \frac{-ax + \sin(x - 1) + a}{x + \sin(x - 1) - 1} \right\}^{\frac{1-x}{1-\sqrt{x}}} = \frac{1}{4}\]</p><p>है, है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Limit equation \(\lim_{x \to 1} \left\{\frac{-ax + \sin(x - 1) + a}{x + \sin(x - 1) - 1}\right\}^{\frac{1 - x}{1 - \sqrt{x}}} = \frac{1}{4}\), where \(a\) is a nonnegative integer.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a real-valued function \(u(x)^{v(x)}\) where \(v(x)\) varies continuously and takes irrational values in any neighbourhood of \(x = 1\), the base \(u(x)\) must be strictly positive in a deleted neighbourhood of \(x = 1\) for the expression to be real-valued.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard trigonometric limit: \(\lim_{h \to 0} \frac{\sin h}{h} = 1\). Algebraic identity: \(\frac{1 - x}{1 - \sqrt{x}} = 1 + \sqrt{x}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(h = x - 1 \to 0\):<br/>Base: \(\frac{-ah + \sin h}{h + \sin h} = \frac{-a + \frac{\sin h}{h}}{1 + \frac{\sin h}{h}} \xrightarrow{h \to 0} \frac{1 - a}{2}\).<br/>Exponent: \(\frac{1 - x}{1 - \sqrt{x}} = 1 + \sqrt{x} \xrightarrow{x \to 1} 2\).<br/>Assuming the base is positive, the limit evaluates to \(\left(\frac{1 - a}{2}\right)^2 = \frac{1}{4} \implies \frac{1 - a}{2} = \pm \frac{1}{2} \implies a = 0\) or \(a = 2\).<br/>Checking the domain requirement for each candidate:<br/>- For \(a = 2\), the base approaches \(\frac{1 - 2}{2} = -\frac{1}{2} &lt; 0\), so \(u(x) &lt; 0\) near \(x = 1\). Raising a negative base to the continuous real exponent \(1 + \sqrt{x}\) is undefined in \(\mathbb{R}\), so the limit does not exist.<br/>- For \(a = 0\), the base is \(\frac{\sin h}{h + \sin h} \to \frac{1}{2} &gt; 0\), which is strictly positive near \(x = 1\), and \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only \(a = 0\) yields a well-defined real-valued limit equal to \(\frac{1}{4}\). The final answer is \(0\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>सीमा समीकरण \(\lim_{x \to 1} \left\{\frac{-ax + \sin(x - 1) + a}{x + \sin(x - 1) - 1}\right\}^{\frac{1 - x}{1 - \sqrt{x}}} = \frac{1}{4}\), जहाँ \(a\) एक ऋणेतर पूर्णांक है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>वास्तविक-मान फलन \(u(x)^{v(x)}\) के लिए, जहाँ \(v(x)\) सतत रूप से बदलता है और \(x = 1\) के किसी भी सामीप्य में अपरिमेय मान लेता है, व्यंजक के वास्तविक-मान होने के लिए आधार \(u(x)\) का \(x = 1\) के निष्कासित सामीप्य में धनात्मक होना आवश्यक है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>मानक त्रिकोणमितीय सीमा: \(\lim_{h \to 0} \frac{\sin h}{h} = 1\)। बीजीय सर्वसमिका: \(\frac{1 - x}{1 - \sqrt{x}} = 1 + \sqrt{x}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(h = x - 1 \to 0\) प्रतिस्थापित करने पर:<br/>आधार: \(\frac{-ah + \sin h}{h + \sin h} = \frac{-a + \frac{\sin h}{h}}{1 + \frac{\sin h}{h}} \xrightarrow{h \to 0} \frac{1 - a}{2}\)।<br/>घातांक: \(\frac{1 - x}{1 - \sqrt{x}} = 1 + \sqrt{x} \xrightarrow{x \to 1} 2\)।<br/>आधार धनात्मक मानने पर सीमा का मान \(\left(\frac{1 - a}{2}\right)^2 = \frac{1}{4} \implies \frac{1 - a}{2} = \pm \frac{1}{2} \implies a = 0\) या \(a = 2\) प्राप्त होता है।<br/>प्रत्येक मान के लिए प्रांत की शर्त की जाँच:<br/>- \(a = 2\) के लिए, आधार \(\frac{1 - 2}{2} = -\frac{1}{2} &lt; 0\) की ओर अग्रसर होता है, अतः \(x = 1\) के निकट \(u(x) &lt; 0\) है। ऋणात्मक आधार पर सतत वास्तविक घातांक \(1 + \sqrt{x}\), \(\mathbb{R}\) में अपरिभाषित है, अतः सीमा विद्यमान नहीं है।<br/>- \(a = 0\) के लिए, आधार \(\frac{\sin h}{h + \sin h} \to \frac{1}{2} &gt; 0\) है, जो \(x = 1\) के निकट धनात्मक है, तथा \(\left(\frac{1}{2}\right)^2 = \frac{1}{4}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>केवल \(a = 0\) ही \(\frac{1}{4}\) के बराबर एक सुपरिभाषित वास्तविक-मान सीमा देता है। अंतिम उत्तर \(0\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q58 - Number of solutions of arccos(cos x) equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: [0, 4\pi] \to [0, \pi]\) be defined by \(f(x) = \cos^{-1}(\cos x)\). The number of points \(x \in [0, 4\pi]\) satisfying the equation</p><p>\[f(x) = \frac{10 - x}{10}\]</p><p>is</p><hr/><p>मान लीजिए कि \(f: [0, 4\pi] \to [0, \pi]\) को \(f(x) = \cos^{-1}(\cos x)\) द्वारा परिभाषित किया गया है। समीकरण</p><p>\[f(x) = \frac{10 - x}{10}\]</p><p>को संतुष्ट करने वाले बिंदुओं \(x \in [0, 4\pi]\) की संख्या है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \cos^{-1}(\cos x)\) for \(x \in [0, 4\pi]\), and line \(g(x) = \frac{10 - x}{10} = 1 - \frac{x}{10}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The number of solutions equals the number of intersection points of the graphs \(y = f(x)\) and \(y = g(x)\) on \([0, 4\pi]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Piecewise definition of \(f(x) = \cos^{-1}(\cos x)\) on \([0, 4\pi]\):<br/>- \(x \in [0, \pi]\): \(f(x) = x\)<br/>- \(x \in [\pi, 2\pi]\): \(f(x) = 2\pi - x\)<br/>- \(x \in [2\pi, 3\pi]\): \(f(x) = x - 2\pi\)<br/>- \(x \in [3\pi, 4\pi]\): \(f(x) = 4\pi - x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Comparing values at the endpoints of each sub-interval (using \(\pi \approx 3.1416\)):<br/>1. On \([0, \pi]\): \(f(0) = 0 &lt; g(0) = 1\), and \(f(\pi) = \pi &gt; g(\pi) = 1 - \frac{\pi}{10} \approx 0.686\). Since \(f - g\) is strictly increasing, there is \(1\) intersection.<br/>2. On \([\pi, 2\pi]\): \(f(\pi) = \pi &gt; g(\pi) \approx 0.686\), and \(f(2\pi) = 0 &lt; g(2\pi) = 1 - \frac{2\pi}{10} \approx 0.372\). Since \(f\) decreases with slope \(-1\) and \(g\) decreases with slope \(-0.1\), there is \(1\) intersection.<br/>3. On \([2\pi, 3\pi]\): \(f(2\pi) = 0 &lt; g(2\pi) \approx 0.372\), and \(f(3\pi) = \pi &gt; g(3\pi) = 1 - \frac{3\pi}{10} \approx 0.058\). Since \(f - g\) is strictly increasing, there is \(1\) intersection.<br/>4. On \([3\pi, 4\pi]\): \(g(x)\) decreases from \(\approx 0.058\) at \(x = 3\pi\) to \(0\) at \(x = 10\), and is negative for \(x &gt; 10\). Meanwhile, for \(x \in [3\pi, 10]\), \(f(x) = 4\pi - x \ge 4\pi - 10 \approx 2.566 &gt; g(x)\), and for \(x &gt; 10\), \(f(x) \ge 0 &gt; g(x)\). Thus there are \(0\) intersections.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Summing over all four intervals gives \(1 + 1 + 1 + 0 = 3\) points of intersection. The final answer is \(3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(x \in [0, 4\pi]\) के लिए \(f(x) = \cos^{-1}(\cos x)\), तथा रेखा \(g(x) = \frac{10 - x}{10} = 1 - \frac{x}{10}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हलों की संख्या \([0, 4\pi]\) पर \(y = f(x)\) और \(y = g(x)\) के आरेखों के प्रतिच्छेदन बिंदुओं की संख्या के बराबर है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\([0, 4\pi]\) पर \(f(x) = \cos^{-1}(\cos x)\) की खंडशः परिभाषा:<br/>- \(x \in [0, \pi]\): \(f(x) = x\)<br/>- \(x \in [\pi, 2\pi]\): \(f(x) = 2\pi - x\)<br/>- \(x \in [2\pi, 3\pi]\): \(f(x) = x - 2\pi\)<br/>- \(x \in [3\pi, 4\pi]\): \(f(x) = 4\pi - x\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रत्येक उप-अंतराल के अंत्य बिंदुओं पर मानों की तुलना (\(\pi \approx 3.1416\) का उपयोग करते हुए):<br/>1. \([0, \pi]\) पर: \(f(0) = 0 &lt; g(0) = 1\), तथा \(f(\pi) = \pi &gt; g(\pi) \approx 0.686\)। चूँकि \(f - g\) निरंतर वर्धमान है, यहाँ \(1\) प्रतिच्छेदन है।<br/>2. \([\pi, 2\pi]\) पर: \(f(\pi) = \pi &gt; g(\pi) \approx 0.686\), तथा \(f(2\pi) = 0 &lt; g(2\pi) \approx 0.372\)। चूँकि \(f\), \(-1\) प्रवणता से घटता है और \(g\), \(-0.1\) प्रवणता से घटता है, यहाँ \(1\) प्रतिच्छेदन है।<br/>3. \([2\pi, 3\pi]\) पर: \(f(2\pi) = 0 &lt; g(2\pi) \approx 0.372\), तथा \(f(3\pi) = \pi &gt; g(3\pi) \approx 0.058\)। चूँकि \(f - g\) निरंतर वर्धमान है, यहाँ \(1\) प्रतिच्छेदन है।<br/>4. \([3\pi, 4\pi]\) पर: \(g(x)\), \(x = 3\pi\) पर \(\approx 0.058\) से घटकर \(x = 10\) पर \(0\) हो जाता है और \(x &gt; 10\) के लिए ऋणात्मक है। वहीं \(x \in [3\pi, 10]\) के लिए \(f(x) = 4\pi - x \ge 4\pi - 10 \approx 2.566 &gt; g(x)\), और \(x &gt; 10\) के लिए \(f(x) \ge 0 &gt; g(x)\)। अतः यहाँ \(0\) प्रतिच्छेदन हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी चार अंतरालों का योग करने पर \(1 + 1 + 1 + 0 = 3\) प्रतिच्छेदन बिंदु प्राप्त होते हैं। अंतिम उत्तर \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q59 - Area of region defined by sum of distances to lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a point \(P\) in the plane, let \(d_1(P)\) and \(d_2(P)\) be the distances of the point \(P\) from the lines \(x - y = 0\) and \(x + y = 0\) respectively. The area of the region \(R\) consisting of all points \(P\) lying in the first quadrant of the plane and satisfying \(2 \le d_1(P) + d_2(P) \le 4\), is</p><hr/><p>समतल में एक बिंदु \(P\) के लिए, मान लीजिए कि \(d_1(P)\) और \(d_2(P)\) क्रमशः रेखाओं \(x - y = 0\) तथा \(x + y = 0\) से बिंदु \(P\) की दूरियाँ हैं। समतल के प्रथम चतुर्थांश में स्थित तथा \(2 \le d_1(P) + d_2(P) \le 4\) को संतुष्ट करने वाले सभी बिंदुओं \(P\) से बने क्षेत्र \(R\) का क्षेत्रफल है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P(x, y)\) lies in the first quadrant (\(x \ge 0, y \ge 0\)). \(d_1(P)\) is the distance to \(x - y = 0\), and \(d_2(P)\) is the distance to \(x + y = 0\), with \(2 \le d_1(P) + d_2(P) \le 4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the first quadrant, \(x \ge 0\) and \(y \ge 0\), so \(x + y \ge 0\) and \(|x + y| = x + y\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance from \((x, y)\) to \(ax + by + c = 0\) is \(\frac{|ax + by + c|}{\sqrt{a^2 + b^2}}\). Identity: \(|x - y| + (x + y) = 2\max(x, y)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>\(d_1(P) = \frac{|x - y|}{\sqrt{2}}\) and \(d_2(P) = \frac{|x + y|}{\sqrt{2}} = \frac{x + y}{\sqrt{2}}\).<br/>Adding them gives:<br/>\(d_1(P) + d_2(P) = \frac{|x - y| + x + y}{\sqrt{2}} = \frac{2\max(x, y)}{\sqrt{2}} = \sqrt{2}\max(x, y)\).<br/>The inequality \(2 \le d_1(P) + d_2(P) \le 4\) becomes:<br/>\(2 \le \sqrt{2}\max(x, y) \le 4 \iff \sqrt{2} \le \max(x, y) \le 2\sqrt{2}\).<br/>In the first quadrant (\(x \ge 0, y \ge 0\)), the set \(\max(x, y) \le 2\sqrt{2}\) is a square of side \(2\sqrt{2}\) (area \((2\sqrt{2})^2 = 8\)), and \(\max(x, y) &lt; \sqrt{2}\) is a square of side \(\sqrt{2}\) (area \((\sqrt{2})^2 = 2\)).<br/>Therefore, the area of region \(R\) is \(8 - 2 = 6\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The region \(R\) is an L-shaped strip in the first quadrant of area \(6\). The final answer is \(6\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>बिंदु \(P(x, y)\) प्रथम चतुर्थांश (\(x \ge 0, y \ge 0\)) में स्थित है। \(d_1(P)\), \(x - y = 0\) से दूरी है तथा \(d_2(P)\), \(x + y = 0\) से दूरी है, जहाँ \(2 \le d_1(P) + d_2(P) \le 4\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रथम चतुर्थांश में \(x \ge 0\) और \(y \ge 0\) है, अतः \(x + y \ge 0\) तथा \(|x + y| = x + y\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\((x, y)\) से रेखा \(ax + by + c = 0\) की दूरी \(\frac{|ax + by + c|}{\sqrt{a^2 + b^2}}\) है। सर्वसमिका: \(|x - y| + (x + y) = 2\max(x, y)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(d_1(P) = \frac{|x - y|}{\sqrt{2}}\) तथा \(d_2(P) = \frac{|x + y|}{\sqrt{2}} = \frac{x + y}{\sqrt{2}}\)।<br/>इन्हें जोड़ने पर:<br/>\(d_1(P) + d_2(P) = \frac{|x - y| + x + y}{\sqrt{2}} = \frac{2\max(x, y)}{\sqrt{2}} = \sqrt{2}\max(x, y)\)।<br/>असमिका \(2 \le d_1(P) + d_2(P) \le 4\) बन जाती है:<br/>\(2 \le \sqrt{2}\max(x, y) \le 4 \iff \sqrt{2} \le \max(x, y) \le 2\sqrt{2}\)।<br/>प्रथम चतुर्थांश (\(x \ge 0, y \ge 0\)) में, समुच्चय \(\max(x, y) \le 2\sqrt{2}\) भुजा \(2\sqrt{2}\) का एक वर्ग है (क्षेत्रफल \((2\sqrt{2})^2 = 8\)), तथा \(\max(x, y) &lt; \sqrt{2}\) भुजा \(\sqrt{2}\) का एक वर्ग है (क्षेत्रफल \((\sqrt{2})^2 = 2\))।<br/>अतः क्षेत्र \(R\) का क्षेत्रफल \(8 - 2 = 6\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>क्षेत्र \(R\) प्रथम चतुर्थांश में \(6\) क्षेत्रफल की एक L-आकार की पट्टी है। अंतिम उत्तर \(6\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_NUM_Q60 - Linear combination of cross products of unit vectors</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) be three non-coplanar unit vectors such that the angle between every pair of them is \(\frac{\pi}{3}\). If \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\), where \(p, q\) and \(r\) are scalars, then the value of \(\frac{p^2 + 2q^2 + r^2}{q^2}\) is</p><hr/><p>मान लीजिए कि \(\vec{a}\), \(\vec{b}\), तथा \(\vec{c}\) तीन असमतलीय मात्रक सदिश हैं इस प्रकार कि उनके प्रत्येक युग्म के बीच का कोण \(\frac{\pi}{3}\) है। यदि \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\), जहाँ \(p, q\) और \(r\) अदिश हैं, तो \(\frac{p^2 + 2q^2 + r^2}{q^2}\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar unit vectors (\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\)) with pairwise angle \(\frac{\pi}{3}\), satisfying \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{a}, \vec{b}, \vec{c}\) are non-coplanar, their scalar triple product \(V = [\vec{a}\;\vec{b}\;\vec{c}] \neq 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dot products: \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\). Scalar triple product properties: \(\vec{a}\cdot(\vec{b}\times\vec{c}) = \vec{c}\cdot(\vec{a}\times\vec{b}) = V\), and any dot product with a repeated vector vanishes.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the dot product of \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\) with \(\vec{a}\), \(\vec{b}\), and \(\vec{c}\) respectively:<br/>1. With \(\vec{a}\): \(V = p(1) + q\left(\frac{1}{2}\right) + r\left(\frac{1}{2}\right)\).<br/>2. With \(\vec{b}\): \(0 = p\left(\frac{1}{2}\right) + q(1) + r\left(\frac{1}{2}\right)\).<br/>3. With \(\vec{c}\): \(V = p\left(\frac{1}{2}\right) + q\left(\frac{1}{2}\right) + r(1)\).<br/>Subtracting equation (3) from equation (1) gives \(0 = \frac{p - r}{2} \implies p = r\).<br/>Substituting \(r = p\) into equation (2) gives \(0 = \frac{p}{2} + q + \frac{p}{2} = p + q \implies p = r = -q\).<br/>Note that \(q \neq 0\) since \(V = -q + \frac{q}{2} - \frac{q}{2} = -q \neq 0\).<br/>Evaluating the target expression:<br/>\(\frac{p^2 + 2q^2 + r^2}{q^2} = \frac{(-q)^2 + 2q^2 + (-q)^2}{q^2} = \frac{4q^2}{q^2} = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(q = -V \neq 0\), the division by \(q^2\) is valid and the ratio simplifies to \(4\). The final answer is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(\vec{a}, \vec{b}, \vec{c}\) तीन असमतलीय मात्रक सदिश हैं (\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\)) जिनके प्रत्येक युग्म के बीच का कोण \(\frac{\pi}{3}\) है, तथा \(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\vec{a}, \vec{b}, \vec{c}\) असमतलीय हैं, उनका अदिश त्रिक गुणनफल \(V = [\vec{a}\;\vec{b}\;\vec{c}] \neq 0\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अदिश गुणनफल: \(\vec{a}\cdot\vec{b} = \vec{b}\cdot\vec{c} = \vec{c}\cdot\vec{a} = \cos\frac{\pi}{3} = \frac{1}{2}\)। अदिश त्रिक गुणनफल के गुणधर्म: \(\vec{a}\cdot(\vec{b}\times\vec{c}) = \vec{c}\cdot(\vec{a}\times\vec{b}) = V\), तथा पुनरावृत्त सदिश वाला कोई भी अदिश त्रिक गुणनफल शून्य होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\vec{a} \times \vec{b} + \vec{b} \times \vec{c} = p\vec{a} + q\vec{b} + r\vec{c}\) का क्रमशः \(\vec{a}\), \(\vec{b}\), और \(\vec{c}\) के साथ अदिश गुणनफल लेने पर:<br/>1. \(\vec{a}\) के साथ: \(V = p(1) + q\left(\frac{1}{2}\right) + r\left(\frac{1}{2}\right)\)<br/>2. \(\vec{b}\) के साथ: \(0 = p\left(\frac{1}{2}\right) + q(1) + r\left(\frac{1}{2}\right)\)<br/>3. \(\vec{c}\) के साथ: \(V = p\left(\frac{1}{2}\right) + q\left(\frac{1}{2}\right) + r(1)\)<br/>समीकरण (1) में से समीकरण (3) घटाने पर \(0 = \frac{p - r}{2} \implies p = r\) प्राप्त होता है।<br/>समीकरण (2) में \(r = p\) रखने पर \(0 = \frac{p}{2} + q + \frac{p}{2} = p + q \implies p = r = -q\) प्राप्त होता है।<br/>ध्यान दें कि \(q \neq 0\) क्योंकि \(V = -q + \frac{q}{2} - \frac{q}{2} = -q \neq 0\)।<br/>वांछित व्यंजक का मान:<br/>\(\frac{p^2 + 2q^2 + r^2}{q^2} = \frac{(-q)^2 + 2q^2 + (-q)^2}{q^2} = \frac{4q^2}{q^2} = 4\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(q = -V \neq 0\), \(q^2\) से विभाजन वैध है और अनुपात का मान \(4\) प्राप्त होता है। अंतिम उत्तर \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q01 - Final position of particle in complex plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle \(P\) starts from the point \(z_0 = 1 + 2i\), where \(i = \sqrt{-1}\). It moves first horizontally away from origin by 5 units and then vertically away from origin by 3 units to reach a point \(z_1\). From \(z_1\) the particle moves \(\sqrt{2}\) units in the direction of the vector \(\hat{i} + \hat{j}\) and then it moves through an angle \(\frac{\pi}{2}\) in anticlockwise direction on a circle with centre at origin, to reach a point \(z_2\). The point \(z_2\) is given by</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The initial position is \(z_0 = 1 + 2i\). The particle undergoes four successive displacements: 5 units horizontally away from the origin, 3 units vertically away from the origin to reach \(z_1\), \(\sqrt{2}\) units in the direction of \(\hat{i} + \hat{j}\), and finally a rotation of \(\frac{\pi}{2}\) anticlockwise about the origin to reach \(z_2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the Argand plane, the real part corresponds to the horizontal \(x\)-coordinate and the imaginary part corresponds to the vertical \(y\)-coordinate. Since both coordinates of \(z_0\) are positive (first quadrant), moving horizontally and vertically away from the origin increases both coordinates. Anticlockwise rotation about the origin corresponds to positive angular displacement.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A unit vector along \(\hat{i} + \hat{j}\) is \(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\), which represents the complex number \(\frac{1 + i}{\sqrt{2}}\).<br/>2. Rotating a complex number \(z\) anticlockwise by an angle \(\theta\) about the origin gives \(z e^{i\theta}\). For \(\theta = \frac{\pi}{2}\), \(e^{i\pi/2} = i\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Moving 5 units horizontally away from the origin: \(x = 1 + 5 = 6\).<br/>Moving 3 units vertically away from the origin: \(y = 2 + 3 = 5\).<br/>Thus, \(z_1 = 6 + 5i\).<br/>Moving \(\sqrt{2}\) units in the direction of \(\hat{i} + \hat{j}\) adds \(\sqrt{2} \cdot \frac{1 + i}{\sqrt{2}} = 1 + i\) to \(z_1\):<br/>\(z_1' = (6 + 5i) + (1 + i) = 7 + 6i\).<br/>Rotating \(z_1'\) anticlockwise by \(\frac{\pi}{2}\) about the origin multiplies it by \(i\):<br/>\(z_2 = i(7 + 6i) = 7i + 6i^2 = -6 + 7i\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The modulus of \(z_1'\) is \(\sqrt{7^2 + 6^2} = \sqrt{85}\), and the modulus of \(z_2 = -6 + 7i\) is \(\sqrt{(-6)^2 + 7^2} = \sqrt{85}\), confirming circular motion about the origin. The point \(z_2\) is \(-6 + 7i\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(6 + 7i\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-7 + 6i\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(7 + 6i\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-6 + 7i\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q02 - Parity and monotonicity of inverse tangent function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the function \(g: (-\infty, \infty) \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) be given by \(g(u) = 2\tan^{-1}(e^u) - \frac{\pi}{2}\). Then, \(g\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(g: (-\infty, \infty) \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) is defined as \(g(u) = 2\tan^{-1}(e^u) - \frac{\pi}{2}\) for all \(u \in \mathbb{R}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function \(g\) is even if \(g(-u) = g(u)\) and odd if \(g(-u) = -g(u)\) for all \(u\) in its symmetric domain \((-\infty, \infty)\). A differentiable function is strictly increasing on an interval if \(g'(u) &gt; 0\) throughout the interval.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x &gt; 0\), \(\tan^{-1}\left(\frac{1}{x}\right) = \cot^{-1}(x) = \frac{\pi}{2} - \tan^{-1}(x)\).<br/>2. \(\frac{d}{du}\tan^{-1}(f(u)) = \frac{f'(u)}{1 + [f(u)]^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, test parity by evaluating \(g(-u)\):<br/>\(g(-u) = 2\tan^{-1}(e^{-u}) - \frac{\pi}{2} = 2\left(\frac{\pi}{2} - \tan^{-1}(e^u)\right) - \frac{\pi}{2} = \pi - 2\tan^{-1}(e^u) - \frac{\pi}{2} = \frac{\pi}{2} - 2\tan^{-1}(e^u) = -g(u)\).<br/>Hence, \(g\) is an odd function.<br/>Next, differentiate \(g(u)\) with respect to \(u\):<br/>\(g'(u) = \frac{2e^u}{1 + e^{2u}}\).<br/>Since \(e^u &gt; 0\) and \(1 + e^{2u} &gt; 0\) for all \(u \in (-\infty, \infty)\), we have \(g'(u) &gt; 0\) for all \(u \in (-\infty, \infty)\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(u = 0\), \(g(0) = 2\tan^{-1}(1) - \frac{\pi}{2} = 2\left(\frac{\pi}{4}\right) - \frac{\pi}{2} = 0\), which is consistent with an odd function. Therefore, \(g\) is odd and strictly increasing in \((-\infty, \infty)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>even and is strictly increasing in \((0,\infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>odd and is strictly decreasing in \((-\infty, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>odd and is strictly increasing in \((-\infty, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>neither even nor odd, but is strictly increasing in \((-\infty, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q03 - Area of triangle formed by hyperbola vertex focus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a branch of the hyperbola</p><p>\[x^2 - 2y^2 - 2\sqrt{2}x - 4\sqrt{2}y - 6 = 0\]</p><p>with vertex at the point \(A\). Let \(B\) be one of the end points of its latus rectum. If \(C\) is the focus of the hyperbola nearest to the point \(A\), then the area of the triangle \(ABC\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the hyperbola is \(x^2 - 2y^2 - 2\sqrt{2}x - 4\sqrt{2}y - 6 = 0\). On one branch, \(A\) is the vertex, \(C\) is the nearest focus, and \(B\) is one endpoint of the latus rectum passing through \(C\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Completing the square reduces the equation to the standard shifted hyperbola \(\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1\), where \(a &gt; 0\) is the semi-transverse axis and \(b &gt; 0\) is the semi-conjugate axis. The latus rectum at \(C\) is perpendicular to the transverse axis \(AC\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Eccentricity \(e = \sqrt{1 + \frac{b^2}{a^2}}\).<br/>2. Distance between vertex \(A\) and nearest focus \(C\) is \(AC = ae - a = a(e - 1)\).<br/>3. Length of semi-latus rectum is \(BC = \frac{b^2}{a}\).<br/>4. Since \(\angle ACB = 90^\circ\), the area of \(\triangle ABC\) is \(\frac{1}{2} \cdot AC \cdot BC\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the squares in the hyperbola equation:<br/>\((x^2 - 2\sqrt{2}x + 2) - 2(y^2 + 2\sqrt{2}y + 2) = 6 + 2 - 4 = 4\)<br/>\((x - \sqrt{2})^2 - 2(y + \sqrt{2})^2 = 4\)<br/>\(\frac{(x - \sqrt{2})^2}{4} - \frac{(y + \sqrt{2})^2}{2} = 1\).<br/>Thus, \(a^2 = 4\) (\(a = 2\)) and \(b^2 = 2\) (\(b = \sqrt{2}\)).<br/>The eccentricity is \(e = \sqrt{1 + \frac{2}{4}} = \sqrt{\frac{3}{2}}\).<br/>The area of \(\triangle ABC\) is:<br/>\(\text{Area} = \frac{1}{2} \cdot a(e - 1) \cdot \frac{b^2}{a} = \frac{1}{2} b^2 (e - 1) = \frac{1}{2} (2) \left(\sqrt{\frac{3}{2}} - 1\right) = \sqrt{\frac{3}{2}} - 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since \(e = \sqrt{\frac{3}{2}} &gt; 1\), the area \(\sqrt{\frac{3}{2}} - 1\) is strictly positive. Thus, the area of triangle \(ABC\) is \(\sqrt{\frac{3}{2}} - 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 - \sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{3}{2}} - 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 + \sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{3}{2}} + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:hyperbola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q04 - Area between trigonometric curves via substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region between the curves \(y = \sqrt{\frac{1 + \sin x}{\cos x}}\) and \(y = \sqrt{\frac{1 - \sin x}{\cos x}}\) bounded by the lines \(x = 0\) and \(x = \frac{\pi}{4}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area between \(y_1 = \sqrt{\frac{1 + \sin x}{\cos x}}\) and \(y_2 = \sqrt{\frac{1 - \sin x}{\cos x}}\) for \(x \in \left[0, \frac{\pi}{4}\right]\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in \left[0, \frac{\pi}{4}\right]\), \(\sin x \ge 0\) and \(\cos x &gt; 0\), so \(1 + \sin x \ge 1 - \sin x \ge 0\) and hence \(y_1 \ge y_2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area \(A = \int_{0}^{\pi/4} (y_1 - y_2)\, dx\).<br/>2. Half-angle substitution: let \(t = \tan\left(\frac{x}{2}\right)\), so \(\sin x = \frac{2t}{1 + t^2}\), \(\cos x = \frac{1 - t^2}{1 + t^2}\), and \(dx = \frac{2\,dt}{1 + t^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Express the limits in terms of \(t\):<br/>At \(x = 0\), \(t = \tan 0 = 0\).<br/>At \(x = \frac{\pi}{4}\), \(t = \tan\left(\frac{\pi}{8}\right) = \sqrt{2} - 1\).<br/>Simplify the two curve expressions:<br/>\(\sqrt{\frac{1 + \sin x}{\cos x}} = \sqrt{\frac{1 + \frac{2t}{1+t^2}}{\frac{1-t^2}{1+t^2}}} = \sqrt{\frac{(1 + t)^2}{1 - t^2}} = \frac{1 + t}{\sqrt{1 - t^2}}\) (since \(0 \le t \le \sqrt{2} - 1 &lt; 1\)).<br/>Similarly, \(\sqrt{\frac{1 - \sin x}{\cos x}} = \sqrt{\frac{(1 - t)^2}{1 - t^2}} = \frac{1 - t}{\sqrt{1 - t^2}}\).<br/>Subtracting the two gives:<br/>\(y_1 - y_2 = \frac{(1 + t) - (1 - t)}{\sqrt{1 - t^2}} = \frac{2t}{\sqrt{1 - t^2}}\).<br/>Substitute \(dx = \frac{2\,dt}{1 + t^2}\) into the integral:<br/>\(A = \int_{0}^{\sqrt{2} - 1} \frac{2t}{\sqrt{1 - t^2}} \cdot \frac{2\,dt}{1 + t^2} = \int_{0}^{\sqrt{2} - 1} \frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\, dt\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The integrand \(\frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\) is positive on \((0, \sqrt{2} - 1]\), matching \(y_1 &gt; y_2\). The required area is \(\int_{0}^{\sqrt{2}-1} \frac{4t}{(1+t^2)\sqrt{1-t^2}}\, dt\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}-1} \frac{t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}-1} \frac{4t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}+1} \frac{4t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}-1} \frac{t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q05 - Collinearity test for three trigonometric points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider three points \(P = (-\sin(\beta - \alpha), -\cos \beta)\), \(Q = (\cos(\beta - \alpha), \sin \beta)\) and \(R = (\cos(\beta - \alpha + \theta), \sin(\beta - \theta))\), where \(0 &lt; \alpha, \beta, \theta &lt; \frac{\pi}{4}\). Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Three points are \(P = (-\sin(\beta - \alpha), -\cos\beta)\), \(Q = (\cos(\beta - \alpha), \sin\beta)\), and \(R = (\cos(\beta - \alpha + \theta), \sin(\beta - \theta))\), with \(0 &lt; \alpha, \beta, \theta &lt; \frac{\pi}{4}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three points \((x_P, y_P)\), \((x_Q, y_Q)\), \((x_R, y_R)\) are collinear if and only if the area determinant \(\Delta = \begin{vmatrix} x_P &amp; y_P &amp; 1 \\ x_Q &amp; y_Q &amp; 1 \\ x_R &amp; y_R &amp; 1 \end{vmatrix}\) equals zero.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos(A + \theta) = \cos A \cos\theta - \sin A \sin\theta\).<br/>2. \(\sin(\beta - \theta) = \sin\beta \cos\theta - \cos\beta \sin\theta\).<br/>3. \(\sin\theta + \cos\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Expand the coordinates of \(R\):<br/>\(x_R = \cos(\beta - \alpha)\cos\theta - \sin(\beta - \alpha)\sin\theta = x_Q \cos\theta + x_P \sin\theta\).<br/>\(y_R = \sin\beta \cos\theta - \cos\beta \sin\theta = y_Q \cos\theta + y_P \sin\theta\).<br/>In the determinant \(\Delta\), apply the row operation \(R_3 \to R_3 - (\sin\theta) R_1 - (\cos\theta) R_2\):<br/>\(\Delta = \begin{vmatrix} x_P &amp; y_P &amp; 1 \\ x_Q &amp; y_Q &amp; 1 \\ 0 &amp; 0 &amp; 1 - \sin\theta - \cos\theta \end{vmatrix} = (1 - \sin\theta - \cos\theta)(x_P y_Q - x_Q y_P)\).<br/>Evaluate \(x_P y_Q - x_Q y_P\):<br/>\(x_P y_Q - x_Q y_P = -\sin(\beta - \alpha)\sin\beta + \cos(\beta - \alpha)\cos\beta = \cos(2\beta - \alpha)\).<br/>Since \(0 &lt; \alpha, \beta &lt; \frac{\pi}{4}\), we have \(-\frac{\pi}{4} &lt; 2\beta - \alpha &lt; \frac{\pi}{2}\), so \(\cos(2\beta - \alpha) &gt; 0\).<br/>Also, since \(0 &lt; \theta &lt; \frac{\pi}{4}\), \(\sin\theta + \cos\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right) &gt; \sqrt{2}\sin\left(\frac{\pi}{4}\right) = 1\), so \(1 - \sin\theta - \cos\theta &lt; 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Because both factors \(1 - \sin\theta - \cos\theta\) and \(\cos(2\beta - \alpha)\) are non-zero, \(\Delta \neq 0\). Therefore, \(P, Q, R\) are non-collinear.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P\) lies on the line segment \(RQ\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q\) lies on the line segment \(PR\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(R\) lies on the line segment \(QP\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P, Q, R\) are non-collinear</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q06 - Number of outcomes for independent events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An experiment has 10 equally likely outcomes. Let \(A\) and \(B\) be two non-empty events of the experiment. If \(A\) consists of 4 outcomes, the number of outcomes that \(B\) must have so that \(A\) and \(B\) are independent, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Total equally likely outcomes in the sample space \(S\) is \(n(S) = 10\). Events \(A\) and \(B\) are non-empty, with \(n(A) = 4\), and \(A\) and \(B\) are independent.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(n(B) = m\), where \(1 \le m \le 10\) is an integer, and let \(n(A \cap B) = k\), where \(0 \le k \le \min(4, m)\) is an integer.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For equally likely outcomes, \(P(E) = \frac{n(E)}{n(S)}\). Two events \(A\) and \(B\) are independent if and only if \(P(A \cap B) = P(A) P(B)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>We have \(P(A) = \frac{4}{10} = \frac{2}{5}\), \(P(B) = \frac{m}{10}\), and \(P(A \cap B) = \frac{k}{10}\).<br/>Applying the independence condition:<br/>\(\frac{k}{10} = \frac{2}{5} \cdot \frac{m}{10}\)<br/>Multiply both sides by 50:<br/>\(5k = 2m\).<br/>Since \(\gcd(5, 2) = 1\) and \(k\) is an integer, \(m\) must be a multiple of 5.<br/>Within the range \(1 \le m \le 10\), the only multiples of 5 are \(m = 5\) and \(m = 10\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(m = 5\), \(k = 2 \le 4\) (valid). For \(m = 10\), \(k = 4 \le 4\) (valid). Thus, the number of outcomes that \(B\) must have is 5 or 10.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>2, 4 or 8</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>3, 6 or 9</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>4 or 8</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>5 or 10</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q07 - Maximum distance of moving vector from origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let two non-collinear unit vectors \(\hat{a}\) and \(\hat{b}\) form an acute angle. A point \(P\) moves so that at any time \(t\) the position vector \(\vec{OP}\) (where \(O\) is the origin) is given by \(\hat{a} \cos t + \hat{b} \sin t\). When \(P\) is farthest from origin \(O\), let \(M\) be the length of \(\vec{OP}\) and \(\hat{u}\) be the unit vector along \(\vec{OP}\). Then,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(\hat{a}\) and \(\hat{b}\) are non-collinear unit vectors (\(|\hat{a}| = |\hat{b}| = 1\)) forming an acute angle, and \(\vec{OP} = \hat{a}\cos t + \hat{b}\sin t\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\hat{a}\) and \(\hat{b}\) form an acute angle, their dot product satisfies \(\hat{a} \cdot \hat{b} &gt; 0\). Maximizing \(|\vec{OP}|\) is equivalent to maximizing \(|\vec{OP}|^2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(|\vec{v}|^2 = \vec{v} \cdot \vec{v}\).<br/>2. \(2\sin t \cos t = \sin 2t\), which has maximum value \(1\) when \(2t = \frac{\pi}{2} + 2k\pi\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(|\vec{OP}|^2\):<br/>\(|\vec{OP}|^2 = (\hat{a}\cos t + \hat{b}\sin t) \cdot (\hat{a}\cos t + \hat{b}\sin t)\)<br/>\(= |\hat{a}|^2 \cos^2 t + |\hat{b}|^2 \sin^2 t + 2(\hat{a} \cdot \hat{b})\sin t \cos t\)<br/>\(= 1 + (\hat{a} \cdot \hat{b})\sin 2t\).<br/>Since \(\hat{a} \cdot \hat{b} &gt; 0\), the maximum value of \(|\vec{OP}|^2\) occurs when \(\sin 2t = 1\), giving:<br/>\(M^2 = 1 + \hat{a} \cdot \hat{b} \implies M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\).<br/>When \(\sin 2t = 1\), taking \(t = \frac{\pi}{4}\) gives \(\cos t = \sin t = \frac{1}{\sqrt{2}}\), so:<br/>\(\vec{OP} = \frac{\hat{a} + \hat{b}}{\sqrt{2}}\).<br/>The unit vector along \(\vec{OP}\) is therefore \(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(|\hat{a} + \hat{b}| = \sqrt{1 + 1 + 2\hat{a}\cdot\hat{b}} = \sqrt{2}(1 + \hat{a}\cdot\hat{b})^{1/2}\), so \(\left|\frac{\hat{a}+\hat{b}}{\sqrt{2}}\right| = M\). Thus, \(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} - \hat{b}}{|\hat{a} - \hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) and \(M = (1 + 2\hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} - \hat{b}}{|\hat{a} - \hat{b}|}\) and \(M = (1 + 2\hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:vector-algebra</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q08 - Difference of two exponential indefinite integrals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[I = \int \frac{e^x}{e^{4x} + e^{2x} + 1} \, dx, \quad J = \int \frac{e^{-x}}{e^{-4x} + e^{-2x} + 1} \, dx.\]</p><p>Then, for an arbitrary constant \(C\), the value of \(J - I\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two indefinite integrals are given: \(I = \int \frac{e^x}{e^{4x} + e^{2x} + 1}\, dx\) and \(J = \int \frac{e^{-x}}{e^{-4x} + e^{-2x} + 1}\, dx\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all real \(x\), \(t = e^x &gt; 0\), so \(t^2 - t + 1 &gt; 0\) and \(t^2 + t + 1 &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Substitution \(t = e^x \implies dt = e^x\, dx\).<br/>2. \(\int \frac{du}{u^2 - 1} = \frac{1}{2}\log\left|\frac{u - 1}{u + 1}\right| + C\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply the numerator and denominator of the integrand in \(J\) by \(e^{4x}\):<br/>\(J = \int \frac{e^{3x}}{1 + e^{2x} + e^{4x}}\, dx\).<br/>Subtract \(I\) from \(J\):<br/>\(J - I = \int \frac{e^{3x} - e^x}{e^{4x} + e^{2x} + 1}\, dx\).<br/>Substitute \(t = e^x\) (\(dt = e^x\, dx\)):<br/>\(J - I = \int \frac{t^2 - 1}{t^4 + t^2 + 1}\, dt\).<br/>Divide numerator and denominator by \(t^2\):<br/>\(J - I = \int \frac{1 - \frac{1}{t^2}}{t^2 + 1 + \frac{1}{t^2}}\, dt = \int \frac{d\left(t + \frac{1}{t}\right)}{\left(t + \frac{1}{t}\right)^2 - 1}\).<br/>Let \(u = t + \frac{1}{t}\):<br/>\(J - I = \int \frac{du}{u^2 - 1} = \frac{1}{2}\log\left|\frac{u - 1}{u + 1}\right| + C = \frac{1}{2}\log\left(\frac{t + \frac{1}{t} - 1}{t + \frac{1}{t} + 1}\right) + C = \frac{1}{2}\log\left(\frac{t^2 - t + 1}{t^2 + t + 1}\right) + C\).<br/>Substitute back \(t = e^x\):<br/>\(J - I = \frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right) + C\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right)\) gives \(\frac{1}{2}\left(\frac{2e^{2x} - e^x}{e^{2x} - e^x + 1} - \frac{2e^{2x} + e^x}{e^{2x} + e^x + 1}\right) = \frac{e^{3x} - e^x}{e^{4x} + e^{2x} + 1}\), confirming the result. Thus, \(J - I = \frac{1}{2} \log \left( \frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1} \right) + C\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{4x} - e^{2x} + 1}{e^{4x} + e^{2x} + 1} \right) + C\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{2x} + e^x + 1}{e^{2x} - e^x + 1} \right) + C\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1} \right) + C\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{4x} + e^{2x} + 1}{e^{4x} - e^{2x} + 1} \right) + C\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:indefinite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q09 - Second derivative difference of logarithmic functional equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(g(x) = \log f(x)\) where \(f(x)\) is a twice differentiable positive function on \((0, \infty)\) such that \(f(x + 1) = x f(x)\). Then, for \(N = 1, 2, 3, \ldots\),</p><p>\[g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) =\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \log f(x)\) where \(f(x) &gt; 0\) is twice differentiable on \((0, \infty)\) and satisfies \(f(x + 1) = x f(x)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x) &gt; 0\) and \(x &gt; 0\) on \((0, \infty)\), the natural logarithm \(\log\) is well-defined and twice differentiable.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\log(ab) = \log a + \log b\).<br/>2. \(\frac{d}{dx}(\log x) = \frac{1}{x}\) and \(\frac{d^2}{dx^2}(\log x) = -\frac{1}{x^2}\).<br/>3. Telescoping sum: \(g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) = \sum_{k=0}^{N-1} \left[g''\left(k + 1 + \frac{1}{2}\right) - g''\left(k + \frac{1}{2}\right)\right]\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Take the logarithm of \(f(x + 1) = x f(x)\):<br/>\(\log f(x + 1) = \log x + \log f(x) \implies g(x + 1) - g(x) = \log x\).<br/>Differentiate twice with respect to \(x\):<br/>\(g'(x + 1) - g'(x) = \frac{1}{x}\)<br/>\(g''(x + 1) - g''(x) = -\frac{1}{x^2}\).<br/>Now sum from \(k = 0\) to \(N - 1\) with \(x = k + \frac{1}{2}\):<br/>\(g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) = \sum_{k=0}^{N-1} \left(-\frac{1}{\left(k + \frac{1}{2}\right)^2}\right) = -4 \sum_{k=0}^{N-1} \frac{1}{(2k + 1)^2}\)<br/>\(= -4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>For \(N = 1\), the formula gives \(g''\left(\frac{3}{2}\right) - g''\left(\frac{1}{2}\right) = -\frac{1}{(1/2)^2} = -4\), which matches \(-4\{1\}\). Thus, the correct value is \(-4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N + 1)^2}\right\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N + 1)^2}\right\}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q10 - Progression type of partial sums of GP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose four distinct positive numbers \(a_1, a_2, a_3, a_4\) are in G.P. Let \(b_1 = a_1\), \(b_2 = b_1 + a_2\), \(b_3 = b_2 + a_3\) and \(b_4 = b_3 + a_4\).</p><p><strong>STATEMENT-1:</strong> The numbers \(b_1, b_2, b_3, b_4\) are neither in A.P. nor in G.P.</p><p>and</p><p><strong>STATEMENT-2:</strong> The numbers \(b_1, b_2, b_3, b_4\) are in H.P.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(a_1, a_2, a_3, a_4\) are four distinct positive numbers in G.P. Let \(a_1 = a &gt; 0\) and common ratio \(r &gt; 0\) with \(r \neq 1\). The partial sums are \(b_1 = a\), \(b_2 = a(1 + r)\), \(b_3 = a(1 + r + r^2)\), and \(b_4 = a(1 + r + r^2 + r^3)\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Three positive numbers \(x, y, z\) are in A.P. if \(y - x = z - y\), in G.P. if \(y^2 = xz\), and in H.P. if \(\frac{2}{y} = \frac{1}{x} + \frac{1}{z}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Checking the progression conditions on the first three terms \(b_1, b_2, b_3\) suffices to rule out A.P., G.P., or H.P.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Check if \(b_1, b_2, b_3, b_4\) are in A.P.:<br/>\(b_2 - b_1 = ar\) and \(b_3 - b_2 = ar^2\). Since \(a &gt; 0\), \(r &gt; 0\), and \(r \neq 1\), we have \(ar \neq ar^2\), so they are not in A.P.<br/>Check if \(b_1, b_2, b_3, b_4\) are in G.P.:<br/>\(b_2^2 - b_1 b_3 = a^2(1 + r)^2 - a^2(1 + r + r^2) = a^2(1 + 2r + r^2 - 1 - r - r^2) = a^2 r &gt; 0\).<br/>Since \(b_2^2 \neq b_1 b_3\), they are not in G.P. Hence, the first claim is true.<br/>Check if \(b_1, b_2, b_3, b_4\) are in H.P.:<br/>If they were in H.P., then \(\frac{2}{b_2} = \frac{1}{b_1} + \frac{1}{b_3}\), which gives:<br/>\(\frac{2}{1 + r} = 1 + \frac{1}{1 + r + r^2} \implies \frac{1 - r}{1 + r} = \frac{1}{1 + r + r^2} \implies (1 - r)(1 + r + r^2) = 1 + r \implies 1 - r^3 = 1 + r \implies r(r^2 + 1) = 0\).<br/>Since \(r &gt; 0\), this has no solution. Hence, the second claim is false.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The first claim is true and the second claim is false.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:sequence-and-series</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q11 - Discriminants and coefficients of quadratics with common root</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c, p, q\) be real numbers. Suppose \(\alpha, \beta\) are the roots of the equation \(x^2 + 2px + q = 0\) and \(\alpha, \frac{1}{\beta}\) are the roots of the equation \(ax^2 + 2bx + c = 0\), where \(\beta^2 \notin \{-1, 0, 1\}\).</p><p><strong>STATEMENT-1:</strong> \((p^2 - q)(b^2 - ac) \geq 0\)</p><p>and</p><p><strong>STATEMENT-2:</strong> \(b \neq pa\) or \(c \neq qa\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c, p, q \in \mathbb{R}\). The roots of \(x^2 + 2px + q = 0\) are \(\alpha, \beta\), and the roots of \(ax^2 + 2bx + c = 0\) are \(\alpha, \frac{1}{\beta}\), with \(\beta^2 \notin \{-1, 0, 1\}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a quadratic equation with real coefficients, non-real roots always occur in complex conjugate pairs.</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. The discriminants of \(x^2 + 2px + q = 0\) and \(ax^2 + 2bx + c = 0\) are \(4(p^2 - q)\) and \(4(b^2 - ac)\), respectively.<br/>2. Two quadratic equations have the exact same pair of roots if and only if their coefficients are proportional.</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>First, evaluate the claim \((p^2 - q)(b^2 - ac) \ge 0\):<br/>Suppose \(\alpha\) were non-real. Because both equations have real coefficients, the second root of each equation would have to be the complex conjugate \(\bar{\alpha}\). This would force \(\beta = \bar{\alpha}\) and \(\frac{1}{\beta} = \bar{\alpha}\), implying \(\beta = \frac{1}{\beta}\), or \(\beta^2 = 1\), which contradicts \(\beta^2 \notin \{-1, 0, 1\}\).<br/>Therefore, \(\alpha\) and \(\beta\) must be real, so both quadratics have real roots. Thus, \(p^2 - q \ge 0\) and \(b^2 - ac \ge 0\), which gives \((p^2 - q)(b^2 - ac) \ge 0\). Hence, the first claim is true.<br/>Next, evaluate the claim \(b \neq pa\) or \(c \neq qa\):<br/>If both \(b = pa\) and \(c = qa\) held simultaneously, then \(ax^2 + 2bx + c = a(x^2 + 2px + q) = 0\), so the two equations would have identical roots: \(\{\alpha, \beta\} = \left\{\alpha, \frac{1}{\beta}\right\}\). This again forces \(\beta = \frac{1}{\beta} \implies \beta^2 = 1\), a contradiction. Thus, \(b \neq pa\) or \(c \neq qa\) is true.<br/>However, the fact that \(b \neq pa\) or \(c \neq qa\) merely states that the two equations are not identical; by itself, it does not explain why \((p^2 - q)(b^2 - ac) \ge 0\) holds.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Both claims are true, and the second claim is not a correct explanation for the first claim.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q12 - Parallel lines as chords or diameters of circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider</p><p>\[L_1: 2x + 3y + p - 3 = 0\]</p><p>\[L_2: 2x + 3y + p + 3 = 0,\]</p><p>where \(p\) is a real number, and \(C: x^2 + y^2 + 6x - 10y + 30 = 0\).</p><p><strong>STATEMENT-1:</strong> If line \(L_1\) is a chord of circle \(C\), then line \(L_2\) is not always a diameter of circle \(C\).</p><p>and</p><p><strong>STATEMENT-2:</strong> If line \(L_1\) is a diameter of circle \(C\), then line \(L_2\) is not a chord of circle \(C\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Two parallel lines are \(L_1: 2x + 3y + p - 3 = 0\) and \(L_2: 2x + 3y + p + 3 = 0\), and the circle is \(C: x^2 + y^2 + 6x - 10y + 30 = 0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line is a chord of a circle of radius \(r\) if its perpendicular distance \(d\) from the center satisfies \(0 \le d &lt; r\), and a diameter if \(d = 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x^2 + y^2 + 2gx + 2fy + c = 0\), center is \((-g, -f)\) and radius is \(r = \sqrt{g^2 + f^2 - c}\).<br/>2. Distance between parallel lines \(ax + by + c_1 = 0\) and \(ax + by + c_2 = 0\) is \(\frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Find the center and radius of \(C\):<br/>Center \(= (-3, 5)\), and \(r = \sqrt{(-3)^2 + 5^2 - 30} = \sqrt{9 + 25 - 30} = 2\).<br/>Find the perpendicular distance between \(L_1\) and \(L_2\):<br/>\(d(L_1, L_2) = \frac{|(p + 3) - (p - 3)|}{\sqrt{2^2 + 3^2}} = \frac{6}{\sqrt{13}}\).<br/>Note that \(\frac{6}{\sqrt{13}} &lt; \frac{6}{\sqrt{9}} = 2 = r\).<br/>Evaluate the first claim: If \(L_1\) is a chord of \(C\), its distance from the center can be any value in \([0, 2)\). In particular, if \(L_1\) is a diameter (\(d = 0\)), then \(L_2\) is at distance \(\frac{6}{\sqrt{13}} &gt; 0\) from the center and is not a diameter. Thus, \(L_2\) is not always a diameter, so the first claim is true.<br/>Evaluate the second claim: If \(L_1\) is a diameter of \(C\), then \(L_1\) passes through the center \((-3, 5)\). Then the distance of \(L_2\) from the center is \(\frac{6}{\sqrt{13}} &lt; 2 = r\). Since this distance is strictly less than the radius, \(L_2\) intersects \(C\) at two distinct points and is therefore a chord of \(C\). Hence, the second claim is false.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The first claim is true and the second claim is false.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q13 - Solution of separable differential equation with secant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let a solution \(y = y(x)\) of the differential equation</p><p>\[x \sqrt{x^2 - 1} \, dy - y \sqrt{y^2 - 1} \, dx = 0\]</p><p>satisfy \(y(2) = \frac{2}{\sqrt{3}}\).</p><p><strong>STATEMENT-1:</strong> \(y(x) = \sec\left(\sec^{-1} x - \frac{\pi}{6}\right)\)</p><p>and</p><p><strong>STATEMENT-2:</strong> \(y(x)\) is given by</p><p>\[\frac{1}{y} = \frac{2\sqrt{3}}{x} - \sqrt{1 - \frac{1}{x^2}}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(x\sqrt{x^2 - 1}\, dy - y\sqrt{y^2 - 1}\, dx = 0\) with initial condition \(y(2) = \frac{2}{\sqrt{3}}\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Near \(x = 2\) and \(y = \frac{2}{\sqrt{3}}\), both \(x &gt; 1\) and \(y &gt; 1\), so \(\int \frac{du}{u\sqrt{u^2 - 1}} = \sec^{-1} u\) with \(\sec^{-1} u \in \left(0, \frac{\pi}{2}\right)\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\int \frac{du}{u\sqrt{u^2 - 1}} = \sec^{-1} u + C\) for \(u &gt; 1\).<br/>2. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Separate the variables:<br/>\(\frac{dy}{y\sqrt{y^2 - 1}} = \frac{dx}{x\sqrt{x^2 - 1}}\).<br/>Integrate both sides:<br/>\(\sec^{-1} y = \sec^{-1} x + C\).<br/>Apply \(y(2) = \frac{2}{\sqrt{3}}\):<br/>\(\sec^{-1}\left(\frac{2}{\sqrt{3}}\right) = \sec^{-1}(2) + C \implies \frac{\pi}{6} = \frac{\pi}{3} + C \implies C = -\frac{\pi}{6}\).<br/>Thus, \(\sec^{-1} y = \sec^{-1} x - \frac{\pi}{6}\), which gives \(y(x) = \sec\left(\sec^{-1} x - \frac{\pi}{6}\right)\). Hence, the first claim is true.<br/>Now take the reciprocal to express \(\frac{1}{y}\):<br/>\(\frac{1}{y} = \cos\left(\sec^{-1} x - \frac{\pi}{6}\right) = \cos(\sec^{-1} x)\cos\frac{\pi}{6} + \sin(\sec^{-1} x)\sin\frac{\pi}{6}\)<br/>\(= \frac{1}{x} \cdot \frac{\sqrt{3}}{2} + \sqrt{1 - \frac{1}{x^2}} \cdot \frac{1}{2} = \frac{\sqrt{3}}{2x} + \frac{1}{2}\sqrt{1 - \frac{1}{x^2}}\).<br/>This does not match \(\frac{1}{y} = \frac{2\sqrt{3}}{x} - \sqrt{1 - \frac{1}{x^2}}\). Hence, the second claim is false.</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The first claim is true and the second claim is false.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q14 - Second derivative relation of rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f: (-\infty, \infty) \to (-\infty, \infty)\) defined by</p><p>\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2.\]</p><p>Which of the following is true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) for \(x \in \mathbb{R}\), where \(0 &lt; a &lt; 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a^2 - 4 &lt; 0\), the denominator \(x^2 + ax + 1 &gt; 0\) for all \(x \in \mathbb{R}\), so \(f(x)\) is infinitely differentiable on \(\mathbb{R}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quotient rule for differentiation.<br/>2. Product rule for differentiating \(f'(x) = (x^2 - 1) h(x)\) at \(x = \pm 1\): since \(x^2 - 1 = 0\) at \(x = \pm 1\), \(f''(\pm 1) = 2(\pm 1) h(\pm 1)\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite \(f(x) = 1 - \frac{2ax}{x^2 + ax + 1}\) and differentiate:<br/>\(f'(x) = -2a \frac{(x^2 + ax + 1) - x(2x + a)}{(x^2 + ax + 1)^2} = \frac{2a(x^2 - 1)}{(x^2 + ax + 1)^2}\).<br/>Note that \(f'(1) = 0\) and \(f'(-1) = 0\), so \(f'(1)f'(-1) = 0\).<br/>Now let \(h(x) = \frac{2a}{(x^2 + ax + 1)^2}\), so \(f'(x) = (x^2 - 1)h(x)\).<br/>Differentiating gives \(f''(x) = 2x h(x) + (x^2 - 1)h'(x)\).<br/>At \(x = 1\):<br/>\(f''(1) = 2(1) \cdot \frac{2a}{(1 + a + 1)^2} = \frac{4a}{(2 + a)^2} \implies (2 + a)^2 f''(1) = 4a\).<br/>At \(x = -1\):<br/>\(f''(-1) = 2(-1) \cdot \frac{2a}{(1 - a + 1)^2} = -\frac{4a}{(2 - a)^2} \implies (2 - a)^2 f''(-1) = -4a\).<br/>Adding these two equations yields:<br/>\((2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 4a - 4a = 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The identity \((2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 0\) holds for all \(0 &lt; a &lt; 2\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((2 - a)^2 f''(1) - (2 + a)^2 f''(-1) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(1)f'(-1) = (2 - a)^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(1)f'(-1) = -(2 + a)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q15 - Monotonicity and local extremum of rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f: (-\infty, \infty) \to (-\infty, \infty)\) defined by</p><p>\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2.\]</p><p>Which of the following is true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) for \(x \in \mathbb{R}\), with \(0 &lt; a &lt; 2\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function is decreasing where \(f'(x) &lt; 0\) and increasing where \(f'(x) &gt; 0\). By the first derivative test, if \(f'(x)\) changes sign from negative to positive at \(x = c\), then \(f\) has a local minimum at \(x = c\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(f'(x) = \frac{2a(x^2 - 1)}{(x^2 + ax + 1)^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(a &gt; 0\) and \((x^2 + ax + 1)^2 &gt; 0\) for all \(x \in \mathbb{R}\), the sign of \(f'(x)\) is determined by \(x^2 - 1 = (x - 1)(x + 1)\).<br/>For \(x \in (-1, 1)\), \(x^2 - 1 &lt; 0\), so \(f'(x) &lt; 0\). Thus, \(f(x)\) is decreasing on \((-1, 1)\).<br/>For \(x &gt; 1\), \(x^2 - 1 &gt; 0\), so \(f'(x) &gt; 0\). Thus, \(f(x)\) is increasing on \((1, \infty)\).<br/>Since \(f'(x)\) changes sign from negative to positive as \(x\) passes through \(1\), \(f(x)\) has a local minimum at \(x = 1\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Also \(f''(1) = \frac{4a}{(2+a)^2} &gt; 0\), confirming a local minimum at \(x = 1\). Therefore, \(f(x)\) is decreasing on \((-1, 1)\) and has a local minimum at \(x = 1\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) is decreasing on \((-1, 1)\) and has a local minimum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is increasing on \((-1, 1)\) and has a local maximum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is increasing on \((-1, 1)\) but has neither a local maximum nor a local minimum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is decreasing on \((-1, 1)\) but has neither a local maximum nor a local minimum at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2008_Q16 - Sign of derivative of exponential integral</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f: (-\infty, \infty) \to (-\infty, \infty)\) defined by</p><p>\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2.\]</p><p>Let</p><p>\[g(x) = \int_{0}^{e^x} \frac{f'(t)}{1 + t^2} \, dt.\]</p><p>Which of the following is true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) with \(0 &lt; a &lt; 2\), and \(g(x) = \int_{0}^{e^x} \frac{f'(t)}{1 + t^2}\, dt\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(x \in \mathbb{R}\), \(e^x &gt; 0\), and \(e^{2x} &lt; 1\) when \(x &lt; 0\) while \(e^{2x} &gt; 1\) when \(x &gt; 0\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Leibniz rule (Fundamental Theorem of Calculus with chain rule): \(\frac{d}{dx}\int_{0}^{u(x)} h(t)\, dt = h(u(x)) u'(x)\).<br/>2. \(f'(t) = \frac{2a(t^2 - 1)}{(t^2 + at + 1)^2}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(g(x)\) with respect to \(x\):<br/>\(g'(x) = \frac{f'(e^x)}{1 + e^{2x}} \cdot e^x = \frac{2a(e^{2x} - 1)e^x}{(e^{2x} + a e^x + 1)^2 (1 + e^{2x})}\).<br/>Since \(a &gt; 0\), \(e^x &gt; 0\), \((e^{2x} + a e^x + 1)^2 &gt; 0\), and \(1 + e^{2x} &gt; 0\), the sign of \(g'(x)\) is identical to the sign of \(e^{2x} - 1\).<br/>For \(x \in (-\infty, 0)\), \(2x &lt; 0 \implies e^{2x} &lt; 1 \implies e^{2x} - 1 &lt; 0\), so \(g'(x) &lt; 0\).<br/>For \(x \in (0, \infty)\), \(2x &gt; 0 \implies e^{2x} &gt; 1 \implies e^{2x} - 1 &gt; 0\), so \(g'(x) &gt; 0\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(g'(0) = 0\). Thus, \(g'(x)\) is negative on \((-\infty, 0)\) and positive on \((0, \infty)\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g'(x)\) is positive on \((-\infty, 0)\) and negative on \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g'(x)\) is negative on \((-\infty, 0)\) and positive on \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g'(x)\) changes sign on both \((-\infty, 0)\) and \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g'(x)\) does not change sign on \((-\infty, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q41 - Number of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of distinct solutions of the equation</p><p>\[\frac{5}{4}\cos^2 2x + \cos^4 x + \sin^4 x + \cos^6 x + \sin^6 x = 2\]</p><p>in the interval \([0, 2\pi]\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Equation: \(\frac{5}{4}\cos^2 2x + \cos^4 x + \sin^4 x + \cos^6 x + \sin^6 x = 2\), with \(x \in [0, 2\pi]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All trigonometric functions are defined for all real \(x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\cos^4 x + \sin^4 x = 1 - 2\sin^2 x \cos^2 x = 1 - \frac{1}{2}\sin^2 2x\]<br/>\[\cos^6 x + \sin^6 x = 1 - 3\sin^2 x \cos^2 x = 1 - \frac{3}{4}\sin^2 2x\]<br/>\[\cos^2 2x = 1 - \sin^2 2x\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute these identities into the given equation:<br/>\[\frac{5}{4}(1 - \sin^2 2x) + \left(1 - \frac{1}{2}\sin^2 2x\right) + \left(1 - \frac{3}{4}\sin^2 2x\right) = 2\]<br/>Combine the constant terms and the \(\sin^2 2x\) terms:<br/>\[\left(\frac{5}{4} + 1 + 1\right) - \left(\frac{5}{4} + \frac{2}{4} + \frac{3}{4}\right)\sin^2 2x = 2\]<br/>\[\frac{13}{4} - \frac{10}{4}\sin^2 2x = 2 \implies \frac{5}{2}\sin^2 2x = \frac{13}{4} - 2 = \frac{5}{4}\]<br/>\[\sin^2 2x = \frac{1}{2} \implies \sin 2x = \pm \frac{1}{\sqrt{2}}\]<br/>For \(x \in [0, 2\pi]\), we have \(2x \in [0, 4\pi]\). In each interval of length \(2\pi\), \(\sin 2x = \pm \frac{1}{\sqrt{2}}\) has \(4\) solutions: \(2x = \frac{\pi}{4}, \frac{3\pi}{4}, \frac{5\pi}{4}, \frac{7\pi}{4}\) in \([0, 2\pi]\), and \(4\) more in \([2\pi, 4\pi]\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All \(8\) values of \(x\) lie strictly inside \((0, 2\pi)\) and are distinct. The number of distinct solutions is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q42 - Mirror image of parabola in a line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the curve \(C\) be the mirror image of the parabola \(y^2 = 4x\) with respect to the line \(x + y + 4 = 0\). If \(A\) and \(B\) are the points of intersection of \(C\) with the line \(y = -5\), then the distance between \(A\) and \(B\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Original parabola: \(y^2 = 4x\). Mirror line: \(x + y + 4 = 0\). Curve \(C\) is the reflection of the parabola across this line, and \(A, B\) are the intersections of \(C\) with \(y = -5\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian coordinates in the \(x\)-\(y\) plane.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The reflection of a point \((x, y)\) in the line \(x + y + 4 = 0\) is \((x_1, y_1) = (-y - 4, -x - 4)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \((x, y)\) lies on \(C\) if and only if its reflection \((x_1, y_1) = (-y - 4, -x - 4)\) lies on \(y_1^2 = 4x_1\), the equation of curve \(C\) is:<br/>\[(-x - 4)^2 = 4(-y - 4) \implies (x + 4)^2 = -4(y + 4)\]<br/>To find the intersection points \(A\) and \(B\) with the line \(y = -5\), substitute \(y = -5\):<br/>\[(x + 4)^2 = -4(-5 + 4) = 4 \implies x + 4 = \pm 2\]<br/>Thus, \(x = -2\) and \(x = -6\), giving \(A = (-2, -5)\) and \(B = (-6, -5)\).<br/>The distance between \(A\) and \(B\) is:<br/>\[AB = |-2 - (-6)| = 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both points satisfy \((x + 4)^2 = -4(y + 4)\) and \(y = -5\). The distance between \(A\) and \(B\) is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q43 - Minimum coin tosses for at least two heads</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The minimum number of times a fair coin needs to be tossed, so that the probability of getting at least two heads is at least \(0.96\), is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A fair coin is tossed \(n\) times independently, and the probability of obtaining at least \(2\) heads must satisfy \(P(X \ge 2) \ge 0.96\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The number of heads \(X\) follows a Binomial distribution \(B(n, p)\) with \(p = \frac{1}{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[P(X \ge 2) = 1 - P(X = 0) - P(X = 1) = 1 - \frac{\binom{n}{0} + \binom{n}{1}}{2^n} = 1 - \frac{1 + n}{2^n}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We require:<br/>\[1 - \frac{n + 1}{2^n} \ge 0.96 \implies \frac{n + 1}{2^n} \le 0.04 = \frac{1}{25} \implies 2^n \ge 25(n + 1)\]<br/>Testing integer values of \(n\):<br/>- For \(n = 7\): \(2^7 = 128\), while \(25(7 + 1) = 200\) (\(128 &lt; 200\), fails).<br/>- For \(n = 8\): \(2^8 = 256\), while \(25(8 + 1) = 225\) (\(256 \ge 225\), holds).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 8\), \(P(X \ge 2) = 1 - \frac{9}{256} = \frac{247}{256} \approx 0.9648 \ge 0.96\). The minimum number of tosses is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q44 - Queue arrangements of boys and girls</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(n\) be the number of ways in which \(5\) boys and \(5\) girls can stand in a queue in such a way that all the girls stand consecutively in the queue. Let \(m\) be the number of ways in which \(5\) boys and \(5\) girls can stand in a queue in such a way that exactly four girls stand consecutively in the queue. Then the value of \(\frac{m}{n}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(5\) distinct boys and \(5\) distinct girls stand in a queue. \(n\) is the number of ways all \(5\) girls stand consecutively; \(m\) is the number of ways exactly \(4\) girls stand consecutively.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(10\) individuals are distinct.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental principle of counting, permutations, and the gap method.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(n\): Treat all \(5\) girls as a single block. Together with the \(5\) boys, there are \(6\) units to arrange in \(6!\) ways, and the \(5\) girls can arrange among themselves in \(5!\) ways:<br/>\[n = 6! \times 5! = 6 \times (5!)^2\]<br/>2. For \(m\): First arrange the \(5\) boys in \(5!\) ways, creating \(6\) gaps (including the two ends). Choose \(4\) girls out of \(5\) to form the consecutive block in \(\binom{5}{4}\) ways, and arrange them within the block in \(4!\) ways. The remaining \(1\) girl and the \(4\)-girl block must be placed in \(2\) distinct gaps out of the \(6\) gaps (so that all \(5\) girls are not together), which can be done in \(\binom{6}{2} \times 2!\) ways:<br/>\[m = 5! \times \binom{5}{4} \times 4! \times \binom{6}{2} \times 2! = 5! \times 5! \times 15 \times 2 = 30 \times (5!)^2\]<br/>Taking the ratio:<br/>\[\frac{m}{n} = \frac{30 \times (5!)^2}{6 \times (5!)^2} = 5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The ratio \(\frac{m}{n}\) is \(5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q45 - Normals of parabola tangent to circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the normals of the parabola \(y^2 = 4x\) drawn at the end points of its latus rectum are tangents to the circle \((x - 3)^2 + (y + 2)^2 = r^2\), then the value of \(r^2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola: \(y^2 = 4x\) (so \(a = 1\)). Circle: \((x - 3)^2 + (y + 2)^2 = r^2\), which has centre \((3, -2)\) and radius \(r\). Normals at the endpoints of the latus rectum are tangent to this circle.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Cartesian coordinates.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(y^2 = 4ax\), the endpoints of the latus rectum are \((a, \pm 2a)\), and the normal at \((at^2, 2at)\) is \(y + tx = 2at + at^3\).<br/>The perpendicular distance from \((x_0, y_0)\) to \(Ax + By + C = 0\) is \(d = \frac{|Ax_0 + By_0 + C|}{\sqrt{A^2 + B^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(y^2 = 4x\), \(a = 1\), so the endpoints of the latus rectum correspond to \(t = 1\) and \(t = -1\), i.e., \((1, 2)\) and \((1, -2)\).<br/>The normals at these points are:<br/>- At \(t = 1\): \(y + x = 2 + 1 \implies x + y - 3 = 0\).<br/>- At \(t = -1\): \(y - x = -2 - 1 \implies x - y - 3 = 0\).<br/>Since these lines are tangent to the circle centred at \((3, -2)\), the radius \(r\) equals the perpendicular distance from \((3, -2)\) to either normal:<br/>\[r = \frac{|3 + (-2) - 3|}{\sqrt{1^2 + 1^2}} = \frac{|-2|}{\sqrt{2}} = \sqrt{2}\]<br/>(Checking the second normal: \(\frac{|3 - (-2) - 3|}{\sqrt{2}} = \frac{2}{\sqrt{2}} = \sqrt{2}\), which is identical.)<br/>Therefore, \(r^2 = (\sqrt{2})^2 = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(r^2\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q46 - Definite integral with greatest integer function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be a function defined by \(f(x) = \begin{cases} [x], &amp; x \le 2 \\ 0, &amp; x &gt; 2 \end{cases}\), where \([x]\) is the greatest integer less than or equal to \(x\). If \(I = \int_{-1}^{2} \frac{x f(x^2)}{2 + f(x + 1)}\,dx\), then the value of \((4I - 1)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = [x]\) for \(x \le 2\), and \(f(x) = 0\) for \(x &gt; 2\). We need \((4I - 1)\), where \(I = \int_{-1}^{2} \frac{x f(x^2)}{2 + f(x + 1)}\,dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A finite number of isolated discontinuities do not affect the value of the Riemann integral.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Split the integration interval \([-1, 2]\) at points where \(x^2\) or \(x + 1\) crosses integer values.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate \(f(x^2)\) on \([-1, 2]\):<br/>- For \(x \in (-1, 1)\): \(0 \le x^2 &lt; 1 \implies f(x^2) = [x^2] = 0\).<br/>- For \(x \in [1, \sqrt{2})\): \(1 \le x^2 &lt; 2 \implies f(x^2) = [x^2] = 1\).<br/>- For \(x \in (\sqrt{2}, 2]\): \(x^2 &gt; 2 \implies f(x^2) = 0\).<br/><br/>Thus, the integrand is non-zero only on \((1, \sqrt{2})\). For \(x \in (1, \sqrt{2})\), we have \(x + 1 \in (2, \sqrt{2} + 1)\), so \(x + 1 &gt; 2\) and \(f(x + 1) = 0\).<br/>Therefore:<br/>\[I = \int_{1}^{\sqrt{2}} \frac{x \cdot 1}{2 + 0}\,dx = \frac{1}{2}\left[\frac{x^2}{2}\right]_{1}^{\sqrt{2}} = \frac{1}{4}\left((\sqrt{2})^2 - 1^2\right) = \frac{1}{4}(2 - 1) = \frac{1}{4}\]<br/>Hence:<br/>\[4I - 1 = 4\left(\frac{1}{4}\right) - 1 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The denominator \(2 + f(x + 1)\) is never zero on \([-1, 2]\) since \(f(x + 1) \in \{0, 1, 2\}\). The value of \((4I - 1)\) is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q47 - Minimum material volume of cylindrical container</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A cylindrical container is to be made from certain solid material with the following constraints: It has a fixed inner volume of \(V\text{ mm}^3\), has a \(2\text{ mm}\) thick solid wall and is open at the top. The bottom of the container is a solid circular disc of thickness \(2\text{ mm}\) and is of radius equal to the outer radius of the container.</p><p>If the volume of the material used to make the container is minimum when the inner radius of the container is \(10\text{ mm}\), then the value of \(\frac{V}{250\pi}\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Inner volume \(V\) is fixed. Wall thickness \(t = 2\text{ mm}\), bottom disc thickness \(2\text{ mm}\), open at the top. Volume of material is minimum when inner radius \(r = 10\text{ mm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(r\) be the inner radius and \(h\) be the inner height (in \(\text{mm}\)). Outer radius is \(r + 2\), and outer height is \(h + 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inner volume: \(V = \pi r^2 h \implies h = \frac{V}{\pi r^2}\).<br/>Material volume: \(V_{\text{mat}} = \pi (r + 2)^2 (h + 2) - V\).<br/>At minimum \(V_{\text{mat}}\), \(\frac{dV_{\text{mat}}}{dr} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Express \(V_{\text{mat}}\) as a function of \(r\):<br/>\[V_{\text{mat}}(r) = \pi (r + 2)^2 \left(\frac{V}{\pi r^2} + 2\right) - V = V\left(1 + \frac{2}{r}\right)^2 + 2\pi (r + 2)^2 - V\]<br/>Differentiate with respect to \(r\) and set to \(0\):<br/>\[\frac{dV_{\text{mat}}}{dr} = 2V\left(1 + \frac{2}{r}\right)\left(-\frac{2}{r^2}\right) + 4\pi (r + 2) = 0\]<br/>Substitute \(r = 10\text{ mm}\):<br/>\[2V\left(1 + \frac{2}{10}\right)\left(-\frac{2}{100}\right) + 4\pi (12) = 0\]<br/>\[2V\left(\frac{12}{10}\right)\left(\frac{2}{100}\right) = 48\pi \implies \frac{48V}{1000} = 48\pi \implies V = 1000\pi\text{ mm}^3\]<br/>Therefore:<br/>\[\frac{V}{250\pi} = \frac{1000\pi}{250\pi} = 4\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(r = 10\text{ mm}\), \(\frac{d^2 V_{\text{mat}}}{dr^2} &gt; 0\), confirming a minimum. The value of \(\frac{V}{250\pi}\) is \(4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION1_Q48 - Leibniz rule and area under curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(F(x) = \int_{x}^{x^2 + \frac{\pi}{6}} 2\cos^2 t\,dt\) for all \(x \in \mathbb{R}\) and \(f: \left[0, \frac{1}{2}\right] \to [0, \infty)\) be a continuous function. For \(a \in \left[0, \frac{1}{2}\right]\), if \(F'(a) + 2\) is the area of the region bounded by \(x = 0\), \(y = 0\), \(y = f(x)\) and \(x = a\), then \(f(0)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(F(x) = \int_{x}^{x^2 + \frac{\pi}{6}} 2\cos^2 t\,dt\), and \(f: \left[0, \frac{1}{2}\right] \to [0, \infty)\) is continuous. For \(a \in \left[0, \frac{1}{2}\right]\), \(\int_0^a f(x)\,dx = F'(a) + 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f(x) \ge 0\), the area bounded by \(y = f(x)\), the \(x\)-axis, \(x = 0\), and \(x = a\) is \(\int_0^a f(x)\,dx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Leibniz integral rule: \(\frac{d}{dx}\int_{g(x)}^{h(x)} \phi(t)\,dt = \phi(h(x))h'(x) - \phi(g(x))g'(x)\).<br/>Fundamental Theorem of Calculus: \(\frac{d}{da}\int_0^a f(x)\,dx = f(a)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(F(x)\) using the Leibniz rule:<br/>\[F'(x) = 2\cos^2\left(x^2 + \frac{\pi}{6}\right)(2x) - 2\cos^2(x)(1) = 4x\cos^2\left(x^2 + \frac{\pi}{6}\right) - 2\cos^2 x\]<br/>Given \(\int_0^a f(x)\,dx = F'(a) + 2\), differentiate both sides with respect to \(a\):<br/>\[f(a) = F''(a)\]<br/>Compute \(F''(x)\):<br/>\[F''(x) = 4\cos^2\left(x^2 + \frac{\pi}{6}\right) + 4x \frac{d}{dx}\left[\cos^2\left(x^2 + \frac{\pi}{6}\right)\right] + 4\cos x \sin x\]<br/>Evaluate at \(a = 0\):<br/>\[f(0) = F''(0) = 4\cos^2\left(\frac{\pi}{6}\right) + 0 + 0 = 4\left(\frac{\sqrt{3}}{2}\right)^2 = 4\left(\frac{3}{4}\right) = 3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(a = 0\), \(F'(0) + 2 = -2\cos^2(0) + 2 = 0\), which matches the zero area \(\int_0^0 f(x)\,dx = 0\). Thus, \(f(0) = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q49 - Skew-symmetric matrix combinations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) and \(Y\) be two arbitrary, \(3 \times 3\), non-zero, skew-symmetric matrices and \(Z\) be an arbitrary \(3 \times 3\), non-zero, symmetric matrix. Then which of the following matrices is (are) skew symmetric?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A matrix \(A\) is skew-symmetric if \(A^T = -A\) and symmetric if \(A^T = A\). For any matrices \(A, B\), \((AB)^T = B^T A^T\) and \((A^k)^T = (A^T)^k\).</p>
+<p><strong>Step 2: Evaluation of Each Expression</strong><br/>Given \(X^T = -X\), \(Y^T = -Y\), and \(Z^T = Z\):<br/>1. \((Y^3 Z^4 - Z^4 Y^3)^T = (Z^4)^T (Y^3)^T - (Y^3)^T (Z^4)^T = Z^4(-Y^3) - (-Y^3)Z^4 = Y^3 Z^4 - Z^4 Y^3\) (symmetric).<br/>2. \((X^{44} + Y^{44})^T = (-X)^{44} + (-Y)^{44} = X^{44} + Y^{44}\) (symmetric).<br/>3. \((X^4 Z^3 - Z^3 X^4)^T = (Z^3)^T (X^4)^T - (X^4)^T (Z^3)^T = Z^3 X^4 - X^4 Z^3 = -(X^4 Z^3 - Z^3 X^4)\) (skew-symmetric).<br/>4. \((X^{23} + Y^{23})^T = (-X)^{23} + (-Y)^{23} = -X^{23} - Y^{23} = -(X^{23} + Y^{23})\) (skew-symmetric).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The skew-symmetric matrices are \(X^4 Z^3 - Z^3 X^4\) and \(X^{23} + Y^{23}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(Y^3 Z^4 - Z^4 Y^3\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(X^{44} + Y^{44}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(X^4 Z^3 - Z^3 X^4\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(X^{23} + Y^{23}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q50 - Determinant equation in alpha</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following values of \(\alpha\) satisfy the equation</p><p>\[\begin{vmatrix} (1+\alpha)^2 &amp; (1+2\alpha)^2 &amp; (1+3\alpha)^2 \\ (2+\alpha)^2 &amp; (2+2\alpha)^2 &amp; (2+3\alpha)^2 \\ (3+\alpha)^2 &amp; (3+2\alpha)^2 &amp; (3+3\alpha)^2 \end{vmatrix} = -648\alpha?\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(3 \times 3\) determinant whose \((i, j)\)-th entry is \((i + j\alpha)^2\) equals \(-648\alpha\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\alpha\) is a real number.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Elementary row and column operations leave the value of a determinant unchanged.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Apply \(R_2 \to R_2 - R_1\) and \(R_3 \to R_3 - R_2\):<br/>\[D = \begin{vmatrix} (1+\alpha)^2 &amp; (1+2\alpha)^2 &amp; (1+3\alpha)^2 \\ 3 + 2\alpha &amp; 3 + 4\alpha &amp; 3 + 6\alpha \\ 5 + 2\alpha &amp; 5 + 4\alpha &amp; 5 + 6\alpha \end{vmatrix}\]<br/>Now apply \(R_3 \to R_3 - R_2\):<br/>\[D = \begin{vmatrix} (1+\alpha)^2 &amp; (1+2\alpha)^2 &amp; (1+3\alpha)^2 \\ 3 + 2\alpha &amp; 3 + 4\alpha &amp; 3 + 6\alpha \\ 2 &amp; 2 &amp; 2 \end{vmatrix}\]<br/>Apply \(C_2 \to C_2 - C_1\) and \(C_3 \to C_3 - C_2\):<br/>\[D = \begin{vmatrix} (1+\alpha)^2 &amp; 2\alpha + 3\alpha^2 &amp; 2\alpha + 5\alpha^2 \\ 3 + 2\alpha &amp; 2\alpha &amp; 2\alpha \\ 2 &amp; 0 &amp; 0 \end{vmatrix}\]<br/>Expanding along the third row:<br/>\[D = 2\left[(2\alpha + 3\alpha^2)(2\alpha) - 2\alpha(2\alpha + 5\alpha^2)\right] = 2(4\alpha^2 + 6\alpha^3 - 4\alpha^2 - 10\alpha^3) = -8\alpha^3\]<br/>Equating to \(-648\alpha\):<br/>\[-8\alpha^3 = -648\alpha \implies 8\alpha(\alpha^2 - 81) = 0 \implies \alpha = 0, 9, -9\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Among the given choices, \(\alpha = 9\) and \(\alpha = -9\) satisfy the equation.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(-4\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(9\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-9\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q51 - Plane passing through intersection of two planes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In \(\mathbb{R}^3\), consider the planes \(P_1: y = 0\) and \(P_2: x + z = 1\). Let \(P_3\) be a plane, different from \(P_1\) and \(P_2\), which passes through the intersection of \(P_1\) and \(P_2\). If the distance of the point \((0, 1, 0)\) from \(P_3\) is \(1\) and the distance of a point \((\alpha, \beta, \gamma)\) from \(P_3\) is \(2\), then which of the following relations is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Planes \(P_1: y = 0\) and \(P_2: x + z - 1 = 0\). Plane \(P_3\) passes through \(P_1 \cap P_2\) and is distinct from \(P_1\) and \(P_2\). Distance of \((0, 1, 0)\) from \(P_3\) is \(1\), and distance of \((\alpha, \beta, \gamma)\) from \(P_3\) is \(2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(P_3 \ne P_1\) and \(P_3 \ne P_2\), \(P_3\) can be written as \(P_2 + \lambda P_1 = 0\) with \(\lambda \ne 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance from \((x_0, y_0, z_0)\) to \(ax + by + cz + d = 0\) is \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equation of \(P_3\):<br/>\[(x + z - 1) + \lambda y = 0 \implies x + \lambda y + z - 1 = 0\]<br/>Using the distance condition for \((0, 1, 0)\):<br/>\[\frac{|0 + \lambda(1) + 0 - 1|}{\sqrt{1^2 + \lambda^2 + 1^2}} = 1 \implies |\lambda - 1| = \sqrt{\lambda^2 + 2}\]<br/>Squaring both sides:<br/>\[\lambda^2 - 2\lambda + 1 = \lambda^2 + 2 \implies -2\lambda = 1 \implies \lambda = -\frac{1}{2}\]<br/>Substituting \(\lambda = -\frac{1}{2}\) gives \(P_3\):<br/>\[x - \frac{1}{2}y + z - 1 = 0 \implies 2x - y + 2z - 2 = 0\]<br/>Now, the distance of \((\alpha, \beta, \gamma)\) from \(P_3\) is \(2\):<br/>\[\frac{|2\alpha - \beta + 2\gamma - 2|}{\sqrt{2^2 + (-1)^2 + 2^2}} = 2 \implies \frac{|2\alpha - \beta + 2\gamma - 2|}{3} = 2 \implies |2\alpha - \beta + 2\gamma - 2| = 6\]<br/>This yields two linear relations:<br/>\[2\alpha - \beta + 2\gamma - 2 = 6 \implies 2\alpha - \beta + 2\gamma - 8 = 0\]<br/>\[2\alpha - \beta + 2\gamma - 2 = -6 \implies 2\alpha - \beta + 2\gamma + 4 = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The valid relations are \(2\alpha - \beta + 2\gamma + 4 = 0\) and \(2\alpha - \beta + 2\gamma - 8 = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(2\alpha + \beta + 2\gamma + 2 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\alpha - \beta + 2\gamma + 4 = 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(2\alpha + \beta - 2\gamma - 10 = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\alpha - \beta + 2\gamma - 8 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q52 - Locus of feet of perpendiculars from line to plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In \(\mathbb{R}^3\), let \(L\) be a straight line passing through the origin. Suppose that all the points on \(L\) are at a constant distance from the two planes \(P_1: x + 2y - z + 1 = 0\) and \(P_2: 2x - y + z - 1 = 0\). Let \(M\) be the locus of the feet of the perpendiculars drawn from the points on \(L\) to the plane \(P_1\). Which of the following points lie(s) on \(M\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L\) passes through \((0, 0, 0)\) and is at a constant distance from \(P_1: x + 2y - z + 1 = 0\) and \(P_2: 2x - y + z - 1 = 0\). \(M\) is the orthogonal projection of \(L\) onto \(P_1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line at a constant distance from two non-parallel planes must be parallel to both planes, i.e., parallel to their line of intersection.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Direction vector of \(L\): \(\vec{d} = \vec{n}_1 \times \vec{n}_2\).<br/>Foot of the perpendicular from \((x_1, y_1, z_1)\) to \(ax + by + cz + d = 0\) is given by \(\frac{x - x_1}{a} = \frac{y - y_1}{b} = \frac{z - z_1}{c} = -\frac{ax_1 + by_1 + cz_1 + d}{a^2 + b^2 + c^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>With \(\vec{n}_1 = (1, 2, -1)\) and \(\vec{n}_2 = (2, -1, 1)\):<br/>\[\vec{d} = \vec{n}_1 \times \vec{n}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 2 &amp; -1 \\ 2 &amp; -1 &amp; 1 \end{vmatrix} = (1, -3, -5)\]<br/>Any point on \(L\) has the form \((t, -3t, -5t)\) for \(t \in \mathbb{R}\). Its foot of perpendicular \((x, y, z)\) on \(P_1\) satisfies:<br/>\[\frac{x - t}{1} = \frac{y + 3t}{2} = \frac{z + 5t}{-1} = -\frac{t + 2(-3t) - (-5t) + 1}{1^2 + 2^2 + (-1)^2} = -\frac{1}{6}\]<br/>Thus, the parametric equations of \(M\) are:<br/>\[x = t - \frac{1}{6}, \quad y = -3t - \frac{1}{3}, \quad z = -5t + \frac{1}{6}\]<br/>Testing the candidate points:<br/>- For \(t = 0\): \((x, y, z) = \left(-\frac{1}{6}, -\frac{1}{3}, \frac{1}{6}\right)\).<br/>- For \(t = \frac{1}{6}\): \((x, y, z) = \left(0, -\frac{5}{6}, -\frac{2}{3}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\left(0, -\frac{5}{6}, -\frac{2}{3}\right)\) and \(\left(-\frac{1}{6}, -\frac{1}{3}, \frac{1}{6}\right)\) satisfy \(P_1\) and lie on \(M\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(0, -\frac{5}{6}, -\frac{2}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\left(-\frac{1}{6}, -\frac{1}{3}, \frac{1}{6}\right)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left(-\frac{5}{6}, 0, \frac{1}{6}\right)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left(-\frac{1}{3}, 0, \frac{2}{3}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q53 - Circle on focal chord or diameter of parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) and \(Q\) be distinct points on the parabola \(y^2 = 2x\) such that a circle with \(PQ\) as diameter passes through the vertex \(O\) of the parabola. If \(P\) lies in the first quadrant and the area of the triangle \(\Delta OPQ\) is \(3\sqrt{2}\), then which of the following is (are) the coordinates of \(P\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola: \(y^2 = 2x\) (so \(4a = 2 \implies a = \frac{1}{2}\)), vertex \(O(0, 0)\). Circle with \(PQ\) as diameter passes through \(O\), \(P\) is in the first quadrant, and \(\text{Area}(\Delta OPQ) = 3\sqrt{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Parametrize points on \(y^2 = 2x\) as \(P\left(\frac{t_1^2}{2}, t_1\right)\) with \(t_1 &gt; 0\) and \(Q\left(\frac{t_2^2}{2}, t_2\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(O\) lies on the circle with diameter \(PQ\), \(\angle POQ = 90^\circ\), so \(m_{OP} \cdot m_{OQ} = -1\).<br/>Area of right triangle \(\Delta OPQ\): \(\frac{1}{2} |x_1 y_2 - x_2 y_1|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From perpendicularity \(OP \perp OQ\):<br/>\[\left(\frac{t_1}{t_1^2/2}\right)\left(\frac{t_2}{t_2^2/2}\right) = -1 \implies \frac{4}{t_1 t_2} = -1 \implies t_1 t_2 = -4\]<br/>Area of \(\Delta OPQ\):<br/>\[\text{Area} = \frac{1}{2}\left|\frac{t_1^2}{2}t_2 - \frac{t_2^2}{2}t_1\right| = \frac{1}{4}|t_1 t_2 (t_1 - t_2)| = \frac{1}{4}(4)|t_1 - t_2| = |t_1 - t_2|\]<br/>Given \(\text{Area} = 3\sqrt{2}\), and since \(t_1 &gt; 0\) and \(t_2 = -\frac{4}{t_1} &lt; 0\):<br/>\[t_1 + \frac{4}{t_1} = 3\sqrt{2} \implies t_1^2 - 3\sqrt{2}\,t_1 + 4 = 0\]<br/>Factoring:<br/>\[(t_1 - \sqrt{2})(t_1 - 2\sqrt{2}) = 0 \implies t_1 = \sqrt{2} \text{ or } t_1 = 2\sqrt{2}\]<br/>Corresponding coordinates of \(P = \left(\frac{t_1^2}{2}, t_1\right)\):<br/>- For \(t_1 = \sqrt{2}\): \(P = (1, \sqrt{2})\).<br/>- For \(t_1 = 2\sqrt{2}\): \(P = (4, 2\sqrt{2})\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \((4, 2\sqrt{2})\) and \((1, \sqrt{2})\) lie in the first quadrant on \(y^2 = 2x\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((4, 2\sqrt{2})\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((9, 3\sqrt{2})\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left(\frac{1}{4}, \frac{1}{\sqrt{2}}\right)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((1, \sqrt{2})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q54 - Linear differential equation and critical points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(y(x)\) be a solution of the differential equation \((1 + e^x)y' + y e^x = 1\). If \(y(0) = 2\), then which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \((1 + e^x)y' + ye^x = 1\), with initial condition \(y(0) = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(y(x)\) is differentiable for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Product rule: \(\frac{d}{dx}\left[y(1 + e^x)\right] = (1 + e^x)y' + ye^x\).<br/>Intermediate Value Theorem (IVT) for continuous functions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the differential equation as:<br/>\[\frac{d}{dx}\left[y(1 + e^x)\right] = 1\]<br/>Integrating both sides:<br/>\[y(1 + e^x) = x + C\]<br/>Using \(y(0) = 2\):<br/>\[2(1 + e^0) = 0 + C \implies C = 4\]<br/>Thus, the particular solution is:<br/>\[y(x) = \frac{x + 4}{1 + e^x}\]<br/>Evaluating \(y(-4)\) and \(y(-2)\):<br/>\[y(-4) = \frac{-4 + 4}{1 + e^{-4}} = 0, \quad y(-2) = \frac{-2 + 4}{1 + e^{-2}} = \frac{2}{1 + e^{-2}} \ne 0\]<br/>Now differentiate \(y(x)\) to check for critical points:<br/>\[y'(x) = \frac{(1 + e^x) - (x + 4)e^x}{(1 + e^x)^2} = \frac{1 - (x + 3)e^x}{(1 + e^x)^2}\]<br/>Let \(h(x) = 1 - (x + 3)e^x\). Evaluating at the endpoints of \((-1, 0)\):<br/>\[h(-1) = 1 - 2e^{-1} = 1 - \frac{2}{e} &gt; 0, \quad h(0) = 1 - 3 = -2 &lt; 0\]<br/>By the Intermediate Value Theorem, there exists at least one \(c \in (-1, 0)\) such that \(h(c) = 0\), i.e., \(y'(c) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(y(-4) = 0\) and \(y(x)\) has a critical point in \((-1, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y(-4) = 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(y(-2) = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(y(x)\) has a critical point in the interval \((-1, 0)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(y(x)\) has no critical point in the interval \((-1, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q55 - Differential equation of circles centred on y=x</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the family of all circles whose centers lie on the straight line \(y = x\). If this family of circles is represented by the differential equation \(Py'' + Qy' + 1 = 0\), where \(P, Q\) are functions of \(x, y\) and \(y'\) (here \(y' = \frac{dy}{dx}\), \(y'' = \frac{d^2y}{dx^2}\)), then which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Family of circles with centres on \(y = x\), represented by \(Py'' + Qy' + 1 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the centre be \((a, a)\) and radius be \(r\), where \(a\) and \(r\) are arbitrary constants.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Equation of circle: \((x - a)^2 + (y - a)^2 = r^2\). Eliminate the two arbitrary constants \(a\) and \(r\) by differentiating twice.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \((x - a)^2 + (y - a)^2 = r^2\) with respect to \(x\):<br/>\[2(x - a) + 2(y - a)y' = 0 \implies (x - a) + (y - a)y' = 0 \implies a = \frac{x + yy'}{1 + y'}\]<br/>Differentiating again with respect to \(x\):<br/>\[1 + (y')^2 + (y - a)y'' = 0\]<br/>Compute \(y - a\):<br/>\[y - a = y - \frac{x + yy'}{1 + y'} = \frac{y + yy' - x - yy'}{1 + y'} = \frac{y - x}{1 + y'}\]<br/>Substitute \(y - a\) into the second-order equation:<br/>\[1 + (y')^2 + \left(\frac{y - x}{1 + y'}\right)y'' = 0\]<br/>Multiply through by \((1 + y')\):<br/>\[(y - x)y'' + (1 + y')\left(1 + (y')^2\right) = 0\]<br/>\[(y - x)y'' + \left(1 + y' + (y')^2\right)y' + 1 = 0\]<br/>Comparing with \(Py'' + Qy' + 1 = 0\):<br/>\[P = y - x, \quad Q = 1 + y' + (y')^2\]<br/>Therefore:<br/>\[P + Q = (y - x) + 1 + y' + (y')^2 = 1 - x + y + y' + (y')^2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(P = y - x\) and \(P + Q = 1 - x + y + y' + (y')^2\) are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P = y + x\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P = y - x\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P + Q = 1 - x + y + y' + (y')^2\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(P - Q = x + y - y' - (y')^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2015_SECTION2_Q56 - Differentiability of composite functions at origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(g: \mathbb{R} \to \mathbb{R}\) be a differentiable function with \(g(0) = 0\), \(g'(0) = 0\) and \(g'(1) \ne 0\). Let</p><p>\[f(x) = \begin{cases} \frac{x}{|x|} g(x), &amp; x \ne 0 \\ 0, &amp; x = 0 \end{cases}\]</p><p>and \(h(x) = e^{|x|}\) for all \(x \in \mathbb{R}\). Let \((f \circ h)(x)\) denote \(f(h(x))\) and \((h \circ f)(x)\) denote \(h(f(x))\). Then which of the following is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g: \mathbb{R} \to \mathbb{R}\) is differentiable with \(g(0) = 0\), \(g'(0) = 0\), and \(g'(1) \ne 0\). \(f(x) = \frac{x}{|x|}g(x)\) for \(x \ne 0\) and \(f(0) = 0\); \(h(x) = e^{|x|}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function \(\phi\) is differentiable at \(x = 0\) if and only if the left-hand derivative (LHD) and right-hand derivative (RHD) at \(0\) exist and are equal.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\text{RHD at } 0 = \lim_{x \to 0^+} \frac{\phi(x) - \phi(0)}{x}, \quad \text{LHD at } 0 = \lim_{x \to 0^-} \frac{\phi(x) - \phi(0)}{x}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Differentiability of \(f\) at \(x = 0\):<br/>\[\lim_{x \to 0^+} \frac{f(x) - 0}{x} = \lim_{x \to 0^+} \frac{g(x)}{x} = g'(0) = 0\]<br/>\[\lim_{x \to 0^-} \frac{f(x) - 0}{x} = \lim_{x \to 0^-} \frac{-g(x)}{x} = -g'(0) = 0\]<br/>Since \(\text{LHD} = \text{RHD} = 0\), \(f\) is differentiable at \(x = 0\).<br/><br/>2. Differentiability of \(h(x) = e^{|x|}\) at \(x = 0\):<br/>\[\lim_{x \to 0^+} \frac{e^x - 1}{x} = 1, \quad \lim_{x \to 0^-} \frac{e^{-x} - 1}{x} = -1\]<br/>Since \(1 \ne -1\), \(h\) is not differentiable at \(x = 0\).<br/><br/>3. Differentiability of \((f \circ h)(x) = f(e^{|x|})\) at \(x = 0\):<br/>Since \(e^{|x|} \ge 1 &gt; 0\), \((f \circ h)(x) = g(e^{|x|})\).<br/>\[\text{RHD at } 0 = \lim_{x \to 0^+} \frac{g(e^x) - g(1)}{x} = g'(1), \quad \text{LHD at } 0 = \lim_{x \to 0^-} \frac{g(e^{-x}) - g(1)}{x} = -g'(1)\]<br/>Since \(g'(1) \ne 0\), \(\text{RHD} \ne \text{LHD}\), so \(f \circ h\) is not differentiable at \(x = 0\).<br/><br/>4. Differentiability of \((h \circ f)(x) = e^{|f(x)|} = e^{|g(x)|}\) at \(x = 0\):<br/>\[(h \circ f)(0) = e^{|f(0)|} = e^0 = 1\]<br/>\[\lim_{x \to 0} \frac{e^{|g(x)|} - 1}{x} = \lim_{x \to 0} \left(\frac{e^{|g(x)|} - 1}{|g(x)|}\right)\left(\frac{|g(x)|}{x}\right) = 1 \cdot 0 = 0\]<br/>(If \(g(x) = 0\) near \(0\), the quotient is identically \(0\).) Hence both RHD and LHD equal \(0\), so \(h \circ f\) is differentiable at \(x = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>\(f\) and \(h \circ f\) are differentiable at \(x = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f\) is differentiable at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(h\) is differentiable at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(f \circ h\) is differentiable at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(h \circ f\) is differentiable at \(x = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2015</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

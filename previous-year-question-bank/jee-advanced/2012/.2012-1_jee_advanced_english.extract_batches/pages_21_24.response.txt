@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONI_Q48 - Indefinite integral with sec and tan</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The integral \(\int \frac{\sec^2 x}{(\sec x + \tan x)^{3/2}} \, dx\) equals (for some arbitrary constant \(K\))</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Issue Identification</strong><br/>In the supplied source text, the integrand has \((\sec x + \tan x)^{3/2}\) in the denominator, whereas all four original options contain \(\frac{1}{(\sec x + \tan x)^{1/2}}\) multiplied by \(\frac{1}{11} \pm \frac{1}{7}(\sec x + \tan x)^2\). Evaluating \(\int \frac{\sec^2 x}{(\sec x + \tan x)^{3/2}} \, dx\) via \(t = \sec x + \tan x\) yields \(\frac{1}{2}\int (t^{-3/2} + t^{-7/2}) \, dt = -t^{-1/2} - \frac{1}{5}t^{-5/2} + K\), which does not match any of the supplied choices (the fractions \(\frac{1}{11}\) and \(\frac{1}{7}\) correspond to an integrand denominator of \((\sec x + \tan x)^{9/2}\) and a prefactor of \((\sec x + \tan x)^{-11/2}\)).</p><p><strong>Step 2: Placeholder Notice</strong><br/>Because the source OCR text of the question stem and options appears inconsistent and cannot be verified without the original page image, the temporary editorial choice ("This question requires manual review; its text, options, or answer may be unclear.") has been added as a placeholder and marked as hidden for manual review.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{1}{(\sec x + \tan x)^{1/2}} \left\{ \frac{1}{11} - \frac{1}{7} (\sec x + \tan x)^2 \right\} + K\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{1}{(\sec x + \tan x)^{1/2}} \left\{ \frac{1}{11} - \frac{1}{7} (\sec x + \tan x)^2 \right\} + K\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{1}{(\sec x + \tan x)^{1/2}} \left\{ \frac{1}{11} + \frac{1}{7} (\sec x + \tan x)^2 \right\} + K\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{1}{(\sec x + \tan x)^{1/2}} \left\{ \frac{1}{11} + \frac{1}{7} (\sec x + \tan x)^2 \right\} + K\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONI_Q49 - Distance between line-plane intersection and perpendicular foot</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The point \(P\) is the intersection of the straight line joining the points \(Q(2, 3, 5)\) and \(R(1, -1, 4)\) with the plane \(5x - 4y - z = 1\). If \(S\) is the foot of the perpendicular drawn from the point \(T(2, 1, 4)\) to \(QR\), then the length of the line segment \(PS\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points on the line: \(Q(2, 3, 5)\) and \(R(1, -1, 4)\).<br/>Plane: \(5x - 4y - z = 1\).<br/>\(P\) is the intersection of line \(QR\) with the plane.<br/>\(S\) is the foot of the perpendicular from \(T(2, 1, 4)\) to line \(QR\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Parametrise any point on line \(QR\) as \(Q + t\,\vec{v}\), where \(\vec{v} = R - Q = (-1, -4, -1)\) (or equivalently, using \(\vec{d} = (1, 4, 1)\) with parameter \(t\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parametric equation of line \(QR\): \((x, y, z) = (2 + t, 3 + 4t, 5 + t)\).<br/>2. Condition for \(TS \perp QR\): \(\vec{TS} \cdot \vec{d} = 0\).<br/>3. Distance between two points on the line with parameters \(t_P\) and \(t_S\): \(PS = |t_P - t_S| \|\vec{d}\|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Find \(t_P\) for point \(P\) by substituting the line into the plane equation:<br/>\[5(2 + t_P) - 4(3 + 4t_P) - (5 + t_P) = 1\]<br/>\[10 + 5t_P - 12 - 16t_P - 5 - t_P = 1 \implies -7 - 12t_P = 1 \implies t_P = -\frac{8}{12} = -\frac{2}{3}\]<br/>2. Find \(t_S\) for point \(S\) using \(\vec{TS} \cdot \vec{d} = 0\), where \(\vec{TS} = (2 + t_S - 2, 3 + 4t_S - 1, 5 + t_S - 4) = (t_S, 2 + 4t_S, 1 + t_S)\):<br/>\[1(t_S) + 4(2 + 4t_S) + 1(1 + t_S) = 0\]<br/>\[18t_S + 9 = 0 \implies t_S = -\frac{1}{2}\]<br/>3. Compute the distance \(PS\):<br/>\[PS = |t_P - t_S| \sqrt{1^2 + 4^2 + 1^2} = \left|-\frac{2}{3} - \left(-\frac{1}{2}\right)\right|\sqrt{18} = \frac{1}{6}(3\sqrt{2}) = \frac{1}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The length \(PS\) is positive and equals \(\frac{1}{\sqrt{2}}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{1}{\sqrt{2}}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2\sqrt{2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONI_Q50 - Locus of mid-point of chord of contact</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The locus of the mid-point of the chord of contact of tangents drawn from points lying on the straight line \(4x - 5y = 20\) to the circle \(x^2 + y^2 = 9\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle: \(x^2 + y^2 = 9\).<br/>Line on which external points lie: \(4x - 5y = 20\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P(x_1, y_1)\) be an arbitrary point on the line \(4x - 5y = 20\) (outside the circle), and let \(M(h, k)\) be the mid-point of the corresponding chord of contact.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equation of the chord of contact from \(P(x_1, y_1)\) to \(x^2 + y^2 = 9\): \(T = 0\), i.e., \(x_1 x + y_1 y = 9\).<br/>2. Equation of the chord of the circle \(x^2 + y^2 = 9\) whose mid-point is \(M(h, k)\): \(T = S_1\), i.e., \(hx + ky = h^2 + k^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since both equations represent the same chord, their coefficients are proportional:<br/>\[\frac{x_1}{h} = \frac{y_1}{k} = \frac{9}{h^2 + k^2}\]<br/>Thus:<br/>\[x_1 = \frac{9h}{h^2 + k^2}, \quad y_1 = \frac{9k}{h^2 + k^2}\]<br/>Because \((x_1, y_1)\) lies on \(4x - 5y = 20\):<br/>\[4\left(\frac{9h}{h^2 + k^2}\right) - 5\left(\frac{9k}{h^2 + k^2}\right) = 20\]<br/>\[36h - 45k = 20(h^2 + k^2)\]<br/>Replacing \((h, k)\) by \((x, y)\) gives the locus:<br/>\[20(x^2 + y^2) - 36x + 45y = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The locus is a circle passing through the origin, as expected for the pedal/mid-point locus of chords of contact from a line. The equation is \(20(x^2 + y^2) - 36x + 45y = 0\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(20(x^2 + y^2) - 36x + 45y = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(20(x^2 + y^2) + 36x - 45y = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(36(x^2 + y^2) - 20x + 45y = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(36(x^2 + y^2) + 20x - 45y = 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-i</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q51 - Trigonometric equation and range of phi</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\theta, \varphi \in [0, 2\pi]\) be such that</p><p>\[2 \cos \theta (1 - \sin \varphi) = \sin^2 \theta \left(\tan \frac{\theta}{2} + \cot \frac{\theta}{2}\right) \cos \varphi - 1,\]</p><p>\(\tan(2\pi - \theta) &gt; 0\) and \(-1 &lt; \sin\theta &lt; -\frac{\sqrt{3}}{2}\). Then \(\varphi\) cannot satisfy</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\theta, \varphi \in [0, 2\pi]\), \(\tan(2\pi - \theta) &gt; 0\), \(-1 &lt; \sin\theta &lt; -\frac{\sqrt{3}}{2}\), and<br/>\[2 \cos\theta (1 - \sin\varphi) = \sin^2\theta \left(\tan\frac{\theta}{2} + \cot\frac{\theta}{2}\right)\cos\varphi - 1\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\tan(2\pi - \theta) = -\tan\theta &gt; 0 \implies \tan\theta &lt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\tan\frac{\theta}{2} + \cot\frac{\theta}{2} = \frac{\sin^2\frac{\theta}{2} + \cos^2\frac{\theta}{2}}{\sin\frac{\theta}{2}\cos\frac{\theta}{2}} = \frac{2}{\sin\theta}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Determine the interval for \(\theta\):<br/>Since \(-1 &lt; \sin\theta &lt; -\frac{\sqrt{3}}{2}\) and \(\tan\theta &lt; 0\), \(\theta\) must lie in the fourth quadrant:<br/>\[\theta \in \left(\frac{3\pi}{2}, \frac{5\pi}{3}\right)\]<br/>In this interval, \(0 &lt; \cos\theta &lt; \frac{1}{2}\).<br/>2. Simplify the trigonometric equation:<br/>\[2\cos\theta(1 - \sin\varphi) = \sin^2\theta \left(\frac{2}{\sin\theta}\right)\cos\varphi - 1 = 2\sin\theta\cos\varphi - 1\]<br/>Rearranging terms:<br/>\[2(\sin\theta\cos\varphi + \cos\theta\sin\varphi) = 2\cos\theta + 1\]<br/>\[\sin(\theta + \varphi) = \cos\theta + \frac{1}{2}\]<br/>3. Since \(0 &lt; \cos\theta &lt; \frac{1}{2}\), we have:<br/>\[\frac{1}{2} &lt; \sin(\theta + \varphi) &lt; 1\]<br/>Because \(\theta \in \left(\frac{3\pi}{2}, \frac{5\pi}{3}\right)\) and \(\varphi \in [0, 2\pi]\), the sum \(\theta + \varphi\) lies in \(\left(\frac{3\pi}{2}, \frac{11\pi}{3}\right)\). The only subinterval of \(\left(\frac{3\pi}{2}, \frac{11\pi}{3}\right)\) where \(\frac{1}{2} &lt; \sin(\theta + \varphi) &lt; 1\) is:<br/>\[\frac{13\pi}{6} &lt; \theta + \varphi &lt; \frac{17\pi}{6}\]<br/>Subtracting the bounds on \(\theta\):<br/>- Lower bound on \(\varphi\): \(\varphi &gt; \frac{13\pi}{6} - \frac{5\pi}{3} = \frac{\pi}{2}\).<br/>- Upper bound on \(\varphi\): \(\varphi &lt; \frac{17\pi}{6} - \frac{3\pi}{2} = \frac{4\pi}{3}\).<br/>Hence, \(\varphi\) must satisfy \(\frac{\pi}{2} &lt; \varphi &lt; \frac{4\pi}{3}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\varphi\) cannot satisfy \(0 &lt; \varphi &lt; \frac{\pi}{2}\), \(\frac{4\pi}{3} &lt; \varphi &lt; \frac{3\pi}{2}\), or \(\frac{3\pi}{2} &lt; \varphi &lt; 2\pi\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(0 &lt; \varphi &lt; \frac{\pi}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{\pi}{2} &lt; \varphi &lt; \frac{4\pi}{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{4\pi}{3} &lt; \varphi &lt; \frac{3\pi}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(\frac{3\pi}{2} &lt; \varphi &lt; 2\pi\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q52 - Bounds on definite integral of exp(-x^2)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) be the area of the region enclosed by \(y = e^{-x^2}\), \(y = 0\), \(x = 0\), and \(x = 1\). Then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S = \int_0^1 e^{-x^2} \, dx\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \([0, 1]\), \(f(x) = e^{-x^2}\) is positive and strictly decreasing.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(g(x) \le f(x) \le h(x)\) on \([a, b]\), then \(\int_a^b g(x)\,dx \le \int_a^b f(x)\,dx \le \int_a^b h(x)\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(f(x) = e^{-x^2}\) is decreasing on \([0, 1]\), \(e^{-x^2} \ge e^{-1} = \frac{1}{e}\) for all \(x \in [0, 1]\). Integrating from \(0\) to \(1\):<br/>\[S \ge \int_0^1 \frac{1}{e} \, dx = \frac{1}{e}\]<br/>2. For \(x \in [0, 1]\), \(x^2 \le x \implies -x^2 \ge -x \implies e^{-x^2} \ge e^{-x}\). Integrating from \(0\) to \(1\):<br/>\[S \ge \int_0^1 e^{-x} \, dx = \left[-e^{-x}\right]_0^1 = 1 - \frac{1}{e}\]<br/>3. Note that \(1 - \frac{1}{e} \approx 0.632\), whereas \(\frac{1}{4}\left(1 + \frac{1}{\sqrt{e}}\right) \approx 0.402\), so \(S \le \frac{1}{4}\left(1 + \frac{1}{\sqrt{e}}\right)\) is false.<br/>4. Splitting \([0, 1]\) at \(x = \frac{1}{\sqrt{2}}\):<br/>- For \(x \in \left[0, \frac{1}{\sqrt{2}}\right]\), \(e^{-x^2} \le e^0 = 1\).<br/>- For \(x \in \left[\frac{1}{\sqrt{2}}, 1\right]\), \(e^{-x^2} \le e^{-1/2} = \frac{1}{\sqrt{e}}\).<br/>Integrating over the two subintervals:<br/>\[S = \int_0^{1/\sqrt{2}} e^{-x^2}\,dx + \int_{1/\sqrt{2}}^1 e^{-x^2}\,dx \le 1\cdot\frac{1}{\sqrt{2}} + \frac{1}{\sqrt{e}}\left(1 - \frac{1}{\sqrt{2}}\right)\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The valid inequalities are \(S \ge \frac{1}{e}\), \(S \ge 1 - \frac{1}{e}\), and \(S \le \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{e}}\left(1 - \frac{1}{\sqrt{2}}\right)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(S \ge \frac{1}{e}\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(S \ge 1 - \frac{1}{e}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(S \le \frac{1}{4}\left(1 + \frac{1}{\sqrt{e}}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="33.3333333" format="html">
+      <text><![CDATA[<p>\(S \le \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{e}}\left(1 - \frac{1}{\sqrt{2}}\right)\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q53 - Conditional probability of ship engines functioning</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A ship is fitted with three engines \(E_1, E_2\) and \(E_3\). The engines function independently of each other with respective probabilities \(\frac{1}{2}, \frac{1}{4}\) and \(\frac{1}{4}\). For the ship to be operational at least two of its engines must function. Let \(X\) denote the event that the ship is operational and let \(X_1, X_2\) and \(X_3\) denote respectively the events that the engines \(E_1, E_2\) and \(E_3\) are functioning. Which of the following is (are) true?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P(X_1) = \frac{1}{2}\), \(P(X_2) = \frac{1}{4}\), \(P(X_3) = \frac{1}{4}\), with \(X_1, X_2, X_3\) mutually independent.<br/>Event \(X\): at least two of the three engines function.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(P(X_1^c) = \frac{1}{2}\), \(P(X_2^c) = \frac{3}{4}\), \(P(X_3^c) = \frac{3}{4}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditional probability: \(P(A \mid B) = \frac{P(A \cap B)}{P(B)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Compute \(P(X)\):<br/>\begin{align*} P(X) &= P(X_1 X_2 X_3^c) + P(X_1 X_2^c X_3) + P(X_1^c X_2 X_3) + P(X_1 X_2 X_3) \\ &= \frac{1}{2}\cdot\frac{1}{4}\cdot\frac{3}{4} + \frac{1}{2}\cdot\frac{3}{4}\cdot\frac{1}{4} + \frac{1}{2}\cdot\frac{1}{4}\cdot\frac{1}{4} + \frac{1}{2}\cdot\frac{1}{4}\cdot\frac{1}{4} \\ &= \frac{3 + 3 + 1 + 1}{32} = \frac{8}{32} = \frac{1}{4} \end{align*}<br/>2. Evaluate \(P(X_1^c \mid X)\):<br/>\[P(X_1^c \mid X) = \frac{P(X_1^c X_2 X_3)}{P(X)} = \frac{1/32}{1/4} = \frac{1}{8}\]<br/>3. Evaluate \(P(\text{Exactly two engines functioning} \mid X)\):<br/>\[P(\text{Exactly two} \mid X) = \frac{(3 + 3 + 1)/32}{8/32} = \frac{7}{8}\]<br/>4. Evaluate \(P(X \mid X_2)\):<br/>Given \(E_2\) functions, the ship is operational if at least one of \(E_1\) or \(E_3\) functions:<br/>\[P(X \mid X_2) = P(X_1 \cup X_3) = 1 - P(X_1^c)P(X_3^c) = 1 - \frac{1}{2}\cdot\frac{3}{4} = \frac{5}{8}\]<br/>5. Evaluate \(P(X \mid X_1)\):<br/>Given \(E_1\) functions, the ship is operational if at least one of \(E_2\) or \(E_3\) functions:<br/>\[P(X \mid X_1) = P(X_2 \cup X_3) = 1 - P(X_2^c)P(X_3^c) = 1 - \frac{3}{4}\cdot\frac{3}{4} = \frac{7}{16}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are \(P[\text{Exactly two engines of the ship are functioning} \mid X] = \frac{7}{8}\) and \(P[X \mid X_1] = \frac{7}{16}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(P[X_1^c \mid X] = \frac{3}{16}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(P[\text{Exactly two engines of the ship are functioning} \mid X] = \frac{7}{8}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(P[X \mid X_2] = \frac{5}{16}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(P[X \mid X_1] = \frac{7}{16}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q54 - Points of contact of tangents to hyperbola</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Tangents are drawn to the hyperbola \(\frac{x^2}{9} - \frac{y^2}{4} = 1\), parallel to the straight line \(2x - y = 1\). The points of contact of the tangents on the hyperbola are</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Hyperbola: \(\frac{x^2}{9} - \frac{y^2}{4} = 1\) (\(a^2 = 9, b^2 = 4\)).<br/>Tangents are parallel to \(2x - y = 1\), so their slope is \(m = 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((x_1, y_1)\) be a point of contact on the hyperbola.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Tangents of slope \(m\) to \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) are \(y = mx \pm \sqrt{a^2 m^2 - b^2}\).<br/>2. Equation of the tangent at \((x_1, y_1)\) on the hyperbola is \(\frac{x x_1}{a^2} - \frac{y y_1}{b^2} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>With \(a^2 = 9\), \(b^2 = 4\), and \(m = 2\):<br/>\[y = 2x \pm \sqrt{9(2)^2 - 4} = 2x \pm \sqrt{32} = 2x \pm 4\sqrt{2}\]<br/>Rewrite as \(2x - y = \mp 4\sqrt{2}\) and compare with \(\frac{x x_1}{9} - \frac{y y_1}{4} = 1\):<br/>\[\frac{x_1 / 9}{2} = \frac{y_1 / 4}{1} = \frac{1}{\mp 4\sqrt{2}}\]<br/>Solving for \(x_1\) and \(y_1\):<br/>\[x_1 = \mp \frac{18}{4\sqrt{2}} = \mp \frac{9}{2\sqrt{2}}, \quad y_1 = \mp \frac{4}{4\sqrt{2}} = \mp \frac{1}{\sqrt{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Verifying on the hyperbola: \(\frac{(9/(2\sqrt{2}))^2}{9} - \frac{(1/\sqrt{2})^2}{4} = \frac{9}{8} - \frac{1}{8} = 1\). Thus, the points of contact are \(\left(\frac{9}{2\sqrt{2}}, \frac{1}{\sqrt{2}}\right)\) and \(\left(-\frac{9}{2\sqrt{2}}, -\frac{1}{\sqrt{2}}\right)\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\left(\frac{9}{2\sqrt{2}}, \frac{1}{\sqrt{2}}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(\left(-\frac{9}{2\sqrt{2}}, -\frac{1}{\sqrt{2}}\right)\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\((3\sqrt{3}, -2\sqrt{2})\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\((-3\sqrt{3}, 2\sqrt{2})\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONII_Q55 - First-order linear differential equation solution</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(y(x)\) satisfies the differential equation \(y' - y \tan x = 2x \sec x\) and \(y(0) = 0\), then</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \(y' - (\tan x)y = 2x \sec x\), with initial condition \(y(0) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Consider \(x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) so that \(\cos x &gt; 0\) and \(\sec x, \tan x\) are well-defined.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a linear first-order ODE \(y' + P(x)y = Q(x)\), the integrating factor is \(\mathrm{IF} = e^{\int P(x)\,dx}\), and the solution satisfies \(y \cdot \mathrm{IF} = \int Q(x) \cdot \mathrm{IF} \, dx + C\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(P(x) = -\tan x\), so:<br/>\[\mathrm{IF} = e^{-\int \tan x \, dx} = e^{\ln(\cos x)} = \cos x\]<br/>Multiplying the ODE by \(\cos x\):<br/>\[\frac{d}{dx}(y \cos x) = (2x \sec x)\cos x = 2x\]<br/>Integrating both sides:<br/>\[y \cos x = x^2 + C\]<br/>Applying \(y(0) = 0\) gives \(0 = 0 + C \implies C = 0\). Thus:<br/>\[y(x) = x^2 \sec x\]<br/>Differentiating to find \(y'(x)\):<br/>\[y'(x) = 2x\sec x + x^2 \sec x \tan x\]<br/>Now evaluate at \(x = \frac{\pi}{4}\) and \(x = \frac{\pi}{3}\):<br/>- \(y\left(\frac{\pi}{4}\right) = \left(\frac{\pi}{4}\right)^2 \sqrt{2} = \frac{\pi^2}{16}\sqrt{2} = \frac{\pi^2}{8\sqrt{2}}\).<br/>- \(y'\left(\frac{\pi}{4}\right) = \frac{\pi}{2}\sqrt{2} + \frac{\pi^2}{16}\sqrt{2}(1) \ne \frac{\pi^2}{18}\).<br/>- \(y\left(\frac{\pi}{3}\right) = \left(\frac{\pi}{3}\right)^2 (2) = \frac{2\pi^2}{9} \ne \frac{\pi^2}{9}\).<br/>- \(y'\left(\frac{\pi}{3}\right) = 2\left(\frac{\pi}{3}\right)(2) + \left(\frac{\pi}{3}\right)^2(2)(\sqrt{3}) = \frac{4\pi}{3} + \frac{2\pi^2\sqrt{3}}{9} = \frac{4\pi}{3} + \frac{2\pi^2}{3\sqrt{3}}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(y\left(\frac{\pi}{4}\right) = \frac{\pi^2}{8\sqrt{2}}\) and \(y'\left(\frac{\pi}{3}\right) = \frac{4\pi}{3} + \frac{2\pi^2}{3\sqrt{3}}\) are correct.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(y\left(\frac{\pi}{4}\right) = \frac{\pi^2}{8\sqrt{2}}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(y'\left(\frac{\pi}{4}\right) = \frac{\pi^2}{18}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(y\left(\frac{\pi}{3}\right) = \frac{\pi^2}{9}\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(y'\left(\frac{\pi}{3}\right) = \frac{4\pi}{3} + \frac{2\pi^2}{3\sqrt{3}}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q56 - Number of local extrema of abs(x) + abs(x^2 - 1)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) be defined as \(f(x) = |x| + |x^2 - 1|\). The total number of points at which \(f\) attains either a local maximum or a local minimum is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = |x| + |x^2 - 1|\) for \(x \in \mathbb{R}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Split \(\mathbb{R}\) at the points where the expressions inside the absolute values vanish: \(x = -1, 0, 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A continuous function attains a local extremum at \(x = c\) if the sign of \(f'(x)\) changes as \(x\) passes through \(c\) (including non-differentiable corner points).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Write \(f(x)\) piecewise and compute \(f'(x)\):<br/>1. For \(x &lt; -1\): \(f(x) = -x + x^2 - 1\), so \(f'(x) = 2x - 1 &lt; 0\) (decreasing).<br/>2. For \(-1 &lt; x &lt; 0\): \(f(x) = -x - x^2 + 1\), so \(f'(x) = -2x - 1\). Here \(f'(x) = 0\) at \(x = -\frac{1}{2}\), changing from \(+\) to \(-\) (local maximum, \(f(-1/2) = \frac{5}{4}\)).<br/>3. For \(0 &lt; x &lt; 1\): \(f(x) = x - x^2 + 1\), so \(f'(x) = -2x + 1\). Here \(f'(x) = 0\) at \(x = \frac{1}{2}\), changing from \(+\) to \(-\) (local maximum, \(f(1/2) = \frac{5}{4}\)).<br/>4. For \(x &gt; 1\): \(f(x) = x + x^2 - 1\), so \(f'(x) = 2x + 1 &gt; 0\) (increasing).<br/>Checking the boundary points:<br/>- At \(x = -1\): \(f'(x)\) changes from \(-\) to \(+\) \(\implies\) local minimum (\(f(-1) = 1\)).<br/>- At \(x = 0\): \(f'(x)\) changes from \(-\) to \(+\) \(\implies\) local minimum (\(f(0) = 1\)).<br/>- At \(x = 1\): \(f'(x)\) changes from \(-\) to \(+\) \(\implies\) local minimum (\(f(1) = 1\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The points of local extrema are \(x = -1, -\frac{1}{2}, 0, \frac{1}{2}, 1\), giving a total of \(5\) points.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q57 - Logarithm of infinite nested radical</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The value of \(6 + \log_{\frac{3}{2}}\left(\frac{1}{3\sqrt{2}}\sqrt{4 - \frac{1}{3\sqrt{2}}\sqrt{4 - \frac{1}{3\sqrt{2}}\sqrt{4 - \frac{1}{3\sqrt{2}}\cdots}}}\right)\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Evaluate \(6 + \log_{\frac{3}{2}}(y)\), where \(y = \frac{1}{3\sqrt{2}}\sqrt{4 - \frac{1}{3\sqrt{2}}\sqrt{4 - \cdots}}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the nested radical consists of positive terms, \(y &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Because the expression repeats infinitely, we can write \(y = \frac{1}{3\sqrt{2}}\sqrt{4 - y}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring both sides of \(3\sqrt{2}\,y = \sqrt{4 - y}\):<br/>\[18 y^2 = 4 - y \implies 18y^2 + y - 4 = 0\]<br/>Factoring the quadratic:<br/>\[(9y - 4)(2y + 1) = 0\]<br/>Since \(y &gt; 0\), we take \(y = \frac{4}{9} = \left(\frac{2}{3}\right)^2 = \left(\frac{3}{2}\right)^{-2}\).<br/>Now substitute into the original expression:<br/>\[6 + \log_{\frac{3}{2}}\left(\left(\frac{3}{2}\right)^{-2}\right) = 6 - 2 = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(y = \frac{4}{9}\): \(\frac{1}{3\sqrt{2}}\sqrt{4 - \frac{4}{9}} = \frac{1}{3\sqrt{2}}\sqrt{\frac{32}{9}} = \frac{4\sqrt{2}}{9\sqrt{2}} = \frac{4}{9}\). Thus, the value is \(4\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q58 - Derivative at zero of least-degree polynomial with extrema</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(p(x)\) be a real polynomial of least degree which has a local maximum at \(x = 1\) and a local minimum at \(x = 3\). If \(p(1) = 6\) and \(p(3) = 2\), then \(p'(0)\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(p(x)\) is a real polynomial of least degree with local maximum at \(x = 1\) (\(p(1) = 6\)) and local minimum at \(x = 3\) (\(p(3) = 2\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(p(x)\) to have two distinct local extrema at \(x = 1\) and \(x = 3\), \(p'(x)\) must have degree at least \(2\), so \(p(x)\) has least degree \(3\) (a cubic polynomial).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>At local extrema, \(p'(1) = 0\) and \(p'(3) = 0\), so \(p'(x) = k(x - 1)(x - 3)\) for some real constant \(k\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expand \(p'(x)\):<br/>\[p'(x) = k(x^2 - 4x + 3)\]<br/>Integrate to find \(p(x)\):<br/>\[p(x) = k\left(\frac{x^3}{3} - 2x^2 + 3x\right) + c\]<br/>Apply \(p(3) = 2\):<br/>\[p(3) = k\left(9 - 18 + 9\right) + c = c = 2\]<br/>Apply \(p(1) = 6\):<br/>\[p(1) = k\left(\frac{1}{3} - 2 + 3\right) + 2 = \frac{4k}{3} + 2 = 6 \implies \frac{4k}{3} = 4 \implies k = 3\]<br/>Now evaluate \(p'(0)\):<br/>\[p'(0) = k(0 - 1)(0 - 3) = 3(3) = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(k = 3 &gt; 0\), \(p''(1) = 3(2 - 4) = -6 &lt; 0\) (local maximum) and \(p''(3) = 3(6 - 4) = 6 &gt; 0\) (local minimum), confirming both extrema. Thus, \(p'(0) = 9\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q59 - Magnitude of linear combination of three unit vectors</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(\vec{a}, \vec{b}\) and \(\vec{c}\) are unit vectors satisfying \(|\vec{a} - \vec{b}|^2 + |\vec{b} - \vec{c}|^2 + |\vec{c} - \vec{a}|^2 = 9\), then \(|2\vec{a} + 5\vec{b} + 5\vec{c}|\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{a}| = |\vec{b}| = |\vec{c}| = 1\), and \(|\vec{a} - \vec{b}|^2 + |\vec{b} - \vec{c}|^2 + |\vec{c} - \vec{a}|^2 = 9\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the identity \(|\vec{u} - \vec{v}|^2 = |\vec{u}|^2 + |\vec{v}|^2 - 2\vec{u}\cdot\vec{v}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[|\vec{a} + \vec{b} + \vec{c}|^2 = |\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2 + 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a})\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding the given equation:<br/>\[2(|\vec{a}|^2 + |\vec{b}|^2 + |\vec{c}|^2) - 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a}) = 9\]<br/>Since \(|\vec{a}|^2 = |\vec{b}|^2 = |\vec{c}|^2 = 1\):<br/>\[6 - 2(\vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a}) = 9 \implies \vec{a}\cdot\vec{b} + \vec{b}\cdot\vec{c} + \vec{c}\cdot\vec{a} = -\frac{3}{2}\]<br/>Substitute this into \(|\vec{a} + \vec{b} + \vec{c}|^2\):<br/>\[|\vec{a} + \vec{b} + \vec{c}|^2 = 3 + 2\left(-\frac{3}{2}\right) = 0 \implies \vec{a} + \vec{b} + \vec{c} = \vec{0}\]<br/>Therefore, \(\vec{b} + \vec{c} = -\vec{a}\), and:<br/>\[|2\vec{a} + 5\vec{b} + 5\vec{c}| = |2\vec{a} + 5(-\vec{a})| = |-3\vec{a}| = 3|\vec{a}| = 3\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Three coplanar unit vectors at \(120^\circ\) angles satisfy \(\vec{a} + \vec{b} + \vec{c} = \vec{0}\) and \(3 \times (\sqrt{3})^2 = 9\). Thus, \(|2\vec{a} + 5\vec{b} + 5\vec{c}| = 3\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_Q60 - Area of triangle formed by focus and common chord</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(S\) be the focus of the parabola \(y^2 = 8x\) and let \(PQ\) be the common chord of the circle \(x^2 + y^2 - 2x - 4y = 0\) and the given parabola. The area of the triangle \(PQS\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola: \(y^2 = 8x\), with focus \(S\).<br/>Circle: \(x^2 + y^2 - 2x - 4y = 0\).<br/>\(PQ\) is the common chord of the circle and the parabola.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Compare \(y^2 = 8x\) with \(y^2 = 4ax\) to get \(a = 2\), so the focus is \(S(2, 0)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of a triangle with vertices \((x_1, y_1)\), \((x_2, y_2)\), and \((x_3, y_3)\) is \(\frac{1}{2}|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Find the intersection points \(P\) and \(Q\) by substituting \(x = \frac{y^2}{8}\) into the circle equation:<br/>\[\left(\frac{y^2}{8}\right)^2 + y^2 - 2\left(\frac{y^2}{8}\right) - 4y = 0\]<br/>\[\frac{y^4}{64} + \frac{3}{4}y^2 - 4y = 0 \implies y(y^3 + 48y - 256) = 0\]<br/>One root is \(y = 0\), giving \(x = 0\), so \(P = (0, 0)\).<br/>By inspection, \(y = 4\) satisfies \(4^3 + 48(4) - 256 = 64 + 192 - 256 = 0\). Factoring out \((y - 4)\) gives:<br/>\[y^3 + 48y - 256 = (y - 4)(y^2 + 4y + 64) = 0\]<br/>Since \(y^2 + 4y + 64 = (y + 2)^2 + 60 &gt; 0\), \(y = 4\) is the only other real root, giving \(x = \frac{4^2}{8} = 2\), so \(Q = (2, 4)\).<br/>Now compute the area of \(\triangle PQS\) with vertices \(P(0, 0)\), \(Q(2, 4)\), and \(S(2, 0)\):<br/>\[\text{Area} = \frac{1}{2} \times \text{base } PS \times \text{height} = \frac{1}{2} \times 2 \times 4 = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>\(PS\) lies along the \(x\)-axis from \((0, 0)\) to \((2, 0)\) of length \(2\), and \(QS\) is vertical from \((2, 0)\) to \((2, 4)\) of length \(4\), forming a right triangle of area \(\frac{1}{2}(2)(4) = 4\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

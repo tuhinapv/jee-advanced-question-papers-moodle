@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION1_MCQ_Q10 - Zero current condition in two-battery resistor network</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two ideal batteries of emf \(V_1\) and \(V_2\) and three resistances \(R_1\), \(R_2\) and \(R_3\) are connected as shown in the figure. The current in resistance \(R_2\) would be zero if</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Circuit with two batteries V1 and V2 and three resistors R1, R2, R3" /></p><hr/><p>विद्युत वाहक बल \(V_1\) और \(V_2\) की दो आदर्श बैटरियाँ तथा तीन प्रतिरोध \(R_1\), \(R_2\) और \(R_3\) चित्र में दर्शाए अनुसार जुड़े हुए हैं। प्रतिरोध \(R_2\) में धारा शून्य होगी यदि</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Circuit with two batteries V1 and V2 and three resistors R1, R2, R3" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two ideal batteries of emfs \(V_1\) and \(V_2\) and three resistors \(R_1\), \(R_2\), and \(R_3\) are connected in a two-loop network, with \(R_2\) in the central branch. In the diagram, \(V_1\) has its positive terminal at the top and \(V_2\) has its positive terminal at the bottom.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the left junction of \(R_2\) be at reference potential \(0\text{ V}\). If the current through \(R_2\) is zero, there is no potential drop across \(R_2\), so the right junction of \(R_2\) is also at \(0\text{ V}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Kirchhoff's Current Law (KCL) at the junctions when \(I_{R_2} = 0\), the same current \(I\) flows through the upper branch (\(V_1, R_1\)) and the lower branch (\(V_2, R_3\)). By Kirchhoff's Voltage Law (KVL), the potential difference across each outer branch between the two junctions must be zero.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the upper branch (going from the left junction through \(V_1\) and \(R_1\) to the right junction):<br/>\(0 + V_1 - I R_1 = 0 \implies I = \frac{V_1}{R_1}\).<br/>For the lower branch (going from the right junction down through \(V_2\) and left through \(R_3\) to the left junction):<br/>\(0 + V_2 - I R_3 = 0 \implies I = \frac{V_2}{R_3}\).<br/>Equating the two expressions for \(I\) gives \(\frac{V_1}{R_1} = \frac{V_2}{R_3}\), or \(\frac{V_1}{V_2} = \frac{R_1}{R_3}\), independent of \(R_2\).<br/>Checking the given combinations:<br/>1. \(V_1 = V_2\) and \(R_1 = R_2 = R_3 \implies \frac{V_1}{V_2} = 1\) and \(\frac{R_1}{R_3} = 1\) (satisfied).<br/>2. \(V_1 = V_2\) and \(R_1 = 2R_2 = R_3 \implies \frac{V_1}{V_2} = 1\) and \(\frac{R_1}{R_3} = 1\) (satisfied).<br/>3. \(V_1 = 2V_2\) and \(2R_1 = 2R_2 = R_3 \implies \frac{V_1}{V_2} = 2\) while \(\frac{R_1}{R_3} = \frac{1}{2}\) (not satisfied).<br/>4. \(2V_1 = V_2\) and \(2R_1 = R_2 = R_3 \implies \frac{V_1}{V_2} = \frac{1}{2}\) and \(\frac{R_1}{R_3} = \frac{1}{2}\) (satisfied).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The condition \(\frac{V_1}{V_2} = \frac{R_1}{R_3}\) is independent of \(R_2\). Therefore, the current in \(R_2\) is zero for \(V_1 = V_2\) with \(R_1 = R_2 = R_3\), for \(V_1 = V_2\) with \(R_1 = 2R_2 = R_3\), and for \(2V_1 = V_2\) with \(2R_1 = R_2 = R_3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(V_1\) और \(V_2\) विद्युत वाहक बल की दो आदर्श बैटरियाँ तथा तीन प्रतिरोध \(R_1\), \(R_2\) और \(R_3\) एक द्वि-लूप परिपथ में जुड़े हैं, जहाँ \(R_2\) मध्य शाखा में है। चित्र में \(V_1\) का धनात्मक टर्मिनल ऊपर की ओर तथा \(V_2\) का धनात्मक टर्मिनल नीचे की ओर है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(R_2\) का बायाँ संधि बिंदु \(0\text{ V}\) विभव पर है। यदि \(R_2\) से प्रवाहित धारा शून्य है, तो \(R_2\) के सिरों पर कोई विभव पतन नहीं होगा, अतः \(R_2\) का दायाँ संधि बिंदु भी \(0\text{ V}\) पर होगा।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(I_{R_2} = 0\) होने पर संधि बिंदुओं पर किरचॉफ के धारा नियम (KCL) से ऊपरी शाखा (\(V_1, R_1\)) तथा निचली शाखा (\(V_2, R_3\)) में समान धारा \(I\) प्रवाहित होती है। किरचॉफ के वोल्टता नियम (KVL) से दोनों संधियों के बीच प्रत्येक बाहरी शाखा का कुल विभवांतर शून्य होना चाहिए।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>ऊपरी शाखा के लिए (बाएँ संधि से \(V_1\) और \(R_1\) से होते हुए दाएँ संधि तक):<br/>\(0 + V_1 - I R_1 = 0 \implies I = \frac{V_1}{R_1}\)।<br/>निचली शाखा के लिए (दाएँ संधि से नीचे \(V_2\) तथा बाएँ \(R_3\) से होते हुए बाएँ संधि तक):<br/>\(0 + V_2 - I R_3 = 0 \implies I = \frac{V_2}{R_3}\)।<br/>\(I\) के दोनों मानों को बराबर रखने पर \(\frac{V_1}{R_1} = \frac{V_2}{R_3}\), अर्थात \(\frac{V_1}{V_2} = \frac{R_1}{R_3}\) प्राप्त होता है, जो \(R_2\) से स्वतंत्र है।<br/>दिए गए संयोजनों की जाँच:<br/>1. \(V_1 = V_2\) तथा \(R_1 = R_2 = R_3 \implies \frac{V_1}{V_2} = 1\) और \(\frac{R_1}{R_3} = 1\) (संतुष्ट)।<br/>2. \(V_1 = V_2\) तथा \(R_1 = 2R_2 = R_3 \implies \frac{V_1}{V_2} = 1\) और \(\frac{R_1}{R_3} = 1\) (संतुष्ट)।<br/>3. \(V_1 = 2V_2\) तथा \(2R_1 = 2R_2 = R_3 \implies \frac{V_1}{V_2} = 2\) जबकि \(\frac{R_1}{R_3} = \frac{1}{2}\) (असंतुष्ट)।<br/>4. \(2V_1 = V_2\) तथा \(2R_1 = R_2 = R_3 \implies \frac{V_1}{V_2} = \frac{1}{2}\) और \(\frac{R_1}{R_3} = \frac{1}{2}\) (संतुष्ट)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>शर्त \(\frac{V_1}{V_2} = \frac{R_1}{R_3}\) प्रतिरोध \(R_2\) पर निर्भर नहीं करती। अतः \(R_2\) में धारा शून्य होगी जब \(V_1 = V_2\) तथा \(R_1 = R_2 = R_3\), जब \(V_1 = V_2\) तथा \(R_1 = 2R_2 = R_3\), तथा जब \(2V_1 = V_2\) तथा \(2R_1 = R_2 = R_3\) हो।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(V_1 = V_2\) and \(R_1 = R_2 = R_3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(V_1 = V_2\) and \(R_1 = 2R_2 = R_3\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(V_1 = 2V_2\) and \(2R_1 = 2R_2 = R_3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(2V_1 = V_2\) and \(2R_1 = R_2 = R_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q11 - Relative velocity of two airplanes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Airplanes A and B are flying with constant velocity in the same vertical plane at angles \(30^\circ\) and \(60^\circ\) with respect to the horizontal respectively as shown in figure. The speed of A is \(100\sqrt{3}\text{ m s}^{-1}\). At time \(t = 0\text{ s}\), an observer in A finds B at a distance of \(500\text{ m}\). This observer sees B moving with a constant velocity perpendicular to the line of motion of A. If at \(t = t_0\), A just escapes being hit by B, \(t_0\) in seconds is</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Two airplanes A and B flying at 30 degrees and 60 degrees to horizontal" /></p><hr/><p>दो वायुयान A तथा B एक ही ऊर्ध्वाधर तल में क्षैतिज से क्रमशः \(30^\circ\) तथा \(60^\circ\) के कोणों पर नियत वेग से उड़ रहे हैं, जैसा कि चित्र में दर्शाया गया है। A की चाल \(100\sqrt{3}\text{ m s}^{-1}\) है। समय \(t = 0\text{ s}\) पर, A में स्थित एक प्रेक्षक B को \(500\text{ m}\) की दूरी पर पाता है। यह प्रेक्षक B को A की गति की रेखा के लंबवत नियत वेग से चलते हुए देखता है। यदि \(t = t_0\) पर, A, B से टकराने से ठीक बच जाता है, तो \(t_0\) का मान सेकंड में है</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Two airplanes A and B flying at 30 degrees and 60 degrees to horizontal" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Plane A moves at \(30^\circ\) with speed \(v_A = 100\sqrt{3}\text{ m s}^{-1}\). Plane B moves at \(60^\circ\) with speed \(v_B\). At \(t = 0\text{ s}\), separation is \(d = 500\text{ m}\). Relative velocity \(\vec{v}_{BA} = \vec{v}_B - \vec{v}_A\) is perpendicular to the direction of motion of A.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choose axes parallel and perpendicular to the velocity of A. The angle between \(\vec{v}_B\) and \(\vec{v}_A\) is \(60^\circ - 30^\circ = 30^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(\vec{v}_{BA}\) is perpendicular to \(\vec{v}_A\), its component along \(\vec{v}_A\) is zero: \(v_B \cos 30^\circ - v_A = 0\). The magnitude of the relative velocity is the perpendicular component: \(v_{BA} = v_B \sin 30^\circ\). Time to cover the initial separation \(d\) is \(t_0 = \frac{d}{v_{BA}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(v_B \cos 30^\circ = v_A\), we obtain \(v_B \left(\frac{\sqrt{3}}{2}\right) = 100\sqrt{3} \implies v_B = 200\text{ m s}^{-1}\).<br/>Then the relative speed of B with respect to A is \(v_{BA} = v_B \sin 30^\circ = 200 \times \frac{1}{2} = 100\text{ m s}^{-1}\).<br/>Since B moves directly toward A's path at \(100\text{ m s}^{-1}\) from an initial distance of \(500\text{ m}\), the time \(t_0\) when A just escapes being hit is \(t_0 = \frac{500\text{ m}}{100\text{ m s}^{-1}} = 5\text{ s}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions \(\text{m} / (\text{m s}^{-1}) = \text{s}\) are consistent, and \(5\) is a valid integer in \(0\text{–}9\). The final answer is \(5\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>वायुयान A, \(30^\circ\) कोण पर \(v_A = 100\sqrt{3}\text{ m s}^{-1}\) चाल से गतिमान है। वायुयान B, \(60^\circ\) कोण पर \(v_B\) चाल से गतिमान है। \(t = 0\text{ s}\) पर उनके बीच की दूरी \(d = 500\text{ m}\) है। सापेक्ष वेग \(\vec{v}_{BA} = \vec{v}_B - \vec{v}_A\), A की गति की दिशा के लंबवत है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>A के वेग के समांतर तथा लंबवत अक्ष चुनते हैं। \(\vec{v}_B\) तथा \(\vec{v}_A\) के बीच का कोण \(60^\circ - 30^\circ = 30^\circ\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>चूँकि \(\vec{v}_{BA}\), \(\vec{v}_A\) के लंबवत है, इसलिए \(\vec{v}_A\) के अनुदिश इसका घटक शून्य है: \(v_B \cos 30^\circ - v_A = 0\)। सापेक्ष वेग का परिमाण लंबवत घटक है: \(v_{BA} = v_B \sin 30^\circ\)। प्रारंभिक दूरी \(d\) तय करने में लगा समय \(t_0 = \frac{d}{v_{BA}}\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(v_B \cos 30^\circ = v_A\) से, \(v_B \left(\frac{\sqrt{3}}{2}\right) = 100\sqrt{3} \implies v_B = 200\text{ m s}^{-1}\) प्राप्त होता है।<br/>तब A के सापेक्ष B की सापेक्ष चाल \(v_{BA} = v_B \sin 30^\circ = 200 \times \frac{1}{2} = 100\text{ m s}^{-1}\) है।<br/>चूँकि B, \(500\text{ m}\) की प्रारंभिक दूरी से \(100\text{ m s}^{-1}\) की चाल से A के पथ की ओर बढ़ता है, वह समय \(t_0\) जब A टकराने से ठीक बच जाता है, \(t_0 = \frac{500\text{ m}}{100\text{ m s}^{-1}} = 5\text{ s}\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>विमाएँ \(\text{m} / (\text{m s}^{-1}) = \text{s}\) सुसंगत हैं, और \(5\) एक वैध पूर्णांक (\(0\text{–}9\)) है। अंतिम उत्तर \(5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q12 - Maximum percentage error in Youngs modulus</text></name>
+    <questiontext format="html"><text><![CDATA[<p>During Searle's experiment, zero of the Vernier scale lies between \(3.20 \times 10^{-2}\text{ m}\) and \(3.25 \times 10^{-2}\text{ m}\) of the main scale. The \(20^{\text{th}}\) division of the Vernier scale exactly coincides with one of the main scale divisions. When an additional load of \(2\text{ kg}\) is applied to the wire, the zero of the Vernier scale still lies between \(3.20 \times 10^{-2}\text{ m}\) and \(3.25 \times 10^{-2}\text{ m}\) of the main scale but now the \(45^{\text{th}}\) division of Vernier scale coincides with one of the main scale divisions. The length of the thin metallic wire is \(2\text{ m}\) and its cross-sectional area is \(8 \times 10^{-7}\text{ m}^2\). The least count of the Vernier scale is \(1.0 \times 10^{-5}\text{ m}\). The maximum percentage error in the Young's modulus of the wire is</p><hr/><p>सार्ल के प्रयोग के दौरान, वर्नियर पैमाने का शून्य मुख्य पैमाने के \(3.20 \times 10^{-2}\text{ m}\) और \(3.25 \times 10^{-2}\text{ m}\) के बीच स्थित है। वर्नियर पैमाने का \(20\)वाँ भाग मुख्य पैमाने के एक भाग से ठीक संपाती होता है। जब तार पर \(2\text{ kg}\) का अतिरिक्त भार लगाया जाता है, तब भी वर्नियर पैमाने का शून्य मुख्य पैमाने के \(3.20 \times 10^{-2}\text{ m}\) और \(3.25 \times 10^{-2}\text{ m}\) के बीच ही रहता है, परंतु अब वर्नियर पैमाने का \(45\)वाँ भाग मुख्य पैमाने के एक भाग से संपाती होता है। पतले धात्विक तार की लंबाई \(2\text{ m}\) है और इसका अनुप्रस्थ काट क्षेत्रफल \(8 \times 10^{-7}\text{ m}^2\) है। वर्नियर पैमाने का अल्पतमांक \(1.0 \times 10^{-5}\text{ m}\) है। तार के यंग प्रत्यास्थता गुणांक में अधिकतम प्रतिशत त्रुटि है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Main scale reading for both observations: \(3.20 \times 10^{-2}\text{ m}\). Initial Vernier coincidence: \(20^{\text{th}}\) division; final Vernier coincidence (after adding \(2\text{ kg}\)): \(45^{\text{th}}\) division. Least count \(\text{LC} = 1.0 \times 10^{-5}\text{ m}\). Length \(L = 2\text{ m}\), area \(A = 8 \times 10^{-7}\text{ m}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The given values of mass \(m\), length \(L\), and cross-sectional area \(A\) are exact (zero measurement error), so the only source of error in Young's modulus \(Y\) is the extension \(\Delta l\), whose maximum error is the least count \(\Delta(\Delta l) = \text{LC} = 1.0 \times 10^{-5}\text{ m}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Young's modulus: \(Y = \frac{mg L}{A \Delta l}\). Fractional error: \(\frac{\Delta Y}{Y} = \frac{\Delta(\Delta l)}{\Delta l}\), and percentage error is \(\frac{\Delta Y}{Y} \times 100\%\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Initial reading: \(l_1 = 3.20 \times 10^{-2}\text{ m} + 20 \times 1.0 \times 10^{-5}\text{ m}\).<br/>Final reading: \(l_2 = 3.20 \times 10^{-2}\text{ m} + 45 \times 1.0 \times 10^{-5}\text{ m}\).<br/>Extension: \(\Delta l = l_2 - l_1 = (45 - 20) \times 1.0 \times 10^{-5}\text{ m} = 25 \times 10^{-5}\text{ m}\).<br/>Maximum percentage error in \(Y\):<br/>\(\frac{\Delta Y}{Y} \times 100\% = \frac{1.0 \times 10^{-5}}{25 \times 10^{-5}} \times 100\% = 4\%\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The ratio \(\frac{1}{25}\) equals \(0.04\), or \(4\%\), which is an exact integer in \(0\text{–}9\). The final answer is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>दोनों प्रेक्षणों के लिए मुख्य पैमाना पाठ्यांक: \(3.20 \times 10^{-2}\text{ m}\)। प्रारंभिक वर्नियर संपाती भाग: \(20\)वाँ भाग; अंतिम वर्नियर संपाती भाग (\(2\text{ kg}\) अतिरिक्त भार के बाद): \(45\)वाँ भाग। अल्पतमांक \(\text{LC} = 1.0 \times 10^{-5}\text{ m}\)। लंबाई \(L = 2\text{ m}\), क्षेत्रफल \(A = 8 \times 10^{-7}\text{ m}^2\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>द्रव्यमान \(m\), लंबाई \(L\) तथा अनुप्रस्थ काट क्षेत्रफल \(A\) के दिए गए मान यथार्थ हैं (शून्य मापन त्रुटि), अतः यंग गुणांक \(Y\) में त्रुटि का एकमात्र स्रोत लंबाई वृद्धि \(\Delta l\) है, जिसकी अधिकतम त्रुटि अल्पतमांक \(\Delta(\Delta l) = \text{LC} = 1.0 \times 10^{-5}\text{ m}\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>यंग प्रत्यास्थता गुणांक: \(Y = \frac{mg L}{A \Delta l}\)। भिन्नात्मक त्रुटि: \(\frac{\Delta Y}{Y} = \frac{\Delta(\Delta l)}{\Delta l}\), तथा प्रतिशत त्रुटि \(\frac{\Delta Y}{Y} \times 100\%\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रारंभिक पाठ्यांक: \(l_1 = 3.20 \times 10^{-2}\text{ m} + 20 \times 1.0 \times 10^{-5}\text{ m}\)।<br/>अंतिम पाठ्यांक: \(l_2 = 3.20 \times 10^{-2}\text{ m} + 45 \times 1.0 \times 10^{-5}\text{ m}\)।<br/>लंबाई में वृद्धि: \(\Delta l = l_2 - l_1 = (45 - 20) \times 1.0 \times 10^{-5}\text{ m} = 25 \times 10^{-5}\text{ m}\)।<br/>\(Y\) में अधिकतम प्रतिशत त्रुटि:<br/>\(\frac{\Delta Y}{Y} \times 100\% = \frac{1.0 \times 10^{-5}}{25 \times 10^{-5}} \times 100\% = 4\%\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अनुपात \(\frac{1}{25}\) का मान \(0.04\) अर्थात \(4\%\) है, जो \(0\text{–}9\) के बीच एक पूर्णांक है। अंतिम उत्तर \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q13 - Angular speed of disc under three forces</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform circular disc of mass \(1.5\text{ kg}\) and radius \(0.5\text{ m}\) is initially at rest on a horizontal frictionless surface. Three forces of equal magnitude \(F = 0.5\text{ N}\) are applied simultaneously along the three sides of an equilateral triangle XYZ with its vertices on the perimeter of the disc (see figure). One second after applying the forces, the angular speed of the disc in \(\text{rad s}^{-1}\) is</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Uniform circular disc with three forces along equilateral triangle XYZ" /></p><hr/><p>\(1.5\text{ kg}\) द्रव्यमान और \(0.5\text{ m}\) त्रिज्या की एक एकसमान वृत्ताकार चकती प्रारंभ में एक क्षैतिज घर्षणरहित सतह पर विरामावस्था में है। समान परिमाण \(F = 0.5\text{ N}\) के तीन बल चकती की परिधि पर शीर्षों वाले एक समबाहु त्रिभुज XYZ की तीनों भुजाओं के अनुदिश एक साथ लगाए जाते हैं (चित्र देखें)। बल लगाने के एक सेकंड बाद, चकती की कोणीय चाल \(\text{rad s}^{-1}\) में है</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Uniform circular disc with three forces along equilateral triangle XYZ" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Uniform circular disc of mass \(M = 1.5\text{ kg}\), radius \(R = 0.5\text{ m}\), initially at rest (\(\omega_0 = 0\)) on a horizontal frictionless surface. Three forces of magnitude \(F = 0.5\text{ N}\) act along the sides of an inscribed equilateral triangle XYZ for time \(t = 1\text{ s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All three forces produce torques in the same rotational sense (anticlockwise in the figure) about the centre O of the disc. Since the three vectors form a closed equilateral triangle, their vector sum is zero (\(\sum \vec{F} = 0\)), so the centre O remains stationary.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Moment of inertia of a disc about its central perpendicular axis: \(I = \frac{1}{2}MR^2\). Perpendicular distance from the centre of a circumscribed circle of radius \(R\) to each side of an inscribed equilateral triangle: \(d = R \sin 30^\circ = \frac{R}{2}\). Net torque: \(\tau = 3Fd\). Angular acceleration: \(\alpha = \frac{\tau}{I}\), and angular speed: \(\omega = \alpha t\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Moment of inertia: \(I = \frac{1}{2}(1.5)(0.5)^2 = \frac{3}{16}\text{ kg m}^2\).<br/>Moment arm of each force: \(d = \frac{0.5}{2} = 0.25\text{ m}\).<br/>Total torque: \(\tau = 3(0.5)(0.25) = \frac{3}{8}\text{ N m}\).<br/>Angular acceleration: \(\alpha = \frac{\tau}{I} = \frac{3/8}{3/16} = 2\text{ rad s}^{-2}\).<br/>Angular speed after \(t = 1\text{ s}\): \(\omega = \alpha t = 2 \times 1 = 2\text{ rad s}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Units check out: \((\text{N m}) / (\text{kg m}^2) \times \text{s} = \text{rad s}^{-1}\). The final answer is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(M = 1.5\text{ kg}\) द्रव्यमान तथा \(R = 0.5\text{ m}\) त्रिज्या की एक एकसमान वृत्ताकार चकती क्षैतिज घर्षणरहित सतह पर प्रारंभ में विराम (\(\omega_0 = 0\)) में है। चकती में अंतर्निहित समबाहु त्रिभुज XYZ की भुजाओं के अनुदिश \(F = 0.5\text{ N}\) परिमाण के तीन बल \(t = 1\text{ s}\) समय तक कार्य करते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>तीनों बल चकती के केंद्र O के परितः एक ही घूर्णन दिशा (चित्र में वामावर्त) में बलाघूर्ण उत्पन्न करते हैं। चूँकि तीनों सदिश एक बंद समबाहु त्रिभुज बनाते हैं, उनका सदिश योग शून्य (\(\sum \vec{F} = 0\)) है, अतः केंद्र O स्थिर रहता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>केंद्रीय लंबवत अक्ष के परितः चकती का जड़त्व आघूर्ण: \(I = \frac{1}{2}MR^2\)। \(R\) त्रिज्या के परिवृत्त के केंद्र से अंतर्निहित समबाहु त्रिभुज की प्रत्येक भुजा की लंबवत दूरी: \(d = R \sin 30^\circ = \frac{R}{2}\)। कुल बलाघूर्ण: \(\tau = 3Fd\)। कोणीय त्वरण: \(\alpha = \frac{\tau}{I}\), तथा कोणीय चाल: \(\omega = \alpha t\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>जड़त्व आघूर्ण: \(I = \frac{1}{2}(1.5)(0.5)^2 = \frac{3}{16}\text{ kg m}^2\)।<br/>प्रत्येक बल की आघूर्ण भुजा: \(d = \frac{0.5}{2} = 0.25\text{ m}\)।<br/>कुल बलाघूर्ण: \(\tau = 3(0.5)(0.25) = \frac{3}{8}\text{ N m}\)।<br/>कोणीय त्वरण: \(\alpha = \frac{\tau}{I} = \frac{3/8}{3/16} = 2\text{ rad s}^{-2}\)।<br/>\(t = 1\text{ s}\) के बाद कोणीय चाल: \(\omega = \alpha t = 2 \times 1 = 2\text{ rad s}^{-1}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>मात्रक सुसंगत हैं: \((\text{N m}) / (\text{kg m}^2) \times \text{s} = \text{rad s}^{-1}\)। अंतिम उत्तर \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q14 - Radius of curvature of charge between two parallel wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two parallel wires in the plane of the paper are distance \(X_0\) apart. A point charge is moving with speed \(u\) between the wires in the same plane at a distance \(X_1\) from one of the wires. When the wires carry current of magnitude \(I\) in the same direction, the radius of curvature of the path of the point charge is \(R_1\). In contrast, if the currents \(I\) in the two wires have directions opposite to each other, the radius of curvature of the path is \(R_2\). If \(\frac{X_0}{X_1} = 3\), the value of \(\frac{R_1}{R_2}\) is</p><hr/><p>कागज के तल में दो समांतर तार \(X_0\) दूरी पर हैं। एक बिंदु आवेश उसी तल में तारों के बीच एक तार से \(X_1\) दूरी पर \(u\) चाल से गतिमान है। जब तारों में समान दिशा में \(I\) परिमाण की धारा प्रवाहित होती है, तो बिंदु आवेश के पथ की वक्रता त्रिज्या \(R_1\) है। इसके विपरीत, यदि दोनों तारों में धाराओं \(I\) की दिशाएँ एक-दूसरे के विपरीत हैं, तो पथ की वक्रता त्रिज्या \(R_2\) है। यदि \(\frac{X_0}{X_1} = 3\) है, तो \(\frac{R_1}{R_2}\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two parallel wires separated by \(X_0\) carry currents of magnitude \(I\). A point charge of mass \(m\), charge \(q\), and speed \(u\) moves in the plane of the wires at distance \(X_1\) from the first wire and \(X_0 - X_1\) from the second wire, with \(\frac{X_0}{X_1} = 3\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The wires are infinitely long and straight, so the magnetic field at any point in their plane is perpendicular to the plane (and hence perpendicular to the velocity \(\vec{u}\) of the charge).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field due to a long straight wire at distance \(r\): \(B = \frac{\mu_0 I}{2\pi r}\). Instantaneous radius of curvature of a charge moving perpendicular to a magnetic field \(B\): \(R = \frac{mu}{qB} \propto \frac{1}{B}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\frac{X_0}{X_1} = 3\), we have \(X_0 = 3X_1\), so the distance from the second wire is \(X_0 - X_1 = 2X_1\).<br/>When currents are in the same direction, the magnetic fields from the two wires at the point are in opposite directions:<br/>\(B_1 = \frac{\mu_0 I}{2\pi X_1} - \frac{\mu_0 I}{2\pi (2X_1)} = \frac{\mu_0 I}{4\pi X_1}\).<br/>When currents are in opposite directions, the magnetic fields are in the same direction:<br/>\(B_2 = \frac{\mu_0 I}{2\pi X_1} + \frac{\mu_0 I}{2\pi (2X_1)} = \frac{3\mu_0 I}{4\pi X_1}\).<br/>Since \(R \propto \frac{1}{B}\) for fixed \(m, u, q\), the ratio of radii of curvature is:<br/>\(\frac{R_1}{R_2} = \frac{B_2}{B_1} = \frac{3\mu_0 I / (4\pi X_1)}{\mu_0 I / (4\pi X_1)} = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Stronger magnetic field \(B_2 = 3B_1\) produces tighter bending (\(R_2 = R_1 / 3\)), so \(R_1 / R_2 = 3\). The final answer is \(3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(X_0\) दूरी पर स्थित दो समांतर तारों में \(I\) परिमाण की धारा प्रवाहित होती है। \(m\) द्रव्यमान, \(q\) आवेश तथा \(u\) चाल का एक बिंदु आवेश तारों के तल में पहले तार से \(X_1\) दूरी तथा दूसरे तार से \(X_0 - X_1\) दूरी पर गतिमान है, जहाँ \(\frac{X_0}{X_1} = 3\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>तार अनंत लंबे और सीधे हैं, अतः उनके तल में किसी भी बिंदु पर चुंबकीय क्षेत्र तल के लंबवत (और इसलिए आवेश के वेग \(\vec{u}\) के लंबवत) होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>लंबे सीधे तार से \(r\) दूरी पर चुंबकीय क्षेत्र: \(B = \frac{\mu_0 I}{2\pi r}\)। चुंबकीय क्षेत्र \(B\) के लंबवत गतिमान आवेश के पथ की तात्क्षणिक वक्रता त्रिज्या: \(R = \frac{mu}{qB} \propto \frac{1}{B}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(\frac{X_0}{X_1} = 3\), इसलिए \(X_0 = 3X_1\), अतः दूसरे तार से दूरी \(X_0 - X_1 = 2X_1\) है।<br/>जब धाराएँ समान दिशा में हों, तो उस बिंदु पर दोनों तारों के चुंबकीय क्षेत्र विपरीत दिशाओं में होते हैं:<br/>\(B_1 = \frac{\mu_0 I}{2\pi X_1} - \frac{\mu_0 I}{2\pi (2X_1)} = \frac{\mu_0 I}{4\pi X_1}\)।<br/>जब धाराएँ विपरीत दिशाओं में हों, तो चुंबकीय क्षेत्र समान दिशा में होते हैं:<br/>\(B_2 = \frac{\mu_0 I}{2\pi X_1} + \frac{\mu_0 I}{2\pi (2X_1)} = \frac{3\mu_0 I}{4\pi X_1}\)।<br/>चूँकि नियत \(m, u, q\) के लिए \(R \propto \frac{1}{B}\) है, वक्रता त्रिज्याओं का अनुपात:<br/>\(\frac{R_1}{R_2} = \frac{B_2}{B_1} = \frac{3\mu_0 I / (4\pi X_1)}{\mu_0 I / (4\pi X_1)} = 3\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रबल चुंबकीय क्षेत्र \(B_2 = 3B_1\) अधिक तीव्र वक्रता (\(R_2 = R_1 / 3\)) उत्पन्न करता है, अतः \(R_1 / R_2 = 3\)। अंतिम उत्तर \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q15 - Dimensional analysis of visibility distance in fog</text></name>
+    <questiontext format="html"><text><![CDATA[<p>To find the distance \(d\) over which a signal can be seen clearly in foggy conditions, a railways engineer uses dimensional analysis and assumes that the distance depends on the mass density \(\rho\) of the fog, intensity (power/area) \(S\) of the light from the signal and its frequency \(f\). The engineer finds that \(d\) is proportional to \(S^{1/n}\). The value of \(n\) is</p><hr/><p>कोहरे की स्थिति में वह दूरी \(d\) ज्ञात करने के लिए जिस तक एक सिग्नल स्पष्ट रूप से देखा जा सकता है, एक रेलवे अभियंता विमीय विश्लेषण का उपयोग करता है और मानता है कि यह दूरी कोहरे के द्रव्यमान घनत्व \(\rho\), सिग्नल से आने वाले प्रकाश की तीव्रता (शक्ति/क्षेत्रफल) \(S\) तथा उसकी आवृत्ति \(f\) पर निर्भर करती है। अभियंता पाता है कि \(d\), \(S^{1/n}\) के अनुक्रमानुपाती है। \(n\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Visibility distance \(d\) depends on mass density \(\rho\), light intensity \(S\) (power per unit area), and frequency \(f\), with \(d \propto S^{1/n}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Express \(d = k\,\rho^a S^b f^c\), where \(k\) is a dimensionless constant and \(a, b, c\) are real exponents.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dimensional formulas in \(M, L, T\):<br/>\([d] = [L^1]\), \([\rho] = [M^1 L^{-3}]\), \([S] = \frac{[\text{Power}]}{[\text{Area}]} = \frac{[M^1 L^2 T^{-3}]}{[L^2]} = [M^1 T^{-3}]\), and \([f] = [T^{-1}]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating dimensions on both sides of \(d = k\,\rho^a S^b f^c\):<br/>\([M^0 L^1 T^0] = [M^1 L^{-3}]^a [M^1 T^{-3}]^b [T^{-1}]^c = [M^{a+b} L^{-3a} T^{-3b-c}]\).<br/>Comparing powers of \(L\): \(-3a = 1 \implies a = -\frac{1}{3}\).<br/>Comparing powers of \(M\): \(a + b = 0 \implies b = -a = \frac{1}{3}\).<br/>Since \(d \propto S^b = S^{1/3}\) and \(d \propto S^{1/n}\), we obtain \(n = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = -1/3\), \(b = 1/3\), and \(c = -3b = -1\), \([\rho^{-1/3} S^{1/3} f^{-1}] = [M^{-1/3} L^1][M^{1/3} T^{-1}][T^1] = [L^1]\), confirming dimensional consistency. The final answer is \(3\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>दृश्यता दूरी \(d\) कोहरे के द्रव्यमान घनत्व \(\rho\), प्रकाश की तीव्रता \(S\) (शक्ति प्रति एकांक क्षेत्रफल) तथा आवृत्ति \(f\) पर निर्भर करती है, जहाँ \(d \propto S^{1/n}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(d = k\,\rho^a S^b f^c\), जहाँ \(k\) एक विमाहीन स्थिरांक है तथा \(a, b, c\) वास्तविक घातांक हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(M, L, T\) में विमीय सूत्र:<br/>\([d] = [L^1]\), \([\rho] = [M^1 L^{-3}]\), \([S] = \frac{[\text{शक्ति}]}{[\text{क्षेत्रफल}]} = \frac{[M^1 L^2 T^{-3}]}{[L^2]} = [M^1 T^{-3}]\), तथा \([f] = [T^{-1}]\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(d = k\,\rho^a S^b f^c\) के दोनों पक्षों की विमाओं की तुलना करने पर:<br/>\([M^0 L^1 T^0] = [M^1 L^{-3}]^a [M^1 T^{-3}]^b [T^{-1}]^c = [M^{a+b} L^{-3a} T^{-3b-c}]\)।<br/>\(L\) की घातों की तुलना से: \(-3a = 1 \implies a = -\frac{1}{3}\)।<br/>\(M\) की घातों की तुलना से: \(a + b = 0 \implies b = -a = \frac{1}{3}\)।<br/>चूँकि \(d \propto S^b = S^{1/3}\) तथा \(d \propto S^{1/n}\), अतः \(n = 3\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = -1/3\), \(b = 1/3\), तथा \(c = -3b = -1\) रखने पर \([\rho^{-1/3} S^{1/3} f^{-1}] = [M^{-1/3} L^1][M^{1/3} T^{-1}][T^1] = [L^1]\) प्राप्त होता है, जो विमीय सुसंगतता की पुष्टि करता है। अंतिम उत्तर \(3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q16 - Conversion of galvanometer to voltmeter and ammeter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A galvanometer gives full scale deflection with \(0.006\text{ A}\) current. By connecting it to a \(4990\,\Omega\) resistance, it can be converted into a voltmeter of range \(0\text{–}30\text{ V}\). If connected to a \(\frac{2n}{249}\,\Omega\) resistance, it becomes an ammeter of range \(0\text{–}1.5\text{ A}\). The value of \(n\) is</p><hr/><p>एक धारामापी \(0.006\text{ A}\) धारा पर पूर्ण पैमाना विक्षेप देता है। इसे \(4990\,\Omega\) के प्रतिरोध से जोड़कर \(0\text{–}30\text{ V}\) परास के वोल्टमीटर में परिवर्तित किया जा सकता है। यदि इसे \(\frac{2n}{249}\,\Omega\) के प्रतिरोध से जोड़ा जाए, तो यह \(0\text{–}1.5\text{ A}\) परास का अमीटर बन जाता है। \(n\) का मान है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Full-scale deflection current \(I_g = 0.006\text{ A}\). Voltmeter series resistance \(R_s = 4990\,\Omega\) for range \(V = 30\text{ V}\). Ammeter shunt resistance \(S = \frac{2n}{249}\,\Omega\) for range \(I = 1.5\text{ A}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(G\) be the internal resistance of the galvanometer. In voltmeter mode, \(R_s\) is connected in series with \(G\); in ammeter mode, \(S\) is connected in parallel with \(G\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For voltmeter conversion: \(V = I_g(G + R_s)\). For ammeter conversion: \(I_g G = (I - I_g)S\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the voltmeter equation:<br/>\(30 = 0.006(G + 4990) \implies G + 4990 = \frac{30}{0.006} = 5000\,\Omega \implies G = 10\,\Omega\).<br/>From the ammeter equation:<br/>\((0.006)(10) = (1.5 - 0.006)S \implies 0.06 = 1.494\,S\).<br/>Solving for \(S\): \(S = \frac{0.06}{1.494} = \frac{60}{1494} = \frac{10}{249}\,\Omega\).<br/>Comparing with \(S = \frac{2n}{249}\,\Omega\) gives \(2n = 10 \implies n = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(S = \frac{10}{249}\,\Omega\) in parallel with \(G = 10\,\Omega\), the shunt carries \(249 \times 0.006 = 1.494\text{ A}\), so total current is \(1.494 + 0.006 = 1.5\text{ A}\). The final answer is \(5\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>पूर्ण पैमाना विक्षेप धारा \(I_g = 0.006\text{ A}\) है। \(V = 30\text{ V}\) परास के वोल्टमीटर के लिए श्रेणी प्रतिरोध \(R_s = 4990\,\Omega\) है। \(I = 1.5\text{ A}\) परास के अमीटर के लिए शंट प्रतिरोध \(S = \frac{2n}{249}\,\Omega\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए धारामापी का आंतरिक प्रतिरोध \(G\) है। वोल्टमीटर बनाने के लिए \(R_s\) को \(G\) के साथ श्रेणी क्रम में तथा अमीटर बनाने के लिए \(S\) को \(G\) के साथ समांतर क्रम में जोड़ा जाता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>वोल्टमीटर रूपांतरण के लिए: \(V = I_g(G + R_s)\)। अमीटर रूपांतरण के लिए: \(I_g G = (I - I_g)S\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>वोल्टमीटर समीकरण से:<br/>\(30 = 0.006(G + 4990) \implies G + 4990 = \frac{30}{0.006} = 5000\,\Omega \implies G = 10\,\Omega\)।<br/>अमीटर समीकरण से:<br/>\((0.006)(10) = (1.5 - 0.006)S \implies 0.06 = 1.494\,S\)।<br/>\(S\) के लिए हल करने पर: \(S = \frac{0.06}{1.494} = \frac{60}{1494} = \frac{10}{249}\,\Omega\)।<br/>\(S = \frac{2n}{249}\,\Omega\) से तुलना करने पर \(2n = 10 \implies n = 5\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(G = 10\,\Omega\) के समांतर में \(S = \frac{10}{249}\,\Omega\) जोड़ने पर शंट से \(249 \times 0.006 = 1.494\text{ A}\) धारा प्रवाहित होती है, जिससे कुल धारा \(1.494 + 0.006 = 1.5\text{ A}\) हो जाती है। अंतिम उत्तर \(5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q17 - Work-energy theorem on an elliptical rail</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an elliptically shaped rail PQ in the vertical plane with \(OP = 3\text{ m}\) and \(OQ = 4\text{ m}\). A block of mass \(1\text{ kg}\) is pulled along the rail from P to Q with a force of \(18\text{ N}\), which is always parallel to line PQ (see the figure given). Assuming no frictional losses, the kinetic energy of the block when it reaches Q is \((n \times 10)\text{ Joules}\). The value of \(n\) is (take acceleration due to gravity \(= 10\text{ m s}^{-2}\))</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Elliptical rail PQ in vertical plane with OP = 3 m and OQ = 4 m" /></p><hr/><p>ऊर्ध्वाधर तल में एक दीर्घवृत्ताकार रेल PQ पर विचार कीजिए जिसमें \(OP = 3\text{ m}\) तथा \(OQ = 4\text{ m}\) है। \(1\text{ kg}\) द्रव्यमान के एक गुटके को \(18\text{ N}\) के बल से रेल के अनुदिश P से Q तक खींचा जाता है, जो सदैव रेखा PQ के समांतर रहता है (दिया गया चित्र देखें)। घर्षण हानि न होने की स्थिति में, जब गुटका Q पर पहुँचता है तो उसकी गतिज ऊर्जा \((n \times 10)\text{ जूल}\) है। \(n\) का मान है (गुरुत्वीय त्वरण \(= 10\text{ m s}^{-2}\) लें)</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Elliptical rail PQ in vertical plane with OP = 3 m and OQ = 4 m" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Elliptical rail PQ in a vertical plane with \(OP = 3\text{ m}\) (horizontal) and \(OQ = 4\text{ m}\) (vertical). Block mass \(m = 1\text{ kg}\), constant pulling force \(F = 18\text{ N}\) directed always parallel to line PQ, no friction, \(g = 10\text{ m s}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The block starts from rest at P (\(K_P = 0\)). Since the force \(\vec{F}\) is constant in both magnitude and direction (along \(\vec{PQ}\)), its work depends only on the net displacement \(\vec{PQ}\). The normal reaction from the frictionless rail does zero work.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Work-energy theorem: \(K_Q - K_P = W_F + W_g\), where \(W_F = \vec{F} \cdot \vec{PQ} = F \cdot PQ\) and \(W_g = -mgh\) with \(h = OQ\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The length of the displacement vector \(\vec{PQ}\) is \(PQ = \sqrt{OP^2 + OQ^2} = \sqrt{3^2 + 4^2} = 5\text{ m}\).<br/>Work done by the applied force: \(W_F = F \cdot PQ = 18 \times 5 = 90\text{ J}\).<br/>Work done by gravity: \(W_g = -mg(OQ) = -(1)(10)(4) = -40\text{ J}\).<br/>By the work-energy theorem, the kinetic energy at Q is:<br/>\(K_Q = 90 + (-40) = 50\text{ J} = 5 \times 10\text{ J}\).<br/>Comparing with \((n \times 10)\text{ J}\) gives \(n = 5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(W_F &gt; |W_g|\), the block gains net positive kinetic energy of \(50\text{ J}\). The final answer is \(5\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>ऊर्ध्वाधर तल में दीर्घवृत्ताकार रेल PQ में \(OP = 3\text{ m}\) (क्षैतिज) तथा \(OQ = 4\text{ m}\) (ऊर्ध्वाधर) है। गुटके का द्रव्यमान \(m = 1\text{ kg}\), नियत बल \(F = 18\text{ N}\) सदैव रेखा PQ के समांतर, घर्षण शून्य, तथा \(g = 10\text{ m s}^{-2}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>गुटका P से विराम से प्रारंभ होता है (\(K_P = 0\))। चूँकि बल \(\vec{F}\) का परिमाण और दिशा (\(\vec{PQ}\) के अनुदिश) दोनों नियत हैं, इसके द्वारा किया गया कार्य केवल कुल विस्थापन \(\vec{PQ}\) पर निर्भर करता है। घर्षणरहित रेल की अभिलंब प्रतिक्रिया द्वारा किया गया कार्य शून्य है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>कार्य-ऊर्जा प्रमेय: \(K_Q - K_P = W_F + W_g\), जहाँ \(W_F = \vec{F} \cdot \vec{PQ} = F \cdot PQ\) तथा \(W_g = -mgh\) जहाँ \(h = OQ\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>विस्थापन सदिश \(\vec{PQ}\) की लंबाई \(PQ = \sqrt{OP^2 + OQ^2} = \sqrt{3^2 + 4^2} = 5\text{ m}\) है।<br/>आरोपित बल द्वारा किया गया कार्य: \(W_F = F \cdot PQ = 18 \times 5 = 90\text{ J}\)।<br/>गुरुत्व बल द्वारा किया गया कार्य: \(W_g = -mg(OQ) = -(1)(10)(4) = -40\text{ J}\)।<br/>कार्य-ऊर्जा प्रमेय से, Q पर गतिज ऊर्जा:<br/>\(K_Q = 90 + (-40) = 50\text{ J} = 5 \times 10\text{ J}\)।<br/>\((n \times 10)\text{ J}\) से तुलना करने पर \(n = 5\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(W_F &gt; |W_g|\), गुटके को \(50\text{ J}\) की धनात्मक गतिज ऊर्जा प्राप्त होती है। अंतिम उत्तर \(5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q18 - Collision time of two balls inside accelerating rocket</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A rocket is moving in a gravity free space with a constant acceleration of \(2\text{ m s}^{-2}\) along \(+x\) direction (see figure). The length of a chamber inside the rocket is \(4\text{ m}\). A ball is thrown from the left end of the chamber in \(+x\) direction with a speed of \(0.3\text{ m s}^{-1}\) relative to the rocket. At the same time, another ball is thrown in \(-x\) direction with a speed of \(0.2\text{ m s}^{-1}\) from its right end relative to the rocket. The time in seconds when the two balls hit each other is</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Rocket chamber of length 4 m accelerating at 2 m/s^2 with two balls thrown toward each other" /></p><hr/><p>एक रॉकेट गुरुत्व-मुक्त अंतरिक्ष में \(+x\) दिशा के अनुदिश \(2\text{ m s}^{-2}\) के नियत त्वरण से गति कर रहा है (चित्र देखें)। रॉकेट के भीतर एक कक्ष की लंबाई \(4\text{ m}\) है। कक्ष के बाएँ सिरे से एक गेंद \(+x\) दिशा में रॉकेट के सापेक्ष \(0.3\text{ m s}^{-1}\) की चाल से फेंकी जाती है। उसी समय, इसके दाएँ सिरे से दूसरी गेंद \(-x\) दिशा में रॉकेट के सापेक्ष \(0.2\text{ m s}^{-1}\) की चाल से फेंकी जाती है। वह समय सेकंड में जब दोनों गेंदें एक-दूसरे से टकराती हैं, है</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Rocket chamber of length 4 m accelerating at 2 m/s^2 with two balls thrown toward each other" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Rocket acceleration \(a = 2\text{ m s}^{-2}\) in \(+x\) direction in gravity-free space. Chamber length \(L = 4\text{ m}\). Ball 1 is thrown from \(x_1(0) = 0\) with initial velocity \(u_1 = +0.3\text{ m s}^{-1}\) relative to the rocket. Ball 2 is thrown from \(x_2(0) = 4\text{ m}\) with initial velocity \(u_2 = -0.2\text{ m s}^{-1}\) relative to the rocket.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Working in the non-inertial reference frame of the rocket, both balls experience a pseudo-acceleration \(a_{\text{rel}} = -a = -2\text{ m s}^{-2}\) along the \(-x\) direction.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Relative position equations: \(x_1(t) = u_1 t + \frac{1}{2}a_{\text{rel}} t^2\) and \(x_2(t) = L + u_2 t + \frac{1}{2}a_{\text{rel}} t^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Interpretation 1 (Physical wall constraint at \(x = 0\)):<br/>Ball 1 moves forward and returns to the left wall (\(x_1 = 0\)) at \(0.3t - t^2 = 0 \implies t = 0.3\text{ s}\). If it stops at the left wall (\(x_1 = 0\) for \(t \ge 0.3\text{ s}\)), Ball 2 hits it when \(x_2(t) = 0\):<br/>\(4 - 0.2t - t^2 = 0 \implies t^2 + 0.2t - 4 = 0\).<br/>\(t = \frac{-0.2 + \sqrt{0.04 + 16}}{2} \approx 1.90\text{ s} \approx 2\text{ s}\).<br/>Interpretation 2 (Ignoring the left wall boundary):<br/>Equating \(x_1(t) = x_2(t)\) directly gives:<br/>\(0.3t - t^2 = 4 - 0.2t - t^2 \implies 0.5t = 4 \implies t = 8\text{ s}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(2\) (nearest integer accounting for the left wall) and \(8\) (direct relative-motion solution) are accepted by the official exam key. The final answer is \(2\) or \(8\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>गुरुत्व-मुक्त अंतरिक्ष में रॉकेट का त्वरण \(+x\) दिशा में \(a = 2\text{ m s}^{-2}\) है। कक्ष की लंबाई \(L = 4\text{ m}\) है। गेंद 1 को \(x_1(0) = 0\) से रॉकेट के सापेक्ष प्रारंभिक वेग \(u_1 = +0.3\text{ m s}^{-1}\) से फेंका जाता है। गेंद 2 को \(x_2(0) = 4\text{ m}\) से रॉकेट के सापेक्ष प्रारंभिक वेग \(u_2 = -0.2\text{ m s}^{-1}\) से फेंका जाता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>रॉकेट के अजड़त्वीय निर्देश तंत्र में कार्य करने पर, दोनों गेंदों पर \(-x\) दिशा में छद्म-त्वरण \(a_{\text{rel}} = -a = -2\text{ m s}^{-2}\) कार्य करता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>सापेक्ष स्थिति समीकरण: \(x_1(t) = u_1 t + \frac{1}{2}a_{\text{rel}} t^2\) तथा \(x_2(t) = L + u_2 t + \frac{1}{2}a_{\text{rel}} t^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>व्याख्या 1 (\(x = 0\) पर बाईं दीवार के प्रतिबंध सहित):<br/>गेंद 1 आगे जाकर \(0.3t - t^2 = 0 \implies t = 0.3\text{ s}\) पर बाईं दीवार (\(x_1 = 0\)) पर लौट आती है। यदि यह बाईं दीवार पर रुक जाती है (\(t \ge 0.3\text{ s}\) के लिए \(x_1 = 0\)), तो गेंद 2 इससे तब टकराती है जब \(x_2(t) = 0\):<br/>\(4 - 0.2t - t^2 = 0 \implies t^2 + 0.2t - 4 = 0\)।<br/>\(t = \frac{-0.2 + \sqrt{0.04 + 16}}{2} \approx 1.90\text{ s} \approx 2\text{ s}\)।<br/>व्याख्या 2 (बाईं दीवार की सीमा को अनदेखा करते हुए):<br/>सीधे \(x_1(t) = x_2(t)\) रखने पर:<br/>\(0.3t - t^2 = 4 - 0.2t - t^2 \implies 0.5t = 4 \implies t = 8\text{ s}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>आधिकारिक परीक्षा कुंजी में \(2\) (बाईं दीवार को ध्यान में रखते हुए निकटतम पूर्णांक) तथा \(8\) (प्रत्यक्ष सापेक्ष-गति हल) दोनों को मान्य माना गया है। अंतिम उत्तर \(2\) या \(8\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q19 - Conservation of angular momentum on rotating platform</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A horizontal circular platform of radius \(0.5\text{ m}\) and mass \(0.45\text{ kg}\) is free to rotate about its axis. Two massless spring toy-guns, each carrying a steel ball of mass \(0.05\text{ kg}\) are attached to the platform at a distance \(0.25\text{ m}\) from the centre on its either sides along its diameter (see figure). Each gun simultaneously fires the balls horizontally and perpendicular to the diameter in opposite directions. After leaving the platform, the balls have horizontal speed of \(9\text{ m s}^{-1}\) with respect to the ground. The rotational speed of the platform in \(\text{rad s}^{-1}\) after the balls leave the platform is</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Horizontal circular platform with two toy guns firing balls in opposite directions" /></p><hr/><p>\(0.5\text{ m}\) त्रिज्या और \(0.45\text{ kg}\) द्रव्यमान का एक क्षैतिज वृत्ताकार मंच अपने अक्ष के परितः घूमने के लिए स्वतंत्र है। दो द्रव्यमानहीन स्प्रिंग खिलौना-बंदूकें, जिनमें से प्रत्येक में \(0.05\text{ kg}\) द्रव्यमान की एक स्टील की गेंद है, मंच के केंद्र से \(0.25\text{ m}\) की दूरी पर इसके व्यास के अनुदिश दोनों ओर लगी हैं (चित्र देखें)। प्रत्येक बंदूक एक साथ गेंदों को क्षैतिज रूप से तथा व्यास के लंबवत विपरीत दिशाओं में दागती है। मंच छोड़ने के बाद, गेंदों की जमीन के सापेक्ष क्षैतिज चाल \(9\text{ m s}^{-1}\) है। गेंदों के मंच छोड़ने के बाद मंच की घूर्णन चाल \(\text{rad s}^{-1}\) में है</p><p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Horizontal circular platform with two toy guns firing balls in opposite directions" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circular platform of mass \(M = 0.45\text{ kg}\) and radius \(R = 0.5\text{ m}\). Two steel balls each of mass \(m = 0.05\text{ kg}\) are located at distance \(r = 0.25\text{ m}\) on opposite sides of the centre. They are fired horizontally and tangentially in opposite directions with ground speed \(v = 9\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The system (platform + two balls) is initially at rest (\(L_i = 0\)) and experiences no external torque about the vertical axis of rotation. Taking the angular momentum of the fired balls as positive, the platform recoils in the opposite rotational sense.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Moment of inertia of the circular disc platform: \(I_p = \frac{1}{2}MR^2\). Conservation of angular momentum about the central vertical axis: \(L_i = L_f \implies 0 = 2mvr - I_p \omega\), so \(\omega = \frac{2mvr}{I_p}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Moment of inertia of the platform:<br/>\(I_p = \frac{1}{2}(0.45)(0.5)^2 = 0.05625\text{ kg m}^2\).<br/>Magnitude of total angular momentum of the two balls:<br/>\(L_{\text{balls}} = 2mvr = 2(0.05)(9)(0.25) = 0.225\text{ kg m}^2\text{ s}^{-1}\).<br/>Rotational speed of the platform:<br/>\(\omega = \frac{0.225}{0.05625} = 4\text{ rad s}^{-1}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(0.225 / 0.05625 = 4\) exactly, and the units \(\text{kg m}^2\text{ s}^{-1} / \text{kg m}^2 = \text{rad s}^{-1}\) are consistent. The final answer is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>वृत्ताकार मंच का द्रव्यमान \(M = 0.45\text{ kg}\) और त्रिज्या \(R = 0.5\text{ m}\) है। \(m = 0.05\text{ kg}\) द्रव्यमान की दो स्टील की गेंदें केंद्र के दोनों ओर \(r = 0.25\text{ m}\) दूरी पर स्थित हैं। उन्हें जमीन के सापेक्ष \(v = 9\text{ m s}^{-1}\) चाल से क्षैतिज और स्पर्शरेखीय रूप से विपरीत दिशाओं में दागा जाता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>निकाय (मंच + दोनों गेंदें) प्रारंभ में विराम में है (\(L_i = 0\)) और घूर्णन के ऊर्ध्वाधर अक्ष के परितः कोई बाह्य बलाघूर्ण नहीं है। दागी गई गेंदों के कोणीय संवेग को धनात्मक लेने पर मंच विपरीत घूर्णन दिशा में प्रतिक्षिप्त होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>वृत्ताकार चकती मंच का जड़त्व आघूर्ण: \(I_p = \frac{1}{2}MR^2\)। केंद्रीय ऊर्ध्वाधर अक्ष के परितः कोणीय संवेग संरक्षण: \(L_i = L_f \implies 0 = 2mvr - I_p \omega\), अतः \(\omega = \frac{2mvr}{I_p}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मंच का जड़त्व आघूर्ण:<br/>\(I_p = \frac{1}{2}(0.45)(0.5)^2 = 0.05625\text{ kg m}^2\)।<br/>दोनों गेंदों के कुल कोणीय संवेग का परिमाण:<br/>\(L_{\text{balls}} = 2mvr = 2(0.05)(9)(0.25) = 0.225\text{ kg m}^2\text{ s}^{-1}\)।<br/>मंच की घूर्णन चाल:<br/>\(\omega = \frac{0.225}{0.05625} = 4\text{ rad s}^{-1}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(0.225 / 0.05625 = 4\) यथार्थ रूप से प्राप्त होता है, और मात्रक \(\text{kg m}^2\text{ s}^{-1} / \text{kg m}^2 = \text{rad s}^{-1}\) सुसंगत हैं। अंतिम उत्तर \(4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2014_SECTION2_NUM_Q20 - First law of thermodynamics along two paths</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thermodynamic system is taken from an initial state \(i\) with internal energy \(U_i = 100\text{ J}\) to the final state \(f\) along two different paths \(iaf\) and \(ibf\), as schematically shown in the figure. The work done by the system along the paths \(af\), \(ib\) and \(bf\) are \(W_{af} = 200\text{ J}\), \(W_{ib} = 50\text{ J}\) and \(W_{bf} = 100\text{ J}\) respectively. The heat supplied to the system along the path \(iaf\), \(ib\) and \(bf\) are \(Q_{iaf}\), \(Q_{ib}\) and \(Q_{bf}\) respectively. If the internal energy of the system in the state \(b\) is \(U_b = 200\text{ J}\) and \(Q_{iaf} = 500\text{ J}\), the ratio \(Q_{bf}/Q_{ib}\) is</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="P-V diagram showing paths iaf and ibf between states i and f" /></p><hr/><p>एक ऊष्मागतिक निकाय को प्रारंभिक अवस्था \(i\) से, जिसकी आंतरिक ऊर्जा \(U_i = 100\text{ J}\) है, अंतिम अवस्था \(f\) तक दो भिन्न पथों \(iaf\) और \(ibf\) के अनुदिश ले जाया जाता है, जैसा कि चित्र में आरेखीय रूप से दर्शाया गया है। पथों \(af\), \(ib\) और \(bf\) के अनुदिश निकाय द्वारा किया गया कार्य क्रमशः \(W_{af} = 200\text{ J}\), \(W_{ib} = 50\text{ J}\) और \(W_{bf} = 100\text{ J}\) है। पथ \(iaf\), \(ib\) और \(bf\) के अनुदिश निकाय को दी गई ऊष्मा क्रमशः \(Q_{iaf}\), \(Q_{ib}\) और \(Q_{bf}\) है। यदि अवस्था \(b\) में निकाय की आंतरिक ऊर्जा \(U_b = 200\text{ J}\) तथा \(Q_{iaf} = 500\text{ J}\) है, तो अनुपात \(Q_{bf}/Q_{ib}\) है</p><p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="P-V diagram showing paths iaf and ibf between states i and f" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(U_i = 100\text{ J}\), \(U_b = 200\text{ J}\), \(W_{af} = 200\text{ J}\), \(W_{ib} = 50\text{ J}\), \(W_{bf} = 100\text{ J}\), and \(Q_{iaf} = 500\text{ J}\). From the \(P\text{-}V\) diagram, process \(ia\) is isochoric (constant volume), so \(W_{ia} = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Heat \(Q\) supplied to the system is positive, work \(W\) done by the system is positive, and internal energy \(U\) is a state function independent of the path.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First Law of Thermodynamics: \(Q = \Delta U + W = (U_{\text{final}} - U_{\text{initial}}) + W\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Along path \(iaf\): total work \(W_{iaf} = W_{ia} + W_{af} = 0 + 200 = 200\text{ J}\).<br/>Using the First Law: \(\Delta U_{if} = Q_{iaf} - W_{iaf} = 500 - 200 = 300\text{ J}\).<br/>Hence \(U_f = U_i + 300 = 100 + 300 = 400\text{ J}\).<br/>Along path \(ib\): \(\Delta U_{ib} = U_b - U_i = 200 - 100 = 100\text{ J}\), so<br/>\(Q_{ib} = \Delta U_{ib} + W_{ib} = 100 + 50 = 150\text{ J}\).<br/>Along path \(bf\): \(\Delta U_{bf} = U_f - U_b = 400 - 200 = 200\text{ J}\), so<br/>\(Q_{bf} = \Delta U_{bf} + W_{bf} = 200 + 100 = 300\text{ J}\).<br/>Therefore, the ratio is \(\frac{Q_{bf}}{Q_{ib}} = \frac{300}{150} = 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Total heat along \(ibf\) is \(150 + 300 = 450\text{ J}\), and total work along \(ibf\) is \(50 + 100 = 150\text{ J}\), giving \(\Delta U_{if} = 450 - 150 = 300\text{ J}\), which matches path \(iaf\). The final answer is \(2\).</p><hr/><p><strong>चरण 1: दिए गए आंकड़े और स्थितियाँ</strong><br/>\(U_i = 100\text{ J}\), \(U_b = 200\text{ J}\), \(W_{af} = 200\text{ J}\), \(W_{ib} = 50\text{ J}\), \(W_{bf} = 100\text{ J}\), तथा \(Q_{iaf} = 500\text{ J}\) है। \(P\text{-}V\) आरेख से प्रक्रम \(ia\) समआयतनिक (नियत आयतन) है, अतः \(W_{ia} = 0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>निकाय को दी गई ऊष्मा \(Q\) धनात्मक है, निकाय द्वारा किया गया कार्य \(W\) धनात्मक है, तथा आंतरिक ऊर्जा \(U\) एक अवस्था फलन है जो पथ पर निर्भर नहीं करती।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>ऊष्मागतिकी का प्रथम नियम: \(Q = \Delta U + W = (U_{\text{अंतिम}} - U_{\text{प्रारंभिक}}) + W\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>पथ \(iaf\) के अनुदिश: कुल कार्य \(W_{iaf} = W_{ia} + W_{af} = 0 + 200 = 200\text{ J}\)।<br/>प्रथम नियम से: \(\Delta U_{if} = Q_{iaf} - W_{iaf} = 500 - 200 = 300\text{ J}\)।<br/>अतः \(U_f = U_i + 300 = 100 + 300 = 400\text{ J}\)।<br/>पथ \(ib\) के अनुदिश: \(\Delta U_{ib} = U_b - U_i = 200 - 100 = 100\text{ J}\), इसलिए<br/>\(Q_{ib} = \Delta U_{ib} + W_{ib} = 100 + 50 = 150\text{ J}\)।<br/>पथ \(bf\) के अनुदिश: \(\Delta U_{bf} = U_f - U_b = 400 - 200 = 200\text{ J}\), इसलिए<br/>\(Q_{bf} = \Delta U_{bf} + W_{bf} = 200 + 100 = 300\text{ J}\)।<br/>अतः अनुपात \(\frac{Q_{bf}}{Q_{ib}} = \frac{300}{150} = 2\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>पथ \(ibf\) के अनुदिश कुल ऊष्मा \(150 + 300 = 450\text{ J}\) तथा कुल कार्य \(50 + 100 = 150\text{ J}\) है, जिससे \(\Delta U_{if} = 450 - 150 = 300\text{ J}\) प्राप्त होता है, जो पथ \(iaf\) से मेल खाता है। अंतिम उत्तर \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>code:1</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

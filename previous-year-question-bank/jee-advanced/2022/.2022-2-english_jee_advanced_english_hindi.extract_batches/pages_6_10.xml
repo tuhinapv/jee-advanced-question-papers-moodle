@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q14 - Behavior of solution to linear differential equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For \(x \in \mathbb{R}\), let the function \(y(x)\) be the solution of the differential equation \[\frac{dy}{dx} + 12y = \cos\left(\frac{\pi}{12}x\right), \quad y(0) = 0.\] Then, which of the following statements is/are TRUE?</p><hr/><p>\(x \in \mathbb{R}\) के लिए, मान लीजिए कि फलन \(y(x)\) अवकल समीकरण \[\frac{dy}{dx} + 12y = \cos\left(\frac{\pi}{12}x\right), \quad y(0) = 0\] का हल है। तब, निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The linear differential equation is \(\frac{dy}{dx} + 12y = \cos\left(\frac{\pi}{12}x\right)\) for \(x \in \mathbb{R}\), with initial condition \(y(0) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\omega = \frac{\pi}{12}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The integrating factor is \(\text{IF} = e^{\int 12 \, dx} = e^{12x}\). Also \(\int e^{ax}\cos(bx)\,dx = \frac{e^{ax}}{a^2 + b^2}(a\cos(bx) + b\sin(bx)) + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying by \(e^{12x}\) and integrating from \(0\) to \(x\) using \(y(0) = 0\):<br/>\[y(x)e^{12x} = \int_0^x e^{12t}\cos(\omega t)\,dt = \left[\frac{e^{12t}}{144 + \omega^2}(12\cos(\omega t) + \omega\sin(\omega t))\right]_0^x.\]<br/>Thus,<br/>\[y(x) = \frac{12\cos(\omega x) + \omega\sin(\omega x) - 12e^{-12x}}{144 + \omega^2}.\]<br/>Analyzing the properties of \(y(x)\):<br/>1) As \(x \to -\infty\), \(-12e^{-12x} \to -\infty\), while \(12\cos(\omega x) + \omega\sin(\omega x)\) is bounded. Hence \(y(x) \to -\infty\), so \(y(x)\) is not periodic.<br/>2) For large positive \(x\), \(e^{-12x} \to 0\) and \(y(x) \approx \frac{12\cos(\omega x) + \omega\sin(\omega x)}{144 + \omega^2}\), which oscillates infinitely many times between positive and negative values around \(0\). Therefore, \(y(x)\) is neither strictly increasing nor strictly decreasing.<br/>3) Because \(y(x)\) is continuous and oscillates infinitely many times across \(y = 0\) for \(x &gt; 0\), the horizontal line \(y = \beta\) (for instance, \(\beta = 0\)) intersects the curve \(y = y(x)\) at infinitely many points.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The only true statement is that there exists a real number \(\beta\) such that the line \(y = \beta\) intersects the curve \(y = y(x)\) at infinitely many points.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>रैखिक अवकल समीकरण \(\frac{dy}{dx} + 12y = \cos\left(\frac{\pi}{12}x\right)\), \(x \in \mathbb{R}\) के लिए तथा प्रारंभिक शर्त \(y(0) = 0\) के साथ दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(\omega = \frac{\pi}{12}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समाकलन गुणक \(\text{IF} = e^{12x}\) तथा \(\int e^{ax}\cos(bx)\,dx = \frac{e^{ax}}{a^2 + b^2}(a\cos(bx) + b\sin(bx)) + C\) का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(e^{12x}\) से गुणा करके \(0\) से \(x\) तक समाकलन करने पर:<br/>\[y(x) = \frac{12\cos(\omega x) + \omega\sin(\omega x) - 12e^{-12x}}{144 + \omega^2}.\]<br/>1) जैसे-जैसे \(x \to -\infty\), \(-12e^{-12x} \to -\infty\) होता है, जिससे \(y(x) \to -\infty\)। अतः \(y(x)\) आवर्ती नहीं है।<br/>2) बड़े धनात्मक \(x\) के लिए \(e^{-12x} \to 0\) और \(y(x)\) शून्य के सापेक्ष अनंत बार दोलन करता है। अतः \(y(x)\) न तो वर्धमान है और न ही ह्रासमान।<br/>3) चूँकि \(y(x)\) संतत है और \(x &gt; 0\) के लिए शून्य के आर-पार अनंत बार दोलन करता है, अतः रेखा \(y = \beta\) (उदाहरण के लिए \(\beta = 0\)) वक्र \(y = y(x)\) को अनंत बिंदुओं पर प्रतिच्छेद करती है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः केवल यही कथन सत्य है कि एक वास्तविक संख्या \(\beta\) का अस्तित्व है जिसके लिए रेखा \(y = \beta\) वक्र \(y = y(x)\) को अनंत बिंदुओं पर प्रतिच्छेद करती है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y(x)\) is an increasing function</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y(x)\) is a decreasing function</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>There exists a real number \(\beta\) such that the line \(y = \beta\) intersects the curve \(y = y(x)\) at infinitely many points</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y(x)\) is a periodic function</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION3_Q15 - Combinatorial selection of distinct balls from four boxes</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider 4 boxes, where each box contains 3 red balls and 2 blue balls. Assume that all 20 balls are distinct. In how many different ways can 10 balls be chosen from these 4 boxes so that from each box at least one red ball and one blue ball are chosen?</p><hr/><p>4 डिब्बों पर विचार कीजिए, जहाँ प्रत्येक डिब्बे में 3 लाल गेंदें और 2 नीली गेंदें हैं। मान लीजिए कि सभी 20 गेंदें भिन्न-भिन्न हैं। इन 4 डिब्बों में से 10 गेंदों को कितने भिन्न तरीकों से चुना जा सकता है ताकि प्रत्येक डिब्बे से कम से कम एक लाल गेंद और एक नीली गेंद चुनी जाए?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are 4 distinct boxes, each containing 3 distinct red balls and 2 distinct blue balls (20 distinct balls total). We must choose 10 balls in total such that at least 1 red and 1 blue ball are chosen from each box.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Choosing at least 1 red and 1 blue ball from each box means at least 2 balls are chosen from each box. Since \(4 \times 2 = 8\) balls are required as a minimum, the remaining \(10 - 8 = 2\) balls can be distributed among the 4 boxes in two ways: \((4, 2, 2, 2)\) or \((3, 3, 2, 2)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Multiplication and addition principles of counting, using binomial coefficients \(\binom{n}{r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, count the number of valid selections from a single box containing 3 red and 2 blue balls:<br/>- For 2 balls (1R, 1B): \(\binom{3}{1}\binom{2}{1} = 3 \times 2 = 6\) ways.<br/>- For 3 balls ((2R, 1B) or (1R, 2B)): \(\binom{3}{2}\binom{2}{1} + \binom{3}{1}\binom{2}{2} = 6 + 3 = 9\) ways.<br/>- For 4 balls ((3R, 1B) or (2R, 2B)): \(\binom{3}{3}\binom{2}{1} + \binom{3}{2}\binom{2}{2} = 2 + 3 = 5\) ways.<br/><br/>Now consider the two distribution cases across the 4 boxes:<br/>Case 1: Counts are \((4, 2, 2, 2)\) in some order.<br/>The box with 4 balls can be chosen in \(\binom{4}{1} = 4\) ways.<br/>Number of ways \(= 4 \times 5 \times 6^3 = 20 \times 216 = 4320\).<br/><br/>Case 2: Counts are \((3, 3, 2, 2)\) in some order.<br/>The two boxes with 3 balls can be chosen in \(\binom{4}{2} = 6\) ways.<br/>Number of ways \(= 6 \times 9^2 \times 6^2 = 6 \times 81 \times 36 = 17496\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Total number of ways \(= 4320 + 17496 = 21816\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>4 भिन्न डिब्बे हैं, जिनमें से प्रत्येक में 3 भिन्न लाल और 2 भिन्न नीली गेंदें हैं। कुल 10 गेंदें इस प्रकार चुननी हैं कि प्रत्येक डिब्बे से कम से कम 1 लाल और 1 नीली गेंद चुनी जाए।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रत्येक डिब्बे से कम से कम 2 गेंदें चुननी होंगी (न्यूनतम 8 गेंदें)। शेष 2 गेंदों को 4 डिब्बों में \((4, 2, 2, 2)\) या \((3, 3, 2, 2)\) के रूप में बाँटा जा सकता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गणना के गुणन और योग सिद्धांत तथा द्विपद गुणांक \(\binom{n}{r}\) का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>एक डिब्बे से गेंदें चुनने के तरीके:<br/>- 2 गेंदें (1 लाल, 1 नीली): \(\binom{3}{1}\binom{2}{1} = 6\) तरीके।<br/>- 3 गेंदें (2 लाल, 1 नीली या 1 लाल, 2 नीली): \(\binom{3}{2}\binom{2}{1} + \binom{3}{1}\binom{2}{2} = 6 + 3 = 9\) तरीके।<br/>- 4 गेंदें (3 लाल, 1 नीली या 2 लाल, 2 नीली): \(\binom{3}{3}\binom{2}{1} + \binom{3}{2}\binom{2}{2} = 2 + 3 = 5\) तरीके।<br/><br/>स्थिति 1: \((4, 2, 2, 2)\) वितरण के लिए तरीकों की संख्या \(= \binom{4}{1} \times 5 \times 6^3 = 4 \times 5 \times 216 = 4320\)।<br/>स्थिति 2: \((3, 3, 2, 2)\) वितरण के लिए तरीकों की संख्या \(= \binom{4}{2} \times 9^2 \times 6^2 = 6 \times 81 \times 36 = 17496\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>कुल तरीकों की संख्या \(= 4320 + 17496 = 21816\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>21816</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>85536</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>12096</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>156816</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION3_Q16 - High power of 2x2 matrix using nilpotent decomposition</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \[M = \left( \begin{array}{cc} \frac{5}{2} &amp; \frac{3}{2} \\ -\frac{3}{2} &amp; -\frac{1}{2} \end{array} \right),\] then which of the following matrices is equal to \(M^{2022}\)?</p><hr/><p>यदि \[M = \left( \begin{array}{cc} \frac{5}{2} &amp; \frac{3}{2} \\ -\frac{3}{2} &amp; -\frac{1}{2} \end{array} \right),\] तो निम्नलिखित में से कौन-सा आव्यूह \(M^{2022}\) के बराबर है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(M = \begin{pmatrix} \frac{5}{2} &amp; \frac{3}{2} \\ -\frac{3}{2} &amp; -\frac{1}{2} \end{pmatrix}\) and need to compute \(M^{2022}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(I = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix}\) and write \(M = I + N\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Binomial expansion for commuting matrices: \((I + N)^n = I + nN + \binom{n}{2}N^2 + \cdots\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing \(N = M - I\):<br/>\[N = \begin{pmatrix} \frac{3}{2} &amp; \frac{3}{2} \\ -\frac{3}{2} &amp; -\frac{3}{2} \end{pmatrix} = \frac{3}{2} \begin{pmatrix} 1 &amp; 1 \\ -1 &amp; -1 \end{pmatrix}.\]<br/>Squaring \(N\):<br/>\[N^2 = \frac{9}{4} \begin{pmatrix} 1 &amp; 1 \\ -1 &amp; -1 \end{pmatrix} \begin{pmatrix} 1 &amp; 1 \\ -1 &amp; -1 \end{pmatrix} = \frac{9}{4} \begin{pmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{pmatrix} = O.\]<br/>Since \(N^2 = O\), all higher powers \(N^k = O\) for \(k \ge 2\).<br/>Therefore, by the binomial theorem:<br/>\[M^{2022} = (I + N)^{2022} = I + 2022 N = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix} + 2022 \cdot \frac{3}{2} \begin{pmatrix} 1 &amp; 1 \\ -1 &amp; -1 \end{pmatrix}.\]<br/>Since \(2022 \cdot \frac{3}{2} = 1011 \times 3 = 3033\):<br/>\[M^{2022} = \begin{pmatrix} 1 + 3033 &amp; 3033 \\ -3033 &amp; 1 - 3033 \end{pmatrix} = \begin{pmatrix} 3034 &amp; 3033 \\ -3033 &amp; -3032 \end{pmatrix}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus \(M^{2022} = \begin{pmatrix} 3034 &amp; 3033 \\ -3033 &amp; -3032 \end{pmatrix}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>आव्यूह \(M = \begin{pmatrix} \frac{5}{2} &amp; \frac{3}{2} \\ -\frac{3}{2} &amp; -\frac{1}{2} \end{pmatrix}\) दिया गया है और \(M^{2022}\) ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(M = I + N\) के रूप में लिखें, जहाँ \(I\) तत्समक आव्यूह है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>द्विपद प्रमेय से \((I + N)^n = I + nN + \binom{n}{2}N^2 + \cdots\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(N = M - I = \frac{3}{2}\begin{pmatrix} 1 &amp; 1 \\ -1 &amp; -1 \end{pmatrix}\) है।<br/>वर्ग करने पर \(N^2 = \frac{9}{4}\begin{pmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{pmatrix} = O\) प्राप्त होता है।<br/>अतः \(k \ge 2\) के लिए \(N^k = O\) होगा। इसलिए:<br/>\[M^{2022} = I + 2022 N = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{pmatrix} + 3033 \begin{pmatrix} 1 &amp; 1 \\ -1 &amp; -1 \end{pmatrix} = \begin{pmatrix} 3034 &amp; 3033 \\ -3033 &amp; -3032 \end{pmatrix}.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(M^{2022} = \begin{pmatrix} 3034 &amp; 3033 \\ -3033 &amp; -3032 \end{pmatrix}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left( \begin{array}{cc} 3034 &amp; 3033 \\ -3033 &amp; -3032 \end{array} \right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left( \begin{array}{cc} 3034 &amp; -3033 \\ 3033 &amp; -3032 \end{array} \right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left( \begin{array}{cc} 3033 &amp; 3032 \\ -3032 &amp; -3031 \end{array} \right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\left( \begin{array}{cc} 3032 &amp; 3031 \\ -3031 &amp; -3030 \end{array} \right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION3_Q17 - Conditional probability with sequential box selection</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Suppose that<br/>Box-I contains 8 red, 3 blue and 5 green balls,<br/>Box-II contains 24 red, 9 blue and 15 green balls,<br/>Box-III contains 1 blue, 12 green and 3 yellow balls,<br/>Box-IV contains 10 green, 16 orange and 6 white balls.<br/>A ball is chosen randomly from Box-I; call this ball \(b\). If \(b\) is red then a ball is chosen randomly from Box-II, if \(b\) is blue then a ball is chosen randomly from Box-III, and if \(b\) is green then a ball is chosen randomly from Box-IV. The conditional probability of the event 'one of the chosen balls is white' given that the event 'at least one of the chosen balls is green' has happened, is equal to</p><hr/><p>मान लीजिए कि<br/>बॉक्स-I में 8 लाल, 3 नीली और 5 हरी गेंदें हैं,<br/>बॉक्स-II में 24 लाल, 9 नीली और 15 हरी गेंदें हैं,<br/>बॉक्स-III में 1 नीली, 12 हरी और 3 पीली गेंदें हैं,<br/>बॉक्स-IV में 10 हरी, 16 नारंगी और 6 सफेद गेंदें हैं।<br/>बॉक्स-I से यादृच्छिक रूप से एक गेंद चुनी जाती है; इस गेंद को \(b\) कहें। यदि \(b\) लाल है तो बॉक्स-II से एक गेंद यादृच्छिक रूप से चुनी जाती है, यदि \(b\) नीली है तो बॉक्स-III से एक गेंद यादृच्छिक रूप से चुनी जाती है, और यदि \(b\) हरी है तो बॉक्स-IV से एक गेंद यादृच्छिक रूप से चुनी जाती है। घटना 'चयनित गेंदों में से एक सफेद है' की सप्रतिबंध प्रायिकता, जबकि घटना 'चयनित गेंदों में से कम से कम एक हरी है' घटित हो चुकी है, बराबर है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box-I has \(8\text{R}, 3\text{B}, 5\text{G}\) (total 16).<br/>Box-II has \(24\text{R}, 9\text{B}, 15\text{G}\) (total 48).<br/>Box-III has \(1\text{B}, 12\text{G}, 3\text{Y}\) (total 16).<br/>Box-IV has \(10\text{G}, 16\text{O}, 6\text{W}\) (total 32).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(W\) be the event 'one of the chosen balls is white' and \(G\) be the event 'at least one of the chosen balls is green'.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conditional probability formula: \(P(W \mid G) = \frac{P(W \cap G)}{P(G)}\), and the law of total probability.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1) Compute \(P(W \cap G)\):<br/>A white ball exists only in Box-IV, which is selected only if \(b\) is green. In that case, the first ball is already green, so \(G\) automatically occurs. Thus:<br/>\[P(W \cap G) = P(b = \text{green}) \cdot P(\text{white from Box-IV}) = \frac{5}{16} \times \frac{6}{32} = \frac{30}{512}.\]<br/>2) Compute \(P(G)\):<br/>- If \(b\) is red (probability \(\frac{8}{16}\)), the second ball from Box-II must be green (probability \(\frac{15}{48}\)): \(\frac{8}{16} \times \frac{15}{48} = \frac{5}{32} = \frac{80}{512}\).<br/>- If \(b\) is blue (probability \(\frac{3}{16}\)), the second ball from Box-III must be green (probability \(\frac{12}{16}\)): \(\frac{3}{16} \times \frac{12}{16} = \frac{36}{256} = \frac{72}{512}\).<br/>- If \(b\) is green (probability \(\frac{5}{16}\)), at least one ball is already green: \(\frac{5}{16} = \frac{160}{512}\).<br/>Summing these mutually exclusive cases:<br/>\[P(G) = \frac{80 + 72 + 160}{512} = \frac{312}{512}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(P(W \mid G) = \frac{30/512}{312/512} = \frac{30}{312} = \frac{5}{52}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>बॉक्स-I में कुल 16 गेंदें (\(8\text{R}, 3\text{B}, 5\text{G}\)), बॉक्स-II में 48 (\(24\text{R}, 9\text{B}, 15\text{G}\)), बॉक्स-III में 16 (\(1\text{B}, 12\text{G}, 3\text{Y}\)), तथा बॉक्स-IV में 32 (\(10\text{G}, 16\text{O}, 6\text{W}\)) गेंदें हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(W\) घटना 'एक गेंद सफेद है' और \(G\) घटना 'कम से कम एक गेंद हरी है' को दर्शाती है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सप्रतिबंध प्रायिकता \(P(W \mid G) = \frac{P(W \cap G)}{P(G)}\) और संपूर्ण प्रायिकता प्रमेय का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1) \(P(W \cap G)\): सफेद गेंद केवल बॉक्स-IV में है, जो \(b\) के हरे होने पर चुना जाता है। अतः:<br/>\[P(W \cap G) = \frac{5}{16} \times \frac{6}{32} = \frac{30}{512}.\]<br/>2) \(P(G)\):<br/>- \(b\) लाल हो और दूसरी गेंद हरी हो: \(\frac{8}{16} \times \frac{15}{48} = \frac{80}{512}\)।<br/>- \(b\) नीली हो और दूसरी गेंद हरी हो: \(\frac{3}{16} \times \frac{12}{16} = \frac{72}{512}\)।<br/>- \(b\) हरी हो: \(\frac{5}{16} = \frac{160}{512}\)।<br/>कुल \(P(G) = \frac{80 + 72 + 160}{512} = \frac{312}{512}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(P(W \mid G) = \frac{30}{312} = \frac{5}{52}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{15}{256}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3}{16}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{52}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{8}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION3_Q18 - Limit of Riemann sum</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For positive integer \(n\), define \[f(n) = n + \frac{16 + 5n - 3n^2}{4n + 3n^2} + \frac{32 + n - 3n^2}{8n + 3n^2} + \frac{48 - 3n - 3n^2}{12n + 3n^2} + \dots + \frac{25n - 7n^2}{7n^2}.\] Then, the value of \(\lim_{n \rightarrow \infty} f(n)\) is equal to</p><hr/><p>धनात्मक पूर्णांक \(n\) के लिए, परिभाषित कीजिए \[f(n) = n + \frac{16 + 5n - 3n^2}{4n + 3n^2} + \frac{32 + n - 3n^2}{8n + 3n^2} + \frac{48 - 3n - 3n^2}{12n + 3n^2} + \dots + \frac{25n - 7n^2}{7n^2}.\] तब, \(\lim_{n \rightarrow \infty} f(n)\) का मान बराबर है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(n \in \mathbb{N}\), \(f(n) = n + \sum_{k=1}^{m} \frac{16k + (9 - 4k)n - 3n^2}{4kn + 3n^2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Matching the last term's denominator \(4kn + 3n^2 = 7n^2\) gives \(4k = 4n\), so \(k = n\). Check the numerator at \(k = n\): \(16n + (9 - 4n)n - 3n^2 = 25n - 7n^2\), which matches.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Limit of a Riemann sum: \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^{n} g\left(\frac{k}{n}\right) = \int_0^1 g(x) \, dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite each of the \(n\) fractional terms by adding \(1\) (absorbing the leading \(n = \sum_{k=1}^n 1\)):<br/>\[1 + \frac{16k + (9 - 4k)n - 3n^2}{4kn + 3n^2} = \frac{16k + 9n}{4kn + 3n^2}.\]<br/>Dividing numerator and denominator by \(n^2\):<br/>\[f(n) = \sum_{k=1}^{n} \frac{16\left(\frac{k}{n}\right) + 9}{4\left(\frac{k}{n}\right) + 3} \cdot \frac{1}{n}.\]<br/>Taking the limit as \(n \to \infty\):<br/>\[\lim_{n \to \infty} f(n) = \int_0^1 \frac{16x + 9}{4x + 3} \, dx = \int_0^1 \left(4 - \frac{3}{4x + 3}\right) dx.\]<br/>Evaluating the definite integral:<br/>\[\left[4x - \frac{3}{4}\log_e(4x + 3)\right]_0^1 = 4 - \frac{3}{4}\left(\log_e 7 - \log_e 3\right) = 4 - \frac{3}{4}\log_e\left(\frac{7}{3}\right).\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus \(\lim_{n \to \infty} f(n) = 4 - \frac{3}{4}\log_e\left(\frac{7}{3}\right)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(n \in \mathbb{N}\) के लिए, \(f(n) = n + \sum_{k=1}^{m} \frac{16k + (9 - 4k)n - 3n^2}{4kn + 3n^2}\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अंतिम पद के हर \(4kn + 3n^2 = 7n^2\) से \(k = n\) प्राप्त होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>योग की सीमा से समाकलन: \(\lim_{n \to \infty} \frac{1}{n}\sum_{k=1}^{n} g\left(\frac{k}{n}\right) = \int_0^1 g(x)\,dx\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रारंभिक \(n\) को सभी \(n\) पदों में \(1\) जोड़कर समाहित करने पर:<br/>\[f(n) = \sum_{k=1}^{n} \frac{16k + 9n}{4kn + 3n^2} = \frac{1}{n}\sum_{k=1}^{n} \frac{16\left(\frac{k}{n}\right) + 9}{4\left(\frac{k}{n}\right) + 3}.\]<br/>\(n \to \infty\) पर सीमा लेने पर:<br/>\[\lim_{n \to \infty} f(n) = \int_0^1 \frac{16x + 9}{4x + 3}\,dx = \int_0^1 \left(4 - \frac{3}{4x + 3}\right)dx = 4 - \frac{3}{4}\log_e\left(\frac{7}{3}\right).\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\lim_{n \to \infty} f(n) = 4 - \frac{3}{4}\log_e\left(\frac{7}{3}\right)\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3 + \frac{4}{3} \log_e 7\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4 - \frac{3}{4} \log_e \left(\frac{7}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4 - \frac{4}{3} \log_e \left(\frac{7}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3 + \frac{3}{4} \log_e 7\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_Q01 - Conservation of z-component of angular momentum</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A particle of mass \(1\text{ kg}\) is subjected to a force which depends on the position as \(\vec{F} = -k(x\hat{i} + y\hat{j})\text{ kg m s}^{-2}\) with \(k = 1\text{ kg s}^{-2}\). At time \(t = 0\), the particle's position \(\vec{r} = \left(\frac{1}{\sqrt{2}}\hat{i} + \sqrt{2}\hat{j}\right)\text{ m}\) and its velocity \(\vec{v} = \left(-\sqrt{2}\hat{i} + \sqrt{2}\hat{j} + \frac{2}{\pi}\hat{k}\right)\text{ m s}^{-1}\). Let \(v_x\) and \(v_y\) denote the \(x\) and the \(y\) components of the particle's velocity, respectively. Ignore gravity. When \(z = 0.5\text{ m}\), the value of \((x v_y - y v_x)\) is ________ \(\text{m}^2\text{s}^{-1}\).</p><hr/><p>\(1\text{ kg}\) द्रव्यमान के एक कण पर एक बल आरोपित किया जाता है जो स्थिति पर \(\vec{F} = -k(x\hat{i} + y\hat{j})\text{ kg m s}^{-2}\) के रूप में निर्भर करता है, जहाँ \(k = 1\text{ kg s}^{-2}\) है। समय \(t = 0\) पर, कण की स्थिति \(\vec{r} = \left(\frac{1}{\sqrt{2}}\hat{i} + \sqrt{2}\hat{j}\right)\text{ m}\) और उसका वेग \(\vec{v} = \left(-\sqrt{2}\hat{i} + \sqrt{2}\hat{j} + \frac{2}{\pi}\hat{k}\right)\text{ m s}^{-1}\) है। मान लीजिए \(v_x\) और \(v_y\) क्रमशः कण के वेग के \(x\) और \(y\) घटक हैं। गुरुत्वाकर्षण को नगण्य मानें। जब \(z = 0.5\text{ m}\) है, तब \((x v_y - y v_x)\) का मान ________ \(\text{m}^2\text{s}^{-1}\) है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass \(m = 1\text{ kg}\), force \(\vec{F} = -k(x\hat{i} + y\hat{j})\) with \(k = 1\text{ kg s}^{-2}\). At \(t = 0\): \(\vec{r}_0 = \left(\frac{1}{\sqrt{2}}\hat{i} + \sqrt{2}\hat{j}\right)\text{ m}\), \(\vec{v}_0 = \left(-\sqrt{2}\hat{i} + \sqrt{2}\hat{j} + \frac{2}{\pi}\hat{k}\right)\text{ m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Gravity is ignored. We compute torque about the origin \(\vec{\tau} = \vec{r} \times \vec{F}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The rate of change of angular momentum is equal to the net torque: \(\frac{d\vec{L}}{dt} = \vec{\tau} = \vec{r} \times \vec{F}\), where \(\vec{L} = m(\vec{r} \times \vec{v})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The \(z\)-component of torque is:<br/>\[\tau_z = x F_y - y F_x = x(-ky) - y(-kx) = 0.\]<br/>Therefore, the \(z\)-component of angular momentum \(L_z = m(x v_y - y v_x)\) is conserved at all times, including when \(z = 0.5\text{ m}\).<br/>Evaluating \(x v_y - y v_x\) at \(t = 0\):<br/>\[x v_y - y v_x = \left(\frac{1}{\sqrt{2}}\right)(\sqrt{2}) - (\sqrt{2})(-\sqrt{2}) = 1 + 2 = 3\text{ m}^2\text{s}^{-1}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(m = 1\text{ kg}\) and \(L_z\) is constant, the value of \((x v_y - y v_x)\) at \(z = 0.5\text{ m}\) is \(3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>द्रव्यमान \(m = 1\text{ kg}\), बल \(\vec{F} = -k(x\hat{i} + y\hat{j})\)। समय \(t = 0\) पर \(\vec{r}_0 = \left(\frac{1}{\sqrt{2}}\hat{i} + \sqrt{2}\hat{j}\right)\text{ m}\) और \(\vec{v}_0 = \left(-\sqrt{2}\hat{i} + \sqrt{2}\hat{j} + \frac{2}{\pi}\hat{k}\right)\text{ m s}^{-1}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>गुरुत्वाकर्षण नगण्य है। मूल बिंदु के परितः बल आघूर्ण की गणना करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कोणीय संवेग के परिवर्तन की दर \(\frac{d\vec{L}}{dt} = \vec{\tau} = \vec{r} \times \vec{F}\) होती है, जहाँ \(\vec{L} = m(\vec{r} \times \vec{v})\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>बल आघूर्ण का \(z\)-घटक:<br/>\[\tau_z = x F_y - y F_x = x(-ky) - y(-kx) = 0.\]<br/>अतः कोणीय संवेग का \(z\)-घटक \(L_z = m(x v_y - y v_x)\) सदैव संरक्षित रहता है।<br/>\(t = 0\) पर मान रखने पर:<br/>\[x v_y - y v_x = \left(\frac{1}{\sqrt{2}}\right)(\sqrt{2}) - (\sqrt{2})(-\sqrt{2}) = 1 + 2 = 3\text{ m}^2\text{s}^{-1}.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(z = 0.5\text{ m}\) पर \((x v_y - y v_x)\) का मान \(3\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_Q02 - Ratio of alpha to beta minus particles in radioactive decay</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a radioactive decay chain reaction, \({}^{230}_{90}\mathrm{Th}\) nucleus decays into \({}^{214}_{84}\mathrm{Po}\) nucleus. The ratio of the number of \(\alpha\) to number of \(\beta^{-}\) particles emitted in this process is ________.</p><hr/><p>एक रेडियोधर्मी क्षय श्रृंखला अभिक्रिया में, \({}^{230}_{90}\mathrm{Th}\) नाभिक \({}^{214}_{84}\mathrm{Po}\) नाभिक में क्षयित होता है। इस प्रक्रिया में उत्सर्जित \(\alpha\) कणों की संख्या और \(\beta^{-}\) कणों की संख्या का अनुपात ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial nucleus: \({}^{230}_{90}\mathrm{Th}\). Final nucleus: \({}^{214}_{84}\mathrm{Po}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(n_{\alpha}\) be the number of \(\alpha\) particles (\({}^{4}_{2}\mathrm{He}\)) and \(n_{\beta}\) be the number of \(\beta^{-}\) particles (\({}^{0}_{-1}e\)) emitted.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Conservation of mass number (\(A\)) and atomic number (\(Z\)) in nuclear reactions.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The decay equation is:<br/>\[{}^{230}_{90}\mathrm{Th} \to {}^{214}_{84}\mathrm{Po} + n_{\alpha}({}^{4}_{2}\mathrm{He}) + n_{\beta}({}^{0}_{-1}e).\]<br/>Equating mass numbers:<br/>\[230 = 214 + 4n_{\alpha} \implies 4n_{\alpha} = 16 \implies n_{\alpha} = 4.\]<br/>Equating atomic numbers:<br/>\[90 = 84 + 2n_{\alpha} - n_{\beta} \implies 90 = 84 + 2(4) - n_{\beta} \implies 90 = 92 - n_{\beta} \implies n_{\beta} = 2.\]<br/>Therefore, the ratio is:<br/>\[\frac{n_{\alpha}}{n_{\beta}} = \frac{4}{2} = 2.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The ratio of the number of \(\alpha\) to \(\beta^{-}\) particles emitted is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रारंभिक नाभिक \({}^{230}_{90}\mathrm{Th}\) और अंतिम नाभिक \({}^{214}_{84}\mathrm{Po}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए उत्सर्जित \(\alpha\) कणों की संख्या \(n_{\alpha}\) और \(\beta^{-}\) कणों की संख्या \(n_{\beta}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>नाभिकीय अभिक्रियाओं में द्रव्यमान संख्या (\(A\)) और परमाणु क्रमांक (\(Z\)) का संरक्षण नियम।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>द्रव्यमान संख्या के संरक्षण से:<br/>\[230 = 214 + 4n_{\alpha} \implies n_{\alpha} = \frac{16}{4} = 4.\]<br/>परमाणु क्रमांक के संरक्षण से:<br/>\[90 = 84 + 2n_{\alpha} - n_{\beta} \implies 90 = 84 + 8 - n_{\beta} \implies n_{\beta} = 2.\]<br/>अतः अनुपात \(\frac{n_{\alpha}}{n_{\beta}} = \frac{4}{2} = 2\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>उत्सर्जित \(\alpha\) और \(\beta^{-}\) कणों की संख्या का अनुपात \(2\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_Q03 - Balanced Wheatstone bridge with tapered wire</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Two resistances \(R_1 = X\,\Omega\) and \(R_2 = 1\,\Omega\) are connected to a wire \(AB\) of uniform resistivity, as shown in the figure. The radius of the wire varies linearly along its axis from \(0.2\text{ mm}\) at \(A\) to \(1\text{ mm}\) at \(B\). A galvanometer (\(G\)) connected to the center of the wire, \(50\text{ cm}\) from each end along its axis, shows zero deflection when \(A\) and \(B\) are connected to a battery. The value of \(X\) is ________.</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Wheatstone bridge circuit with tapered wire AB" /></p><hr/><p>दो प्रतिरोध \(R_1 = X\,\Omega\) और \(R_2 = 1\,\Omega\) एकसमान प्रतिरोधकता वाले तार \(AB\) से चित्रानुसार जुड़े हैं। तार की त्रिज्या इसके अक्ष के अनुदिश \(A\) पर \(0.2\text{ mm}\) से \(B\) पर \(1\text{ mm}\) तक रैखिक रूप से परिवर्तित होती है। तार के केंद्र (प्रत्येक सिरे से अक्ष के अनुदिश \(50\text{ cm}\) दूर) से जुड़ा एक धारामापी (\(G\)) शून्य विक्षेप दर्शाता है जब \(A\) और \(B\) को एक बैटरी से जोड़ा जाता है। \(X\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(R_1 = X\,\Omega\), \(R_2 = 1\,\Omega\), wire length \(L = 100\text{ cm}\) (center \(C\) is \(l = 50\text{ cm}\) from \(A\) and \(B\)). Radius at \(A\) is \(r_A = 0.2\text{ mm}\), radius at \(B\) is \(r_B = 1\text{ mm}\). The galvanometer shows zero deflection.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the radius varies linearly along the axis, the radius at the midpoint \(C\) is \(r_C = \frac{r_A + r_B}{2} = \frac{0.2 + 1.0}{2} = 0.6\text{ mm}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1) The resistance of a frustum (tapered wire) of length \(l\), uniform resistivity \(\rho\), and end radii \(r_1\) and \(r_2\) is \(R = \frac{\rho l}{\pi r_1 r_2}\).<br/>2) Balanced Wheatstone bridge condition: \(\frac{R_1}{R_2} = \frac{R_{AC}}{R_{CB}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The resistances of the two halves \(AC\) and \(CB\) of the wire are:<br/>\[R_{AC} = \frac{\rho l}{\pi r_A r_C}, \qquad R_{CB} = \frac{\rho l}{\pi r_C r_B}.\]<br/>Applying the balanced Wheatstone bridge condition:<br/>\[\frac{R_1}{R_2} = \frac{R_{AC}}{R_{CB}} = \frac{\frac{\rho l}{\pi r_A r_C}}{\frac{\rho l}{\pi r_C r_B}} = \frac{r_B}{r_A}.\]<br/>Substituting \(R_1 = X\), \(R_2 = 1\), \(r_B = 1\text{ mm}\), and \(r_A = 0.2\text{ mm}\):<br/>\[\frac{X}{1} = \frac{1}{0.2} = 5.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus the value of \(X\) is \(5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(R_1 = X\,\Omega\), \(R_2 = 1\,\Omega\), तार की कुल लंबाई \(100\text{ cm}\) (मध्य बिंदु \(C\) दोनों सिरों से \(l = 50\text{ cm}\) दूर है)। \(A\) पर त्रिज्या \(r_A = 0.2\text{ mm}\) और \(B\) पर \(r_B = 1\text{ mm}\) है। धारामापी में शून्य विक्षेप है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>त्रिज्या रैखिक रूप से बदलती है, अतः केंद्र \(C\) पर त्रिज्या \(r_C = \frac{r_A + r_B}{2} = 0.6\text{ mm}\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1) \(r_1\) और \(r_2\) सिरों वाली शंक्वाकार तार के भाग का प्रतिरोध \(R = \frac{\rho l}{\pi r_1 r_2}\) होता है।<br/>2) संतुलित व्हीटस्टोन सेतु के लिए \(\frac{R_1}{R_2} = \frac{R_{AC}}{R_{CB}}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>तार के दोनों भागों के प्रतिरोध \(R_{AC} = \frac{\rho l}{\pi r_A r_C}\) और \(R_{CB} = \frac{\rho l}{\pi r_C r_B}\) हैं।<br/>संतुलन की शर्त से:<br/>\[\frac{X}{1} = \frac{R_{AC}}{R_{CB}} = \frac{r_B}{r_A} = \frac{1}{0.2} = 5.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(X\) का मान \(5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_Q04 - Dimensional analysis of magnetic field in fundamental constants</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a particular system of units, a physical quantity can be expressed in terms of the electric charge \(e\), electron mass \(m_e\), Planck's constant \(h\), and Coulomb's constant \(k = \frac{1}{4\pi\epsilon_0}\), where \(\epsilon_0\) is the permittivity of vacuum. In terms of these physical constants, the dimension of the magnetic field is \([B] = [e]^\alpha[m_e]^\beta[h]^\gamma[k]^\delta\). The value of \(\alpha + \beta + \gamma + \delta\) is ________.</p><hr/><p>मात्रकों की एक विशेष प्रणाली में, किसी भौतिक राशि को विद्युत आवेश \(e\), इलेक्ट्रॉन द्रव्यमान \(m_e\), प्लांक नियतांक \(h\), तथा कूलॉम नियतांक \(k = \frac{1}{4\pi\epsilon_0}\) के पदों में व्यक्त किया जा सकता है, जहाँ \(\epsilon_0\) निर्वात की विद्युतशीलता है। इन भौतिक नियतांकों के पदों में, चुंबकीय क्षेत्र की विमा \([B] = [e]^\alpha[m_e]^\beta[h]^\gamma[k]^\delta\) है। \(\alpha + \beta + \gamma + \delta\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The dimensional formula of magnetic field \(B\) is expressed as \([B] = [e]^\alpha [m_e]^\beta [h]^\gamma [k]^\delta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use mass \(M\), length \(L\), time \(T\), and electric charge \(Q\) as our base dimensions.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From Lorentz force \(F = qvB\), \([B] = \frac{[F]}{[q][v]} = \frac{MLT^{-2}}{Q \cdot LT^{-1}} = MT^{-1}Q^{-1}\).<br/>Also: \([e] = Q\), \([m_e] = M\), \([h] = ML^2T^{-1}\), and from Coulomb's law \(F = \frac{kq^2}{r^2}\), \([k] = ML^3T^{-2}Q^{-2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Equating dimensions on both sides of \([B] = [e]^\alpha [m_e]^\beta [h]^\gamma [k]^\delta\):<br/>\[M^1 L^0 T^{-1} Q^{-1} = Q^\alpha M^\beta (ML^2T^{-1})^\gamma (ML^3T^{-2}Q^{-2})^\delta = M^{\beta + \gamma + \delta} L^{2\gamma + 3\delta} T^{-\gamma - 2\delta} Q^{\alpha - 2\delta}.\]<br/>Comparing exponents:<br/>1) For \(L\): \(2\gamma + 3\delta = 0 \implies \gamma = -\frac{3}{2}\delta\).<br/>2) For \(T\): \(-\gamma - 2\delta = -1 \implies \frac{3}{2}\delta - 2\delta = -1 \implies -\frac{1}{2}\delta = -1 \implies \delta = 2\).<br/>3) Then \(\gamma = -\frac{3}{2}(2) = -3\).<br/>4) For \(M\): \(\beta + \gamma + \delta = 1 \implies \beta - 3 + 2 = 1 \implies \beta = 2\).<br/>5) For \(Q\): \(\alpha - 2\delta = -1 \implies \alpha - 4 = -1 \implies \alpha = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\alpha + \beta + \gamma + \delta = 3 + 2 - 3 + 2 = 4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>चुंबकीय क्षेत्र \(B\) का विमीय सूत्र \([B] = [e]^\alpha [m_e]^\beta [h]^\gamma [k]^\delta\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आधार विमाओं के रूप में द्रव्यमान \(M\), लंबाई \(L\), समय \(T\) और आवेश \(Q\) का उपयोग करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\([B] = MT^{-1}Q^{-1}\), \([e] = Q\), \([m_e] = M\), \([h] = ML^2T^{-1}\), और \([k] = ML^3T^{-2}Q^{-2}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों पक्षों की विमाओं की तुलना करने पर:<br/>\[M^1 L^0 T^{-1} Q^{-1} = M^{\beta + \gamma + \delta} L^{2\gamma + 3\delta} T^{-\gamma - 2\delta} Q^{\alpha - 2\delta}.\]<br/>घातों की तुलना करने पर:<br/>1) \(2\gamma + 3\delta = 0 \implies \gamma = -\frac{3}{2}\delta\)।<br/>2) \(-\gamma - 2\delta = -1 \implies \frac{3}{2}\delta - 2\delta = -1 \implies \delta = 2\)।<br/>3) इससे \(\gamma = -3\)।<br/>4) \(\beta + \gamma + \delta = 1 \implies \beta - 3 + 2 = 1 \implies \beta = 2\)।<br/>5) \(\alpha - 2\delta = -1 \implies \alpha - 4 = -1 \implies \alpha = 3\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\alpha + \beta + \gamma + \delta = 3 + 2 - 3 + 2 = 4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_Q05 - Lateral displacement through multi-layer optical units</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider a configuration of \(n\) identical units, each consisting of three layers. The first layer is a column of air of height \(h = \frac{1}{3}\text{ cm}\), and the second and third layers are of equal thickness \(d = \frac{\sqrt{3}-1}{2}\text{ cm}\), and refractive indices \(\mu_1 = \sqrt{\frac{3}{2}}\) and \(\mu_2 = \sqrt{3}\), respectively. A light source \(O\) is placed on the top of the first unit, as shown in the figure. A ray of light from \(O\) is incident on the second layer of the first unit at an angle of \(\theta = 60^\circ\) to the normal. For a specific value of \(n\), the ray of light emerges from the bottom of the configuration at a distance \(l = \frac{8}{\sqrt{3}}\text{ cm}\), as shown in the figure. The value of \(n\) is ________.</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Refraction of light through n identical three-layer optical units" /></p><hr/><p>\(n\) समरूप इकाइयों के एक विन्यास पर विचार कीजिए, जिनमें से प्रत्येक में तीन परतें हैं। पहली परत \(h = \frac{1}{3}\text{ cm}\) ऊँचाई का वायु का एक स्तंभ है, तथा दूसरी और तीसरी परतें समान मोटाई \(d = \frac{\sqrt{3}-1}{2}\text{ cm}\) और अपवर्तनांक क्रमशः \(\mu_1 = \sqrt{\frac{3}{2}}\) और \(\mu_2 = \sqrt{3}\) की हैं। चित्रानुसार पहली इकाई के शीर्ष पर एक प्रकाश स्रोत \(O\) रखा गया है। \(O\) से प्रकाश की एक किरण पहली इकाई की दूसरी परत पर अभिलंब से \(\theta = 60^\circ\) के कोण पर आपतित होती है। \(n\) के एक विशिष्ट मान के लिए, प्रकाश की किरण विन्यास के निचले भाग से \(l = \frac{8}{\sqrt{3}}\text{ cm}\) की दूरी पर बाहर निकलती है, जैसा कि चित्र में दिखाया गया है। \(n\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Each unit has three layers: air of height \(h = \frac{1}{3}\text{ cm}\) (\(\mu_0 = 1\)), layer 2 of thickness \(d = \frac{\sqrt{3}-1}{2}\text{ cm}\) and \(\mu_1 = \sqrt{\frac{3}{2}}\), and layer 3 of thickness \(d = \frac{\sqrt{3}-1}{2}\text{ cm}\) and \(\mu_2 = \sqrt{3}\). Angle of incidence in air is \(\theta = 60^\circ\), and total horizontal shift is \(l = \frac{8}{\sqrt{3}}\text{ cm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All interfaces are horizontal and parallel, so Snell's law invariant \(\mu \sin\theta = \text{constant}\) holds across all layers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Snell's law: \(\sin\theta = \mu_1 \sin r_1 = \mu_2 \sin r_2\). Horizontal displacement in one layer of thickness \(t\) and angle \(r\) is \(\Delta x = t \tan r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Finding the angles of refraction \(r_1\) and \(r_2\):<br/>\[\sin 60^\circ = \frac{\sqrt{3}}{2}.\]<br/>\[\sqrt{\frac{3}{2}} \sin r_1 = \frac{\sqrt{3}}{2} \implies \sin r_1 = \frac{1}{\sqrt{2}} \implies r_1 = 45^\circ.\]<br/>\[\sqrt{3} \sin r_2 = \frac{\sqrt{3}}{2} \implies \sin r_2 = \frac{1}{2} \implies r_2 = 30^\circ.\]<br/>The horizontal shift \(\Delta x\) in a single unit is:<br/>\[\Delta x = h\tan 60^\circ + d\tan 45^\circ + d\tan 30^\circ\]<br/>\[= \frac{1}{3}(\sqrt{3}) + \frac{\sqrt{3}-1}{2}\left(1 + \frac{1}{\sqrt{3}}\right) = \frac{1}{\sqrt{3}} + \frac{(\sqrt{3}-1)(\sqrt{3}+1)}{2\sqrt{3}} = \frac{1}{\sqrt{3}} + \frac{3 - 1}{2\sqrt{3}} = \frac{2}{\sqrt{3}}\text{ cm}.\]<br/>For \(n\) identical units, the total horizontal distance is \(l = n \Delta x\):<br/>\[\frac{8}{\sqrt{3}} = n \cdot \frac{2}{\sqrt{3}} \implies n = 4.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus the value of \(n\) is \(4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>प्रत्येक इकाई में वायु की ऊँचाई \(h = \frac{1}{3}\text{ cm}\), दूसरी और तीसरी परत की मोटाई \(d = \frac{\sqrt{3}-1}{2}\text{ cm}\) तथा अपवर्तनांक \(\mu_1 = \sqrt{\frac{3}{2}}\) और \(\mu_2 = \sqrt{3}\) हैं। आपतन कोण \(\theta = 60^\circ\) और कुल क्षैतिज विस्थापन \(l = \frac{8}{\sqrt{3}}\text{ cm}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी पृष्ठ समानांतर हैं, अतः सभी परतों में \(\mu \sin\theta\) नियत रहता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>स्नेल का नियम \(\sin\theta = \mu_1\sin r_1 = \mu_2\sin r_2\) तथा मोटाई \(t\) में क्षैतिज विस्थापन \(t\tan r\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\[\sin 60^\circ = \frac{\sqrt{3}}{2} \implies \sin r_1 = \frac{1}{\sqrt{2}} \ (r_1 = 45^\circ), \quad \sin r_2 = \frac{1}{2} \ (r_2 = 30^\circ).\]<br/>एक इकाई में क्षैतिज विस्थापन:<br/>\[\Delta x = \frac{1}{3}\tan 60^\circ + \frac{\sqrt{3}-1}{2}(\tan 45^\circ + \tan 30^\circ) = \frac{1}{\sqrt{3}} + \frac{3 - 1}{2\sqrt{3}} = \frac{2}{\sqrt{3}}\text{ cm}.\]<br/>\(n\) इकाइयों के लिए \(l = n \Delta x = \frac{2n}{\sqrt{3}} = \frac{8}{\sqrt{3}} \implies n = 4\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(n\) का मान \(4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_Q06 - Electric flux through conical surface using Gauss law</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A charge \(q\) is surrounded by a closed surface consisting of an inverted cone of height \(h\) and base radius \(R\), and a hemisphere of radius \(R\) as shown in the figure. The electric flux through the conical surface is \(\frac{nq}{6\epsilon_0}\) (in SI units). The value of \(n\) is ________.</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Charge q at center of base of hemisphere and inverted cone" /></p><hr/><p>एक आवेश \(q\) एक बंद पृष्ठ से घिरा है जिसमें \(h\) ऊँचाई और \(R\) आधार त्रिज्या का एक उल्टा शंकु, तथा \(R\) त्रिज्या का एक अर्धगोला शामिल है जैसा कि चित्र में दिखाया गया है। शंक्वाकार पृष्ठ से गुजरने वाला विद्युत फ्लक्स \(\frac{nq}{6\epsilon_0}\) (SI मात्रकों में) है। \(n\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point charge \(q\) is located at the center of the common circular base (radius \(R\)) of a hemisphere (radius \(R\)) and an inverted cone (height \(h\), base radius \(R\)). The flux through the conical surface is \(\frac{nq}{6\epsilon_0}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The hemisphere and the conical surface together form a single closed Gaussian surface enclosing the charge \(q\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Gauss's Law: \(\Phi_{\text{total}} = \frac{q_{\text{enc}}}{\epsilon_0}\). Also, by spherical symmetry, the flux through a hemisphere centered at \(q\) is half the total flux of a full sphere.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>By Gauss's law, the total electric flux through the closed surface is:<br/>\[\Phi_{\text{total}} = \Phi_{\text{hemisphere}} + \Phi_{\text{cone}} = \frac{q}{\epsilon_0}.\]<br/>Since \(q\) is at the center of the hemisphere, by symmetry the flux through the hemispherical surface is:<br/>\[\Phi_{\text{hemisphere}} = \frac{q}{2\epsilon_0}.\]<br/>Therefore, the flux through the conical surface is:<br/>\[\Phi_{\text{cone}} = \frac{q}{\epsilon_0} - \frac{q}{2\epsilon_0} = \frac{q}{2\epsilon_0} = \frac{3q}{6\epsilon_0}.\]<br/>Comparing with \(\frac{nq}{6\epsilon_0}\), we obtain \(n = 3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(n\) is \(3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक बिंदु आवेश \(q\), \(R\) त्रिज्या के अर्धगोले और \(R\) आधार त्रिज्या वाले उलटे शंकु के उभयनिष्ठ वृत्ताकार आधार के केंद्र पर स्थित है। शंक्वाकार पृष्ठ से फ्लक्स \(\frac{nq}{6\epsilon_0}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अर्धगोला और शंक्वाकार पृष्ठ मिलकर आवेश \(q\) को घेरने वाला एक बंद गाउसीय पृष्ठ बनाते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गाउस का नियम: \(\Phi_{\text{कुल}} = \frac{q_{\text{परिबद्ध}}}{\epsilon_0}\) तथा गोलीय सममिति।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>गाउस के नियम से बंद पृष्ठ से कुल फ्लक्स:<br/>\[\Phi_{\text{अर्धगोला}} + \Phi_{\text{शंकु}} = \frac{q}{\epsilon_0}.\]<br/>चूँकि \(q\) अर्धगोले के केंद्र पर है, सममिति से \(\Phi_{\text{अर्धगोला}} = \frac{q}{2\epsilon_0}\) होगा।<br/>अतः शंक्वाकार पृष्ठ से फ्लक्स:<br/>\[\Phi_{\text{शंकु}} = \frac{q}{\epsilon_0} - \frac{q}{2\epsilon_0} = \frac{q}{2\epsilon_0} = \frac{3q}{6\epsilon_0}.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{nq}{6\epsilon_0}\) से तुलना करने पर \(n = 3\) प्राप्त होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

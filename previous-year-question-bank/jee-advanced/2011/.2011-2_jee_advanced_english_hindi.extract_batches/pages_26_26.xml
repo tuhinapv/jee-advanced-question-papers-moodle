@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+<question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIV_Q60 - Complex range, inverse trig domain, determinant, and monotonicity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the statements given in Column I with the intervals/union of intervals given in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) The set \(\left\{ \operatorname{Re}\left(\frac{2iz}{1 - z^{2}}\right) : z \text{ is a complex number, } |z| = 1, z \neq \pm 1 \right\}\)</td><td>(p) \((-\infty, -1) \cup (1, \infty)\)</td></tr><tr><td>(B) The domain of the function \(f(x) = \sin^{-1}\left(\frac{8(3)^{x-2}}{1 - 3^{2(x-1)}}\right)\) is</td><td>(q) \((-\infty, 0) \cup (0, \infty)\)</td></tr><tr><td>(C) If \(f(\theta) = \begin{vmatrix} 1 & \tan\theta & 1 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix}\), then the set \(\left\{ f(\theta) : 0 \le \theta < \frac{\pi}{2} \right\}\) is</td><td>(r) \([2, \infty)\)</td></tr><tr><td>(D) If \(f(x) = x^{3/2}(3x - 10)\), \(x \ge 0\), then \(f(x)\) is increasing in</td><td>(s) \((-\infty, -1] \cup [1, \infty)\)</td></tr><tr><td></td><td>(t) \((-\infty, 0] \cup [2, \infty)\)</td></tr></tbody></table><hr/><p>स्तंभ I में दिए गए कथनों को स्तंभ II में दिए गए अंतरालों/अंतरालों के सम्मिलन से सुमेलित कीजिए।</p><table><thead><tr><th>स्तंभ I</th><th>स्तंभ II</th></tr></thead><tbody><tr><td>(A) समुच्चय \(\left\{ \operatorname{Re}\left(\frac{2iz}{1 - z^{2}}\right) : z \text{ एक सम्मिश्र संख्या है, } |z| = 1, z \neq \pm 1 \right\}\)</td><td>(p) \((-\infty, -1) \cup (1, \infty)\)</td></tr><tr><td>(B) फलन \(f(x) = \sin^{-1}\left(\frac{8(3)^{x-2}}{1 - 3^{2(x-1)}}\right)\) का प्रांत है</td><td>(q) \((-\infty, 0) \cup (0, \infty)\)</td></tr><tr><td>(C) यदि \(f(\theta) = \begin{vmatrix} 1 & \tan\theta & 1 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix}\), तो समुच्चय \(\left\{ f(\theta) : 0 \le \theta < \frac{\pi}{2} \right\}\) है</td><td>(r) \([2, \infty)\)</td></tr><tr><td>(D) यदि \(f(x) = x^{3/2}(3x - 10)\), \(x \ge 0\), तो \(f(x)\) वर्धमान है</td><td>(s) \((-\infty, -1] \cup [1, \infty)\)</td></tr><tr><td></td><td>(t) \((-\infty, 0] \cup [2, \infty)\)</td></tr></tbody></table>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each statement determines a set of real numbers using complex polar form, the domain condition \(|\arg| \le 1\) for \(\sin^{-1}\), determinant properties, and first-derivative monotonicity.</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. Complex set: Let \(z = e^{i\theta}\) with \(\theta \in (0, 2\pi) \setminus \{\pi\}\). Then:<br/>\[\frac{2iz}{1 - z^{2}} = \frac{2i}{z^{-1} - z} = \frac{2i}{-2i\sin\theta} = -\frac{1}{\sin\theta}\]<br/>Since \(\sin\theta \in [-1, 1] \setminus \{0\}\), its negative reciprocal \(-\frac{1}{\sin\theta}\) takes all values in \((-\infty, -1] \cup [1, \infty)\). Matches: s.<br/>2. Domain of \(\sin^{-1}\) function: Let \(t = 3^{x-1} > 0\). Then \(8(3)^{x-2} = \frac{8}{3}t\) and \(1 - 3^{2(x-1)} = 1 - t^{2}\). For the argument of \(\sin^{-1}\) to lie in \([-1, 1]\) (with \(t \neq 1\)):<br/>\[\left|\frac{\frac{8}{3}t}{1 - t^{2}}\right| \le 1 \implies \frac{8}{3}t \le |1 - t^{2}|\]<br/>- For \(0 < t < 1\): \(\frac{8}{3}t \le 1 - t^{2} \implies 3t^{2} + 8t - 3 \le 0 \implies (3t - 1)(t + 3) \le 0 \implies 0 < t \le \frac{1}{3}\). Thus \(3^{x-1} \le 3^{-1} \implies x \le 0\).<br/>- For \(t > 1\): \(\frac{8}{3}t \le t^{2} - 1 \implies 3t^{2} - 8t - 3 \ge 0 \implies (3t + 1)(t - 3) \ge 0 \implies t \ge 3\). Thus \(3^{x-1} \ge 3^{1} \implies x \ge 2\).<br/>Taking the union gives \((-\infty, 0] \cup [2, \infty)\). Matches: t.<br/>3. Determinant range: Apply \(R_{1} \to R_{1} + R_{3}\) to get the first row \([0, 0, 2]\). Expanding along the first row gives:<br/>\[f(\theta) = 2(\tan^{2}\theta + 1) = 2\sec^{2}\theta\]<br/>For \(0 \le \theta < \frac{\pi}{2}\), \(\sec^{2}\theta \in [1, \infty)\), so \(f(\theta) \in [2, \infty)\). Matches: r.<br/>4. Increasing interval: Rewrite \(f(x) = 3x^{5/2} - 10x^{3/2}\) for \(x \ge 0\) and differentiate:<br/>\[f'(x) = \frac{15}{2}x^{3/2} - 15x^{1/2} = \frac{15}{2}x^{1/2}(x - 2)\]<br/>For \(x \ge 0\), \(f'(x) \ge 0\) on \([2, \infty)\), so \(f(x)\) is increasing in \([2, \infty)\). Matches: r.</p><p><strong>Step 3: Final Conclusion</strong><br/>The correct matches are: complex set with s, inverse sine domain with t, determinant range with r, and increasing interval with r.</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>प्रत्येक कथन सम्मिश्र ध्रुवीय रूप, \(\sin^{-1}\) के लिए प्रांत शर्त \(|\text{कोणांक}| \le 1\), सारणिक गुणधर्मों तथा प्रथम-अवकलज एकदिष्टता का उपयोग करके वास्तविक संख्याओं का एक समुच्चय निर्धारित करता है।</p><p><strong>चरण 2: प्रत्येक कथन का मूल्यांकन</strong><br/>1. सम्मिश्र समुच्चय: माना \(z = e^{i\theta}\) जहाँ \(\theta \in (0, 2\pi) \setminus \{\pi\}\) है। तब:<br/>\[\frac{2iz}{1 - z^{2}} = \frac{2i}{z^{-1} - z} = \frac{2i}{-2i\sin\theta} = -\frac{1}{\sin\theta}\]<br/>चूँकि \(\sin\theta \in [-1, 1] \setminus \{0\}\), इसका ऋणात्मक व्युत्क्रम \(-\frac{1}{\sin\theta}\), \((-\infty, -1] \cup [1, \infty)\) में सभी मान ग्रहण करता है। मिलान: s।<br/>2. \(\sin^{-1}\) फलन का प्रांत: माना \(t = 3^{x-1} > 0\)। तब \(8(3)^{x-2} = \frac{8}{3}t\) तथा \(1 - 3^{2(x-1)} = 1 - t^{2}\)। \(\sin^{-1}\) के परिभाषित होने के लिए (\(t \neq 1\) के साथ):<br/>\[\left|\frac{\frac{8}{3}t}{1 - t^{2}}\right| \le 1 \implies \frac{8}{3}t \le |1 - t^{2}|\]<br/>- \(0 < t < 1\) के लिए: \(\frac{8}{3}t \le 1 - t^{2} \implies 3t^{2} + 8t - 3 \le 0 \implies (3t - 1)(t + 3) \le 0 \implies 0 < t \le \frac{1}{3}\)। अतः \(3^{x-1} \le 3^{-1} \implies x \le 0\)।<br/>- \(t > 1\) के लिए: \(\frac{8}{3}t \le t^{2} - 1 \implies 3t^{2} - 8t - 3 \ge 0 \implies (3t + 1)(t - 3) \ge 0 \implies t \ge 3\)। अतः \(3^{x-1} \ge 3^{1} \implies x \ge 2\)।<br/>सम्मिलन लेने पर \((-\infty, 0] \cup [2, \infty)\) प्राप्त होता है। मिलान: t।<br/>3. सारणिक परिसर: \(R_{1} \to R_{1} + R_{3}\) संक्रिया से प्रथम पंक्ति \([0, 0, 2]\) प्राप्त होती है। प्रथम पंक्ति के अनुदिश प्रसार करने पर:<br/>\[f(\theta) = 2(\tan^{2}\theta + 1) = 2\sec^{2}\theta\]<br/>\(0 \le \theta < \frac{\pi}{2}\) के लिए, \(\sec^{2}\theta \in [1, \infty)\), अतः \(f(\theta) \in [2, \infty)\) है। मिलान: r।<br/>4. वर्धमान अंतराल: \(x \ge 0\) के लिए \(f(x) = 3x^{5/2} - 10x^{3/2}\) लिखकर अवकलन करने पर:<br/>\[f'(x) = \frac{15}{2}x^{3/2} - 15x^{1/2} = \frac{15}{2}x^{1/2}(x - 2)\]<br/>\([2, \infty)\) पर \(f'(x) \ge 0\) है, अतः \(f(x)\), \([2, \infty)\) में वर्धमान है। मिलान: r।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: सम्मिश्र समुच्चय के लिए s, प्रतिलोम ज्या प्रांत के लिए t, सारणिक परिसर के लिए r, तथा वर्धमान अंतराल के लिए r।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>8.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>(A) The set \(\left\{ \operatorname{Re}\left(\frac{2iz}{1 - z^{2}}\right) : z \text{ is a complex number, } |z| = 1, z \neq \pm 1 \right\}\)</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(B) The domain of the function \(f(x) = \sin^{-1}\left(\frac{8(3)^{x-2}}{1 - 3^{2(x-1)}}\right)\) is</p>]]></text>
+      <answer><text>t</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(C) If \(f(\theta) = \begin{vmatrix} 1 & \tan\theta & 1 \\ -\tan\theta & 1 & \tan\theta \\ -1 & -\tan\theta & 1 \end{vmatrix}\), then the set \(\left\{ f(\theta) : 0 \le \theta < \frac{\pi}{2} \right\}\) is</p>]]></text>
+      <answer><text>r</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(D) If \(f(x) = x^{3/2}(3x - 10)\), \(x \ge 0\), then \(f(x)\) is increasing in</p>]]></text>
+      <answer><text>r</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

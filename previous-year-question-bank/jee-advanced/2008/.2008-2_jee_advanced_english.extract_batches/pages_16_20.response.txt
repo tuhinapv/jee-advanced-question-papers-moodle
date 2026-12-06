@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q39 - Net external force on rolling disk attached to springs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_0 = V_0 \hat{i}\). The coefficient of friction is \(\mu\).</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Uniform cylindrical disk attached to two springs rolling on horizontal surface" /></p><p>The net external force acting on the disk when its centre of mass is at displacement \(x\) with respect to its equilibrium position is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform thin disk of mass \(M\) and radius \(R\) is attached to two identical springs of spring constant \(k\) at its axle. It rolls without slipping on a horizontal surface.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take displacement \(x\) of the centre of mass (CM) to be positive along \(+x\) (away from the wall). Let the static friction force \(f\) at the bottom contact point act in the \(+x\)-direction, and let clockwise angular acceleration be \(\alpha\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Translational equation of motion: \(M a = -2kx + f\).<br/>2. Rotational equation of motion about CM: \(I_{\text{CM}} \alpha = -f R\), where \(I_{\text{CM}} = \frac{1}{2}MR^2\).<br/>3. Pure rolling constraint: \(a = \alpha R\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the rotational equation and rolling constraint:<br/>\(\frac{1}{2}MR^2 \left(\frac{a}{R}\right) = -f R \implies f = -\frac{1}{2}Ma\).<br/>Substitute \(f = -\frac{1}{2}Ma\) into the translational equation:<br/>\(Ma = -2kx - \frac{1}{2}Ma \implies \frac{3}{2}Ma = -2kx \implies Ma = -\frac{4kx}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The net external force acting on the disk is \(F_{\text{net}} = Ma = -\frac{4kx}{3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-kx\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-2kx\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{2kx}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{4kx}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q40 - Angular frequency of rolling disk attached to springs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_0 = V_0 \hat{i}\). The coefficient of friction is \(\mu\).</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Uniform cylindrical disk attached to two springs rolling on horizontal surface" /></p><p>The centre of mass of the disk undergoes simple harmonic motion with angular frequency \(\omega\) equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform thin disk of mass \(M\) and radius \(R\) is attached to two springs of spring constant \(k\) and rolls without slipping.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In pure rolling, the instantaneous point of contact with the ground is at rest, so the total kinetic energy is \(\frac{1}{2}Mv^2 + \frac{1}{2}I_{\text{CM}}\omega_{\text{rot}}^2 = \frac{3}{4}Mv^2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For simple harmonic motion, \(\frac{d^2 x}{dt^2} = -\omega^2 x\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the equation of motion for pure rolling:<br/>\(M\frac{d^2 x}{dt^2} = -\frac{4k}{3}x \implies \frac{d^2 x}{dt^2} = -\left(\frac{4k}{3M}\right)x\).<br/>Comparing with \(\frac{d^2 x}{dt^2} = -\omega^2 x\), we get:<br/>\(\omega^2 = \frac{4k}{3M} \implies \omega = \sqrt{\frac{4k}{3M}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the effective mass for pure rolling of a disk is \(\frac{3}{2}M\) and the total spring constant is \(2k\), \(\omega = \sqrt{\frac{2k}{3M/2}} = \sqrt{\frac{4k}{3M}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{k}{M}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2k}{M}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2k}{3M}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{4k}{3M}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:simple-harmonic-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q41 - Maximum velocity for pure rolling of spring-attached disk</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_0 = V_0 \hat{i}\). The coefficient of friction is \(\mu\).</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Uniform cylindrical disk attached to two springs rolling on horizontal surface" /></p><p>The maximum value of \(V_0\) for which the disk will roll without slipping is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Disk mass \(M\), total spring constant \(2k\), coefficient of static friction \(\mu\), and speed at equilibrium \(V_0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For pure rolling without slipping, the magnitude of static friction \(|f|\) at every instant must not exceed the limiting friction \(\mu N = \mu M g\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Static friction during pure rolling: \(f = -\frac{1}{2}Ma = \frac{2}{3}kx\).<br/>2. In SHM, maximum speed at equilibrium is \(V_0 = \omega A\), where \(A\) is the amplitude and \(\omega = \sqrt{\frac{4k}{3M}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The maximum static friction occurs at the extreme position \(|x| = A\):<br/>\(f_{\max} = \frac{2}{3} k A\).<br/>Applying the no-slip condition \(f_{\max} \le \mu M g\):<br/>\(\frac{2}{3} k A \le \mu M g \implies A_{\max} = \frac{3\mu M g}{2k}\).<br/>Now compute the maximum speed \(V_{0,\max}\) at equilibrium:<br/>\(V_{0,\max} = \omega A_{\max} = \sqrt{\frac{4k}{3M}} \cdot \frac{3\mu M g}{2k} = \mu g \sqrt{\frac{4k}{3M} \cdot \frac{9M^2}{4k^2}} = \mu g \sqrt{\frac{3M}{k}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(\mu g \sqrt{\frac{M}{k}}\) are \((\text{m/s}^2)(\text{s}) = \text{m/s}\). Thus, the maximum value of \(V_0\) is \(\mu g \sqrt{\frac{3M}{k}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{M}{k}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{M}{2k}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{3M}{k}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{5M}{2k}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q39 - Net external force on rolling disk attached to springs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q39 - Net external force on rolling disk attached to springs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_0 = V_0 \hat{i}\). The coefficient of friction is \(\mu\).</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Uniform cylindrical disk attached to two springs rolling on horizontal surface" /></p><p>The net external force acting on the disk when its centre of mass is at displacement \(x\) with respect to its equilibrium position is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform thin disk of mass \(M\) and radius \(R\) is attached to two identical springs of spring constant \(k\) at its axle. It rolls without slipping on a horizontal surface.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take displacement \(x\) of the centre of mass (CM) to be positive along \(+x\) (away from the wall). Let the static friction force \(f\) at the bottom contact point act in the \(+x\)-direction, and let clockwise angular acceleration be \(\alpha\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Translational equation of motion: \(M a = -2kx + f\).<br/>2. Rotational equation of motion about CM: \(I_{\text{CM}} \alpha = -f R\), where \(I_{\text{CM}} = \frac{1}{2}MR^2\).<br/>3. Pure rolling constraint: \(a = \alpha R\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the rotational equation and rolling constraint:<br/>\(\frac{1}{2}MR^2 \left(\frac{a}{R}\right) = -f R \implies f = -\frac{1}{2}Ma\).<br/>Substitute \(f = -\frac{1}{2}Ma\) into the translational equation:<br/>\(Ma = -2kx - \frac{1}{2}Ma \implies \frac{3}{2}Ma = -2kx \implies Ma = -\frac{4kx}{3}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The net external force acting on the disk is \(F_{\text{net}} = Ma = -\frac{4kx}{3}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-kx\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-2kx\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{2kx}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-\frac{4kx}{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q40 - Angular frequency of rolling disk attached to springs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_0 = V_0 \hat{i}\). The coefficient of friction is \(\mu\).</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Uniform cylindrical disk attached to two springs rolling on horizontal surface" /></p><p>The centre of mass of the disk undergoes simple harmonic motion with angular frequency \(\omega\) equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform thin disk of mass \(M\) and radius \(R\) is attached to two springs of spring constant \(k\) and rolls without slipping.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In pure rolling, the instantaneous point of contact with the ground is at rest, so the total kinetic energy is \(\frac{1}{2}Mv^2 + \frac{1}{2}I_{\text{CM}}\omega_{\text{rot}}^2 = \frac{3}{4}Mv^2\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For simple harmonic motion, \(\frac{d^2 x}{dt^2} = -\omega^2 x\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>From the equation of motion for pure rolling:<br/>\(M\frac{d^2 x}{dt^2} = -\frac{4k}{3}x \implies \frac{d^2 x}{dt^2} = -\left(\frac{4k}{3M}\right)x\).<br/>Comparing with \(\frac{d^2 x}{dt^2} = -\omega^2 x\), we get:<br/>\(\omega^2 = \frac{4k}{3M} \implies \omega = \sqrt{\frac{4k}{3M}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Since the effective mass for pure rolling of a disk is \(\frac{3}{2}M\) and the total spring constant is \(2k\), \(\omega = \sqrt{\frac{2k}{3M/2}} = \sqrt{\frac{4k}{3M}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{k}{M}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2k}{M}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2k}{3M}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{4k}{3M}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:simple-harmonic-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q41 - Maximum velocity for pure rolling of spring-attached disk</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform thin cylindrical disk of mass \(M\) and radius \(R\) is attached to two identical massless springs of spring constant \(k\) which are fixed to the wall as shown in the figure. The springs are attached to the axle of the disk symmetrically on either side at a distance \(d\) from its centre. The axle is massless and both the springs and the axle are in a horizontal plane. The unstretched length of each spring is \(L\). The disk is initially at its equilibrium position with its centre of mass (CM) at a distance \(L\) from the wall. The disk rolls without slipping with velocity \(\vec{V}_0 = V_0 \hat{i}\). The coefficient of friction is \(\mu\).</p><p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Uniform cylindrical disk attached to two springs rolling on horizontal surface" /></p><p>The maximum value of \(V_0\) for which the disk will roll without slipping is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Disk mass \(M\), total spring constant \(2k\), coefficient of static friction \(\mu\), and speed at equilibrium \(V_0\).</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For pure rolling without slipping, the magnitude of static friction \(|f|\) at every instant must not exceed the limiting friction \(\mu N = \mu M g\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Static friction during pure rolling: \(f = -\frac{1}{2}Ma = \frac{2}{3}kx\).<br/>2. In SHM, maximum speed at equilibrium is \(V_0 = \omega A\), where \(A\) is the amplitude and \(\omega = \sqrt{\frac{4k}{3M}}\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>The maximum static friction occurs at the extreme position \(|x| = A\):<br/>\(f_{\max} = \frac{2}{3} k A\).<br/>Applying the no-slip condition \(f_{\max} \le \mu M g\):<br/>\(\frac{2}{3} k A \le \mu M g \implies A_{\max} = \frac{3\mu M g}{2k}\).<br/>Now compute the maximum speed \(V_{0,\max}\) at equilibrium:<br/>\(V_{0,\max} = \omega A_{\max} = \sqrt{\frac{4k}{3M}} \cdot \frac{3\mu M g}{2k} = \mu g \sqrt{\frac{4k}{3M} \cdot \frac{9M^2}{4k^2}} = \mu g \sqrt{\frac{3M}{k}}\).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>The dimensions of \(\mu g \sqrt{\frac{M}{k}}\) are \((\text{m/s}^2)(\text{s}) = \text{m/s}\). Thus, the maximum value of \(V_0\) is \(\mu g \sqrt{\frac{3M}{k}}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{M}{k}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{M}{2k}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{3M}{k}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mu g \sqrt{\frac{5M}{2k}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:rotational-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q42 - Matching physical parameters with experimental graphs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Column I gives a list of possible set of parameters measured in some experiments. The variations of the parameters in the form of graphs are shown below as (p), (q), (r), and (s). Match each set of parameters in Column I with the corresponding graph(s).</p><p>(p) <img src="@@PLUGINFILE@@/img-13.jpeg" alt="Graph p: upward-opening parabola" /> (q) <img src="@@PLUGINFILE@@/img-14.jpeg" alt="Graph q: straight line through origin" /> (r) <img src="@@PLUGINFILE@@/img-15.jpeg" alt="Graph r: straight line with positive y-intercept" /> (s) <img src="@@PLUGINFILE@@/img-16.jpeg" alt="Graph s: half-parabola starting at origin" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Each physical relationship is classified by its functional dependence \(y(x)\): quadratic (parabolic) or linear (with zero or non-zero intercept).</p>
+      <p><strong>Step 2: Evaluation</strong><br/>1. Potential energy of a simple pendulum (\(y\)) vs displacement (\(x\)): \(U(x) = \frac{1}{2}m\omega^2 x^2\), which is parabolic. Depending on whether the reference origin is shifted or at the equilibrium point, this corresponds to the upward-opening U-shaped parabola (p) and the half-parabola from the origin (s).<br/>2. Displacement (\(y\)) vs time (\(x\)) for 1D motion at zero or constant acceleration along \(+x\): at zero acceleration with zero or positive initial displacement, \(y = v_0 t\) (line through origin, q) or \(y = y_0 + v_0 t\) (line with positive intercept, r); at constant positive acceleration from rest/origin, \(y = u t + \frac{1}{2}a t^2\) (upward curve from origin, s).<br/>3. Range of a projectile (\(y\)) vs launch speed (\(x\)) at fixed angle: \(R = \frac{u^2 \sin 2\theta}{g} \propto u^2\), which is a parabola starting at the origin (s).<br/>4. Square of time period (\(y\)) of a simple pendulum vs length (\(x\)): \(T^2 = \frac{4\pi^2}{g} L \propto L\), which is a straight line passing through the origin (q).</p>
+      <p><strong>Step 3: Application</strong><br/>Matching each physical law to the corresponding curve shapes gives unique and multiple matches as verified against the functional forms.</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Potential energy vs displacement \(\to\) p, s; 1D displacement vs time \(\to\) q, r, s; projectile range vs speed \(\to\) s; \(T^2\) vs length \(\to\) q.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>Potential energy of a simple pendulum (y axis) as a function of displacement (x axis)</p>]]></text>
+      <answer><text>p, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Displacement (y axis) as a function of time (x axis) for a one dimensional motion at zero or constant acceleration when the body is moving along the positive x-direction</p>]]></text>
+      <answer><text>q, r, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Range of a projectile (y axis) as a function of its velocity (x axis) when projected at a fixed angle</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>The square of the time period (y axis) of a simple pendulum as a function of its length (x axis)</p>]]></text>
+      <answer><text>q</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q43 - Image properties of mirrors and lenses</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An optical component and an object S placed along its optic axis are given in Column I. The distance between the object and the component can be varied. The properties of images are given in Column II. Match all the properties of images from Column II with the appropriate components given in Column I.</p><p><img src="@@PLUGINFILE@@/img-18.jpeg" alt="Optical components in Column I and image properties in Column II" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Converging optical elements (concave mirror, biconvex lens, converging meniscus lens) have positive focal length and can form real, virtual, magnified, or at-infinity images depending on object distance. A diverging element (convex mirror) has negative focal length and always forms a virtual, diminished image for a real object.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>1. Concave mirror: For a real object \(S\) at varying distances, it forms real images (when \(u &gt; f\)), virtual images (when \(u &lt; f\)), magnified images (when \(u &lt; 2f\)), and an image at infinity (when \(u = f\)). Thus it matches p, q, r, s.<br/>2. Convex mirror: For any real object \(S\), the image is always virtual, erect, and diminished between the pole and focus. Thus it matches only q.<br/>3. Biconvex (converging) lens: For a real object \(S\) at varying distances, it forms real images (\(u &gt; f\)), virtual images (\(u &lt; f\)), magnified images (\(u &lt; 2f\)), and an image at infinity (\(u = f\)). Thus it matches p, q, r, s.<br/>4. Converging meniscus lens (thicker at the center than at the edges): Because it is thicker in the middle, it acts as a converging lens (\(f &gt; 0\)) and can form real, virtual, magnified images, and an image at infinity. Thus it matches p, q, r, s.</p>
+      <p><strong>Step 3: Application</strong><br/>Each optical component is matched to the full set of image properties it can produce as the object distance varies.</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Concave mirror \(\to\) p, q, r, s; convex mirror \(\to\) q; biconvex lens \(\to\) p, q, r, s; converging meniscus lens \(\to\) p, q, r, s.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>Component (A): Concave mirror</p>]]></text>
+      <answer><text>p, q, r, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Component (B): Convex mirror</p>]]></text>
+      <answer><text>q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Component (C): Biconvex lens</p>]]></text>
+      <answer><text>p, q, r, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>Component (D): Converging meniscus lens</p>]]></text>
+      <answer><text>p, q, r, s</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_PHYSICS_2008_Q44 - Thermodynamic changes during ideal gas expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Column I contains a list of processes involving expansion of an ideal gas. Match each process with the thermodynamic change(s) from: (p) The temperature of the gas decreases; (q) The temperature of the gas increases or remains constant; (r) The gas loses heat; (s) The gas gains heat.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Given Data and Conditions</strong><br/>Four expansion processes of an ideal (monoatomic where specified) gas are analyzed using the first law of thermodynamics and the ideal gas law.</p>
+      <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a monoatomic ideal gas, \(C_V = \frac{3}{2}R\). In a polytropic process \(PV^n = \text{constant}\), the molar heat capacity is \(C = C_V + \frac{R}{1 - n}\).</p>
+      <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Ideal gas law: \(PV = nRT\).<br/>2. First law of thermodynamics: \(Q = \Delta U + W\), where \(W &gt; 0\) for expansion and \(\Delta U = n C_V \Delta T\).</p>
+      <p><strong>Step 4: Step-by-Step Working</strong><br/>1. Free expansion into vacuum in an insulated container: \(Q = 0\) and \(W = 0 \implies \Delta U = 0 \implies \Delta T = 0\). Thus, the temperature remains constant (q).<br/>2. Monoatomic gas expanding with \(P \propto \frac{1}{V^2}\) (\(n = 2\)): \(T \propto PV \propto \frac{1}{V}\), so as \(V\) doubles, \(T\) decreases (p). Molar heat capacity \(C = \frac{3}{2}R + \frac{R}{1 - 2} = \frac{1}{2}R &gt; 0\). Since \(C &gt; 0\) and \(\Delta T &lt; 0\), \(Q = n C \Delta T &lt; 0\), so the gas loses heat (r).<br/>3. Monoatomic gas expanding with \(P \propto \frac{1}{V^{4/3}}\) (\(n = \frac{4}{3}\)): \(T \propto PV \propto V^{-1/3}\), so as \(V\) doubles, \(T\) decreases (p). Molar heat capacity \(C = \frac{3}{2}R + \frac{R}{1 - 4/3} = \frac{3}{2}R - 3R = -\frac{3}{2}R &lt; 0\). Since \(C &lt; 0\) and \(\Delta T &lt; 0\), \(Q = n C \Delta T &gt; 0\), so the gas gains heat (s).<br/>4. Expansion from \(V_1\) to \(2V_1\) where both \(P\) and \(V\) increase: \(T \propto PV\) increases (q), so \(\Delta U &gt; 0\). Also \(W &gt; 0\) during expansion, hence \(Q = \Delta U + W &gt; 0\), so the gas gains heat (s).</p>
+      <p><strong>Step 5: Check and Final Answer</strong><br/>Free expansion \(\to\) q; \(P \propto V^{-2}\) \(\to\) p, r; \(P \propto V^{-4/3}\) \(\to\) p, s; increasing \(P\) and \(V\) \(\to\) q, s.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>An insulated container has two chambers separated by a valve. Chamber I contains an ideal gas and the Chamber II has vacuum. The valve is opened.</p><p><img src="@@PLUGINFILE@@/img-20.jpeg" alt="Insulated two-chamber container with ideal gas and vacuum" /></p>]]></text>
+      <answer><text>q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>An ideal monoatomic gas expands to twice its original volume such that its pressure \(P \propto \frac{1}{V^2}\), where \(V\) is the volume of the gas</p>]]></text>
+      <answer><text>p, r</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>An ideal monoatomic gas expands to twice its original volume such that its pressure \(P \propto \frac{1}{V^{4/3}}\), where \(V\) is its volume</p>]]></text>
+      <answer><text>p, s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>An ideal monoatomic gas expands such that its pressure \(P\) and volume \(V\) follows the behaviour shown in the graph</p><p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="P-V graph showing pressure increasing as volume expands from V1 to 2V1" /></p>]]></text>
+      <answer><text>q, s</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2008_Q45 - Stability order of oxocarbenium and alkyl carbocations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The correct stability order for the following species is</p><p>(I) <img src="@@PLUGINFILE@@/img-23.jpeg" alt="Species I: tertiary-like carbocation adjacent to ethoxy oxygen" /> (II) <img src="@@PLUGINFILE@@/img-24.jpeg" alt="Species II: secondary alkyl carbocation" /> (III) <img src="@@PLUGINFILE@@/img-25.jpeg" alt="Species III: secondary-like carbocation adjacent to isopropoxy oxygen" /> (IV) <img src="@@PLUGINFILE@@/img-26.jpeg" alt="Species IV: primary alkyl carbocation" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Carbocation stability is strongly enhanced by resonance stabilization (especially lone-pair donation from an adjacent oxygen atom, which yields a resonance contributor where every atom has a complete octet), followed by hyperconjugation and inductive (\(+I\)) effects from alkyl groups.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>Species (I) and (III) both have an oxygen atom directly bonded to the positively charged carbon, so the oxygen lone pair delocalizes into the empty \(p\)-orbital via resonance, making both significantly more stable than the purely alkyl carbocations (II) and (IV).<br/>Between (I) and (III): species (I) has two methyl groups attached to the carbocationic carbon (more hyperconjugation and \(+I\) stabilization), whereas species (III) has only one methyl group and one hydrogen. Therefore, (I) is more stable than (III).<br/>Between (II) and (IV): species (II) is a secondary carbocation, whereas species (IV) is a primary carbocation. Due to greater hyperconjugation and \(+I\) effect, (II) is more stable than (IV).</p>
+      <p><strong>Step 3: Application</strong><br/>Combining the resonance-stabilized pair with the alkyl pair gives the complete stability order: \(\text{(I)} &gt; \text{(III)} &gt; \text{(II)} &gt; \text{(IV)}\).</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>The correct stability order is \(\text{(I)} &gt; \text{(III)} &gt; \text{(II)} &gt; \text{(IV)}\).</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((\mathrm{II}) &gt; (\mathrm{IV}) &gt; (\mathrm{I}) &gt; (\mathrm{III})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((\mathrm{I}) &gt; (\mathrm{II}) &gt; (\mathrm{III}) &gt; (\mathrm{IV})\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((\mathrm{II}) &gt; (\mathrm{I}) &gt; (\mathrm{IV}) &gt; (\mathrm{III})\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((\mathrm{I}) &gt; (\mathrm{III}) &gt; (\mathrm{II}) &gt; (\mathrm{IV})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>topic:general-organic-chemistry</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2008_Q46 - Structure of cellulose triacetate from acetylation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Cellulose upon acetylation with excess acetic anhydride/\(\mathrm{H}_2\mathrm{SO}_4\) (catalytic) gives cellulose triacetate whose structure is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[
+      <p><strong>Step 1: Conceptual Principle</strong><br/>Cellulose is a linear polysaccharide of \(\beta\)-D-glucopyranose units joined by \(\beta\)-(1\(\to\)4) glycosidic linkages. In the chair conformation of \(\beta\)-D-glucopyranose, all ring substituents at C1, C2, C3, C4, and C5 (\(-\mathrm{CH}_2\mathrm{OH}\)) occupy equatorial positions.</p>
+      <p><strong>Step 2: Evaluation</strong><br/>Upon treatment with excess acetic anhydride in the presence of catalytic \(\mathrm{H}_2\mathrm{SO}_4\), all three free hydroxyl (\(-\mathrm{OH}\)) groups per glucose unit (at C2, C3, and C6) are acetylated to acetate (\(-\mathrm{OAc}\)) groups, without inverting any stereocenters or breaking the \(\beta\)-(1\(\to\)4) glycosidic linkages.<br/>Only the structure showing all three hydroxyls converted to \(-\mathrm{OAc}\) groups per glucose unit while preserving the \(\beta\)-(1\(\to\)4) linkages and equatorial stereochemistry represents cellulose triacetate.</p>
+      <p><strong>Step 3: Application</strong><br/>A partially acetylated structure with \(-\mathrm{OH}\) groups remaining at C2 and C3 is cellulose monoacetate, and structures with altered stereochemistry at C2/C3/C4 do not correspond to D-glucose units.</p>
+      <p><strong>Step 4: Final Conclusion</strong><br/>Cellulose triacetate has three \(-\mathrm{OAc}\) groups per \(\beta\)-D-glucopyranose unit linked via \(\beta\)-(1\(\to\)4) glycosidic bonds.</p>
+    ]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-28.jpeg" alt="Cellulose triacetate structure with beta-1,4 linkages and three OAc groups per glucose unit" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-29.jpeg" alt="Partially acetylated cellulose structure with OH groups at C2 and C3" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-30.jpeg" alt="Isomeric triacetate polysaccharide structure" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-31.jpeg" alt="Alternative stereochemical triacetate polysaccharide structure" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>topic:biomolecules</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

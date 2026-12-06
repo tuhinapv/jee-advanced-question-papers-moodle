@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION1_Q01 - Local extrema of logarithmic square-root function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the function \(f\colon (0,\infty)\to (-\infty ,\infty)\) given by</p>
+\[
+f(x) = \sqrt{x} \log_{\mathrm{e}}(x) - x + 1.
+\]
+<p>Then which one of the following statements is TRUE?</p>
+<hr/>
+<p>फलन \(f\colon (0,\infty)\to (-\infty ,\infty)\) पर विचार करें, जो निम्न द्वारा दिया गया है:</p>
+\[
+f(x) = \sqrt{x} \log_{\mathrm{e}}(x) - x + 1.
+\]
+<p>तब निम्नलिखित में से कौन-सा कथन सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f\colon (0,\infty)\to (-\infty ,\infty)\) is defined by \(f(x) = \sqrt{x} \log_{\mathrm{e}}(x) - x + 1\) for all \(x &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0,\infty)\), both \(\sqrt{x}\) and \(\log_{\mathrm{e}}(x)\) are infinitely differentiable. We examine the signs of \(f'(x)\) and \(f''(x)\) to determine monotonicity and local extrema.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the product rule and quotient rule of differentiation:
+\[\frac{d}{dx}\left(\sqrt{x}\log_{\mathrm{e}}(x)\right) = \frac{1}{2\sqrt{x}}\log_{\mathrm{e}}(x) + \sqrt{x}\cdot\frac{1}{x}.\]
+A differentiable function has a local extremum at an interior point only if its first derivative changes sign across that point.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(f(x)\) with respect to \(x\):
+\[f'(x) = \frac{\log_{\mathrm{e}}(x)}{2\sqrt{x}} + \frac{1}{\sqrt{x}} - 1 = \frac{\log_{\mathrm{e}}(x) + 2}{2\sqrt{x}} - 1.\]
+Differentiating \(f'(x)\) with respect to \(x\):
+\[f''(x) = \frac{2\sqrt{x}\cdot\frac{1}{x} - (\log_{\mathrm{e}}(x) + 2)\cdot\frac{1}{\sqrt{x}}}{4x} = \frac{2 - \log_{\mathrm{e}}(x) - 2}{4x\sqrt{x}} = -\frac{\log_{\mathrm{e}}(x)}{4x^{3/2}}.\]
+For \(x \in (0, 1)\), \(\log_{\mathrm{e}}(x) &lt; 0\), so \(f''(x) &gt; 0\). Thus \(f'(x)\) is strictly increasing on \((0, 1)\).<br/>
+For \(x \in (1, \infty)\), \(\log_{\mathrm{e}}(x) &gt; 0\), so \(f''(x) &lt; 0\). Thus \(f'(x)\) is strictly decreasing on \((1, \infty)\).<br/>
+At \(x = 1\), we have:
+\[f'(1) = \frac{\log_{\mathrm{e}}(1) + 2}{2\sqrt{1}} - 1 = \frac{0 + 2}{2} - 1 = 0.\]
+Because \(f'(x)\) increases up to \(x = 1\) and decreases after \(x = 1\), \(f'(1) = 0\) is the global maximum of \(f'(x)\) on \((0, \infty)\). Hence \(f'(x) &lt; 0\) for all \(x \in (0, 1) \cup (1, \infty)\) and \(f'(1) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(f'(x) \le 0\) for all \(x \in (0, \infty)\) with equality only at \(x = 1\), \(f(x)\) is strictly decreasing throughout \((0, \infty)\) and \(f'(x)\) never changes sign. Therefore, the function \(f\) has neither a point of local maximum nor a point of local minimum in the interval \((0, \infty)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>फलन \(f\colon (0,\infty)\to (-\infty ,\infty)\) सभी \(x &gt; 0\) के लिए \(f(x) = \sqrt{x} \log_{\mathrm{e}}(x) - x + 1\) द्वारा परिभाषित है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>चूंकि \(x \in (0,\infty)\), इसलिए \(\sqrt{x}\) और \(\log_{\mathrm{e}}(x)\) दोनों अनंत बार अवकलनीय हैं। हम एकदिष्टता और स्थानीय चरम मान ज्ञात करने के लिए \(f'(x)\) और \(f''(x)\) के चिह्नों की जांच करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अवकलन के गुणनफल और भागफल नियम का उपयोग करते हुए:
+\[\frac{d}{dx}\left(\sqrt{x}\log_{\mathrm{e}}(x)\right) = \frac{1}{2\sqrt{x}}\log_{\mathrm{e}}(x) + \sqrt{x}\cdot\frac{1}{x}.\]
+किसी अवकलनीय फलन का किसी आंतरिक बिंदु पर स्थानीय चरम मान तभी होता है जब उसका प्रथम अवकलज उस बिंदु के आर-पार चिह्न बदलता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x\) के सापेक्ष \(f(x)\) का अवकलन करने पर:
+\[f'(x) = \frac{\log_{\mathrm{e}}(x)}{2\sqrt{x}} + \frac{1}{\sqrt{x}} - 1 = \frac{\log_{\mathrm{e}}(x) + 2}{2\sqrt{x}} - 1.\]
+\(x\) के सापेक्ष \(f'(x)\) का अवकलन करने पर:
+\[f''(x) = \frac{2\sqrt{x}\cdot\frac{1}{x} - (\log_{\mathrm{e}}(x) + 2)\cdot\frac{1}{\sqrt{x}}}{4x} = \frac{2 - \log_{\mathrm{e}}(x) - 2}{4x\sqrt{x}} = -\frac{\log_{\mathrm{e}}(x)}{4x^{3/2}}.\]
+\(x \in (0, 1)\) के लिए, \(\log_{\mathrm{e}}(x) &lt; 0\), अतः \(f''(x) &gt; 0\)। इस प्रकार \(f'(x)\) अंतराल \((0, 1)\) में निरंतर वर्धमान है।<br/>
+\(x \in (1, \infty)\) के लिए, \(\log_{\mathrm{e}}(x) &gt; 0\), अतः \(f''(x) &lt; 0\)। इस प्रकार \(f'(x)\) अंतराल \((1, \infty)\) में निरंतर ह्रासमान है।<br/>
+\(x = 1\) पर:
+\[f'(1) = \frac{\log_{\mathrm{e}}(1) + 2}{2\sqrt{1}} - 1 = \frac{0 + 2}{2} - 1 = 0.\]
+चूंकि \(f'(x)\), \(x = 1\) तक बढ़ता है और \(x = 1\) के बाद घटता है, इसलिए \(f'(1) = 0\) अंतराल \((0, \infty)\) पर \(f'(x)\) का वैश्विक उच्चतम मान है। अतः सभी \(x \in (0, 1) \cup (1, \infty)\) के लिए \(f'(x) &lt; 0\) और \(f'(1) = 0\) है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि सभी \(x \in (0, \infty)\) के लिए \(f'(x) \le 0\) है और समानता केवल \(x = 1\) पर होती है, इसलिए \(f(x)\) पूरे \((0, \infty)\) में निरंतर ह्रासमान है और \(f'(x)\) कभी चिह्न नहीं बदलता। अतः फलन \(f\) का अंतराल \((0, \infty)\) में न तो कोई स्थानीय उच्चिष्ठ बिंदु है और न ही कोई स्थानीय निम्निष्ठ बिंदु है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The derivative of the function \(f\) is decreasing in the interval \((0,1)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The function \(f\) has a local maximum at some point \(a \in (0,\infty)\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The function \(f\) has a local minimum at some point \(b \in (0,\infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The function \(f\) has NEITHER a point of local maximum NOR a point of local minimum in the interval \((0,\infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION1_Q02 - Radius of circle through three tangent points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the point on the parabola \(y = x^2\) such that the slope of the tangent to the parabola at the point \(P\) is \(4\). Let \(Q\) be the point in the first quadrant lying on the circle \(x^2 + y^2 = 2\) such that the slope of the tangent to the circle at the point \(Q\) is \(-1\). Let \(R\) be the point in the first quadrant lying on the ellipse \(x^2 + 4y^2 = 8\) such that the slope of the tangent to the ellipse at the point \(R\) is \(-\frac{1}{2}\). Then the radius of the circle passing through the points \(P\), \(Q\) and \(R\) is</p>
+<hr/>
+<p>मान लीजिए \(P\) परवलय \(y = x^2\) पर स्थित वह बिंदु है जिस पर परवलय की स्पर्श रेखा की प्रवणता \(4\) है। मान लीजिए \(Q\) प्रथम चतुर्थांश में वृत्त \(x^2 + y^2 = 2\) पर स्थित वह बिंदु है जिस पर वृत्त की स्पर्श रेखा की प्रवणता \(-1\) है। मान लीजिए \(R\) प्रथम चतुर्थांश में दीर्घवृत्त \(x^2 + 4y^2 = 8\) पर स्थित वह बिंदु है जिस पर दीर्घवृत्त की स्पर्श रेखा की प्रवणता \(-\frac{1}{2}\) है। तब बिंदुओं \(P\), \(Q\) और \(R\) से होकर जाने वाले वृत्त की त्रिज्या है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>1. \(P\) lies on \(y = x^2\) with tangent slope \(4\).<br/>2. \(Q\) lies in the first quadrant on \(x^2 + y^2 = 2\) with tangent slope \(-1\).<br/>3. \(R\) lies in the first quadrant on \(x^2 + 4y^2 = 8\) with tangent slope \(-\frac{1}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For points in the first quadrant, both coordinates satisfy \(x &gt; 0\) and \(y &gt; 0\). The slope of the tangent at any point on a smooth curve \(F(x, y) = 0\) is given by \(\frac{dy}{dx}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By implicit differentiation, the slope of the tangent is \(\frac{dy}{dx}\). Also, if three points form a right-angled triangle, the hypotenuse is a diameter of the circumcircle, so the circumradius is half the hypotenuse.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For point \(P(x_1, y_1)\) on \(y = x^2\):
+\[\frac{dy}{dx} = 2x \implies 2x_1 = 4 \implies x_1 = 2, \quad y_1 = 2^2 = 4.\]
+So \(P = (2, 4)\).<br/>
+For point \(Q(x_2, y_2)\) on \(x^2 + y^2 = 2\):
+\[2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y} = -1 \implies x_2 = y_2.\]
+Substituting into \(x_2^2 + y_2^2 = 2\) with \(x_2, y_2 &gt; 0\):
+\[2x_2^2 = 2 \implies x_2 = 1, \quad y_2 = 1.\]
+So \(Q = (1, 1)\).<br/>
+For point \(R(x_3, y_3)\) on \(x^2 + 4y^2 = 8\):
+\[2x + 8y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{4y} = -\frac{1}{2} \implies x_3 = 2y_3.\]
+Substituting into \(x_3^2 + 4y_3^2 = 8\) with \(x_3, y_3 &gt; 0\):
+\[(2y_3)^2 + 4y_3^2 = 8 \implies 8y_3^2 = 8 \implies y_3 = 1, \quad x_3 = 2.\]
+So \(R = (2, 1)\).<br/>
+Now observe the coordinates of \(P(2, 4)\), \(Q(1, 1)\), and \(R(2, 1)\): the segment \(QR\) is horizontal (\(y = 1\)) and the segment \(PR\) is vertical (\(x = 2\)), so \(\angle PRQ = 90^\circ\).<br/>
+Hence \(PQ\) is a diameter of the circle passing through \(P\), \(Q\), and \(R\). The length of \(PQ\) is:
+\[PQ = \sqrt{(2 - 1)^2 + (4 - 1)^2} = \sqrt{1^2 + 3^2} = \sqrt{10}.\]
+Therefore, the radius is:
+\[r = \frac{PQ}{2} = \frac{\sqrt{10}}{2} = \sqrt{\frac{10}{4}} = \sqrt{\frac{5}{2}}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the circumcenter as the midpoint of \(PQ\), \(\left(\frac{3}{2}, \frac{5}{2}\right)\), its squared distance to each of \(P\), \(Q\), and \(R\) is \(\left(\frac{1}{2}\right)^2 + \left(\frac{3}{2}\right)^2 = \frac{10}{4} = \frac{5}{2}\). Thus, the radius of the circle is \(\sqrt{\frac{5}{2}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>1. \(P\), \(y = x^2\) पर स्थित है जहाँ स्पर्श रेखा की प्रवणता \(4\) है।<br/>2. \(Q\), प्रथम चतुर्थांश में \(x^2 + y^2 = 2\) पर स्थित है जहाँ स्पर्श रेखा की प्रवणता \(-1\) है।<br/>3. \(R\), प्रथम चतुर्थांश में \(x^2 + 4y^2 = 8\) पर स्थित है जहाँ स्पर्श रेखा की प्रवणता \(-\frac{1}{2}\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>प्रथम चतुर्थांश में स्थित बिंदुओं के लिए दोनों निर्देशांक \(x &gt; 0\) और \(y &gt; 0\) को संतुष्ट करते हैं। किसी चिकने वक्र \(F(x, y) = 0\) पर स्पर्श रेखा की प्रवणता \(\frac{dy}{dx}\) द्वारा दी जाती है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>अस्पष्ट अवकलन से स्पर्श रेखा की प्रवणता \(\frac{dy}{dx}\) प्राप्त होती है। साथ ही, यदि तीन बिंदु एक समकोण त्रिभुज बनाते हैं, तो कर्ण परिवृत्त का व्यास होता है, अतः परित्रिज्या कर्ण की आधी होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(y = x^2\) पर बिंदु \(P(x_1, y_1)\) के लिए:
+\[\frac{dy}{dx} = 2x \implies 2x_1 = 4 \implies x_1 = 2, \quad y_1 = 2^2 = 4.\]
+अतः \(P = (2, 4)\)।<br/>
+\(x^2 + y^2 = 2\) पर बिंदु \(Q(x_2, y_2)\) के लिए:
+\[2x + 2y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{y} = -1 \implies x_2 = y_2.\]
+\(x_2, y_2 &gt; 0\) के साथ \(x_2^2 + y_2^2 = 2\) में रखने पर:
+\[2x_2^2 = 2 \implies x_2 = 1, \quad y_2 = 1.\]
+अतः \(Q = (1, 1)\)।<br/>
+\(x^2 + 4y^2 = 8\) पर बिंदु \(R(x_3, y_3)\) के लिए:
+\[2x + 8y\frac{dy}{dx} = 0 \implies \frac{dy}{dx} = -\frac{x}{4y} = -\frac{1}{2} \implies x_3 = 2y_3.\]
+\(x_3, y_3 &gt; 0\) के साथ \(x_3^2 + 4y_3^2 = 8\) में रखने पर:
+\[(2y_3)^2 + 4y_3^2 = 8 \implies 8y_3^2 = 8 \implies y_3 = 1, \quad x_3 = 2.\]
+अतः \(R = (2, 1)\)।<br/>
+अब \(P(2, 4)\), \(Q(1, 1)\), और \(R(2, 1)\) के निर्देशांकों को देखें: रेखाखंड \(QR\) क्षैतिज (\(y = 1\)) है और रेखाखंड \(PR\) ऊर्ध्वाधर (\(x = 2\)) है, इसलिए \(\angle PRQ = 90^\circ\)।<br/>
+अतः \(PQ\), बिंदुओं \(P\), \(Q\), और \(R\) से होकर जाने वाले वृत्त का व्यास है। \(PQ\) की लंबाई है:
+\[PQ = \sqrt{(2 - 1)^2 + (4 - 1)^2} = \sqrt{1^2 + 3^2} = \sqrt{10}.\]
+अतः त्रिज्या है:
+\[r = \frac{PQ}{2} = \frac{\sqrt{10}}{2} = \sqrt{\frac{10}{4}} = \sqrt{\frac{5}{2}}.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(PQ\) के मध्यबिंदु \(\left(\frac{3}{2}, \frac{5}{2}\right)\) को परिकेंद्र मानकर जांच करने पर, \(P\), \(Q\), और \(R\) में से प्रत्येक से इसकी दूरी का वर्ग \(\left(\frac{1}{2}\right)^2 + \left(\frac{3}{2}\right)^2 = \frac{10}{4} = \frac{5}{2}\) है। अतः वृत्त की त्रिज्या \(\sqrt{\frac{5}{2}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{10}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5}{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\sqrt{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION1_Q03 - Matrix obtained by elementary row transformations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which one of the following matrices can be obtained by performing elementary row transformations on the \(3 \times 3\) identity matrix?</p>
+<hr/>
+<p>निम्नलिखित में से कौन-सा आव्यूह \(3 \times 3\) तत्समक आव्यूह पर प्रारंभिक पंक्ति रूपांतरण (elementary row transformations) करके प्राप्त किया जा सकता है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four \(3 \times 3\) matrices and asked which one can be obtained from the \(3 \times 3\) identity matrix \(I_3\) via a finite sequence of elementary row transformations.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each elementary row transformation corresponds to left-multiplication by an invertible elementary matrix.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A square matrix \(A\) is row-equivalent to the identity matrix \(I_3\) if and only if \(A\) is invertible, i.e., \(\det(A) \neq 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We compute the determinant of each matrix:<br/>
+1. For \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{bmatrix}\), all three rows are identical, so its determinant is \(0\).<br/>
+2. For \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 1 &amp; 2 &amp; 1 \end{bmatrix}\), expanding along the first row gives:
+\[1(3\cdot 1 - 4\cdot 2) - 1(2\cdot 1 - 4\cdot 1) + 1(2\cdot 2 - 3\cdot 1) = (3 - 8) - (2 - 4) + (4 - 3) = -5 + 2 + 1 = -2 \neq 0.\]
+3. For \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 2 &amp; 5 &amp; 8 \end{bmatrix}\), the third row satisfies \(R_3 = 3R_2 - 4R_1\), so its determinant is \(0\).<br/>
+4. For \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ -1 &amp; 1 &amp; 2 \\ 0 &amp; 2 &amp; 3 \end{bmatrix}\), the third row satisfies \(R_3 = R_1 + R_2\), so its determinant is \(0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only the matrix \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 1 &amp; 2 &amp; 1 \end{bmatrix}\) has a non-zero determinant (\(-2\)) and is therefore invertible, so it is the only matrix that can be obtained by performing elementary row transformations on \(I_3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हमें चार \(3 \times 3\) आव्यूह दिए गए हैं और पूछा गया है कि इनमें से कौन-सा \(3 \times 3\) तत्समक आव्यूह \(I_3\) पर प्रारंभिक पंक्ति रूपांतरणों के परिमित अनुक्रम द्वारा प्राप्त किया जा सकता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>प्रत्येक प्रारंभिक पंक्ति रूपांतरण एक व्युत्क्रमणीय प्रारंभिक आव्यूह से बाएँ गुणन के संगत होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>एक वर्ग आव्यूह \(A\), तत्समक आव्यूह \(I_3\) के पंक्ति-तुल्य तभी होता है जब \(A\) व्युत्क्रमणीय हो, अर्थात \(\det(A) \neq 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>हम प्रत्येक आव्यूह का सारणिक ज्ञात करते हैं:<br/>
+1. \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{bmatrix}\) की तीनों पंक्तियाँ समान हैं, इसलिए इसका सारणिक \(0\) है।<br/>
+2. \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 1 &amp; 2 &amp; 1 \end{bmatrix}\) के लिए, प्रथम पंक्ति के अनुदिश प्रसार करने पर:
+\[1(3\cdot 1 - 4\cdot 2) - 1(2\cdot 1 - 4\cdot 1) + 1(2\cdot 2 - 3\cdot 1) = (3 - 8) - (2 - 4) + (4 - 3) = -5 + 2 + 1 = -2 \neq 0.\]
+3. \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 2 &amp; 5 &amp; 8 \end{bmatrix}\) की तीसरी पंक्ति \(R_3 = 3R_2 - 4R_1\) को संतुष्ट करती है, इसलिए इसका सारणिक \(0\) है।<br/>
+4. \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ -1 &amp; 1 &amp; 2 \\ 0 &amp; 2 &amp; 3 \end{bmatrix}\) की तीसरी पंक्ति \(R_3 = R_1 + R_2\) को संतुष्ट करती है, इसलिए इसका सारणिक \(0\) है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>केवल आव्यूह \(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 1 &amp; 2 &amp; 1 \end{bmatrix}\) का सारणिक अशून्य (\(-2\)) है और इसलिए यह व्युत्क्रमणीय है, अतः यही एकमात्र आव्यूह है जिसे \(I_3\) पर प्रारंभिक पंक्ति रूपांतरण करके प्राप्त किया जा सकता है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \\ 1 &amp; 1 &amp; 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 1 &amp; 2 &amp; 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 2 &amp; 3 &amp; 4 \\ 2 &amp; 5 &amp; 8 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\begin{bmatrix} 1 &amp; 1 &amp; 1 \\ -1 &amp; 1 &amp; 2 \\ 0 &amp; 2 &amp; 3 \end{bmatrix}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION1_Q04 - Principal value of inverse trigonometric expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Considering only the principal values of the inverse trigonometric functions, the value of</p>
+\[
+\cot^{-1}(\cot(-11)) + 10 \sin\left(2 \cos^{-1}\left(\frac{1}{\sqrt{2}}\right)\right) + 10 \sin(2 \tan^{-1}(2))
+\]
+<p>is</p>
+<hr/>
+<p>प्रतिलोम त्रिकोणमितीय फलनों के केवल मुख्य मानों पर विचार करते हुए,</p>
+\[
+\cot^{-1}(\cot(-11)) + 10 \sin\left(2 \cos^{-1}\left(\frac{1}{\sqrt{2}}\right)\right) + 10 \sin(2 \tan^{-1}(2))
+\]
+<p>का मान है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the expression \(\cot^{-1}(\cot(-11)) + 10 \sin\left(2 \cos^{-1}\left(\frac{1}{\sqrt{2}}\right)\right) + 10 \sin(2 \tan^{-1}(2))\) using principal values.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value branch of \(\cot^{-1}\) is \((0, \pi)\), of \(\cos^{-1}\) is \([0, \pi]\), and of \(\tan^{-1}\) is \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cot(\theta) = \cot(n\pi + \theta)\) for any integer \(n\), and \(\cot^{-1}(\cot y) = y\) when \(y \in (0, \pi)\).<br/>
+2. \(\sin(2\theta) = \frac{2\tan\theta}{1 + \tan^2\theta}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluate each of the three terms separately:<br/>
+First term: \(\cot(-11) = \cot(4\pi - 11)\). Since \(\pi \approx 3.1416\), we have \(4\pi \approx 12.5664\), so \(4\pi - 11 \approx 1.5664 \in (0, \pi)\). Therefore:
+\[\cot^{-1}(\cot(-11)) = 4\pi - 11.\]
+Second term: \(\cos^{-1}\left(\frac{1}{\sqrt{2}}\right) = \frac{\pi}{4}\), so:
+\[10 \sin\left(2 \cos^{-1}\left(\frac{1}{\sqrt{2}}\right)\right) = 10 \sin\left(\frac{\pi}{2}\right) = 10(1) = 10.\]
+Third term: Let \(\theta = \tan^{-1}(2)\), so \(\tan\theta = 2\). Then:
+\[\sin(2\theta) = \frac{2\tan\theta}{1 + \tan^2\theta} = \frac{2(2)}{1 + 2^2} = \frac{4}{5}.\]
+Hence:
+\[10 \sin(2 \tan^{-1}(2)) = 10 \cdot \frac{4}{5} = 8.\]
+Summing all three terms:
+\[(4\pi - 11) + 10 + 8 = 4\pi + 7.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(3\pi \approx 9.42 &lt; 11 &lt; 4\pi \approx 12.57\), \(4\pi - 11\) strictly lies in \((0, \pi)\). Thus, the value of the given expression is \(4\pi + 7\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हमें मुख्य मानों का उपयोग करते हुए व्यंजक \(\cot^{-1}(\cot(-11)) + 10 \sin\left(2 \cos^{-1}\left(\frac{1}{\sqrt{2}}\right)\right) + 10 \sin(2 \tan^{-1}(2))\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(\cot^{-1}\) की मुख्य मान शाखा \((0, \pi)\), \(\cos^{-1}\) की \([0, \pi]\), और \(\tan^{-1}\) की \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) होती है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. किसी भी पूर्णांक \(n\) के लिए \(\cot(\theta) = \cot(n\pi + \theta)\), और जब \(y \in (0, \pi)\) हो तो \(\cot^{-1}(\cot y) = y\)।<br/>
+2. \(\sin(2\theta) = \frac{2\tan\theta}{1 + \tan^2\theta}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>तीनों पदों का अलग-अलग मान निकालते हैं:<br/>
+पहला पद: \(\cot(-11) = \cot(4\pi - 11)\)। चूंकि \(\pi \approx 3.1416\), इसलिए \(4\pi \approx 12.5664\), अतः \(4\pi - 11 \approx 1.5664 \in (0, \pi)\)। इसलिए:
+\[\cot^{-1}(\cot(-11)) = 4\pi - 11.\]
+दूसरा पद: \(\cos^{-1}\left(\frac{1}{\sqrt{2}}\right) = \frac{\pi}{4}\), अतः:
+\[10 \sin\left(2 \cos^{-1}\left(\frac{1}{\sqrt{2}}\right)\right) = 10 \sin\left(\frac{\pi}{2}\right) = 10(1) = 10.\]
+तीसरा पद: मान लीजिए \(\theta = \tan^{-1}(2)\), तो \(\tan\theta = 2\)। तब:
+\[\sin(2\theta) = \frac{2\tan\theta}{1 + \tan^2\theta} = \frac{2(2)}{1 + 2^2} = \frac{4}{5}.\]
+अतः:
+\[10 \sin(2 \tan^{-1}(2)) = 10 \cdot \frac{4}{5} = 8.\]
+तीनों पदों को जोड़ने पर:
+\[(4\pi - 11) + 10 + 8 = 4\pi + 7.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि \(3\pi \approx 9.42 &lt; 11 &lt; 4\pi \approx 12.57\), इसलिए \(4\pi - 11\) पूर्णतः \((0, \pi)\) में स्थित है। अतः दिए गए व्यंजक का मान \(4\pi + 7\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3\pi + 7\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(7\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(4\pi + 7\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(3\pi - 5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION2_Q05 - Independence and conditional probability of mixed balls</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose that Box I contains 6 red balls and 9 green balls, and Box II contains 8 red balls and 12 green balls. All the balls of Box I and Box II are mixed together and a ball is chosen at random from them. Let \(E_{1}\) be the event that the ball chosen belonged to Box I and let \(E_{2}\) be the event that the ball chosen belonged to Box II. Let \(F_{1}\) be the event that the ball chosen is red and let \(F_{2}\) be the event that the ball chosen is green.</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए कि बॉक्स I में 6 लाल गेंदें और 9 हरी गेंदें हैं, तथा बॉक्स II में 8 लाल गेंदें और 12 हरी गेंदें हैं। बॉक्स I और बॉक्स II की सभी गेंदों को एक साथ मिला दिया जाता है और उनमें से यादृच्छया एक गेंद चुनी जाती है। मान लीजिए \(E_{1}\) यह घटना है कि चुनी गई गेंद बॉक्स I की थी और \(E_{2}\) यह घटना है कि चुनी गई गेंद बॉक्स II की थी। मान लीजिए \(F_{1}\) यह घटना है कि चुनी गई गेंद लाल है और \(F_{2}\) यह घटना है कि चुनी गई गेंद हरी है।</p>
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box I has \(6\) red and \(9\) green balls (total \(15\)). Box II has \(8\) red and \(12\) green balls (total \(20\)). All balls are mixed together, giving \(14\) red and \(21\) green balls (total \(35\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All \(35\) balls are equally likely to be drawn.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Two events \(A\) and \(B\) are independent if \(P(A \cap B) = P(A)P(B)\), or equivalently \(P(B \mid A) = P(B)\) when \(P(A) &gt; 0\). Conditional probability is \(P(B \mid A) = \frac{P(A \cap B)}{P(A)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the individual probabilities:
+\[P(E_1) = \frac{15}{35} = \frac{3}{7}, \quad P(E_2) = \frac{20}{35} = \frac{4}{7},\]
+\[P(F_1) = \frac{14}{35} = \frac{2}{5}, \quad P(F_2) = \frac{21}{35} = \frac{3}{5}.\]
+Computing the conditional probabilities:
+\[P(F_1 \mid E_1) = \frac{6}{15} = \frac{2}{5}, \quad P(F_1 \mid E_2) = \frac{8}{20} = \frac{2}{5},\]
+\[P(F_2 \mid E_1) = \frac{9}{15} = \frac{3}{5}, \quad P(F_2 \mid E_2) = \frac{12}{20} = \frac{3}{5}.\]
+Now evaluate each statement:<br/>
+1. Since \(P(F_1 \mid E_1) = \frac{2}{5} = P(F_1)\), the events \(E_1\) and \(F_1\) are independent.<br/>
+2. Since \(P(F_2 \mid E_2) = \frac{3}{5} = P(F_2)\), the events \(E_2\) and \(F_2\) are independent, not dependent.<br/>
+3. \(P(F_1 \mid E_1) = \frac{2}{5} = P(F_1 \mid E_2)\), so these two conditional probabilities are equal.<br/>
+4. \(P(F_1 \mid E_1) = \frac{2}{5} = 0.4\) and \(P(F_2 \mid E_2) = \frac{3}{5} = 0.6\), so \(P(F_1 \mid E_1) &lt; P(F_2 \mid E_2)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both boxes have the exact same ratio of red to green balls (\(2:3\)), which explains why the box origin and the ball colour are independent. Therefore, the true statements are that \(E_1\) and \(F_1\) are independent, and \(P(F_1 \mid E_1) = P(F_1 \mid E_2)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>बॉक्स I में \(6\) लाल और \(9\) हरी गेंदें हैं (कुल \(15\))। बॉक्स II में \(8\) लाल और \(12\) हरी गेंदें हैं (कुल \(20\))। सभी गेंदों को मिलाने पर कुल \(14\) लाल और \(21\) हरी गेंदें (कुल \(35\)) होती हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>सभी \(35\) गेंदों में से प्रत्येक के चुने जाने की संभावना समान है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>दो घटनाएँ \(A\) और \(B\) स्वतंत्र होती हैं यदि \(P(A \cap B) = P(A)P(B)\), या समतुल्यतः जब \(P(A) &gt; 0\) हो तब \(P(B \mid A) = P(B)\)। सप्रतिबंध प्रायिकता \(P(B \mid A) = \frac{P(A \cap B)}{P(A)}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>व्यक्तिगत प्रायिकताओं की गणना करने पर:
+\[P(E_1) = \frac{15}{35} = \frac{3}{7}, \quad P(E_2) = \frac{20}{35} = \frac{4}{7},\]
+\[P(F_1) = \frac{14}{35} = \frac{2}{5}, \quad P(F_2) = \frac{21}{35} = \frac{3}{5}.\]
+सप्रतिबंध प्रायिकताओं की गणना करने पर:
+\[P(F_1 \mid E_1) = \frac{6}{15} = \frac{2}{5}, \quad P(F_1 \mid E_2) = \frac{8}{20} = \frac{2}{5},\]
+\[P(F_2 \mid E_1) = \frac{9}{15} = \frac{3}{5}, \quad P(F_2 \mid E_2) = \frac{12}{20} = \frac{3}{5}.\]
+अब प्रत्येक कथन की जांच करते हैं:<br/>
+1. चूंकि \(P(F_1 \mid E_1) = \frac{2}{5} = P(F_1)\), इसलिए घटनाएँ \(E_1\) और \(F_1\) स्वतंत्र हैं।<br/>
+2. चूंकि \(P(F_2 \mid E_2) = \frac{3}{5} = P(F_2)\), इसलिए घटनाएँ \(E_2\) और \(F_2\) स्वतंत्र हैं, आश्रित नहीं।<br/>
+3. \(P(F_1 \mid E_1) = \frac{2}{5} = P(F_1 \mid E_2)\), अतः ये दोनों सप्रतिबंध प्रायिकताएँ बराबर हैं।<br/>
+4. \(P(F_1 \mid E_1) = \frac{2}{5} = 0.4\) और \(P(F_2 \mid E_2) = \frac{3}{5} = 0.6\), अतः \(P(F_1 \mid E_1) &lt; P(F_2 \mid E_2)\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>दोनों बॉक्स में लाल और हरी गेंदों का अनुपात बिल्कुल समान (\(2:3\)) है, जिससे यह स्पष्ट होता है कि गेंद का मूल बॉक्स और उसका रंग स्वतंत्र हैं। अतः सत्य कथन हैं कि \(E_1\) और \(F_1\) स्वतंत्र हैं, तथा \(P(F_1 \mid E_1) = P(F_1 \mid E_2)\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The events \(E_1\) and \(F_1\) are independent</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The events \(E_2\) and \(F_2\) are dependent</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The conditional probability \(P(F_1 \mid E_1)\) is equal to the conditional probability \(P(F_1 \mid E_2)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The conditional probability \(P(F_1 \mid E_1)\) is greater than the conditional probability \(P(F_2 \mid E_2)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION2_Q06 - Equation and distances of plane containing line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the plane such that it contains the straight line \(\frac{x-1}{2} = \frac{y-3}{3} = \frac{z+2}{1}\) and is perpendicular to the plane \(x + 2y + 3z = 4\). Let \(P_1\) be the plane which passes through the point \((4, 2, 2)\) and is parallel to \(P\).</p>
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(P\) एक ऐसा समतल है जिसमें सरल रेखा \(\frac{x-1}{2} = \frac{y-3}{3} = \frac{z+2}{1}\) स्थित है और जो समतल \(x + 2y + 3z = 4\) के लंबवत है। मान लीजिए \(P_1\) वह समतल है जो बिंदु \((4, 2, 2)\) से होकर जाता है और \(P\) के समांतर है।</p>
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Plane \(P\) contains the line \(\frac{x-1}{2} = \frac{y-3}{3} = \frac{z+2}{1}\) and is perpendicular to the plane \(x + 2y + 3z = 4\). Plane \(P_1\) passes through \((4, 2, 2)\) and is parallel to \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A plane containing a line has its normal vector perpendicular to the direction vector of the line and passes through any point on the line.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Normal vector \(\vec{n} = \vec{d} \times \vec{n}_0\).<br/>
+2. Distance between parallel planes \(ax + by + cz = d_1\) and \(ax + by + cz = d_2\) is \(\frac{|d_1 - d_2|}{\sqrt{a^2 + b^2 + c^2}}\).<br/>
+3. Acute angle \(\theta\) between planes with normals \(\vec{n}\) and \(\vec{m}\) satisfies \(\cos\theta = \frac{|\vec{n} \cdot \vec{m}|}{|\vec{n}||\vec{m}|}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The direction vector of the line is \(\vec{d} = (2, 3, 1)\) and the normal to \(x + 2y + 3z = 4\) is \(\vec{n}_0 = (1, 2, 3)\). Thus the normal to \(P\) is:
+\[\vec{n} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 3 &amp; 1 \\ 1 &amp; 2 &amp; 3 \end{vmatrix} = (9 - 2)\hat{i} - (6 - 1)\hat{j} + (4 - 3)\hat{k} = (7, -5, 1).\]
+Using the point \((1, 3, -2)\) on the line, the equation of plane \(P\) is:
+\[7(x - 1) - 5(y - 3) + 1(z + 2) = 0 \implies 7x - 5y + z = -10.\]
+Since \(P_1\) is parallel to \(P\) and passes through \((4, 2, 2)\), its equation is:
+\[7x - 5y + z = 7(4) - 5(2) + 2 = 28 - 10 + 2 = 20.\]
+Distance between \(P\) and \(P_1\):
+\[\frac{|20 - (-10)|}{\sqrt{7^2 + (-5)^2 + 1^2}} = \frac{30}{\sqrt{75}} = \frac{30}{5\sqrt{3}} = 2\sqrt{3}.\]
+Distance of \(P\) from the origin \((0, 0, 0)\):
+\[\frac{|0 - 0 + 0 + 10|}{\sqrt{75}} = \frac{10}{5\sqrt{3}} = \frac{2}{\sqrt{3}}.\]
+Acute angle \(\theta\) between \(P\) and \(2x + 2y + z = 3\) (with normal \(\vec{m} = (2, 2, 1)\) and \(|\vec{m}| = 3\)):
+\[\cos\theta = \frac{|7(2) + (-5)(2) + 1(1)|}{\sqrt{75} \cdot 3} = \frac{|14 - 10 + 1|}{5\sqrt{3} \cdot 3} = \frac{5}{15\sqrt{3}} = \frac{1}{3\sqrt{3}}.\]
+Hence \(\theta = \cos^{-1}\left(\frac{1}{3\sqrt{3}}\right)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verifying \((1, 3, -2)\) in \(7x - 5y + z = -10\): \(7 - 15 - 2 = -10\), and \(\vec{n} \cdot \vec{n}_0 = 7 - 10 + 3 = 0\). Thus, the true statements are that the equation of \(P\) is \(7x - 5y + z = -10\), and the acute angle between \(P\) and \(2x + 2y + z = 3\) is \(\cos^{-1}\left(\frac{1}{3\sqrt{3}}\right)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>समतल \(P\) में रेखा \(\frac{x-1}{2} = \frac{y-3}{3} = \frac{z+2}{1}\) स्थित है और यह समतल \(x + 2y + 3z = 4\) के लंबवत है। समतल \(P_1\) बिंदु \((4, 2, 2)\) से गुजरता है और \(P\) के समांतर है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>किसी रेखा को समाहित करने वाले समतल का अभिलंब सदिश रेखा के दिक् सदिश के लंबवत होता है और समतल रेखा के किसी भी बिंदु से होकर गुजरता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. अभिलंब सदिश \(\vec{n} = \vec{d} \times \vec{n}_0\)।<br/>
+2. समांतर समतलों \(ax + by + cz = d_1\) और \(ax + by + cz = d_2\) के बीच की दूरी \(\frac{|d_1 - d_2|}{\sqrt{a^2 + b^2 + c^2}}\) होती है।<br/>
+3. अभिलंब \(\vec{n}\) और \(\vec{m}\) वाले समतलों के बीच न्यून कोण \(\theta\) के लिए \(\cos\theta = \frac{|\vec{n} \cdot \vec{m}|}{|\vec{n}||\vec{m}|}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>रेखा का दिक् सदिश \(\vec{d} = (2, 3, 1)\) है और \(x + 2y + 3z = 4\) का अभिलंब \(\vec{n}_0 = (1, 2, 3)\) है। अतः \(P\) का अभिलंब है:
+\[\vec{n} = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 3 &amp; 1 \\ 1 &amp; 2 &amp; 3 \end{vmatrix} = (9 - 2)\hat{i} - (6 - 1)\hat{j} + (4 - 3)\hat{k} = (7, -5, 1).\]
+रेखा पर स्थित बिंदु \((1, 3, -2)\) का उपयोग करने पर समतल \(P\) का समीकरण है:
+\[7(x - 1) - 5(y - 3) + 1(z + 2) = 0 \implies 7x - 5y + z = -10.\]
+चूंकि \(P_1\), \(P\) के समांतर है और \((4, 2, 2)\) से गुजरता है, इसलिए इसका समीकरण है:
+\[7x - 5y + z = 7(4) - 5(2) + 2 = 28 - 10 + 2 = 20.\]
+\(P\) और \(P_1\) के बीच की दूरी:
+\[\frac{|20 - (-10)|}{\sqrt{7^2 + (-5)^2 + 1^2}} = \frac{30}{\sqrt{75}} = \frac{30}{5\sqrt{3}} = 2\sqrt{3}.\]
+मूलबिंदु \((0, 0, 0)\) से \(P\) की दूरी:
+\[\frac{|0 - 0 + 0 + 10|}{\sqrt{75}} = \frac{10}{5\sqrt{3}} = \frac{2}{\sqrt{3}}.\]
+\(P\) और \(2x + 2y + z = 3\) (जिसका अभिलंब \(\vec{m} = (2, 2, 1)\) और \(|\vec{m}| = 3\) है) के बीच न्यून कोण \(\theta\):
+\[\cos\theta = \frac{|7(2) + (-5)(2) + 1(1)|}{\sqrt{75} \cdot 3} = \frac{|14 - 10 + 1|}{5\sqrt{3} \cdot 3} = \frac{5}{15\sqrt{3}} = \frac{1}{3\sqrt{3}}.\]
+अतः \(\theta = \cos^{-1}\left(\frac{1}{3\sqrt{3}}\right)\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>\(7x - 5y + z = -10\) में \((1, 3, -2)\) रखने पर \(7 - 15 - 2 = -10\), और \(\vec{n} \cdot \vec{n}_0 = 7 - 10 + 3 = 0\) प्राप्त होता है। अतः सत्य कथन हैं कि समतल \(P\) का समीकरण \(7x - 5y + z = -10\) है, तथा \(P\) और \(2x + 2y + z = 3\) के बीच न्यून कोण \(\cos^{-1}\left(\frac{1}{3\sqrt{3}}\right)\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The equation of the plane \(P\) is \(7x - 5y + z = -10\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The distance between the planes \(P\) and \(P_1\) is 30</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The distance of the plane \(P\) from the origin is \(2\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The acute angle between the plane \(P\) and the plane \(2x + 2y + z = 3\) is \(\cos^{-1}\left(\frac{1}{3\sqrt{3}}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION2_Q07 - Continuity and differentiability of product function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Let \(f : \mathbb{R} \to \mathbb{R}\) be an arbitrary function and let \(g : \mathbb{R} \to \mathbb{R}\) be the function defined by</p>
+\[
+g(x) = xf(x), \text{ for all } x \in \mathbb{R}.
+\]
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(\mathbb{R}\) सभी वास्तविक संख्याओं के समुच्चय को दर्शाता है। मान लीजिए \(f : \mathbb{R} \to \mathbb{R}\) एक स्वेच्छ फलन है और \(g : \mathbb{R} \to \mathbb{R}\) एक फलन है जो</p>
+\[
+g(x) = xf(x), \text{ सभी } x \in \mathbb{R} \text{ के लिए}
+\]
+<p>द्वारा परिभाषित है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) is an arbitrary function, and \(g(x) = xf(x)\) for all \(x \in \mathbb{R}\). Note that \(g(0) = 0 \cdot f(0) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No continuity or boundedness is assumed for \(f\) unless stated in a specific condition.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A function \(g\) is differentiable at \(x = 0\) if and only if \(\lim_{x \to 0} \frac{g(x) - g(0)}{x - 0}\) exists and is finite. Here:
+\[\frac{g(x) - g(0)}{x - 0} = \frac{xf(x) - 0}{x} = f(x) \quad (x \neq 0).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Is \(g\) always continuous at \(x = 0\)? No. Consider \(f(x) = \frac{1}{x}\) for \(x \neq 0\) and \(f(0) = 0\). Then \(g(x) = 1\) for \(x \neq 0\) and \(g(0) = 0\), so \(\lim_{x \to 0} g(x) = 1 \neq g(0)\).<br/>
+2. If \(f\) is continuous at \(x = 0\), then \(\lim_{x \to 0} f(x) = f(0)\) exists and is finite. Thus \(\lim_{x \to 0} \frac{g(x) - g(0)}{x} = \lim_{x \to 0} f(x) = f(0)\), so \(g\) is differentiable at \(x = 0\).<br/>
+3. If \(g\) is differentiable at \(x = 0\), must \(f\) be continuous at \(x = 0\)? No. Consider \(f(x) = 1\) for \(x \neq 0\) and \(f(0) = 0\). Then \(g(x) = x\) for all \(x \in \mathbb{R}\), which is differentiable at \(x = 0\), but \(f\) is discontinuous at \(x = 0\).<br/>
+4. If \(g\) is differentiable at \(x = 0\), then \(g'(0) = \lim_{x \to 0} \frac{g(x) - g(0)}{x} = \lim_{x \to 0} f(x)\) exists and is finite.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are that if \(f\) is continuous at \(x = 0\) then \(g\) is differentiable at \(x = 0\), and if \(g\) is differentiable at \(x = 0\) then \(\lim_{x \to 0} f(x)\) exists.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(f : \mathbb{R} \to \mathbb{R}\) एक स्वेच्छ फलन है, और सभी \(x \in \mathbb{R}\) के लिए \(g(x) = xf(x)\) है। ध्यान दें कि \(g(0) = 0 \cdot f(0) = 0\)।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>जब तक किसी विशिष्ट शर्त में न कहा जाए, \(f\) के लिए कोई सांतत्य या परिबद्धता नहीं मानी गई है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>फलन \(g\), \(x = 0\) पर अवकलनीय होता है यदि और केवल यदि \(\lim_{x \to 0} \frac{g(x) - g(0)}{x - 0}\) का अस्तित्व हो और वह परिमित हो। यहाँ:
+\[\frac{g(x) - g(0)}{x - 0} = \frac{xf(x) - 0}{x} = f(x) \quad (x \neq 0).\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. क्या \(g\) सदैव \(x = 0\) पर संतत होता है? नहीं। मान लें \(x \neq 0\) के लिए \(f(x) = \frac{1}{x}\) और \(f(0) = 0\)। तब \(x \neq 0\) के लिए \(g(x) = 1\) और \(g(0) = 0\), अतः \(\lim_{x \to 0} g(x) = 1 \neq g(0)\)।<br/>
+2. यदि \(f\), \(x = 0\) पर संतत है, तो \(\lim_{x \to 0} f(x) = f(0)\) का अस्तित्व है और वह परिमित है। अतः \(\lim_{x \to 0} \frac{g(x) - g(0)}{x} = \lim_{x \to 0} f(x) = f(0)\), जिससे \(g\), \(x = 0\) पर अवकलनीय है।<br/>
+3. यदि \(g\), \(x = 0\) पर अवकलनीय है, तो क्या \(f\) का \(x = 0\) पर संतत होना आवश्यक है? नहीं। मान लें \(x \neq 0\) के लिए \(f(x) = 1\) और \(f(0) = 0\)। तब सभी \(x \in \mathbb{R}\) के लिए \(g(x) = x\) है, जो \(x = 0\) पर अवकलनीय है, किंतु \(f\), \(x = 0\) पर असंतत है।<br/>
+4. यदि \(g\), \(x = 0\) पर अवकलनीय है, तो \(g'(0) = \lim_{x \to 0} \frac{g(x) - g(0)}{x} = \lim_{x \to 0} f(x)\) का अस्तित्व है और वह परिमित है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सत्य कथन हैं कि यदि \(f\), \(x = 0\) पर संतत है तो \(g\), \(x = 0\) पर अवकलनीय है, और यदि \(g\), \(x = 0\) पर अवकलनीय है तो \(\lim_{x \to 0} f(x)\) का अस्तित्व है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The function \(g\) is always continuous at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(f\) is continuous at \(x = 0\), then \(g\) is differentiable at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(g\) is differentiable at \(x = 0\), then \(f\) is continuous at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(g\) is differentiable at \(x = 0\), then \(\lim_{x \to 0} f(x)\) exists</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2026_SECTION2_Q08 - Powers and sum of two-by-two matrix</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the matrix</p>
+\[
+M = \begin{bmatrix} 2 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}.
+\]
+<p>Let \(p, q, r, s, a, b, c\) and \(d\) be integers such that</p>
+\[
+M^{26} = \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix} \quad \text{and} \quad \sum_{k=1}^{26} M^k = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}.
+\]
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>आव्यूह</p>
+\[
+M = \begin{bmatrix} 2 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}
+\]
+<p>पर विचार करें। मान लीजिए \(p, q, r, s, a, b, c\) और \(d\) ऐसे पूर्णांक हैं कि</p>
+\[
+M^{26} = \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix} \quad \text{तथा} \quad \sum_{k=1}^{26} M^k = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}.
+\]
+<p>तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(M = \begin{bmatrix} 2 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\), \(M^{26} = \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}\), and \(\sum_{k=1}^{26} M^k = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(M = I + A\) where \(I\) is the \(2 \times 2\) identity matrix and \(A = M - I = \begin{bmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{bmatrix}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Binomial expansion for commuting matrices: \((I + A)^k = I + kA\) whenever \(A^2 = 0\).<br/>
+2. A linear system \(CX = B\) with integer matrix \(C\) and \(\det(C) = \pm 1\) has a unique integer solution for any integer vector \(B\).<br/>
+3. A linear system with coefficient matrix \(S + tI\) has a unique solution if and only if \(\det(S + tI) \neq 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(A^2\):
+\[A^2 = \begin{bmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{bmatrix}\begin{bmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{bmatrix} = \begin{bmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{bmatrix}.\]
+Hence for any positive integer \(k\):
+\[M^k = I + kA = \begin{bmatrix} 1 + k &amp; -k \\ k &amp; 1 - k \end{bmatrix}.\]
+Now check each statement:<br/>
+1. Let \(J = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\). We need an invertible matrix \(N = \begin{bmatrix} n_{11} &amp; n_{12} \\ n_{21} &amp; n_{22} \end{bmatrix}\) such that \(MN = NJ\), which is equivalent to \(AN = N\begin{bmatrix} 0 &amp; 1 \\ 0 &amp; 0 \end{bmatrix}\). Choosing \(N = \begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 0 \end{bmatrix}\) gives \(\det(N) = -1 \neq 0\) and:
+\[MN = \begin{bmatrix} 2 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 1 &amp; 2 \\ 1 &amp; 1 \end{bmatrix} = \begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} = NJ.\]
+So such an invertible matrix \(N\) exists.<br/>
+2. Summing \(M^k\) from \(k = 1\) to \(26\):
+\[\sum_{k=1}^{26} M^k = 26I + \left(\sum_{k=1}^{26} k\right)A = 26I + 351A = \begin{bmatrix} 377 &amp; -351 \\ 351 &amp; -325 \end{bmatrix}.\]
+Thus \(a = 26 + 351 = 377 \neq 378\).<br/>
+3. For \(M^{26}\begin{bmatrix} x \\ y \end{bmatrix} = \begin{bmatrix} m \\ n \end{bmatrix}\), note that \(\det(M) = 1\), so \(\det(M^{26}) = 1^{26} = 1\). Since \(M^{26}\) has integer entries and determinant \(1\), its inverse \((M^{26})^{-1}\) also has integer entries. Thus for any integers \(m, n\), there is a unique integer solution \(\begin{bmatrix} x \\ y \end{bmatrix} = (M^{26})^{-1}\begin{bmatrix} m \\ n \end{bmatrix}\).<br/>
+4. The coefficient matrix of \((a + t)x + by = 1\), \(cx + (d + t)y = -1\) is \(S + tI\), where \(S = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} = 26I + 351A\). Since \(A^2 = 0\), we have:
+\[\det(S + tI) = \det((26 + t)I + 351A) = (26 + t + 351)(26 + t - 351) + 351^2 = (26 + t)^2.\]
+For every \(t &gt; 0\), \((26 + t)^2 &gt; 0\), so \(\det(S + tI) \neq 0\) and the system has a unique solution.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: the existence of the invertible matrix \(N\) satisfying \(MN = N\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\), the existence of unique integer solutions \((x, y)\) for \(px + qy = m\) and \(rx + sy = n\), and the existence of a unique solution for \((a + t)x + by = 1\), \(cx + (d + t)y = -1\) for all \(t &gt; 0\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(M = \begin{bmatrix} 2 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\), \(M^{26} = \begin{bmatrix} p &amp; q \\ r &amp; s \end{bmatrix}\), तथा \(\sum_{k=1}^{26} M^k = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\)।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>\(M = I + A\) लिखें जहाँ \(I\), \(2 \times 2\) तत्समक आव्यूह है और \(A = M - I = \begin{bmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{bmatrix}\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. क्रमविनिमेयी आव्यूहों के लिए द्विपद प्रसार: जब \(A^2 = 0\) हो तो \((I + A)^k = I + kA\)।<br/>
+2. पूर्णांक आव्यूह \(C\) और \(\det(C) = \pm 1\) वाले रैखिक निकाय \(CX = B\) का किसी भी पूर्णांक सदिश \(B\) के लिए एक अद्वितीय पूर्णांक हल होता है।<br/>
+3. गुणांक आव्यूह \(S + tI\) वाले रैखिक निकाय का अद्वितीय हल तभी होता है जब \(\det(S + tI) \neq 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(A^2\) की गणना करने पर:
+\[A^2 = \begin{bmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{bmatrix}\begin{bmatrix} 1 &amp; -1 \\ 1 &amp; -1 \end{bmatrix} = \begin{bmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{bmatrix}.\]
+अतः किसी भी धनात्मक पूर्णांक \(k\) के लिए:
+\[M^k = I + kA = \begin{bmatrix} 1 + k &amp; -k \\ k &amp; 1 - k \end{bmatrix}.\]
+अब प्रत्येक कथन की जांच करते हैं:<br/>
+1. मान लीजिए \(J = \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\)। हमें एक ऐसा व्युत्क्रमणीय आव्यूह \(N\) चाहिए कि \(MN = NJ\), जो \(AN = N\begin{bmatrix} 0 &amp; 1 \\ 0 &amp; 0 \end{bmatrix}\) के समतुल्य है। \(N = \begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 0 \end{bmatrix}\) चुनने पर \(\det(N) = -1 \neq 0\) तथा:
+\[MN = \begin{bmatrix} 2 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 1 &amp; 2 \\ 1 &amp; 1 \end{bmatrix} = \begin{bmatrix} 1 &amp; 1 \\ 1 &amp; 0 \end{bmatrix}\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix} = NJ.\]
+अतः ऐसा व्युत्क्रमणीय आव्यूह \(N\) विद्यमान है।<br/>
+2. \(k = 1\) से \(26\) तक \(M^k\) का योग करने पर:
+\[\sum_{k=1}^{26} M^k = 26I + \left(\sum_{k=1}^{26} k\right)A = 26I + 351A = \begin{bmatrix} 377 &amp; -351 \\ 351 &amp; -325 \end{bmatrix}.\]
+अतः \(a = 26 + 351 = 377 \neq 378\)।<br/>
+3. \(M^{26}\begin{bmatrix} x \\ y \end{bmatrix} = \begin{bmatrix} m \\ n \end{bmatrix}\) के लिए, \(\det(M) = 1\), अतः \(\det(M^{26}) = 1^{26} = 1\)। चूंकि \(M^{26}\) में पूर्णांक प्रविष्टियाँ हैं और सारणिक \(1\) है, इसलिए इसके व्युत्क्रम \((M^{26})^{-1}\) में भी पूर्णांक प्रविष्टियाँ होंगी। अतः किन्हीं भी पूर्णांकों \(m, n\) के लिए एक अद्वितीय पूर्णांक हल \(\begin{bmatrix} x \\ y \end{bmatrix} = (M^{26})^{-1}\begin{bmatrix} m \\ n \end{bmatrix}\) विद्यमान है।<br/>
+4. निकाय \((a + t)x + by = 1\), \(cx + (d + t)y = -1\) का गुणांक आव्यूह \(S + tI\) है, जहाँ \(S = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} = 26I + 351A\) है। तब:
+\[\det(S + tI) = \det((26 + t)I + 351A) = (26 + t + 351)(26 + t - 351) + 351^2 = (26 + t)^2.\]
+प्रत्येक \(t &gt; 0\) के लिए \((26 + t)^2 &gt; 0\), अतः \(\det(S + tI) \neq 0\) और निकाय का अद्वितीय हल है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सत्य कथन हैं: \(MN = N\begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\) को संतुष्ट करने वाले व्युत्क्रमणीय आव्यूह \(N\) का अस्तित्व, \(px + qy = m\) तथा \(rx + sy = n\) के अद्वितीय पूर्णांक हलों \((x, y)\) का अस्तित्व, और सभी \(t &gt; 0\) के लिए \((a + t)x + by = 1\), \(cx + (d + t)y = -1\) के अद्वितीय हल का अस्तित्व।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists a \(2 \times 2\) invertible matrix \(N\) with real entries such that \(MN = N \begin{bmatrix} 1 &amp; 1 \\ 0 &amp; 1 \end{bmatrix}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The value of \(a\) is 378</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For any two given integers \(m\) and \(n\), there exist unique integers \(x\) and \(y\) such that \(px + qy = m\) and \(rx + sy = n\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For each positive real number \(t\), the system of linear equations \((a + t)x + by = 1\) and \(cx + (d + t)y = -1\) has a unique solution</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

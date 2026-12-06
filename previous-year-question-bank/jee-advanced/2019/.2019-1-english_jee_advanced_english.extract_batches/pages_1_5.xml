@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q01 - Particle number density of spherical gaseous cloud</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a spherical gaseous cloud of mass density \(\rho(r)\) in free space where \(r\) is the radial distance from its center. The gaseous cloud is made of particles of equal mass \(m\) moving in circular orbits about the common center with the same kinetic energy \(K\). The force acting on the particles is their mutual gravitational force. If \(\rho(r)\) is constant in time, the particle number density \(n(r) = \rho(r)/m\) is</p><p>[\(G\) is universal gravitational constant]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A spherical gaseous cloud has time-independent mass density \(\rho(r)\) at radial distance \(r\) from its center. All particles have equal mass \(m\) and move in circular orbits about the common center with the same kinetic energy \(K\) under mutual gravitational attraction. The particle number density is \(n(r) = \frac{\rho(r)}{m}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the cloud is spherically symmetric, by Newton's shell theorem, the net gravitational force on a particle at radial distance \(r\) is due only to the mass \(M(r)\) enclosed within a sphere of radius \(r\) centered at the origin, acting radially inward.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Kinetic energy of a particle: \(K = \frac{1}{2}mv^2 \implies mv^2 = 2K\).<br/>2. Centripetal force from gravitation: \(\frac{mv^2}{r} = \frac{G M(r) m}{r^2}\).<br/>3. Enclosed mass relation: \(M(r) = \int_0^r 4\pi r'^2 \rho(r')\,dr'\), or equivalently \(\frac{dM(r)}{dr} = 4\pi r^2 \rho(r)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the centripetal force to the gravitational force on a particle at radius \(r\):<br/>\[\frac{2K}{r} = \frac{G M(r) m}{r^2}\]<br/>Solving for the enclosed mass \(M(r)\):<br/>\[M(r) = \frac{2Kr}{Gm}\]<br/>Differentiating both sides with respect to \(r\):<br/>\[\frac{dM(r)}{dr} = \frac{2K}{Gm}\]<br/>Substituting \(\frac{dM(r)}{dr} = 4\pi r^2 \rho(r)\):<br/>\[4\pi r^2 \rho(r) = \frac{2K}{Gm} \implies \rho(r) = \frac{K}{2\pi r^2 G m}\]<br/>Dividing by the particle mass \(m\) to obtain the particle number density \(n(r)\):<br/>\[n(r) = \frac{\rho(r)}{m} = \frac{K}{2\pi r^2 m^2 G}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([K] = \text{M L}^2\text{T}^{-2}\) and \([r^2 m^2 G] = \text{L}^2 \cdot \text{M}^2 \cdot \text{M}^{-1}\text{L}^3\text{T}^{-2} = \text{M L}^5\text{T}^{-2}\), so the ratio has dimension \(\text{L}^{-3}\), which is the correct dimension for number density. Thus, the particle number density is \(\frac{K}{2\pi r^2 m^2 G}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{K}{2\pi r^2 m^2 G}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{K}{\pi r^2 m^2 G}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{3K}{\pi r^2 m^2 G}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{K}{6\pi r^2 m^2 G}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:gravitation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q02 - Electric potential and field of spherical shell</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin spherical insulating shell of radius \(R\) carries a uniformly distributed charge such that the potential at its surface is \(V_0\). A hole with a small area \(\alpha 4\pi R^2\) (\(\alpha \ll 1\)) is made on the shell without affecting the rest of the shell. Which one of the following statements is correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin spherical insulating shell of radius \(R\) has a uniform surface charge distribution producing surface potential \(V_0\). A small hole of area \(\Delta A = \alpha 4\pi R^2\) (with \(\alpha \ll 1\)) is removed without disturbing the charge on the remaining shell.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the principle of superposition, the shell with the hole is equivalent to the complete uniformly charged shell of total charge \(Q\) plus a small patch at the location of the hole carrying charge \(-\Delta Q\). Since \(\alpha \ll 1\), the removed patch can be treated as a point charge at distance \(R\) from the center.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Potential due to complete shell anywhere inside (and on the surface): \(V_0 = \frac{Q}{4\pi\varepsilon_0 R}\).<br/>2. Charge removed from the hole: \(\Delta Q = \sigma \Delta A = \frac{Q}{4\pi R^2} (\alpha 4\pi R^2) = \alpha Q\).<br/>3. Potential and electric field due to a point charge \(q\) at distance \(d\): \(V = \frac{q}{4\pi\varepsilon_0 d}\), \(E = \frac{|q|}{4\pi\varepsilon_0 d^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At the center of the shell, the potential due to the complete shell is \(V_0\) and the electric field is zero. Adding the contribution of the removed patch \(-\Delta Q = -\alpha Q\) at distance \(R\):<br/>\[V_{\text{center}} = V_0 - \frac{\alpha Q}{4\pi\varepsilon_0 R} = V_0 - \alpha V_0 = V_0(1 - \alpha)\]<br/>Thus, the potential at the center is reduced by \(\alpha V_0\), and the electric field at the center increases from \(0\) to \(\frac{\alpha V_0}{R}\).<br/><br/>Next, consider a point \(P\) at distance \(\frac{1}{2}R\) from the center towards the hole. Its distance from the hole is \(R - \frac{R}{2} = \frac{R}{2}\). The potential at \(P\) due to the complete shell is \(V_0\), and the potential due to \(-\Delta Q\) is \(-\frac{\alpha Q}{4\pi\varepsilon_0 (R/2)} = -2\alpha V_0\). Therefore:<br/>\[V_P = V_0 - 2\alpha V_0 = V_0(1 - 2\alpha)\]<br/>The ratio of the potential at the center to that at point \(P\) is:<br/>\[\frac{V_{\text{center}}}{V_P} = \frac{V_0(1 - \alpha)}{V_0(1 - 2\alpha)} = \frac{1 - \alpha}{1 - 2\alpha}\]<br/><br/>For a point on the axis passing through the hole and center at distance \(2R\) from the center, the distance to the hole is either \(R\) (on the hole side) or \(3R\) (on the opposite side), so the electric field magnitude is reduced by \(\frac{\alpha V_0}{R}\) or \(\frac{\alpha V_0}{9R}\), respectively.</p><p><strong>Step 5: Check and Final Answer</strong><br/>As \(\alpha \to 0\), \(\frac{1-\alpha}{1-2\alpha} \to 1\), consistent with uniform potential inside an intact shell. Therefore, the ratio of the potential at the center of the shell to that of the point at \(\frac{1}{2}R\) from the center towards the hole is \(\frac{1 - \alpha}{1 - 2\alpha}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The potential at the center of the shell is reduced by \(2\alpha V_{0}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The magnitude of electric field at the center of the shell is reduced by \(\frac{\alpha V_0}{2R}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The ratio of the potential at the center of the shell to that of the point at \(\frac{1}{2} R\) from center towards the hole will be \(\frac{1 - \alpha}{1 - 2\alpha}\).</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The magnitude of electric field at a point, located on a line passing through the hole and shell's center, on a distance \(2R\) from the center of the spherical shell will be reduced by \(\frac{\alpha V_0}{2R}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q03 - Heat capacity of metal rod heated electrically</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A current carrying wire heats a metal rod. The wire provides a constant power (\(P\)) to the rod. The metal rod is enclosed in an insulated container. It is observed that the temperature (\(T\)) in the metal rod changes with time (\(t\)) as</p><p>\[T(t) = T_0(1 + \beta t^{\frac{1}{4}}),\]</p><p>where \(\beta\) is a constant with appropriate dimension while \(T_0\) is a constant with dimension of temperature. The heat capacity of the metal is,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Constant heating power supplied to the metal rod is \(P\). The rod is in an insulated container (no heat loss to the surroundings). Its temperature varies with time \(t\) as \(T(t) = T_0(1 + \beta t^{1/4})\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All electrical power \(P\) supplied by the wire is absorbed by the metal rod to raise its temperature uniformly.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The rate of heat absorption is related to heat capacity \(C\) and rate of temperature change \(\frac{dT}{dt}\) by:<br/>\[P = \frac{dQ}{dt} = C \frac{dT}{dt} \implies C = \frac{P}{dT/dt}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the given temperature-time relation:<br/>\[T(t) - T_0 = T_0 \beta t^{1/4} \implies t^{1/4} = \frac{T(t) - T_0}{\beta T_0}\]<br/>Differentiating \(T(t)\) with respect to \(t\):<br/>\[\frac{dT}{dt} = \frac{1}{4} \beta T_0 t^{-3/4} = \frac{\beta T_0}{4 (t^{1/4})^3}\]<br/>Substituting \(t^{1/4} = \frac{T(t) - T_0}{\beta T_0}\) into the derivative:<br/>\[\frac{dT}{dt} = \frac{\beta T_0}{4 \left(\frac{T(t) - T_0}{\beta T_0}\right)^3} = \frac{\beta^4 T_0^4}{4(T(t) - T_0)^3}\]<br/>Therefore, the heat capacity \(C\) is:<br/>\[C = \frac{P}{dT/dt} = \frac{4P(T(t) - T_0)^3}{\beta^4 T_0^4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\beta t^{1/4}\) is dimensionless, so \([\beta] = \text{T}^{-1/4}\) and \([\beta^4] = \text{T}^{-1}\). Thus \(\left[\frac{4P(T - T_0)^3}{\beta^4 T_0^4}\right] = \frac{\text{Energy}\cdot\text{T}^{-1}\cdot \text{K}^3}{\text{T}^{-1}\cdot \text{K}^4} = \text{Energy}\cdot\text{K}^{-1}\), which is the dimension of heat capacity. Thus, the heat capacity of the metal is \(\frac{4P(T(t)-T_0)^3}{\beta^4 T_0^4}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{4P(T(t)-T_0)^3}{\beta^4 T_0^4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4P(T(t)-T_0)^4}{\beta^4 T_0^5}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4P(T(t)-T_0)^2}{\beta^4 T_0^3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4P(T(t)-T_0)}{\beta^4 T_0^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:thermal-physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q04 - Time elapsed in parallel radioactive decay sample</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a radioactive sample, \(^{40}_{19}\text{K}\) nuclei either decay into stable \(^{40}_{20}\text{Ca}\) nuclei with decay constant \(4.5 \times 10^{-10}\) per year or into stable \(^{40}_{18}\text{Ar}\) nuclei with decay constant \(0.5 \times 10^{-10}\) per year. Given that in this sample all the stable \(^{40}_{20}\text{Ca}\) and \(^{40}_{18}\text{Ar}\) nuclei are produced by the \(^{40}_{19}\text{K}\) nuclei only. In time \(t \times 10^9\) years, if the ratio of the sum of stable \(^{40}_{20}\text{Ca}\) and \(^{40}_{18}\text{Ar}\) nuclei to the radioactive \(^{40}_{19}\text{K}\) nuclei is \(99\), the value of \(t\) will be,</p><p>[Given: \(\ln 10 = 2.3\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Decay constant of \(^{40}_{19}\text{K} \to {}^{40}_{20}\text{Ca}\) is \(\lambda_1 = 4.5 \times 10^{-10}\text{ year}^{-1}\). Decay constant of \(^{40}_{19}\text{K} \to {}^{40}_{18}\text{Ar}\) is \(\lambda_2 = 0.5 \times 10^{-10}\text{ year}^{-1}\). All \(^{40}_{20}\text{Ca}\) and \(^{40}_{18}\text{Ar}\) nuclei originate from \(^{40}_{19}\text{K}\) decay. At time \(T = t \times 10^9\text{ years}\), the ratio \(\frac{N_{\text{Ca}} + N_{\text{Ar}}}{N_{\text{K}}} = 99\), and \(\ln 10 = 2.3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At \(T = 0\), the sample contains only \(N_0\) nuclei of \(^{40}_{19}\text{K}\) and no daughter nuclei. Both decay channels are independent and parallel.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Effective decay constant for parallel decay: \(\lambda = \lambda_1 + \lambda_2\).<br/>2. Radioactive decay law: \(N_{\text{K}}(T) = N_0 e^{-\lambda T}\).<br/>3. Conservation of nuclei: \(N_{\text{Ca}} + N_{\text{Ar}} = N_0 - N_{\text{K}}(T)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The effective decay constant is:<br/>\[\lambda = (4.5 \times 10^{-10} + 0.5 \times 10^{-10})\text{ year}^{-1} = 5.0 \times 10^{-10}\text{ year}^{-1}\]<br/>Using the given ratio at time \(T = t \times 10^9\text{ years}\):<br/>\[\frac{N_{\text{Ca}} + N_{\text{Ar}}}{N_{\text{K}}} = \frac{N_0 - N_0 e^{-\lambda T}}{N_0 e^{-\lambda T}} = e^{\lambda T} - 1 = 99\]<br/>Thus:<br/>\[e^{\lambda T} = 100\]<br/>Taking the natural logarithm on both sides:<br/>\[\lambda T = \ln 100 = 2 \ln 10 = 2 \times 2.3 = 4.6\]<br/>Substituting \(\lambda = 5.0 \times 10^{-10}\text{ year}^{-1}\) and \(T = t \times 10^9\text{ years}\):<br/>\[(5.0 \times 10^{-10}) \times (t \times 10^9) = 4.6 \implies 0.5 t = 4.6 \implies t = 9.2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(T = 9.2 \times 10^9\text{ years}\), \(\lambda T = 4.6 = \ln 100\), so \(1\%\) of the original \(^{40}_{19}\text{K}\) remains and \(99\%\) has decayed, giving a daughter-to-parent ratio of \(99:1 = 99\). Thus, \(t = 9.2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1.15\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(9.2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2.3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(4.6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:modern-physics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q05 - Capillary rise in joined tubes of different materials</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A cylindrical capillary tube of \(0.2\text{ mm}\) radius is made by joining two capillaries T1 and T2 of different materials having water contact angles of \(0^\circ\) and \(60^\circ\), respectively. The capillary tube is dipped vertically in water in two different configurations, case I and II as shown in figure. Which of the following option(s) is(are) correct?</p><p>[Surface tension of water \(= 0.075\text{ N/m}\), density of water \(= 1000\text{ kg/m}^3\), take \(g = 10\text{ m/s}^2\)]</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Capillary tube configurations Case I and Case II" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the cylindrical capillary tube \(r = 0.2\text{ mm} = 2 \times 10^{-4}\text{ m}\). Contact angle for T1 is \(\theta_1 = 0^\circ\) and for T2 is \(\theta_2 = 60^\circ\). Surface tension of water \(S = 0.075\text{ N/m}\), density of water \(\rho = 1000\text{ kg/m}^3\), and \(g = 10\text{ m/s}^2\). In Case I, T1 is at the bottom and T2 is at the top; in Case II, T2 is at the bottom and T1 is at the top.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The equilibrium height of the water column in a capillary of contact angle \(\theta\) is measured above the free water surface outside. When the meniscus reaches a material boundary (joint), it cannot rise into the upper tube unless the upper tube's maximum capillary rise exceeds the height of the joint; otherwise, the meniscus pins at the joint by adjusting its contact angle between \(\theta_1\) and \(\theta_2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Capillary rise (neglecting meniscus weight): \(h = \frac{2S \cos\theta}{\rho g r}\).<br/>2. Meniscus weight correction depends on the volume of liquid in the spherical-cap meniscus above its lowest point, which depends on the contact angle \(\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Maximum capillary rise in T1 (\(\theta_1 = 0^\circ\), \(\cos 0^\circ = 1\)):<br/>\[h_1 = \frac{2 \times 0.075 \times 1}{1000 \times 10 \times 2 \times 10^{-4}} = 0.075\text{ m} = 7.5\text{ cm}\]<br/>Maximum capillary rise in T2 (\(\theta_2 = 60^\circ\), \(\cos 60^\circ = 0.5\)):<br/>\[h_2 = \frac{2 \times 0.075 \times 0.5}{1000 \times 10 \times 2 \times 10^{-4}} = 0.0375\text{ m} = 3.75\text{ cm}\]<br/>Evaluating each physical situation:<br/>1. Meniscus weight correction: Because the two configurations have different materials (with contact angles \(0^\circ\) and \(60^\circ\)) at the meniscus position, the shape and volume of the meniscus differ, so the correction in height due to the weight of water in the meniscus is different for both cases.<br/>2. In Case II, T2 is at the bottom. If the joint is \(5\text{ cm}\) above the water surface, since \(h_2 = 3.75\text{ cm} &lt; 5\text{ cm}\), the water column stops at \(3.75\text{ cm}\) inside T2 before reaching the joint.<br/>3. In Case I, T1 is at the bottom. If the joint is \(8\text{ cm}\) above the water surface, since \(h_1 = 7.5\text{ cm} &lt; 8\text{ cm}\), the water column stops at \(7.5\text{ cm}\) inside T1 before reaching the joint.<br/>4. In Case I, if the joint is \(5\text{ cm}\) above the water surface, water rises in T1 up to the joint at \(5\text{ cm}\). Since T2 can only support a maximum height of \(3.75\text{ cm} &lt; 5\text{ cm}\), water cannot rise into T2; the meniscus remains pinned at the joint at \(5\text{ cm}\) (not more than \(8.75\text{ cm}\)).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All equilibrium heights are physically consistent with the capillary rise formula and boundary pinning condition. Therefore, the correct statements are that the meniscus weight correction differs for both cases, the Case II height is \(3.75\text{ cm}\) when the joint is at \(5\text{ cm}\), and the Case I height is \(7.5\text{ cm}\) when the joint is at \(8\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The correction in the height of water column raised in the tube, due to weight of water contained in the meniscus, will be different for both cases.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For case II, if the capillary joint is \(5\mathrm{cm}\) above the water surface, the height of water column raised in the tube will be \(3.75\mathrm{cm}\). (Neglect the weight of the water in the meniscus)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For case I, if the joint is kept at \(8\mathrm{cm}\) above the water surface, the height of water column in the tube will be \(7.5\mathrm{cm}\). (Neglect the weight of the water in the meniscus)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For case I, if the capillary joint is \(5\mathrm{cm}\) above the water surface, the height of water column raised in the tube will be more than \(8.75\mathrm{cm}\). (Neglect the weight of the water in the meniscus)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:fluid-mechanics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q06 - Motional EMF in parabolic wire</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A conducting wire of parabolic shape, initially \(y = x^2\), is moving with velocity \(\vec{V} = V_0\hat{i}\) in a non-uniform magnetic field \(\vec{B} = B_0\left(1 + \left(\frac{y}{L}\right)^\beta\right)\hat{k}\), as shown in figure. If \(V_0, B_0, L\) and \(\beta\) are positive constants and \(\Delta\phi\) is the potential difference developed between the ends of the wire, then the correct statement(s) is/are:</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Parabolic wire moving in non-uniform magnetic field" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A conducting wire initially lies along the parabola \(y = x^2\) from \((0,0)\) to \((\sqrt{L}, L)\) in the \(xy\)-plane. It moves with velocity \(\vec{V} = V_0\hat{i}\) in a magnetic field \(\vec{B} = B_0\left(1 + \left(\frac{y}{L}\right)^\beta\right)\hat{k}\), where \(V_0, B_0, L,\) and \(\beta\) are positive constants. \(\Delta\phi\) is the potential difference between the ends of the wire.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(x\) and \(y\) axes are in the plane of the wire and \(\hat{k}\) points out of the plane. An infinitesimal element of the wire is \(d\vec{l} = dx\,\hat{i} + dy\,\hat{j}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The motional EMF (potential difference) across a moving conductor is given by:<br/>\[\Delta\phi = \int (\vec{V} \times \vec{B}) \cdot d\vec{l}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(\vec{V} \times \vec{B}\):<br/>\[\vec{V} \times \vec{B} = (V_0\hat{i}) \times B_0\left(1 + \left(\frac{y}{L}\right)^\beta\right)\hat{k} = -V_0 B_0\left(1 + \left(\frac{y}{L}\right)^\beta\right)\hat{j}\]<br/>Taking the dot product with \(d\vec{l} = dx\,\hat{i} + dy\,\hat{j}\):<br/>\[(\vec{V} \times \vec{B}) \cdot d\vec{l} = -V_0 B_0\left(1 + \left(\frac{y}{L}\right)^\beta\right) dy\]<br/>Integrating from \(y = 0\) to \(y = L\) to find the magnitude \(|\Delta\phi|\):<br/>\[|\Delta\phi| = \int_0^L V_0 B_0\left(1 + \left(\frac{y}{L}\right)^\beta\right) dy = V_0 B_0 \left[ y + \frac{y^{\beta+1}}{(\beta+1)L^\beta} \right]_0^L = B_0 V_0 L \left(1 + \frac{1}{\beta + 1}\right)\]<br/>Evaluating the cases:<br/>1. For \(\beta = 0\): \(|\Delta\phi| = B_0 V_0 L \left(1 + \frac{1}{1}\right) = 2B_0 V_0 L \neq \frac{1}{2}B_0 V_0 L\).<br/>2. For \(\beta = 2\): \(|\Delta\phi| = B_0 V_0 L \left(1 + \frac{1}{3}\right) = \frac{4}{3}B_0 V_0 L\).<br/>3. If the parabolic wire is replaced by a straight wire \(y = x\) of length \(\sqrt{2}L\) starting at \((0,0)\), its other end is at \((L, L)\), so \(y\) still ranges from \(0\) to \(L\). Since the integrand depends only on \(y\), \(|\Delta\phi|\) remains the same.<br/>4. Because \(L\) is the length of the wire projected on the \(y\)-axis, \(|\Delta\phi| = B_0 V_0 \left(1 + \frac{1}{\beta + 1}\right) L\) is proportional to the length of the wire projected on the \(y\)-axis.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([B_0 V_0 L] = \text{V}\cdot\text{s}\cdot\text{m}^{-2} \cdot \text{m}\cdot\text{s}^{-1} \cdot \text{m} = \text{V}\), which is the correct unit for potential difference. Therefore, the correct statements are \(|\Delta\phi| = \frac{4}{3}B_0 V_0 L\) for \(\beta = 2\), \(|\Delta\phi|\) remains the same for the straight wire \(y = x\) of length \(\sqrt{2}L\), and \(|\Delta\phi|\) is proportional to the length of the wire projected on the \(y\)-axis.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(|\Delta\phi| = \frac{1}{2}B_0V_0L\) for \(\beta = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\Delta\phi| = \frac{4}{3}B_0V_0L\) for \(\beta = 2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\Delta\phi|\) remains the same if the parabolic wire is replaced by a straight wire, \(y = x\) initially, of length \(\sqrt{2}L\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\Delta\phi|\) is proportional to the length of the wire projected on the \(y\)-axis.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

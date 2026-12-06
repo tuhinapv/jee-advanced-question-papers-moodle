@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_MCQ_Q46 - Number of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For \(x \in (0, \pi)\), the equation \(\sin x + 2\sin 2x - \sin 3x = 3\) has</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the trigonometric equation \(\sin x + 2\sin 2x - \sin 3x = 3\) with the domain constraint \(x \in (0, \pi)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0, \pi)\), we have \(\sin x &gt; 0\) and \(\sin x \le 1\), with equality \(\sin x = 1\) occurring only at \(x = \frac{\pi}{2}\). Also, \(\cos x \in (-1, 1)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the trigonometric identities \(\sin A - \sin B = 2\cos\left(\frac{A+B}{2}\right)\sin\left(\frac{A-B}{2}\right)\), \(\sin 2x = 2\sin x \cos x\), and \(\cos 2x = 2\cos^2 x - 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the left-hand side of the equation by grouping \(\sin x\) and \(-\sin 3x\):<br/>\[\sin x - \sin 3x + 2\sin 2x = -2\cos 2x \sin x + 4\sin x \cos x\]<br/>Factor out \(2\sin x\):<br/>\[2\sin x (2\cos x - \cos 2x) = 2\sin x (2\cos x - (2\cos^2 x - 1)) = 2\sin x (1 + 2\cos x - 2\cos^2 x)\]<br/>Complete the square in \(\cos x\) inside the parentheses:<br/>\[1 + 2\cos x - 2\cos^2 x = \frac{3}{2} - 2\left(\cos x - \frac{1}{2}\right)^2\]<br/>Since \(\left(\cos x - \frac{1}{2}\right)^2 \ge 0\), we have:<br/>\[1 + 2\cos x - 2\cos^2 x \le \frac{3}{2}\]<br/>with equality if and only if \(\cos x = \frac{1}{2}\), which gives \(x = \frac{\pi}{3}\) in \((0, \pi)\).<br/>Since \(0 &lt; \sin x \le 1\) on \((0, \pi)\), multiplying the two bounds gives:<br/>\[2\sin x \left(\frac{3}{2} - 2\left(\cos x - \frac{1}{2}\right)^2\right) \le 2 \cdot 1 \cdot \frac{3}{2} = 3\]<br/>For equality to hold and yield \(3\), we would simultaneously need \(\sin x = 1\) (i.e., \(x = \frac{\pi}{2}\)) and \(\cos x = \frac{1}{2}\) (i.e., \(x = \frac{\pi}{3}\)), which is impossible.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(\sin x + 2\sin 2x - \sin 3x &lt; 3\) strictly for all \(x \in (0, \pi)\). Therefore, the equation has no solution.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>infinitely many solutions</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>three solutions</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>one solution</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>no solution</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>chapter:trigonometric-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_MCQ_Q47 - Ratio of in-radius to circum-radius of triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle the sum of two sides is \(x\) and the product of the same two sides is \(y\). If \(x^2 - c^2 = y\), where \(c\) is the third side of the triangle, then the ratio of the in-radius to the circum-radius of the triangle is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let the sides of the triangle be \(a\), \(b\), and \(c\). We are given \(a + b = x\), \(ab = y\), and \(x^2 - c^2 = y\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All side lengths \(a, b, c\), semi-perimeter \(s\), area \(\Delta\), in-radius \(r\), and circum-radius \(R\) are positive real quantities.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The in-radius is \(r = \frac{\Delta}{s}\), where \(s = \frac{a+b+c}{2} = \frac{x+c}{2}\). The circum-radius is \(R = \frac{abc}{4\Delta} = \frac{yc}{4\Delta}\). By Heron's formula, \(\Delta^2 = s(s-a)(s-b)(s-c)\), which can be written as \(16\Delta^2 = (a+b+c)(a+b-c)(a-b+c)(-a+b+c) = (x+c)(x-c)\left[c^2 - (a-b)^2\right]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, express the ratio \(\frac{r}{R}\) in terms of \(\Delta\), \(s\), \(y\), and \(c\):<br/>\[\frac{r}{R} = \frac{\Delta / s}{yc / (4\Delta)} = \frac{4\Delta^2}{s y c}\]<br/>Next, compute \(16\Delta^2\) using the given relation \(x^2 - c^2 = y\). Note that \((x+c)(x-c) = x^2 - c^2 = y\). Also,<br/>\[c^2 - (a-b)^2 = c^2 - \left[(a+b)^2 - 4ab\right] = c^2 - x^2 + 4y = -y + 4y = 3y\]<br/>Therefore,<br/>\[16\Delta^2 = (x^2 - c^2)\left[c^2 - (a-b)^2\right] = y \cdot 3y = 3y^2 \implies 4\Delta^2 = \frac{3y^2}{4}\]<br/>Substitute \(4\Delta^2 = \frac{3y^2}{4}\) and \(s = \frac{x+c}{2}\) into the ratio \(\frac{r}{R}\):<br/>\[\frac{r}{R} = \frac{\frac{3y^2}{4}}{\left(\frac{x+c}{2}\right) y c} = \frac{3y}{2c(x+c)}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The expression is dimensionally consistent since \(y\) has dimensions of length squared and \(c(x+c)\) has dimensions of length squared, making the ratio dimensionless. Thus, the ratio of the in-radius to the circum-radius is \(\frac{3y}{2c(x+c)}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3y}{2x(x+c)}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{3y}{2c(x+c)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3y}{4x(x+c)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3y}{4c(x+c)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>chapter:properties-of-triangles</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_MCQ_Q48 - Derangement of six cards and envelopes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Six cards and six envelopes are numbered 1, 2, 3, 4, 5, 6 and cards are to be placed in envelopes so that each envelope contains exactly one card and no card is placed in the envelope bearing the same number and moreover the card numbered 1 is always placed in envelope numbered 2. Then the number of ways it can be done is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are 6 cards and 6 envelopes numbered \(1, 2, 3, 4, 5, 6\). Each envelope receives one card, no card \(i\) goes into envelope \(i\) (a derangement), and card 1 is fixed to go into envelope 2.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(D_n\) denote the number of derangements of \(n\) distinct objects.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of derangements of \(n\) objects is given by:<br/>\[D_n = n! \sum_{k=0}^{n} \frac{(-1)^k}{k!}\]<br/>In particular, \(D_4 = 9\), \(D_5 = 44\), and \(D_6 = 265\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since card 1 is placed in envelope 2, we consider the two mutually exclusive cases for card 2:<br/>Case 1: Card 2 is placed in envelope 1. Then the remaining 4 cards (\(3, 4, 5, 6\)) must be placed in the remaining 4 envelopes (\(3, 4, 5, 6\)) such that no card goes into its matching envelope. This can be done in \(D_4 = 4!\left(1 - 1 + \frac{1}{2!} - \frac{1}{3!} + \frac{1}{4!}\right) = 9\) ways.<br/>Case 2: Card 2 is not placed in envelope 1. Then each of the 5 remaining cards (\(2, 3, 4, 5, 6\)) has exactly one forbidden envelope among the 5 remaining envelopes (\(1, 3, 4, 5, 6\)): card 2 cannot go into envelope 1, and card \(i\) cannot go into envelope \(i\) for \(i = 3, 4, 5, 6\). This is equivalent to a derangement of 5 objects, which can be done in \(D_5 = 5!\left(1 - 1 + \frac{1}{2!} - \frac{1}{3!} + \frac{1}{4!} - \frac{1}{5!}\right) = 44\) ways.<br/>Adding both cases gives \(9 + 44 = 53\) ways.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, by symmetry, in all \(D_6 = 265\) derangements of 6 objects, card 1 is equally likely to be placed in any of the 5 envelopes \(2, 3, 4, 5, 6\), giving \(\frac{265}{5} = 53\) ways. Hence, the required number of ways is \(53\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>264</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>265</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>53</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>67</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:combinatorics</text></tag>
+      <tag><text>chapter:permutations-and-combinations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_MCQ_Q49 - Probability of boys and girls standing in queue</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three boys and two girls stand in a queue. The probability, that the number of boys ahead of every girl is at least one more than the number of girls ahead of her, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three boys (B) and two girls (G) stand in a queue of 5 positions numbered 1 (front) to 5 (back). For every girl, the number of boys ahead of her must be at least one more than the number of girls ahead of her.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All arrangements of the 3 boys and 2 girls in the 5 positions are equally likely. Since only the relative positions of boys and girls matter, we can count the distinguishable sequences of 3 B's and 2 G's.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The total number of distinguishable arrangements of 3 B's and 2 G's is \(\frac{5!}{3!2!} = 10\). The probability of an event is the ratio of favorable outcomes to total equally likely outcomes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let the positions of the two girls from the front be \(p_1\) and \(p_2\) with \(1 \le p_1 &lt; p_2 \le 5\).<br/>For the first girl at position \(p_1\), there are 0 girls ahead of her, so she must have at least \(0 + 1 = 1\) boy ahead of her. Thus, \(p_1 \ge 2\).<br/>For the second girl at position \(p_2\), there is 1 girl ahead of her, so she must have at least \(1 + 1 = 2\) boys ahead of her. Including the 1 girl ahead of her, there must be at least \(2 + 1 = 3\) people ahead of her, which means \(p_2 \ge 4\).<br/>Now list all valid pairs \((p_1, p_2)\) satisfying \(2 \le p_1 &lt; p_2 \le 5\) and \(p_2 \ge 4\):<br/>1. \(p_1 = 2, p_2 = 4\) (arrangement: B G B G B)<br/>2. \(p_1 = 2, p_2 = 5\) (arrangement: B G B B G)<br/>3. \(p_1 = 3, p_2 = 4\) (arrangement: B B G G B)<br/>4. \(p_1 = 3, p_2 = 5\) (arrangement: B B G B G)<br/>5. \(p_1 = 4, p_2 = 5\) (arrangement: B B B G G)<br/>There are 5 favorable arrangements out of 10 total arrangements.</p><p><strong>Step 5: Check and Final Answer</strong><br/>The required probability is \(\frac{5}{10} = \frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{3}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_MCQ_Q50 - Nature of roots of composed quadratic equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The quadratic equation \(p(x) = 0\) with real coefficients has purely imaginary roots. Then the equation</p><p>\[p(p(x)) = 0\]</p><p>has</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A quadratic polynomial \(p(x)\) with real coefficients and purely imaginary roots \(\pm i\sqrt{k}\) (where \(k &gt; 0\) is real) has no linear term in \(x\) and can be written in the form \(p(x) = a(x^2 + k)\), where \(a \neq 0\) is a real number.</p><p><strong>Step 2: Evaluation</strong><br/>The equation \(p(p(x)) = 0\) holds if and only if \(p(x)\) is a root of \(p(z) = 0\), which means:<br/>\[p(x) = \pm i\sqrt{k}\]<br/>Substituting \(p(x) = a(x^2 + k)\) gives:<br/>\[a(x^2 + k) = \pm i\sqrt{k} \implies x^2 = -k \pm i\frac{\sqrt{k}}{a}\]</p><p><strong>Step 3: Application</strong><br/>Since \(k &gt; 0\) and \(a \neq 0\) are real numbers, the imaginary part \(\pm \frac{\sqrt{k}}{a}\) is nonzero, so \(x^2\) is a non-real complex number.<br/>If \(x\) were a real number, then \(x^2 \ge 0\) would be real.<br/>If \(x\) were a purely imaginary number (\(x = iy\) with \(y \in \mathbb{R}\)), then \(x^2 = -y^2 \le 0\) would also be real.<br/>Because \(x^2\) is neither a non-negative real number nor a non-positive real number (it is non-real), \(x\) can be neither real nor purely imaginary.</p><p><strong>Step 4: Final Conclusion</strong><br/>All four roots of \(p(p(x)) = 0\) are non-real complex numbers with nonzero real and imaginary parts, so the equation has neither real nor purely imaginary roots.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>only purely imaginary roots</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>all real roots</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>two real and two purely imaginary roots</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>neither real nor purely imaginary roots</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:algebra</text></tag>
+      <tag><text>chapter:quadratic-equations</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_MCQ_Q51 - Parameter of point on parabola with parallel chords</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(a, r, s, t\) be nonzero real numbers. Let \(P(at^2, 2at)\), \(Q\), \(R(ar^2, 2ar)\) and \(S(as^2, 2as)\) be distinct points on the parabola \(y^2 = 4ax\). Suppose that \(PQ\) is the focal chord and lines \(QR\) and \(PK\) are parallel, where \(K\) is the point \((2a, 0)\).</p><p>The value of \(r\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The points \(P(at^2, 2at)\), \(Q\), \(R(ar^2, 2ar)\), and \(S(as^2, 2as)\) are distinct points on \(y^2 = 4ax\) with \(a, r, s, t \neq 0\). \(PQ\) is a focal chord, \(K = (2a, 0)\), and \(QR \parallel PK\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the parameter of point \(Q\) on the parabola \(y^2 = 4ax\) be \(q\), so \(Q = (aq^2, 2aq)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a focal chord joining points with parameters \(t\) and \(q\) on \(y^2 = 4ax\), we have \(tq = -1\). The slope of the chord joining \((at_1^2, 2at_1)\) and \((at_2^2, 2at_2)\) is \(\frac{2}{t_1 + t_2}\). Parallel lines have equal slopes.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(PQ\) is a focal chord, \(q = -\frac{1}{t}\).<br/>The slope of line \(QR\) is:<br/>\[m_{QR} = \frac{2}{q + r} = \frac{2}{-\frac{1}{t} + r} = \frac{2t}{rt - 1}\]<br/>The slope of line \(PK\) joining \(P(at^2, 2at)\) and \(K(2a, 0)\) is:<br/>\[m_{PK} = \frac{2at - 0}{at^2 - 2a} = \frac{2t}{t^2 - 2}\]<br/>(Note that \(t^2 \neq 2\) because if \(t^2 = 2\), \(PK\) would be vertical, and then \(QR\) would also be vertical, which cannot happen for distinct points on a horizontal parabola unless \(q + r = 0\), giving \(r = 1/t\), wait: if \(t^2=2\) and \(r=1/t\), \(m_{PK}\) and \(m_{QR}\) are both undefined; checking \(r = \frac{t^2-1}{t}\) at \(t^2=2\) gives \(r = 1/t\) as well).<br/>Equating the slopes \(m_{QR} = m_{PK}\):<br/>\[\frac{2t}{rt - 1} = \frac{2t}{t^2 - 2}\]<br/>Since \(t \neq 0\), we cancel \(2t\) to get:<br/>\[rt - 1 = t^2 - 2 \implies rt = t^2 - 1 \implies r = \frac{t^2 - 1}{t}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(P\) and \(R\) are distinct, \(r \neq t\), which holds for all \(t \neq 0\) since \(\frac{t^2 - 1}{t} = t - \frac{1}{t} \neq t\). Thus, \(r = \frac{t^2 - 1}{t}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{1}{t}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{t^2 + 1}{t}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{t}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{t^2 - 1}{t}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>chapter:parabola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_MCQ_Q52 - Ordinate of intersection of tangent and normal on parabola</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Let \(a, r, s, t\) be nonzero real numbers. Let \(P(at^2, 2at)\), \(Q\), \(R(ar^2, 2ar)\) and \(S(as^2, 2as)\) be distinct points on the parabola \(y^2 = 4ax\). Suppose that \(PQ\) is the focal chord and lines \(QR\) and \(PK\) are parallel, where \(K\) is the point \((2a, 0)\).</p><p>If \(st = 1\), then the tangent at \(P\) and the normal at \(S\) to the parabola meet at a point whose ordinate is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P(at^2, 2at)\) and \(S(as^2, 2as)\) lie on the parabola \(y^2 = 4ax\) with \(st = 1\), where \(a, s, t \neq 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \((x, y)\) be the coordinates of the point of intersection of the tangent at \(P\) and the normal at \(S\). We seek the ordinate \(y\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the parabola \(y^2 = 4ax\):<br/>The equation of the tangent at parameter \(t\) is \(ty = x + at^2\).<br/>The equation of the normal at parameter \(s\) is \(y + sx = 2as + as^3\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the tangent at \(P\), express \(x\) in terms of \(y\):<br/>\[x = ty - at^2\]<br/>Substitute this into the equation of the normal at \(S\):<br/>\[y + s(ty - at^2) = 2as + as^3\]<br/>Use the given condition \(st = 1\) (so \(s = \frac{1}{t}\)):<br/>\[y + (1)y - a(1)t = \frac{2a}{t} + \frac{a}{t^3}\]<br/>Combine like terms:<br/>\[2y = at + \frac{2a}{t} + \frac{a}{t^3} = \frac{a(t^4 + 2t^2 + 1)}{t^3} = \frac{a(t^2 + 1)^2}{t^3}\]<br/>Divide by 2 to solve for \(y\):<br/>\[y = \frac{a(t^2 + 1)^2}{2t^3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The result has the dimension of length (due to the factor \(a\)) and is symmetric under the sign of \(t\) up to an overall sign, as expected for the ordinate on \(y^2 = 4ax\). Thus, the ordinate of the point of intersection is \(\frac{a(t^2 + 1)^2}{2t^3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{(t^2 + 1)^2}{2t^3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{a(t^2 + 1)^2}{2t^3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{a(t^2 + 1)^2}{t^3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{a(t^2 + 2)^2}{t^3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:coordinate-geometry</text></tag>
+      <tag><text>chapter:parabola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_MCQ_Q53 - Value of improper integral at half</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Given that for each \(a \in (0, 1)\),</p><p>\[\lim_{h \to 0^+} \int_h^{1-h} t^{-a}(1-t)^{a-1}\,dt\]</p><p>exists. Let this limit be \(g(a)\). In addition, it is given that the function \(g(a)\) is differentiable on \((0, 1)\).</p><p>The value of \(g\left(\frac{1}{2}\right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(g(a) = \lim_{h \to 0^+} \int_h^{1-h} t^{-a}(1-t)^{a-1}\,dt\) for \(a \in (0, 1)\), and we need to find \(g\left(\frac{1}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(t \in (0, 1)\), we can substitute \(t = \sin^2\theta\) with \(\theta \in \left(0, \frac{\pi}{2}\right)\), where \(\sin\theta &gt; 0\) and \(\cos\theta &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Trigonometric substitution \(t = \sin^2\theta\) gives \(dt = 2\sin\theta\cos\theta\,d\theta\) and \(1 - t = \cos^2\theta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(a = \frac{1}{2}\) into the definition of \(g(a)\):<br/>\[g\left(\frac{1}{2}\right) = \lim_{h \to 0^+} \int_h^{1-h} t^{-1/2}(1-t)^{-1/2}\,dt = \lim_{h \to 0^+} \int_h^{1-h} \frac{dt}{\sqrt{t(1-t)}}\]<br/>Using \(t = \sin^2\theta\), we have \(\sqrt{t(1-t)} = \sin\theta\cos\theta\) and \(dt = 2\sin\theta\cos\theta\,d\theta\). Thus:<br/>\[\int_h^{1-h} \frac{dt}{\sqrt{t(1-t)}} = \int_{\arcsin\sqrt{h}}^{\arcsin\sqrt{1-h}} \frac{2\sin\theta\cos\theta}{\sin\theta\cos\theta}\,d\theta = 2\left(\arcsin\sqrt{1-h} - \arcsin\sqrt{h}\right)\]<br/>Taking the limit as \(h \to 0^+\):<br/>\[g\left(\frac{1}{2}\right) = 2\left(\arcsin 1 - \arcsin 0\right) = 2\left(\frac{\pi}{2} - 0\right) = \pi\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the integrand \(\frac{1}{\sqrt{t(1-t)}} \ge 2\) on \((0, 1)\), the integral must be at least \(2\), and \(\pi \approx 3.1416 &gt; 2\) is consistent. Therefore, \(g\left(\frac{1}{2}\right) = \pi\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\pi\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_MCQ_Q54 - Derivative of integral function at half</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Given that for each \(a \in (0, 1)\),</p><p>\[\lim_{h \to 0^+} \int_h^{1-h} t^{-a}(1-t)^{a-1}\,dt\]</p><p>exists. Let this limit be \(g(a)\). In addition, it is given that the function \(g(a)\) is differentiable on \((0, 1)\).</p><p>The value of \(g'\left(\frac{1}{2}\right)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(g(a) = \lim_{h \to 0^+} \int_h^{1-h} t^{-a}(1-t)^{a-1}\,dt\) for \(a \in (0, 1)\), and \(g(a)\) is differentiable on \((0, 1)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the King's property of definite integrals via the substitution \(u = 1 - t\) on the symmetric interval \([h, 1-h]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a definite integral over \([h, 1-h]\), \(\int_h^{1-h} f(t)\,dt = \int_h^{1-h} f(1-t)\,dt\). Also, if \(g(a) = g(1-a)\) for all \(a \in (0, 1)\) and \(g\) is differentiable, then by the chain rule, \(g'(a) = -g'(1-a)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Apply the substitution \(u = 1 - t\) (so \(dt = -du\); when \(t = h\), \(u = 1-h\), and when \(t = 1-h\), \(u = h\)):<br/>\[\int_h^{1-h} t^{-a}(1-t)^{a-1}\,dt = \int_h^{1-h} (1-u)^{-a} u^{a-1}\,du = \int_h^{1-h} u^{-(1-a)} (1-u)^{(1-a)-1}\,du\]<br/>Taking the limit as \(h \to 0^+\), we obtain:<br/>\[g(a) = g(1 - a) \quad \text{for all } a \in (0, 1)\]<br/>Differentiating both sides with respect to \(a\):<br/>\[g'(a) = -g'(1 - a)\]<br/>Evaluating at \(a = \frac{1}{2}\):<br/>\[g'\left(\frac{1}{2}\right) = -g'\left(\frac{1}{2}\right) \implies 2g'\left(\frac{1}{2}\right) = 0 \implies g'\left(\frac{1}{2}\right) = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(g(a)\) is symmetric about \(a = \frac{1}{2}\) and differentiable there, its derivative at the point of symmetry must be zero. Thus, \(g'\left(\frac{1}{2}\right) = 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\pi\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:calculus</text></tag>
+      <tag><text>chapter:definite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_MCQ_Q55 - Probability that sum of three cards is odd</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Box 1 contains three cards bearing numbers 1, 2, 3; box 2 contains five cards bearing numbers 1, 2, 3, 4, 5; and box 3 contains seven cards bearing numbers 1, 2, 3, 4, 5, 6, 7. A card is drawn from each of the boxes. Let \(x_i\) be the number on the card drawn from the \(i^{\text{th}}\) box, \(i = 1, 2, 3\).</p><p>The probability that \(x_1 + x_2 + x_3\) is odd, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box 1 has cards \(\{1, 2, 3\}\) (2 odd, 1 even).<br/>Box 2 has cards \(\{1, 2, 3, 4, 5\}\) (3 odd, 2 even).<br/>Box 3 has cards \(\{1, 2, 3, 4, 5, 6, 7\}\) (4 odd, 3 even).<br/>One card is drawn independently from each box.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Every card in each box is equally likely to be drawn, and draws from different boxes are independent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum \(x_1 + x_2 + x_3\) is odd if and only if either all three numbers are odd, or exactly one number is odd and the other two are even. Total outcomes equal the product of the number of cards in each box.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of outcomes: \(3 \times 5 \times 7 = 105\).<br/>Count the favorable outcomes for each parity combination:<br/>1. All three odd (O, O, O): \(2 \times 3 \times 4 = 24\).<br/>2. \(x_1\) odd, \(x_2\) even, \(x_3\) even (O, E, E): \(2 \times 2 \times 3 = 12\).<br/>3. \(x_1\) even, \(x_2\) odd, \(x_3\) even (E, O, E): \(1 \times 3 \times 3 = 9\).<br/>4. \(x_1\) even, \(x_2\) even, \(x_3\) odd (E, E, O): \(1 \times 2 \times 4 = 8\).<br/>Total number of favorable outcomes: \(24 + 12 + 9 + 8 = 53\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since each box has one more odd card than even card, the probability of an odd sum should be slightly greater than \(\frac{1}{2}\), which matches \(\frac{53}{105}\). Thus, the required probability is \(\frac{53}{105}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{29}{105}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{53}{105}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{57}{105}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2014_SECTION2_MCQ_Q56 - Probability that three drawn numbers form AP</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph:</strong> Box 1 contains three cards bearing numbers 1, 2, 3; box 2 contains five cards bearing numbers 1, 2, 3, 4, 5; and box 3 contains seven cards bearing numbers 1, 2, 3, 4, 5, 6, 7. A card is drawn from each of the boxes. Let \(x_i\) be the number on the card drawn from the \(i^{\text{th}}\) box, \(i = 1, 2, 3\).</p><p>The probability that \(x_1, x_2, x_3\) are in an arithmetic progression, is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(x_1 \in \{1, 2, 3\}\), \(x_2 \in \{1, 2, 3, 4, 5\}\), and \(x_3 \in \{1, 2, 3, 4, 5, 6, 7\}\). Each card in each box is equally likely to be drawn independently.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Total number of outcomes is \(3 \times 5 \times 7 = 105\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three numbers \(x_1, x_2, x_3\) are in arithmetic progression if and only if \(2x_2 = x_1 + x_3\), or equivalently \(x_2 = \frac{x_1 + x_3}{2}\). For \(x_2\) to be an integer, \(x_1 + x_3\) must be even, so \(x_1\) and \(x_3\) must have the same parity.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Notice that for any \(x_1 \in \{1, 2, 3\}\) and \(x_3 \in \{1, 2, 3, 4, 5, 6, 7\}\), the average satisfies:<br/>\[1 = \frac{1 + 1}{2} \le \frac{x_1 + x_3}{2} \le \frac{3 + 7}{2} = 5\]<br/>Thus, whenever \(x_1\) and \(x_3\) have the same parity, \(x_2 = \frac{x_1 + x_3}{2}\) is an integer in \(\{1, 2, 3, 4, 5\}\) and is therefore always available in Box 2.<br/>Now count the pairs \((x_1, x_3)\) of the same parity:<br/>1. Both \(x_1\) and \(x_3\) are odd: \(x_1 \in \{1, 3\}\) (2 choices) and \(x_3 \in \{1, 3, 5, 7\}\) (4 choices), giving \(2 \times 4 = 8\) triples.<br/>2. Both \(x_1\) and \(x_3\) are even: \(x_1 \in \{2\}\) (1 choice) and \(x_3 \in \{2, 4, 6\}\) (3 choices), giving \(1 \times 3 = 3\) triples.<br/>Total favorable triples = \(8 + 3 = 11\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Dividing the 11 favorable triples by the 105 total outcomes gives the probability \(\frac{11}{105}\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{9}{105}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{10}{105}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{11}{105}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{7}{105}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2014</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>chapter:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

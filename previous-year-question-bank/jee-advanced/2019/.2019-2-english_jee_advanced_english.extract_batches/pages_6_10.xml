@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q07 - Young's double slit experiment with oblique incidence</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a Young's double slit experiment, the slit separation \(d\) is \(0.3\text{ mm}\) and the screen distance \(D\) is \(1\text{ m}\). A parallel beam of light of wavelength \(600\text{ nm}\) is incident on the slits at angle \(\alpha\) as shown in figure. On the screen, the point \(O\) is equidistant from the slits and distance \(PO\) is \(11.0\text{ mm}\). Which of the following statement(s) is/are correct?</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Young's double slit experiment with oblique incidence" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Slit separation \(d = 0.3\text{ mm} = 3 \times 10^{-4}\text{ m}\), screen distance \(D = 1\text{ m}\), wavelength \(\lambda = 600\text{ nm} = 6 \times 10^{-7}\text{ m}\). Point \(O\) is equidistant from the two slits (\(y = 0\)), and point \(P\) is at a distance \(y_P = 11.0\text{ mm} = 1.1 \times 10^{-2}\text{ m}\) above \(O\). The parallel beam is incident at an angle \(\alpha\) below the horizontal axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(d \ll D\) and \(y_P \ll D\), the paraxial approximation holds. Because the beam is directed upward at angle \(\alpha\) relative to the horizontal, the lower slit receives the wavefront earlier, giving the ray entering the upper slit an additional path length \(d\sin\alpha\) before the slits. After the slits, for a point at height \(y > 0\) above \(O\), the ray from the lower slit travels an extra distance \(\frac{yd}{D}\) compared to the ray from the upper slit.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Net optical path difference at height \(y\) on the screen: \(\Delta x = \left|d\sin\alpha - \frac{yd}{D}\right|\).<br/>2. Condition for constructive interference: \(\Delta x = n\lambda\) (\(n = 0, 1, 2, \dots\)).<br/>3. Condition for destructive interference: \(\Delta x = \left(n + \frac{1}{2}\right)\lambda\) (\(n = 0, 1, 2, \dots\)).<br/>4. Fringe width: \(\beta = \frac{\lambda D}{d}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, note that the fringe spacing \(\beta = \frac{\lambda D}{d}\) does not depend on \(\alpha\) for small \(\alpha\).<br/>For \(\alpha = \frac{0.36}{\pi}\text{ degree}\), converting to radians:<br/>\[\alpha = \frac{0.36}{\pi} \times \frac{\pi}{180}\text{ rad} = 0.002\text{ rad}\]<br/>Since \(\alpha\) is small, \(\sin\alpha \approx \alpha = 0.002\).<br/>At point \(O\) (\(y = 0\)) for \(\alpha = \frac{0.36}{\pi}\text{ degree}\):<br/>\[\Delta x_O = d\sin\alpha = (3 \times 10^{-4}\text{ m})(0.002) = 6 \times 10^{-7}\text{ m} = 600\text{ nm} = \lambda\]<br/>Since \(\Delta x_O = \lambda\), constructive interference occurs at \(O\).<br/>At point \(P\) (\(y = 11.0\text{ mm}\)) for \(\alpha = 0\):<br/>\[\Delta x_P = \frac{y_P d}{D} = \frac{(1.1 \times 10^{-2}\text{ m})(3 \times 10^{-4}\text{ m})}{1\text{ m}} = 3.3 \times 10^{-6}\text{ m} = 3300\text{ nm} = 5.5\lambda\]<br/>Since \(5.5\lambda\) is a half-integer multiple of \(\lambda\), destructive interference occurs at \(P\) for \(\alpha = 0\).<br/>At point \(P\) (\(y = 11.0\text{ mm}\)) for \(\alpha = \frac{0.36}{\pi}\text{ degree}\):<br/>\[\Delta x_P = \left|600\text{ nm} - 3300\text{ nm}\right| = 2700\text{ nm} = 4.5\lambda\]<br/>Since \(4.5\lambda\) is a half-integer multiple of \(\lambda\), destructive interference occurs at \(P\) for \(\alpha = \frac{0.36}{\pi}\text{ degree}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the fringe width is \(\beta = 2\text{ mm}\), so \(y_P = 11.0\text{ mm} = 5.5\beta\), and shifting the central maximum upward by \(1\beta = 2\text{ mm}\) leaves \(P\) at \(4.5\beta\) from the central maximum. Thus, only the statement that destructive interference occurs at point \(P\) for \(\alpha = \frac{0.36}{\pi}\text{ degree}\) is correct.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For \(\alpha = 0.36/\pi\) degree, there will be destructive interference at point \(O\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For \(\alpha = 0\), there will be constructive interference at point \(P\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>For \(\alpha = 0.36/\pi\) degree, there will be destructive interference at point \(P\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Fringe spacing depends on \(\alpha\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:wave-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q08 - Hydrogen atom photon absorption and emission</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A free hydrogen atom after absorbing a photon of wavelength \(\lambda_a\) gets excited from the state \(n = 1\) to the state \(n = 4\). Immediately after that the electron jumps to \(n = m\) state by emitting a photon of wavelength \(\lambda_e\). Let the change in momentum of atom due to the absorption and the emission are \(\Delta p_a\) and \(\Delta p_e\), respectively. If \(\lambda_a/\lambda_e = 1/5\), which of the option(s) is/are correct?</p><p>[Use \(hc = 1242\text{ eV nm}\) ; \(1\text{ nm} = 10^{-9}\text{ m}\), \(h\) and \(c\) are Planck's constant and speed of light, respectively]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A free hydrogen atom absorbs a photon of wavelength \(\lambda_a\) to transition from \(n = 1\) to \(n = 4\), and then emits a photon of wavelength \(\lambda_e\) to transition from \(n = 4\) to \(n = m\). The ratio of wavelengths is \(\frac{\lambda_a}{\lambda_e} = \frac{1}{5}\), and \(hc = 1242\text{ eV nm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Nuclear recoil energy is negligible compared to electronic transition energies, so the photon energy equals the difference in Bohr energy levels. By conservation of linear momentum, the magnitude of the atom's momentum change equals the photon's momentum.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Energy of \(n\)-th Bohr orbit in hydrogen: \(E_n = -\frac{13.6}{n^2}\text{ eV}\).<br/>2. Photon energy: \(\Delta E = \frac{hc}{\lambda}\).<br/>3. Photon momentum: \(p = \frac{h}{\lambda}\).<br/>4. Kinetic energy of the electron in the \(n\)-th state: \(K_n = \frac{13.6}{n^2}\text{ eV} \propto \frac{1}{n^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(\Delta E \propto \frac{1}{\lambda}\), the ratio of emitted photon energy \(\Delta E_e\) to absorbed photon energy \(\Delta E_a\) is:<br/>\[\frac{\Delta E_e}{\Delta E_a} = \frac{\lambda_a}{\lambda_e} = \frac{1}{5}\]<br/>Writing the energy differences in terms of quantum numbers:<br/>\[\frac{\frac{1}{m^2} - \frac{1}{4^2}}{\frac{1}{1^2} - \frac{1}{4^2}} = \frac{1}{5} \implies \frac{\frac{1}{m^2} - \frac{1}{16}}{\frac{15}{16}} = \frac{1}{5}\]<br/>\[\frac{1}{m^2} - \frac{1}{16} = \frac{3}{16} \implies \frac{1}{m^2} = \frac{4}{16} = \frac{1}{4} \implies m = 2\]<br/>Next, calculating the emitted photon energy and wavelength:<br/>\[\Delta E_e = 13.6\left(\frac{1}{2^2} - \frac{1}{4^2}\right) = 13.6\left(\frac{3}{16}\right) = 2.55\text{ eV}\]<br/>\[\lambda_e = \frac{hc}{\Delta E_e} = \frac{1242\text{ eV nm}}{2.55\text{ eV}} \approx 487.06\text{ nm}\]<br/>Next, comparing the magnitudes of momentum changes:<br/>\[\frac{\Delta p_a}{\Delta p_e} = \frac{h/\lambda_a}{h/\lambda_e} = \frac{\lambda_e}{\lambda_a} = 5\]<br/>Finally, the ratio of the electron's kinetic energy in state \(n = m = 2\) to that in state \(n = 1\) is:<br/>\[\frac{K_2}{K_1} = \frac{1/2^2}{1/1^2} = \frac{1}{4}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(m = 2\) and the ratio of the kinetic energy of the electron in state \(n = m\) to state \(n = 1\) is \(\frac{1}{4}\), whereas \(\lambda_e \approx 487\text{ nm}\) (not \(418\text{ nm}\)) and \(\frac{\Delta p_a}{\Delta p_e} = 5\) (not \(\frac{1}{2}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(m = 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\lambda_e = 418\text{ nm}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{\Delta p_a}{\Delta p_e} = \frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The ratio of kinetic energy of the electron in the state \(n = m\) to the state \(n = 1\) is \(\frac{1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:atomic-physics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q09 - Average velocity of a bouncing projectile</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ball is thrown from ground at an angle \(\theta\) with horizontal and with an initial speed \(u_0\). For the resulting projectile motion, the magnitude of average velocity of the ball up to the point when it hits the ground for the first time is \(V_1\). After hitting the ground, the ball rebounds at the same angle \(\theta\) but with a reduced speed of \(u_0/\alpha\). Its motion continues for a long time as shown in figure. If the magnitude of average velocity of the ball for entire duration of motion is \(0.8 V_1\), the value of \(\alpha\) is __________.</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Bouncing projectile motion" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A ball is launched from the ground at angle \(\theta\) with initial speed \(u_0\). After each bounce, it rebounds at the same angle \(\theta\) with speeds \(\frac{u_0}{\alpha}, \frac{u_0}{\alpha^2}, \dots\) where \(\alpha > 1\). The magnitude of the average velocity for the first trajectory is \(V_1\), and for the entire infinite sequence of bounces it is \(0.8 V_1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected and the ground is flat and horizontal. Since the ball starts and ends at ground level for each bounce, the net vertical displacement is zero, so the total displacement equals the total horizontal range.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Horizontal range of a projectile: \(R = \frac{u^2 \sin 2\theta}{g}\).<br/>2. Time of flight of a projectile: \(T = \frac{2u \sin\theta}{g}\).<br/>3. Magnitude of average velocity: \(V_{\text{avg}} = \frac{|\Delta \vec{r}_{\text{total}}|}{T_{\text{total}}}\).<br/>4. Sum of an infinite geometric series for \(|r| &lt; 1\): \(\sum_{n=0}^{\infty} r^n = \frac{1}{1 - r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the first projectile arc, the horizontal range is \(R_1 = \frac{u_0^2 \sin 2\theta}{g}\) and the time of flight is \(T_1 = \frac{2u_0 \sin\theta}{g}\). Thus, the magnitude of average velocity for the first arc is:<br/>\[V_1 = \frac{R_1}{T_1} = u_0 \cos\theta\]<br/>For the \(n\)-th bounce (\(n = 1, 2, 3, \dots\)), the launch speed is \(u_n = \frac{u_0}{\alpha^{n-1}}\), so \(R_n = \frac{R_1}{\alpha^{2(n-1)}}\) and \(T_n = \frac{T_1}{\alpha^{n-1}}\).<br/>Summing over all bounces:<br/>\[R_{\text{total}} = R_1\left(1 + \frac{1}{\alpha^2} + \frac{1}{\alpha^4} + \dots\right) = \frac{R_1}{1 - \frac{1}{\alpha^2}}\]<br/>\[T_{\text{total}} = T_1\left(1 + \frac{1}{\alpha} + \frac{1}{\alpha^2} + \dots\right) = \frac{T_1}{1 - \frac{1}{\alpha}}\]<br/>The magnitude of the average velocity for the entire motion is:<br/>\[V_{\text{avg}} = \frac{R_{\text{total}}}{T_{\text{total}}} = \frac{R_1}{T_1} \cdot \frac{1 - \frac{1}{\alpha}}{1 - \frac{1}{\alpha^2}} = V_1 \cdot \frac{1}{1 + \frac{1}{\alpha}} = V_1 \left(\frac{\alpha}{\alpha + 1}\right)\]<br/>Setting \(V_{\text{avg}} = 0.8 V_1 = \frac{4}{5} V_1\):<br/>\[\frac{\alpha}{\alpha + 1} = \frac{4}{5} \implies 5\alpha = 4\alpha + 4 \implies \alpha = 4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\alpha = 4 > 1\), both infinite geometric series converge, and \(\frac{4}{4+1} = 0.8\). Therefore, \(\alpha = 4\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:kinematics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q10 - Current in moving rail LR circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A \(10\text{ cm}\) long perfectly conducting wire \(PQ\) is moving with a velocity \(1\text{ cm/s}\) on a pair of horizontal rails of zero resistance. One side of the rails is connected to an inductor \(L = 1\text{ mH}\) and a resistance \(R = 1\,\Omega\) as shown in figure. The horizontal rails, \(L\) and \(R\) lie in the same plane with a uniform magnetic field \(B = 1\text{ T}\) perpendicular to the plane. If the key \(S\) is closed at certain instant, the current in the circuit after \(1\text{ millisecond}\) is \(x \times 10^{-3}\text{ A}\), where the value of \(x\) is ____.</p><p>[Assume the velocity of wire \(PQ\) remains constant (\(1\text{ cm/s}\)) after key \(S\) is closed. Given: \(e^{-1} = 0.37\), where \(e\) is base of the natural logarithm]</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Moving conducting wire on rails with LR circuit" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of wire \(PQ\), \(l = 10\text{ cm} = 0.1\text{ m}\); constant velocity \(v = 1\text{ cm/s} = 0.01\text{ m/s}\); inductance \(L = 1\text{ mH} = 10^{-3}\text{ H}\); resistance \(R = 1\,\Omega\); magnetic field \(B = 1\text{ T}\) perpendicular to the plane. The key \(S\) is closed at \(t = 0\), and we want the current at \(t = 1\text{ ms} = 10^{-3}\text{ s}\), given \(e^{-1} = 0.37\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The rails and wire have zero resistance, and the wire maintains constant velocity \(v\) after \(S\) is closed, so the motional EMF \(\mathcal{E}\) remains constant.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Motional EMF: \(\mathcal{E} = B l v\).<br/>2. Growth of current in a series \(L\)-\(R\) circuit with constant EMF \(\mathcal{E}\): \(I(t) = \frac{\mathcal{E}}{R}\left(1 - e^{-t/\tau}\right)\), where \(\tau = \frac{L}{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The constant motional EMF induced across \(PQ\) is:<br/>\[\mathcal{E} = B l v = (1\text{ T})(0.1\text{ m})(0.01\text{ m/s}) = 10^{-3}\text{ V}\]<br/>The inductive time constant of the circuit is:<br/>\[\tau = \frac{L}{R} = \frac{10^{-3}\text{ H}}{1\,\Omega} = 10^{-3}\text{ s} = 1\text{ ms}\]<br/>At \(t = 1\text{ ms} = \tau\), the current in the circuit is:<br/>\[I = \frac{\mathcal{E}}{R}\left(1 - e^{-1}\right) = \frac{10^{-3}\text{ V}}{1\,\Omega}(1 - 0.37) = 0.63 \times 10^{-3}\text{ A}\]<br/>Comparing with \(x \times 10^{-3}\text{ A}\), we obtain \(x = 0.63\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The current is positive, less than the steady-state current \(\frac{\mathcal{E}}{R} = 10^{-3}\text{ A}\), and has units of amperes. Thus, \(x = 0.63\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.63</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electromagnetic-induction</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q11 - Total internal reflection in coated prism</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A monochromatic light is incident from air on a refracting surface of a prism of angle \(75^\circ\) and refractive index \(n_0 = \sqrt{3}\). The other refracting surface of the prism is coated by a thin film of material of refractive index \(n\) as shown in figure. The light suffers total internal reflection at the coated prism surface for an incidence angle of \(\theta \le 60^\circ\). The value of \(n^2\) is ____.</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Prism with coated refracting surface" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Prism apex angle \(A = 75^\circ\), prism refractive index \(n_0 = \sqrt{3}\), coating refractive index \(n\). Light is incident from air (\(n_{\text{air}} = 1\)) at angle \(\theta\) on the first face and undergoes total internal reflection (TIR) at the second (coated) face for all \(\theta \le 60^\circ\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The ray enters below the normal at the first face, so \(r_1 &gt; 0\) and \(r_2 = A - r_1\). As \(\theta\) increases, \(r_1\) increases and therefore \(r_2\) decreases. Thus, the smallest angle of incidence \(r_2\) at the coated face occurs at the largest allowed incidence angle \(\theta = 60^\circ\). For TIR to occur for all \(\theta \le 60^\circ\), this minimum \(r_2\) must equal the critical angle at the prism–coating interface.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Snell's law at the first face: \(\sin\theta = n_0 \sin r_1\).<br/>2. Prism angle relation: \(r_1 + r_2 = A\).<br/>3. Critical angle for TIR from \(n_0\) to \(n\) (\(n &lt; n_0\)): \(n_0 \sin r_c = n\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At the limiting incidence angle \(\theta = 60^\circ\):<br/>\[\sin 60^\circ = \sqrt{3} \sin r_1 \implies \frac{\sqrt{3}}{2} = \sqrt{3} \sin r_1 \implies \sin r_1 = \frac{1}{2} \implies r_1 = 30^\circ\]<br/>The corresponding angle of incidence on the second (coated) face is:<br/>\[r_2 = A - r_1 = 75^\circ - 30^\circ = 45^\circ\]<br/>Since TIR just occurs at \(\theta = 60^\circ\), \(r_2 = 45^\circ\) is the critical angle:<br/>\[n_0 \sin 45^\circ = n \sin 90^\circ \implies \sqrt{3}\left(\frac{1}{\sqrt{2}}\right) = n \implies n^2 = \frac{3}{2} = 1.5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(n = \sqrt{1.5} \approx 1.225 &lt; \sqrt{3} \approx 1.732\), TIR is physically possible at the prism–coating interface. For any \(\theta &lt; 60^\circ\), \(r_1 &lt; 30^\circ\), so \(r_2 &gt; 45^\circ = r_c\), ensuring TIR. Thus, \(n^2 = 1.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q12 - Displacement of spring-mounted mirror by photons</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A perfectly reflecting mirror of mass \(M\) mounted on a spring constitutes a spring-mass system of angular frequency \(\Omega\) such that \(\frac{4\pi M\Omega}{h} = 10^{24}\text{ m}^{-2}\) with \(h\) as Planck's constant. \(N\) photons of wavelength \(\lambda = 8\pi \times 10^{-6}\text{ m}\) strike the mirror simultaneously at normal incidence such that the mirror gets displaced by \(1\,\mu\text{m}\). If the value of \(N\) is \(x \times 10^{12}\), then the value of \(x\) is _____.</p><p>[Consider the spring as massless]</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Perfectly reflecting mirror mounted on a spring" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A perfectly reflecting mirror of mass \(M\) is attached to a massless spring with angular frequency \(\Omega\), satisfying \(\frac{4\pi M\Omega}{h} = 10^{24}\text{ m}^{-2}\). \(N\) photons of wavelength \(\lambda = 8\pi \times 10^{-6}\text{ m}\) strike the mirror simultaneously at normal incidence, producing a maximum displacement (amplitude) \(A = 1\,\mu\text{m} = 10^{-6}\text{ m}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The mirror starts from rest at its equilibrium position. Because the photons strike simultaneously, the collision is instantaneous and imparts an initial velocity \(v_0\) to the mirror before the spring compresses significantly. The mirror then executes simple harmonic motion with amplitude \(A = \frac{v_0}{\Omega}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Momentum of one photon: \(p = \frac{h}{\lambda}\).<br/>2. Impulse imparted by \(N\) normally incident photons upon perfect reflection: \(\Delta P = 2N\frac{h}{\lambda} = Mv_0\).<br/>3. Amplitude of SHM starting from equilibrium with speed \(v_0\): \(A = \frac{v_0}{\Omega}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Equating the impulse from the \(N\) reflected photons to the initial momentum of the mirror:<br/>\[Mv_0 = \frac{2Nh}{\lambda} \implies v_0 = \frac{2Nh}{M\lambda}\]<br/>The maximum displacement of the mirror is:<br/>\[A = \frac{v_0}{\Omega} = \frac{2Nh}{M\Omega\lambda}\]<br/>Solving for \(N\):<br/>\[N = \frac{A M \Omega \lambda}{2h} = \frac{A\lambda}{8\pi}\left(\frac{4\pi M\Omega}{h}\right)\]<br/>Substituting \(A = 10^{-6}\text{ m}\), \(\lambda = 8\pi \times 10^{-6}\text{ m}\), and \(\frac{4\pi M\Omega}{h} = 10^{24}\text{ m}^{-2}\):<br/>\[N = \frac{(10^{-6}\text{ m})(8\pi \times 10^{-6}\text{ m})}{8\pi}\left(10^{24}\text{ m}^{-2}\right) = 10^{-12} \times 10^{24} = 1 \times 10^{12}\]<br/>Comparing with \(N = x \times 10^{12}\), we get \(x = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The quantity \(\frac{A\lambda}{8\pi}\left(\frac{4\pi M\Omega}{h}\right)\) is dimensionless, confirming dimensional consistency. Thus, \(x = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:modern-physics-and-shm</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q13 - Alpha decay followed by gamma emission in radium</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose a \(^{226}_{88}\text{Ra}\) nucleus at rest and in ground state undergoes \(\alpha\)-decay to a \(^{222}_{86}\text{Rn}\) nucleus in its excited state. The kinetic energy of the emitted \(\alpha\) particle is found to be \(4.44\text{ MeV}\). \(^{222}_{86}\text{Rn}\) nucleus then goes to its ground state by \(\gamma\)-decay. The energy of the emitted \(\gamma\) photon is _____ \(\text{keV}\).</p><p>[Given: atomic mass of \(^{226}_{88}\text{Ra} = 226.005\text{ u}\), atomic mass of \(^{222}_{86}\text{Rn} = 222.000\text{ u}\), atomic mass of \(\alpha\) particle \(= 4.000\text{ u}\), \(1\text{ u} = 931\text{ MeV}/c^2\), \(c\) is speed of the light]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A \(^{226}_{88}\text{Ra}\) nucleus at rest decays by \(\alpha\)-emission to an excited state of \(^{222}_{86}\text{Rn}\), with \(K_\alpha = 4.44\text{ MeV}\). The excited \(^{222}_{86}\text{Rn}\) nucleus then de-excites to its ground state by emitting a \(\gamma\) photon. Masses: \(m_{\text{Ra}} = 226.005\text{ u}\), \(m_{\text{Rn}} = 222.000\text{ u}\), \(m_\alpha = 4.000\text{ u}\), and \(1\text{ u} = 931\text{ MeV}/c^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Nuclear recoil during \(\gamma\)-emission is negligible compared to the \(\gamma\) photon energy, so the excitation energy of \(^{222}_{86}\text{Rn}\) equals the energy \(E_\gamma\) of the emitted \(\gamma\) photon. Electron binding energies are negligible, and atomic masses are used directly since the number of electrons is conserved.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conservation of linear momentum in \(\alpha\)-decay from rest: \(p_\alpha = p_{\text{Rn}}\).<br/>2. Kinetic energy of recoil nucleus: \(K_{\text{Rn}} = \frac{p^2}{2m_{\text{Rn}}} = \frac{m_\alpha}{m_{\text{Rn}}} K_\alpha\).<br/>3. Total \(Q\)-value of decay to the ground state: \(Q = (m_{\text{Ra}} - m_{\text{Rn}} - m_\alpha)c^2\).<br/>4. Conservation of energy: \(Q = K_\alpha + K_{\text{Rn}} + E_\gamma\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the total \(Q\)-value for the decay to the ground state of \(^{222}_{86}\text{Rn}\):<br/>\[\Delta m = 226.005\text{ u} - (222.000\text{ u} + 4.000\text{ u}) = 0.005\text{ u}\]<br/>\[Q = 0.005 \times 931\text{ MeV} = 4.655\text{ MeV}\]<br/>Next, find the recoil kinetic energy of the \(^{222}_{86}\text{Rn}\) nucleus:<br/>\[K_{\text{Rn}} = \frac{m_\alpha}{m_{\text{Rn}}} K_\alpha = \frac{4}{222} \times 4.44\text{ MeV} = 4 \times 0.02\text{ MeV} = 0.08\text{ MeV}\]<br/>Total kinetic energy released in the \(\alpha\)-decay is:<br/>\[K_{\text{total}} = K_\alpha + K_{\text{Rn}} = 4.44\text{ MeV} + 0.08\text{ MeV} = 4.52\text{ MeV}\]<br/>By conservation of energy, the energy of the emitted \(\gamma\) photon is:<br/>\[E_\gamma = Q - K_{\text{total}} = 4.655\text{ MeV} - 4.52\text{ MeV} = 0.135\text{ MeV} = 135\text{ keV}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The \(\gamma\) photon energy \(135\text{ keV}\) is positive and on the typical nuclear de-excitation scale (tens to hundreds of \(\text{keV}\)). Thus, the energy of the emitted \(\gamma\) photon is \(135\text{ keV}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>135</text>
+      <tolerance>0.5</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q14 - Percentage error in focal length on optical bench</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An optical bench has \(1.5\text{ m}\) long scale having four equal divisions in each \(\text{cm}\). While measuring the focal length of a convex lens, the lens is kept at \(75\text{ cm}\) mark of the scale and the object pin is kept at \(45\text{ cm}\) mark. The image of the object pin on the other side of the lens overlaps with image pin that is kept at \(135\text{ cm}\) mark. In this experiment, the percentage error in the measurement of the focal length of the lens is _____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The optical bench scale has \(4\) equal divisions per \(\text{cm}\), so its least count is \(\Delta x = \frac{1}{4}\text{ cm} = 0.25\text{ cm}\). Positions on the scale: object pin at \(x_O = 45\text{ cm}\), convex lens at \(x_L = 75\text{ cm}\), image pin at \(x_I = 135\text{ cm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using standard sign convention for a convex lens forming a real image, \(u = -(x_L - x_O) = -30\text{ cm}\) and \(v = +(x_I - x_L) = +60\text{ cm}\). Since each distance \(|u|\) and \(|v|\) is the difference of two scale readings, the maximum uncertainty in each distance is \(\Delta u = \Delta v = 2\Delta x = 0.50\text{ cm}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Thin lens formula: \(\frac{1}{f} = \frac{1}{v} - \frac{1}{u} = \frac{1}{|v|} + \frac{1}{|u|}\).<br/>2. Maximum fractional error propagation: \(\frac{\Delta f}{f^2} = \frac{\Delta v}{v^2} + \frac{\Delta u}{u^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the focal length \(f\):<br/>\[\frac{1}{f} = \frac{1}{60} + \frac{1}{30} = \frac{3}{60} = \frac{1}{20} \implies f = 20\text{ cm}\]<br/>Next, compute the maximum percentage error in \(f\):<br/>\[\frac{\Delta f}{f} \times 100\% = f\left(\frac{\Delta v}{v^2} + \frac{\Delta u}{u^2}\right) \times 100\%\]<br/>Substituting \(f = 20\text{ cm}\), \(|u| = 30\text{ cm}\), \(|v| = 60\text{ cm}\), and \(\Delta u = \Delta v = 0.5\text{ cm}\):<br/>\[\frac{\Delta f}{f} \times 100\% = 20\left(\frac{0.5}{60^2} + \frac{0.5}{30^2}\right) \times 100\% = 10\left(\frac{1}{3600} + \frac{4}{3600}\right) \times 100\% = \frac{50}{36}\% = \frac{25}{18}\% \approx 1.39\%\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Rounding to two decimal places gives \(1.39\%\) (or \(1.38\%\) upon truncation). Thus, the percentage error in the measurement of the focal length is \(1.39\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1.39</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:error-analysis-and-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

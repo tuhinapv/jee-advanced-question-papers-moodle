@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_MULTIPLECORRECT_Q59 - Determinant of matrix from its adjoint</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If the adjoint of a \(3 \times 3\) matrix \(P\) is \(\begin{bmatrix} 1 &amp; 4 &amp; 4 \\ 2 &amp; 1 &amp; 7 \\ 1 &amp; 1 &amp; 3 \end{bmatrix}\), then the possible value(s) of the determinant of \(P\) is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(3 \times 3\) matrix \(P\) whose adjoint matrix is<br/>\[\operatorname{adj}(P) = \begin{bmatrix} 1 &amp; 4 &amp; 4 \\ 2 &amp; 1 &amp; 7 \\ 1 &amp; 1 &amp; 3 \end{bmatrix}\]<br/>We need to find the possible value(s) of \(\det(P)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(P\) be a \(3 \times 3\) matrix over \(\mathbb{R}\), so its order is \(n = 3\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any \(n \times n\) square matrix \(P\), the determinant of its adjoint satisfies:<br/>\[\det(\operatorname{adj}(P)) = (\det(P))^{n - 1}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n = 3\), the identity gives \(\det(\operatorname{adj}(P)) = (\det(P))^2\).<br/>Compute the determinant of \(\operatorname{adj}(P)\) by expanding along the first row:<br/>\[\det(\operatorname{adj}(P)) = 1(1 \cdot 3 - 7 \cdot 1) - 4(2 \cdot 3 - 7 \cdot 1) + 4(2 \cdot 1 - 1 \cdot 1)\]<br/>\[= 1(3 - 7) - 4(6 - 7) + 4(2 - 1) = -4 + 4 + 4 = 4\]<br/>Equating this to \((\det(P))^2\):<br/>\[(\det(P))^2 = 4 \implies \det(P) = \pm 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \((\det(P))^2 = 4 > 0\), both \(\det(P) = -2\) and \(\det(P) = 2\) are valid real determinants. Thus, the possible values of the determinant of \(P\) are \(-2\) and \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(-2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2012_SECTIONIII_MULTIPLECORRECT_Q60 - Function value from trigonometric relation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: (-1, 1) \to \mathbb{R}\) be such that \(f(\cos 4\theta) = \frac{2}{2 - \sec^2 \theta}\) for \(\theta \in \left(0, \frac{\pi}{4}\right) \cup \left(\frac{\pi}{4}, \frac{\pi}{2}\right)\). Then the value(s) of \(f\left(\frac{1}{3}\right)\) is (are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a function \(f: (-1, 1) \to \mathbb{R}\) satisfying \(f(\cos 4\theta) = \frac{2}{2 - \sec^2 \theta}\) for \(\theta \in \left(0, \frac{\pi}{4}\right) \cup \left(\frac{\pi}{4}, \frac{\pi}{2}\right)\), and we are asked for the value(s) of \(f\left(\frac{1}{3}\right)\). Note that the official source key specifies "Zero Marks to all" without designated answer options.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(\theta \in \left(0, \frac{\pi}{4}\right) \cup \left(\frac{\pi}{4}, \frac{\pi}{2}\right)\), we have \(2\theta \in \left(0, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \pi\right)\), so \(\cos 2\theta \neq 0\) and \(\sec^2 \theta \neq 2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use the double-angle identities \(\cos 2\theta = 2\cos^2 \theta - 1\) and \(\cos 4\theta = 2\cos^2 2\theta - 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the given expression in terms of \(\cos 2\theta\):<br/>\[f(\cos 4\theta) = \frac{2}{2 - \frac{1}{\cos^2 \theta}} = \frac{2\cos^2 \theta}{2\cos^2 \theta - 1} = \frac{1 + \cos 2\theta}{\cos 2\theta} = 1 + \frac{1}{\cos 2\theta}\]<br/>Set \(\cos 4\theta = \frac{1}{3}\):<br/>\[2\cos^2 2\theta - 1 = \frac{1}{3} \implies 2\cos^2 2\theta = \frac{4}{3} \implies \cos^2 2\theta = \frac{2}{3} \implies \cos 2\theta = \pm\sqrt{\frac{2}{3}}\]<br/>Both signs are attained on the given domain because \(2\theta \in \left(0, \frac{\pi}{2}\right) \cup \left(\frac{\pi}{2}, \pi\right)\). Substituting these into \(1 + \frac{1}{\cos 2\theta}\) yields two distinct values:<br/>\[f\left(\frac{1}{3}\right) = 1 \pm \sqrt{\frac{3}{2}}\]<br/>Because a single-valued function \(f: (-1, 1) \to \mathbb{R}\) cannot simultaneously take two distinct values at \(\frac{1}{3}\), the problem statement is mathematically inconsistent as a function, which corresponds to the official source marking of "Zero Marks to all".</p><p><strong>Step 5: Check and Final Answer</strong><br/>This question requires manual review because the source paper marks it as "Zero Marks to all" and provides no verified answer key. The fifth choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary editorial placeholder, not part of the source paper, and this question is marked hidden pending review.</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 - \sqrt{\frac{3}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 + \sqrt{\frac{3}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 - \sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 + \sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2012</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+</quiz>

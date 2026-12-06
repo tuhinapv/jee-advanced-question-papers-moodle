@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q01 - Value of tangent of inverse trigonometric expression</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Considering only the principal values of the inverse trigonometric functions, the value of</p>
+\[
+\tan \left( \sin^{-1} \left( \frac{3}{5} \right) - 2 \cos^{-1} \left( \frac{2}{\sqrt{5}} \right) \right)
+\]
+<p>is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the expression \(\tan\left(\sin^{-1}\left(\frac{3}{5}\right) - 2\cos^{-1}\left(\frac{2}{\sqrt{5}}\right)\right)\) using only the principal values of the inverse trigonometric functions.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta_1 = \sin^{-1}\left(\frac{3}{5}\right)\) and \(\theta_2 = \cos^{-1}\left(\frac{2}{\sqrt{5}}\right)\). Since the arguments \(\frac{3}{5}\) and \(\frac{2}{\sqrt{5}}\) are positive, both \(\theta_1\) and \(\theta_2\) lie in the first quadrant, i.e., \(\left(0, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\tan(2\theta) = \frac{2\tan\theta}{1 - \tan^2\theta}\)<br/>2. \(\tan(A - B) = \frac{\tan A - \tan B}{1 + \tan A \tan B}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\sin\theta_1 = \frac{3}{5}\) with \(\theta_1 \in \left(0, \frac{\pi}{2}\right)\), we obtain \(\cos\theta_1 = \sqrt{1 - \left(\frac{3}{5}\right)^2} = \frac{4}{5}\), so \(\tan\theta_1 = \frac{3}{4}\).<br/>From \(\cos\theta_2 = \frac{2}{\sqrt{5}}\) with \(\theta_2 \in \left(0, \frac{\pi}{2}\right)\), we obtain \(\sin\theta_2 = \sqrt{1 - \left(\frac{2}{\sqrt{5}}\right)^2} = \frac{1}{\sqrt{5}}\), so \(\tan\theta_2 = \frac{1}{2}\).<br/>Now, compute \(\tan(2\theta_2)\):
+\[
+\tan(2\theta_2) = \frac{2\left(\frac{1}{2}\right)}{1 - \left(\frac{1}{2}\right)^2} = \frac{1}{1 - \frac{1}{4}} = \frac{4}{3}.
+\]
+Substituting \(\tan\theta_1 = \frac{3}{4}\) and \(\tan(2\theta_2) = \frac{4}{3}\) into the tangent difference formula:
+\[
+\tan(\theta_1 - 2\theta_2) = \frac{\frac{3}{4} - \frac{4}{3}}{1 + \left(\frac{3}{4}\right)\left(\frac{4}{3}\right)} = \frac{\frac{9 - 16}{12}}{1 + 1} = \frac{-\frac{7}{12}}{2} = -\frac{7}{24}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\tan\theta_1 = \frac{3}{4} &lt; \frac{4}{3} = \tan(2\theta_2)\) and both angles \(\theta_1\) and \(2\theta_2\) lie in \(\left(0, \frac{\pi}{2}\right)\), their difference \(\theta_1 - 2\theta_2\) lies in \(\left(-\frac{\pi}{2}, 0\right)\), so its tangent must be negative. Thus, the value of the expression is \(-\frac{7}{24}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{7}{24}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{-7}{24}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{-5}{24}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5}{24}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q02 - Area of region bounded by parabolas and line</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \left\{ (x, y) \in \mathbb{R} \times \mathbb{R} : x \geq 0, y \geq 0, y^2 \leq 4x, y^2 \leq 12 - 2x \text{ and } 3y + \sqrt{8}x \leq 5\sqrt{8} \right\}\). If the area of the region \(S\) is \(\alpha\sqrt{2}\), then \(\alpha\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The region \(S\) in the first quadrant (\(x \geq 0, y \geq 0\)) is bounded by three curves: \(y^2 \leq 4x\), \(y^2 \leq 12 - 2x\), and \(3y + \sqrt{8}x \leq 5\sqrt{8}\). The area of \(S\) is given as \(\alpha\sqrt{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \geq 0\) and \(y \geq 0\), we work entirely in the first quadrant, where \(y = \sqrt{4x} = 2\sqrt{x}\) and \(y = \sqrt{12 - 2x}\) represent the upper branches of the two parabolas.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area bounded by a curve \(y = f(x) \geq 0\) and the \(x\)-axis from \(x = a\) to \(x = b\) is \(\int_a^b f(x)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, find the intersection of the two parabolas \(y^2 = 4x\) and \(y^2 = 12 - 2x\):
+\[
+4x = 12 - 2x \implies 6x = 12 \implies x = 2.
+\]
+For \(x = 2\) and \(y \geq 0\), we get \(y = \sqrt{8} = 2\sqrt{2}\).<br/>Next, check whether the line \(3y + \sqrt{8}x = 5\sqrt{8}\) (which is \(3y + 2\sqrt{2}x = 10\sqrt{2}\)) passes through \((2, 2\sqrt{2})\):
+\[
+3(2\sqrt{2}) + 2\sqrt{2}(2) = 6\sqrt{2} + 4\sqrt{2} = 10\sqrt{2}.
+\]
+Thus, all three boundaries intersect at \((2, 2\sqrt{2})\).<br/>For \(0 \leq x \leq 2\), \(4x \leq 12 - 2x\) and the line lies above \(y = 2\sqrt{x}\), so the upper boundary of \(S\) is \(y = 2\sqrt{x}\).<br/>For \(x \geq 2\), the line \(y = \frac{2\sqrt{2}}{3}(5 - x)\) meets the \(x\)-axis at \(x = 5\), whereas \(y = \sqrt{12 - 2x}\) meets the \(x\)-axis at \(x = 6\). Since the line is linear and \(y = \sqrt{12 - 2x}\) is concave, and at \(x = 5\) the line gives \(y = 0 &lt; \sqrt{2}\), the line lies below \(y = \sqrt{12 - 2x}\) for all \(x \in (2, 5]\).<br/>Therefore, the area of \(S\) is:
+\[
+\text{Area}(S) = \int_0^2 2\sqrt{x}\,dx + \int_2^5 \frac{2\sqrt{2}}{3}(5 - x)\,dx.
+\]
+Evaluating the first integral:
+\[
+\int_0^2 2\sqrt{x}\,dx = 2\left[\frac{2}{3}x^{3/2}\right]_0^2 = \frac{4}{3}(2\sqrt{2}) = \frac{8\sqrt{2}}{3}.
+\]
+Evaluating the second integral (area of a right triangle with base \(5 - 2 = 3\) and height \(2\sqrt{2}\)):
+\[
+\frac{1}{2} \times 3 \times 2\sqrt{2} = 3\sqrt{2} = \frac{9\sqrt{2}}{3}.
+\]
+Adding the two parts gives:
+\[
+\text{Area}(S) = \frac{8\sqrt{2}}{3} + \frac{9\sqrt{2}}{3} = \frac{17\sqrt{2}}{3}.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Comparing \(\frac{17\sqrt{2}}{3}\) with \(\alpha\sqrt{2}\), we get \(\alpha = \frac{17}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{17}{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{4}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{17}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q03 - Limit of exponential indeterminate form</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(k \in \mathbb{R}\). If \(\lim_{x \to 0^+} \left( \sin(\sin kx) + \cos x + x \right)^{\frac{2}{x}} = e^6\), then the value of \(k\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(k \in \mathbb{R}\) and the limit \(\lim_{x \to 0^+} \left( \sin(\sin kx) + \cos x + x \right)^{\frac{2}{x}} = e^6\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0^+\), \(\sin(\sin kx) \to 0\), \(\cos x \to 1\), and \(x \to 0\), so the base approaches \(1\) while the exponent \(\frac{2}{x} \to +\infty\). This is a \(1^\infty\) indeterminate form.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a \(1^\infty\) indeterminate form \(\lim_{x \to a} [f(x)]^{g(x)}\) where \(f(x) \to 1\) and \(g(x) \to \infty\), the limit equals \(\exp\left(\lim_{x \to a} g(x)(f(x) - 1)\right)\). Also, \(\lim_{u \to 0} \frac{\sin u}{u} = 1\) and \(\lim_{x \to 0} \frac{1 - \cos x}{x} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(L = \lim_{x \to 0^+} \left( \sin(\sin kx) + \cos x + x \right)^{\frac{2}{x}}\). Using the \(1^\infty\) limit formula:
+\[
+L = \exp\left( \lim_{x \to 0^+} \frac{2}{x} \left( \sin(\sin kx) + \cos x + x - 1 \right) \right).
+\]
+Split the expression inside the exponent:
+\[
+\lim_{x \to 0^+} 2 \left( \frac{\sin(\sin kx)}{x} + \frac{\cos x - 1}{x} + \frac{x}{x} \right).
+\]
+Evaluate each term as \(x \to 0^+\):<br/>1. \(\lim_{x \to 0^+} \frac{\sin(\sin kx)}{x} = \lim_{x \to 0^+} \frac{\sin(\sin kx)}{\sin kx} \cdot \frac{\sin kx}{kx} \cdot k = 1 \cdot 1 \cdot k = k\).<br/>2. \(\lim_{x \to 0^+} \frac{\cos x - 1}{x} = \lim_{x \to 0^+} \frac{-2\sin^2(x/2)}{x} = 0\).<br/>3. \(\lim_{x \to 0^+} \frac{x}{x} = 1\).<br/>Combining these results gives:
+\[
+L = e^{2(k + 0 + 1)} = e^{2(k + 1)}.
+\]
+Equating this to \(e^6\):
+\[
+2(k + 1) = 6 \implies k + 1 = 3 \implies k = 2.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(k = 2\) back gives \(e^{2(2+1)} = e^6\), which matches the given limit. Thus, \(k = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q04 - Number of solutions of trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be a function defined by</p>
+\[
+f(x) = \begin{cases} x^2 \sin\left(\frac{\pi}{x^2}\right), & \text{if } x \neq 0, \\ 0, & \text{if } x = 0. \end{cases}
+\]
+<p>Then which of the following statements is TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f : \mathbb{R} \to \mathbb{R}\) is defined as \(f(x) = x^2 \sin\left(\frac{\pi}{x^2}\right)\) for \(x \neq 0\) and \(f(0) = 0\). We need to analyze the number of solutions to \(f(x) = 0\) in various intervals.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All intervals under consideration lie in \((0, \infty)\), where \(x^2 &gt; 0\). Thus, for \(x &gt; 0\), \(f(x) = 0\) if and only if \(\sin\left(\frac{\pi}{x^2}\right) = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\sin\theta = 0 \iff \theta = n\pi\) for \(n \in \mathbb{Z}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x &gt; 0\), setting \(\frac{\pi}{x^2} = n\pi\) with \(n \in \mathbb{Z}^+\) (since \(\frac{\pi}{x^2} &gt; 0\)) gives:
+\[
+x^2 = \frac{1}{n} \implies x = \frac{1}{\sqrt{n}}, \quad n \in \{1, 2, 3, \dots\}.
+\]
+Let us evaluate each interval condition:<br/>- On \(\left[\frac{1}{10^{10}}, \infty\right)\): \(\frac{1}{\sqrt{n}} \geq \frac{1}{10^{10}} \iff n \leq 10^{20}\). Since \(n \in \{1, 2, \dots, 10^{20}\}\), there are finitely many (\(10^{20}\)) solutions, not infinitely many.<br/>- On \(\left[\frac{1}{\pi}, \infty\right)\): for \(n = 1\), \(x = 1 \in \left[\frac{1}{\pi}, \infty\right)\) because \(\frac{1}{\pi} &lt; 1\), so \(f(x) = 0\) has solutions in this interval.<br/>- On \(\left(0, \frac{1}{10^{10}}\right)\): \(0 &lt; \frac{1}{\sqrt{n}} &lt; \frac{1}{10^{10}} \iff n &gt; 10^{20}\). Since there are infinitely many positive integers \(n &gt; 10^{20}\), the solution set in this interval is infinite, not finite.<br/>- On \(\left(\frac{1}{\pi^2}, \frac{1}{\pi}\right)\): \(\frac{1}{\pi^2} &lt; \frac{1}{\sqrt{n}} &lt; \frac{1}{\pi} \iff \pi &lt; \sqrt{n} &lt; \pi^2 \iff \pi^2 &lt; n &lt; \pi^4\). Using \(\pi \approx 3.1416\), we have \(\pi^2 \approx 9.87\) and \(\pi^4 \approx 97.41\). Thus, all integers \(n \in \{10, 11, \dots, 97\}\) yield solutions in \(\left(\frac{1}{\pi^2}, \frac{1}{\pi}\right)\). The number of such solutions is \(97 - 10 + 1 = 88\), which is strictly greater than \(25\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The only true statement is that \(f(x) = 0\) has more than \(25\) solutions in the interval \(\left(\frac{1}{\pi^2}, \frac{1}{\pi}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has infinitely many solutions in the interval \(\left[\frac{1}{10^{10}}, \infty\right)\).</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(f(x) = 0\) has no solutions in the interval \(\left[\frac{1}{\pi}, \infty\right)\).</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>The set of solutions of \(f(x) = 0\) in the interval \(\left(0, \frac{1}{10^{10}}\right)\) is finite.</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x) = 0\) has more than 25 solutions in the interval \(\left(\frac{1}{\pi^2}, \frac{1}{\pi}\right)\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q05 - Asymptotic limit condition for parameter pairs</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S\) be the set of all \((\alpha, \beta) \in \mathbb{R} \times \mathbb{R}\) such that</p>
+\[
+\lim_{x \to \infty} \frac{\sin\left(x^2\right) \left(\log_e x\right)^\alpha \sin\left(\frac{1}{x^2}\right)}{x^{\alpha\beta} \left(\log_e(1 + x)\right)^\beta} = 0.
+\]
+<p>Then which of the following is (are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(S\) consists of all real pairs \((\alpha, \beta)\) for which \(\lim_{x \to \infty} \frac{\sin(x^2) (\log_e x)^\alpha \sin(1/x^2)}{x^{\alpha\beta} (\log_e(1+x))^\beta} = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to \infty\), \(x &gt; 1\) so \(\log_e x &gt; 0\) and \(\log_e(1+x) &gt; 0\). Note that \(\sin(x^2)\) is bounded (\(|\sin(x^2)| \leq 1\)) and oscillates between \(-1\) and \(1\) without approaching a limit.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), so \(\lim_{x \to \infty} x^2 \sin\left(\frac{1}{x^2}\right) = 1\).<br/>2. \(\lim_{x \to \infty} \frac{\log_e(1 + x)}{\log_e x} = \lim_{x \to \infty} \left(1 + \frac{\log_e(1 + 1/x)}{\log_e x}\right) = 1\).<br/>3. For \(q &gt; 0\), \(\lim_{x \to \infty} \frac{(\log_e x)^p}{x^q} = 0\) for all \(p \in \mathbb{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewrite the expression inside the limit as:
+\[
+\sin(x^2) \cdot \left(x^2 \sin\left(\frac{1}{x^2}\right)\right) \cdot \left(\frac{\log_e x}{\log_e(1+x)}\right)^\beta \cdot \frac{(\log_e x)^{\alpha - \beta}}{x^{2 + \alpha\beta}}.
+\]
+Since \(x^2 \sin(1/x^2) \to 1\) and \(\left(\frac{\log_e x}{\log_e(1+x)}\right)^\beta \to 1\) as \(x \to \infty\), while \(\sin(x^2)\) is bounded and non-vanishing at infinity, the overall limit is \(0\) if and only if:
+\[
+\lim_{x \to \infty} \frac{(\log_e x)^{\alpha - \beta}}{x^{2 + \alpha\beta}} = 0.
+\]
+Now test each candidate pair \((\alpha, \beta)\):<br/>- For \((-1, 3)\): \(2 + \alpha\beta = 2 + (-1)(3) = -1 &lt; 0\), so \(x^{1} (\log_e x)^{-4} \to \infty\). Thus \((-1, 3) \notin S\).<br/>- For \((-1, 1)\): \(2 + \alpha\beta = 2 + (-1)(1) = 1 &gt; 0\). Since the exponent of \(x\) in the denominator is positive, \(\frac{(\log_e x)^{-2}}{x^1} \to 0\). Thus \((-1, 1) \in S\).<br/>- For \((1, -1)\): \(2 + \alpha\beta = 2 + (1)(-1) = 1 &gt; 0\). Since the exponent of \(x\) in the denominator is positive, \(\frac{(\log_e x)^2}{x^1} \to 0\). Thus \((1, -1) \in S\).<br/>- For \((1, -2)\): \(2 + \alpha\beta = 2 + (1)(-2) = 0\), while \(\alpha - \beta = 1 - (-2) = 3 &gt; 0\). The factor becomes \((\log_e x)^3 \to \infty\), so the limit does not exist. Thus \((1, -2) \notin S\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The pairs belonging to \(S\) are \((-1, 1)\) and \((1, -1)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((-1, 3) \in S\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((-1, 1) \in S\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((1, -1) \in S\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((1, -2) \in S\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q06 - Three dimensional geometry triangle from line plane intersections</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A straight line drawn from the point \(P(1, 3, 2)\), parallel to the line \(\frac{x-2}{1} = \frac{y-4}{2} = \frac{z-6}{1}\), intersects the plane \(L_1: x - y + 3z = 6\) at the point \(Q\). Another straight line which passes through \(Q\) and is perpendicular to the plane \(L_1\) intersects the plane \(L_2: 2x - y + z = -4\) at the point \(R\). Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Point \(P = (1, 3, 2)\). Line \(PQ\) is parallel to \(\frac{x-2}{1} = \frac{y-4}{2} = \frac{z-6}{1}\) and meets \(L_1: x - y + 3z = 6\) at \(Q\). Line \(QR\) passes through \(Q\), is perpendicular to \(L_1\), and meets \(L_2: 2x - y + z = -4\) at \(R\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard 3D Cartesian coordinate geometry is used. A line perpendicular to plane \(ax + by + cz = d\) has direction ratios \((a, b, c)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Parametric form of a line through \((x_0, y_0, z_0)\) with direction vector \((l, m, n)\): \((x_0 + lt, y_0 + mt, z_0 + nt)\).<br/>2. Distance between \(A(x_1, y_1, z_1)\) and \(B(x_2, y_2, z_2)\): \(\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}\).<br/>3. Centroid of \(\triangle PQR\): \(\left(\frac{x_P + x_Q + x_R}{3}, \frac{y_P + y_Q + y_R}{3}, \frac{z_P + z_Q + z_R}{3}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The line through \(P(1, 3, 2)\) with direction vector \((1, 2, 1)\) has parametric point \(Q = (1 + t, 3 + 2t, 2 + t)\). Since \(Q\) lies on \(L_1: x - y + 3z = 6\):
+\[
+(1 + t) - (3 + 2t) + 3(2 + t) = 6 \implies 4 + 2t = 6 \implies t = 1.
+\]
+Hence \(Q = (2, 5, 3)\).<br/>The length of \(PQ\) is:
+\[
+PQ = \sqrt{(2 - 1)^2 + (5 - 3)^2 + (3 - 2)^2} = \sqrt{1 + 4 + 1} = \sqrt{6}.
+\]
+Next, the normal vector to \(L_1\) is \((1, -1, 3)\), so the line through \(Q(2, 5, 3)\) perpendicular to \(L_1\) has parametric point \(R = (2 + s, 5 - s, 3 + 3s)\). Since \(R\) lies on \(L_2: 2x - y + z = -4\):
+\[
+2(2 + s) - (5 - s) + (3 + 3s) = -4 \implies 2 + 6s = -4 \implies s = -1.
+\]
+Hence \(R = (1, 6, 0)\).<br/>The centroid of \(\triangle PQR\) is:
+\[
+G = \left(\frac{1 + 2 + 1}{3}, \frac{3 + 5 + 6}{3}, \frac{2 + 3 + 0}{3}\right) = \left(\frac{4}{3}, \frac{14}{3}, \frac{5}{3}\right).
+\]
+Now compute the remaining side lengths for the perimeter:<br/>\[
+QR = \sqrt{(1 - 2)^2 + (6 - 5)^2 + (0 - 3)^2} = \sqrt{1 + 1 + 9} = \sqrt{11},
+\]
+\[
+PR = \sqrt{(1 - 1)^2 + (6 - 3)^2 + (0 - 2)^2} = \sqrt{0 + 9 + 4} = \sqrt{13}.
+\]
+Thus the perimeter of \(\triangle PQR\) is \(\sqrt{6} + \sqrt{11} + \sqrt{13}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking against the plane equations: \(Q(2, 5, 3)\) satisfies \(2 - 5 + 9 = 6\) and \(R(1, 6, 0)\) satisfies \(2 - 6 + 0 = -4\). Therefore, the true statements are that the length of \(PQ\) is \(\sqrt{6}\) and the centroid of \(\triangle PQR\) is \(\left(\frac{4}{3}, \frac{14}{3}, \frac{5}{3}\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The length of the line segment \(PQ\) is \(\sqrt{6}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The coordinates of \(R\) are \((1, 6, 3)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The centroid of the triangle \(PQR\) is \(\left(\frac{4}{3}, \frac{14}{3}, \frac{5}{3}\right)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The perimeter of the triangle \(PQR\) is \(\sqrt{2} + \sqrt{6} + \sqrt{11}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q07 - Tangents to parabola and orthocenter of triangle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(A_1, B_1, C_1\) be three points in the \(xy\)-plane. Suppose that the lines \(A_1C_1\) and \(B_1C_1\) are tangents to the curve \(y^2 = 8x\) at \(A_1\) and \(B_1\), respectively. If \(O = (0, 0)\) and \(C_1 = (-4, 0)\), then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Lines \(A_1C_1\) and \(B_1C_1\) are tangent to the parabola \(y^2 = 8x\) at \(A_1\) and \(B_1\), respectively, where \(O = (0, 0)\) and \(C_1 = (-4, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Comparing \(y^2 = 8x\) with the standard parabola \(y^2 = 4ax\), we have \(a = 2\). Any point on the parabola can be parameterized as \((2t^2, 4t)\) for \(t \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equation of the tangent to \(y^2 = 4ax\) at \((at^2, 2at)\) is \(ty = x + at^2\).<br/>2. The orthocenter of a triangle is the intersection point of its altitudes.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>With \(a = 2\), the tangent at \((2t^2, 4t)\) is \(ty = x + 2t^2\). Since this tangent passes through \(C_1(-4, 0)\):
+\[
+t(0) = -4 + 2t^2 \implies t^2 = 2 \implies t = \pm\sqrt{2}.
+\]
+Thus, the points of tangency are \((4, 4\sqrt{2})\) and \((4, -4\sqrt{2})\). Without loss of generality, take \(A_1 = (4, 4\sqrt{2})\) and \(B_1 = (4, -4\sqrt{2})\).<br/>1. Length of \(OA_1\):
+\[
+OA_1 = \sqrt{4^2 + (4\sqrt{2})^2} = \sqrt{16 + 32} = \sqrt{48} = 4\sqrt{3}.
+\]
+2. Length of \(A_1B_1\):
+\[
+A_1B_1 = |4\sqrt{2} - (-4\sqrt{2})| = 8\sqrt{2}.
+\]
+3. Orthocenter of \(\triangle A_1B_1C_1\): Since \(A_1B_1\) is vertical (\(x = 4\)) and \(C_1(-4, 0)\) lies on the \(x\)-axis, the altitude from \(C_1\) to \(A_1B_1\) is the \(x\)-axis, \(y = 0\).<br/>The slope of \(B_1C_1\) is \(\frac{-4\sqrt{2} - 0}{4 - (-4)} = -\frac{\sqrt{2}}{2} = -\frac{1}{\sqrt{2}}\). Thus, the altitude from \(A_1(4, 4\sqrt{2})\) to \(B_1C_1\) has slope \(\sqrt{2}\), and its equation is:
+\[
+y - 4\sqrt{2} = \sqrt{2}(x - 4) \implies y = \sqrt{2}x.
+\]
+Intersecting \(y = 0\) and \(y = \sqrt{2}x\) gives the orthocenter \((0, 0)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The length of \(OA_1\) is \(4\sqrt{3}\), the length of \(A_1B_1\) is \(8\sqrt{2}\) (not \(16\)), and the orthocenter of \(\triangle A_1B_1C_1\) is \((0, 0)\). Thus, the true statements are that \(OA_1 = 4\sqrt{3}\) and the orthocenter of \(\triangle A_1B_1C_1\) is \((0, 0)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The length of the line segment \(OA_1\) is \(4\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The length of the line segment \(A_1B_1\) is \(16\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The orthocenter of the triangle \(A_1B_1C_1\) is \((0, 0)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The orthocenter of the triangle \(A_1B_1C_1\) is \((1, 0)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q08 - Value using additive and multiplicative functional equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f : \mathbb{R} \to \mathbb{R}\) be a function such that \(f(x + y) = f(x) + f(y)\) for all \(x, y \in \mathbb{R}\), and \(g : \mathbb{R} \to (0, \infty)\) be a function such that \(g(x + y) = g(x)g(y)\) for all \(x, y \in \mathbb{R}\). If</p>
+\[
+f\left(\frac{-3}{5}\right) = 12 \quad \text{and} \quad g\left(\frac{-1}{3}\right) = 2,
+\]
+<p>then the value of \(\left(f\left(\frac{1}{4}\right) + g(-2) - 8\right) g(0)\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x+y) = f(x) + f(y)\) for all \(x, y \in \mathbb{R}\) with \(f\left(-\frac{3}{5}\right) = 12\), and \(g(x+y) = g(x)g(y)\) for all \(x, y \in \mathbb{R}\) with \(g(x) &gt; 0\) and \(g\left(-\frac{1}{3}\right) = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>No continuity assumption is needed because all arguments evaluated (\(-\frac{3}{5}, \frac{1}{4}, -\frac{1}{3}, -2, 0\)) are rational numbers.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. From \(f(x + y) = f(x) + f(y)\), it follows that \(f(qx) = qf(x)\) for every \(q \in \mathbb{Q}\) and \(x \in \mathbb{R}\).<br/>2. From \(g(x + y) = g(x)g(y)\) and \(g(x) &gt; 0\), setting \(x = y = 0\) gives \(g(0) = [g(0)]^2 \implies g(0) = 1\), and for any integer \(n \in \mathbb{Z}\), \(g(nx) = [g(x)]^n\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(f\):
+\[
+f\left(-\frac{3}{5}\right) = -\frac{3}{5}f(1) = 12 \implies f(1) = -20.
+\]
+Hence:
+\[
+f\left(\frac{1}{4}\right) = \frac{1}{4}f(1) = \frac{-20}{4} = -5.
+\]
+For \(g\): since \(-2 = 6 \cdot \left(-\frac{1}{3}\right)\), we have:
+\[
+g(-2) = \left[g\left(-\frac{1}{3}\right)\right]^6 = 2^6 = 64.
+\]
+Also, \(g(0) = 1\).<br/>Substituting these values into the required expression:
+\[
+\left(f\left(\frac{1}{4}\right) + g(-2) - 8\right) g(0) = (-5 + 64 - 8) \times 1 = 51.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All values are non-negative integers at the final step. The value is \(51\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>51</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q09 - Total balls in bag using conditional probability</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A bag contains \(N\) balls out of which \(3\) balls are white, \(6\) balls are green, and the remaining balls are blue. Assume that the balls are identical otherwise. Three balls are drawn randomly one after the other without replacement. For \(i = 1, 2, 3\), let \(W_i\), \(G_i\), and \(B_i\) denote the events that the ball drawn in the \(i^{\text{th}}\) draw is a white ball, green ball, and blue ball, respectively. If the probability</p>
+\[
+P(W_1 \cap G_2 \cap B_3) = \frac{2}{5N} \quad \text{and the conditional probability} \quad P(B_3 \mid W_1 \cap G_2) = \frac{2}{9},
+\]
+<p>then \(N\) equals ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total balls = \(N\), consisting of \(3\) white, \(6\) green, and \(N - 9\) blue balls. Three balls are drawn sequentially without replacement. We are given \(P(W_1 \cap G_2 \cap B_3) = \frac{2}{5N}\) and \(P(B_3 \mid W_1 \cap G_2) = \frac{2}{9}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since a blue ball can be drawn after one white and one green ball, \(N - 9 \geq 1\), so \(N \geq 10\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the multiplication rule of probability without replacement, after drawing \(1\) white and \(1\) green ball, \(N - 2\) balls remain, of which \(N - 9\) are blue.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the conditional probability condition:
+\[
+P(B_3 \mid W_1 \cap G_2) = \frac{N - 9}{N - 2} = \frac{2}{9}.
+\]
+Cross-multiplying gives:
+\[
+9(N - 9) = 2(N - 2) \implies 9N - 81 = 2N - 4 \implies 7N = 77 \implies N = 11.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verify the first condition with \(N = 11\) (so there are \(11 - 9 = 2\) blue balls):
+\[
+P(W_1 \cap G_2 \cap B_3) = \frac{3}{11} \times \frac{6}{10} \times \frac{2}{9} = \frac{36}{990} = \frac{2}{55} = \frac{2}{5 \times 11}.
+\]
+Both conditions are satisfied. Thus, \(N = 11\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>11</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q10 - Number of real solutions of polynomial exponential equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the function \(f : \mathbb{R} \to \mathbb{R}\) be defined by</p>
+\[
+f(x) = \frac{\sin x}{e^{\pi x}} \frac{(x^{2023} + 2024x + 2025)}{(x^2 - x + 3)} + \frac{2}{e^{\pi x}} \frac{(x^{2023} + 2024x + 2025)}{(x^2 - x + 3)}.
+\]
+<p>Then the number of solutions of \(f(x) = 0\) in \(\mathbb{R}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f : \mathbb{R} \to \mathbb{R}\) is given by \(f(x) = \frac{(\sin x + 2)(x^{2023} + 2024x + 2025)}{e^{\pi x}(x^2 - x + 3)}\). We need the number of real solutions to \(f(x) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We analyze the sign and behavior of each factor on \(\mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For all \(x \in \mathbb{R}\), \(-1 \leq \sin x \leq 1\) and \(e^{\pi x} &gt; 0\).<br/>2. A differentiable function with \(P'(x) &gt; 0\) for all \(x \in \mathbb{R}\) is strictly increasing and can have at most one real root.<br/>3. Every odd-degree polynomial with real coefficients has at least one real root by the Intermediate Value Theorem.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring \(f(x)\) gives:
+\[
+f(x) = \frac{(\sin x + 2)(x^{2023} + 2024x + 2025)}{e^{\pi x}(x^2 - x + 3)}.
+\]
+Observe each factor:<br/>- \(e^{\pi x} &gt; 0\) for all \(x \in \mathbb{R}\).<br/>- \(x^2 - x + 3 = \left(x - \frac{1}{2}\right)^2 + \frac{11}{4} &gt; 0\) for all \(x \in \mathbb{R}\).<br/>- \(\sin x + 2 \geq -1 + 2 = 1 &gt; 0\) for all \(x \in \mathbb{R}\).<br/>Hence, \(f(x) = 0\) if and only if \(P(x) = x^{2023} + 2024x + 2025 = 0\).<br/>Differentiating \(P(x)\):
+\[
+P'(x) = 2023x^{2022} + 2024 \geq 2024 &gt; 0 \quad \text{for all } x \in \mathbb{R}.
+\]
+Therefore, \(P(x)\) is strictly increasing on \(\mathbb{R}\). Moreover, since \(P(x)\) has odd degree \(2023\), \(\lim_{x \to -\infty} P(x) = -\infty\) and \(\lim_{x \to +\infty} P(x) = +\infty\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>By the Intermediate Value Theorem and strict monotonicity, \(P(x) = 0\) has a unique real root. Thus, the number of solutions of \(f(x) = 0\) in \(\mathbb{R}\) is \(1\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q11 - Coefficient of cross product in vector combination</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{p} = 2\hat{i} + \hat{j} + 3\hat{k}\) and \(\vec{q} = \hat{i} - \hat{j} + \hat{k}\). If for some real numbers \(\alpha\), \(\beta\), and \(\gamma\), we have</p>
+\[
+15\hat{i} + 10\hat{j} + 6\hat{k} = \alpha(2\vec{p} + \vec{q}) + \beta(\vec{p} - 2\vec{q}) + \gamma(\vec{p} \times \vec{q}),
+\]
+<p>then the value of \(\gamma\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{p} = 2\hat{i} + \hat{j} + 3\hat{k}\), \(\vec{q} = \hat{i} - \hat{j} + \hat{k}\), and the vector equation \(\vec{r} = 15\hat{i} + 10\hat{j} + 6\hat{k} = \alpha(2\vec{p} + \vec{q}) + \beta(\vec{p} - 2\vec{q}) + \gamma(\vec{p} \times \vec{q})\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard right-handed orthonormal basis \(\{\hat{i}, \hat{j}, \hat{k}\}\) in \(\mathbb{R}^3\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The cross product \(\vec{p} \times \vec{q}\) is orthogonal to both \(\vec{p}\) and \(\vec{q}\), so \(\vec{p} \cdot (\vec{p} \times \vec{q}) = 0\) and \(\vec{q} \cdot (\vec{p} \times \vec{q}) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, compute \(\vec{p} \times \vec{q}\):
+\[
+\vec{p} \times \vec{q} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ 2 & 1 & 3 \\ 1 & -1 & 1 \end{vmatrix} = (1 - (-3))\hat{i} - (2 - 3)\hat{j} + (-2 - 1)\hat{k} = 4\hat{i} + \hat{j} - 3\hat{k}.
+\]
+Take the dot product of both sides of the given vector equation with \(\vec{p} \times \vec{q}\). Since \(\vec{p} \times \vec{q}\) is perpendicular to both \(2\vec{p} + \vec{q}\) and \(\vec{p} - 2\vec{q}\), the terms involving \(\alpha\) and \(\beta\) vanish:
+\[
+(15\hat{i} + 10\hat{j} + 6\hat{k}) \cdot (\vec{p} \times \vec{q}) = \gamma |\vec{p} \times \vec{q}|^2.
+\]
+Compute the left-hand side:
+\[
+(15\hat{i} + 10\hat{j} + 6\hat{k}) \cdot (4\hat{i} + \hat{j} - 3\hat{k}) = 15(4) + 10(1) + 6(-3) = 60 + 10 - 18 = 52.
+\]
+Compute \(|\vec{p} \times \vec{q}|^2\):
+\[
+|\vec{p} \times \vec{q}|^2 = 4^2 + 1^2 + (-3)^2 = 16 + 1 + 9 = 26.
+\]
+Therefore:
+\[
+52 = 26\gamma \implies \gamma = 2.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(|\vec{p} \times \vec{q}|^2 = 26 \neq 0\), \(\gamma\) is uniquely determined. Thus, \(\gamma = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

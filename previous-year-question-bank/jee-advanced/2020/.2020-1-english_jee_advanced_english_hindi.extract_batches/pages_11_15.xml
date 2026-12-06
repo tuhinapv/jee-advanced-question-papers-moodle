@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_NUMERICAL_Q18 - Electric flux ratio for charged disc</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular disc of radius \(R\) carries surface charge density \(\sigma(r) = \sigma_0 \left(1 - \frac{r}{R}\right)\), where \(\sigma_0\) is a constant and \(r\) is the distance from the center of the disc. Electric flux through a large spherical surface that encloses the charged disc completely is \(\phi_0\). Electric flux through another spherical surface of radius \(\frac{R}{4}\) and concentric with the disc is \(\phi\). Then the ratio \(\frac{\phi_0}{\phi}\) is__________.</p><hr/><p>\(R\) त्रिज्या की एक वृत्ताकार चकती पर पृष्ठीय आवेश घनत्व \(\sigma(r) = \sigma_0 \left(1 - \frac{r}{R}\right)\) है, जहाँ \(\sigma_0\) एक नियतांक है और \(r\) चकती के केंद्र से दूरी है। आवेशित चकती को पूर्णतः घेरने वाले एक बड़े गोलाकार पृष्ठ से गुजरने वाला विद्युत फ्लक्स \(\phi_0\) है। चकती के संकेंद्रित \(\frac{R}{4}\) त्रिज्या के एक अन्य गोलाकार पृष्ठ से गुजरने वाला विद्युत फ्लक्स \(\phi\) है। तब अनुपात \(\frac{\phi_0}{\phi}\) __________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A circular disc of radius \(R\) has radially varying surface charge density \(\sigma(r) = \sigma_0 \left(1 - \frac{r}{R}\right)\). The electric flux through a spherical surface enclosing the entire disc is \(\phi_0\), and through a concentric sphere of radius \(\frac{R}{4}\) is \(\phi\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take \(\sigma_0 &gt; 0\). The concentric sphere of radius \(\frac{R}{4}\) encloses the portion of the disc from \(r = 0\) to \(r = \frac{R}{4}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law, the electric flux through a closed surface is \(\Phi = \frac{q_{\text{enc}}}{\varepsilon_0}\). For an annular ring of radius \(r\) and width \(dr\), the charge is \(dq = \sigma(r) \cdot 2\pi r\,dr\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Total charge on the disc (\(0 \le r \le R\)):<br/>\[Q_0 = \int_0^R \sigma_0 \left(1 - \frac{r}{R}\right) 2\pi r\,dr = 2\pi \sigma_0 \left[\frac{r^2}{2} - \frac{r^3}{3R}\right]_0^R = 2\pi \sigma_0 \left(\frac{R^2}{2} - \frac{R^2}{3}\right) = \frac{\pi \sigma_0 R^2}{3}\]<br/>Hence, \(\phi_0 = \frac{Q_0}{\varepsilon_0} = \frac{\pi \sigma_0 R^2}{3\varepsilon_0}\).<br/>2. Charge enclosed by the concentric sphere of radius \(\frac{R}{4}\) (\(0 \le r \le \frac{R}{4}\)):<br/>\[Q = \int_0^{R/4} \sigma_0 \left(1 - \frac{r}{R}\right) 2\pi r\,dr = 2\pi \sigma_0 \left[\frac{r^2}{2} - \frac{r^3}{3R}\right]_0^{R/4}\]<br/>\[Q = 2\pi \sigma_0 R^2 \left(\frac{1}{32} - \frac{1}{192}\right) = 2\pi \sigma_0 R^2 \left(\frac{6 - 1}{192}\right) = \frac{5\pi \sigma_0 R^2}{96}\]<br/>Hence, \(\phi = \frac{Q}{\varepsilon_0} = \frac{5\pi \sigma_0 R^2}{96\varepsilon_0}\).<br/>3. Ratio of the fluxes:<br/>\[\frac{\phi_0}{\phi} = \frac{Q_0}{Q} = \frac{1/3}{5/96} = \frac{96}{15} = \frac{32}{5} = 6.4\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(Q &lt; Q_0\), we expect \(\frac{\phi_0}{\phi} &gt; 1\). The exact ratio is \(\frac{32}{5} = 6.40\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(R\) त्रिज्या की वृत्ताकार चकती पर त्रिज्यतः परिवर्ती पृष्ठीय आवेश घनत्व \(\sigma(r) = \sigma_0 \left(1 - \frac{r}{R}\right)\) है। संपूर्ण चकती को घेरने वाले गोलाकार पृष्ठ से गुजरने वाला फ्लक्स \(\phi_0\) है, और \(\frac{R}{4}\) त्रिज्या के संकेंद्रित गोले से गुजरने वाला फ्लक्स \(\phi\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\sigma_0 &gt; 0\) लें। \(\frac{R}{4}\) त्रिज्या का संकेंद्रित गोला चकती के \(r = 0\) से \(r = \frac{R}{4}\) तक के भाग को परिबद्ध करता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गॉस के नियम के अनुसार, किसी बंद पृष्ठ से गुजरने वाला विद्युत फ्लक्स \(\Phi = \frac{q_{\text{enc}}}{\varepsilon_0}\) होता है। \(r\) त्रिज्या और \(dr\) चौड़ाई के वलय पर आवेश \(dq = \sigma(r) \cdot 2\pi r\,dr\) है।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>1. चकती पर कुल आवेश (\(0 \le r \le R\)):<br/>\[Q_0 = \int_0^R \sigma_0 \left(1 - \frac{r}{R}\right) 2\pi r\,dr = 2\pi \sigma_0 \left[\frac{r^2}{2} - \frac{r^3}{3R}\right]_0^R = \frac{\pi \sigma_0 R^2}{3}\]<br/>अतः \(\phi_0 = \frac{Q_0}{\varepsilon_0} = \frac{\pi \sigma_0 R^2}{3\varepsilon_0}\)।<br/>2. \(\frac{R}{4}\) त्रिज्या के संकेंद्रित गोले द्वारा परिबद्ध आवेश (\(0 \le r \le \frac{R}{4}\)):<br/>\[Q = \int_0^{R/4} \sigma_0 \left(1 - \frac{r}{R}\right) 2\pi r\,dr = 2\pi \sigma_0 \left[\frac{r^2}{2} - \frac{r^3}{3R}\right]_0^{R/4}\]<br/>\[Q = 2\pi \sigma_0 R^2 \left(\frac{1}{32} - \frac{1}{192}\right) = \frac{5\pi \sigma_0 R^2}{96}\]<br/>अतः \(\phi = \frac{Q}{\varepsilon_0} = \frac{5\pi \sigma_0 R^2}{96\varepsilon_0}\)।<br/>3. फ्लक्स का अनुपात:<br/>\[\frac{\phi_0}{\phi} = \frac{Q_0}{Q} = \frac{1/3}{5/96} = \frac{96}{15} = \frac{32}{5} = 6.4\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(Q &lt; Q_0\), इसलिए \(\frac{\phi_0}{\phi} &gt; 1\) होना चाहिए। सटीक अनुपात \(\frac{32}{5} = 6.40\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_MCQ_Q01 - Ratio of speeds for symmetric distribution</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the distribution of molecular speeds of a gas is as per the figure shown below, then the ratio of the most probable, the average, and the root mean square speeds, respectively, is</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Symmetric distribution curve of fraction of molecules versus speed" /></p><hr/><p>यदि किसी गैस की आणविक चालों का वितरण नीचे दिखाए गए चित्र के अनुसार है, तो क्रमशः प्रायिकतम चाल, औसत चाल और वर्ग माध्य मूल चाल का अनुपात है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The given graph shows a symmetric bell-shaped distribution of the fraction of molecules versus molecular speed \(v\).</p><p><strong>Step 2: Evaluation</strong><br/>For any symmetric distribution, the mode (most probable speed, \(v_{\text{mp}}\), corresponding to the peak of the curve) coincides with the mean (average speed, \(v_{\text{avg}}\)). Therefore, \(v_{\text{mp}} = v_{\text{avg}}\), so their ratio is \(1 : 1\).</p><p><strong>Step 3: Application</strong><br/>For any distribution with non-zero spread (variance \(\sigma^2 &gt; 0\)), the variance satisfies \(\langle v^2 \rangle - \langle v \rangle^2 &gt; 0\), which implies \(v_{\text{rms}} = \sqrt{\langle v^2 \rangle} &gt; \langle v \rangle = v_{\text{avg}}\). Thus, the root mean square speed must be strictly greater than both the most probable and average speeds.</p><p><strong>Step 4: Final Conclusion</strong><br/>Among the available ratios, the only one satisfying \(v_{\text{mp}} = v_{\text{avg}} &lt; v_{\text{rms}}\) is \(1 : 1 : 1.224\).</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>दिया गया ग्राफ आणविक चाल \(v\) के विरुद्ध अणुओं के अंश का एक सममित घंटी के आकार का वितरण दर्शाता है।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>किसी भी सममित वितरण के लिए, बहुलक (प्रायिकतम चाल, \(v_{\text{mp}}\), जो वक्र के शिखर के संगत है) माध्य (औसत चाल, \(v_{\text{avg}}\)) के संपाती होता है। अतः \(v_{\text{mp}} = v_{\text{avg}}\), जिससे उनका अनुपात \(1 : 1\) होता है।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>अशून्य प्रसार (प्रसरण \(\sigma^2 &gt; 0\)) वाले किसी भी वितरण के लिए, \(\langle v^2 \rangle - \langle v \rangle^2 &gt; 0\) होता है, जिसका अर्थ है कि \(v_{\text{rms}} = \sqrt{\langle v^2 \rangle} &gt; \langle v \rangle = v_{\text{avg}}\)। अतः वर्ग माध्य मूल चाल, प्रायिकतम और औसत चाल दोनों से अधिक होनी चाहिए।</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>\(v_{\text{mp}} = v_{\text{avg}} &lt; v_{\text{rms}}\) को संतुष्ट करने वाला अनुपात \(1 : 1 : 1.224\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1 : 1 : 1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>1 : 1 : 1.224</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1 : 1.128 : 1.224</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>1 : 1.128 : 1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_MCQ_Q02 - Oxygen liberation upon hydrolysis of oxides</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following liberates \(\text{O}_2\) upon hydrolysis?</p><hr/><p>निम्नलिखित में से कौन जल-अपघटन पर \(\text{O}_2\) मुक्त करता है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Alkali metal peroxides (\(\text{M}_2\text{O}_2\)) and superoxides (\(\text{MO}_2\)) react with water differently upon hydrolysis depending on the oxidation state of oxygen.</p><p><strong>Step 2: Evaluation</strong><br/>1. Peroxides such as \(\text{Na}_2\text{O}_2\) and \(\text{Li}_2\text{O}_2\) hydrolyze to form metal hydroxides and hydrogen peroxide without liberating \(\text{O}_2\):<br/>\[\text{Na}_2\text{O}_2 + 2\text{H}_2\text{O} \rightarrow 2\text{NaOH} + \text{H}_2\text{O}_2\]<br/>\[\text{Li}_2\text{O}_2 + 2\text{H}_2\text{O} \rightarrow 2\text{LiOH} + \text{H}_2\text{O}_2\]<br/>2. \(\text{Pb}_3\text{O}_4\) is a mixed oxide (\(2\text{PbO} \cdot \text{PbO}_2\)) and is insoluble in water; it does not undergo hydrolysis to liberate \(\text{O}_2\).<br/>3. Potassium superoxide (\(\text{KO}_2\)) contains the superoxide ion (\(\text{O}_2^-\)), which disproportionates upon hydrolysis to yield \(\text{KOH}\), \(\text{H}_2\text{O}_2\), and \(\text{O}_2\):</p><p><strong>Step 3: Application</strong><br/>\[2\text{KO}_2 + 2\text{H}_2\text{O} \rightarrow 2\text{KOH} + \text{H}_2\text{O}_2 + \text{O}_2\uparrow\]</p><p><strong>Step 4: Final Conclusion</strong><br/>Potassium superoxide (\(\text{KO}_2\)) liberates \(\text{O}_2\) upon hydrolysis.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>क्षार धातु के परॉक्साइड (\(\text{M}_2\text{O}_2\)) और सुपरऑक्साइड (\(\text{MO}_2\)) ऑक्सीजन की ऑक्सीकरण अवस्था के आधार पर जल-अपघटन पर भिन्न-भिन्न प्रकार से अभिक्रिया करते हैं।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>1. \(\text{Na}_2\text{O}_2\) और \(\text{Li}_2\text{O}_2\) जैसे परॉक्साइड जल-अपघटन पर \(\text{O}_2\) मुक्त किए बिना धातु हाइड्रॉक्साइड और हाइड्रोजन परॉक्साइड बनाते हैं:<br/>\[\text{Na}_2\text{O}_2 + 2\text{H}_2\text{O} \rightarrow 2\text{NaOH} + \text{H}_2\text{O}_2\]<br/>\[\text{Li}_2\text{O}_2 + 2\text{H}_2\text{O} \rightarrow 2\text{LiOH} + \text{H}_2\text{O}_2\]<br/>2. \(\text{Pb}_3\text{O}_4\) एक मिश्रित ऑक्साइड (\(2\text{PbO} \cdot \text{PbO}_2\)) है और जल में अघुलनशील है; यह जल-अपघटन द्वारा \(\text{O}_2\) मुक्त नहीं करता।<br/>3. पोटैशियम सुपरऑक्साइड (\(\text{KO}_2\)) में सुपरऑक्साइड आयन (\(\text{O}_2^-\)) होता है, जो जल-अपघटन पर असमानुपातन द्वारा \(\text{KOH}\), \(\text{H}_2\text{O}_2\) और \(\text{O}_2\) देता है:</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>\[2\text{KO}_2 + 2\text{H}_2\text{O} \rightarrow 2\text{KOH} + \text{H}_2\text{O}_2 + \text{O}_2\uparrow\]</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>पोटैशियम सुपरऑक्साइड (\(\text{KO}_2\)) जल-अपघटन पर \(\text{O}_2\) मुक्त करता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Pb}_3\text{O}_4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{KO}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Na}_2\text{O}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Li}_2\text{O}_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_MCQ_Q03 - Qualitative analysis of metal nitrates with NaCl</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A colorless aqueous solution contains nitrates of two metals, \(X\) and \(Y\). When it was added to an aqueous solution of \(\text{NaCl}\), a white precipitate was formed. This precipitate was found to be partly soluble in hot water to give a residue \(P\) and a solution \(Q\). The residue \(P\) was soluble in aq. \(\text{NH}_3\) and also in excess sodium thiosulfate. The hot solution \(Q\) gave a yellow precipitate with \(\text{KI}\). The metals \(X\) and \(Y\), respectively, are</p><hr/><p>एक रंगहीन जलीय विलयन में दो धातुओं \(X\) और \(Y\) के नाइट्रेट हैं। जब इसे \(\text{NaCl}\) के जलीय विलयन में मिलाया गया, तो एक श्वेत अवक्षेप प्राप्त हुआ। यह अवक्षेप गर्म जल में आंशिक रूप से विलेय पाया गया, जिससे एक अवशेष \(P\) और एक विलयन \(Q\) प्राप्त हुआ। अवशेष \(P\) जलीय \(\text{NH}_3\) में तथा सोडियम थायोसल्फेट के आधिक्य में भी विलेय था। गर्म विलयन \(Q\) ने \(\text{KI}\) के साथ एक पीला अवक्षेप दिया। धातुएँ \(X\) और \(Y\) क्रमशः हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Group I cations (\(\text{Ag}^+\), \(\text{Pb}^{2+}\), \(\text{Hg}_2^{2+}\)) form insoluble chloride precipitates with \(\text{NaCl}\). Their chlorides are distinguished by solubility in hot water, aqueous ammonia, sodium thiosulfate, and reaction with \(\text{KI}\).</p><p><strong>Step 2: Evaluation</strong><br/>The white precipitate formed with \(\text{NaCl}\) is partly soluble in hot water, separating into an insoluble residue \(P\) and a hot aqueous solution \(Q\).<br/>- \(\text{AgCl}\) is insoluble in hot water (forming residue \(P\)), whereas \(\text{PbCl}_2\) is soluble in hot water (forming solution \(Q\)).<br/>- \(\text{Cd}^{2+}\) and \(\text{Zn}^{2+}\) chlorides are soluble in cold water and do not form a white precipitate with \(\text{NaCl}\).</p><p><strong>Step 3: Application</strong><br/>Confirmation of \(P\) as \(\text{AgCl}\):<br/>\[\text{AgCl} + 2\text{NH}_3(\text{aq}) \rightarrow [\text{Ag}(\text{NH}_3)_2]^+\text{Cl}^-\text{ (soluble)}\]<br/>\[\text{AgCl} + 2\text{Na}_2\text{S}_2\text{O}_3 \rightarrow \text{Na}_3[\text{Ag}(\text{S}_2\text{O}_3)_2] + \text{NaCl}\text{ (soluble)}\]<br/>Confirmation of \(Q\) as \(\text{PbCl}_2\):<br/>\[\text{PbCl}_2(\text{aq}) + 2\text{KI} \rightarrow \text{PbI}_2\downarrow\text{ (yellow)} + 2\text{KCl}\]</p><p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the metals \(X\) and \(Y\) are \(\text{Ag}\) and \(\text{Pb}\), respectively.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>समूह I के धनायन (\(\text{Ag}^+\), \(\text{Pb}^{2+}\), \(\text{Hg}_2^{2+}\)) \(\text{NaCl}\) के साथ अविलेय क्लोराइड अवक्षेप बनाते हैं। उनके क्लोराइड की पहचान गर्म जल, जलीय अमोनिया, सोडियम थायोसल्फेट में विलेयता तथा \(\text{KI}\) के साथ अभिक्रिया से की जाती है।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>\(\text{NaCl}\) के साथ बना श्वेत अवक्षेप गर्म जल में आंशिक रूप से विलेय होकर अविलेय अवशेष \(P\) और गर्म जलीय विलयन \(Q\) देता है।<br/>- \(\text{AgCl}\) गर्म जल में अविलेय है (अवशेष \(P\)), जबकि \(\text{PbCl}_2\) गर्म जल में विलेय है (विलयन \(Q\))।<br/>- \(\text{Cd}^{2+}\) और \(\text{Zn}^{2+}\) के क्लोराइड ठंडे जल में विलेय हैं और \(\text{NaCl}\) के साथ श्वेत अवक्षेप नहीं देते।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>\(P\) के \(\text{AgCl}\) होने की पुष्टि:<br/>\[\text{AgCl} + 2\text{NH}_3(\text{aq}) \rightarrow [\text{Ag}(\text{NH}_3)_2]^+\text{Cl}^-\text{ (विलेय)}\]<br/>\[\text{AgCl} + 2\text{Na}_2\text{S}_2\text{O}_3 \rightarrow \text{Na}_3[\text{Ag}(\text{S}_2\text{O}_3)_2] + \text{NaCl}\text{ (विलेय)}\]<br/>\(Q\) के \(\text{PbCl}_2\) होने की पुष्टि:<br/>\[\text{PbCl}_2(\text{aq}) + 2\text{KI} \rightarrow \text{PbI}_2\downarrow\text{ (पीला)} + 2\text{KCl}\]</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>अतः धातुएँ \(X\) और \(Y\) क्रमशः \(\text{Ag}\) और \(\text{Pb}\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Ag and Pb</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Ag and Cd</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Cd and Pb</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Cd and Zn</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_MCQ_Q04 - Identical molecules from Newman projections</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Newman projections P, Q, R and S are shown below:</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Newman projection P" /> P &nbsp;&nbsp; <img src="@@PLUGINFILE@@/img-18.jpeg" alt="Newman projection Q" /> Q &nbsp;&nbsp; <img src="@@PLUGINFILE@@/img-19.jpeg" alt="Newman projection R" /> R &nbsp;&nbsp; <img src="@@PLUGINFILE@@/img-20.jpeg" alt="Newman projection S" /> S</p><p>Which one of the following options represents identical molecules?</p><hr/><p>नीचे न्यूमैन प्रक्षेपण P, Q, R और S दिखाए गए हैं:</p><p>निम्नलिखित में से कौन-सा विकल्प समान अणुओं को निरूपित करता है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Two Newman projections represent identical molecules if they have the same constitutional connectivity (IUPAC name) and the same stereochemical configuration.</p><p><strong>Step 2: Evaluation</strong><br/>Determine the condensed structural formula and IUPAC name for each Newman projection:<br/>- **P**: The front carbon is bonded to two \(-\text{CH}_3\) groups and one \(-\text{C}_2\text{H}_5\) group, while the rear carbon is bonded to one \(-\text{OH}\) group and two \(-\text{CH}_3\) groups. This gives \((\text{CH}_3)_2\text{C}(\text{OH})-\text{C}(\text{CH}_3)_2(\text{C}_2\text{H}_5)\), which is 2,3,3-trimethylpentan-2-ol.<br/>- **Q**: The front carbon is bonded to \(-\text{C}(\text{OH})(\text{CH}_3)_2\), \(-\text{H}\), and \(-\text{C}_2\text{H}_5\), while the rear carbon is bonded to two \(-\text{H}\) atoms and one \(-\text{CH}_3\) group (forming a \(-\text{C}_2\text{H}_5\) group). This gives \((\text{CH}_3)_2\text{C}(\text{OH})-\text{CH}(\text{C}_2\text{H}_5)_2\), which is 3-ethyl-2-methylpentan-2-ol.<br/>- **R**: The front carbon is bonded to \(-\text{OH}\) and two \(-\text{CH}_3\) groups, while the rear carbon is bonded to \(-\text{H}\) and two \(-\text{C}_2\text{H}_5\) groups. This also gives \((\text{CH}_3)_2\text{C}(\text{OH})-\text{CH}(\text{C}_2\text{H}_5)_2\), which is 3-ethyl-2-methylpentan-2-ol.<br/>- **S**: The front carbon is a \(-\text{CH}_3\) group, and the rear carbon is bonded to \(-\text{C}_2\text{H}_5\), \(-\text{CH}(\text{CH}_3)_2\), and \(-\text{OH}\). This gives \(\text{CH}_3-\text{C}(\text{OH})(\text{C}_2\text{H}_5)-\text{CH}(\text{CH}_3)_2\), which is 2,3-dimethylpentan-3-ol.</p><p><strong>Step 3: Application</strong><br/>Because 3-ethyl-2-methylpentan-2-ol has no chiral center, Q and R represent the exact same molecule viewed along different \(\text{C}-\text{C}\) bonds.</p><p><strong>Step 4: Final Conclusion</strong><br/>Q and R represent identical molecules.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>दो न्यूमैन प्रक्षेपण समान अणुओं को निरूपित करते हैं यदि उनकी संरचनात्मक संयोजकता (IUPAC नाम) और त्रिविम रासायनिक विन्यास समान हों।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>प्रत्येक न्यूमैन प्रक्षेपण का संघनित संरचना सूत्र और IUPAC नाम ज्ञात करें:<br/>- **P**: अग्र कार्बन दो \(-\text{CH}_3\) समूहों और एक \(-\text{C}_2\text{H}_5\) समूह से जुड़ा है, जबकि पश्च कार्बन एक \(-\text{OH}\) और दो \(-\text{CH}_3\) समूहों से जुड़ा है। इससे \((\text{CH}_3)_2\text{C}(\text{OH})-\text{C}(\text{CH}_3)_2(\text{C}_2\text{H}_5)\) अर्थात 2,3,3-ट्राइमेथिलपेंटेन-2-ऑल प्राप्त होता है।<br/>- **Q**: अग्र कार्बन \(-\text{C}(\text{OH})(\text{CH}_3)_2\), \(-\text{H}\) और \(-\text{C}_2\text{H}_5\) से जुड़ा है, जबकि पश्च कार्बन दो \(-\text{H}\) परमाणुओं और एक \(-\text{CH}_3\) समूह (मिलकर \(-\text{C}_2\text{H}_5\)) से जुड़ा है। इससे \((\text{CH}_3)_2\text{C}(\text{OH})-\text{CH}(\text{C}_2\text{H}_5)_2\) अर्थात 3-एथिल-2-मेथिलपेंटेन-2-ऑल प्राप्त होता है।<br/>- **R**: अग्र कार्बन \(-\text{OH}\) और दो \(-\text{CH}_3\) समूहों से जुड़ा है, जबकि पश्च कार्बन \(-\text{H}\) और दो \(-\text{C}_2\text{H}_5\) समूहों से जुड़ा है। इससे भी \((\text{CH}_3)_2\text{C}(\text{OH})-\text{CH}(\text{C}_2\text{H}_5)_2\) अर्थात 3-एथिल-2-मेथिलपेंटेन-2-ऑल प्राप्त होता है।<br/>- **S**: अग्र कार्बन एक \(-\text{CH}_3\) समूह है, और पश्च कार्बन \(-\text{C}_2\text{H}_5\), \(-\text{CH}(\text{CH}_3)_2\) तथा \(-\text{OH}\) से जुड़ा है। इससे \(\text{CH}_3-\text{C}(\text{OH})(\text{C}_2\text{H}_5)-\text{CH}(\text{CH}_3)_2\) अर्थात 2,3-डाइमेथिलपेंटेन-3-ऑल प्राप्त होता है।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>चूँकि 3-एथिल-2-मेथिलपेंटेन-2-ऑल में कोई किरेल केंद्र नहीं है, इसलिए Q और R भिन्न \(\text{C}-\text{C}\) आबंधों के अनुदिश देखे गए एक ही अणु को निरूपित करते हैं।</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>Q और R समान अणुओं को निरूपित करते हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P and Q</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Q and S</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Q and R</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>R and S</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_MCQ_Q05 - IUPAC name 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which one of the following structures has the IUPAC name 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid?</p><hr/><p>निम्नलिखित में से किस संरचना का IUPAC नाम 3-एथाइनिल-2-हाइड्रॉक्सी-4-मेथिलहेक्स-3-ईन-5-आइनॉइक अम्ल है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to IUPAC nomenclature rules, the principal functional group (\(-\text{CO}_2\text{H}\)) receives position 1, and the longest continuous carbon chain containing both the principal functional group and the maximum number of multiple bonds (double and triple bonds) is selected as the parent chain.</p><p><strong>Step 2: Evaluation</strong><br/>From the name 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid:<br/>- C1 is the carboxylic acid carbon (\(-\text{CO}_2\text{H}\)).<br/>- C2 bears a hydroxy group (\(-\text{OH}\)).<br/>- C3 bears an ethynyl substituent (\(-\text{C}\equiv\text{CH}\)) and is doubly bonded to C4 (\(\text{C}3=\text{C}4\)).<br/>- C4 bears a methyl substituent (\(-\text{CH}_3\)) and continues to C5–C6 as an alkyne (\(-\text{C}\equiv\text{CH}\)).</p><p><strong>Step 3: Application</strong><br/>Inspecting the given structures, only the structure having \(-\text{CO}_2\text{H}\) at C1, \(-\text{CH}(\text{OH})-\) at C2, an ethynyl group at C3, a double bond between C3 and C4, a methyl group at C4, and a terminal triple bond at C5–C6 matches all these features.</p><p><strong>Step 4: Final Conclusion</strong><br/>The structure with C3-ethynyl, C4-methyl, and C5–C6 triple bond is the correct representation of 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>IUPAC नामकरण नियमों के अनुसार, मुख्य क्रियात्मक समूह (\(-\text{CO}_2\text{H}\)) को स्थान 1 दिया जाता है, और मुख्य क्रियात्मक समूह तथा अधिकतम बहु-आबंधों (द्वि-आबंध और त्रि-आबंध) को समाहित करने वाली सबसे लंबी सतत कार्बन शृंखला को जनक शृंखला के रूप में चुना जाता है।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>नाम 3-एथाइनिल-2-हाइड्रॉक्सी-4-मेथिलहेक्स-3-ईन-5-आइनॉइक अम्ल से:<br/>- C1 कार्बोक्सिलिक अम्ल कार्बन (\(-\text{CO}_2\text{H}\)) है।<br/>- C2 पर एक हाइड्रॉक्सी समूह (\(-\text{OH}\)) जुड़ा है।<br/>- C3 पर एक एथाइनिल प्रतिस्थापी (\(-\text{C}\equiv\text{CH}\)) जुड़ा है और यह C4 से द्वि-आबंध (\(\text{C}3=\text{C}4\)) द्वारा जुड़ा है।<br/>- C4 पर एक मेथिल प्रतिस्थापी (\(-\text{CH}_3\)) जुड़ा है और यह C5–C6 ऐल्काइन (\(-\text{C}\equiv\text{CH}\)) तक जाता है।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>दी गई संरचनाओं का निरीक्षण करने पर, केवल वही संरचना जिसमें C1 पर \(-\text{CO}_2\text{H}\), C2 पर \(-\text{CH}(\text{OH})-\), C3 पर एथाइनिल समूह, C3 और C4 के बीच द्वि-आबंध, C4 पर मेथिल समूह, तथा C5–C6 पर अंत्य त्रि-आबंध है, इन सभी शर्तों को पूरा करती है।</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>C3-एथाइनिल, C4-मेथिल और C5–C6 त्रि-आबंध वाली संरचना 3-एथाइनिल-2-हाइड्रॉक्सी-4-मेथिलहेक्स-3-ईन-5-आइनॉइक अम्ल का सही निरूपण है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="Structure A" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="Structure B" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="Structure C" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="Structure D" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_MCQ_Q06 - Stereochemical relationship of D-erythrose and isomers</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The Fischer projection of D-erythrose is shown below.</p><p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Fischer projection of D-erythrose" /><br/>D-Erythrose</p><p>D-Erythrose and its isomers are listed as P, Q, R, and S in Column-I. Choose the correct relationship of P, Q, R, and S with D-erythrose from Column II.</p><table><tr><th>Column-I</th><th>Column-II</th></tr><tr><td><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Isomer P" /></td><td>1. Diastereomer</td></tr><tr><td><img src="@@PLUGINFILE@@/img-27.jpeg" alt="Isomer Q" /></td><td>2. Identical</td></tr><tr><td><img src="@@PLUGINFILE@@/img-28.jpeg" alt="Isomer R" /></td><td>3. Enantiomer</td></tr><tr><td><img src="@@PLUGINFILE@@/img-29.jpeg" alt="Isomer S" /></td><td></td></tr></table><hr/><p>D-एरिथ्रोज का फिशर प्रक्षेपण नीचे दिखाया गया है।</p><p>D-एरिथ्रोज और इसके समावयवों को कॉलम-I में P, Q, R और S के रूप में सूचीबद्ध किया गया है। कॉलम-II से D-एरिथ्रोज के साथ P, Q, R और S का सही संबंध चुनिए।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Assigning \((R/S)\) absolute configurations at C2 and C3 of D-erythrose and each wedge-dash representation P, Q, R, S directly identifies whether each structure is identical, an enantiomer, or a diastereomer.</p><p><strong>Step 2: Evaluation</strong><br/>In D-erythrose (Fischer projection):<br/>- At C2: priorities are \(-\text{OH} &gt; -\text{CHO} &gt; -\text{CH}(\text{OH})\text{CH}_2\text{OH} &gt; -\text{H}\). Since \(1 \to 2 \to 3\) is counter-clockwise and \(-\text{H}\) is horizontal, C2 is \(2R\).<br/>- At C3: priorities are \(-\text{OH} &gt; -\text{CH}(\text{OH})\text{CHO} &gt; -\text{CH}_2\text{OH} &gt; -\text{H}\). Since \(1 \to 2 \to 3\) is clockwise and \(-\text{H}\) is horizontal, C3 is \(3R\).<br/>Thus, D-erythrose has the configuration \((2R, 3R)\).</p><p><strong>Step 3: Application</strong><br/>Now determine \((R/S)\) at C2 and C3 for each structure:<br/>- **P**: C2 is \(2R\) and C3 is \(3R\) \(\implies\) \((2R, 3R)\), which is **Identical** (2).<br/>- **Q**: C2 is \(2S\) and C3 is \(3R\) \(\implies\) \((2S, 3R)\), which is a **Diastereomer** (1).<br/>- **R**: C2 is \(2R\) and C3 is \(3S\) \(\implies\) \((2R, 3S)\), which is a **Diastereomer** (1).<br/>- **S**: C2 is \(2S\) and C3 is \(3S\) \(\implies\) \((2S, 3S)\), which is the **Enantiomer** (3).</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is P → 2, Q → 1, R → 1, S → 3.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>D-एरिथ्रोज और प्रत्येक वेज-डैश निरूपण P, Q, R, S के C2 और C3 पर \((R/S)\) निरपेक्ष विन्यास निर्धारित करने से सीधे पता चलता है कि प्रत्येक संरचना समान, प्रतिबिंब रूप (enantiomer) या अप्रतिबिंबी समावयवी (diastereomer) है।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>D-एरिथ्रोज (फिशर प्रक्षेपण) में:<br/>- C2 पर: प्राथमिकताएँ \(-\text{OH} &gt; -\text{CHO} &gt; -\text{CH}(\text{OH})\text{CH}_2\text{OH} &gt; -\text{H}\) हैं। चूँकि \(1 \to 2 \to 3\) वामावर्त है और \(-\text{H}\) क्षैतिज है, C2 का विन्यास \(2R\) है।<br/>- C3 पर: प्राथमिकताएँ \(-\text{OH} &gt; -\text{CH}(\text{OH})\text{CHO} &gt; -\text{CH}_2\text{OH} &gt; -\text{H}\) हैं। चूँकि \(1 \to 2 \to 3\) दक्षिणावर्त है और \(-\text{H}\) क्षैतिज है, C3 का विन्यास \(3R\) है।<br/>अतः D-एरिथ्रोज का विन्यास \((2R, 3R)\) है।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>अब प्रत्येक संरचना के C2 और C3 पर \((R/S)\) ज्ञात करें:<br/>- **P**: C2 का \(2R\) और C3 का \(3R\) \(\implies\) \((2R, 3R)\), जो **समान (Identical)** (2) है।<br/>- **Q**: C2 का \(2S\) और C3 का \(3R\) \(\implies\) \((2S, 3R)\), जो **अप्रतिबिंबी समावयवी (Diastereomer)** (1) है।<br/>- **R**: C2 का \(2R\) और C3 का \(3S\) \(\implies\) \((2R, 3S)\), जो **अप्रतिबिंबी समावयवी (Diastereomer)** (1) है।<br/>- **S**: C2 का \(2S\) और C3 का \(3S\) \(\implies\) \((2S, 3S)\), जो **प्रतिबिंब रूप (Enantiomer)** (3) है।</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>सही मिलान P → 2, Q → 1, R → 1, S → 3 है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P→2, Q→3, R→2, S→2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P→3, Q→1, R→1, S→2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P→2, Q→1, R→1, S→3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P→2, Q→3, R→3, S→1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION2_MULTICORRECT_Q07 - Thermodynamic work equation for van der Waals gas</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In thermodynamics, the \(P - V\) work done is given by</p><p>\[w = -\int dV \, P_{\text{ext}}.\]</p><p>For a system undergoing a particular process, the work done is,</p><p>\[w = -\int dV \left(\frac{RT}{V - b} - \frac{a}{V^2}\right).\]</p><p>This equation is applicable to a</p><hr/><p>ऊष्मागतिकी में, \(P - V\) कार्य को निम्न द्वारा दिया जाता है:</p><p>\[w = -\int dV \, P_{\text{ext}}\]</p><p>एक विशेष प्रक्रम से गुजरने वाले निकाय के लिए किया गया कार्य है,</p><p>\[w = -\int dV \left(\frac{RT}{V - b} - \frac{a}{V^2}\right)\]</p><p>यह समीकरण किस पर लागू होता है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For 1 mole of a real gas obeying the van der Waals equation of state, the internal pressure is given by:<br/>\[P = \frac{RT}{V - b} - \frac{a}{V^2}\]</p><p><strong>Step 2: Evaluation</strong><br/>In general, \(P - V\) work is defined as \(w = -\int P_{\text{ext}}\,dV\). When \(P_{\text{ext}}\) is replaced by \(\frac{RT}{V - b} - \frac{a}{V^2}\), two conditions are implied:<br/>1. The system satisfies the van der Waals equation of state.<br/>2. Throughout the process, \(P_{\text{ext}} = P_{\text{system}}\), meaning the process is **reversible**.</p><p><strong>Step 3: Application</strong><br/>Because \(w = -\int P\,dV\) holds for any reversible process of a van der Waals gas, the equation is valid whether the reversible process is isothermal (with constant \(T\)) or adiabatic (where \(T\) varies with \(V\)). In contrast, for an irreversible process at constant pressure, \(P_{\text{ext}}\) is constant and not equal to the varying internal pressure of the gas.</p><p><strong>Step 4: Final Conclusion</strong><br/>The given work equation is applicable to a system satisfying the van der Waals equation of state undergoing a reversible isothermal or a reversible adiabatic process.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>वैन डर वाल्स अवस्था समीकरण का पालन करने वाली 1 मोल वास्तविक गैस के लिए, आंतरिक दाब निम्न द्वारा दिया जाता है:<br/>\[P = \frac{RT}{V - b} - \frac{a}{V^2}\]</p><p><strong>चरण 2: मूल्यांकन</strong><br/>सामान्यतः \(P - V\) कार्य को \(w = -\int P_{\text{ext}}\,dV\) के रूप में परिभाषित किया जाता है। जब \(P_{\text{ext}}\) को \(\frac{RT}{V - b} - \frac{a}{V^2}\) से प्रतिस्थापित किया जाता है, तो दो शर्तें निहित होती हैं:<br/>1. निकाय वैन डर वाल्स अवस्था समीकरण को संतुष्ट करता है।<br/>2. संपूर्ण प्रक्रम के दौरान \(P_{\text{ext}} = P_{\text{system}}\) है, अर्थात प्रक्रम **उत्क्रमणीय (reversible)** है।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>चूँकि \(w = -\int P\,dV\) किसी वैन डर वाल्स गैस के किसी भी उत्क्रमणीय प्रक्रम के लिए लागू होता है, इसलिए यह समीकरण तब भी वैध है जब उत्क्रमणीय प्रक्रम समतापीय (नियत \(T\)) हो या रुद्धोष्म (जहाँ \(T\), \(V\) के साथ परिवर्तित होता है) हो। इसके विपरीत, नियत दाब पर अनुत्क्रमणीय प्रक्रम के लिए \(P_{\text{ext}}\) नियत होता है और गैस के परिवर्ती आंतरिक दाब के बराबर नहीं होता।</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>दिया गया कार्य समीकरण वैन डर वाल्स अवस्था समीकरण को संतुष्ट करने वाले निकाय के लिए उत्क्रमणीय समतापीय तथा उत्क्रमणीय रुद्धोष्म दोनों प्रक्रमों पर लागू होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>system that satisfies the van der Waals equation of state.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>process that is reversible and isothermal.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>process that is reversible and adiabatic.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>process that is irreversible and at constant pressure.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION2_MULTICORRECT_Q08 - Acidity and conjugate base stability of hydrocarbons</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>With respect to the compounds I-V, choose the correct statement(s).</p><p><img src="@@PLUGINFILE@@/img-30.jpeg" alt="Hydrocarbon compounds I to V" /></p><hr/><p>यौगिकों I-V के संदर्भ में, सही कथन/कथनों को चुनिए।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The acidity of a \(\text{C}-\text{H}\) bond increases with the stability of its conjugate base (carbanion), which is governed by aromaticity, resonance delocalization, hybridization (\(sp &gt; sp^2 &gt; sp^3\)), and inductive/mesomeric effects of substituents.</p><p><strong>Step 2: Evaluation</strong><br/>Identify the compounds and their conjugate bases:<br/>- **I** (triphenylmethane, \(pK_a \approx 31.5\)): Its conjugate base, the triphenylmethyl carbanion (\(\text{Ph}_3\text{C}^-\)), is stabilized by extensive resonance delocalization of the negative charge over all three phenyl rings.<br/>- **II** (benzene, \(pK_a \approx 43\)): Introducing an electron-withdrawing \(-\text{NO}_2\) group stabilizes the phenyl carbanion through \(-I\) and \(-M\) effects, increasing the acidity.<br/>- **III** (methane, \(pK_a \approx 50\)): Forms an unstabilized \(sp^3\) methyl carbanion.<br/>- **IV** (cyclopentadiene, \(pK_a \approx 16\)): Its conjugate base, the cyclopentadienyl anion (\(\text{C}_5\text{H}_5^-\)), is planar, cyclic, fully conjugated, and possesses \(6\pi\) electrons (satisfying Hückel's \(4n + 2\) rule), making it aromatic and exceptionally stable.<br/>- **V** (ethyne, \(pK_a \approx 25\)): Forms an \(sp\)-hybridized acetylide anion.</p><p><strong>Step 3: Application</strong><br/>Comparing the \(pK_a\) values gives the true acidity order:<br/>\[\mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{I} &gt; \mathbf{II} &gt; \mathbf{III}\]<br/>Therefore, the order \(\mathbf{I} &gt; \mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{II} &gt; \mathbf{III}\) is incorrect.</p><p><strong>Step 4: Final Conclusion</strong><br/>The acidity of compound I is due to delocalization in its conjugate base, the conjugate base of compound IV is aromatic, and compound II becomes more acidic with a \(-\text{NO}_2\) substituent.</p><hr/><p><strong>चरण 1: वैचारिक सिद्धांत</strong><br/>\(\text{C}-\text{H}\) आबंध की अम्लता उसके संयुग्मी क्षार (कार्बऋणायन) के स्थायित्व के साथ बढ़ती है, जो ऐरोमैटिकता, अनुनाद विस्थानीकरण, संकरण (\(sp &gt; sp^2 &gt; sp^3\)) तथा प्रतिस्थापियों के प्रेरणिक/मेसोमेरिक प्रभावों पर निर्भर करता है।</p><p><strong>चरण 2: मूल्यांकन</strong><br/>यौगिकों और उनके संयुग्मी क्षारों की पहचान करें:<br/>- **I** (ट्राइफेनिलमेथेन, \(pK_a \approx 31.5\)): इसका संयुग्मी क्षार, ट्राइफेनिलमेथिल कार्बऋणायन (\(\text{Ph}_3\text{C}^-\)), तीनों फेनिल वलयों में ऋणावेश के व्यापक अनुनाद विस्थानीकरण द्वारा स्थायी होता है।<br/>- **II** (बेंजीन, \(pK_a \approx 43\)): इलेक्ट्रॉन-आकर्षी \(-\text{NO}_2\) समूह जोड़ने पर \(-I\) और \(-M\) प्रभावों के कारण फेनिल कार्बऋणायन स्थायी होता है, जिससे अम्लता बढ़ जाती है।<br/>- **III** (मेथेन, \(pK_a \approx 50\)): यह अस्थायी \(sp^3\) मेथिल कार्बऋणायन बनाता है।<br/>- **IV** (साइक्लोपेंटाडाईन, \(pK_a \approx 16\)): इसका संयुग्मी क्षार, साइक्लोपेंटाडाईनाइल ऋणायन (\(\text{C}_5\text{H}_5^-\)), समतलीय, चक्रीय, पूर्णतः संयुग्मित है और इसमें \(6\pi\) इलेक्ट्रॉन (हकल के \(4n + 2\) नियम का पालन) हैं, जिससे यह ऐरोमैटिक और अत्यधिक स्थायी है।<br/>- **V** (एथाइन, \(pK_a \approx 25\)): यह \(sp\)-संकरित ऐसीटिलाइड ऋणायन बनाता है।</p><p><strong>चरण 3: अनुप्रयोग</strong><br/>\(pK_a\) मानों की तुलना करने पर अम्लता का वास्तविक क्रम प्राप्त होता है:<br/>\[\mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{I} &gt; \mathbf{II} &gt; \mathbf{III}\]<br/>अतः क्रम \(\mathbf{I} &gt; \mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{II} &gt; \mathbf{III}\) असत्य है।</p><p><strong>चरण 4: अंतिम निष्कर्ष</strong><br/>यौगिक I की अम्लता उसके संयुग्मी क्षार में विस्थानीकरण के कारण है, यौगिक IV का संयुग्मी क्षार ऐरोमैटिक है, तथा \(-\text{NO}_2\) प्रतिस्थापी होने पर यौगिक II अधिक अम्लीय हो जाता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The acidity of compound I is due to delocalization in the conjugate base.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The conjugate base of compound IV is aromatic.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Compound II becomes more acidic, when it has a \(-\text{NO}_2\) substituent.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The acidity of compounds follows the order \(\mathbf{I} &gt; \mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{II} &gt; \mathbf{III}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

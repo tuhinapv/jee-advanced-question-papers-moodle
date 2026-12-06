@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2020_SECTION3_Q18 - Ratio of electric fluxes through concentric spheres</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A circular disc of radius \(R\) carries surface charge density \(\sigma(r) = \sigma_0 \left(1 - \frac{r}{R}\right)\), where \(\sigma_0\) is a constant and \(r\) is the distance from the center of the disc. Electric flux through a large spherical surface that encloses the charged disc completely is \(\phi_0\). Electric flux through another spherical surface of radius \(\frac{R}{4}\) and concentric with the disc is \(\phi\). Then the ratio \(\frac{\phi_0}{\phi}\) is__________.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the circular disc = \(R\). Surface charge density \(\sigma(r) = \sigma_0 \left(1 - \frac{r}{R}\right)\) for \(0 \le r \le R\). Electric flux through a large spherical surface enclosing the entire disc = \(\phi_0\). Electric flux through a concentric spherical surface of radius \(\frac{R}{4}\) = \(\phi\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The disc lies in a plane passing through the center of both concentric spherical surfaces, so the smaller sphere of radius \(\frac{R}{4}\) encloses exactly the circular region \(0 \le r \le \frac{R}{4}\) of the disc.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law, the total electric flux through a closed surface equals \(\frac{q_{\text{enc}}}{\varepsilon_0}\). For an annular ring of radius \(r\) and width \(dr\), the charge is \(dq = \sigma(r)(2\pi r\, dr)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The charge enclosed within a radius \(a\) (\(0 \le a \le R\)) is:<br/>\[q(a) = \int_0^a \sigma_0 \left(1 - \frac{r}{R}\right) 2\pi r\, dr = 2\pi \sigma_0 \left[\frac{r^2}{2} - \frac{r^3}{3R}\right]_0^a = 2\pi \sigma_0 \left(\frac{a^2}{2} - \frac{a^3}{3R}\right)\]<br/>1. For the large sphere enclosing the entire disc (\(a = R\)):<br/>\[q_0 = 2\pi \sigma_0 \left(\frac{R^2}{2} - \frac{R^2}{3}\right) = \frac{\pi \sigma_0 R^2}{3}\]<br/>2. For the concentric sphere of radius \(a = \frac{R}{4}\):<br/>\[q = 2\pi \sigma_0 \left(\frac{(R/4)^2}{2} - \frac{(R/4)^3}{3R}\right) = 2\pi \sigma_0 R^2 \left(\frac{1}{32} - \frac{1}{192}\right) = 2\pi \sigma_0 R^2 \left(\frac{5}{192}\right) = \frac{5\pi \sigma_0 R^2}{96}\]<br/>3. Taking the ratio of fluxes:<br/>\[\frac{\phi_0}{\phi} = \frac{q_0}{q} = \frac{\pi \sigma_0 R^2 / 3}{5\pi \sigma_0 R^2 / 96} = \frac{96}{15} = \frac{32}{5} = 6.40\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since the smaller sphere encloses only a fraction of the total charge, \(\phi_0 / \phi &gt; 1\). Thus, the ratio \(\frac{\phi_0}{\phi}\) is \(6.40\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.40</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_Q01 - Ratio of speeds for symmetric molecular speed distribution</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If the distribution of molecular speeds of a gas is as per the figure shown below, then the ratio of the most probable, the average, and the root mean square speeds, respectively, is</p><p><img src="@@PLUGINFILE@@/img-16.jpeg" alt="Symmetric bell-shaped graph of fraction of molecules versus molecular speed" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For any continuous speed distribution \(f(v)\), the most probable speed \(v_{\text{mp}}\) is the speed at which \(f(v)\) attains its maximum, the average speed is \(v_{\text{avg}} = \langle v \rangle\), and the root mean square speed is \(v_{\text{rms}} = \sqrt{\langle v^2 \rangle}\).</p><p><strong>Step 2: Evaluation</strong><br/>The given graph of fraction of molecules versus speed is a symmetric bell-shaped curve centered about its peak. Because the distribution is symmetric about the peak speed, the mean (average) speed coincides with the mode (most probable) speed: \(v_{\text{mp}} = v_{\text{avg}}\), giving a ratio of \(1 : 1\) for the first two speeds.</p><p><strong>Step 3: Application</strong><br/>Since the distribution has a nonzero spread (variance \(\sigma^2 = \langle v^2 \rangle - \langle v \rangle^2 &gt; 0\)), we have \(\langle v^2 \rangle &gt; \langle v \rangle^2\), which implies \(v_{\text{rms}} &gt; v_{\text{avg}}\). Specifically, for this symmetric distribution, the ratio is \(1 : 1 : 1.224\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The ratio of the most probable, the average, and the root mean square speeds, respectively, is \(1 : 1 : 1.224\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1 : 1 : 1\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(1 : 1 : 1.224\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1 : 1.128 : 1.224\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1 : 1.128 : 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_Q02 - Hydrolysis of potassium superoxide liberating oxygen</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which of the following liberates \(\text{O}_2\) upon hydrolysis?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Alkali metal peroxides (\(\text{M}_2\text{O}_2\)) react with water to form metal hydroxides and hydrogen peroxide (\(\text{H}_2\text{O}_2\)) without evolving \(\text{O}_2\). Alkali metal superoxides (\(\text{MO}_2\)) undergo disproportionation upon hydrolysis to produce metal hydroxide, hydrogen peroxide, and oxygen gas (\(\text{O}_2\)).</p><p><strong>Step 2: Evaluation</strong><br/>- \(\text{Pb}_3\text{O}_4\) is a mixed oxide (\(2\text{PbO}\cdot\text{PbO}_2\)) that is insoluble in water and does not liberate \(\text{O}_2\) on hydrolysis.<br/>- \(\text{Na}_2\text{O}_2\) and \(\text{Li}_2\text{O}_2\) are peroxides that hydrolyze according to \(\text{M}_2\text{O}_2 + 2\text{H}_2\text{O} \to 2\text{MOH} + \text{H}_2\text{O}_2\).<br/>- \(\text{KO}_2\) is potassium superoxide, containing the superoxide ion \(\text{O}_2^-\).</p><p><strong>Step 3: Application</strong><br/>Upon hydrolysis, potassium superoxide reacts with water as follows:<br/>\[2\text{KO}_2 + 2\text{H}_2\text{O} \to 2\text{KOH} + \text{H}_2\text{O}_2 + \text{O}_2\uparrow\]</p><p><strong>Step 4: Final Conclusion</strong><br/>Among the given oxides, \(\text{KO}_2\) liberates \(\text{O}_2\) upon hydrolysis.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Pb}_3\text{O}_4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{KO}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Na}_2\text{O}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Li}_2\text{O}_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_Q03 - Qualitative analysis of silver and lead nitrates</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A colorless aqueous solution contains nitrates of two metals, X and Y. When it was added to an aqueous solution of \(\text{NaCl}\), a white precipitate was formed. This precipitate was found to be partly soluble in hot water to give a residue P and a solution Q. The residue P was soluble in aq. \(\text{NH}_3\) and also in excess sodium thiosulfate. The hot solution Q gave a yellow precipitate with \(\text{KI}\). The metals X and Y, respectively, are</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In qualitative inorganic analysis, Group I cations (\(\text{Ag}^+\), \(\text{Pb}^{2+}\)) precipitate as insoluble white chlorides (\(\text{AgCl}\), \(\text{PbCl}_2\)) upon addition of chloride ions. \(\text{PbCl}_2\) is soluble in hot water, whereas \(\text{AgCl}\) is insoluble in hot water.</p><p><strong>Step 2: Evaluation</strong><br/>When the colorless nitrate solution is treated with \(\text{NaCl}\), a white precipitate of \(\text{AgCl}\) and \(\text{PbCl}_2\) forms. Boiling with water dissolves \(\text{PbCl}_2\) to give solution Q, leaving behind the insoluble white residue P (\(\text{AgCl}\)). (Note that \(\text{CdCl}_2\) and \(\text{ZnCl}_2\) are soluble even in cold water.)</p><p><strong>Step 3: Application</strong><br/>- Residue P (\(\text{AgCl}\)) dissolves in aqueous \(\text{NH}_3\) to form the soluble complex \([\text{Ag}(\text{NH}_3)_2]\text{Cl}\) and in excess sodium thiosulfate (\(\text{Na}_2\text{S}_2\text{O}_3\)) to form \(\text{Na}_3[\text{Ag}(\text{S}_2\text{O}_3)_2]\).<br/>- Hot solution Q (\(\text{PbCl}_2\)) reacts with \(\text{KI}\) to give a yellow precipitate of \(\text{PbI}_2\).</p><p><strong>Step 4: Final Conclusion</strong><br/>The metals X and Y, respectively, are \(\text{Ag}\) and \(\text{Pb}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{Ag}\) and \(\text{Pb}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Ag}\) and \(\text{Cd}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Cd}\) and \(\text{Pb}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Cd}\) and \(\text{Zn}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_Q04 - Identifying identical molecules from Newman projections</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Newman projections P, Q, R and S are shown below:</p><p><img src="@@PLUGINFILE@@/img-17.jpeg" alt="Newman projection P" /> P &nbsp;&nbsp; <img src="@@PLUGINFILE@@/img-18.jpeg" alt="Newman projection Q" /> Q &nbsp;&nbsp; <img src="@@PLUGINFILE@@/img-19.jpeg" alt="Newman projection R" /> R &nbsp;&nbsp; <img src="@@PLUGINFILE@@/img-20.jpeg" alt="Newman projection S" /> S</p><p>Which one of the following options represents identical molecules?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Two Newman projections represent identical molecules if they have the same connectivity (same IUPAC name) and the same stereochemical configuration at all stereocenters.</p><p><strong>Step 2: Evaluation</strong><br/>Converting each Newman projection into its condensed structural formula and IUPAC name:<br/>- Structure P: The front carbon is attached to two \(\text{CH}_3\) groups and one \(\text{C}_2\text{H}_5\) group, while the back carbon is attached to two \(\text{CH}_3\) groups and one \(\text{OH}\) group, giving \((\text{CH}_3)_2\text{C}(\text{OH})\text{-C}(\text{CH}_3)_2\text{C}_2\text{H}_5\), which is 2,3,3-trimethylpentan-2-ol.<br/>- Structure Q: The front carbon is attached to \(\text{H}\), \(\text{C}_2\text{H}_5\), and \(-\text{C}(\text{OH})(\text{CH}_3)_2\), while the back carbon is attached to two \(\text{H}\) atoms and one \(\text{CH}_3\) group (forming \(-\text{C}_2\text{H}_5\)). Thus Q is \((\text{C}_2\text{H}_5)_2\text{CH-C}(\text{OH})(\text{CH}_3)_2\), which is 3-ethyl-2-methylpentan-2-ol.<br/>- Structure R: The front carbon is attached to two \(\text{CH}_3\) groups and one \(\text{OH}\) group, while the back carbon is attached to \(\text{H}\) and two \(\text{C}_2\text{H}_5\) groups. Thus R is also \((\text{C}_2\text{H}_5)_2\text{CH-C}(\text{OH})(\text{CH}_3)_2\), which is 3-ethyl-2-methylpentan-2-ol.<br/>- Structure S: The front carbon is attached to \(\text{CH}_3\) and two \(\text{H}\) atoms (forming \(-\text{C}_2\text{H}_5\)), while the back carbon is attached to \(\text{OH}\), \(\text{C}_2\text{H}_5\), and \(-\text{CH}(\text{CH}_3)_2\). Thus S is 3-ethyl-2-methylpentan-3-ol.</p><p><strong>Step 3: Application</strong><br/>Both Q and R correspond to 3-ethyl-2-methylpentan-2-ol, which has no chiral center, so Q and R represent the exact same molecule viewed along different \(\text{C–C}\) bonds.</p><p><strong>Step 4: Final Conclusion</strong><br/>The pair Q and R represents identical molecules.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P and Q</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Q and S</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Q and R</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>R and S</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_Q05 - Structure matching given IUPAC name</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Which one of the following structures has the IUPAC name 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>According to IUPAC nomenclature rules, the principal functional group (\(-\text{CO}_2\text{H}\)) receives position 1, and the principal carbon chain must contain the principal functional group along with the maximum number of double and triple bonds.</p><p><strong>Step 2: Evaluation</strong><br/>Breaking down the name 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid:<br/>- C1: carboxylic acid carbon (\(-\text{CO}_2\text{H}\)).<br/>- C2: \(-\text{CH}(\text{OH})-\) (2-hydroxy).<br/>- C3: doubly bonded to C4, with an ethynyl substituent (\(-\text{C}\equiv\text{CH}\)) at C3.<br/>- C4: doubly bonded to C3, with a methyl substituent (\(-\text{CH}_3\)) at C4.<br/>- C5–C6: triple bond (\(-\text{C}\equiv\text{CH}\)) at C5 (5-ynoic acid).</p><p><strong>Step 3: Application</strong><br/>Examining the given bond-line structures, only the structure having \(-\text{CO}_2\text{H}\) at C1, \(-\text{OH}\) at C2, an ethynyl group at C3, a \(\text{C}3=\text{C}4\) double bond, and both a methyl group and a \(-\text{C}\equiv\text{CH}\) group at C4 matches 3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid.</p><p><strong>Step 4: Final Conclusion</strong><br/>The structure with \(-\text{C}\equiv\text{CH}\) at C3 and \(-\text{CH}_3\) along with \(-\text{C}\equiv\text{CH}\) at C4 has the given IUPAC name.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-21.jpeg" alt="3-ethyl-4-ethynylhex-3-en-5-ynoic acid derivative" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-22.jpeg" alt="4-ethyl-3-ethynylhex-3-en-5-ynoic acid derivative" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-23.jpeg" alt="4-ethynyl-3-methylhex-3-en-5-ynoic acid derivative" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-24.jpeg" alt="3-ethynyl-2-hydroxy-4-methylhex-3-en-5-ynoic acid" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION1_Q06 - Stereochemical relationship of isomers with D-erythrose</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The Fischer projection of D-erythrose is shown below.</p><p><img src="@@PLUGINFILE@@/img-25.jpeg" alt="Fischer projection of D-erythrose" /></p><p>D-Erythrose</p><p>D-Erythrose and its isomers are listed as P, Q, R, and S in Column-I. Choose the correct relationship of P, Q, R, and S with D-erythrose from Column II.</p><table><thead><tr><th>Column-I</th><th>Column-II</th></tr></thead><tbody><tr><td><img src="@@PLUGINFILE@@/img-26.jpeg" alt="Isomer P" /></td><td>1. Diastereomer</td></tr><tr><td><img src="@@PLUGINFILE@@/img-27.jpeg" alt="Isomer Q" /></td><td>2. Identical</td></tr><tr><td><img src="@@PLUGINFILE@@/img-28.jpeg" alt="Isomer R" /></td><td>3. Enantiomer</td></tr><tr><td><img src="@@PLUGINFILE@@/img-29.jpeg" alt="Isomer S" /></td><td></td></tr></tbody></table>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Two stereoisomers with two chiral centers (C2 and C3) are identical if both centers have the same \((R/S)\) configuration, enantiomers if both centers have opposite configurations, and diastereomers if one center has the same configuration and the other has the opposite configuration.</p><p><strong>Step 2: Evaluation</strong><br/>Determining the \((R/S)\) configurations of D-erythrose from its Fischer projection:<br/>- At C2: priorities are \(-\text{OH}\) (1, right), \(-\text{CHO}\) (2, top), \(-\text{CH}(\text{OH})\text{CH}_2\text{OH}\) (3, bottom), and \(-\text{H}\) (4, left). The \(1 \to 2 \to 3\) sequence is counter-clockwise, and since \(-\text{H}\) is on a horizontal bond, reversing gives \(2R\).<br/>- At C3: priorities are \(-\text{OH}\) (1, right), \(-\text{CH}(\text{OH})\text{CHO}\) (2, top), \(-\text{CH}_2\text{OH}\) (3, bottom), and \(-\text{H}\) (4, left). The \(1 \to 2 \to 3\) sequence is counter-clockwise, and reversing gives \(3R\).<br/>Thus, D-erythrose has configuration \((2R, 3R)\).</p><p><strong>Step 3: Application</strong><br/>Assigning \((R/S)\) configurations to the wedge-dash structures:<br/>- Structure P: C2 has \(-\text{H}\) dashed (away) and \(1(\text{OH}) \to 2(\text{CHO}) \to 3(\text{C3})\) clockwise, giving \(2R\). C3 has \(-\text{H}\) wedged (toward) and \(1(\text{OH}) \to 2(\text{C2}) \to 3(\text{CH}_2\text{OH})\) counter-clockwise, reversing to \(3R\). Thus P is \((2R, 3R)\), which is Identical (2) to D-erythrose.<br/>- Structure Q: C2 has \(-\text{H}\) wedged and \(1 \to 2 \to 3\) clockwise, reversing to \(2S\). C3 has \(-\text{H}\) dashed and \(1 \to 2 \to 3\) clockwise, giving \(3R\). Thus Q is \((2S, 3R)\), which is a Diastereomer (1).<br/>- Structure R: C2 is \(2R\) (same as P) and C3 has \(-\text{H}\) dashed with \(1 \to 2 \to 3\) counter-clockwise, giving \(3S\). Thus R is \((2R, 3S)\), which is a Diastereomer (1).<br/>- Structure S: C2 is \(2S\) (same as Q) and C3 has \(-\text{H}\) wedged with \(1 \to 2 \to 3\) clockwise, reversing to \(3S\). Thus S is \((2S, 3S)\), which is the Enantiomer (3) of D-erythrose.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct matching is P\(\to\)2, Q\(\to\)1, R\(\to\)1, S\(\to\)3.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P\(\to\)2, Q\(\to\)3, R\(\to\)2, S\(\to\)2</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P\(\to\)3, Q\(\to\)1, R\(\to\)1, S\(\to\)2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P\(\to\)2, Q\(\to\)1, R\(\to\)1, S\(\to\)3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P\(\to\)2, Q\(\to\)3, R\(\to\)3, S\(\to\)1</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION2_Q07 - Reversible P-V work for a van der Waals gas</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In thermodynamics, the \(P - V\) work done is given by</p><p>\[w = - \int dV\, P_{\mathrm{ext}}.\]</p><p>For a system undergoing a particular process, the work done is,</p><p>\[w = - \int dV \left(\frac{RT}{V - b} - \frac{a}{V^2}\right).\]</p><p>This equation is applicable to a</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>For any reversible thermodynamic process, the external pressure \(P_{\mathrm{ext}}\) equals the internal pressure \(P\) of the system at every instant, so \(w = -\int P\, dV\).</p><p><strong>Step 2: Evaluation</strong><br/>For one mole of a real gas obeying the van der Waals equation of state, the internal pressure is given by:<br/>\[P = \frac{RT}{V - b} - \frac{a}{V^2}\]<br/>Substituting \(P_{\mathrm{ext}} = P\) yields the given work integral \(w = -\int dV \left(\frac{RT}{V - b} - \frac{a}{V^2}\right)\).</p><p><strong>Step 3: Application</strong><br/>- Because the integrand is the van der Waals pressure, the equation applies to a system that satisfies the van der Waals equation of state.<br/>- Because \(P_{\mathrm{ext}} = P\) holds for any reversible process, it is applicable whether the reversible process is isothermal (\(T\) constant) or adiabatic (\(T\) varies with \(V\)).<br/>- In an irreversible process at constant external pressure, \(P_{\mathrm{ext}} = \text{constant} \neq \frac{RT}{V - b} - \frac{a}{V^2}\), so the equation does not apply there.</p><p><strong>Step 4: Final Conclusion</strong><br/>The given work equation is applicable to a system that satisfies the van der Waals equation of state, a process that is reversible and isothermal, and a process that is reversible and adiabatic.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>system that satisfies the van der Waals equation of state.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>process that is reversible and isothermal.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>process that is reversible and adiabatic.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>process that is irreversible and at constant pressure.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2020_SECTION2_Q08 - Acidity and conjugate base stability of hydrocarbons</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>With respect to the compounds I–V, choose the correct statement(s).</p><p><img src="@@PLUGINFILE@@/img-30.jpeg" alt="Compounds I triphenylmethane, II benzene, III methane, IV cyclopentadiene, V acetylene" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>The acidity of a C–H bond depends on the stability of the resulting carbanion conjugate base, which is governed by aromaticity, resonance delocalization, hybridization of the carbon atom, and inductive/mesomeric effects of substituents.</p><p><strong>Step 2: Evaluation</strong><br/>- Compound I (triphenylmethane, \(\text{Ph}_3\text{CH}\)): Its conjugate base, the triphenylmethyl carbanion (\(\text{Ph}_3\text{C}^-\)), is stabilized by extensive resonance delocalization of the negative charge across all three phenyl rings (\(pK_a \approx 31.5\)).<br/>- Compound II (benzene, \(\text{C}_6\text{H}_6\)): Introducing an electron-withdrawing \(-\text{NO}_2\) group stabilizes the phenyl carbanion conjugate base via inductive (\(-I\)) and resonance effects, increasing the acidity.<br/>- Compound III (methane, \(\text{CH}_4\)): Has \(sp^3\) C–H bonds with no resonance stabilization (\(pK_a \approx 48\)).<br/>- Compound IV (cyclopentadiene, \(\text{C}_5\text{H}_6\)): Deprotonation yields the cyclopentadienyl anion (\(\text{C}_5\text{H}_5^-\)), which is cyclic, planar, fully conjugated, and possesses \(6\,\pi\) electrons, making it aromatic (\(pK_a \approx 16\)).<br/>- Compound V (ethyne, \(\text{HC}\equiv\text{CH}\)): Has \(sp\)-hybridized carbon with \(50\%\) \(s\)-character (\(pK_a \approx 25\)).</p><p><strong>Step 3: Application</strong><br/>Comparing \(pK_a\) values, the true acidity order is \(\mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{I} &gt; \mathbf{II} &gt; \mathbf{III}\), so the order \(\mathbf{I} &gt; \mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{II} &gt; \mathbf{III}\) is incorrect.</p><p><strong>Step 4: Final Conclusion</strong><br/>The acidity of compound I is due to delocalization in the conjugate base, the conjugate base of compound IV is aromatic, and compound II becomes more acidic when it has a \(-\text{NO}_2\) substituent.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The acidity of compound I is due to delocalization in the conjugate base.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The conjugate base of compound IV is aromatic.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Compound II becomes more acidic, when it has a \(-\text{NO}_2\) substituent.</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The acidity of compounds follows the order \(\mathbf{I} &gt; \mathbf{IV} &gt; \mathbf{V} &gt; \mathbf{II} &gt; \mathbf{III}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

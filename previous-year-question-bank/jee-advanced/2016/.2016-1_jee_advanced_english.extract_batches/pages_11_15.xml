@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q13 - Refraction through slab with varying refractive index</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A transparent slab of thickness \(d\) has a refractive index \(n(z)\) that increases with \(z\). Here \(z\) is the vertical distance inside the slab, measured from the top. The slab is placed between two media with uniform refractive indices \(n_1\) and \(n_2\) (\(&gt; n_1\)), as shown in the figure. A ray of light is incident with angle \(\theta_i\) from medium 1 and emerges in medium 2 with refraction angle \(\theta_f\) with a lateral displacement \(l\).</p>
+<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Light ray passing through a slab of thickness d with refractive index n(z) between media 1 and 2" /></p>
+<p>Which of the following statement(s) is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A slab of thickness \(d\) has a refractive index \(n(z)\) that varies only with vertical depth \(z\) (\(0 \le z \le d\)).<br/>Medium 1 (above the slab) has uniform refractive index \(n_1\), and medium 2 (below the slab) has uniform refractive index \(n_2\) (\(n_2 &gt; n_1\)).<br/>Angle of incidence in medium 1 is \(\theta_i\), angle of emergence in medium 2 is \(\theta_f\), and lateral displacement inside the slab is \(l\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because \(n(z)\) depends only on the vertical coordinate \(z\), the slab can be treated as a stack of infinitesimally thin horizontal layers, each with parallel faces and uniform refractive index.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Snell's law across parallel horizontal interfaces: \(n(z) \sin \theta(z) = \text{constant}\), where \(\theta(z)\) is the angle the ray makes with the vertical normal at depth \(z\).<br/>2. Lateral displacement through a slab of thickness \(d\): \(l = \int_0^d \tan \theta(z)\, dz\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying Snell's law from medium 1 through the slab to medium 2:<br/>\[n_1 \sin \theta_i = n(z) \sin \theta(z) = n_2 \sin \theta_f\]<br/>Thus, \(n_1 \sin \theta_i = n_2 \sin \theta_f\) holds true.<br/>From \(n(z) \sin \theta(z) = n_1 \sin \theta_i\), we have \(\sin \theta(z) = \frac{n_1 \sin \theta_i}{n(z)}\), so:<br/>\[\tan \theta(z) = \frac{n_1 \sin \theta_i}{\sqrt{n(z)^2 - n_1^2 \sin^2 \theta_i}}\]<br/>Integrating from \(z = 0\) to \(z = d\) gives the lateral displacement:<br/>\[l = \int_0^d \frac{n_1 \sin \theta_i}{\sqrt{n(z)^2 - n_1^2 \sin^2 \theta_i}}\, dz\]<br/>This integral depends on \(n_1\), \(\theta_i\), \(d\), and the function \(n(z)\), and does not contain \(n_2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(n_1 \sin \theta_i = n_2 \sin \theta_f\), \(l\) is independent of \(n_2\), and \(l\) is dependent on \(n(z)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(n_1 \sin \theta_i = n_2 \sin \theta_f\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(n_1 \sin \theta_i = (n_2 - n_1) \sin \theta_f\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(l\) is independent of \(n_2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(l\) is dependent on \(n(z)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q14 - Stefan-Boltzmann law and logarithmic power sensor</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A metal is heated in a furnace where a sensor is kept above the metal surface to read the power radiated (\(P\)) by the metal. The sensor has a scale that displays \(\log_2(P / P_0)\), where \(P_0\) is a constant. When the metal surface is at a temperature of \(487\,^\circ\text{C}\), the sensor shows a value \(1\). Assume that the emissivity of the metallic surface remains constant. What is the value displayed by the sensor when the temperature of the metal surface is raised to \(2767\,^\circ\text{C}\)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial temperature \(T_1 = 487\,^\circ\text{C} = 487 + 273 = 760\text{ K}\).<br/>Final temperature \(T_2 = 2767\,^\circ\text{C} = 2767 + 273 = 3040\text{ K}\).<br/>Sensor reading at \(T_1\): \(\log_2(P_1 / P_0) = 1\).<br/>Emissivity \(e\) and radiating area \(A\) remain constant.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Temperatures must be converted to the absolute Kelvin scale before applying the radiation law.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Stefan–Boltzmann law, the total power radiated by a surface is:<br/>\[P = e \sigma A T^4 \implies \frac{P_2}{P_1} = \left(\frac{T_2}{T_1}\right)^4\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the initial reading:<br/>\[\log_2\left(\frac{P_1}{P_0}\right) = 1 \implies \frac{P_1}{P_0} = 2\]<br/>The ratio of absolute temperatures is:<br/>\[\frac{T_2}{T_1} = \frac{3040}{760} = 4\]<br/>Therefore, the ratio of radiated powers is:<br/>\[\frac{P_2}{P_1} = 4^4 = (2^2)^4 = 2^8\]<br/>Thus:<br/>\[\frac{P_2}{P_0} = \frac{P_2}{P_1} \cdot \frac{P_1}{P_0} = 2^8 \times 2 = 2^9\]<br/>The value displayed by the sensor at \(T_2\) is:<br/>\[\log_2\left(\frac{P_2}{P_0}\right) = \log_2(2^9) = 9\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Quadrupling the absolute temperature increases the radiated power by \(4^4 = 256 = 2^8\), adding \(8\) to the base-2 logarithm reading: \(1 + 8 = 9\). The final answer is \(9\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q15 - Maximum kinetic energy in beta decay of Boron-12</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The isotope \({}_{5}^{12}\text{B}\) having a mass \(12.014\text{ u}\) undergoes \(\beta\)-decay to \({}_{6}^{12}\text{C}\). \({}_{6}^{12}\text{C}\) has an excited state of the nucleus (\({}_{6}^{12}\text{C}^*\)) at \(4.041\text{ MeV}\) above its ground state. If \({}_{5}^{12}\text{B}\) decays to \({}_{6}^{12}\text{C}^*\), the maximum kinetic energy of the \(\beta\)-particle in units of \(\text{MeV}\) is (\(1\text{ u} = 931.5\text{ MeV}/c^2\), where \(c\) is the speed of light in vacuum).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Atomic mass of \({}_{5}^{12}\text{B}\): \(m({}_{5}^{12}\text{B}) = 12.014\text{ u}\).<br/>Atomic mass of \({}_{6}^{12}\text{C}\) in ground state: \(m({}_{6}^{12}\text{C}) = 12.000\text{ u}\) (by definition of the unified atomic mass unit).<br/>Excitation energy of \({}_{6}^{12}\text{C}^*\) above ground state: \(E^* = 4.041\text{ MeV}\).<br/>Energy equivalent of \(1\text{ u}\): \(931.5\text{ MeV}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In \(\beta^-\)-decay, the recoil kinetic energy of the heavy daughter nucleus \({}_{6}^{12}\text{C}^*\) is negligible, and the maximum kinetic energy of the \(\beta^-\)-particle occurs when the antineutrino carries zero energy.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(\beta^-\)-decay \({}_{5}^{12}\text{B} \to {}_{6}^{12}\text{C}^* + e^- + \bar{\nu}_e\), the \(Q\)-value in terms of atomic masses is:<br/>\[Q^* = \left[m({}_{5}^{12}\text{B}) - m({}_{6}^{12}\text{C})\right]c^2 - E^*\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Mass defect between ground-state atoms:<br/>\[\Delta m = 12.014\text{ u} - 12.000\text{ u} = 0.014\text{ u}\]<br/>Energy released for decay to the ground state:<br/>\[Q = 0.014 \times 931.5\text{ MeV} = 13.041\text{ MeV}\]<br/>Subtracting the excitation energy of \({}_{6}^{12}\text{C}^*\):<br/>\[K_{\max} = Q^* = 13.041\text{ MeV} - 4.041\text{ MeV} = 9.000\text{ MeV}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The maximum kinetic energy of the \(\beta\)-particle is \(9\text{ MeV}\) (the official key also accepts \(8\)).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q16 - Number of emission lines from excited hydrogen atom</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A hydrogen atom in its ground state is irradiated by light of wavelength \(970\text{ \AA}\). Taking \(hc/e = 1.237 \times 10^{-6}\text{ eV m}\) and the ground state energy of hydrogen atom as \(-13.6\text{ eV}\), the number of lines present in the emission spectrum is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Wavelength of incident light: \(\lambda = 970\text{ \AA} = 970 \times 10^{-10}\text{ m} = 9.7 \times 10^{-8}\text{ m}\).<br/>Constant \(hc/e = 1.237 \times 10^{-6}\text{ eV m}\).<br/>Ground state energy of hydrogen atom: \(E_1 = -13.6\text{ eV}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A large sample of hydrogen atoms absorbs the incident photons and subsequently de-excites via all possible radiative transitions between energy levels.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Energy of incident photon in \(\text{eV}\): \(E_{\text{photon}} = \frac{hc}{e\lambda}\)<br/>2. Energy of the \(n\)-th level of hydrogen: \(E_n = -\frac{13.6}{n^2}\text{ eV}\)<br/>3. Total number of distinct emission lines from level \(n\): \(N = \frac{n(n - 1)}{2}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Energy of the absorbed photon:<br/>\[E_{\text{photon}} = \frac{1.237 \times 10^{-6}}{9.7 \times 10^{-8}} = \frac{123.7}{9.7} \approx 12.75\text{ eV}\]<br/>Energy of the excited state:<br/>\[E_n = E_1 + E_{\text{photon}} = -13.6 + 12.75 = -0.85\text{ eV}\]<br/>Finding the principal quantum number \(n\):<br/>\[-\frac{13.6}{n^2} = -0.85 \implies n^2 = \frac{13.6}{0.85} = 16 \implies n = 4\]<br/>Number of emission lines:<br/>\[N = \frac{4(4 - 1)}{2} = 6\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The \(6\) transitions are \(4 \to 3\), \(4 \to 2\), \(4 \to 1\), \(3 \to 2\), \(3 \to 1\), and \(2 \to 1\). The final answer is \(6\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q17 - Ratio of terminal velocities of two spheres</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider two solid spheres \(P\) and \(Q\) each of density \(8\text{ gm cm}^{-3}\) and diameters \(1\text{ cm}\) and \(0.5\text{ cm}\), respectively. Sphere \(P\) is dropped into a liquid of density \(0.8\text{ gm cm}^{-3}\) and viscosity \(\eta = 3\text{ poiseulles}\). Sphere \(Q\) is dropped into a liquid of density \(1.6\text{ gm cm}^{-3}\) and viscosity \(\eta = 2\text{ poiseulles}\). The ratio of the terminal velocities of \(P\) and \(Q\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Density of both spheres: \(\rho_s = 8\text{ g cm}^{-3}\).<br/>Diameters: \(d_P = 1\text{ cm}\), \(d_Q = 0.5\text{ cm}\).<br/>Liquid for \(P\): \(\rho_P = 0.8\text{ g cm}^{-3}\), \(\eta_P = 3\text{ poiseuille}\).<br/>Liquid for \(Q\): \(\rho_Q = 1.6\text{ g cm}^{-3}\), \(\eta_Q = 2\text{ poiseuille}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both spheres move in the laminar (Stokes' law) regime at terminal velocity, where weight equals the sum of buoyant force and viscous drag.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Terminal velocity of a sphere of radius \(r = d/2\) and density \(\rho_s\) in a fluid of density \(\rho_l\) and viscosity \(\eta\):<br/>\[v_T = \frac{2 r^2 (\rho_s - \rho_l) g}{9 \eta} \propto \frac{d^2 (\rho_s - \rho_l)}{\eta}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio of terminal velocities of \(P\) and \(Q\):<br/>\[\frac{v_P}{v_Q} = \left(\frac{d_P}{d_Q}\right)^2 \left(\frac{\rho_s - \rho_P}{\rho_s - \rho_Q}\right) \left(\frac{\eta_Q}{\eta_P}\right)\]<br/>Substituting the given values:<br/>\[\frac{v_P}{v_Q} = \left(\frac{1}{0.5}\right)^2 \left(\frac{8 - 0.8}{8 - 1.6}\right) \left(\frac{2}{3}\right) = 4 \times \frac{7.2}{6.4} \times \frac{2}{3} = 4 \times \frac{9}{8} \times \frac{2}{3} = 3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All units cancel out cleanly in the ratio. The ratio of the terminal velocities of \(P\) and \(Q\) is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION3_Q18 - Ratio of maximum to minimum current in parallel RL circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two inductors \(L_1\) (inductance \(1\text{ mH}\), internal resistance \(3\ \Omega\)) and \(L_2\) (inductance \(2\text{ mH}\), internal resistance \(4\ \Omega\)), and a resistor \(R\) (resistance \(12\ \Omega\)) are all connected in parallel across a \(5\text{ V}\) battery. The circuit is switched on at time \(t = 0\). The ratio of the maximum to the minimum current (\(I_{\text{max}} / I_{\text{min}}\)) drawn from the battery is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Branch 1: \(L_1 = 1\text{ mH}\) in series with \(r_1 = 3\ \Omega\).<br/>Branch 2: \(L_2 = 2\text{ mH}\) in series with \(r_2 = 4\ \Omega\).<br/>Branch 3: \(R = 12\ \Omega\).<br/>All three branches are in parallel across a \(V = 5\text{ V}\) battery, switched on at \(t = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The battery is ideal (zero internal resistance). The current in each inductive branch starts at zero at \(t = 0^+\) and increases monotonically to its steady-state value as \(t \to \infty\); hence the total battery current is minimum at \(t = 0^+\) and maximum at \(t \to \infty\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. At \(t = 0^+\): an inductor with zero initial current acts as an open circuit.<br/>2. At \(t \to \infty\) (steady state): an ideal inductor acts as a short circuit, leaving only its internal resistance.<br/>3. Parallel resistance: \(\frac{1}{R_{\text{eq}}} = \frac{1}{r_1} + \frac{1}{r_2} + \frac{1}{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 0^+\), current flows only through \(R = 12\ \Omega\):<br/>\[I_{\min} = \frac{V}{R} = \frac{5}{12}\text{ A}\]<br/>At \(t \to \infty\), the three resistances \(3\ \Omega\), \(4\ \Omega\), and \(12\ \Omega\) are in parallel:<br/>\[\frac{1}{R_{\text{eq}}} = \frac{1}{3} + \frac{1}{4} + \frac{1}{12} = \frac{4 + 3 + 1}{12} = \frac{8}{12} = \frac{2}{3}\ \Omega^{-1} \implies R_{\text{eq}} = \frac{3}{2}\ \Omega\]<br/>Thus, the steady-state (maximum) current is:<br/>\[I_{\max} = \frac{V}{R_{\text{eq}}} = \frac{5}{3/2} = \frac{10}{3}\text{ A}\]<br/>Taking the ratio:<br/>\[\frac{I_{\max}}{I_{\min}} = \frac{10/3}{5/12} = \frac{10}{3} \times \frac{12}{5} = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the battery voltage \(V = 5\text{ V}\) cancels out in the ratio \(\frac{I_{\max}}{I_{\min}} = \frac{R}{R_{\text{eq}}} = \frac{12}{1.5} = 8\). The final answer is \(8\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q19 - Radial probability distribution of 1s electron</text></name>
+    <questiontext format="html"><text><![CDATA[<p>\(P\) is the probability of finding the \(1s\) electron of hydrogen atom in a spherical shell of infinitesimal thickness, \(dr\), at a distance \(r\) from the nucleus. The volume of this shell is \(4\pi r^2 dr\). The qualitative sketch of the dependence of \(P\) on \(r\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P\) is the radial probability of finding a \(1s\) electron of a hydrogen atom in a spherical shell of volume \(4\pi r^2 dr\) at distance \(r\) from the nucleus.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Distance \(r \ge 0\) is measured from the nucleus, and \(P(r) \ge 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \(1s\) wave function of hydrogen is \(\psi_{1s}(r) = \frac{1}{\sqrt{\pi a_0^3}} e^{-r/a_0}\), where \(a_0\) is the Bohr radius.<br/>The radial probability is \(P = 4\pi r^2 |\psi_{1s}(r)|^2 dr = \frac{4 r^2}{a_0^3} e^{-2r/a_0} dr\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. At \(r = 0\), the factor \(r^2\) makes \(P = 0\).<br/>2. For small \(r\), \(P\) increases as \(r^2\), reaching a single maximum at \(r = a_0\) (since \(\frac{d}{dr}(r^2 e^{-2r/a_0}) = 0 \implies r = a_0\)).<br/>3. For \(r &gt; a_0\), the exponential factor \(e^{-2r/a_0}\) dominates, so \(P\) decreases monotonically and approaches \(0\) asymptotically as \(r \to \infty\), with no radial nodes.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the qualitative sketch starts at the origin \((0,0)\), rises to a single smooth peak, and decays asymptotically toward zero as \(r \to \infty\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Monotonically decreasing curve from a positive intercept at r = 0" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Semi-circular curve returning to zero at finite r" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Curve with a positive intercept at r = 0, a minimum, and a peak" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Curve starting at origin, rising to a single peak, and decaying asymptotically to zero" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q20 - Entropy change of surroundings in isothermal expansion</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of an ideal gas at \(300\text{ K}\) in thermal contact with surroundings expands isothermally from \(1.0\text{ L}\) to \(2.0\text{ L}\) against a constant pressure of \(3.0\text{ atm}\). In this process, the change in entropy of surroundings (\(\Delta S_{\text{surr}}\)) in \(\text{J K}^{-1}\) is</p>
+<p>(\(1\text{ L atm} = 101.3\text{ J}\))</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of moles \(n = 1\text{ mol}\), constant temperature \(T = 300\text{ K}\).<br/>Initial volume \(V_1 = 1.0\text{ L}\), final volume \(V_2 = 2.0\text{ L}\).<br/>Constant external pressure \(P_{\text{ext}} = 3.0\text{ atm}\).<br/>Conversion factor: \(1\text{ L atm} = 101.3\text{ J}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using IUPAC sign convention: work done on the system is \(w = -P_{\text{ext}} \Delta V\), and heat absorbed by the system is \(q_{\text{sys}}\). Since the system and surroundings are in thermal contact at constant temperature \(T\), heat transferred to the surroundings is \(q_{\text{surr}} = -q_{\text{sys}}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For an isothermal process of an ideal gas: \(\Delta U = 0\).<br/>2. By the First Law of Thermodynamics: \(\Delta U = q_{\text{sys}} + w \implies q_{\text{sys}} = -w = P_{\text{ext}}(V_2 - V_1)\).<br/>3. Entropy change of surroundings at constant temperature \(T\): \(\Delta S_{\text{surr}} = \frac{q_{\text{surr}}}{T}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Heat absorbed by the gas:<br/>\[q_{\text{sys}} = 3.0\text{ atm} \times (2.0\text{ L} - 1.0\text{ L}) = 3.0\text{ L atm} = 3.0 \times 101.3\text{ J} = 303.9\text{ J}\]<br/>Heat absorbed by the surroundings:<br/>\[q_{\text{surr}} = -q_{\text{sys}} = -303.9\text{ J}\]<br/>Change in entropy of the surroundings:<br/>\[\Delta S_{\text{surr}} = \frac{-303.9\text{ J}}{300\text{ K}} = -1.013\text{ J K}^{-1}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since the gas absorbs heat from the surroundings during isothermal expansion, the surroundings lose heat, so \(\Delta S_{\text{surr}}\) must be negative. The final answer is \(-1.013\text{ J K}^{-1}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(5.763\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1.013\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-1.013\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-5.763\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q21 - Increasing order of atomic radii of Group 13 elements</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The increasing order of atomic radii of the following Group 13 elements is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Atomic radius generally increases down a group due to the addition of new principal electron shells, except when poor shielding by inner \(d\)- or \(f\)-subshell electrons increases the effective nuclear charge.</p>
+<p><strong>Step 2: Evaluation</strong><br/>For Group 13 elements (\(\text{Al}\), \(\text{Ga}\), \(\text{In}\), \(\text{Tl}\)):<br/>Gallium (\(\text{Ga}\), \(Z = 31\)) follows the first transition series and has \(10\) poorly shielding \(3d\) electrons. This increases the effective nuclear charge on the outer electrons, contracting the atomic radius of \(\text{Ga}\) (\(135\text{ pm}\)) to a value slightly smaller than that of Aluminium (\(\text{Al}\), \(143\text{ pm}\)).</p>
+<p><strong>Step 3: Application</strong><br/>Moving further down the group from \(\text{Al}\) to Indium (\(\text{In}\), \(167\text{ pm}\)) and Thallium (\(\text{Tl}\), \(170\text{ pm}\)), the addition of new shells causes the atomic radius to increase regularly.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>The increasing order of atomic radii is \(\text{Ga} &lt; \text{Al} &lt; \text{In} &lt; \text{Tl}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Al} &lt; \text{Ga} &lt; \text{In} &lt; \text{Tl}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{Ga} &lt; \text{Al} &lt; \text{In} &lt; \text{Tl}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Al} &lt; \text{In} &lt; \text{Ga} &lt; \text{Tl}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Al} &lt; \text{Ga} &lt; \text{Tl} &lt; \text{In}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q22 - Number of paramagnetic compounds among coordination complexes and oxides</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Among \([\text{Ni}(\text{CO})_4]\), \([\text{NiCl}_4]^{2-}\), \([\text{Co}(\text{NH}_3)_4\text{Cl}_2]\text{Cl}\), \(\text{Na}_3[\text{CoF}_6]\), \(\text{Na}_2\text{O}_2\) and \(\text{CsO}_2\), the total number of paramagnetic compounds is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A compound is paramagnetic if it contains one or more unpaired electrons, and diamagnetic if all electrons are paired.</p>
+<p><strong>Step 2: Evaluation of Each Compound</strong><br/>1. \([\text{Ni}(\text{CO})_4]\): Nickel is in the \(0\) oxidation state (\(3d^8 4s^2\)). Strong-field \(\text{CO}\) ligands cause pairing of all \(10\) valence electrons into \(3d^{10}\) (\(sp^3\) tetrahedral). Unpaired electrons \(= 0\) (diamagnetic).<br/>2. \([\text{NiCl}_4]^{2-}\): \(\text{Ni}^{2+}\) (\(3d^8\)) with weak-field \(\text{Cl}^-\) ligands forms a tetrahedral (\(sp^3\)) complex with \(2\) unpaired electrons (paramagnetic).<br/>3. \([\text{Co}(\text{NH}_3)_4\text{Cl}_2]\text{Cl}\): \(\text{Co}^{3+}\) (\(3d^6\)) with strong-field \(\text{NH}_3\) ligands forms a low-spin octahedral (\(d^2sp^3\)) complex (\(t_{2g}^6 e_g^0\)) with \(0\) unpaired electrons (diamagnetic).<br/>4. \(\text{Na}_3[\text{CoF}_6]\): \(\text{Co}^{3+}\) (\(3d^6\)) with weak-field \(\text{F}^-\) ligands forms a high-spin octahedral (\(sp^3d^2\)) complex (\(t_{2g}^4 e_g^2\)) with \(4\) unpaired electrons (paramagnetic).<br/>5. \(\text{Na}_2\text{O}_2\): Contains the peroxide ion \(\text{O}_2^{2-}\) (\(18\) electrons), which has all electrons paired in \(\pi^*_{2p}\) orbitals (diamagnetic).<br/>6. \(\text{CsO}_2\): Contains the superoxide ion \(\text{O}_2^-\) (\(17\) electrons), which has \(1\) unpaired electron in a \(\pi^*_{2p}\) orbital (paramagnetic).</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>The paramagnetic compounds are \([\text{NiCl}_4]^{2-}\), \(\text{Na}_3[\text{CoF}_6]\), and \(\text{CsO}_2\), giving a total of \(3\) paramagnetic compounds.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>2</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>3</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_CHEMISTRY_2016_SECTION1_Q23 - Complete hydrogenation of natural rubber</text></name>
+    <questiontext format="html"><text><![CDATA[<p>On complete hydrogenation, natural rubber produces</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Natural rubber is a linear polymer of isoprene (\(2\)-methyl-\(1,3\)-butadiene), specifically cis-\(1,4\)-polyisoprene, whose repeating unit is \([-\text{CH}_2-\text{C}(\text{CH}_3)=\text{CH}-\text{CH}_2-]_n\).</p>
+<p><strong>Step 2: Evaluation</strong><br/>Upon complete catalytic hydrogenation, each \(\text{C}=\text{C}\) double bond in the polymer backbone is saturated with hydrogen to form a \(\text{C}-\text{C}\) single bond, yielding the repeating unit:<br/>\[[-\text{CH}_2-\text{CH}(\text{CH}_3)-\text{CH}_2-\text{CH}_2-]_n\]</p>
+<p><strong>Step 3: Application</strong><br/>This saturated backbone can be viewed as an alternating sequence of \(-\text{CH}_2-\text{CH}_2-\) (ethylene unit) and \(-\text{CH}_2-\text{CH}(\text{CH}_3)-\) (propylene unit):<br/>\[[-\text{CH}_2-\text{CH}(\text{CH}_3)-]_n - [-\text{CH}_2-\text{CH}_2-]_n\]</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, complete hydrogenation of natural rubber produces an ethylene-propylene copolymer.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>ethylene-propylene copolymer</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>vulcanised rubber</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>polypropylene</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>polybutylene</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

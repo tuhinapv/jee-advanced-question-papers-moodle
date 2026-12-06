@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_Q43 - Non-zero square of matrix with cube roots of unity</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\omega\) be a complex cube root of unity with \(\omega \neq 1\) and \(P = [p_{ij}]\) be a \(n \times n\) matrix with \(p_{ij} = \omega^{i+j}\). Then \(P^2 \neq 0\), when \(n =\)</p>
+<hr/>
+<p>इकाई का एक समिश्र घनमूल \(\omega\) लीजिये, जहाँ \(\omega \neq 1\) तथा \(P = [p_{ij}]\) एक \(n \times n\) आव्यूह लीजिये, जहाँ \(p_{ij} = \omega^{i+j}\)। तब, \(P^2 \neq 0\), जब \(n =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given that \(\omega\) is a non-real complex cube root of unity (\(\omega^3 = 1, \omega \ne 1\)) and \(P = [p_{ij}]\) is an \(n \times n\) matrix with entries \(p_{ij} = \omega^{i+j}\) for \(1 \le i, j \le n\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Matrix multiplication is performed over \(\mathbb{C}\), and \(P^2 \ne 0\) means at least one entry of \(P^2\) is non-zero.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The \((i, j)\)-th entry of \(P^2\) is \((P^2)_{ij} = \sum_{k=1}^{n} p_{ik} p_{kj}\). Also, for \(\omega \ne 1\) with \(\omega^3 = 1\), we have \(1 + \omega + \omega^2 = 0\), and \(\omega^2\) is also a non-real cube root of unity.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the \((i, j)\)-th entry of \(P^2\):<br/>\[(P^2)_{ij} = \sum_{k=1}^{n} \omega^{i+k} \omega^{k+j} = \omega^{i+j} \sum_{k=1}^{n} \omega^{2k}\]<br/>Since \(\omega^{i+j} \ne 0\), \(P^2 \ne 0\) if and only if \(\sum_{k=1}^{n} \omega^{2k} \ne 0\).<br/>Using the geometric series sum with common ratio \(\omega^2 \ne 1\):<br/>\[\sum_{k=1}^{n} \omega^{2k} = \omega^2 \frac{1 - (\omega^2)^n}{1 - \omega^2}\]<br/>This sum is zero if and only if \(\omega^{2n} = 1\), which occurs if and only if \(3\) divides \(2n\), i.e., \(n\) is a multiple of \(3\).<br/>Therefore, \(P^2 \ne 0\) when \(n\) is not a multiple of \(3\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the given integers: \(57 = 3 \times 19\) is divisible by \(3\), whereas \(55, 58,\) and \(56\) are not divisible by \(3\). Hence, \(P^2 \ne 0\) when \(n = 55, 58,\) or \(56\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें दिया गया है कि \(\omega\) इकाई का एक अवास्तविक समिश्र घनमूल है (\(\omega^3 = 1, \omega \ne 1\)) तथा \(P = [p_{ij}]\) एक \(n \times n\) आव्यूह है जिसके अवयव \(1 \le i, j \le n\) के लिए \(p_{ij} = \omega^{i+j}\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आव्यूह गुणन \(\mathbb{C}\) पर किया जाता है, और \(P^2 \ne 0\) का अर्थ है कि \(P^2\) का कम से कम एक अवयव अशून्य है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(P^2\) का \((i, j)\)-वाँ अवयव \((P^2)_{ij} = \sum_{k=1}^{n} p_{ik} p_{kj}\) है। साथ ही, \(\omega \ne 1\) और \(\omega^3 = 1\) के लिए \(1 + \omega + \omega^2 = 0\) होता है, तथा \(\omega^2\) भी इकाई का एक अवास्तविक घनमूल है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(P^2\) का \((i, j)\)-वाँ अवयव निकालने पर:<br/>\[(P^2)_{ij} = \sum_{k=1}^{n} \omega^{i+k} \omega^{k+j} = \omega^{i+j} \sum_{k=1}^{n} \omega^{2k}\]<br/>चूँकि \(\omega^{i+j} \ne 0\), अतः \(P^2 \ne 0\) तभी और केवल तभी होगा जब \(\sum_{k=1}^{n} \omega^{2k} \ne 0\) हो।<br/>सार्व अनुपात \(\omega^2 \ne 1\) वाली गुणोत्तर श्रेणी के योग का उपयोग करने पर:<br/>\[\sum_{k=1}^{n} \omega^{2k} = \omega^2 \frac{1 - (\omega^2)^n}{1 - \omega^2}\]<br/>यह योग शून्य तभी और केवल तभी होता है जब \(\omega^{2n} = 1\) हो, जो तभी संभव है जब \(3\), \(2n\) को विभाजित करे, अर्थात् \(n\), \(3\) का गुणज हो।<br/>अतः \(P^2 \ne 0\) तब होगा जब \(n\), \(3\) का गुणज न हो।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दिए गए पूर्णांकों की जाँच करने पर: \(57 = 3 \times 19\), \(3\) से विभाज्य है, जबकि \(55, 58,\) और \(56\), \(3\) से विभाज्य नहीं हैं। इसलिए \(n = 55, 58,\) या \(56\) के लिए \(P^2 \ne 0\) होगा।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>57</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>55</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>58</p>]]></text>
+    </answer>
+    <answer fraction="33.33333" format="html">
+      <text><![CDATA[<p>56</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_Q44 - Local extrema of piecewise absolute value function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The function \(f(x) = 2|x| + |x+2| - \bigl||x+2| - 2|x|\bigr|\) has a local minimum or a local maximum at \(x =\)</p>
+<hr/>
+<p>फलन \(f(x) = 2|x| + |x+2| - \bigl||x+2| - 2|x|\bigr|\) का एक स्थानीय न्यूनतम या एक स्थानीय अधिकतम जिन \(x\) के मान पर है, वह हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the real-valued function \(f(x) = 2|x| + |x+2| - \bigl||x+2| - 2|x|\bigr|\) for \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A point \(c\) is a local minimum (or local maximum) if \(f(x) \ge f(c)\) (or \(f(x) \le f(c)\)) in an open neighbourhood around \(c\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For any two real numbers \(a\) and \(b\), \(a + b - |a - b| = 2\min(a, b)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the identity with \(a = 2|x|\) and \(b = |x+2|\):<br/>\[f(x) = 2\min(2|x|,\ |x+2|)\]<br/>First, find the points where \(2|x| = |x+2|\):<br/>- For \(x \ge 0\): \(2x = x + 2 \implies x = 2\).<br/>- For \(-2 \le x < 0\): \(-2x = x + 2 \implies x = -\frac{2}{3}\).<br/>- For \(x < -2\): \(-2x = -x - 2 \implies x = -2\), which is not in \((-\infty, -2)\).<br/><br/>Writing \(f(x)\) piecewise across the critical intervals:<br/>- For \(x < -2\): \(|x+2| = -x-2 < -2x = 2|x|\), so \(f(x) = -2x - 4\) (strictly decreasing).<br/>- For \(-2 \le x < -\frac{2}{3}\): \(|x+2| = x+2 < -2x = 2|x|\), so \(f(x) = 2x + 4\) (strictly increasing).<br/>- For \(-\frac{2}{3} \le x < 0\): \(2|x| = -2x \le x+2 = |x+2|\), so \(f(x) = -4x\) (strictly decreasing).<br/>- For \(0 \le x < 2\): \(2|x| = 2x < x+2 = |x+2|\), so \(f(x) = 4x\) (strictly increasing).<br/>- For \(x \ge 2\): \(|x+2| = x+2 \le 2x = 2|x|\), so \(f(x) = 2x + 4\) (strictly increasing).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>From the monotonicity changes: at \(x = -2\), \(f\) changes from decreasing to increasing (local minimum); at \(x = -\frac{2}{3}\), \(f\) changes from increasing to decreasing (local maximum); at \(x = 0\), \(f\) changes from decreasing to increasing (local minimum); at \(x = 2\), \(f\) remains increasing on both sides (neither maximum nor minimum). Among the given values, \(f(x)\) has a local minimum or local maximum at \(x = -2\) and \(x = -\frac{2}{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(x \in \mathbb{R}\) के लिए वास्तविक-मान फलन \(f(x) = 2|x| + |x+2| - \bigl||x+2| - 2|x|\bigr|\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई बिंदु \(c\) स्थानीय न्यूनतम (या स्थानीय अधिकतम) होता है यदि \(c\) के एक विवृत प्रतिवेश में \(f(x) \ge f(c)\) (या \(f(x) \le f(c)\)) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>किन्हीं दो वास्तविक संख्याओं \(a\) और \(b\) के लिए, \(a + b - |a - b| = 2\min(a, b)\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(a = 2|x|\) और \(b = |x+2|\) के साथ इस सर्वसमिका का उपयोग करने पर:<br/>\[f(x) = 2\min(2|x|,\ |x+2|)\]<br/>सबसे पहले वे बिंदु ज्ञात करते हैं जहाँ \(2|x| = |x+2|\):<br/>- \(x \ge 0\) के लिए: \(2x = x + 2 \implies x = 2\)।<br/>- \(-2 \le x < 0\) के लिए: \(-2x = x + 2 \implies x = -\frac{2}{3}\)।<br/>- \(x < -2\) के लिए: \(-2x = -x - 2 \implies x = -2\), जो \((-\infty, -2)\) में नहीं है।<br/><br/>क्रांतिक अंतरालों पर \(f(x)\) को खंडशः लिखने पर:<br/>- \(x < -2\) के लिए: \(|x+2| = -x-2 < -2x = 2|x|\), अतः \(f(x) = -2x - 4\) (निरंतर ह्रासमान)।<br/>- \(-2 \le x < -\frac{2}{3}\) के लिए: \(|x+2| = x+2 < -2x = 2|x|\), अतः \(f(x) = 2x + 4\) (निरंतर वर्धमान)।<br/>- \(-\frac{2}{3} \le x < 0\) के लिए: \(2|x| = -2x \le x+2 = |x+2|\), अतः \(f(x) = -4x\) (निरंतर ह्रासमान)।<br/>- \(0 \le x < 2\) के लिए: \(2|x| = 2x < x+2 = |x+2|\), अतः \(f(x) = 4x\) (निरंतर वर्धमान)।<br/>- \(x \ge 2\) के लिए: \(|x+2| = x+2 \le 2x = 2|x|\), अतः \(f(x) = 2x + 4\) (निरंतर वर्धमान)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>एकदिष्टता में परिवर्तन से: \(x = -2\) पर \(f\) ह्रासमान से वर्धमान होता है (स्थानीय न्यूनतम); \(x = -\frac{2}{3}\) पर \(f\) वर्धमान से ह्रासमान होता है (स्थानीय अधिकतम); \(x = 0\) पर \(f\) ह्रासमान से वर्धमान होता है (स्थानीय न्यूनतम); \(x = 2\) पर \(f\) दोनों ओर वर्धमान रहता है (न अधिकतम, न न्यूनतम)। दिए गए मानों में से \(x = -2\) और \(x = -\frac{2}{3}\) पर \(f(x)\) का स्थानीय न्यूनतम या स्थानीय अधिकतम है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(-2\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(-\frac{2}{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(2\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{2}{3}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_Q45 - Limit of sum of powers as definite integral</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For \(a \in \mathbb{R}\) (the set of all real numbers), \(a \neq -1\),</p>
+<p>\[\lim_{n \rightarrow \infty} \frac{(1^a + 2^a + \dots + n^a)}{(n+1)^{a-1}[(na+1) + (na+2) + \dots + (na+n)]} = \frac{1}{60}\]</p>
+<p>Then \(a =\)</p>
+<hr/>
+<p>\(a \in \mathbb{R}\) (सभी वास्तविक संख्याओं का समुच्चय), \(a \neq -1\), के लिए</p>
+<p>\[\lim_{n \rightarrow \infty} \frac{(1^a + 2^a + \dots + n^a)}{(n+1)^{a-1}[(na+1) + (na+2) + \dots + (na+n)]} = \frac{1}{60}\]</p>
+<p>तब \(a =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a \in \mathbb{R}\) with \(a \ne -1\) and<br/>\[\lim_{n \to \infty} \frac{1^a + 2^a + \dots + n^a}{(n+1)^{a-1}[(na+1) + (na+2) + \dots + (na+n)]} = \frac{1}{60}\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We must examine the cases \(a > -1\) and \(a < -1\) separately to ensure convergence of the Riemann sum.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of the first \(n\) natural numbers: \(\sum_{k=1}^n k = \frac{n(n+1)}{2}\).<br/>Riemann sum to definite integral for \(a > -1\): \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \left(\frac{k}{n}\right)^a = \int_0^1 x^a\,dx = \frac{1}{a+1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Simplify the bracket in the denominator:<br/>\[\sum_{k=1}^{n} (na + k) = n^2 a + \frac{n(n+1)}{2} = n^2\left(a + \frac{1}{2} + \frac{1}{2n}\right)\]<br/>Case 1: \(a > -1\). Divide numerator and denominator by \(n^{a+1}\):<br/>\[\lim_{n \to \infty} \frac{\frac{1}{n}\sum_{k=1}^n \left(\frac{k}{n}\right)^a}{\left(1 + \frac{1}{n}\right)^{a-1}\left(a + \frac{1}{2} + \frac{1}{2n}\right)} = \frac{\int_0^1 x^a\,dx}{a + \frac{1}{2}} = \frac{1}{(a+1)\left(a + \frac{1}{2}\right)} = \frac{2}{(a+1)(2a+1)}\]<br/>Equating this to \(\frac{1}{60}\):<br/>\[(a+1)(2a+1) = 120 \implies 2a^2 + 3a - 119 = 0 \implies (a - 7)(2a + 17) = 0\]<br/>Since \(a > -1\), we obtain \(a = 7\).<br/><br/>Case 2: \(a < -1\). Here \(\sum_{k=1}^n k^a\) converges to a finite positive limit \(L > 1\), whereas \((n+1)^{a-1} n^2 \left(a + \frac{1}{2} + \frac{1}{2n}\right) \sim \left(a + \frac{1}{2}\right) n^{a+1} \to 0\) because \(a + 1 < 0\). Hence the limit diverges to \(\pm \infty\) and cannot equal \(\frac{1}{60}\). Thus \(a = -\frac{17}{2}\) is extraneous.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(a = 7\), \(\frac{2}{(7+1)(14+1)} = \frac{2}{8 \times 15} = \frac{1}{60}\). Therefore, \(a = 7\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(a \in \mathbb{R}\) (\(a \ne -1\)) दिया गया है तथा<br/>\[\lim_{n \to \infty} \frac{1^a + 2^a + \dots + n^a}{(n+1)^{a-1}[(na+1) + (na+2) + \dots + (na+n)]} = \frac{1}{60}\]</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>रीमान योग के अभिसरण को सुनिश्चित करने के लिए हमें \(a > -1\) और \(a < -1\) की स्थितियों की अलग-अलग जाँच करनी होगी।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>प्रथम \(n\) प्राकृत संख्याओं का योग: \(\sum_{k=1}^n k = \frac{n(n+1)}{2}\)।<br/>\(a > -1\) के लिए रीमान योग से निश्चित समाकल: \(\lim_{n \to \infty} \frac{1}{n} \sum_{k=1}^n \left(\frac{k}{n}\right)^a = \int_0^1 x^a\,dx = \frac{1}{a+1}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>हर में कोष्ठक को सरल करने पर:<br/>\[\sum_{k=1}^{n} (na + k) = n^2 a + \frac{n(n+1)}{2} = n^2\left(a + \frac{1}{2} + \frac{1}{2n}\right)\]<br/>स्थिति 1: \(a > -1\)। अंश और हर को \(n^{a+1}\) से भाग देने पर:<br/>\[\lim_{n \to \infty} \frac{\frac{1}{n}\sum_{k=1}^n \left(\frac{k}{n}\right)^a}{\left(1 + \frac{1}{n}\right)^{a-1}\left(a + \frac{1}{2} + \frac{1}{2n}\right)} = \frac{\int_0^1 x^a\,dx}{a + \frac{1}{2}} = \frac{1}{(a+1)\left(a + \frac{1}{2}\right)} = \frac{2}{(a+1)(2a+1)}\]<br/>इसे \(\frac{1}{60}\) के बराबर रखने पर:<br/>\[(a+1)(2a+1) = 120 \implies 2a^2 + 3a - 119 = 0 \implies (a - 7)(2a + 17) = 0\]<br/>चूँकि \(a > -1\), अतः \(a = 7\) प्राप्त होता है।<br/><br/>स्थिति 2: \(a < -1\)। यहाँ \(\sum_{k=1}^n k^a\) एक परिमित धनात्मक सीमा \(L > 1\) की ओर अभिसरित होता है, जबकि \((n+1)^{a-1} n^2 \left(a + \frac{1}{2} + \frac{1}{2n}\right) \sim \left(a + \frac{1}{2}\right) n^{a+1} \to 0\) क्योंकि \(a + 1 < 0\)। अतः सीमा \(\pm \infty\) की ओर अपसरित होती है और \(\frac{1}{60}\) के बराबर नहीं हो सकती। इसलिए \(a = -\frac{17}{2}\) अमान्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = 7\) के लिए, \(\frac{2}{(7+1)(14+1)} = \frac{2}{8 \times 15} = \frac{1}{60}\)। अतः \(a = 7\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(5\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(7\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{15}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{17}{2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_Q46 - Circles touching x-axis with given y-intercept</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Circle(s) touching \(x\)-axis at a distance \(3\) from the origin and having an intercept of length \(2\sqrt{7}\) on \(y\)-axis is (are)</p>
+<hr/>
+<p>\(x\)-अक्ष को मूलबिन्दु से \(3\) दूरी पर स्पर्श करने वाला (वाले) तथा \(y\)-अक्ष पर \(2\sqrt{7}\) अंतःखंड बनाने वाला (वाले) वृत्त है (हैं)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A circle touches the \(x\)-axis at a distance \(3\) from the origin, so the point of tangency is \((3, 0)\) or \((-3, 0)\). It also cuts an intercept of length \(2\sqrt{7}\) on the \(y\)-axis.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the centre of the circle be \((h, k)\) and its radius be \(r\). Since it touches the \(x\)-axis at \((h, 0)\), we have \(h = \pm 3\) and \(r = |k|\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the general circle \(x^2 + y^2 + 2gx + 2fy + c = 0\), the length of the \(y\)-intercept is \(2\sqrt{f^2 - c}\). Equivalently, from the right triangle formed by the centre, the midpoint of the \(y\)-intercept, and an endpoint of the \(y\)-intercept: \(r^2 = h^2 + \left(\frac{\text{intercept}}{2}\right)^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the right-triangle relation:<br/>\[r^2 = h^2 + \left(\frac{2\sqrt{7}}{2}\right)^2 = (\pm 3)^2 + (\sqrt{7})^2 = 9 + 7 = 16\]<br/>Thus \(r = 4\), which gives \(k = \pm 4\).<br/>For \(h = 3\) and \(k = \pm 4\), the equations of the circles are:<br/>\[(x - 3)^2 + (y \mp 4)^2 = 16\]<br/>Expanding both equations:<br/>\[x^2 + y^2 - 6x \mp 8y + 9 = 0\]<br/>That is, \(x^2 + y^2 - 6x + 8y + 9 = 0\) and \(x^2 + y^2 - 6x - 8y + 9 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For both \(x^2 + y^2 - 6x + 8y + 9 = 0\) and \(x^2 + y^2 - 6x - 8y + 9 = 0\), setting \(y = 0\) gives \((x-3)^2 = 0\) (tangent at \((3,0)\)), and setting \(x = 0\) gives \(y^2 \pm 8y + 9 = 0\), whose roots have difference \(\sqrt{64 - 36} = 2\sqrt{7}\). Thus, the required circles are \(x^2 + y^2 - 6x + 8y + 9 = 0\) and \(x^2 + y^2 - 6x - 8y + 9 = 0\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एक वृत्त \(x\)-अक्ष को मूलबिन्दु से \(3\) दूरी पर स्पर्श करता है, अतः स्पर्श बिंदु \((3, 0)\) या \((-3, 0)\) है। यह \(y\)-अक्ष पर \(2\sqrt{7}\) लंबाई का अंतःखंड भी काटता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना वृत्त का केंद्र \((h, k)\) और त्रिज्या \(r\) है। चूँकि यह \(x\)-अक्ष को \((h, 0)\) पर स्पर्श करता है, इसलिए \(h = \pm 3\) और \(r = |k|\) होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>व्यापक वृत्त \(x^2 + y^2 + 2gx + 2fy + c = 0\) के लिए, \(y\)-अंतःखंड की लंबाई \(2\sqrt{f^2 - c}\) होती है। समतुल्यतः, केंद्र, \(y\)-अंतःखंड के मध्य-बिंदु और \(y\)-अंतःखंड के एक सिरे से बने समकोण त्रिभुज से: \(r^2 = h^2 + \left(\frac{\text{अंतःखंड}}{2}\right)^2\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>समकोण त्रिभुज संबंध का उपयोग करने पर:<br/>\[r^2 = h^2 + \left(\frac{2\sqrt{7}}{2}\right)^2 = (\pm 3)^2 + (\sqrt{7})^2 = 9 + 7 = 16\]<br/>अतः \(r = 4\), जिससे \(k = \pm 4\) प्राप्त होता है।<br/>\(h = 3\) और \(k = \pm 4\) के लिए, वृत्तों के समीकरण हैं:<br/>\[(x - 3)^2 + (y \mp 4)^2 = 16\]<br/>दोनों समीकरणों का प्रसार करने पर:<br/>\[x^2 + y^2 - 6x \mp 8y + 9 = 0\]<br/>अर्थात्, \(x^2 + y^2 - 6x + 8y + 9 = 0\) और \(x^2 + y^2 - 6x - 8y + 9 = 0\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x^2 + y^2 - 6x + 8y + 9 = 0\) और \(x^2 + y^2 - 6x - 8y + 9 = 0\) दोनों में \(y = 0\) रखने पर \((x-3)^2 = 0\) (\((3,0)\) पर स्पर्श) प्राप्त होता है, और \(x = 0\) रखने पर \(y^2 \pm 8y + 9 = 0\) प्राप्त होता है, जिसके मूलों का अंतर \(\sqrt{64 - 36} = 2\sqrt{7}\) है। अतः अभीष्ट वृत्त \(x^2 + y^2 - 6x + 8y + 9 = 0\) और \(x^2 + y^2 - 6x - 8y + 9 = 0\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - 6x + 8y + 9 = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - 6x + 7y + 9 = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - 6x - 8y + 9 = 0\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(x^2 + y^2 - 6x - 7y + 9 = 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_Q47 - Coplanarity condition for two 3D lines</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Two lines \(L_1 : x = 5,\ \frac{y}{3 - \alpha} = \frac{z}{-2}\) and \(L_2 : x = \alpha,\ \frac{y}{-1} = \frac{z}{2 - \alpha}\) are coplanar. Then \(\alpha\) can take value(s)</p>
+<hr/>
+<p>दो रेखाएँ \(L_1 : x = 5,\ \frac{y}{3 - \alpha} = \frac{z}{-2}\) तथा \(L_2 : x = \alpha,\ \frac{y}{-1} = \frac{z}{2 - \alpha}\) समतलीय हैं। तब \(\alpha\) का मान हो सकता है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Line \(L_1\) passes through \(A_1(5, 0, 0)\) with direction vector \(\mathbf{b}_1 = (0,\ 3 - \alpha,\ -2)\).<br/>Line \(L_2\) passes through \(A_2(\alpha, 0, 0)\) with direction vector \(\mathbf{b}_2 = (0,\ -1,\ 2 - \alpha)\).<br/>Both lines are coplanar.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Two lines in \(\mathbb{R}^3\) are coplanar if and only if the scalar triple product \([\overrightarrow{A_1 A_2},\ \mathbf{b}_1,\ \mathbf{b}_2] = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The scalar triple product is given by the \(3 \times 3\) determinant:<br/>\[\begin{vmatrix} x_2 - x_1 & y_2 - y_1 & z_2 - z_1 \\ l_1 & m_1 & n_1 \\ l_2 & m_2 & n_2 \end{vmatrix} = 0\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Here \(\overrightarrow{A_1 A_2} = (\alpha - 5,\ 0,\ 0)\). Setting the determinant to zero:<br/>\[\begin{vmatrix} \alpha - 5 & 0 & 0 \\ 0 & 3 - \alpha & -2 \\ 0 & -1 & 2 - \alpha \end{vmatrix} = 0\]<br/>Expanding along the first row:<br/>\[(\alpha - 5)\big[(3 - \alpha)(2 - \alpha) - (-2)(-1)\big] = 0\]<br/>\[(\alpha - 5)(\alpha^2 - 5\alpha + 6 - 2) = 0\]<br/>\[(\alpha - 5)(\alpha^2 - 5\alpha + 4) = 0\]<br/>\[(\alpha - 5)(\alpha - 1)(\alpha - 4) = 0\]<br/>Thus \(\alpha = 1,\ 4,\) or \(5\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(\alpha = 1\) and \(\alpha = 4\), the direction ratios are well-defined and the lines are parallel or intersecting in a common plane. Among the given choices, \(\alpha\) can take the values \(1\) and \(4\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>रेखा \(L_1\) बिंदु \(A_1(5, 0, 0)\) से होकर जाती है और इसका दिक्-सदिश \(\mathbf{b}_1 = (0,\ 3 - \alpha,\ -2)\) है।<br/>रेखा \(L_2\) बिंदु \(A_2(\alpha, 0, 0)\) से होकर जाती है और इसका दिक्-सदिश \(\mathbf{b}_2 = (0,\ -1,\ 2 - \alpha)\) है।<br/>दोनों रेखाएँ समतलीय हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(\mathbb{R}^3\) में दो रेखाएँ समतलीय होती हैं यदि और केवल यदि अदिश त्रिक गुणनफल \([\overrightarrow{A_1 A_2},\ \mathbf{b}_1,\ \mathbf{b}_2] = 0\) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अदिश त्रिक गुणनफल \(3 \times 3\) सारणिक द्वारा दिया जाता है:<br/>\[\begin{vmatrix} x_2 - x_1 & y_2 - y_1 & z_2 - z_1 \\ l_1 & m_1 & n_1 \\ l_2 & m_2 & n_2 \end{vmatrix} = 0\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>यहाँ \(\overrightarrow{A_1 A_2} = (\alpha - 5,\ 0,\ 0)\) है। सारणिक को शून्य के बराबर रखने पर:<br/>\[\begin{vmatrix} \alpha - 5 & 0 & 0 \\ 0 & 3 - \alpha & -2 \\ 0 & -1 & 2 - \alpha \end{vmatrix} = 0\]<br/>प्रथम पंक्ति के अनुदिश प्रसार करने पर:<br/>\[(\alpha - 5)\big[(3 - \alpha)(2 - \alpha) - (-2)(-1)\big] = 0\]<br/>\[(\alpha - 5)(\alpha^2 - 5\alpha + 6 - 2) = 0\]<br/>\[(\alpha - 5)(\alpha^2 - 5\alpha + 4) = 0\]<br/>\[(\alpha - 5)(\alpha - 1)(\alpha - 4) = 0\]<br/>अतः \(\alpha = 1,\ 4,\) या \(5\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\alpha = 1\) और \(\alpha = 4\) के लिए, दिक्-अनुपात सुपरिभाषित हैं और रेखाएँ एक उभयनिष्ठ समतल में समांतर या प्रतिच्छेदी हैं। दिए गए मानों में से \(\alpha\) का मान \(1\) और \(4\) हो सकता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>1</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>2</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>3</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>4</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION1_Q48 - Side lengths of triangle with incircle tangent segments</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a triangle \(PQR\), \(P\) is the largest angle and \(\cos P = \frac{1}{3}\). Further the incircle of the triangle touches the sides \(PQ\), \(QR\) and \(RP\) at \(N\), \(L\) and \(M\) respectively, such that the lengths of \(PN\), \(QL\) and \(RM\) are consecutive even integers. Then possible length(s) of the side(s) of the triangle is (are)</p>
+<hr/>
+<p>त्रिभुज \(PQR\) में \(P\) बृहत्तम कोण है तथा \(\cos P = \frac{1}{3}\)। इसके अतिरिक्त त्रिभुज का अंतःवृत्त भुजाओं \(PQ\), \(QR\) तथा \(RP\) को क्रमशः \(N\), \(L\) तथा \(M\) पर इस तरह स्पर्श करता है कि \(PN\), \(QL\) तथा \(RM\) की लम्बाइयाँ क्रमागत सम पूर्णसंख्याएँ हैं। तब त्रिभुज की भुजा (भुजाओं) की सम्भावित लम्बाई (लम्बाइयाँ) है (हैं)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), \(\angle P\) is the largest angle with \(\cos P = \frac{1}{3}\). The incircle touches \(PQ, QR, RP\) at \(N, L, M\) respectively, and \(PN, QL, RM\) are consecutive even integers.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(x = PN = PM\), \(y = QN = QL\), and \(z = RL = RM\) (equal tangents from a vertex to the incircle). Then the side lengths opposite to \(P, Q, R\) are \(p = QR = y + z\), \(q = RP = x + z\), and \(r = PQ = x + y\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Since \(P\) is the largest angle, \(QR = p\) is the longest side, so \(p > q\) and \(p > r\), which implies \(y + z > x + z \implies y > x\) and \(y + z > x + y \implies z > x\).<br/>By the Law of Cosines:<br/>\[\cos P = \frac{q^2 + r^2 - p^2}{2qr}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(x, y, z\) are consecutive even integers and \(x\) is strictly smaller than both \(y\) and \(z\), we can write \(\{x, y, z\} = \{2k,\ 2k+2,\ 2k+4\}\) with \(x = 2k\) (where \(k \ge 1\) is an integer).<br/>Regardless of whether \((y, z) = (2k+2, 2k+4)\) or \((2k+4, 2k+2)\), the side lengths are:<br/>\[p = y + z = 4k + 6, \quad \{q, r\} = \{4k + 2,\ 4k + 4\}\]<br/>Let \(m = 4k + 4\), so \(p = m + 2\) and \(\{q, r\} = \{m - 2,\ m\}\). Substituting into the Law of Cosines:<br/>\[\frac{(m - 2)^2 + m^2 - (m + 2)^2}{2m(m - 2)} = \frac{1}{3}\]<br/>\[\frac{m^2 - 8m}{2m(m - 2)} = \frac{1}{3} \implies \frac{m - 8}{2(m - 2)} = \frac{1}{3}\]<br/>\[3m - 24 = 2m - 4 \implies m = 20\]<br/>Thus \(4k + 4 = 20 \implies k = 4\), and the side lengths of \(\triangle PQR\) are \(18,\ 20,\) and \(22\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With sides \(18, 20, 22\), the triangle inequality holds (\(18 + 20 > 22\)) and \(\cos P = \frac{18^2 + 20^2 - 22^2}{2 \times 18 \times 20} = \frac{240}{720} = \frac{1}{3}\). Among the given choices, the possible side lengths are \(18\) and \(22\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\triangle PQR\) में \(\angle P\) बृहत्तम कोण है तथा \(\cos P = \frac{1}{3}\) है। अंतःवृत्त भुजाओं \(PQ, QR, RP\) को क्रमशः \(N, L, M\) पर स्पर्श करता है, और \(PN, QL, RM\) क्रमागत सम पूर्णसंख्याएँ हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(x = PN = PM\), \(y = QN = QL\), तथा \(z = RL = RM\) (किसी शीर्ष से अंतःवृत्त पर खींची गई स्पर्श रेखाएँ बराबर होती हैं)। तब \(P, Q, R\) के सम्मुख भुजाओं की लंबाइयाँ क्रमशः \(p = QR = y + z\), \(q = RP = x + z\), तथा \(r = PQ = x + y\) हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>चूँकि \(P\) बृहत्तम कोण है, अतः \(QR = p\) सबसे लंबी भुजा है, इसलिए \(p > q\) और \(p > r\), जिससे \(y + z > x + z \implies y > x\) तथा \(y + z > x + y \implies z > x\) प्राप्त होता है।<br/>कोज्या नियम (Law of Cosines) से:<br/>\[\cos P = \frac{q^2 + r^2 - p^2}{2qr}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>चूँकि \(x, y, z\) क्रमागत सम पूर्णांक हैं और \(x\), \(y\) तथा \(z\) दोनों से छोटा है, इसलिए हम \(\{x, y, z\} = \{2k,\ 2k+2,\ 2k+4\}\) लिख सकते हैं जहाँ \(x = 2k\) (\(k \ge 1\) एक पूर्णांक है)।<br/>चाहे \((y, z) = (2k+2, 2k+4)\) हो या \((2k+4, 2k+2)\), भुजाओं की लंबाइयाँ होंगी:<br/>\[p = y + z = 4k + 6, \quad \{q, r\} = \{4k + 2,\ 4k + 4\}\]<br/>माना \(m = 4k + 4\), तो \(p = m + 2\) और \(\{q, r\} = \{m - 2,\ m\}\)। कोज्या नियम में मान रखने पर:<br/>\[\frac{(m - 2)^2 + m^2 - (m + 2)^2}{2m(m - 2)} = \frac{1}{3}\]<br/>\[\frac{m^2 - 8m}{2m(m - 2)} = \frac{1}{3} \implies \frac{m - 8}{2(m - 2)} = \frac{1}{3}\]<br/>\[3m - 24 = 2m - 4 \implies m = 20\]<br/>अतः \(4k + 4 = 20 \implies k = 4\), और \(\triangle PQR\) की भुजाओं की लंबाइयाँ \(18,\ 20,\) और \(22\) हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>भुजाओं \(18, 20, 22\) के लिए त्रिभुज असमिका संतुष्ट होती है (\(18 + 20 > 22\)) तथा \(\cos P = \frac{18^2 + 20^2 - 22^2}{2 \times 18 \times 20} = \frac{240}{720} = \frac{1}{3}\) है। दिए गए मानों में से भुजाओं की संभावित लंबाइयाँ \(18\) और \(22\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>16</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>18</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>24</p>]]></text>
+    </answer>
+    <answer fraction="50" format="html">
+      <text><![CDATA[<p>22</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_Q49 - Area of complex region defined by sector</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph:</strong><br/>Let \(S = S_1 \cap S_2 \cap S_3\), where<br/>
+\[S_1 = \{z \in \mathbb{C} : |z| < 4\}, \quad S_2 = \left\{z \in \mathbb{C} : \operatorname{Im}\left[\frac{z-1+\sqrt{3}i}{1-\sqrt{3}i}\right] > 0\right\} \text{ and } S_3 = \{z \in \mathbb{C} : \operatorname{Re} z > 0\}.\]</p>
+<p>Area of \(S =\)</p>
+<hr/>
+<p><strong>अनुच्छेद:</strong><br/>माना कि \(S = S_1 \cap S_2 \cap S_3\), जहाँ<br/>
+\[S_1 = \{z \in \mathbb{C} : |z| < 4\}, \quad S_2 = \left\{z \in \mathbb{C} : \operatorname{Im}\left[\frac{z-1+\sqrt{3}i}{1-\sqrt{3}i}\right] > 0\right\} \text{ तथा } S_3 = \{z \in \mathbb{C} : \operatorname{Re} z > 0\}.\]</p>
+<p>\(S\) का क्षेत्रफल \(=\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(S = S_1 \cap S_2 \cap S_3\) where \(S_1 = \{z : |z| < 4\}\), \(S_2 = \left\{z : \operatorname{Im}\left[\frac{z-1+\sqrt{3}i}{1-\sqrt{3}i}\right] > 0\right\}\), and \(S_3 = \{z : \operatorname{Re} z > 0\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Representing \(z = r e^{i\theta}\) in polar coordinates with \(r \ge 0\) and \(\theta \in (-\pi, \pi]\), the region \(S\) is a circular sector centered at the origin.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area of a circular sector of radius \(R\) and central angle \(\Delta\theta\) is \(A = \frac{1}{2} R^2 \Delta\theta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, simplify the condition for \(S_2\):<br/>\[\frac{z - 1 + \sqrt{3}i}{1 - \sqrt{3}i} = \frac{z}{1 - \sqrt{3}i} - 1\]<br/>Since subtracting a real number \(1\) does not change the imaginary part:<br/>\[\operatorname{Im}\left(\frac{z}{1 - \sqrt{3}i}\right) > 0\]<br/>Note that \(1 - \sqrt{3}i = 2e^{-i\pi/3}\), so \(\frac{z}{1 - \sqrt{3}i} = \frac{r}{2} e^{i(\theta + \pi/3)}\). Thus:<br/>\[\frac{r}{2}\sin\left(\theta + \frac{\pi}{3}\right) > 0 \implies -\frac{\pi}{3} < \theta < \frac{2\pi}{3}\]<br/>Next, \(S_3\) requires \(\operatorname{Re} z > 0\), which gives \(-\frac{\pi}{2} < \theta < \frac{\pi}{2}\).<br/>Intersecting \(S_2\) and \(S_3\) gives \(-\frac{\pi}{3} < \theta < \frac{\pi}{2}\), with \(0 < r < 4\) from \(S_1\).<br/>The central angle of sector \(S\) is:<br/>\[\Delta\theta = \frac{\pi}{2} - \left(-\frac{\pi}{3}\right) = \frac{5\pi}{6}\]<br/>Hence, the area of \(S\) is:<br/>\[A = \frac{1}{2} \times 4^2 \times \frac{5\pi}{6} = 8 \times \frac{5\pi}{6} = \frac{20\pi}{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{5\pi}{6} < \pi\), the area \(\frac{20\pi}{3}\) is less than half the area of the full disk \(\pi (4^2) = 16\pi\), which is geometrically consistent. The area of \(S\) is \(\frac{20\pi}{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(S = S_1 \cap S_2 \cap S_3\) दिया गया है जहाँ \(S_1 = \{z : |z| < 4\}\), \(S_2 = \left\{z : \operatorname{Im}\left[\frac{z-1+\sqrt{3}i}{1-\sqrt{3}i}\right] > 0\right\}\), तथा \(S_3 = \{z : \operatorname{Re} z > 0\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(z = r e^{i\theta}\) को ध्रुवीय निर्देशांकों में \(r \ge 0\) और \(\theta \in (-\pi, \pi]\) के साथ निरूपित करने पर, क्षेत्र \(S\) मूलबिन्दु पर केंद्रित एक वृत्तीय त्रिज्यखंड है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>त्रिज्या \(R\) और केंद्रीय कोण \(\Delta\theta\) वाले वृत्तीय त्रिज्यखंड का क्षेत्रफल \(A = \frac{1}{2} R^2 \Delta\theta\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>पहले \(S_2\) की शर्त को सरल करने पर:<br/>\[\frac{z - 1 + \sqrt{3}i}{1 - \sqrt{3}i} = \frac{z}{1 - \sqrt{3}i} - 1\]<br/>चूँकि वास्तविक संख्या \(1\) घटाने से काल्पनिक भाग नहीं बदलता:<br/>\[\operatorname{Im}\left(\frac{z}{1 - \sqrt{3}i}\right) > 0\]<br/>चूँकि \(1 - \sqrt{3}i = 2e^{-i\pi/3}\), अतः \(\frac{z}{1 - \sqrt{3}i} = \frac{r}{2} e^{i(\theta + \pi/3)}\)। इसलिए:<br/>\[\frac{r}{2}\sin\left(\theta + \frac{\pi}{3}\right) > 0 \implies -\frac{\pi}{3} < \theta < \frac{2\pi}{3}\]<br/>आगे, \(S_3\) के लिए \(\operatorname{Re} z > 0\) आवश्यक है, जिससे \(-\frac{\pi}{2} < \theta < \frac{\pi}{2}\) प्राप्त होता है।<br/>\(S_2\) और \(S_3\) का प्रतिच्छेदन लेने पर \(-\frac{\pi}{3} < \theta < \frac{\pi}{2}\) तथा \(S_1\) से \(0 < r < 4\) प्राप्त होता है।<br/>त्रिज्यखंड \(S\) का केंद्रीय कोण है:<br/>\[\Delta\theta = \frac{\pi}{2} - \left(-\frac{\pi}{3}\right) = \frac{5\pi}{6}\]<br/>अतः \(S\) का क्षेत्रफल है:<br/>\[A = \frac{1}{2} \times 4^2 \times \frac{5\pi}{6} = 8 \times \frac{5\pi}{6} = \frac{20\pi}{3}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\frac{5\pi}{6} < \pi\), इसलिए क्षेत्रफल \(\frac{20\pi}{3}\) पूर्ण चक्र के क्षेत्रफल \(16\pi\) के आधे से कम है, जो ज्यामितीय रूप से संगत है। \(S\) का क्षेत्रफल \(\frac{20\pi}{3}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{10\pi}{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{20\pi}{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{16\pi}{3}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{32\pi}{3}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_Q50 - Minimum distance from point to complex sector</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph:</strong><br/>Let \(S = S_1 \cap S_2 \cap S_3\), where<br/>
+\[S_1 = \{z \in \mathbb{C} : |z| < 4\}, \quad S_2 = \left\{z \in \mathbb{C} : \operatorname{Im}\left[\frac{z-1+\sqrt{3}i}{1-\sqrt{3}i}\right] > 0\right\} \text{ and } S_3 = \{z \in \mathbb{C} : \operatorname{Re} z > 0\}.\]</p>
+<p>\(\min_{z \in S} |1 - 3i - z| =\)</p>
+<hr/>
+<p><strong>अनुच्छेद:</strong><br/>माना कि \(S = S_1 \cap S_2 \cap S_3\), जहाँ<br/>
+\[S_1 = \{z \in \mathbb{C} : |z| < 4\}, \quad S_2 = \left\{z \in \mathbb{C} : \operatorname{Im}\left[\frac{z-1+\sqrt{3}i}{1-\sqrt{3}i}\right] > 0\right\} \text{ तथा } S_3 = \{z \in \mathbb{C} : \operatorname{Re} z > 0\}.\]</p>
+<p>\(\min_{z \in S} |1 - 3i - z| =\)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the paragraph, \(S\) is the open circular sector \(\{r e^{i\theta} : 0 < r < 4,\ -\frac{\pi}{3} < \theta < \frac{\pi}{2}\}\). We need to find \(\min_{z \in S} |1 - 3i - z|\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the Argand plane, \(|1 - 3i - z|\) represents the Euclidean distance between the point \(P(1, -3)\) and a point \(z(x, y) \in S\). Here the minimum (more precisely, infimum over the open set \(S\)) is the perpendicular distance from \(P\) to the nearest boundary of \(S\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The perpendicular distance from a point \((x_0, y_0)\) to a line \(ax + by + c = 0\) is:<br/>\[d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, check the position of \(P(1, -3)\):<br/>- Distance from the origin: \(|1 - 3i| = \sqrt{1^2 + (-3)^2} = \sqrt{10} < 4\).<br/>- Argument: \(1 > 0\) and \(-3 < -\sqrt{3}\), so \(\tan\theta_P = -3 < -\sqrt{3} = \tan\left(-\frac{\pi}{3}\right)\), meaning \(-\frac{\pi}{2} < \theta_P < -\frac{\pi}{3}\).<br/><br/>Thus \(P(1, -3)\) lies outside \(S\), just below the lower boundary ray \(\theta = -\frac{\pi}{3}\), which has Cartesian equation \(y = -\sqrt{3}x\) (or \(\sqrt{3}x + y = 0\)) for \(x > 0\).<br/>The perpendicular from \(P(1, -3)\) onto the line \(\sqrt{3}x + y = 0\) lands at \(x > 0\) with distance from origin less than \(\sqrt{10} < 4\), so the foot of the perpendicular lies on the boundary of \(S\).<br/>Computing this perpendicular distance:<br/>\[d = \frac{|\sqrt{3}(1) + (-3)|}{\sqrt{(\sqrt{3})^2 + 1^2}} = \frac{|\sqrt{3} - 3|}{2} = \frac{3 - \sqrt{3}}{2}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(3 > \sqrt{3}\), \(\frac{3 - \sqrt{3}}{2} > 0\). Therefore, \(\min_{z \in S} |1 - 3i - z| = \frac{3 - \sqrt{3}}{2}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अनुच्छेद से, \(S\) विवृत वृत्तीय त्रिज्यखंड \(\{r e^{i\theta} : 0 < r < 4,\ -\frac{\pi}{3} < \theta < \frac{\pi}{2}\}\) है। हमें \(\min_{z \in S} |1 - 3i - z|\) ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आर्गैंड तल में, \(|1 - 3i - z|\) बिंदु \(P(1, -3)\) और बिंदु \(z(x, y) \in S\) के बीच की यूक्लिडियन दूरी को दर्शाता है। यहाँ न्यूनतम मान (अधिक सटीक रूप से, विवृत समुच्चय \(S\) पर निम्नक) \(P\) से \(S\) की निकटतम सीमा की लंबवत दूरी है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>बिंदु \((x_0, y_0)\) से रेखा \(ax + by + c = 0\) की लंबवत दूरी है:<br/>\[d = \frac{|ax_0 + by_0 + c|}{\sqrt{a^2 + b^2}}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>पहले \(P(1, -3)\) की स्थिति की जाँच करते हैं:<br/>- मूलबिन्दु से दूरी: \(|1 - 3i| = \sqrt{1^2 + (-3)^2} = \sqrt{10} < 4\)।<br/>- कोणांक: \(1 > 0\) और \(-3 < -\sqrt{3}\), अतः \(\tan\theta_P = -3 < -\sqrt{3} = \tan\left(-\frac{\pi}{3}\right)\), अर्थात् \(-\frac{\pi}{2} < \theta_P < -\frac{\pi}{3}\)।<br/><br/>इस प्रकार \(P(1, -3)\) क्षेत्र \(S\) के बाहर, निचली सीमा किरण \(\theta = -\frac{\pi}{3}\) के ठीक नीचे स्थित है, जिसका \(x > 0\) के लिए कार्तीय समीकरण \(y = -\sqrt{3}x\) (या \(\sqrt{3}x + y = 0\)) है।<br/>\(P(1, -3)\) से रेखा \(\sqrt{3}x + y = 0\) पर डाला गया लंब \(x > 0\) पर गिरता है और मूलबिन्दु से इसकी दूरी \(\sqrt{10} < 4\) से कम है, अतः लंबपाद \(S\) की सीमा पर स्थित है।<br/>इस लंबवत दूरी की गणना करने पर:<br/>\[d = \frac{|\sqrt{3}(1) + (-3)|}{\sqrt{(\sqrt{3})^2 + 1^2}} = \frac{|\sqrt{3} - 3|}{2} = \frac{3 - \sqrt{3}}{2}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(3 > \sqrt{3}\), अतः \(\frac{3 - \sqrt{3}}{2} > 0\)। इसलिए \(\min_{z \in S} |1 - 3i - z| = \frac{3 - \sqrt{3}}{2}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{2-\sqrt{3}}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{2+\sqrt{3}}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{3-\sqrt{3}}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{3+\sqrt{3}}{2}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_Q51 - Probability that balls drawn from three boxes have same colour</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph:</strong><br/>A box \(B_1\) contains \(1\) white ball, \(3\) red balls and \(2\) black balls. Another box \(B_2\) contains \(2\) white balls, \(3\) red balls and \(4\) black balls. A third box \(B_3\) contains \(3\) white balls, \(4\) red balls and \(5\) black balls.</p>
+<p>If \(1\) ball is drawn from each of the boxes \(B_1\), \(B_2\) and \(B_3\), the probability that all \(3\) drawn balls are of the same colour is</p>
+<hr/>
+<p><strong>अनुच्छेद:</strong><br/>एक पेटी \(B_1\) में \(1\) सफेद गेंद, \(3\) लाल गेंदें तथा \(2\) काली गेंदें हैं। एक दूसरी पेटी \(B_2\) में \(2\) सफेद गेंदें, \(3\) लाल गेंदें तथा \(4\) काली गेंदें हैं। एक तीसरी पेटी \(B_3\) में \(3\) सफेद गेंदें, \(4\) लाल गेंदें तथा \(5\) काली गेंदें हैं।</p>
+<p>यदि पेटियों \(B_1\), \(B_2\) तथा \(B_3\) में प्रत्येक से \(1\) गेंद निकाली जाती है, तब निकाली गई सभी \(3\) गेंदों के एक ही रंग के होने की प्रायिकता है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>- Box \(B_1\): \(1\) white (W), \(3\) red (R), \(2\) black (B); total \(= 6\) balls.<br/>- Box \(B_2\): \(2\) white (W), \(3\) red (R), \(4\) black (B); total \(= 9\) balls.<br/>- Box \(B_3\): \(3\) white (W), \(4\) red (R), \(5\) black (B); total \(= 12\) balls.<br/>One ball is drawn independently from each box.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Draws from different boxes are mutually independent, and the three colour events (all white, all red, all black) are mutually exclusive.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[P(\text{all same colour}) = P(W_1 \cap W_2 \cap W_3) + P(R_1 \cap R_2 \cap R_3) + P(B_1 \cap B_2 \cap B_3)\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute each probability:<br/>- All white: \(\frac{1}{6} \times \frac{2}{9} \times \frac{3}{12} = \frac{6}{648}\)<br/>- All red: \(\frac{3}{6} \times \frac{3}{9} \times \frac{4}{12} = \frac{36}{648}\)<br/>- All black: \(\frac{2}{6} \times \frac{4}{9} \times \frac{5}{12} = \frac{40}{648}\)<br/><br/>Adding the three mutually exclusive probabilities:<br/>\[P(\text{all same colour}) = \frac{6 + 36 + 40}{648} = \frac{82}{648}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 < \frac{82}{648} < 1\), the probability is valid. The required probability is \(\frac{82}{648}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>- पेटी \(B_1\): \(1\) सफेद (W), \(3\) लाल (R), \(2\) काली (B); कुल \(= 6\) गेंदें।<br/>- पेटी \(B_2\): \(2\) सफेद (W), \(3\) लाल (R), \(4\) काली (B); कुल \(= 9\) गेंदें।<br/>- पेटी \(B_3\): \(3\) सफेद (W), \(4\) लाल (R), \(5\) काली (B); कुल \(= 12\) गेंदें।<br/>प्रत्येक पेटी से स्वतंत्र रूप से \(1\) गेंद निकाली जाती है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>विभिन्न पेटियों से गेंद निकालना परस्पर स्वतंत्र है, और तीनों रंगों की घटनाएँ (सभी सफेद, सभी लाल, सभी काली) परस्पर अपवर्जी हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\[P(\text{सभी एक ही रंग की}) = P(W_1 \cap W_2 \cap W_3) + P(R_1 \cap R_2 \cap R_3) + P(B_1 \cap B_2 \cap B_3)\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>प्रत्येक प्रायिकता की गणना करने पर:<br/>- सभी सफेद: \(\frac{1}{6} \times \frac{2}{9} \times \frac{3}{12} = \frac{6}{648}\)<br/>- सभी लाल: \(\frac{3}{6} \times \frac{3}{9} \times \frac{4}{12} = \frac{36}{648}\)<br/>- सभी काली: \(\frac{2}{6} \times \frac{4}{9} \times \frac{5}{12} = \frac{40}{648}\)<br/><br/>तीनों परस्पर अपवर्जी प्रायिकताओं को जोड़ने पर:<br/>\[P(\text{सभी एक ही रंग की}) = \frac{6 + 36 + 40}{648} = \frac{82}{648}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(0 < \frac{82}{648} < 1\), यह प्रायिकता वैध है। अभीष्ट प्रायिकता \(\frac{82}{648}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{82}{648}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{90}{648}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{558}{648}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{566}{648}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_Q52 - Bayes theorem for balls drawn from randomly selected box</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph:</strong><br/>A box \(B_1\) contains \(1\) white ball, \(3\) red balls and \(2\) black balls. Another box \(B_2\) contains \(2\) white balls, \(3\) red balls and \(4\) black balls. A third box \(B_3\) contains \(3\) white balls, \(4\) red balls and \(5\) black balls.</p>
+<p>If \(2\) balls are drawn (without replacement) from a randomly selected box and one of the balls is white and the other ball is red, the probability that these \(2\) balls are drawn from box \(B_2\) is</p>
+<hr/>
+<p><strong>अनुच्छेद:</strong><br/>एक पेटी \(B_1\) में \(1\) सफेद गेंद, \(3\) लाल गेंदें तथा \(2\) काली गेंदें हैं। एक दूसरी पेटी \(B_2\) में \(2\) सफेद गेंदें, \(3\) लाल गेंदें तथा \(4\) काली गेंदें हैं। एक तीसरी पेटी \(B_3\) में \(3\) सफेद गेंदें, \(4\) लाल गेंदें तथा \(5\) काली गेंदें हैं।</p>
+<p>यदि \(2\) गेंदें एक यादृच्छिक चयनित पेटी से (बिना प्रतिस्थापन के) निकाली जाती हैं तथा एक गेंद सफेद व दूसरी गेंद लाल निकलती है, तब इन \(2\) गेंदों की पेटी \(B_2\) से निकलने की प्रायिकता है :</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Box contents: \(B_1(1\text{ W}, 3\text{ R}, 2\text{ B}; \text{total } 6)\), \(B_2(2\text{ W}, 3\text{ R}, 4\text{ B}; \text{total } 9)\), \(B_3(3\text{ W}, 4\text{ R}, 5\text{ B}; \text{total } 12)\). A box is chosen at random, so \(P(B_1) = P(B_2) = P(B_3) = \frac{1}{3}\), and \(2\) balls are drawn without replacement.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(E\) be the event that one ball is white and the other is red. We need the conditional probability \(P(B_2 \mid E)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' theorem:<br/>\[P(B_2 \mid E) = \frac{P(B_2)\,P(E \mid B_2)}{P(B_1)\,P(E \mid B_1) + P(B_2)\,P(E \mid B_2) + P(B_3)\,P(E \mid B_3)}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(P(E \mid B_i)\) for each box:<br/>- \(P(E \mid B_1) = \frac{\binom{1}{1}\binom{3}{1}}{\binom{6}{2}} = \frac{3}{15} = \frac{1}{5}\)<br/>- \(P(E \mid B_2) = \frac{\binom{2}{1}\binom{3}{1}}{\binom{9}{2}} = \frac{6}{36} = \frac{1}{6}\)<br/>- \(P(E \mid B_3) = \frac{\binom{3}{1}\binom{4}{1}}{\binom{12}{2}} = \frac{12}{66} = \frac{2}{11}\)<br/><br/>Since \(P(B_1) = P(B_2) = P(B_3) = \frac{1}{3}\), they cancel out in Bayes' formula:<br/>\[P(B_2 \mid E) = \frac{\frac{1}{6}}{\frac{1}{5} + \frac{1}{6} + \frac{2}{11}} = \frac{\frac{1}{6}}{\frac{66 + 55 + 60}{330}} = \frac{\frac{1}{6}}{\frac{181}{330}} = \frac{55}{181}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 < \frac{55}{181} < 1\) and \(\frac{66 + 55 + 60}{181} = 1\), the posterior probabilities sum to \(1\). The required probability is \(\frac{55}{181}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>पेटियों में गेंदें: \(B_1(1\text{ W}, 3\text{ R}, 2\text{ B}; \text{कुल } 6)\), \(B_2(2\text{ W}, 3\text{ R}, 4\text{ B}; \text{कुल } 9)\), \(B_3(3\text{ W}, 4\text{ R, 5\text{ B}; \text{कुल } 12)\)। एक पेटी यादृच्छिक रूप से चुनी जाती है, अतः \(P(B_1) = P(B_2) = P(B_3) = \frac{1}{3}\), और बिना प्रतिस्थापन के \(2\) गेंदें निकाली जाती हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना \(E\) वह घटना है जिसमें एक गेंद सफेद और दूसरी लाल है। हमें सप्रतिबंध प्रायिकता \(P(B_2 \mid E)\) ज्ञात करनी है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>बेज़ प्रमेय (Bayes' theorem) से:<br/>\[P(B_2 \mid E) = \frac{P(B_2)\,P(E \mid B_2)}{P(B_1)\,P(E \mid B_1) + P(B_2)\,P(E \mid B_2) + P(B_3)\,P(E \mid B_3)}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>प्रत्येक पेटी के लिए \(P(E \mid B_i)\) की गणना करने पर:<br/>- \(P(E \mid B_1) = \frac{\binom{1}{1}\binom{3}{1}}{\binom{6}{2}} = \frac{3}{15} = \frac{1}{5}\)<br/>- \(P(E \mid B_2) = \frac{\binom{2}{1}\binom{3}{1}}{\binom{9}{2}} = \frac{6}{36} = \frac{1}{6}\)<br/>- \(P(E \mid B_3) = \frac{\binom{3}{1}\binom{4}{1}}{\binom{12}{2}} = \frac{12}{66} = \frac{2}{11}\)<br/><br/>चूँकि \(P(B_1) = P(B_2) = P(B_3) = \frac{1}{3}\), ये बेज़ सूत्र में निरस्त हो जाते हैं:<br/>\[P(B_2 \mid E) = \frac{\frac{1}{6}}{\frac{1}{5} + \frac{1}{6} + \frac{2}{11}} = \frac{\frac{1}{6}}{\frac{66 + 55 + 60}{330}} = \frac{\frac{1}{6}}{\frac{181}{330}} = \frac{55}{181}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(0 < \frac{55}{181} < 1\) तथा \(\frac{66 + 55 + 60}{181} = 1\), उत्तर प्रायिकताओं का योग \(1\) है। अभीष्ट प्रायिकता \(\frac{55}{181}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{116}{181}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{126}{181}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(\frac{65}{181}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(\frac{55}{181}\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_Q53 - Sign of twice differentiable function satisfying differential inequality</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph:</strong><br/>Let \(f: [0, 1] \rightarrow \mathbb{R}\) (the set of all real numbers) be a function. Suppose the function \(f\) is twice differentiable, \(f(0) = f(1) = 0\) and satisfies \(f''(x) - 2f'(x) + f(x) \geq e^x\), \(x \in [0, 1]\).</p>
+<p>Which of the following is true for \(0 < x < 1\)?</p>
+<hr/>
+<p><strong>अनुच्छेद:</strong><br/>माना कि \(f: [0, 1] \rightarrow \mathbb{R}\) (सभी वास्तविक संख्याओं का समुच्चय) एक फलन है। मान लीजिये फलन \(f\) दो बार अवकलनीय है, \(f(0) = f(1) = 0\) तथा \(f''(x) - 2f'(x) + f(x) \geq e^x\), \(x \in [0, 1]\) को संतुष्ट करता है।</p>
+<p>निम्न में से कौन \(0 < x < 1\) के लिए सत्य है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a twice differentiable function \(f: [0, 1] \to \mathbb{R}\) with \(f(0) = f(1) = 0\) and \(f''(x) - 2f'(x) + f(x) \ge e^x\) for all \(x \in [0, 1]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Define the auxiliary function \(g(x) = e^{-x}f(x)\) on \([0, 1]\). Since \(e^{-x} > 0\) for all \(x \in [0, 1]\), \(f(x)\) and \(g(x)\) always have the same sign.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating \(g(x) = e^{-x}f(x)\) twice:<br/>\[g'(x) = e^{-x}(f'(x) - f(x))\]<br/>\[g''(x) = e^{-x}(f''(x) - 2f'(x) + f(x))\]<br/>A twice differentiable function with \(g''(x) > 0\) on \([0, 1]\) is strictly convex on \([0, 1]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying the given inequality by \(e^{-x} > 0\):<br/>\[g''(x) = e^{-x}(f''(x) - 2f'(x) + f(x)) \ge e^{-x} \cdot e^x = 1 > 0\]<br/>Thus \(g(x)\) is strictly convex on \([0, 1]\).<br/>By strict convexity, for any \(x \in (0, 1)\), writing \(x = (1 - x) \cdot 0 + x \cdot 1\):<br/>\[g(x) < (1 - x)g(0) + x g(1)\]<br/>Since \(g(0) = e^0 f(0) = 0\) and \(g(1) = e^{-1} f(1) = 0\), we get:<br/>\[g(x) < 0 \quad \text{for all } x \in (0, 1)\]<br/>Since \(f(x) = e^x g(x)\) and \(e^x > 0\), it follows that \(f(x) < 0\) for all \(x \in (0, 1)\), i.e., \(-\infty < f(x) < 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking with a concrete example: \(f(x) = x(x - 1)e^x\) satisfies \(f(0) = f(1) = 0\), \(g(x) = x(x-1)\), \(g''(x) = 2 \ge 1\), and \(f(x) < 0\) on \((0, 1)\). Hence, \(-\infty < f(x) < 0\) is true for \(0 < x < 1\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें एक दो बार अवकलनीय फलन \(f: [0, 1] \to \mathbb{R}\) दिया गया है, जिसमें \(f(0) = f(1) = 0\) तथा सभी \(x \in [0, 1]\) के लिए \(f''(x) - 2f'(x) + f(x) \ge e^x\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\([0, 1]\) पर एक सहायक फलन \(g(x) = e^{-x}f(x)\) परिभाषित करें। चूँकि सभी \(x \in [0, 1]\) के लिए \(e^{-x} > 0\) है, अतः \(f(x)\) और \(g(x)\) का चिह्न सदैव समान होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(g(x) = e^{-x}f(x)\) का दो बार अवकलन करने पर:<br/>\[g'(x) = e^{-x}(f'(x) - f(x))\]<br/>\[g''(x) = e^{-x}(f''(x) - 2f'(x) + f(x))\]<br/>एक दो बार अवकलनीय फलन जिसके लिए \([0, 1]\) पर \(g''(x) > 0\) हो, \([0, 1]\) पर निरंतर उत्तल (strictly convex) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>दी गई असमिका को \(e^{-x} > 0\) से गुणा करने पर:<br/>\[g''(x) = e^{-x}(f''(x) - 2f'(x) + f(x)) \ge e^{-x} \cdot e^x = 1 > 0\]<br/>अतः \(g(x)\), \([0, 1]\) पर निरंतर उत्तल है।<br/>निरंतर उत्तलता के गुणधर्म से, किसी भी \(x \in (0, 1)\) के लिए \(x = (1 - x) \cdot 0 + x \cdot 1\) लिखने पर:<br/>\[g(x) < (1 - x)g(0) + x g(1)\]<br/>चूँकि \(g(0) = e^0 f(0) = 0\) और \(g(1) = e^{-1} f(1) = 0\), हमें प्राप्त होता है:<br/>\[g(x) < 0 \quad \text{सभी } x \in (0, 1) \text{ के लिए}\]<br/>चूँकि \(f(x) = e^x g(x)\) और \(e^x > 0\), इसलिए सभी \(x \in (0, 1)\) के लिए \(f(x) < 0\), अर्थात् \(-\infty < f(x) < 0\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>एक ठोस उदाहरण से जाँच करने पर: \(f(x) = x(x - 1)e^x\) शर्तों \(f(0) = f(1) = 0\), \(g(x) = x(x-1)\), \(g''(x) = 2 \ge 1\) को संतुष्ट करता है, और \((0, 1)\) पर \(f(x) < 0\) है। अतः \(0 < x < 1\) के लिए \(-\infty < f(x) < 0\) सत्य है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(0 < f(x) < \infty\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{1}{2} < f(x) < \frac{1}{2}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(-\frac{1}{4} < f(x) < 1\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(-\infty < f(x) < 0\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2013_SECTION2_Q54 - Derivative inequality from minimum of convex auxiliary function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Paragraph:</strong><br/>Let \(f: [0, 1] \rightarrow \mathbb{R}\) (the set of all real numbers) be a function. Suppose the function \(f\) is twice differentiable, \(f(0) = f(1) = 0\) and satisfies \(f''(x) - 2f'(x) + f(x) \geq e^x\), \(x \in [0, 1]\).</p>
+<p>If the function \(e^{-x}f(x)\) assumes its minimum in the interval \([0, 1]\) at \(x = \frac{1}{4}\), which of the following is true?</p>
+<hr/>
+<p><strong>अनुच्छेद:</strong><br/>माना कि \(f: [0, 1] \rightarrow \mathbb{R}\) (सभी वास्तविक संख्याओं का समुच्चय) एक फलन है। मान लीजिये फलन \(f\) दो बार अवकलनीय है, \(f(0) = f(1) = 0\) तथा \(f''(x) - 2f'(x) + f(x) \geq e^x\), \(x \in [0, 1]\) को संतुष्ट करता है।</p>
+<p>यदि फलन \(e^{-x}f(x)\), अंतराल \([0, 1]\) में अपना न्यूनतम मान \(x = \frac{1}{4}\) पर लेता है, तब निम्न में से कौन सत्य है?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(g(x) = e^{-x}f(x)\) satisfies \(g''(x) \ge 1 > 0\) on \([0, 1]\) and attains its minimum on \([0, 1]\) at the interior point \(x = \frac{1}{4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(g(x)\) is differentiable on \([0, 1]\) and attains its minimum at the interior point \(x = \frac{1}{4}\), we have \(g'\left(\frac{1}{4}\right) = 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The derivative of \(g(x) = e^{-x}f(x)\) is:<br/>\[g'(x) = e^{-x}(f'(x) - f(x))\]<br/>Since \(g''(x) > 0\) on \([0, 1]\), \(g'(x)\) is strictly increasing on \([0, 1]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Because \(g'(x)\) is strictly increasing on \([0, 1]\) and \(g'\left(\frac{1}{4}\right) = 0\):<br/>- For \(0 < x < \frac{1}{4}\), \(g'(x) < g'\left(\frac{1}{4}\right) = 0\).<br/>- For \(\frac{1}{4} < x < 1\), \(g'(x) > g'\left(\frac{1}{4}\right) = 0\).<br/><br/>Since \(e^{-x} > 0\), the condition \(g'(x) < 0\) for \(0 < x < \frac{1}{4}\) implies:<br/>\[e^{-x}(f'(x) - f(x)) < 0 \implies f'(x) - f(x) < 0 \implies f'(x) < f(x)\]<br/>Similarly, for \(\frac{1}{4} < x < 1\), \(f'(x) > f(x)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the true statement is \(f'(x) < f(x)\) for \(0 < x < \frac{1}{4}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>फलन \(g(x) = e^{-x}f(x)\) अंतराल \([0, 1]\) पर \(g''(x) \ge 1 > 0\) को संतुष्ट करता है और \([0, 1]\) में अपना न्यूनतम मान आंतरिक बिंदु \(x = \frac{1}{4}\) पर प्राप्त करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(g(x)\), \([0, 1]\) पर अवकलनीय है और आंतरिक बिंदु \(x = \frac{1}{4}\) पर अपना न्यूनतम मान प्राप्त करता है, इसलिए \(g'\left(\frac{1}{4}\right) = 0\) होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(g(x) = e^{-x}f(x)\) का अवकलज है:<br/>\[g'(x) = e^{-x}(f'(x) - f(x))\]<br/>चूँकि \([0, 1]\) पर \(g''(x) > 0\) है, अतः \(g'(x)\), \([0, 1]\) पर निरंतर वर्धमान है।</p>
+<p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>क्योंकि \(g'(x)\), \([0, 1]\) पर निरंतर वर्धमान है और \(g'\left(\frac{1}{4}\right) = 0\) है:<br/>- \(0 < x < \frac{1}{4}\) के लिए, \(g'(x) < g'\left(\frac{1}{4}\right) = 0\)।<br/>- \(\frac{1}{4} < x < 1\) के लिए, \(g'(x) > g'\left(\frac{1}{4}\right) = 0\)।<br/><br/>चूँकि \(e^{-x} > 0\), अतः \(0 < x < \frac{1}{4}\) के लिए \(g'(x) < 0\) से प्राप्त होता है:<br/>\[e^{-x}(f'(x) - f(x)) < 0 \implies f'(x) - f(x) < 0 \implies f'(x) < f(x)\]<br/>इसी प्रकार, \(\frac{1}{4} < x < 1\) के लिए \(f'(x) > f(x)\) होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन \(f'(x) < f(x)\), \(0 < x < \frac{1}{4}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f'(x) < f(x)\), \(\frac{1}{4} < x < \frac{3}{4}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f'(x) > f(x)\), \(0 < x < \frac{1}{4}\)</p>]]></text>
+    </answer>
+    <answer fraction="100" format="html">
+      <text><![CDATA[<p>\(f'(x) < f(x)\), \(0 < x < \frac{1}{4}\)</p>]]></text>
+    </answer>
+    <answer fraction="0" format="html">
+      <text><![CDATA[<p>\(f'(x) < f(x)\), \(\frac{3}{4} < x < 1\)</p>]]></text>
+    </answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2013</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

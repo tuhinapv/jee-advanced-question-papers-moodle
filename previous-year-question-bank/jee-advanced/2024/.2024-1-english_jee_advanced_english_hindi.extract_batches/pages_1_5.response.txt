@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q01 - Continuously differentiable function satisfying limit condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be a continuously differentiable function on the interval \((0, \infty)\) such that \(f(1) = 2\) and</p>
+\[\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1\]
+<p>for each \(x > 0\). Then, for all \(x > 0\), \(f(x)\) is equal to</p>
+<hr/>
+<p>मान लीजिए कि अंतराल \((0, \infty)\) पर \(f(x)\) एक सतत अवकलनीय फलन है जो \(f(1) = 2\) और प्रत्येक \(x > 0\) के लिए</p>
+\[\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1\]
+<p>को संतुष्ट करता है। तब सभी \(x > 0\) के लिए, \(f(x)\) बराबर है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f(x)\) is continuously differentiable on \((0, \infty)\) with \(f(1) = 2\), and for every \(x > 0\):
+\[\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(x > 0\) is treated as a fixed parameter while \(t \to x\). Since \(f\) is continuously differentiable on \((0, \infty)\), both numerator and denominator are differentiable with respect to \(t\), and the limit has the \(\frac{0}{0}\) indeterminate form at \(t = x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. L'Hôpital's Rule for \(\frac{0}{0}\) form: \(\lim_{t \to x} \frac{g(t)}{h(t)} = \lim_{t \to x} \frac{g'(t)}{h'(t)}\).<br/>2. Linear first-order differential equation: \(f'(x) + P(x)f(x) = Q(x)\), solved using the integrating factor \(\mu(x) = e^{\int P(x)\,dx}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Applying L'Hôpital's rule by differentiating numerator and denominator with respect to \(t\):
+\[\lim_{t \to x} \frac{10t^9 f(x) - x^{10} f'(t)}{9t^8} = 1\]
+Evaluating the limit at \(t = x\):
+\[\frac{10x^9 f(x) - x^{10} f'(x)}{9x^8} = 1 \implies 10x f(x) - x^2 f'(x) = 9\]
+Dividing throughout by \(-x^2\) (since \(x > 0\)):
+\[f'(x) - \frac{10}{x} f(x) = -\frac{9}{x^2}\]
+The integrating factor is:
+\[\mu(x) = e^{\int -\frac{10}{x}\,dx} = e^{-10\ln x} = x^{-10}\]
+Multiplying the differential equation by \(x^{-10}\):
+\[\frac{d}{dx}\left(x^{-10} f(x)\right) = -\frac{9}{x^{12}}\]
+Integrating both sides with respect to \(x\):
+\[x^{-10} f(x) = \int -9x^{-12}\,dx = \frac{9}{11x^{11}} + C\]
+Using the initial condition \(f(1) = 2\):
+\[1^{-10} \cdot 2 = \frac{9}{11(1)^{11}} + C \implies C = 2 - \frac{9}{11} = \frac{13}{11}\]
+Multiplying both sides by \(x^{10}\):
+\[f(x) = \frac{9}{11x} + \frac{13}{11}x^{10}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking at \(x = 1\): \(f(1) = \frac{9}{11} + \frac{13}{11} = \frac{22}{11} = 2\), which matches the given condition. Thus, \(f(x) = \frac{9}{11x} + \frac{13}{11}x^{10}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>फलन \(f(x)\) अंतराल \((0, \infty)\) पर सतत अवकलनीय है जहाँ \(f(1) = 2\) है, तथा प्रत्येक \(x > 0\) के लिए:
+\[\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1\]</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यहाँ \(t \to x\) होने पर \(x > 0\) को एक स्थिर प्राचल माना जाता है। चूँकि \(f\) अंतराल \((0, \infty)\) पर सतत अवकलनीय है, अतः अंश और हर दोनों \(t\) के सापेक्ष अवकलनीय हैं और \(t = x\) पर सीमा \(\frac{0}{0}\) अनिर्धारित रूप में है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\frac{0}{0}\) रूप के लिए L'Hôpital का नियम: \(\lim_{t \to x} \frac{g(t)}{h(t)} = \lim_{t \to x} \frac{g'(t)}{h'(t)}\)।<br/>2. प्रथम कोटि का रैखिक अवकल समीकरण: \(f'(x) + P(x)f(x) = Q(x)\), जिसे समाकलन गुणक \(\mu(x) = e^{\int P(x)\,dx}\) से हल किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अंश और हर का \(t\) के सापेक्ष अवकलन करके L'Hôpital का नियम लगाने पर:
+\[\lim_{t \to x} \frac{10t^9 f(x) - x^{10} f'(t)}{9t^8} = 1\]
+\(t = x\) पर सीमा का मान रखने पर:
+\[\frac{10x^9 f(x) - x^{10} f'(x)}{9x^8} = 1 \implies 10x f(x) - x^2 f'(x) = 9\]
+दोनों पक्षों को \(-x^2\) से भाग देने पर (चूँकि \(x > 0\)):
+\[f'(x) - \frac{10}{x} f(x) = -\frac{9}{x^2}\]
+समाकलन गुणक:
+\[\mu(x) = e^{\int -\frac{10}{x}\,dx} = e^{-10\ln x} = x^{-10}\]
+अवकल समीकरण को \(x^{-10}\) से गुणा करने पर:
+\[\frac{d}{dx}\left(x^{-10} f(x)\right) = -\frac{9}{x^{12}}\]
+दोनों पक्षों का \(x\) के सापेक्ष समाकलन करने पर:
+\[x^{-10} f(x) = \int -9x^{-12}\,dx = \frac{9}{11x^{11}} + C\]
+प्रारंभिक शर्त \(f(1) = 2\) का उपयोग करने पर:
+\[1^{-10} \cdot 2 = \frac{9}{11(1)^{11}} + C \implies C = 2 - \frac{9}{11} = \frac{13}{11}\]
+दोनों पक्षों को \(x^{10}\) से गुणा करने पर:
+\[f(x) = \frac{9}{11x} + \frac{13}{11}x^{10}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 1\) पर जाँच करने पर: \(f(1) = \frac{9}{11} + \frac{13}{11} = \frac{22}{11} = 2\), जो दी गई शर्त से मेल खाता है। अतः अंतिम उत्तर \(f(x) = \frac{9}{11x} + \frac{13}{11}x^{10}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{31}{11x} - \frac{9}{11}x^{10}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{9}{11x} + \frac{13}{11}x^{10}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{-9}{11x} + \frac{31}{11}x^{10}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{13}{11x} + \frac{9}{11}x^{10}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q02 - Probability that student knows the answer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student appears for a quiz consisting of only true-false type questions and answers all the questions. The student knows the answers of some questions and guesses the answers for the remaining questions. Whenever the student knows the answer of a question, he gives the correct answer. Assume that the probability of the student giving the correct answer for a question, given that he has guessed it, is \(\frac{1}{2}\). Also assume that the probability of the answer for a question being guessed, given that the student's answer is correct, is \(\frac{1}{6}\). Then the probability that the student knows the answer of a randomly chosen question is</p>
+<hr/>
+<p>एक विद्यार्थी केवल सत्य-असत्य प्रकार के प्रश्नों वाली एक प्रश्नोत्तरी में भाग लेता है और सभी प्रश्नों के उत्तर देता है। विद्यार्थी को कुछ प्रश्नों के उत्तर ज्ञात हैं और शेष प्रश्नों के उत्तर वह अनुमान लगाकर देता है। जब भी विद्यार्थी को किसी प्रश्न का उत्तर ज्ञात होता है, तो वह सही उत्तर देता है। मान लीजिए कि किसी प्रश्न के उत्तर का अनुमान लगाने पर विद्यार्थी द्वारा सही उत्तर देने की प्रायिकता \(\frac{1}{2}\) है। यह भी मान लीजिए कि विद्यार्थी का उत्तर सही होने पर, उस उत्तर के अनुमान लगाकर दिए जाने की प्रायिकता \(\frac{1}{6}\) है। तब किसी यादृच्छिक रूप से चुने गए प्रश्न का उत्तर विद्यार्थी को ज्ञात होने की प्रायिकता है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(K\) be the event that the student knows the answer, \(G\) be the event that the student guesses the answer, and \(C\) be the event that the student gives the correct answer.<br/>Given: \(P(C \mid K) = 1\), \(P(C \mid G) = \frac{1}{2}\), and \(P(G \mid C) = \frac{1}{6}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the student answers every question either by knowing or by guessing, \(K\) and \(G\) are mutually exclusive and exhaustive events. Let \(P(K) = p\), so \(P(G) = 1 - p\), where \(0 \le p \le 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Bayes' Theorem:
+\[P(G \mid C) = \frac{P(G) P(C \mid G)}{P(G) P(C \mid G) + P(K) P(C \mid K)}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the given probabilities into Bayes' Theorem:
+\[\frac{1}{6} = \frac{(1 - p) \cdot \frac{1}{2}}{(1 - p) \cdot \frac{1}{2} + p \cdot 1}\]
+Multiplying numerator and denominator on the right-hand side by \(2\):
+\[\frac{1}{6} = \frac{1 - p}{1 - p + 2p} = \frac{1 - p}{1 + p}\]
+Cross-multiplying:
+\[1 + p = 6(1 - p) = 6 - 6p \implies 7p = 5 \implies p = \frac{5}{7}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0 \le \frac{5}{7} \le 1\), the probability is valid. Checking: \(P(G \mid C) = \frac{(2/7)(1/2)}{(2/7)(1/2) + (5/7)(1)} = \frac{1/7}{6/7} = \frac{1}{6}\), which matches the given condition. Thus, the required probability is \(\frac{5}{7}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>मान लीजिए कि \(K\) वह घटना है कि विद्यार्थी को उत्तर ज्ञात है, \(G\) वह घटना है कि विद्यार्थी अनुमान लगाता है, और \(C\) वह घटना है कि विद्यार्थी सही उत्तर देता है।<br/>दिया गया है: \(P(C \mid K) = 1\), \(P(C \mid G) = \frac{1}{2}\), तथा \(P(G \mid C) = \frac{1}{6}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि विद्यार्थी प्रत्येक प्रश्न का उत्तर या तो जानकर या अनुमान लगाकर देता है, इसलिए \(K\) और \(G\) परस्पर अपवर्जी और निःशेष घटनाएँ हैं। मान लीजिए \(P(K) = p\), तो \(P(G) = 1 - p\), जहाँ \(0 \le p \le 1\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>बेज़ प्रमेय (Bayes' Theorem) के अनुसार:
+\[P(G \mid C) = \frac{P(G) P(C \mid G)}{P(G) P(C \mid G) + P(K) P(C \mid K)}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दी गई प्रायिकताओं को बेज़ प्रमेय में रखने पर:
+\[\frac{1}{6} = \frac{(1 - p) \cdot \frac{1}{2}}{(1 - p) \cdot \frac{1}{2} + p \cdot 1}\]
+दाएँ पक्ष के अंश और हर को \(2\) से गुणा करने पर:
+\[\frac{1}{6} = \frac{1 - p}{1 - p + 2p} = \frac{1 - p}{1 + p}\]
+वज्र-गुणन करने पर:
+\[1 + p = 6(1 - p) = 6 - 6p \implies 7p = 5 \implies p = \frac{5}{7}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(0 \le \frac{5}{7} \le 1\), यह प्रायिकता मान्य है। जाँच करने पर: \(P(G \mid C) = \frac{(2/7)(1/2)}{(2/7)(1/2) + (5/7)(1)} = \frac{1/7}{6/7} = \frac{1}{6}\), जो दी गई शर्त से मेल खाता है। अतः अभीष्ट प्रायिकता \(\frac{5}{7}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{12}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{7}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5}{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q03 - Value of trigonometric expression using half angle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\frac{\pi}{2} < x < \pi\) be such that \(\cot x = \frac{-5}{\sqrt{11}}\). Then</p>
+\[\left( \sin \frac{11x}{2} \right) (\sin 6x - \cos 6x) + \left( \cos \frac{11x}{2} \right) (\sin 6x + \cos 6x)\]
+<p>is equal to</p>
+<hr/>
+<p>मान लीजिए \(\frac{\pi}{2} < x < \pi\) इस प्रकार है कि \(\cot x = \frac{-5}{\sqrt{11}}\) है। तब</p>
+\[\left( \sin \frac{11x}{2} \right) (\sin 6x - \cos 6x) + \left( \cos \frac{11x}{2} \right) (\sin 6x + \cos 6x)\]
+<p>बराबर है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\frac{\pi}{2} < x < \pi\) and \(\cot x = \frac{-5}{\sqrt{11}}\). We need to evaluate:
+\[E = \left( \sin \frac{11x}{2} \right) (\sin 6x - \cos 6x) + \left( \cos \frac{11x}{2} \right) (\sin 6x + \cos 6x)\]</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{\pi}{2} < x < \pi\), \(x\) lies in the second quadrant, so \(\sin x > 0\) and \(\cos x < 0\). Moreover, \(\frac{\pi}{4} < \frac{x}{2} < \frac{\pi}{2}\), which lies in the first quadrant, so \(\sin\frac{x}{2} > 0\) and \(\cos\frac{x}{2} > 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\) and \(\sin(A - B) = \sin A \cos B - \cos A \sin B\).<br/>2. \(\csc^2 x = 1 + \cot^2 x\) and \(\left(\cos\frac{x}{2} + \sin\frac{x}{2}\right)^2 = 1 + \sin x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding and regrouping the terms in \(E\):
+\[E = \left( \sin 6x \sin \frac{11x}{2} + \cos 6x \cos \frac{11x}{2} \right) + \left( \sin 6x \cos \frac{11x}{2} - \cos 6x \sin \frac{11x}{2} \right)\]
+Using the difference formulas for cosine and sine:
+\[E = \cos\left(6x - \frac{11x}{2}\right) + \sin\left(6x - \frac{11x}{2}\right) = \cos\frac{x}{2} + \sin\frac{x}{2}\]
+Now, from \(\cot x = \frac{-5}{\sqrt{11}}\):
+\[\csc^2 x = 1 + \frac{25}{11} = \frac{36}{11} \implies \sin x = \frac{\sqrt{11}}{6}\]
+(positive since \(x\) is in the second quadrant).
+Squaring \(E\):
+\[E^2 = \left(\cos\frac{x}{2} + \sin\frac{x}{2}\right)^2 = 1 + \sin x = 1 + \frac{\sqrt{11}}{6} = \frac{6 + \sqrt{11}}{6} = \frac{12 + 2\sqrt{11}}{12} = \frac{(\sqrt{11} + 1)^2}{12}\]
+Since \(\cos\frac{x}{2} + \sin\frac{x}{2} > 0\), taking the positive square root gives:
+\[E = \frac{\sqrt{11} + 1}{\sqrt{12}} = \frac{\sqrt{11} + 1}{2\sqrt{3}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{\pi}{4} < \frac{x}{2} < \frac{\pi}{2}\), \(1 < \cos\frac{x}{2} + \sin\frac{x}{2} \le \sqrt{2}\). Numerically, \(\frac{\sqrt{11}+1}{2\sqrt{3}} \approx \frac{4.317}{3.464} \approx 1.246\), which lies in \((1, \sqrt{2}]\). Thus, the value of the expression is \(\frac{\sqrt{11} + 1}{2\sqrt{3}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(\frac{\pi}{2} < x < \pi\) तथा \(\cot x = \frac{-5}{\sqrt{11}}\) दिया गया है। हमें निम्नलिखित व्यंजक का मान ज्ञात करना है:
+\[E = \left( \sin \frac{11x}{2} \right) (\sin 6x - \cos 6x) + \left( \cos \frac{11x}{2} \right) (\sin 6x + \cos 6x)\]</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\frac{\pi}{2} < x < \pi\) है, \(x\) द्वितीय चतुर्थांश में स्थित है, इसलिए \(\sin x > 0\) और \(\cos x < 0\) होगा। इसके अलावा, \(\frac{\pi}{4} < \frac{x}{2} < \frac{\pi}{2}\) प्रथम चतुर्थांश में है, इसलिए \(\sin\frac{x}{2} > 0\) और \(\cos\frac{x}{2} > 0\) होगा।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\) तथा \(\sin(A - B) = \sin A \cos B - \cos A \sin B\)।<br/>2. \(\csc^2 x = 1 + \cot^2 x\) तथा \(\left(\cos\frac{x}{2} + \sin\frac{x}{2}\right)^2 = 1 + \sin x\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(E\) के पदों को पुनर्व्यवस्थित करने पर:
+\[E = \left( \sin 6x \sin \frac{11x}{2} + \cos 6x \cos \frac{11x}{2} \right) + \left( \sin 6x \cos \frac{11x}{2} - \cos 6x \sin \frac{11x}{2} \right)\]
+कोज्या और ज्या के अंतर सूत्रों का उपयोग करने पर:
+\[E = \cos\left(6x - \frac{11x}{2}\right) + \sin\left(6x - \frac{11x}{2}\right) = \cos\frac{x}{2} + \sin\frac{x}{2}\]
+अब, \(\cot x = \frac{-5}{\sqrt{11}}\) से:
+\[\csc^2 x = 1 + \frac{25}{11} = \frac{36}{11} \implies \sin x = \frac{\sqrt{11}}{6}\]
+(धनात्मक, क्योंकि \(x\) द्वितीय चतुर्थांश में है)।
+\(E\) का वर्ग करने पर:
+\[E^2 = \left(\cos\frac{x}{2} + \sin\frac{x}{2}\right)^2 = 1 + \sin x = 1 + \frac{\sqrt{11}}{6} = \frac{6 + \sqrt{11}}{6} = \frac{12 + 2\sqrt{11}}{12} = \frac{(\sqrt{11} + 1)^2}{12}\]
+चूँकि \(\cos\frac{x}{2} + \sin\frac{x}{2} > 0\) है, धनात्मक वर्गमूल लेने पर:
+\[E = \frac{\sqrt{11} + 1}{\sqrt{12}} = \frac{\sqrt{11} + 1}{2\sqrt{3}}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\frac{\pi}{4} < \frac{x}{2} < \frac{\pi}{2}\), अतः \(1 < \cos\frac{x}{2} + \sin\frac{x}{2} \le \sqrt{2}\)। संख्यात्मक रूप से \(\frac{\sqrt{11}+1}{2\sqrt{3}} \approx 1.246\), जो \((1, \sqrt{2}]\) में है। अतः व्यंजक का मान \(\frac{\sqrt{11} + 1}{2\sqrt{3}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}-1}{2\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}+1}{2\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}+1}{3\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}-1}{3\sqrt{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:trigonometry</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q04 - Tangents from external point to ellipse</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\). Let \(S(p, q)\) be a point in the first quadrant such that \(\frac{p^2}{9} + \frac{q^2}{4} > 1\). Two tangents are drawn from \(S\) to the ellipse, of which one meets the ellipse at one end point of the minor axis and the other meets the ellipse at a point \(T\) in the fourth quadrant. Let \(R\) be the vertex of the ellipse with positive \(x\)-coordinate and \(O\) be the center of the ellipse. If the area of the triangle \(\triangle ORT\) is \(\frac{3}{2}\), then which of the following options is correct?</p>
+<hr/>
+<p>दीर्घवृत्त \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) पर विचार कीजिए। मान लीजिए कि प्रथम चतुर्थांश में \(S(p, q)\) एक बिंदु है जो \(\frac{p^2}{9} + \frac{q^2}{4} > 1\) को संतुष्ट करता है। \(S\) से दीर्घवृत्त पर दो स्पर्श रेखाएँ खींची जाती हैं, जिनमें से एक दीर्घवृत्त को लघु अक्ष के एक अंत्य बिंदु पर मिलती है और दूसरी दीर्घवृत्त को चतुर्थ चतुर्थांश में एक बिंदु \(T\) पर मिलती है। मान लीजिए कि \(R\) धनात्मक \(x\)-निर्देशांक वाला दीर्घवृत्त का शीर्ष है और \(O\) दीर्घवृत्त का केंद्र है। यदि त्रिभुज \(\triangle ORT\) का क्षेत्रफल \(\frac{3}{2}\) है, तो निम्नलिखित में से कौन-सा विकल्प सही है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse: \(\frac{x^2}{9} + \frac{y^2}{4} = 1\), so \(a = 3, b = 2\), center \(O(0, 0)\), and vertex \(R(3, 0)\).<br/>Point \(S(p, q)\) lies in the first quadrant (\(p > 0, q > 0\)) outside the ellipse. One tangent from \(S\) touches at an endpoint of the minor axis, and the other touches at \(T(x_1, y_1)\) in the fourth quadrant (\(x_1 > 0, y_1 < 0\)). The area of \(\triangle ORT\) is \(\frac{3}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The endpoints of the minor axis are \((0, 2)\) and \((0, -2)\), where the tangents are \(y = 2\) and \(y = -2\), respectively. Since \(S(p, q)\) is in the first quadrant (\(q > 0\)), it must lie on \(y = 2\), so \(q = 2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area of \(\triangle ORT\) with base \(OR\) along the \(x\)-axis: \(\text{Area} = \frac{1}{2} \times OR \times |y_1|\).<br/>2. Equation of the tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{xx_1}{a^2} + \frac{yy_1}{b^2} = 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Using the area of \(\triangle ORT\):
+\[\frac{1}{2} \times 3 \times |y_1| = \frac{3}{2} \implies |y_1| = 1\]
+Since \(T\) is in the fourth quadrant, \(y_1 = -1\).<br/>Substituting \(y_1 = -1\) into the ellipse equation:
+\[\frac{x_1^2}{9} + \frac{(-1)^2}{4} = 1 \implies \frac{x_1^2}{9} = \frac{3}{4} \implies x_1 = \frac{3\sqrt{3}}{2}\]
+(positive since \(T\) is in the fourth quadrant).<br/>The equation of the tangent at \(T\left(\frac{3\sqrt{3}}{2}, -1\right)\) is:
+\[\frac{x \cdot \frac{3\sqrt{3}}{2}}{9} + \frac{y(-1)}{4} = 1 \implies \frac{\sqrt{3}x}{6} - \frac{y}{4} = 1\]
+Since \(S(p, 2)\) lies on this tangent:
+\[\frac{\sqrt{3}p}{6} - \frac{2}{4} = 1 \implies \frac{\sqrt{3}p}{6} = \frac{3}{2} \implies p = \frac{9}{\sqrt{3}} = 3\sqrt{3}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(\frac{p^2}{9} + \frac{q^2}{4} = \frac{27}{9} + \frac{4}{4} = 4 > 1\), so \(S(3\sqrt{3}, 2)\) indeed lies outside the ellipse in the first quadrant. Thus, \(q = 2\) and \(p = 3\sqrt{3}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दीर्घवृत्त: \(\frac{x^2}{9} + \frac{y^2}{4} = 1\), जहाँ \(a = 3, b = 2\), केंद्र \(O(0, 0)\), और शीर्ष \(R(3, 0)\) है।<br/>बिंदु \(S(p, q)\) प्रथम चतुर्थांश (\(p > 0, q > 0\)) में दीर्घवृत्त के बाहर स्थित है। \(S\) से एक स्पर्श रेखा लघु अक्ष के एक अंत्य बिंदु पर स्पर्श करती है और दूसरी चतुर्थ चतुर्थांश में बिंदु \(T(x_1, y_1)\) पर स्पर्श करती है (\(x_1 > 0, y_1 < 0\))। \(\triangle ORT\) का क्षेत्रफल \(\frac{3}{2}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>लघु अक्ष के अंत्य बिंदु \((0, 2)\) और \((0, -2)\) हैं, जिन पर स्पर्श रेखाएँ क्रमशः \(y = 2\) और \(y = -2\) हैं। चूँकि \(S(p, q)\) प्रथम चतुर्थांश (\(q > 0\)) में है, यह \(y = 2\) पर स्थित होना चाहिए, अतः \(q = 2\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x\)-अक्ष पर आधार \(OR\) वाले \(\triangle ORT\) का क्षेत्रफल: \(\text{क्षेत्रफल} = \frac{1}{2} \times OR \times |y_1|\)।<br/>2. \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) पर बिंदु \((x_1, y_1)\) पर स्पर्श रेखा का समीकरण: \(\frac{xx_1}{a^2} + \frac{yy_1}{b^2} = 1\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\triangle ORT\) के क्षेत्रफल से:
+\[\frac{1}{2} \times 3 \times |y_1| = \frac{3}{2} \implies |y_1| = 1\]
+चूँकि \(T\) चतुर्थ चतुर्थांश में है, इसलिए \(y_1 = -1\)।<br/>दीर्घवृत्त के समीकरण में \(y_1 = -1\) रखने पर:
+\[\frac{x_1^2}{9} + \frac{(-1)^2}{4} = 1 \implies \frac{x_1^2}{9} = \frac{3}{4} \implies x_1 = \frac{3\sqrt{3}}{2}\]
+(धनात्मक, क्योंकि \(T\) चतुर्थ चतुर्थांश में है)।<br/>बिंदु \(T\left(\frac{3\sqrt{3}}{2}, -1\right)\) पर स्पर्श रेखा का समीकरण:
+\[\frac{x \cdot \frac{3\sqrt{3}}{2}}{9} + \frac{y(-1)}{4} = 1 \implies \frac{\sqrt{3}x}{6} - \frac{y}{4} = 1\]
+चूँकि \(S(p, 2)\) इस स्पर्श रेखा पर स्थित है:
+\[\frac{\sqrt{3}p}{6} - \frac{2}{4} = 1 \implies \frac{\sqrt{3}p}{6} = \frac{3}{2} \implies p = \frac{9}{\sqrt{3}} = 3\sqrt{3}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच करने पर \(\frac{p^2}{9} + \frac{q^2}{4} = \frac{27}{9} + \frac{4}{4} = 4 > 1\), अतः \(S(3\sqrt{3}, 2)\) वास्तव में प्रथम चतुर्थांश में दीर्घवृत्त के बाहर स्थित है। इसलिए \(q = 2\) और \(p = 3\sqrt{3}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(q = 2, p = 3\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q = 2, p = 4\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q = 1, p = 5\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q = 1, p = 6\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:conic-sections</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q05 - Properties of sets generated by irrational numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}\), \(T_1 = \{(-1 + \sqrt{2})^n : n \in \mathbb{N}\}\), and \(T_2 = \{(1 + \sqrt{2})^n : n \in \mathbb{N}\}\). Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(S = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}\), \(T_1 = \{(-1 + \sqrt{2})^n : n \in \mathbb{N}\}\), तथा \(T_2 = \{(1 + \sqrt{2})^n : n \in \mathbb{N}\}\) है। तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(S = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}\), \(T_1 = \{(-1 + \sqrt{2})^n : n \in \mathbb{N}\}\), and \(T_2 = \{(1 + \sqrt{2})^n : n \in \mathbb{N}\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\mathbb{N} = \{1, 2, 3, \ldots\}\) and \(\sqrt{2}\) is irrational with \(1 < \sqrt{2} < \frac{3}{2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Binomial expansion of \((m + \sqrt{2})^n\) for \(m \in \mathbb{Z}, n \in \mathbb{N}\) yields an expression of the form \(a + b\sqrt{2}\) with \(a, b \in \mathbb{Z}\).<br/>2. For \(0 < r < 1\), \(\lim_{n \to \infty} r^n = 0\); for \(R > 1\), \(\lim_{n \to \infty} R^n = \infty\).<br/>3. Euler's formula: \(\cos\theta + i\sin\theta = e^{i\theta}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For any \(k \in \mathbb{Z}\), \(k = k + 0\sqrt{2} \in S\). Also, by binomial theorem, \((-1 + \sqrt{2})^n\) and \((1 + \sqrt{2})^n\) belong to \(S\) for all \(n \in \mathbb{N}\). Hence, \(\mathbb{Z} \cup T_1 \cup T_2 \subset S\) is true.<br/>2. Since \(0 < -1 + \sqrt{2} < \frac{1}{2}\), we have \(0 < (-1 + \sqrt{2})^n < \frac{1}{2^n}\). For \(n = 11\), \(\frac{1}{2^{11}} = \frac{1}{2048} < \frac{1}{2024}\), so \((-1 + \sqrt{2})^{11} \in T_1 \cap \left(0, \frac{1}{2024}\right)\). Thus \(T_1 \cap \left(0, \frac{1}{2024}\right) \neq \phi\), making the empty-intersection claim false.<br/>3. Since \(1 + \sqrt{2} > 2\), \((1 + \sqrt{2})^n > 2^n\). For \(n \ge 11\), \(2^n \ge 2048 > 2024\), so \(T_2 \cap (2024, \infty) \neq \phi\) is true.<br/>4. Let \(z = \cos(\pi(a + b\sqrt{2})) + i\sin(\pi(a + b\sqrt{2}))\). Since \(|z| = 1\), \(z \in \mathbb{Z}\) if and only if \(z = \pm 1\), which holds if and only if \(\pi(a + b\sqrt{2}) = k\pi\) for some \(k \in \mathbb{Z}\), i.e., \(a + b\sqrt{2} = k\). Since \(\sqrt{2}\) is irrational and \(a, b, k \in \mathbb{Z}\), this holds if and only if \(b = 0\). Thus the fourth statement is true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the statements \(\mathbb{Z} \cup T_1 \cup T_2 \subset S\), \(T_2 \cap (2024, \infty) \neq \phi\), and the characterization of \(\cos(\pi(a + b\sqrt{2})) + i\sin(\pi(a + b\sqrt{2})) \in \mathbb{Z}\) iff \(b = 0\) are all true.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(S = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}\), \(T_1 = \{(-1 + \sqrt{2})^n : n \in \mathbb{N}\}\), तथा \(T_2 = \{(1 + \sqrt{2})^n : n \in \mathbb{N}\}\) दिए गए हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यहाँ \(\mathbb{N} = \{1, 2, 3, \ldots\}\) है और \(\sqrt{2}\) एक अपरिमेय संख्या है जहाँ \(1 < \sqrt{2} < \frac{3}{2}\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(m \in \mathbb{Z}, n \in \mathbb{N}\) के लिए \((m + \sqrt{2})^n\) का द्विपद प्रसार \(a + b\sqrt{2}\) के रूप का होता है जहाँ \(a, b \in \mathbb{Z}\)।<br/>2. \(0 < r < 1\) के लिए \(\lim_{n \to \infty} r^n = 0\) तथा \(R > 1\) के लिए \(\lim_{n \to \infty} R^n = \infty\)।<br/>3. ऑयलर का सूत्र: \(\cos\theta + i\sin\theta = e^{i\theta}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. किसी भी \(k \in \mathbb{Z}\) के लिए \(k = k + 0\sqrt{2} \in S\)। साथ ही द्विपद प्रमेय से सभी \(n \in \mathbb{N}\) के लिए \((-1 + \sqrt{2})^n\) और \((1 + \sqrt{2})^n\) भी \(S\) में हैं। अतः \(\mathbb{Z} \cup T_1 \cup T_2 \subset S\) सत्य है।<br/>2. चूँकि \(0 < -1 + \sqrt{2} < \frac{1}{2}\), इसलिए \(0 < (-1 + \sqrt{2})^n < \frac{1}{2^n}\)। \(n = 11\) के लिए \(\frac{1}{2^{11}} = \frac{1}{2048} < \frac{1}{2024}\), अतः \((-1 + \sqrt{2})^{11} \in T_1 \cap \left(0, \frac{1}{2024}\right)\)। इसलिए \(T_1 \cap \left(0, \frac{1}{2024}\right) \neq \phi\) है, जिससे रिक्त-सर्वनिष्ठ वाला कथन असत्य है।<br/>3. चूँकि \(1 + \sqrt{2} > 2\), इसलिए \((1 + \sqrt{2})^n > 2^n\)। \(n \ge 11\) के लिए \(2^n \ge 2048 > 2024\), अतः \(T_2 \cap (2024, \infty) \neq \phi\) सत्य है।<br/>4. मान लीजिए \(z = \cos(\pi(a + b\sqrt{2})) + i\sin(\pi(a + b\sqrt{2}))\)। चूँकि \(|z| = 1\), अतः \(z \in \mathbb{Z}\) तभी और केवल तभी होगा जब \(z = \pm 1\) हो, जो तभी और केवल तभी संभव है जब किसी \(k \in \mathbb{Z}\) के लिए \(\pi(a + b\sqrt{2}) = k\pi\), अर्थात् \(a + b\sqrt{2} = k\) हो। चूँकि \(\sqrt{2}\) अपरिमेय है और \(a, b, k \in \mathbb{Z}\) हैं, यह तभी और केवल तभी संभव है जब \(b = 0\) हो। अतः चौथा कथन सत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः कथन \(\mathbb{Z} \cup T_1 \cup T_2 \subset S\), \(T_2 \cap (2024, \infty) \neq \phi\), तथा \(\cos(\pi(a + b\sqrt{2})) + i\sin(\pi(a + b\sqrt{2})) \in \mathbb{Z}\) यदि और केवल यदि \(b = 0\), सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\mathbb{Z}\bigcup T_1\bigcup T_2\subset S\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(T_{1} \cap \left(0, \frac{1}{2024}\right) = \phi\), where \(\phi\) denotes the empty set.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(T_{2} \cap (2024, \infty) \neq \phi\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For any given \(a, b \in \mathbb{Z}\), \(\cos\left(\pi(a + b\sqrt{2})\right) + i\sin\left(\pi(a + b\sqrt{2})\right) \in \mathbb{Z}\) if and only if \(b = 0\), where \(i = \sqrt{-1}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:sets-and-complex-numbers</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q06 - Positive definite quadratic forms and linear systems</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}^2\) denote \(\mathbb{R} \times \mathbb{R}\). Let</p>
+\[S = \{(a, b, c) : a, b, c \in \mathbb{R} \text{ and } ax^2 + 2bxy + cy^2 > 0 \text{ for all } (x, y) \in \mathbb{R}^2 - \{(0, 0)\}\}.\]
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(\mathbb{R}^2\), \(\mathbb{R} \times \mathbb{R}\) को निरूपित करता है। मान लीजिए</p>
+\[S = \{(a, b, c) : a, b, c \in \mathbb{R} \text{ और सभी } (x, y) \in \mathbb{R}^2 - \{(0, 0)\} \text{ के लिए } ax^2 + 2bxy + cy^2 > 0\}.\]
+<p>तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is the set of all triples \((a, b, c) \in \mathbb{R}^3\) such that \(ax^2 + 2bxy + cy^2 > 0\) for all \((x, y) \neq (0, 0)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Setting \((x, y) = (1, 0)\) gives \(a > 0\), and setting \((x, y) = (0, 1)\) gives \(c > 0\). For \(y \neq 0\), the quadratic \(a(x/y)^2 + 2b(x/y) + c > 0\) for all \(x/y \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. A quadratic \(at^2 + 2bt + c > 0\) for all \(t \in \mathbb{R}\) if and only if \(a > 0\) and discriminant \(4(b^2 - ac) < 0\), i.e., \(ac - b^2 > 0\). (This also implies \(c > 0\).)<br/>2. A \(2 \times 2\) system of linear equations has a unique solution if and only if the determinant of its coefficient matrix is non-zero.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Test \(\left(2, \frac{7}{2}, 6\right)\): Here \(ac - b^2 = 2(6) - \left(\frac{7}{2}\right)^2 = 12 - \frac{49}{4} = -\frac{1}{4} < 0\). Hence \(\left(2, \frac{7}{2}, 6\right) \notin S\).<br/>2. If \(\left(3, b, \frac{1}{12}\right) \in S\), then \(3 \cdot \frac{1}{12} - b^2 > 0 \implies \frac{1}{4} > b^2 \implies |b| < \frac{1}{2} \implies |2b| < 1\). This statement is true.<br/>3. For any \((a, b, c) \in S\), the coefficient matrix of \(ax + by = 1, bx + cy = -1\) has determinant \(\Delta_1 = ac - b^2 > 0 \neq 0\). Hence the system has a unique solution. This statement is true.<br/>4. For any \((a, b, c) \in S\), the coefficient matrix of \((a + 1)x + by = 0, bx + (c + 1)y = 0\) has determinant \(\Delta_2 = (a + 1)(c + 1) - b^2 = (ac - b^2) + a + c + 1\). Since \(ac - b^2 > 0\), \(a > 0\), and \(c > 0\), we have \(\Delta_2 > 1 > 0 \neq 0\). Hence this homogeneous system has a unique solution (namely \((0, 0)\)). This statement is true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the statements regarding \(|2b| < 1\) for \(\left(3, b, \frac{1}{12}\right) \in S\) and the unique solutions of both linear systems for any \((a, b, c) \in S\) are true.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(S\) उन सभी त्रिकों \((a, b, c) \in \mathbb{R}^3\) का समुच्चय है जिनके लिए सभी \((x, y) \neq (0, 0)\) हेतु \(ax^2 + 2bxy + cy^2 > 0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\((x, y) = (1, 0)\) रखने पर \(a > 0\) तथा \((x, y) = (0, 1)\) रखने पर \(c > 0\) प्राप्त होता है। \(y \neq 0\) के लिए सभी \(x/y \in \mathbb{R}\) हेतु \(a(x/y)^2 + 2b(x/y) + c > 0\) होना चाहिए।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. सभी \(t \in \mathbb{R}\) के लिए \(at^2 + 2bt + c > 0\) तभी और केवल तभी होता है जब \(a > 0\) और विविक्तकर \(4(b^2 - ac) < 0\), अर्थात् \(ac - b^2 > 0\) हो।<br/>2. \(2 \times 2\) रैखिक समीकरण निकाय का अद्वितीय हल तभी होता है जब इसके गुणांक आव्यूह का सारणिक शून्येतर हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(\left(2, \frac{7}{2}, 6\right)\) की जाँच: यहाँ \(ac - b^2 = 2(6) - \left(\frac{7}{2}\right)^2 = 12 - \frac{49}{4} = -\frac{1}{4} < 0\)। अतः \(\left(2, \frac{7}{2}, 6\right) \notin S\)।<br/>2. यदि \(\left(3, b, \frac{1}{12}\right) \in S\), तो \(3 \cdot \frac{1}{12} - b^2 > 0 \implies \frac{1}{4} > b^2 \implies |b| < \frac{1}{2} \implies |2b| < 1\)। यह कथन सत्य है।<br/>3. किसी भी \((a, b, c) \in S\) के लिए, \(ax + by = 1, bx + cy = -1\) के गुणांक आव्यूह का सारणिक \(\Delta_1 = ac - b^2 > 0 \neq 0\) है। अतः निकाय का अद्वितीय हल है। यह कथन सत्य है।<br/>4. किसी भी \((a, b, c) \in S\) के लिए, \((a + 1)x + by = 0, bx + (c + 1)y = 0\) का सारणिक \(\Delta_2 = (a + 1)(c + 1) - b^2 = (ac - b^2) + a + c + 1\) है। चूँकि \(ac - b^2 > 0\), \(a > 0\), और \(c > 0\), इसलिए \(\Delta_2 > 1 > 0 \neq 0\)। अतः इस समघात निकाय का अद्वितीय हल \((0, 0)\) है। यह कथन सत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>इस प्रकार, \(\left(3, b, \frac{1}{12}\right) \in S\) के लिए \(|2b| < 1\) तथा दोनों रैखिक समीकरण निकायों के अद्वितीय हल वाले कथन सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left(2, \frac{7}{2}, 6\right) \in S\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(\left(3, b, \frac{1}{12}\right) \in S\), then \(|2b| < 1\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For any given \((a, b, c) \in S\), the system of linear equations<br/>\(ax + by = 1\)<br/>\(bx + cy = -1\)<br/>has a unique solution.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For any given \((a, b, c) \in S\), the system of linear equations<br/>\((a + 1)x + by = 0\)<br/>\(bx + (c + 1)y = 0\)<br/>has a unique solution.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q07 - Geometric properties of two parallel planes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}^3\) denote the three-dimensional space. Take two points \(P = (1, 2, 3)\) and \(Q = (4, 2, 7)\). Let \(dist(X, Y)\) denote the distance between two points \(X\) and \(Y\) in \(\mathbb{R}^3\). Let</p>
+\[S = \left\{X \in \mathbb{R}^3 : (dist(X, P))^2 - (dist(X, Q))^2 = 50\right\} \text{ and}\]
+\[T = \left\{Y \in \mathbb{R}^3 : (dist(Y, Q))^2 - (dist(Y, P))^2 = 50\right\}.\]
+<p>Then which of the following statements is (are) TRUE?</p>
+<hr/>
+<p>मान लीजिए \(\mathbb{R}^3\) त्रि-विमीय समष्टि को निरूपित करता है। दो बिंदु \(P = (1, 2, 3)\) और \(Q = (4, 2, 7)\) लीजिए। मान लीजिए \(dist(X, Y)\), \(\mathbb{R}^3\) में दो बिंदुओं \(X\) और \(Y\) के बीच की दूरी को निरूपित करता है। मान लीजिए</p>
+\[S = \left\{X \in \mathbb{R}^3 : (dist(X, P))^2 - (dist(X, Q))^2 = 50\right\} \text{ और}\]
+\[T = \left\{Y \in \mathbb{R}^3 : (dist(Y, Q))^2 - (dist(Y, P))^2 = 50\right\}.\]
+<p>तब निम्नलिखित में से कौन-सा (से) कथन सत्य है (हैं)?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(P = (1, 2, 3)\), \(Q = (4, 2, 7)\).<br/>\(S\) is the locus of \(X(x, y, z)\) satisfying \((dist(X, P))^2 - (dist(X, Q))^2 = 50\), and \(T\) is the locus of \(Y(x, y, z)\) satisfying \((dist(Y, Q))^2 - (dist(Y, P))^2 = 50\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the standard Euclidean distance formula in \(\mathbb{R}^3\): \(dist(X, P)^2 = (x-1)^2 + (y-2)^2 + (z-3)^2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Distance between two parallel planes \(ax + by + cz = d_1\) and \(ax + by + cz = d_2\) is \(\frac{|d_1 - d_2|}{\sqrt{a^2 + b^2 + c^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(X = (x, y, z)\):
+\[(dist(X, P))^2 - (dist(X, Q))^2 = \left[(x-1)^2 + (y-2)^2 + (z-3)^2\right] - \left[(x-4)^2 + (y-2)^2 + (z-7)^2\right]\]
+\[= (6x - 15) + (8z - 40) = 6x + 8z - 55\]
+Thus, \(S\) is the plane \(6x + 8z = 105\), and \(T\) is the parallel plane \(6x + 8z = 5\).<br/>The perpendicular distance between \(S\) and \(T\) is:
+\[d = \frac{|105 - 5|}{\sqrt{6^2 + 8^2}} = \frac{100}{10} = 10\]
+Evaluating the geometric properties:<br/>1. Since \(S\) is a plane in \(\mathbb{R}^3\), we can choose three non-collinear points in \(S\) forming a triangle of area \(1\).<br/>2. Since \(T\) is a plane, it is convex; hence for any two distinct points \(L, M \in T\), every point on the line segment \(LM\) lies in \(T\).<br/>3. Consider a rectangle with one side \(AB\) of length \(l\) in \(S\) and the opposite side \(CD\) in \(T\) parallel to \(AB\), with adjacent side length \(w\). Since \(S\) and \(T\) are at distance \(10\), any \(w \ge 10\) can be achieved by tilting the plane of the rectangle. For perimeter \(2(l + w) = 48\), we need \(l + w = 24\). Any \(w \in [10, 24)\) gives a valid rectangle, and we can also translate/rotate it along the planes, yielding infinitely many such rectangles.<br/>4. For a square of perimeter \(48\), each side has length \(w = l = 12\). Since \(12 \ge 10\), we can take a segment \(AB\) of length \(12\) in \(S\), project it onto \(T\), and shift it in \(T\) perpendicular to \(AB\) by \(\sqrt{12^2 - 10^2} = \sqrt{44}\) to get \(CD\). Then \(ABCD\) is a square of side \(12\) and perimeter \(48\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All four geometric statements are true.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(P = (1, 2, 3)\), \(Q = (4, 2, 7)\)।<br/>\(S\), उन बिंदुओं \(X(x, y, z)\) का बिंदुपथ है जो \((dist(X, P))^2 - (dist(X, Q))^2 = 50\) को संतुष्ट करते हैं, और \(T\), उन बिंदुओं \(Y(x, y, z)\) का बिंदुपथ है जो \((dist(Y, Q))^2 - (dist(Y, P))^2 = 50\) को संतुष्ट करते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>हम \(\mathbb{R}^3\) में मानक यूक्लिडियन दूरी सूत्र का उपयोग करते हैं: \(dist(X, P)^2 = (x-1)^2 + (y-2)^2 + (z-3)^2\)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>दो समानांतर समतलों \(ax + by + cz = d_1\) और \(ax + by + cz = d_2\) के बीच की लंबवत दूरी \(\frac{|d_1 - d_2|}{\sqrt{a^2 + b^2 + c^2}}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(X = (x, y, z)\) के लिए:
+\[(dist(X, P))^2 - (dist(X, Q))^2 = \left[(x-1)^2 + (y-2)^2 + (z-3)^2\right] - \left[(x-4)^2 + (y-2)^2 + (z-7)^2\right]\]
+\[= (6x - 15) + (8z - 40) = 6x + 8z - 55\]
+अतः \(S\) समतल \(6x + 8z = 105\) है, और \(T\) इसके समानांतर समतल \(6x + 8z = 5\) है।<br/>\(S\) और \(T\) के बीच की लंबवत दूरी:
+\[d = \frac{|105 - 5|}{\sqrt{6^2 + 8^2}} = \frac{100}{10} = 10\]
+ज्यामितीय गुणों का मूल्यांकन करने पर:<br/>1. चूँकि \(S\), \(\mathbb{R}^3\) में एक समतल है, हम \(S\) में तीन असंरेख बिंदु चुन सकते हैं जो क्षेत्रफल \(1\) का त्रिभुज बनाते हैं।<br/>2. चूँकि \(T\) एक समतल है, यह उत्तल है; अतः \(T\) में किन्हीं दो भिन्न बिंदुओं \(L, M\) के लिए रेखाखंड \(LM\) का प्रत्येक बिंदु \(T\) में स्थित होगा।<br/>3. एक ऐसे आयत पर विचार करें जिसकी एक भुजा \(AB\) लंबाई \(l\) के साथ \(S\) में है और विपरीत भुजा \(CD\), \(AB\) के समानांतर \(T\) में है, जिसकी आसन्न भुजा की लंबाई \(w\) है। चूँकि \(S\) और \(T\) के बीच की दूरी \(10\) है, समतल को झुकाकर \(w \ge 10\) का कोई भी मान प्राप्त किया जा सकता है। परिमाप \(2(l + w) = 48\) के लिए \(l + w = 24\) चाहिए। कोई भी \(w \in [10, 24)\) एक वैध आयत देता है, और समतलों में स्थानांतरण/घूर्णन द्वारा ऐसे अनंत आयत प्राप्त होते हैं।<br/>4. परिमाप \(48\) के वर्ग के लिए प्रत्येक भुजा की लंबाई \(w = l = 12\) होगी। चूँकि \(12 \ge 10\), हम \(S\) में लंबाई \(12\) का रेखाखंड \(AB\) ले सकते हैं, इसे \(T\) पर प्रक्षेपित कर \(AB\) के लंबवत दिशा में \(\sqrt{12^2 - 10^2} = \sqrt{44}\) खिसकाकर \(CD\) प्राप्त कर सकते हैं। तब \(ABCD\) भुजा \(12\) और परिमाप \(48\) का एक वर्ग होगा।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सभी चारों ज्यामितीय कथन सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There is a triangle whose area is 1 and all of whose vertices are from \(S\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There are two distinct points \(L\) and \(M\) in \(T\) such that each point on the line segment \(LM\) is also in \(T\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There are infinitely many rectangles of perimeter 48, two of whose vertices are from \(S\) and the other two vertices are from \(T\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There is a square of perimeter 48, two of whose vertices are from \(S\) and the other two vertices are from \(T\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:three-dimensional-geometry</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q08 - Linear system involving logarithms</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a = 3\sqrt{2}\) and \(b = \frac{1}{5^{1/6}\sqrt{6}}\). If \(x, y \in \mathbb{R}\) are such that</p>
+\[3x + 2y = \log_a (18)^{\frac{5}{4}} \quad \text{and}\]
+\[2x - y = \log_b (\sqrt{1080}),\]
+<p>then \(4x + 5y\) is equal to ____.</p>
+<hr/>
+<p>मान लीजिए \(a = 3\sqrt{2}\) और \(b = \frac{1}{5^{1/6}\sqrt{6}}\) है। यदि \(x, y \in \mathbb{R}\) इस प्रकार हैं कि</p>
+\[3x + 2y = \log_a (18)^{\frac{5}{4}} \quad \text{और}\]
+\[2x - y = \log_b (\sqrt{1080}),\]
+<p>तब \(4x + 5y\) बराबर है ____।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a = 3\sqrt{2}\), \(b = \frac{1}{5^{1/6}\sqrt{6}}\), \(3x + 2y = \log_a (18)^{\frac{5}{4}}\), and \(2x - y = \log_b (\sqrt{1080})\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(x, y \in \mathbb{R}\), and standard logarithm base-change and power rules apply since \(a > 0, a \neq 1\) and \(b > 0, b \neq 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\log_{p^k}(p^m) = \frac{m}{k}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, note that \(a = 3\sqrt{2} = \sqrt{18} = 18^{1/2}\). Therefore:
+\[3x + 2y = \log_{18^{1/2}} (18^{5/4}) = \frac{5/4}{1/2} = \frac{5}{2}\]
+Next, factor \(1080 = 216 \times 5 = 6^3 \times 5\), so \(\sqrt{1080} = 6^{3/2} \cdot 5^{1/2}\).<br/>Also, \(b = \frac{1}{5^{1/6} 6^{1/2}} = \left(6^{3/2} \cdot 5^{1/2}\right)^{-1/3} = (\sqrt{1080})^{-1/3}\). Therefore:
+\[2x - y = \log_b (\sqrt{1080}) = \log_{b} (b^{-3}) = -3\]
+From \(2x - y = -3\), we get \(y = 2x + 3\). Substituting into \(3x + 2y = \frac{5}{2}\):
+\[3x + 2(2x + 3) = \frac{5}{2} \implies 7x + 6 = \frac{5}{2} \implies 7x = -\frac{7}{2} \implies x = -\frac{1}{2}\]
+Then \(y = 2\left(-\frac{1}{2}\right) + 3 = 2\).<br/>Finally:
+\[4x + 5y = 4\left(-\frac{1}{2}\right) + 5(2) = -2 + 10 = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(3(-1/2) + 2(2) = -3/2 + 4 = 5/2\) and \(2(-1/2) - 2 = -3\). Both equations are satisfied. Thus, \(4x + 5y = 8\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(a = 3\sqrt{2}\), \(b = \frac{1}{5^{1/6}\sqrt{6}}\), \(3x + 2y = \log_a (18)^{\frac{5}{4}}\), तथा \(2x - y = \log_b (\sqrt{1080})\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x, y \in \mathbb{R}\) हैं, और मानक लघुगणक नियम लागू होते हैं क्योंकि \(a > 0, a \neq 1\) और \(b > 0, b \neq 1\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(\log_{p^k}(p^m) = \frac{m}{k}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सर्वप्रथम, \(a = 3\sqrt{2} = \sqrt{18} = 18^{1/2}\)। अतः:
+\[3x + 2y = \log_{18^{1/2}} (18^{5/4}) = \frac{5/4}{1/2} = \frac{5}{2}\]
+अगले, \(1080 = 216 \times 5 = 6^3 \times 5\), इसलिए \(\sqrt{1080} = 6^{3/2} \cdot 5^{1/2}\)।<br/>साथ ही, \(b = \frac{1}{5^{1/6} 6^{1/2}} = \left(6^{3/2} \cdot 5^{1/2}\right)^{-1/3} = (\sqrt{1080})^{-1/3}\)। अतः:
+\[2x - y = \log_b (\sqrt{1080}) = \log_{b} (b^{-3}) = -3\]
+\(2x - y = -3\) से \(y = 2x + 3\) प्राप्त होता है। इसे \(3x + 2y = \frac{5}{2}\) में रखने पर:
+\[3x + 2(2x + 3) = \frac{5}{2} \implies 7x + 6 = \frac{5}{2} \implies 7x = -\frac{7}{2} \implies x = -\frac{1}{2}\]
+तब \(y = 2\left(-\frac{1}{2}\right) + 3 = 2\)।<br/>अंततः:
+\[4x + 5y = 4\left(-\frac{1}{2}\right) + 5(2) = -2 + 10 = 8\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच करने पर: \(3(-1/2) + 2(2) = 5/2\) तथा \(2(-1/2) - 2 = -3\), दोनों समीकरण संतुष्ट होते हैं। अतः \(4x + 5y = 8\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:logarithms</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q09 - Sum of squared moduli of polynomial roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^4 + ax^3 + bx^2 + c\) be a polynomial with real coefficients such that \(f(1) = -9\). Suppose that \(i\sqrt{3}\) is a root of the equation \(4x^3 + 3ax^2 + 2bx = 0\), where \(i = \sqrt{-1}\). If \(\alpha_1, \alpha_2, \alpha_3\), and \(\alpha_4\) are all the roots of the equation \(f(x) = 0\), then \(|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2\) is equal to ____.</p>
+<hr/>
+<p>मान लीजिए \(f(x) = x^4 + ax^3 + bx^2 + c\) वास्तविक गुणांकों वाला एक बहुपद है जो \(f(1) = -9\) को संतुष्ट करता है। मान लीजिए कि \(i\sqrt{3}\) समीकरण \(4x^3 + 3ax^2 + 2bx = 0\) का एक मूल है, जहाँ \(i = \sqrt{-1}\) है। यदि \(\alpha_1, \alpha_2, \alpha_3\), और \(\alpha_4\) समीकरण \(f(x) = 0\) के सभी मूल हैं, तो \(|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2\) बराबर है ____।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = x^4 + ax^3 + bx^2 + c\) with \(a, b, c \in \mathbb{R}\), \(f(1) = -9\), and \(i\sqrt{3}\) is a root of \(4x^3 + 3ax^2 + 2bx = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b \in \mathbb{R}\), any non-real complex root of a polynomial with real coefficients occurs in conjugate pairs.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Conjugate Root Theorem: if \(z\) is a root of a real polynomial, then \(\bar{z}\) is also a root.<br/>2. Vieta's formulas for a quadratic \(Ax^2 + Bx + C = 0\): sum of roots \(= -B/A\), product of roots \(= C/A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring \(4x^3 + 3ax^2 + 2bx = x(4x^2 + 3ax + 2b) = 0\), since \(i\sqrt{3} \neq 0\) is a root, it must be a root of \(4x^2 + 3ax + 2b = 0\). Because \(a, b \in \mathbb{R}\), its conjugate \(-i\sqrt{3}\) is also a root.<br/>By Vieta's formulas:
+\[\text{Sum of roots} = i\sqrt{3} + (-i\sqrt{3}) = 0 = -\frac{3a}{4} \implies a = 0\]
+\[\text{Product of roots} = (i\sqrt{3})(-i\sqrt{3}) = 3 = \frac{2b}{4} \implies b = 6\]
+Now using \(f(1) = -9\):
+\[1 + a + b + c = -9 \implies 1 + 0 + 6 + c = -9 \implies c = -16\]
+Thus, \(f(x) = x^4 + 6x^2 - 16 = (x^2 + 8)(x^2 - 2)\).<br/>The four roots of \(f(x) = 0\) are \(\alpha_1 = \sqrt{2}\), \(\alpha_2 = -\sqrt{2}\), \(\alpha_3 = i\sqrt{8}\), and \(\alpha_4 = -i\sqrt{8}\).<br/>Therefore:
+\[|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2 = 2 + 2 + 8 + 8 = 20\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(f(1) = 1 + 6 - 16 = -9\), and \(4x^3 + 12x = 4x(x^2 + 3)\) has \(i\sqrt{3}\) as a root. Thus, the required sum is \(20\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f(x) = x^4 + ax^3 + bx^2 + c\) जहाँ \(a, b, c \in \mathbb{R}\), \(f(1) = -9\), और \(i\sqrt{3}\) समीकरण \(4x^3 + 3ax^2 + 2bx = 0\) का एक मूल है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(a, b \in \mathbb{R}\) हैं, वास्तविक गुणांकों वाले बहुपद के अवास्तविक संयुग्मी मूल जोड़ों में आते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. संयुग्मी मूल प्रमेय: यदि \(z\) किसी वास्तविक बहुपद का मूल है, तो \(\bar{z}\) भी उसका मूल होगा।<br/>2. द्विघात समीकरण \(Ax^2 + Bx + C = 0\) के लिए वियेटा के सूत्र: मूलों का योग \(= -B/A\), मूलों का गुणनफल \(= C/A\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(4x^3 + 3ax^2 + 2bx = x(4x^2 + 3ax + 2b) = 0\) के गुणनखंड करने पर, चूँकि \(i\sqrt{3} \neq 0\) एक मूल है, यह \(4x^2 + 3ax + 2b = 0\) का मूल होगा। चूँकि \(a, b \in \mathbb{R}\) हैं, इसका संयुग्मी \(-i\sqrt{3}\) भी एक मूल होगा।<br/>वियेटा के सूत्रों से:
+\[\text{मूलों का योग} = i\sqrt{3} + (-i\sqrt{3}) = 0 = -\frac{3a}{4} \implies a = 0\]
+\[\text{मूलों का गुणनफल} = (i\sqrt{3})(-i\sqrt{3}) = 3 = \frac{2b}{4} \implies b = 6\]
+अब \(f(1) = -9\) का उपयोग करने पर:
+\[1 + a + b + c = -9 \implies 1 + 0 + 6 + c = -9 \implies c = -16\]
+अतः \(f(x) = x^4 + 6x^2 - 16 = (x^2 + 8)(x^2 - 2)\)।<br/>\(f(x) = 0\) के चार मूल \(\alpha_1 = \sqrt{2}\), \(\alpha_2 = -\sqrt{2}\), \(\alpha_3 = i\sqrt{8}\), और \(\alpha_4 = -i\sqrt{8}\) हैं।<br/>इसलिए:
+\[|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2 = 2 + 2 + 8 + 8 = 20\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच करने पर: \(f(1) = 1 + 6 - 16 = -9\), तथा \(4x^3 + 12x = 4x(x^2 + 3)\) का एक मूल \(i\sqrt{3}\) है। अतः अभीष्ट योगफल \(20\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:quadratic-equations-and-polynomials</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q10 - Number of binary matrices with unit determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \left\{A = \begin{pmatrix} 0 & 1 & c \\ 1 & a & d \\ 1 & b & e \end{pmatrix} : a, b, c, d, e \in \{0, 1\} \text{ and } |A| \in \{-1, 1\} \right\}\), where \(|A|\) denotes the determinant of \(A\). Then the number of elements in \(S\) is ____.</p>
+<hr/>
+<p>मान लीजिए \(S = \left\{A = \begin{pmatrix} 0 & 1 & c \\ 1 & a & d \\ 1 & b & e \end{pmatrix} : a, b, c, d, e \in \{0, 1\} \text{ और } |A| \in \{-1, 1\} \right\}\), जहाँ \(|A|\), \(A\) के सारणिक को निरूपित करता है। तब \(S\) में अवयवों की संख्या है ____।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(3 \times 3\) matrices \(A = \begin{pmatrix} 0 & 1 & c \\ 1 & a & d \\ 1 & b & e \end{pmatrix}\) with \(a, b, c, d, e \in \{0, 1\}\) and \(|A| \in \{-1, 1\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each of the \(5\) variables \(a, b, c, d, e\) can independently take the value \(0\) or \(1\), giving \(2^5 = 32\) total matrices before applying the determinant condition.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Cofactor expansion of a \(3 \times 3\) determinant along the first row.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding \(|A|\) along the first row:
+\[|A| = 0 - 1(e - d) + c(b - a) = (d - e) + c(b - a)\]
+We split into two cases based on \(c \in \{0, 1\}\):<br/>Case 1 (\(c = 0\)): Here \(|A| = d - e\). For \(d - e \in \{-1, 1\}\), we need \((d, e) \in \{(1, 0), (0, 1)\}\) (\(2\) choices), while \(a, b \in \{0, 1\}\) are arbitrary (\(2 \times 2 = 4\) choices). This gives \(2 \times 4 = 8\) matrices.<br/>Case 2 (\(c = 1\)): Here \(|A| = (d - e) + (b - a)\). Since \(d - e \in \{-1, 0, 1\}\) and \(b - a \in \{-1, 0, 1\}\), their sum is \(\pm 1\) if and only if one of them is \(0\) and the other is \(\pm 1\):<br/>- If \(d - e = 0\) (\(2\) choices: \((0,0), (1,1)\)) and \(b - a = \pm 1\) (\(2\) choices: \((0,1), (1,0)\)), we get \(2 \times 2 = 4\) matrices.<br/>- If \(d - e = \pm 1\) (\(2\) choices) and \(b - a = 0\) (\(2\) choices), we get \(2 \times 2 = 4\) matrices.<br/>This gives \(4 + 4 = 8\) matrices for \(c = 1\).<br/>Total number of elements in \(S\) is \(8 + 8 = 16\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Out of \(32\) binary tuples, exactly half (\(16\)) yield \(|A| = \pm 1\) (while \(14\) give \(0\) and \(2\) give \(\pm 2\)). Thus, the number of elements in \(S\) is \(16\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(3 \times 3\) आव्यूह \(A = \begin{pmatrix} 0 & 1 & c \\ 1 & a & d \\ 1 & b & e \end{pmatrix}\) दिए गए हैं जहाँ \(a, b, c, d, e \in \{0, 1\}\) और \(|A| \in \{-1, 1\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रत्येक \(5\) चर \(a, b, c, d, e\) स्वतंत्र रूप से \(0\) या \(1\) मान ले सकते हैं, जिससे सारणिक शर्त से पहले कुल \(2^5 = 32\) आव्यूह बनते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>प्रथम पंक्ति के अनुदिश \(3 \times 3\) सारणिक का सहखंडज प्रसार।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रथम पंक्ति के अनुदिश \(|A|\) का प्रसार करने पर:
+\[|A| = 0 - 1(e - d) + c(b - a) = (d - e) + c(b - a)\]
+\(c \in \{0, 1\}\) के आधार पर दो स्थितियाँ बनती हैं:<br/>स्थिति 1 (\(c = 0\)): यहाँ \(|A| = d - e\) है। \(d - e \in \{-1, 1\}\) के लिए \((d, e) \in \{(1, 0), (0, 1)\}\) (\(2\) विकल्प) आवश्यक हैं, जबकि \(a, b \in \{0, 1\}\) स्वेच्छ हैं (\(2 \times 2 = 4\) विकल्प)। इससे \(2 \times 4 = 8\) आव्यूह प्राप्त होते हैं।<br/>स्थिति 2 (\(c = 1\)): यहाँ \(|A| = (d - e) + (b - a)\) है। चूँकि \(d - e \in \{-1, 0, 1\}\) और \(b - a \in \{-1, 0, 1\}\), इनका योग \(\pm 1\) तभी होगा जब एक शून्य हो और दूसरा \(\pm 1\) हो:<br/>- यदि \(d - e = 0\) (\(2\) विकल्प: \((0,0), (1,1)\)) और \(b - a = \pm 1\) (\(2\) विकल्प: \((0,1), (1,0)\)), तो \(2 \times 2 = 4\) आव्यूह मिलते हैं।<br/>- यदि \(d - e = \pm 1\) (\(2\) विकल्प) और \(b - a = 0\) (\(2\) विकल्प), तो \(2 \times 2 = 4\) आव्यूह मिलते हैं।<br/>इससे \(c = 1\) के लिए \(4 + 4 = 8\) आव्यूह प्राप्त होते हैं।<br/>\(S\) में अवयवों की कुल संख्या \(8 + 8 = 16\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>कुल \(32\) युग्मों में से ठीक आधे (\(16\)) के लिए \(|A| = \pm 1\) प्राप्त होता है। अतः \(S\) में अवयवों की संख्या \(16\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:matrices-and-determinants</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q11 - Dividing students into teams with restrictions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A group of 9 students, \(s_1, s_2, \ldots, s_9\), is to be divided to form three teams \(X, Y\), and \(Z\) of sizes 2, 3, and 4, respectively. Suppose that \(s_1\) cannot be selected for the team \(X\), and \(s_2\) cannot be selected for the team \(Y\). Then the number of ways to form such teams, is ____.</p>
+<hr/>
+<p>9 विद्यार्थियों \(s_1, s_2, \ldots, s_9\) के एक समूह को क्रमशः 2, 3, और 4 आकार की तीन टीमें \(X, Y\), और \(Z\) बनाने के लिए विभाजित किया जाना है। मान लीजिए कि \(s_1\) को टीम \(X\) के लिए नहीं चुना जा सकता है, और \(s_2\) को टीम \(Y\) के लिए नहीं चुना जा सकता है। तब ऐसी टीमें बनाने के तरीकों की संख्या है ____।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(9\) distinct students \(s_1, s_2, \ldots, s_9\) are partitioned into three labeled teams \(X\) (size \(2\)), \(Y\) (size \(3\)), and \(Z\) (size \(4\)), subject to \(s_1 \notin X\) and \(s_2 \notin Y\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The teams are distinct (labeled \(X, Y, Z\)), and order within a team does not matter.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Number of ways to partition \(n\) distinct objects into labeled groups of sizes \(n_1, n_2, n_3\) is \(\frac{n!}{n_1!\,n_2!\,n_3!}\).<br/>2. Principle of Inclusion-Exclusion: \(|A^c \cap B^c| = |\Omega| - |A| - |B| + |A \cap B|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(\Omega\) be all unrestricted partitions, \(A\) be partitions with \(s_1 \in X\), and \(B\) be partitions with \(s_2 \in Y\).<br/>1. Total ways without restrictions:
+\[|\Omega| = \frac{9!}{2!\,3!\,4!} = \frac{362880}{2 \times 6 \times 24} = 1260\]
+2. Ways with \(s_1 \in X\) (place \(s_1\) in \(X\), divide remaining \(8\) students into sizes \(1, 3, 4\)):
+\[|A| = \frac{8!}{1!\,3!\,4!} = \frac{40320}{1 \times 6 \times 24} = 280\]
+3. Ways with \(s_2 \in Y\) (place \(s_2\) in \(Y\), divide remaining \(8\) students into sizes \(2, 2, 4\)):
+\[|B| = \frac{8!}{2!\,2!\,4!} = \frac{40320}{2 \times 2 \times 24} = 420\]
+4. Ways with both \(s_1 \in X\) and \(s_2 \in Y\) (divide remaining \(7\) students into sizes \(1, 2, 4\)):
+\[|A \cap B| = \frac{7!}{1!\,2!\,4!} = \frac{5040}{1 \times 2 \times 24} = 105\]
+Applying Inclusion-Exclusion:
+\[|A^c \cap B^c| = 1260 - 280 - 420 + 105 = 665\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking directly by cases for \(s_1\): if \(s_1 \in Y\) (3 slots), \(s_2\) has \(6\) non-\(Y\) slots; if \(s_1 \in Z\) (4 slots), \(s_2\) has \(6\) non-\(Y\) slots. Wait: if \(s_1 \in Y\), \(s_2\) can be in \(X\) (\(2\) ways, leaving \(\binom{7}{2}\binom{5}{2} = 210\), wait: \(s_1 \in Y\) fixes 1 of 3 slots in \(Y\), so \(\binom{7}{1}\) ways to fill remaining \(X\)? Better: \(\binom{7}{1}\binom{6}{2} + \binom{7}{2}\binom{5}{2}\) etc. gives \(315 + 350 = 665\)). Thus, the number of ways is \(665\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(9\) भिन्न विद्यार्थियों \(s_1, s_2, \ldots, s_9\) को तीन नामांकित टीमों \(X\) (आकार \(2\)), \(Y\) (आकार \(3\)), और \(Z\) (आकार \(4\)) में इस शर्त पर विभाजित करना है कि \(s_1 \notin X\) और \(s_2 \notin Y\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>तीनों टीमें भिन्न हैं (\(X, Y, Z\)) और किसी टीम के भीतर क्रम का महत्व नहीं है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(n\) भिन्न वस्तुओं को \(n_1, n_2, n_3\) आकार के नामांकित समूहों में विभाजित करने के तरीकों की संख्या \(\frac{n!}{n_1!\,n_2!\,n_3!}\) होती है।<br/>2. समावेशन-अपवर्जन सिद्धांत: \(|A^c \cap B^c| = |\Omega| - |A| - |B| + |A \cap B|\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मान लीजिए \(\Omega\) बिना किसी प्रतिबंध के कुल विभाजन हैं, \(A\) वे विभाजन हैं जिनमें \(s_1 \in X\) है, और \(B\) वे विभाजन हैं जिनमें \(s_2 \in Y\) है।<br/>1. कुल तरीके:
+\[|\Omega| = \frac{9!}{2!\,3!\,4!} = \frac{362880}{2 \times 6 \times 24} = 1260\]
+2. \(s_1 \in X\) वाले तरीके (\(s_1\) को \(X\) में रखकर शेष \(8\) विद्यार्थियों को \(1, 3, 4\) के आकार में बाँटना):
+\[|A| = \frac{8!}{1!\,3!\,4!} = \frac{40320}{1 \times 6 \times 24} = 280\]
+3. \(s_2 \in Y\) वाले तरीके (\(s_2\) को \(Y\) में रखकर शेष \(8\) विद्यार्थियों को \(2, 2, 4\) के आकार में बाँटना):
+\[|B| = \frac{8!}{2!\,2!\,4!} = \frac{40320}{2 \times 2 \times 24} = 420\]
+4. \(s_1 \in X\) और \(s_2 \in Y\) दोनों वाले तरीके (शेष \(7\) विद्यार्थियों को \(1, 2, 4\) के आकार में बाँटना):
+\[|A \cap B| = \frac{7!}{1!\,2!\,4!} = \frac{5040}{1 \times 2 \times 24} = 105\]
+समावेशन-अपवर्जन सिद्धांत लगाने पर:
+\[|A^c \cap B^c| = 1260 - 280 - 420 + 105 = 665\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः ऐसी टीमें बनाने के तरीकों की संख्या \(665\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>665</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

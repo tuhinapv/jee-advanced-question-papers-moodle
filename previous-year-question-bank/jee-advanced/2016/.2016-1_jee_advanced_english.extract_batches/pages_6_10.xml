@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q07 - Beat frequency heard by moving car</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two loudspeakers \(M\) and \(N\) are located \(20\text{ m}\) apart and emit sound at frequencies \(118\text{ Hz}\) and \(121\text{ Hz}\), respectively. A car is initially at a point \(P\), \(1800\text{ m}\) away from the midpoint \(Q\) of the line \(MN\) and moves towards \(Q\) constantly at \(60\text{ km/hr}\) along the perpendicular bisector of \(MN\). It crosses \(Q\) and eventually reaches a point \(R\), \(1800\text{ m}\) away from \(Q\). Let \(\nu(t)\) represent the beat frequency measured by a person sitting in the car at time \(t\). Let \(\nu_P\), \(\nu_Q\) and \(\nu_R\) be the beat frequencies measured at locations \(P\), \(Q\) and \(R\), respectively. The speed of sound in air is \(330\text{ m s}^{-1}\). Which of the following statement(s) is(are) true regarding the sound heard by the person?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Distance between loudspeakers \(M\) and \(N\): \(2d = 20\text{ m} \implies d = 10\text{ m}\).<br/>Source frequencies: \(f_M = 118\text{ Hz}\) and \(f_N = 121\text{ Hz}\).<br/>Speed of the car: \(v_c = 60\text{ km/hr} = \frac{50}{3}\text{ m s}^{-1}\).<br/>Speed of sound in air: \(v_s = 330\text{ m s}^{-1}\).<br/>Initial distance \(PQ = 1800\text{ m}\) and final distance \(QR = 1800\text{ m}\) along the perpendicular bisector of \(MN\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the position of the car along the perpendicular bisector be \(x\), measured from midpoint \(Q\) towards \(P\) (so \(x = +1800\text{ m}\) at \(P\), \(x = 0\) at \(Q\), and \(x = -1800\text{ m}\) at \(R\)). Since the car moves from \(P\) to \(R\) at constant speed \(v_c\), \(\frac{dx}{dt} = -v_c\). Both loudspeakers are stationary.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Doppler effect for a moving observer approaching a stationary source along the line of sight with component \(v_c \cos\theta\), the apparent frequency is:<br/>\[f' = f\left(1 + \frac{v_c \cos\theta}{v_s}\right)\]<br/>where \(\cos\theta = \frac{x}{\sqrt{x^2 + d^2}}\) is positive when moving towards \(Q\) (from \(P\) to \(Q\)) and negative when moving away from \(Q\) (from \(Q\) to \(R\)).<br/>The beat frequency is \(\nu(t) = |f_N' - f_M'|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since both speakers are equidistant from any point on the perpendicular bisector, the angle \(\theta\) is the same for both \(M\) and \(N\). Thus:<br/>\[\nu(t) = (f_N - f_M)\left(1 + \frac{v_c}{v_s}\frac{x}{\sqrt{x^2 + d^2}}\right) = 3\left(1 + \frac{v_c}{v_s}\frac{x}{\sqrt{x^2 + d^2}}\right)\text{ Hz}\]<br/>Evaluating at \(P\) (\(x = +1800\text{ m}\)), \(Q\) (\(x = 0\)), and \(R\) (\(x = -1800\text{ m}\)):<br/>\[\nu_P = 3\left(1 + \frac{v_c}{v_s}\frac{1800}{\sqrt{1800^2 + 10^2}}\right), \quad \nu_Q = 3\text{ Hz}, \quad \nu_R = 3\left(1 - \frac{v_c}{v_s}\frac{1800}{\sqrt{1800^2 + 10^2}}\right)\]<br/>Adding \(\nu_P\) and \(\nu_R\):<br/>\[\nu_P + \nu_R = 6\text{ Hz} = 2\nu_Q\]<br/>Differentiating \(\nu(t)\) with respect to \(t\):<br/>\[\frac{d\nu}{dt} = \frac{d\nu}{dx}\frac{dx}{dt} = 3\frac{v_c}{v_s}\left(\frac{d^2}{(x^2 + d^2)^{3/2}}\right)(-v_c) = -\frac{3 v_c^2 d^2}{v_s (x^2 + d^2)^{3/2}}\]<br/>The magnitude \(\left|\frac{d\nu}{dt}\right|\) is maximum when the denominator is minimum, which occurs at \(x = 0\) (point \(Q\)).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(P\) and \(R\), \(|x| \gg d\), so \(\frac{d\nu}{dt} \approx 0\) and the \(\nu(t)\) curve is nearly horizontal. As the car crosses \(Q\), \(\nu(t)\) passes through \(\nu_Q\) with its steepest negative slope (an inflection point). Thus, \(\nu_P + \nu_R = 2\nu_Q\) is true, the rate of change in beat frequency is maximum at \(Q\), and the S-shaped decreasing plot with horizontal ends and steepest slope at \(Q\) correctly represents the variation of beat frequency with time.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\nu_P + \nu_R = 2\nu_Q\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The rate of change in beat frequency is maximum when the car passes through \(Q\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The plot below represents schematically the variation of beat frequency with time</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="S-shaped decreasing plot of beat frequency versus time with steepest slope at Q" /></p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The plot below represents schematically the variation of beat frequency with time</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Decreasing plot of beat frequency versus time with minimum slope at Q" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q08 - Incandescent tungsten filament evaporation and radiation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An incandescent bulb has a thin filament of tungsten that is heated to high temperature by passing an electric current. The hot filament emits black-body radiation. The filament is observed to break up at random locations after a sufficiently long time of operation due to non-uniform evaporation of tungsten from the filament. If the bulb is powered at constant voltage, which of the following statement(s) is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A tungsten filament in an incandescent bulb is powered at constant voltage \(V\) and undergoes non-uniform evaporation over time, eventually breaking at random locations.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Different small sections of the filament are connected in series, so they carry the same electric current \(I\) at any given instant. The filament radiates energy approximately as a black body.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Resistance of a small section of length \(\Delta l\) and cross-sectional area \(A\): \(\Delta R = \rho \frac{\Delta l}{A}\)<br/>2. Local heating rate in a series section: \(\Delta P = I^2 \Delta R\)<br/>3. Total power consumed at constant voltage \(V\): \(P = \frac{V^2}{R_{\text{total}}}\)<br/>4. Wien's displacement law for black-body radiation: \(\lambda_{\text{max}} T = b\) (so peak frequency \(\nu_{\text{max}} \propto T\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. As tungsten evaporates non-uniformly, the cross-sectional area \(A\) decreases at all sections, especially at thinner spots. Therefore, the resistance \(\Delta R = \rho \frac{\Delta l}{A}\) of small sections increases with time (not decreases).<br/>2. Because the same current \(I\) flows through all sections in series, thinner sections with larger \(\Delta R\) dissipate more power \(\Delta P = I^2 \Delta R\) and have smaller surface area, reaching a higher temperature \(T\) than thicker sections. Hence, the temperature distribution over the filament is non-uniform.<br/>3. Since the local temperature at thinner sections rises before the filament breaks, by Wien's displacement law the peak emission shifts to shorter wavelengths (higher frequencies), so the filament emits more light at a higher band of frequencies before breaking.<br/>4. Because the overall resistance \(R_{\text{total}}\) of the filament increases due to evaporation and the supply voltage \(V\) is constant, the total electrical power \(P = \frac{V^2}{R_{\text{total}}}\) decreases towards the end of the bulb's life.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are that the filament emits more light at a higher band of frequencies before it breaks up, and the filament consumes less electrical power towards the end of the life of the bulb.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The temperature distribution over the filament is uniform</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The resistance over small sections of the filament decreases with time</p>]]></text></answer>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>The filament emits more light at higher band of frequencies before it breaks up</p>]]></text></answer>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>The filament consumes less electrical power towards the end of the life of the bulb</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q09 - Refraction and reflection in plano-convex lens</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A plano-convex lens is made of a material of refractive index \(n\). When a small object is placed \(30\text{ cm}\) away in front of the curved surface of the lens, an image of double the size of the object is produced. Due to reflection from the convex surface of the lens, another faint image is observed at a distance of \(10\text{ cm}\) away from the lens. Which of the following statement(s) is(are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Object distance in front of the curved (convex) surface: \(u = -30\text{ cm}\).<br/>Magnification of the refracted image: \(|m| = 2\).<br/>Faint reflected image from the convex surface is observed at a distance of \(10\text{ cm}\) from the lens.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using standard Cartesian sign conventions with light travelling from left to right (from object to lens): \(u = -30\text{ cm}\), and the radius of curvature of the convex front surface is \(R_1 = +R &gt; 0\), while the plane back surface has \(R_2 = \infty\). A convex reflecting surface acts as a convex mirror with focal length \(f_m = +R/2\), forming a virtual, erect image behind the surface at \(v_m = +10\text{ cm}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mirror formula for reflection from the convex surface: \(\frac{1}{v_m} + \frac{1}{u} = \frac{1}{f_m} = \frac{2}{R}\)<br/>2. Thin lens formula: \(\frac{1}{v} - \frac{1}{u} = \frac{1}{f}\) and magnification \(m = \frac{v}{u}\)<br/>3. Lensmaker's formula for a plano-convex lens: \(\frac{1}{f} = (n - 1)\frac{1}{R}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From reflection at the convex surface:<br/>\[\frac{1}{+10} + \frac{1}{-30} = \frac{2}{R} \implies \frac{3 - 1}{30} = \frac{2}{R} \implies R = 30\text{ cm}\]<br/>Because a convex mirror always forms a virtual, erect image for a real object, the faint image is erect and virtual (not real), and \(R = 30\text{ cm}\) (not \(45\text{ cm}\)).<br/>For refraction through the converging plano-convex lens forming a real inverted image of double the size (\(m = -2\)):<br/>\[v = m u = (-2)(-30\text{ cm}) = +60\text{ cm}\]<br/>Using the lens formula:<br/>\[\frac{1}{f} = \frac{1}{60} - \frac{1}{-30} = \frac{1 + 2}{60} = \frac{1}{20}\text{ cm}^{-1} \implies f = 20\text{ cm}\]<br/>Using the lensmaker's formula with \(R = 30\text{ cm}\) and \(f = 20\text{ cm}\):<br/>\[\frac{1}{20} = (n - 1)\frac{1}{30} \implies n - 1 = \frac{30}{20} = 1.5 \implies n = 2.5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that if the refracted image were virtual (\(m = +2\)), \(f\) would be \(60\text{ cm}\) and \(n = 1.5\), neither of which matches the available values. For the real image case, both \(n = 2.5\) and \(f = 20\text{ cm}\) are satisfied consistently. Thus, the refractive index of the lens is \(2.5\) and the focal length of the lens is \(20\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>The refractive index of the lens is \(2.5\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The radius of curvature of the convex surface is \(45\text{ cm}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The faint image is erect and real</p>]]></text></answer>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>The focal length of the lens is \(20\text{ cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q10 - Dimensional analysis of electrostatic length scale</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A length-scale (\(l\)) depends on the permittivity (\(\varepsilon\)) of a dielectric material, Boltzmann constant (\(k_B\)), the absolute temperature (\(T\)), the number per unit volume (\(n\)) of certain charged particles, and the charge (\(q\)) carried by each of the particles. Which of the following expression(s) for \(l\) is(are) dimensionally correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Quantities involved: length-scale \(l\), permittivity \(\varepsilon\), Boltzmann constant \(k_B\), absolute temperature \(T\), number density \(n\), and charge \(q\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use standard dimensional analysis with fundamental dimensions \([\text{L}]\) for length and \([\text{E}]\) for energy (since \(k_B T\) has dimensions of energy).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Electrostatic potential energy between two charges \(q\) separated by distance \(r\) in a medium of permittivity \(\varepsilon\) is \(U = \frac{q^2}{4\pi \varepsilon r}\), which has dimensions of energy \([k_B T]\).<br/>2. Therefore, \(\left[\frac{q^2}{\varepsilon k_B T}\right] = [r] = \text{L}\).<br/>3. Number per unit volume \(n\) has dimensions \([n] = \text{L}^{-3}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the dimension of each expression:<br/>1. \(\sqrt{\frac{nq^2}{\varepsilon k_B T}}\): \(\left[\sqrt{n \cdot \frac{q^2}{\varepsilon k_B T}}\right] = \sqrt{\text{L}^{-3} \cdot \text{L}} = \text{L}^{-1}\) (not length).<br/>2. \(\sqrt{\frac{\varepsilon k_B T}{nq^2}}\): \(\left[\sqrt{\frac{1}{n} \cdot \frac{\varepsilon k_B T}{q^2}}\right] = \sqrt{\text{L}^{3} \cdot \text{L}^{-1}} = \sqrt{\text{L}^2} = \text{L}\) (dimensionally correct).<br/>3. \(\sqrt{\frac{q^2}{\varepsilon n^{2/3} k_B T}}\): \(\left[\sqrt{\frac{1}{n^{2/3}} \cdot \frac{q^2}{\varepsilon k_B T}}\right] = \sqrt{\frac{\text{L}}{(\text{L}^{-3})^{2/3}}} = \sqrt{\text{L}^3} = \text{L}^{3/2}\) (not length).<br/>4. \(\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\): \(\left[\sqrt{\frac{1}{n^{1/3}} \cdot \frac{q^2}{\varepsilon k_B T}}\right] = \sqrt{\frac{\text{L}}{(\text{L}^{-3})^{1/3}}} = \sqrt{\text{L}^2} = \text{L}\) (dimensionally correct).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\sqrt{\frac{\varepsilon k_B T}{nq^2}}\) (the Debye screening length) and \(\sqrt{\frac{q^2}{\varepsilon n^{1/3} k_B T}}\) have the dimension of length \(\text{L}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{nq^2}{\varepsilon k_B T}\right)}\)</p>]]></text></answer>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{\varepsilon k_B T}{nq^2}\right)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{q^2}{\varepsilon n^{2/3} k_B T}\right)}\)</p>]]></text></answer>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>\(l = \sqrt{\left(\frac{q^2}{\varepsilon n^{1/3} k_B T}\right)}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q11 - Mutual induction between wire and triangular loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A conducting loop in the shape of a right angled isosceles triangle of height \(10\text{ cm}\) is kept such that the \(90^\circ\) vertex is very close to an infinitely long conducting wire (see the figure). The wire is electrically insulated from the loop. The hypotenuse of the triangle is parallel to the wire. The current in the triangular loop is in counterclockwise direction and increased at a constant rate of \(10\text{ A s}^{-1}\). Which of the following statement(s) is(are) true?</p>
+<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Right angled isosceles triangular loop near an infinitely long conducting wire" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Height of the right-angled isosceles triangular loop: \(h = 10\text{ cm} = 0.1\text{ m}\).<br/>The \(90^\circ\) vertex is very close to an infinitely long straight wire, and the hypotenuse is parallel to the wire.<br/>Rate of increase of counterclockwise current in the loop: \(\frac{di}{dt} = 10\text{ A s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the reciprocity theorem of mutual inductance, \(M_{\text{wire, loop}} = M_{\text{loop, wire}} = M\). To find \(M\), we pass a steady test current \(I\) through the long wire and compute the magnetic flux \(\Phi\) through the triangular loop.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Magnetic field at perpendicular distance \(y\) from a long straight wire carrying current \(I\): \(B(y) = \frac{\mu_0 I}{2\pi y}\)<br/>2. Induced emf in the wire: \(|\mathcal{E}| = M \frac{di}{dt}\)<br/>3. Lenz's law: the induced current/emf opposes the change in magnetic flux.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At perpendicular distance \(y\) from the wire (\(0 &lt; y \le h\)), each leg of the right-angled isosceles triangle makes an angle of \(45^\circ\) with the perpendicular from the \(90^\circ\) vertex to the hypotenuse. Thus, the width of the triangle parallel to the wire at distance \(y\) is:<br/>\[w(y) = 2 y \tan 45^\circ = 2y\]<br/>The magnetic flux through an elementary strip of width \(2y\) and thickness \(dy\) is:<br/>\[d\Phi = B(y)\, w(y)\, dy = \left(\frac{\mu_0 I}{2\pi y}\right)(2y\, dy) = \frac{\mu_0 I}{\pi}\, dy\]<br/>Integrating from \(y = 0\) to \(y = h = 0.1\text{ m}\):<br/>\[\Phi = \int_0^h \frac{\mu_0 I}{\pi}\, dy = \frac{\mu_0 I h}{\pi} \implies M = \frac{\Phi}{I} = \frac{\mu_0 h}{\pi} = \frac{0.1 \mu_0}{\pi}\text{ H}\]<br/>Therefore, the magnitude of the induced emf in the wire is:<br/>\[|\mathcal{E}| = M \frac{di}{dt} = \left(\frac{0.1 \mu_0}{\pi}\right)(10) = \frac{\mu_0}{\pi}\text{ V}\]<br/>If the loop is rotated at a constant angular speed about the wire, the distance of every point of the loop from the wire remains unchanged, so the mutual inductance \(M\) stays constant and no additional emf is induced.<br/>By Lenz's law, since the current in the loop is increasing, the induced current in the wire opposes this increase in flux, resulting in a repulsive force between the wire and the loop. For the force to be repulsive, the induced current in the wire must be opposite to the horizontal current components in the two slanted legs (which are closer to the wire) and therefore in the same direction as the current along the hypotenuse.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the magnitude of the induced emf in the wire is \(\frac{\mu_0}{\pi}\text{ volt}\), and there is a repulsive force between the wire and the loop.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>The magnitude of induced emf in the wire is \(\left(\frac{\mu_0}{\pi}\right)\text{ volt}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If the loop is rotated at a constant angular speed about the wire, an additional emf of \(\left(\frac{\mu_0}{\pi}\right)\text{ volt}\) is induced in the wire</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The induced current in the wire is in opposite direction to the current along the hypotenuse</p>]]></text></answer>
+    <answer fraction="50.00000" format="html"><text><![CDATA[<p>There is a repulsive force between the wire and the loop</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2016_SECTION2_Q12 - Kinematics and dynamics of a particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The position vector \(\vec{r}\) of a particle of mass \(m\) is given by the following equation</p>
+<p>\[\vec{r}(t) = \alpha t^3 \hat{i} + \beta t^2 \hat{j},\]</p>
+<p>where \(\alpha = 10/3\text{ m s}^{-3}\), \(\beta = 5\text{ m s}^{-2}\) and \(m = 0.1\text{ kg}\). At \(t = 1\text{ s}\), which of the following statement(s) is(are) true about the particle?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Position vector: \(\vec{r}(t) = \alpha t^3 \hat{i} + \beta t^2 \hat{j}\), with \(\alpha = \frac{10}{3}\text{ m s}^{-3}\), \(\beta = 5\text{ m s}^{-2}\), mass \(m = 0.1\text{ kg}\), and time \(t = 1\text{ s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard right-handed Cartesian coordinate system with unit vectors \(\hat{i}, \hat{j}, \hat{k}\) (\(\hat{i} \times \hat{j} = \hat{k}\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Velocity: \(\vec{v} = \frac{d\vec{r}}{dt}\)<br/>2. Acceleration: \(\vec{a} = \frac{d\vec{v}}{dt}\), and Force: \(\vec{F} = m\vec{a}\)<br/>3. Angular momentum about the origin: \(\vec{L} = m(\vec{r} \times \vec{v})\)<br/>4. Torque about the origin: \(\vec{\tau} = \vec{r} \times \vec{F}\)</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = 1\text{ s}\):<br/>Position: \(\vec{r}(1) = \frac{10}{3}\hat{i} + 5\hat{j}\text{ m}\).<br/>Velocity: \(\vec{v}(t) = 3\alpha t^2 \hat{i} + 2\beta t \hat{j} \implies \vec{v}(1) = 3\left(\frac{10}{3}\right)(1)\hat{i} + 2(5)(1)\hat{j} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\).<br/>Acceleration: \(\vec{a}(t) = 6\alpha t \hat{i} + 2\beta \hat{j} \implies \vec{a}(1) = 6\left(\frac{10}{3}\right)(1)\hat{i} + 2(5)\hat{j} = (20\hat{i} + 10\hat{j})\text{ m s}^{-2}\).<br/>Force: \(\vec{F}(1) = m\vec{a}(1) = 0.1(20\hat{i} + 10\hat{j}) = (2\hat{i} + \hat{j})\text{ N}\).<br/>Angular momentum: \[\vec{L}(1) = 0.1\left[\left(\frac{10}{3}\hat{i} + 5\hat{j}\right) \times (10\hat{i} + 10\hat{j})\right] = 0.1\left(\frac{100}{3} - 50\right)\hat{k} = -\frac{5}{3}\hat{k}\text{ N m s}\]<br/>Torque: \[\vec{\tau}(1) = \left(\frac{10}{3}\hat{i} + 5\hat{j}\right) \times (2\hat{i} + \hat{j}) = \left(\frac{10}{3} - 10\right)\hat{k} = -\frac{20}{3}\hat{k}\text{ N m}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>We can also verify \(\vec{\tau} = \frac{d\vec{L}}{dt}\): since \(\vec{L}(t) = m(\alpha t^3 \hat{i} + \beta t^2 \hat{j}) \times (3\alpha t^2 \hat{i} + 2\beta t \hat{j}) = -m\alpha\beta t^4 \hat{k}\), \(\frac{d\vec{L}}{dt} = -4m\alpha\beta t^3 \hat{k} = -4(0.1)\left(\frac{10}{3}\right)(5)(1)\hat{k} = -\frac{20}{3}\hat{k}\text{ N m}\). Thus, at \(t = 1\text{ s}\), \(\vec{v} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\), \(\vec{L} = -(5/3)\hat{k}\text{ N m s}\), and \(\vec{\tau} = -(20/3)\hat{k}\text{ N m}\) are true.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The velocity \(\vec{v}\) is given by \(\vec{v} = (10\hat{i} + 10\hat{j})\text{ m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The angular momentum \(\vec{L}\) with respect to the origin is given by \(\vec{L} = -(5/3)\hat{k}\text{ N m s}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The force \(\vec{F}\) is given by \(\vec{F} = (\hat{i} + 2\hat{j})\text{N}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The torque \(\vec{\tau}\) with respect to the origin is given by \(\vec{\tau} = -(20/3)\hat{k}\text{ N m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

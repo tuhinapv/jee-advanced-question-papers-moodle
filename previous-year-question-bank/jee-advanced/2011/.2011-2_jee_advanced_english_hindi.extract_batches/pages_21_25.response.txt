@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q49 - Continuity and differentiability of piecewise function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If</p>\[f(x) = \begin{cases} -x - \frac{\pi}{2}, & x \le -\frac{\pi}{2} \\ -\cos x, & -\frac{\pi}{2} < x \le 0 \\ x - 1, & 0 < x \le 1 \\ \ln x, & x > 1, \end{cases}\]<p>then</p><hr/><p>यदि</p>\[f(x) = \begin{cases} -x - \frac{\pi}{2}, & x \le -\frac{\pi}{2} \\ -\cos x, & -\frac{\pi}{2} < x \le 0 \\ x - 1, & 0 < x \le 1 \\ \ln x, & x > 1, \end{cases}\]<p>तो</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f(x)\) is continuous at \(x = a\) if \(\lim_{x \to a^{-}} f(x) = \lim_{x \to a^{+}} f(x) = f(a)\). It is differentiable at \(x = a\) if it is continuous at \(a\) and the left-hand derivative equals the right-hand derivative.</p><p><strong>Step 2: Evaluation at Each Point</strong><br/>1. At \(x = -\frac{\pi}{2}\):<br/>\[\lim_{x \to -\frac{\pi}{2}^{-}} f(x) = -\left(-\frac{\pi}{2}\right) - \frac{\pi}{2} = 0, \quad \lim_{x \to -\frac{\pi}{2}^{+}} f(x) = -\cos\left(-\frac{\pi}{2}\right) = 0, \quad f\left(-\frac{\pi}{2}\right) = 0\]<br/>Thus, \(f(x)\) is continuous at \(x = -\frac{\pi}{2}\).<br/>2. At \(x = 0\):<br/>Left-hand limit is \(-\cos 0 = -1\) and right-hand limit is \(0 - 1 = -1\), so \(f\) is continuous at \(0\).<br/>Left-hand derivative: \(\left.\frac{d}{dx}(-\cos x)\right|_{x=0} = \sin 0 = 0\).<br/>Right-hand derivative: \(\left.\frac{d}{dx}(x - 1)\right|_{x=0} = 1\).<br/>Since \(0 \neq 1\), \(f(x)\) is not differentiable at \(x = 0\).<br/>3. At \(x = 1\):<br/>Left-hand limit is \(1 - 1 = 0\), right-hand limit is \(\ln 1 = 0\), and \(f(1) = 0\), so \(f\) is continuous at \(1\).<br/>Left-hand derivative: \(1\). Right-hand derivative: \(\left.\frac{d}{dx}(\ln x)\right|_{x=1} = \frac{1}{1} = 1\).<br/>Since both equal \(1\), \(f(x)\) is differentiable at \(x = 1\).<br/>4. At \(x = -\frac{3}{2}\):<br/>Since \(-\frac{\pi}{2} \approx -1.5708 < -\frac{3}{2} < 0\), in an open neighborhood of \(x = -\frac{3}{2}\), \(f(x) = -\cos x\), which is infinitely differentiable everywhere. Thus, \(f(x)\) is differentiable at \(x = -\frac{3}{2}\).</p><p><strong>Step 3: Final Conclusion</strong><br/>All four statements are correct.</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>कोई फलन \(f(x)\), \(x = a\) पर सतत होता है यदि \(\lim_{x \to a^{-}} f(x) = \lim_{x \to a^{+}} f(x) = f(a)\) हो। यह \(x = a\) पर अवकलनीय होता है यदि वह \(a\) पर सतत हो और बायाँ अवकलज दायें अवकलज के बराबर हो।</p><p><strong>चरण 2: प्रत्येक बिंदु पर मूल्यांकन</strong><br/>1. \(x = -\frac{\pi}{2}\) पर:<br/>\[\lim_{x \to -\frac{\pi}{2}^{-}} f(x) = -\left(-\frac{\pi}{2}\right) - \frac{\pi}{2} = 0, \quad \lim_{x \to -\frac{\pi}{2}^{+}} f(x) = -\cos\left(-\frac{\pi}{2}\right) = 0, \quad f\left(-\frac{\pi}{2}\right) = 0\]<br/>अतः \(f(x)\), \(x = -\frac{\pi}{2}\) पर सतत है।<br/>2. \(x = 0\) पर:<br/>बायीं सीमा \(-\cos 0 = -1\) और दायीं सीमा \(0 - 1 = -1\) है, अतः \(f\), \(0\) पर सतत है।<br/>बायाँ अवकलज: \(\left.\frac{d}{dx}(-\cos x)\right|_{x=0} = \sin 0 = 0\)।<br/>दायाँ अवकलज: \(\left.\frac{d}{dx}(x - 1)\right|_{x=0} = 1\)।<br/>चूँकि \(0 \neq 1\), \(f(x)\), \(x = 0\) पर अवकलनीय नहीं है।<br/>3. \(x = 1\) पर:<br/>बायीं सीमा \(1 - 1 = 0\), दायीं सीमा \(\ln 1 = 0\), और \(f(1) = 0\) है, अतः \(f\), \(1\) पर सतत है।<br/>बायाँ अवकलज: \(1\)। दायाँ अवकलज: \(\left.\frac{d}{dx}(\ln x)\right|_{x=1} = \frac{1}{1} = 1\)।<br/>चूँकि दोनों \(1\) के बराबर हैं, \(f(x)\), \(x = 1\) पर अवकलनीय है।<br/>4. \(x = -\frac{3}{2}\) पर:<br/>चूँकि \(-\frac{\pi}{2} \approx -1.5708 < -\frac{3}{2} < 0\), \(x = -\frac{3}{2}\) के एक विवृत सामीप्य में \(f(x) = -\cos x\) है, जो सर्वत्र अवकलनीय है। अतः \(f(x)\), \(x = -\frac{3}{2}\) पर अवकलनीय है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सभी चार कथन सही हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is continuous at \(x = -\frac{\pi}{2}\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is not differentiable at \(x = 0\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>\(f(x)\) is differentiable at \(x = -\frac{3}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q50 - Probabilities of two independent events E and F</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(E\) and \(F\) be two independent events. The probability that exactly one of them occurs is \(\frac{11}{25}\) and the probability of none of them occurring is \(\frac{2}{25}\). If \(P(T)\) denotes the probability of occurrence of the event \(T\), then</p><hr/><p>माना \(E\) और \(F\) दो स्वतंत्र घटनाएँ हैं। उनमें से ठीक एक के घटित होने की प्रायिकता \(\frac{11}{25}\) है तथा उनमें से किसी के भी घटित न होने की प्रायिकता \(\frac{2}{25}\) है। यदि \(P(T)\) घटना \(T\) के घटित होने की प्रायिकता को निरूपित करता है, तो</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(E\) and \(F\) are independent events. Let \(p = P(E)\) and \(q = P(F)\).<br/>Probability that exactly one occurs: \(P(E\cap F') + P(E'\cap F) = \frac{11}{25}\).<br/>Probability that neither occurs: \(P(E'\cap F') = \frac{2}{25}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By independence of \(E\) and \(F\), \(E'\) and \(F'\), as well as \(E\) and \(F'\), are also independent.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[p(1 - q) + q(1 - p) = p + q - 2pq = \frac{11}{25}\]<br/>\[(1 - p)(1 - q) = 1 - (p + q) + pq = \frac{2}{25}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Add the two equations:<br/>\[1 - pq = \frac{11}{25} + \frac{2}{25} = \frac{13}{25} \implies pq = \frac{12}{25}\]<br/>Substitute \(pq = \frac{12}{25}\) into \(p + q - 2pq = \frac{11}{25}\):<br/>\[p + q = \frac{11}{25} + \frac{24}{25} = \frac{35}{25} = \frac{7}{5}\]<br/>Thus \(p\) and \(q\) are roots of the quadratic equation:<br/>\[t^{2} - \frac{7}{5}t + \frac{12}{25} = 0 \implies \left(t - \frac{3}{5}\right)\left(t - \frac{4}{5}\right) = 0\]<br/>Hence, \((p, q) = \left(\frac{4}{5}, \frac{3}{5}\right)\) or \(\left(\frac{3}{5}, \frac{4}{5}\right)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(\{P(E), P(F)\} = \left\{\frac{3}{5}, \frac{4}{5}\right\}\), \(P(\text{none}) = \frac{2}{5}\cdot\frac{1}{5} = \frac{2}{25}\) and \(P(\text{exactly one}) = \frac{3}{5}\cdot\frac{1}{5} + \frac{4}{5}\cdot\frac{2}{5} = \frac{11}{25}\). Both pairs are valid.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(E\) और \(F\) स्वतंत्र घटनाएँ हैं। माना \(p = P(E)\) तथा \(q = P(F)\) है।<br/>ठीक एक के घटित होने की प्रायिकता: \(P(E\cap F') + P(E'\cap F) = \frac{11}{25}\)।<br/>किसी के भी घटित न होने की प्रायिकता: \(P(E'\cap F') = \frac{2}{25}\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(E\) और \(F\) की स्वतंत्रता के कारण \(E'\) और \(F'\) तथा \(E\) और \(F'\) भी स्वतंत्र हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\[p(1 - q) + q(1 - p) = p + q - 2pq = \frac{11}{25}\]<br/>\[(1 - p)(1 - q) = 1 - (p + q) + pq = \frac{2}{25}\]</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>दोनों समीकरणों को जोड़ने पर:<br/>\[1 - pq = \frac{11}{25} + \frac{2}{25} = \frac{13}{25} \implies pq = \frac{12}{25}\]<br/>\(pq = \frac{12}{25}\) को \(p + q - 2pq = \frac{11}{25}\) में रखने पर:<br/>\[p + q = \frac{11}{25} + \frac{24}{25} = \frac{35}{25} = \frac{7}{5}\]<br/>अतः \(p\) और \(q\) द्विघात समीकरण के मूल हैं:<br/>\[t^{2} - \frac{7}{5}t + \frac{12}{25} = 0 \implies \left(t - \frac{3}{5}\right)\left(t - \frac{4}{5}\right) = 0\]<br/>इस प्रकार, \((p, q) = \left(\frac{4}{5}, \frac{3}{5}\right)\) या \(\left(\frac{3}{5}, \frac{4}{5}\right)\) है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\{P(E), P(F)\} = \left\{\frac{3}{5}, \frac{4}{5}\right\}\) के लिए \(P(\text{कोई नहीं}) = \frac{2}{5}\cdot\frac{1}{5} = \frac{2}{25}\) तथा \(P(\text{ठीक एक}) = \frac{3}{5}\cdot\frac{1}{5} + \frac{4}{5}\cdot\frac{2}{5} = \frac{11}{25}\)। दोनों युग्म वैध हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(E) = \frac{4}{5}, P(F) = \frac{3}{5}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P(E) = \frac{1}{5}, P(F) = \frac{2}{5}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P(E) = \frac{2}{5}, P(F) = \frac{1}{5}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(P(E) = \frac{3}{5}, P(F) = \frac{4}{5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q51 - Normals to parabola y^2=4x passing through (9, 6)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(L\) be a normal to the parabola \(y^{2} = 4x\). If \(L\) passes through the point \((9, 6)\), then \(L\) is given by</p><hr/><p>माना \(L\) परवलय \(y^{2} = 4x\) का एक अभिलंब है। यदि \(L\) बिंदु \((9, 6)\) से होकर जाता है, तो \(L\) का समीकरण है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola: \(y^{2} = 4x\) (so \(a = 1\)). Normal \(L\) passes through \((9, 6)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(m\) be the slope of the normal \(L\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The equation of a normal of slope \(m\) to the parabola \(y^{2} = 4ax\) is:<br/>\[y = mx - 2am - am^{3}\]<br/>For \(a = 1\), this is \(y = mx - 2m - m^{3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(L\) passes through \((9, 6)\), substitute \(x = 9, y = 6\):<br/>\[6 = 9m - 2m - m^{3} \implies m^{3} - 7m + 6 = 0\]<br/>Factor the cubic equation (noting \(m = 1\) is a root):<br/>\[(m - 1)(m^{2} + m - 6) = 0 \implies (m - 1)(m - 2)(m + 3) = 0\]<br/>Thus \(m = 1, 2, -3\).<br/>Substitute each slope into \(y = mx - 2m - m^{3}\):<br/>1. For \(m = 1\): \(y = x - 2 - 1 \implies y - x + 3 = 0\).<br/>2. For \(m = 2\): \(y = 2x - 4 - 8 \implies y - 2x + 12 = 0\).<br/>3. For \(m = -3\): \(y = -3x + 6 + 27 \implies y + 3x - 33 = 0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three lines pass through \((9, 6)\): \(6 - 9 + 3 = 0\), \(6 - 18 + 12 = 0\), and \(6 + 27 - 33 = 0\). Thus, the possible equations for \(L\) are \(y - x + 3 = 0\), \(y + 3x - 33 = 0\), and \(y - 2x + 12 = 0\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>परवलय: \(y^{2} = 4x\) (अतः \(a = 1\))। अभिलंब \(L\) बिंदु \((9, 6)\) से होकर जाता है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>माना अभिलंब \(L\) की प्रवणता \(m\) है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>परवलय \(y^{2} = 4ax\) पर \(m\) प्रवणता वाले अभिलंब का समीकरण है:<br/>\[y = mx - 2am - am^{3}\]<br/>\(a = 1\) के लिए, यह \(y = mx - 2m - m^{3}\) है।</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>चूँकि \(L\) बिंदु \((9, 6)\) से होकर जाता है, \(x = 9, y = 6\) रखने पर:<br/>\[6 = 9m - 2m - m^{3} \implies m^{3} - 7m + 6 = 0\]<br/>त्रिघात समीकरण के गुणनखंड करने पर (\(m = 1\) एक मूल है):<br/>\[(m - 1)(m^{2} + m - 6) = 0 \implies (m - 1)(m - 2)(m + 3) = 0\]<br/>अतः \(m = 1, 2, -3\) है।<br/>प्रत्येक प्रवणता को \(y = mx - 2m - m^{3}\) में रखने पर:<br/>1. \(m = 1\) के लिए: \(y = x - 2 - 1 \implies y - x + 3 = 0\)।<br/>2. \(m = 2\) के लिए: \(y = 2x - 4 - 8 \implies y - 2x + 12 = 0\)।<br/>3. \(m = -3\) के लिए: \(y = -3x + 6 + 27 \implies y + 3x - 33 = 0\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>तीनों रेखाएँ \((9, 6)\) से होकर जाती हैं: \(6 - 9 + 3 = 0\), \(6 - 18 + 12 = 0\), तथा \(6 + 27 - 33 = 0\)। अतः \(L\) के संभावित समीकरण \(y - x + 3 = 0\), \(y + 3x - 33 = 0\), तथा \(y - 2x + 12 = 0\) हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y - x + 3 = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y + 3x - 33 = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(y + x - 15 = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(y - 2x + 12 = 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONII_Q52 - Invertibility of rational function f on (0, 1) to R</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f : (0, 1) \to \mathbb{R}\) be defined by</p>\[f(x) = \frac{b - x}{1 - bx},\]<p>where \(b\) is a constant such that \(0 < b < 1\). Then</p><hr/><p>माना \(f : (0, 1) \to \mathbb{R}\),</p>\[f(x) = \frac{b - x}{1 - bx}\]<p>द्वारा परिभाषित है, जहाँ \(b\) एक अचर है इस प्रकार कि \(0 < b < 1\)। तब</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>A function \(f : A \to B\) is invertible if and only if it is both injective (one-to-one) and surjective (onto \(B\)).</p><p><strong>Step 2: Evaluation of Range and Monotonicity</strong><br/>Differentiate \(f(x)\) on \((0, 1)\):<br/>\[f'(x) = \frac{-(1 - bx) - (b - x)(-b)}{(1 - bx)^{2}} = \frac{b^{2} - 1}{(1 - bx)^{2}}\]<br/>Since \(0 < b < 1\), \(b^{2} - 1 < 0\), so \(f'(x) < 0\) for all \(x \in (0, 1)\). Thus \(f\) is strictly decreasing on \((0, 1)\).<br/>Find the range of \(f\) on \((0, 1)\):<br/>\[\lim_{x \to 0^{+}} f(x) = b, \quad \lim_{x \to 1^{-}} f(x) = \frac{b - 1}{1 - b} = -1\]<br/>Hence, the range of \(f\) is \((-1, b)\), which is a proper subset of the codomain \(\mathbb{R}\).</p><p><strong>Step 3: Final Conclusion</strong><br/>Because \(f : (0, 1) \to \mathbb{R}\) is not surjective onto \(\mathbb{R}\), \(f\) is not invertible on \((0, 1)\) (and \(f^{-1}\) does not exist as a function from \(\mathbb{R}\) to \((0, 1)\)).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>कोई फलन \(f : A \to B\) व्युत्क्रमणीय होता है यदि और केवल यदि वह एकैकी (injective) तथा आच्छादक (surjective, \(B\) पर) दोनों हो।</p><p><strong>चरण 2: परिसर और एकदिष्टता का मूल्यांकन</strong><br/>\((0, 1)\) पर \(f(x)\) का अवकलन करने पर:<br/>\[f'(x) = \frac{-(1 - bx) - (b - x)(-b)}{(1 - bx)^{2}} = \frac{b^{2} - 1}{(1 - bx)^{2}}\]<br/>चूँकि \(0 < b < 1\), \(b^{2} - 1 < 0\), अतः सभी \(x \in (0, 1)\) के लिए \(f'(x) < 0\) है। इसलिए \(f\), \((0, 1)\) पर निरंतर ह्रासमान है।<br/>\((0, 1)\) पर \(f\) का परिसर ज्ञात करें:<br/>\[\lim_{x \to 0^{+}} f(x) = b, \quad \lim_{x \to 1^{-}} f(x) = \frac{b - 1}{1 - b} = -1\]<br/>अतः \(f\) का परिसर \((-1, b)\) है, जो सहप्रांत \(\mathbb{R}\) का एक उचित उपसमुच्चय है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>चूँकि \(f : (0, 1) \to \mathbb{R}\) सहप्रांत \(\mathbb{R}\) पर आच्छादक नहीं है, इसलिए \(f\), \((0, 1)\) पर व्युत्क्रमणीय नहीं है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f\) is not invertible on \((0, 1)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f \neq f^{-1}\) on \((0, 1)\) and \(f'(b) = \frac{1}{f'(0)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f = f^{-1}\) on \((0, 1)\) and \(f'(b) = \frac{1}{f'(0)}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f^{-1}\) is differentiable on \((0, 1)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-ii</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q53 - Complex numbers ratio with omega equals exp(i pi/5)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\omega = e^{\frac{i\pi}{5}}\), and \(a, b, c, x, y, z\) be non-zero complex numbers such that</p>\[a + b + c = x\]\[a + b\omega + c\omega^{2} = y\]\[a + b\omega^{2} + c\omega = z.\]<p>Then the value of \(\frac{|x|^{2} + |y|^{2} + |z|^{2}}{|a|^{2} + |b|^{2} + |c|^{2}}\) is</p><hr/><p>माना \(\omega = e^{\frac{i\pi}{5}}\) है, तथा \(a, b, c, x, y, z\) अशून्य सम्मिश्र संख्याएँ इस प्रकार हैं कि</p>\[a + b + c = x\]\[a + b\omega + c\omega^{2} = y\]\[a + b\omega^{2} + c\omega = z.\]<p>तब \(\frac{|x|^{2} + |y|^{2} + |z|^{2}}{|a|^{2} + |b|^{2} + |c|^{2}}\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Manual Review Required (Marks to All):</strong><br/>In the source paper, \(\omega\) is printed as \(e^{\frac{i\pi}{5}}\) rather than a primitive cube root of unity \(e^{\frac{2i\pi}{3}}\). Because \(1 + \omega + \omega^{2} \neq 0\) for \(\omega = e^{\frac{i\pi}{5}}\), the cross-terms in \(|x|^{2} + |y|^{2} + |z|^{2}\) do not cancel, so the ratio \(\frac{|x|^{2} + |y|^{2} + |z|^{2}}{|a|^{2} + |b|^{2} + |c|^{2}}\) depends on \(a, b, c\) and is not a constant single-digit integer. Consequently, the official marking scheme for this question is <strong>MARKS TO ALL</strong>. The numeric entry <code>0</code> below is a temporary import placeholder only; keep this question hidden and out of graded quizzes until reviewed.</p><hr/><p><strong>मैनुअल समीक्षा आवश्यक (सभी को अंक / Marks to All):</strong><br/>मूल प्रश्नपत्र में \(\omega\) का मान इकाई के आदिम घनमूल \(e^{\frac{2i\pi}{3}}\) के स्थान पर \(e^{\frac{i\pi}{5}}\) छपा है। चूँकि \(\omega = e^{\frac{i\pi}{5}}\) के लिए \(1 + \omega + \omega^{2} \neq 0\) होता है, इसलिए \(|x|^{2} + |y|^{2} + |z|^{2}\) में मिश्रित पद निरस्त नहीं होते और अनुपात \(\frac{|x|^{2} + |y|^{2} + |z|^{2}}{|a|^{2} + |b|^{2} + |c|^{2}}\) का मान \(a, b, c\) पर निर्भर करता है तथा एक अचर एकल-अंकीय पूर्णांक नहीं है। इसी कारण आधिकारिक अंकन योजना में इस प्रश्न के लिए <strong>सभी को अंक (MARKS TO ALL)</strong> दिए गए हैं। नीचे दिया गया संख्यात्मक मान <code>0</code> केवल एक अस्थायी आयात स्थानधारक (placeholder) है; समीक्षा होने तक इस प्रश्न को छिपाकर रखें।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q54 - Number of distinct real roots of quartic polynomial</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The number of distinct real roots of \(x^{4} - 4x^{3} + 12x^{2} + x - 1 = 0\) is</p><hr/><p>\(x^{4} - 4x^{3} + 12x^{2} + x - 1 = 0\) के भिन्न वास्तविक मूलों की संख्या है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let \(P(x) = x^{4} - 4x^{3} + 12x^{2} + x - 1\) for \(x \in \mathbb{R}\). We need the number of distinct real roots of \(P(x) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use calculus (convexity via the second derivative) and the Intermediate Value Theorem.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If \(P''(x) > 0\) for all \(x \in \mathbb{R}\), then \(P(x)\) is strictly convex and can intersect the \(x\)-axis at most twice.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(P(x)\) twice:<br/>\[P'(x) = 4x^{3} - 12x^{2} + 24x + 1\]<br/>\[P''(x) = 12x^{2} - 24x + 24 = 12(x^{2} - 2x + 1) + 12 = 12(x - 1)^{2} + 12 > 0 \quad \forall x \in \mathbb{R}\]<br/>Since \(P''(x) > 0\) everywhere, \(P(x)\) is strictly convex and has at most \(2\) real roots.<br/>Now check sign changes:<br/>\[P(0) = -1 < 0, \quad \lim_{x \to -\infty} P(x) = +\infty, \quad \lim_{x \to +\infty} P(x) = +\infty\]<br/>By the Intermediate Value Theorem, \(P(x)\) has at least one root in \((-\infty, 0)\) and at least one root in \((0, \infty)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Combining at most \(2\) roots and at least \(2\) roots gives exactly \(2\) distinct real roots.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>माना \(x \in \mathbb{R}\) के लिए \(P(x) = x^{4} - 4x^{3} + 12x^{2} + x - 1\) है। हमें \(P(x) = 0\) के भिन्न वास्तविक मूलों की संख्या ज्ञात करनी है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कलन (द्वितीय अवकलज द्वारा उत्तलता) तथा मध्यवर्ती मान प्रमेय का उपयोग करें।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>यदि सभी \(x \in \mathbb{R}\) के लिए \(P''(x) > 0\) है, तो \(P(x)\) निरंतर उत्तल (strictly convex) होता है और \(x\)-अक्ष को अधिकतम दो बार काट सकता है।</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(P(x)\) का दो बार अवकलन करने पर:<br/>\[P'(x) = 4x^{3} - 12x^{2} + 24x + 1\]<br/>\[P''(x) = 12x^{2} - 24x + 24 = 12(x^{2} - 2x + 1) + 12 = 12(x - 1)^{2} + 12 > 0 \quad \forall x \in \mathbb{R}\]<br/>चूँकि सर्वत्र \(P''(x) > 0\) है, \(P(x)\) निरंतर उत्तल है और इसके अधिकतम \(2\) वास्तविक मूल हो सकते हैं।<br/>अब चिह्न परिवर्तन की जाँच करें:<br/>\[P(0) = -1 < 0, \quad \lim_{x \to -\infty} P(x) = +\infty, \quad \lim_{x \to +\infty} P(x) = +\infty\]<br/>मध्यवर्ती मान प्रमेय के अनुसार, \(P(x)\) का कम से कम एक मूल \((-\infty, 0)\) में तथा कम से कम एक मूल \((0, \infty)\) में है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अधिकतम \(2\) मूल और न्यूनतम \(2\) मूल से ठीक \(2\) भिन्न वास्तविक मूल प्राप्त होते हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q55 - First-order linear differential equation with g(x)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(y'(x) + y(x)g'(x) = g(x)g'(x)\), \(y(0) = 0\), \(x \in \mathbb{R}\), where \(f'(x)\) denotes \(\frac{df(x)}{dx}\) and \(g(x)\) is a given non-constant differentiable function on \(\mathbb{R}\) with \(g(0) = g(2) = 0\). Then the value of \(y(2)\) is</p><hr/><p>माना \(y'(x) + y(x)g'(x) = g(x)g'(x)\), \(y(0) = 0\), \(x \in \mathbb{R}\) है, जहाँ \(f'(x)\), \(\frac{df(x)}{dx}\) को निरूपित करता है तथा \(g(x)\), \(\mathbb{R}\) पर एक दिया गया अचर-रहित अवकलनीय फलन है जिसमें \(g(0) = g(2) = 0\) है। तब \(y(2)\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \(y'(x) + y(x)g'(x) = g(x)g'(x)\) with \(y(0) = 0\) and \(g(0) = g(2) = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>This is a first-order linear differential equation in \(y(x)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integrating factor: \(\mathrm{I.F.} = e^{\int g'(x)\,dx} = e^{g(x)}\).<br/>Multiplying by \(e^{g(x)}\) gives \(\frac{d}{dx}\left(y(x)e^{g(x)}\right) = g(x)g'(x)e^{g(x)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Integrate both sides with respect to \(x\) (using \(u = g(x), du = g'(x)\,dx\)):<br/>\[y(x)e^{g(x)} = \int u e^{u}\,du = (u - 1)e^{u} + C = (g(x) - 1)e^{g(x)} + C\]<br/>Apply the initial condition \(y(0) = 0\) and \(g(0) = 0\):<br/>\[0 \cdot e^{0} = (0 - 1)e^{0} + C \implies 0 = -1 + C \implies C = 1\]<br/>Thus, the solution is:<br/>\[y(x) = g(x) - 1 + e^{-g(x)}\]<br/>Now evaluate at \(x = 2\) using \(g(2) = 0\):<br/>\[y(2) = 0 - 1 + e^{0} = -1 + 1 = 0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(y = g - 1 + e^{-g}\) gives \(y' = g' - g'e^{-g}\), so \(y' + yg' = g' - g'e^{-g} + (g - 1 + e^{-g})g' = gg'\), verifying the solution. Thus, \(y(2) = 0\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अवकल समीकरण: \(y'(x) + y(x)g'(x) = g(x)g'(x)\) जहाँ \(y(0) = 0\) तथा \(g(0) = g(2) = 0\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यह \(y(x)\) में एक प्रथम-कोटि रैखिक अवकल समीकरण है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समाकलन गुणांक: \(\mathrm{I.F.} = e^{\int g'(x)\,dx} = e^{g(x)}\) ।<br/>\(e^{g(x)}\) से गुणा करने पर \(\frac{d}{dx}\left(y(x)e^{g(x)}\right) = g(x)g'(x)e^{g(x)}\) प्राप्त होता है।</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(x\) के सापेक्ष दोनों पक्षों का समाकलन करने पर (\(u = g(x), du = g'(x)\,dx\) मानकर):<br/>\[y(x)e^{g(x)} = \int u e^{u}\,du = (u - 1)e^{u} + C = (g(x) - 1)e^{g(x)} + C\]<br/>प्रारंभिक शर्त \(y(0) = 0\) और \(g(0) = 0\) लागू करने पर:<br/>\[0 \cdot e^{0} = (0 - 1)e^{0} + C \implies 0 = -1 + C \implies C = 1\]<br/>अतः हल है:<br/>\[y(x) = g(x) - 1 + e^{-g(x)}\]<br/>अब \(g(2) = 0\) का उपयोग करते हुए \(x = 2\) पर मान ज्ञात करें:<br/>\[y(2) = 0 - 1 + e^{0} = -1 + 1 = 0\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(y = g - 1 + e^{-g}\) का अवकलन करने पर \(y' = g' - g'e^{-g}\) मिलता है, जिससे \(y' + yg' = gg'\) सत्यापित होता है। अतः \(y(2) = 0\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q56 - Trace of 3x3 matrix M from column images</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(M\) be a \(3 \times 3\) matrix satisfying</p>\[M \begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix} = \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix}, \quad M \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix}, \quad \text{and} \quad M \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix}.\]<p>Then the sum of the diagonal entries of \(M\) is</p><hr/><p>माना \(M\) एक \(3 \times 3\) आव्यूह है जो</p>\[M \begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix} = \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix}, \quad M \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix}, \quad \text{तथा} \quad M \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix}\]<p>को संतुष्ट करता है। तब \(M\) के विकर्ण अवयवों का योग है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Let the three columns of the \(3 \times 3\) matrix \(M\) be \(C_{1}, C_{2}, C_{3}\). We are given \(M\mathbf{e}_{2}\), \(M(\mathbf{e}_{1} - \mathbf{e}_{2})\), and \(M(\mathbf{e}_{1} + \mathbf{e}_{2} + \mathbf{e}_{3})\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By linearity of matrix multiplication, \(M(a\mathbf{u} + b\mathbf{v}) = aM\mathbf{u} + bM\mathbf{v}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sum of the diagonal entries (trace) of \(M\) is \(M_{11} + M_{22} + M_{33}\), which is the sum of the \(1\)-st entry of \(C_{1}\), \(2\)-nd entry of \(C_{2}\), and \(3\)-rd entry of \(C_{3}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Second column \(C_{2}\):<br/>\[C_{2} = M \begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix} = \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} \implies M_{22} = 2\]<br/>2. First column \(C_{1}\):<br/>\[C_{1} - C_{2} = M \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} \implies C_{1} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} + \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 0 \\ 3 \\ 2 \end{bmatrix} \implies M_{11} = 0\]<br/>3. Third column \(C_{3}\):<br/>\[C_{1} + C_{2} + C_{3} = M \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix} \implies C_{3} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix} - \begin{bmatrix} 0 \\ 3 \\ 2 \end{bmatrix} - \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 1 \\ -5 \\ 7 \end{bmatrix} \implies M_{33} = 7\]<br/>Sum of diagonal entries \(= M_{11} + M_{22} + M_{33} = 0 + 2 + 7 = 9\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Every column satisfies the given linear equations. Thus, the sum of the diagonal entries of \(M\) is \(9\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>माना \(3 \times 3\) आव्यूह \(M\) के तीन स्तंभ \(C_{1}, C_{2}, C_{3}\) हैं। हमें \(M\mathbf{e}_{2}\), \(M(\mathbf{e}_{1} - \mathbf{e}_{2})\), और \(M(\mathbf{e}_{1} + \mathbf{e}_{2} + \mathbf{e}_{3})\) दिए गए हैं।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आव्यूह गुणन की रैखिकता से, \(M(a\mathbf{u} + b\mathbf{v}) = aM\mathbf{u} + bM\mathbf{v}\) होता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(M\) के विकर्ण अवयवों का योग (ट्रेस) \(M_{11} + M_{22} + M_{33}\) है, जो \(C_{1}\) के प्रथम अवयव, \(C_{2}\) के द्वितीय अवयव, और \(C_{3}\) के तृतीय अवयव का योग है।</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>1. द्वितीय स्तंभ \(C_{2}\):<br/>\[C_{2} = M \begin{bmatrix} 0 \\ 1 \\ 0 \end{bmatrix} = \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} \implies M_{22} = 2\]<br/>2. प्रथम स्तंभ \(C_{1}\):<br/>\[C_{1} - C_{2} = M \begin{bmatrix} 1 \\ -1 \\ 0 \end{bmatrix} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} \implies C_{1} = \begin{bmatrix} 1 \\ 1 \\ -1 \end{bmatrix} + \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 0 \\ 3 \\ 2 \end{bmatrix} \implies M_{11} = 0\]<br/>3. तृतीय स्तंभ \(C_{3}\):<br/>\[C_{1} + C_{2} + C_{3} = M \begin{bmatrix} 1 \\ 1 \\ 1 \end{bmatrix} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix} \implies C_{3} = \begin{bmatrix} 0 \\ 0 \\ 12 \end{bmatrix} - \begin{bmatrix} 0 \\ 3 \\ 2 \end{bmatrix} - \begin{bmatrix} -1 \\ 2 \\ 3 \end{bmatrix} = \begin{bmatrix} 1 \\ -5 \\ 7 \end{bmatrix} \implies M_{33} = 7\]<br/>विकर्ण अवयवों का योग \(= M_{11} + M_{22} + M_{33} = 0 + 2 + 7 = 9\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रत्येक स्तंभ दिए गए रैखिक समीकरणों को संतुष्ट करता है। अतः \(M\) के विकर्ण अवयवों का योग \(9\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q57 - Dot product r.b from vector cross and dot conditions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\vec{a} = -\hat{i} - \hat{k}\), \(\vec{b} = -\hat{i} + \hat{j}\) and \(\vec{c} = \hat{i} + 2\hat{j} + 3\hat{k}\) be three given vectors. If \(\vec{r}\) is a vector such that \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\), then the value of \(\vec{r} \cdot \vec{b}\) is</p><hr/><p>माना \(\vec{a} = -\hat{i} - \hat{k}\), \(\vec{b} = -\hat{i} + \hat{j}\) तथा \(\vec{c} = \hat{i} + 2\hat{j} + 3\hat{k}\) तीन दिए गए सदिश हैं। यदि \(\vec{r}\) एक ऐसा सदिश है कि \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) तथा \(\vec{r} \cdot \vec{a} = 0\) है, तो \(\vec{r} \cdot \vec{b}\) का मान है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a} = -\hat{i} - \hat{k}\), \(\vec{b} = -\hat{i} + \hat{j}\), \(\vec{c} = \hat{i} + 2\hat{j} + 3\hat{k}\), with \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) and \(\vec{r} \cdot \vec{a} = 0\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>If two vectors have a zero cross product and \(\vec{b} \neq \vec{0}\), one is a scalar multiple of \(\vec{b}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[\vec{r} \times \vec{b} = \vec{c} \times \vec{b} \implies (\vec{r} - \vec{c}) \times \vec{b} = \vec{0} \implies \vec{r} = \vec{c} + \lambda \vec{b}, \quad \lambda \in \mathbb{R}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Take the dot product of \(\vec{r} = \vec{c} + \lambda \vec{b}\) with \(\vec{a}\):<br/>\[\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} + \lambda (\vec{b} \cdot \vec{a}) = 0\]<br/>Compute the dot products:<br/>\[\vec{c} \cdot \vec{a} = (1)(-1) + (2)(0) + (3)(-1) = -4\]<br/>\[\vec{b} \cdot \vec{a} = (-1)(-1) + (1)(0) + (0)(-1) = 1\]<br/>Substitute into \(\vec{r} \cdot \vec{a} = 0\):<br/>\[-4 + \lambda(1) = 0 \implies \lambda = 4\]<br/>Therefore, \(\vec{r} = \vec{c} + 4\vec{b} = (1 - 4)\hat{i} + (2 + 4)\hat{j} + 3\hat{k} = -3\hat{i} + 6\hat{j} + 3\hat{k}\).<br/>Now compute \(\vec{r} \cdot \vec{b}\):<br/>\[\vec{r} \cdot \vec{b} = (-3)(-1) + (6)(1) + (3)(0) = 3 + 6 = 9\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check: \(\vec{r} \cdot \vec{a} = (-3)(-1) + 6(0) + 3(-1) = 0\), and \((\vec{r} - \vec{c}) = 4\vec{b}\) is parallel to \(\vec{b}\). Thus, \(\vec{r} \cdot \vec{b} = 9\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\vec{a} = -\hat{i} - \hat{k}\), \(\vec{b} = -\hat{i} + \hat{j}\), \(\vec{c} = \hat{i} + 2\hat{j} + 3\hat{k}\), तथा \(\vec{r} \times \vec{b} = \vec{c} \times \vec{b}\) और \(\vec{r} \cdot \vec{a} = 0\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>यदि दो सदिशों का सदिश गुणनफल शून्य हो और \(\vec{b} \neq \vec{0}\) हो, तो वे समानांतर होते हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\[\vec{r} \times \vec{b} = \vec{c} \times \vec{b} \implies (\vec{r} - \vec{c}) \times \vec{b} = \vec{0} \implies \vec{r} = \vec{c} + \lambda \vec{b}, \quad \lambda \in \mathbb{R}\]</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(\vec{r} = \vec{c} + \lambda \vec{b}\) का \(\vec{a}\) के साथ अदिश गुणनफल लेने पर:<br/>\[\vec{r} \cdot \vec{a} = \vec{c} \cdot \vec{a} + \lambda (\vec{b} \cdot \vec{a}) = 0\]<br/>अदिश गुणनफलों की गणना करें:<br/>\[\vec{c} \cdot \vec{a} = (1)(-1) + (2)(0) + (3)(-1) = -4\]<br/>\[\vec{b} \cdot \vec{a} = (-1)(-1) + (1)(0) + (0)(-1) = 1\]<br/>\(\vec{r} \cdot \vec{a} = 0\) में रखने पर:<br/>\[-4 + \lambda(1) = 0 \implies \lambda = 4\]<br/>अतः \(\vec{r} = \vec{c} + 4\vec{b} = (1 - 4)\hat{i} + (2 + 4)\hat{j} + 3\hat{k} = -3\hat{i} + 6\hat{j} + 3\hat{k}\) ।<br/>अब \(\vec{r} \cdot \vec{b}\) की गणना करें:<br/>\[\vec{r} \cdot \vec{b} = (-3)(-1) + (6)(1) + (3)(0) = 3 + 6 = 9\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जाँच: \(\vec{r} \cdot \vec{a} = 3 - 3 = 0\), तथा \(\vec{r} - \vec{c} = 4\vec{b}\), \(\vec{b}\) के समानांतर है। अतः \(\vec{r} \cdot \vec{b} = 9\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>9</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIII_Q58 - Points in S inside smaller part of circular region</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The straight line \(2x - 3y = 1\) divides the circular region \(x^{2} + y^{2} \le 6\) into two parts. If</p>\[S = \left\{ \left(2, \frac{3}{4}\right), \left(\frac{5}{2}, \frac{3}{4}\right), \left(\frac{1}{4}, -\frac{1}{4}\right), \left(\frac{1}{8}, \frac{1}{4}\right) \right\},\]<p>then the number of point(s) in \(S\) lying inside the smaller part is</p><hr/><p>सरल रेखा \(2x - 3y = 1\) वृत्ताकार क्षेत्र \(x^{2} + y^{2} \le 6\) को दो भागों में विभाजित करती है। यदि</p>\[S = \left\{ \left(2, \frac{3}{4}\right), \left(\frac{5}{2}, \frac{3}{4}\right), \left(\frac{1}{4}, -\frac{1}{4}\right), \left(\frac{1}{8}, \frac{1}{4}\right) \right\},\]<p>तो \(S\) में से छोटे भाग के अंदर स्थित बिंदुओं की संख्या है</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circular region: \(x^{2} + y^{2} \le 6\); dividing line: \(L(x, y) = 2x - 3y - 1 = 0\).<br/>Set of points: \(S = \left\{\left(2, \frac{3}{4}\right), \left(\frac{5}{2}, \frac{3}{4}\right), \left(\frac{1}{4}, -\frac{1}{4}\right), \left(\frac{1}{8}, \frac{1}{4}\right)\right\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the line \(2x - 3y - 1 = 0\) does not pass through the center \((0, 0)\) of the circle, the center \((0, 0)\) lies in the larger part. At \((0, 0)\), \(L(0, 0) = -1 < 0\). Therefore, the smaller part is the region inside the circle (\(x^{2} + y^{2} < 6\)) where \(L(x, y) = 2x - 3y - 1 > 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A point \((x_{0}, y_{0})\) lies inside the smaller part if and only if \(x_{0}^{2} + y_{0}^{2} < 6\) and \(2x_{0} - 3y_{0} - 1 > 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Test each point in \(S\):<br/>1. \(\left(2, \frac{3}{4}\right)\): \(x^{2} + y^{2} = 4 + \frac{9}{16} = \frac{73}{16} < 6\); \(2(2) - 3\left(\frac{3}{4}\right) - 1 = \frac{3}{4} > 0\). (Inside smaller part)<br/>2. \(\left(\frac{5}{2}, \frac{3}{4}\right)\): \(x^{2} + y^{2} = \frac{25}{4} + \frac{9}{16} = \frac{109}{16} > 6\). (Outside the circle)<br/>3. \(\left(\frac{1}{4}, -\frac{1}{4}\right)\): \(x^{2} + y^{2} = \frac{1}{16} + \frac{1}{16} = \frac{1}{8} < 6\); \(2\left(\frac{1}{4}\right) - 3\left(-\frac{1}{4}\right) - 1 = \frac{1}{4} > 0\). (Inside smaller part)<br/>4. \(\left(\frac{1}{8}, \frac{1}{4}\right)\): \(x^{2} + y^{2} = \frac{1}{64} + \frac{1}{16} < 6\); \(2\left(\frac{1}{8}\right) - 3\left(\frac{1}{4}\right) - 1 = -\frac{3}{2} < 0\). (In larger part)</p><p><strong>Step 5: Check and Final Answer</strong><br/>Exactly \(2\) points in \(S\) lie inside the smaller part.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्ताकार क्षेत्र: \(x^{2} + y^{2} \le 6\); विभाजक रेखा: \(L(x, y) = 2x - 3y - 1 = 0\)।<br/>बिंदुओं का समुच्चय: \(S = \left\{\left(2, \frac{3}{4}\right), \left(\frac{5}{2}, \frac{3}{4}\right), \left(\frac{1}{4}, -\frac{1}{4}\right), \left(\frac{1}{8}, \frac{1}{4}\right)\right\}\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि रेखा \(2x - 3y - 1 = 0\) वृत्त के केंद्र \((0, 0)\) से होकर नहीं जाती, केंद्र \((0, 0)\) बड़े भाग में स्थित है। \((0, 0)\) पर, \(L(0, 0) = -1 < 0\) है। अतः छोटा भाग वृत्त के अंदर (\(x^{2} + y^{2} < 6\)) वह क्षेत्र है जहाँ \(L(x, y) = 2x - 3y - 1 > 0\) हो।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कोई बिंदु \((x_{0}, y_{0})\) छोटे भाग के अंदर स्थित होता है यदि और केवल यदि \(x_{0}^{2} + y_{0}^{2} < 6\) और \(2x_{0} - 3y_{0} - 1 > 0\) हो।</p><p><strong>चरण 4: चरण-दर-चरण गणना</strong><br/>\(S\) के प्रत्येक बिंदु का परीक्षण करें:<br/>1. \(\left(2, \frac{3}{4}\right)\): \(x^{2} + y^{2} = 4 + \frac{9}{16} = \frac{73}{16} < 6\); \(2(2) - 3\left(\frac{3}{4}\right) - 1 = \frac{3}{4} > 0\)। (छोटे भाग के अंदर)<br/>2. \(\left(\frac{5}{2}, \frac{3}{4}\right)\): \(x^{2} + y^{2} = \frac{25}{4} + \frac{9}{16} = \frac{109}{16} > 6\)। (वृत्त के बाहर)<br/>3. \(\left(\frac{1}{4}, -\frac{1}{4}\right)\): \(x^{2} + y^{2} = \frac{1}{16} + \frac{1}{16} = \frac{1}{8} < 6\); \(2\left(\frac{1}{4}\right) - 3\left(-\frac{1}{4}\right) - 1 = \frac{1}{4} > 0\)। (छोटे भाग के अंदर)<br/>4. \(\left(\frac{1}{8}, \frac{1}{4}\right)\): \(x^{2} + y^{2} = \frac{1}{64} + \frac{1}{16} < 6\); \(2\left(\frac{1}{8}\right) - 3\left(\frac{1}{4}\right) - 1 = -\frac{3}{2} < 0\)। (बड़े भाग में)</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(S\) के ठीक \(2\) बिंदु छोटे भाग के अंदर स्थित हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iii</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="matching">
+    <name><text>JEEADVANCED_MATHEMATICS_2011_SECTIONIV_Q59 - Vectors, definite integrals, and complex argument</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Match the statements given in Column I with the values given in Column II.</p><table><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>(A) If \(\vec{a} = \hat{j} + \sqrt{3}\hat{k}\), \(\vec{b} = -\hat{j} + \sqrt{3}\hat{k}\) and \(\vec{c} = 2\sqrt{3}\hat{k}\) form a triangle, then the internal angle of the triangle between \(\vec{a}\) and \(\vec{b}\) is</td><td>(p) \(\frac{\pi}{6}\)</td></tr><tr><td>(B) If \(\int_{a}^{b} (f(x) - 3x)\,dx = a^{2} - b^{2}\), then the value of \(f\left(\frac{\pi}{6}\right)\) is</td><td>(q) \(\frac{2\pi}{3}\)</td></tr><tr><td>(C) The value of \(\frac{\pi^{2}}{\ln 3}\int_{\frac{7}{6}}^{\frac{5}{6}} \sec(\pi x)\,dx\) is</td><td>(r) \(\frac{\pi}{3}\)</td></tr><tr><td>(D) The maximum value of \(\left|\mathrm{Arg}\left(\frac{1}{1 - z}\right)\right|\) for \(|z| = 1, z \neq 1\) is given by</td><td>(s) \(\pi\)</td></tr><tr><td></td><td>(t) \(\frac{\pi}{2}\)</td></tr></tbody></table><hr/><p>स्तंभ I में दिए गए कथनों को स्तंभ II में दिए गए मानों से सुमेलित कीजिए।</p><table><thead><tr><th>स्तंभ I</th><th>स्तंभ II</th></tr></thead><tbody><tr><td>(A) यदि \(\vec{a} = \hat{j} + \sqrt{3}\hat{k}\), \(\vec{b} = -\hat{j} + \sqrt{3}\hat{k}\) तथा \(\vec{c} = 2\sqrt{3}\hat{k}\) एक त्रिभुज बनाते हैं, तो त्रिभुज में \(\vec{a}\) और \(\vec{b}\) के बीच का आंतरिक कोण है</td><td>(p) \(\frac{\pi}{6}\)</td></tr><tr><td>(B) यदि \(\int_{a}^{b} (f(x) - 3x)\,dx = a^{2} - b^{2}\) है, तो \(f\left(\frac{\pi}{6}\right)\) का मान है</td><td>(q) \(\frac{2\pi}{3}\)</td></tr><tr><td>(C) \(\frac{\pi^{2}}{\ln 3}\int_{\frac{7}{6}}^{\frac{5}{6}} \sec(\pi x)\,dx\) का मान है</td><td>(r) \(\frac{\pi}{3}\)</td></tr><tr><td>(D) \(|z| = 1, z \neq 1\) के लिए \(\left|\mathrm{Arg}\left(\frac{1}{1 - z}\right)\right|\) का अधिकतम मान है</td><td>(s) \(\pi\)</td></tr><tr><td></td><td>(t) \(\frac{\pi}{2}\)</td></tr></tbody></table>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>Each statement evaluates a standard result in vector geometry, definite integration, or complex numbers.</p><p><strong>Step 2: Evaluation of Each Statement</strong><br/>1. Vector triangle: Note that \(\vec{a} + \vec{b} = 2\sqrt{3}\hat{k} = \vec{c}\). The angle \(\theta\) between \(\vec{a}\) and \(\vec{b}\) (tail-to-tail) satisfies \(\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|} = \frac{-1 + 3}{2 \times 2} = \frac{1}{2}\), so \(\theta = \frac{\pi}{3}\). Since \(\vec{a} + \vec{b} = \vec{c}\), the internal angle of the triangle between \(\vec{a}\) and \(\vec{b}\) is \(\pi - \frac{\pi}{3} = \frac{2\pi}{3}\).<br/>2. Integral equation: Differentiating \(\int_{a}^{b} (f(x) - 3x)\,dx = a^{2} - b^{2}\) with respect to \(b\) gives \(f(b) - 3b = -2b \implies f(b) = b\). Hence \(f\left(\frac{\pi}{6}\right) = \frac{\pi}{6}\).<br/>3. Definite integral of secant:<br/>\[\frac{\pi^{2}}{\ln 3}\int_{\frac{7}{6}}^{\frac{5}{6}} \sec(\pi x)\,dx = \frac{\pi^{2}}{\ln 3}\left[\frac{1}{\pi}\ln|\sec(\pi x) + \tan(\pi x)|\right]_{7/6}^{5/6} = \frac{\pi}{\ln 3}\ln\left|\frac{-\frac{2}{\sqrt{3}} - \frac{1}{\sqrt{3}}}{-\frac{2}{\sqrt{3}} + \frac{1}{\sqrt{3}}}\right| = \frac{\pi}{\ln 3}\ln 3 = \pi\]<br/>4. Complex argument: For \(z = e^{i\theta}\) with \(\theta \in (0, 2\pi)\), \(1 - z = -2i\sin(\theta/2)e^{i\theta/2}\), so \(\frac{1}{1 - z} = \frac{1}{2\sin(\theta/2)}e^{i(\frac{\pi}{2} - \frac{\theta}{2})}\). Since \(\sin(\theta/2) > 0\) on \((0, 2\pi)\), \(\left|\mathrm{Arg}\left(\frac{1}{1 - z}\right)\right| = \left|\frac{\pi - \theta}{2}\right| < \frac{\pi}{2}\), whose supremum (limiting maximum value) is \(\frac{\pi}{2}\).</p><p><strong>Step 3: Final Conclusion</strong><br/>The matches are: vector internal angle with \(\frac{2\pi}{3}\), \(f(\pi/6)\) with \(\frac{\pi}{6}\), the secant integral with \(\pi\), and the maximum argument magnitude with \(\frac{\pi}{2}\).</p><hr/><p><strong>चरण 1: अवधारणात्मक सिद्धांत</strong><br/>प्रत्येक कथन सदिश ज्यामिति, निश्चित समाकलन, या सम्मिश्र संख्याओं के एक मानक परिणाम का मूल्यांकन करता है।</p><p><strong>चरण 2: प्रत्येक कथन का मूल्यांकन</strong><br/>1. सदिश त्रिभुज: ध्यान दें कि \(\vec{a} + \vec{b} = 2\sqrt{3}\hat{k} = \vec{c}\) है। \(\vec{a}\) और \(\vec{b}\) के बीच कोण \(\theta\) के लिए \(\cos\theta = \frac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|} = \frac{-1 + 3}{2 \times 2} = \frac{1}{2}\), अतः \(\theta = \frac{\pi}{3}\) है। चूँकि \(\vec{a} + \vec{b} = \vec{c}\), त्रिभुज में \(\vec{a}\) और \(\vec{b}\) के बीच का आंतरिक कोण \(\pi - \frac{\pi}{3} = \frac{2\pi}{3}\) है।<br/>2. समाकल समीकरण: \(\int_{a}^{b} (f(x) - 3x)\,dx = a^{2} - b^{2}\) का \(b\) के सापेक्ष अवकलन करने पर \(f(b) - 3b = -2b \implies f(b) = b\) प्राप्त होता है। अतः \(f\left(\frac{\pi}{6}\right) = \frac{\pi}{6}\) है।<br/>3. सीकैंट का निश्चित समाकल:<br/>\[\frac{\pi^{2}}{\ln 3}\int_{\frac{7}{6}}^{\frac{5}{6}} \sec(\pi x)\,dx = \frac{\pi^{2}}{\ln 3}\left[\frac{1}{\pi}\ln|\sec(\pi x) + \tan(\pi x)|\right]_{7/6}^{5/6} = \frac{\pi}{\ln 3}\ln\left|\frac{-\frac{2}{\sqrt{3}} - \frac{1}{\sqrt{3}}}{-\frac{2}{\sqrt{3}} + \frac{1}{\sqrt{3}}}\right| = \frac{\pi}{\ln 3}\ln 3 = \pi\]<br/>4. सम्मिश्र कोणांक: \(\theta \in (0, 2\pi)\) के साथ \(z = e^{i\theta}\) के लिए, \(1 - z = -2i\sin(\theta/2)e^{i\theta/2}\), अतः \(\frac{1}{1 - z} = \frac{1}{2\sin(\theta/2)}e^{i(\frac{\pi}{2} - \frac{\theta}{2})}\)। चूँकि \((0, 2\pi)\) पर \(\sin(\theta/2) > 0\) है, \(\left|\mathrm{Arg}\left(\frac{1}{1 - z}\right)\right| = \left|\frac{\pi - \theta}{2}\right| < \frac{\pi}{2}\), जिसका उच्चतम सीमांत मान \(\frac{\pi}{2}\) है।</p><p><strong>चरण 3: अंतिम निष्कर्ष</strong><br/>सही मिलान हैं: सदिश आंतरिक कोण के लिए \(\frac{2\pi}{3}\), \(f(\pi/6)\) के लिए \(\frac{\pi}{6}\), सीकैंट समाकल के लिए \(\pi\), तथा अधिकतम कोणांक परिमाण के लिए \(\frac{\pi}{2}\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>8.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <shuffleanswers>true</shuffleanswers>
+    <subquestion format="html">
+      <text><![CDATA[<p>(A) If \(\vec{a} = \hat{j} + \sqrt{3}\hat{k}\), \(\vec{b} = -\hat{j} + \sqrt{3}\hat{k}\) and \(\vec{c} = 2\sqrt{3}\hat{k}\) form a triangle, then the internal angle of the triangle between \(\vec{a}\) and \(\vec{b}\) is</p>]]></text>
+      <answer><text>q</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(B) If \(\int_{a}^{b} (f(x) - 3x)\,dx = a^{2} - b^{2}\), then the value of \(f\left(\frac{\pi}{6}\right)\) is</p>]]></text>
+      <answer><text>p</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(C) The value of \(\frac{\pi^{2}}{\ln 3}\int_{\frac{7}{6}}^{\frac{5}{6}} \sec(\pi x)\,dx\) is</p>]]></text>
+      <answer><text>s</text></answer>
+    </subquestion>
+    <subquestion format="html">
+      <text><![CDATA[<p>(D) The maximum value of \(\left|\mathrm{Arg}\left(\frac{1}{1 - z}\right)\right|\) for \(|z| = 1, z \neq 1\) is given by</p>]]></text>
+      <answer><text>t</text></answer>
+    </subquestion>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2011</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-iv</text></tag>
+      <tag><text>typology:match-list-matching</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

@@ -1,0 +1,277 @@
+\frac{17x^2}{2} - 10x\]<br/>On \((0, 1)\), \(F(x)\) decreases from \(F(0) = 0\) to \(F(1) = \frac{1}{4} - \frac{8}{3} + \frac{17}{2} - 10 = -\frac{47}{12} &lt; 0\).<br/>On \((1, 2)\), \(F(x)\) increases from \(F(1) = -\frac{47}{12}\) to \(F(2) = 4 - \frac{64}{3} + 34 - 20 = -\frac{10}{3} &lt; 0\).<br/>On \((2, 5)\), \(F(x)\) decreases from \(F(2) = -\frac{10}{3}\) to \(F(5) = -\frac{175}{12} &lt; 0\).<br/>Since \(F(x)\) is negative at all points in \((0, 5)\) (its maximum value on \((0, 5)\) is \(F(2) = -\frac{10}{3} &lt; 0\)), \(F(x) \neq 0\) for all \(x \in (0, 5)\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, \(F\) has a local minimum at \(x = 1\), a local maximum at \(x = 2\), and \(F(x) \neq 0\) for all \(x \in (0, 5)\), whereas in \((0, \infty)\) it has one local maximum and two local minima.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(F\) has a local minimum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(F\) has a local maximum at \(x = 2\)</p>]]></text></answer>
+    <answer fraction="-25.0000000" format="html"><text><![CDATA[<p>\(F\) has two local maxima and one local minimum in \((0,\infty)\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>\(F(x)\neq 0\) for all \(x\in (0,5)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION1_Q08 - Collinear points on three skew lines</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three lines</p><p>\[\begin{array}{l} L_1: \quad \vec{r} = \lambda \hat{i}, \quad \lambda \in \mathbb{R}, \\ L_2: \quad \vec{r} = \hat{k} + \mu \hat{j}, \quad \mu \in \mathbb{R} \text{ and} \\ L_3: \quad \vec{r} = \hat{i} + \hat{j} + \nu \hat{k}, \quad \nu \in \mathbb{R} \end{array}\]</p><p>are given. For which point(s) \(Q\) on \(L_2\) can we find a point \(P\) on \(L_1\) and a point \(R\) on \(L_3\) so that \(P, Q\) and \(R\) are collinear?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The three lines are \(L_1: \vec{r} = \lambda \hat{i}\), \(L_2: \vec{r} = \hat{k} + \mu \hat{j}\), and \(L_3: \vec{r} = \hat{i} + \hat{j} + \nu \hat{k}\), where \(\lambda, \mu, \nu \in \mathbb{R}\). Points \(P \in L_1\), \(Q \in L_2\), and \(R \in L_3\) are to be collinear.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the position vectors of the points be \(P = (\lambda, 0, 0)\), \(Q = (0, \mu, 1)\), and \(R = (1, 1, \nu)\). Since \(L_1, L_2, L_3\) are mutually non-intersecting lines, \(P, Q, R\) are distinct.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Three distinct points \(P, Q, R\) are collinear if and only if the vectors \(\overrightarrow{PQ}\) and \(\overrightarrow{QR}\) are parallel, that is, \(\overrightarrow{PQ} = t \overrightarrow{QR}\) for some non-zero scalar \(t \in \mathbb{R}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the direction vectors:<br/>\[\overrightarrow{PQ} = Q - P = (-\lambda, \mu, 1)\]<br/>\[\overrightarrow{QR} = R - Q = (1, 1 - \mu, \nu - 1)\]<br/>Setting \(\overrightarrow{PQ} = t \overrightarrow{QR}\) gives the system of equations:<br/>1. \(-\lambda = t\)<br/>2. \(\mu = t(1 - \mu)\)<br/>3. \(1 = t(\nu - 1)\)<br/><br/>From equation (3), \(t \neq 0\) and \(\nu = 1 + \frac{1}{t}\).<br/>From equation (2), if \(\mu = 1\), then \(\mu = t(0) = 0\), which is a contradiction; hence \(\mu \neq 1\).<br/>If \(\mu = 0\), then \(t(1 - 0) = 0 \implies t = 0\), contradicting equation (3); hence \(\mu \neq 0\).<br/>For any \(\mu \in \mathbb{R} \setminus \{0, 1\}\), we obtain unique real values \(t = \frac{\mu}{1 - \mu}\), \(\lambda = -\frac{\mu}{1 - \mu}\), and \(\nu = 1 + \frac{1 - \mu}{\mu} = \frac{1}{\mu}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the given points on \(L_2\): \(\hat{k}\) corresponds to \(\mu = 0\) and \(\hat{k} + \hat{j}\) corresponds to \(\mu = 1\), neither of which yields collinear points. Both \(\hat{k} - \frac{1}{2}\hat{j}\) (\(\mu = -\frac{1}{2}\)) and \(\hat{k} + \frac{1}{2}\hat{j}\) (\(\mu = \frac{1}{2}\)) satisfy \(\mu \notin \{0, 1\}\). Thus, the valid points \(Q\) are \(\hat{k} - \frac{1}{2}\hat{j}\) and \(\hat{k} + \frac{1}{2}\hat{j}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50.0000000" format="html"><text><![CDATA[<p>\(\hat{k} - \frac{1}{2}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25.0000000" format="html"><text><![CDATA[<p>\(\hat{k}\)</p>]]></text></answer>
+    <answer fraction="50.0000000" format="html"><text><![CDATA[<p>\(\hat{k} + \frac{1}{2}\hat{j}\)</p>]]></text></answer>
+    <answer fraction="-25.0000000" format="html"><text><![CDATA[<p>\(\hat{k} + \hat{j}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION2_Q09 - Determinant equation with binomial sums</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose</p><p>\[\det \left[ \begin{array}{cc} \sum_{k=0}^{n} k &amp; \sum_{k=0}^{n} {}^nC_k k^2 \\ \sum_{k=0}^{n} {}^nC_k k &amp; \sum_{k=0}^{n} {}^nC_k 3^k \end{array} \right] = 0\]</p><p>holds for some positive integer \(n\). Then \(\sum_{k=0}^{n} \frac{{}^nC_k}{k+1}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a \(2 \times 2\) determinant equal to \(0\) for a positive integer \(n\):</p><p>\[\det \left[ \begin{array}{cc} \sum_{k=0}^{n} k &amp; \sum_{k=0}^{n} {}^nC_k k^2 \\ \sum_{k=0}^{n} {}^nC_k k &amp; \sum_{k=0}^{n} {}^nC_k 3^k \end{array} \right] = 0\]</p><p>We need to find \(\sum_{k=0}^{n} \frac{{}^nC_k}{k+1}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(n \in \mathbb{Z}^+\), and \({}^nC_k = \binom{n}{k}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard summation and binomial identities:<br/>- \(\sum_{k=0}^{n} k = \frac{n(n+1)}{2}\)<br/>- \(\sum_{k=0}^{n} {}^nC_k k = n 2^{n-1}\)<br/>- \(\sum_{k=0}^{n} {}^nC_k k^2 = n(n+1) 2^{n-2}\)<br/>- \(\sum_{k=0}^{n} {}^nC_k 3^k = (1 + 3)^n = 4^n\)<br/>- \(\sum_{k=0}^{n} \frac{{}^nC_k}{k+1} = \frac{2^{n+1} - 1}{n+1}\)</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute the evaluated sums into the determinant equation:<br/>\[\left(\frac{n(n+1)}{2}\right)(4^n) - \left(n(n+1)2^{n-2}\right)\left(n 2^{n-1}\right) = 0\]<br/>Simplify the second term:<br/>\[n^2(n+1) 2^{2n-3} = \frac{n^2(n+1)}{8} 4^n\]<br/>So the equation becomes:<br/>\[\frac{n(n+1)}{2} 4^n - \frac{n^2(n+1)}{8} 4^n = 0\]<br/>Since \(n \geq 1\) and \(4^n &gt; 0\), we can divide both sides by \(\frac{n(n+1)}{8} 4^n\):<br/>\[4 - n = 0 \implies n = 4\]<br/>Now evaluate the required sum for \(n = 4\):<br/>\[\sum_{k=0}^{4} \frac{{}^4C_k}{k+1} = \frac{1}{5} \sum_{k=0}^{4} {}^5C_{k+1} = \frac{2^5 - 1}{5} = \frac{31}{5} = 6.2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Directly computing for \(n=4\): \(1 + \frac{4}{2} + \frac{6}{3} + \frac{4}{4} + \frac{1}{5} = 1 + 2 + 2 + 1 + 0.2 = 6.2\). The answer is \(6.2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6.2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION2_Q10 - Circular arrangement of coloured hats</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Five persons \(A, B, C, D\) and \(E\) are seated in a circular arrangement. If each of them is given a hat of one of the three colours red, blue and green, then the number of ways of distributing the hats such that the persons seated in adjacent seats get different coloured hats is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(n = 5\) distinct persons \(A, B, C, D, E\) seated in a fixed circular arrangement, and \(k = 3\) available hat colours (red, blue, green). Adjacent persons must receive different coloured hats.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the persons \(A, B, C, D, E\) are distinct and seated in specific seats, the seats are distinguishable (no rotational equivalence is factored out).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of proper \(k\)-colourings of a labelled cycle graph \(C_n\) is given by the chromatic polynomial:<br/>\[P(C_n, k) = (k - 1)^n + (-1)^n (k - 1)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(n = 5\) and \(k = 3\):<br/>\[P(C_5, 3) = (3 - 1)^5 + (-1)^5 (3 - 1) = 2^5 - 2 = 32 - 2 = 30\]<br/>Alternatively, by direct casework: \(A\) has \(3\) choices, \(B\) has \(2\) choices, and \(C, D, E\) are coloured using the remaining rules. Specifically, if \(C\) has the same colour as \(A\) (\(1\) way), then \(D\) has \(2\) choices and \(E\) has \(1\) choice (total \(1 \times 2 \times 1 = 2\) ways). If \(C\) has a different colour from \(A\) (\(1\) way), then either \(D\) has the same colour as \(A\) (\(1\) way, leaving \(2\) choices for \(E\)) or \(D\) differs from both \(A\) and \(C\) (\(1\) way, leaving \(1\) choice for \(E\)), giving \(2 + 1 = 3\) ways. In total: \(3 \times 2 \times (2 + 3) = 30\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both methods yield \(30\). The required number of ways is \(30\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>30</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION2_Q11 - Independent events ordered pairs count</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \( |X| \) denote the number of elements in a set \( X \). Let \( S = \{1, 2, 3, 4, 5, 6\} \) be a sample space, where each element is equally likely to occur. If \( A \) and \( B \) are independent events associated with \( S \), then the number of ordered pairs \( (A, B) \) such that \( 1 \leq |B| &lt; |A| \), equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Sample space \(S = \{1, 2, 3, 4, 5, 6\}\) has \(|S| = 6\) equally likely outcomes. Events \(A, B \subseteq S\) are independent and satisfy \(1 \leq |B| &lt; |A| \leq 6\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(a = |A|\), \(b = |B|\), and \(c = |A \cap B|\). We count all ordered pairs \((A, B)\) of subsets of \(S\) satisfying the independence condition and size constraint.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Events \(A\) and \(B\) are independent if and only if \(P(A \cap B) = P(A) P(B)\). Since outcomes are equally likely:<br/>\[\frac{c}{6} = \frac{a}{6} \cdot \frac{b}{6} \implies 6c = ab\]<br/>For fixed \(a, b, c\), the number of ordered pairs \((A, B)\) with \(|A|=a\), \(|B|=b\), and \(|A \cap B|=c\) is:<br/>\[\binom{6}{c} \binom{6-c}{a-c} \binom{6-a}{b-c}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(1 \leq b &lt; a \leq 6\) and \(6 \mid ab\), we list all valid triples \((a, b, c)\):<br/><br/>Case 1: \(a = 6\). Then \(b \in \{1, 2, 3, 4, 5\}\) and \(c = b\):<br/>- \((6, 1, 1)\): \(\binom{6}{1} = 6\)<br/>- \((6, 2, 2)\): \(\binom{6}{2} = 15\)<br/>- \((6, 3, 3)\): \(\binom{6}{3} = 20\)<br/>- \((6, 4, 4)\): \(\binom{6}{4} = 15\)<br/>- \((6, 5, 5)\): \(\binom{6}{5} = 6\)<br/>Subtotal for \(a = 6\): \(6 + 15 + 20 + 15 + 6 = 62\).<br/><br/>Case 2: \(a = 4\), \(b = 3\), \(c = 2\):<br/>\[\binom{6}{2}\binom{4}{2}\binom{2}{1} = 15 \times 6 \times 2 = 180\]<br/><br/>Case 3: \(a = 3\), \(b = 2\), \(c = 1\):<br/>\[\binom{6}{1}\binom{5}{2}\binom{3}{1} = 6 \times 10 \times 3 = 180\]<br/><br/>For \(a = 5\), \(6 \mid 5b \implies 6 \mid b\), impossible since \(b &lt; 5\). For \(a \leq 2\), \(ab \leq 2\), so \(6 \nmid ab\).<br/><br/>Total number of ordered pairs:<br/>\[62 + 180 + 180 = 422\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All cases with \(1 \leq b &lt; a \leq 6\) and \(6 \mid ab\) have been enumerated without overlap. The number of ordered pairs \((A, B)\) is \(422\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>422</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION2_Q12 - Trigonometric telescoping sum with inverse secant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of</p><p>\[\sec^{-1} \left( \frac{1}{4} \sum_{k=0}^{10} \sec \left( \frac{7\pi}{12} + \frac{k\pi}{2} \right) \sec \left( \frac{7\pi}{12} + \frac{(k+1)\pi}{2} \right) \right)\]</p><p>in the interval \(\left[ -\frac{\pi}{4}, \frac{3\pi}{4} \right]\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate \(\sec^{-1} \left( \frac{1}{4} \sum_{k=0}^{10} \sec \left( \frac{7\pi}{12} + \frac{k\pi}{2} \right) \sec \left( \frac{7\pi}{12} + \frac{(k+1)\pi}{2} \right) \right)\) in the interval \(\left[ -\frac{\pi}{4}, \frac{3\pi}{4} \right]\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\theta_k = \frac{7\pi}{12} + \frac{k\pi}{2}\). Notice that \(\theta_{k+1} - \theta_k = \frac{\pi}{2}\). We work in radians.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Use \(\cos\left(\theta + \frac{\pi}{2}\right) = -\sin\theta\) and \(\sin(2\theta) = 2\sin\theta\cos\theta\), or equivalently \(\sec(\theta)\sec\left(\theta + \frac{\pi}{2}\right) = -\frac{1}{\sin\theta\cos\theta} = -\frac{2}{\sin(2\theta)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For each \(k\):<br/>\[\sec(\theta_k)\sec(\theta_{k+1}) = \frac{1}{\cos(\theta_k)\cos\left(\theta_k + \frac{\pi}{2}\right)} = -\frac{1}{\cos(\theta_k)\sin(\theta_k)} = -\frac{2}{\sin(2\theta_k)}\]<br/>Now evaluate \(2\theta_k\):<br/>\[2\theta_k = \frac{7\pi}{6} + k\pi\]<br/>Therefore:<br/>\[\sin(2\theta_k) = \sin\left(\frac{7\pi}{6} + k\pi\right) = (-1)^k \sin\left(\frac{7\pi}{6}\right) = (-1)^k \left(-\frac{1}{2}\right)\]<br/>Substituting this back gives:<br/>\[\sec(\theta_k)\sec(\theta_{k+1}) = -\frac{2}{(-1)^k \left(-\frac{1}{2}\right)} = 4(-1)^k\]<br/>Summing from \(k = 0\) to \(k = 10\) (11 terms):<br/>\[\sum_{k=0}^{10} 4(-1)^k = 4(1 - 1 + 1 - 1 + \dots + 1) = 4(1) = 4\]<br/>Thus, the expression inside \(\sec^{-1}\) is:<br/>\[\frac{1}{4} \times 4 = 1\]<br/>So we need \(\sec^{-1}(1)\) in \(\left[ -\frac{\pi}{4}, \frac{3\pi}{4} \right]\), which is \(0\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\sec(0) = 1\) and \(0 \in \left[ -\frac{\pi}{4}, \frac{3\pi}{4} \right]\), the value is \(0\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION2_Q13 - Definite integral with trigonometric substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of the integral</p><p>\[\int_{0}^{\pi/2} \frac{3 \sqrt{\cos \theta}}{(\sqrt{\cos \theta} + \sqrt{\sin \theta})^5} \, d\theta\]</p><p>equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to evaluate the definite integral<br/>\[I = \int_{0}^{\pi/2} \frac{3 \sqrt{\cos \theta}}{(\sqrt{\cos \theta} + \sqrt{\sin \theta})^5} \, d\theta\]</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>On the interval \(\left(0, \frac{\pi}{2}\right)\), both \(\sin\theta &gt; 0\) and \(\cos\theta &gt; 0\), so \(\sqrt{\sin\theta}\) and \(\sqrt{\cos\theta}\) are well-defined and positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. King's property: \(\int_{0}^{a} f(\theta) \, d\theta = \int_{0}^{a} f(a - \theta) \, d\theta\).<br/>2. Substitution: \(t = \tan\theta\) or \(u = \sqrt{\tan\theta}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying \(\theta \mapsto \frac{\pi}{2} - \theta\):<br/>\[I = \int_{0}^{\pi/2} \frac{3 \sqrt{\sin \theta}}{(\sqrt{\sin \theta} + \sqrt{\cos \theta})^5} \, d\theta\]<br/>Adding the two expressions for \(I\):<br/>\[2I = \int_{0}^{\pi/2} \frac{3(\sqrt{\cos \theta} + \sqrt{\sin \theta})}{(\sqrt{\cos \theta} + \sqrt{\sin \theta})^5} \, d\theta = \int_{0}^{\pi/2} \frac{3}{(\sqrt{\cos \theta} + \sqrt{\sin \theta})^4} \, d\theta\]<br/>Divide the numerator and denominator by \(\cos^2 \theta\):<br/>\[2I = \int_{0}^{\pi/2} \frac{3 \sec^2 \theta}{(1 + \sqrt{\tan \theta})^4} \, d\theta\]<br/>Substitute \(u = \sqrt{\tan\theta}\), so \(u^2 = \tan\theta\) and \(2u \, du = \sec^2\theta \, d\theta\). As \(\theta\) goes from \(0\) to \(\frac{\pi}{2}\), \(u\) goes from \(0\) to \(\infty\):<br/>\[2I = \int_{0}^{\infty} \frac{6u}{(1 + u)^4} \, du\]<br/>Let \(v = 1 + u\), so \(u = v - 1\) and \(du = dv\) with limits \(1\) to \(\infty\):<br/>\[I = 3 \int_{1}^{\infty} \frac{v - 1}{v^4} \, dv = 3 \int_{1}^{\infty} (v^{-3} - v^{-4}) \, dv\]<br/>\[I = 3 \left[ -\frac{1}{2v^2} + \frac{1}{3v^3} \right]_{1}^{\infty} = 3 \left( 0 - \left(-\frac{1}{2} + \frac{1}{3}\right) \right) = 3 \left(\frac{1}{6}\right) = \frac{1}{2} = 0.5\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The integrand is positive on \([0, \pi/2]\) and the antiderivative evaluation converges cleanly. The value of the integral is \(0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION2_Q14 - Vector projection and minimum dot product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a} = 2\hat{i} + \hat{j} - \hat{k}\) and \(\vec{b} = \hat{i} + 2\hat{j} + \hat{k}\) be two vectors. Consider a vector \(\vec{c} = \alpha\vec{a} + \beta\vec{b}\), \(\alpha, \beta \in \mathbb{R}\). If the projection of \(\vec{c}\) on the vector \((\vec{a} + \vec{b})\) is \(3\sqrt{2}\), then the minimum value of \((\vec{c} - (\vec{a} \times \vec{b})) \cdot \vec{c}\) equals</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{a} = 2\hat{i} + \hat{j} - \hat{k}\), \(\vec{b} = \hat{i} + 2\hat{j} + \hat{k}\), and \(\vec{c} = \alpha\vec{a} + \beta\vec{b}\) with \(\alpha, \beta \in \mathbb{R}\). The scalar projection of \(\vec{c}\) on \((\vec{a} + \vec{b})\) is \(3\sqrt{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The vector \(\vec{c}\) lies in the plane spanned by \(\vec{a}\) and \(\vec{b}\), so \(\vec{c}\) is orthogonal to \(\vec{a} \times \vec{b}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- Scalar projection of \(\vec{c}\) on \(\vec{d} = \vec{a} + \vec{b}\) is \(\frac{\vec{c} \cdot (\vec{a} + \vec{b})}{|\vec{a} + \vec{b}|}\).<br/>- Orthogonality of cross product: \((\vec{a} \times \vec{b}) \cdot \vec{c} = 0\) since \(\vec{c} = \alpha\vec{a} + \beta\vec{b}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \(\vec{a} + \vec{b}\) and its magnitude:<br/>\[\vec{a} + \vec{b} = 3\hat{i} + 3\hat{j} \implies |\vec{a} + \vec{b}| = \sqrt{3^2 + 3^2} = 3\sqrt{2}\]<br/>Compute the dot products:<br/>\[|\vec{a}|^2 = 2^2 + 1^2 + (-1)^2 = 6, \quad |\vec{b}|^2 = 1^2 + 2^2 + 1^2 = 6, \quad \vec{a} \cdot \vec{b} = 2(1) + 1(2) + (-1)(1) = 3\]<br/>From the projection condition:<br/>\[\frac{\vec{c} \cdot (\vec{a} + \vec{b})}{|\vec{a} + \vec{b}|} = 3\sqrt{2} \implies \vec{c} \cdot (\vec{a} + \vec{b}) = (3\sqrt{2})(3\sqrt{2}) = 18\]<br/>Expand \(\vec{c} \cdot (\vec{a} + \vec{b})\):<br/>\[(\alpha\vec{a} + \beta\vec{b}) \cdot (\vec{a} + \vec{b}) = \alpha(|\vec{a}|^2 + \vec{a} \cdot \vec{b}) + \beta(\vec{a} \cdot \vec{b} + |\vec{b}|^2) = 9\alpha + 9\beta = 18 \implies \alpha + \beta = 2\]<br/>Now simplify the target expression:<br/>\[(\vec{c} - (\vec{a} \times \vec{b})) \cdot \vec{c} = |\vec{c}|^2 - (\vec{a} \times \vec{b}) \cdot \vec{c} = |\vec{c}|^2\]<br/>Express \(|\vec{c}|^2\) in terms of \(\alpha\) using \(\beta = 2 - \alpha\):<br/>\[|\vec{c}|^2 = \alpha^2|\vec{a}|^2 + \beta^2|\vec{b}|^2 + 2\alpha\beta(\vec{a} \cdot \vec{b}) = 6\alpha^2 + 6\beta^2 + 6\alpha\beta = 6(\alpha^2 + \beta^2 + \alpha\beta)\]<br/>Substitute \(\beta = 2 - \alpha\):<br/>\[|\vec{c}|^2 = 6\left(\alpha^2 + (2 - \alpha)^2 + \alpha(2 - \alpha)\right) = 6(\alpha^2 - 2\alpha + 4) = 6\left((\alpha - 1)^2 + 3\right)\]<br/>Since \((\alpha - 1)^2 \geq 0\), the minimum value occurs at \(\alpha = 1\) (and \(\beta = 1\)), giving \(6 \times 3 = 18\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(\alpha = \beta = 1\), \(\vec{c} = \vec{a} + \vec{b}\), whose projection on \(\vec{a} + \vec{b}\) is \(|\vec{a} + \vec{b}| = 3\sqrt{2}\) and \(|\vec{c}|^2 = 18\). Thus, the minimum value is \(18\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>18</text>
+      <tolerance>0.0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION3_Q15 - List matching zeros and extrema of composite trigonometric functions I</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \sin(\pi \cos x)\) and \(g(x) = \cos(2\pi \sin x)\) be two functions defined for \(x &gt; 0\). Define the following sets whose elements are written in the increasing order:</p><p>\[X = \{x : f(x) = 0\}, \quad Y = \{x : f'(x) = 0\},\]</p><p>\[Z = \{x : g(x) = 0\}, \quad W = \{x : g'(x) = 0\}.\]</p><p>List – I contains the sets \(X\), \(Y\), \(Z\) and \(W\). List – II contains some information regarding these sets.</p><table><tr><th>List–I</th><th>List–II</th></tr><tr><td>(I) \(X\)</td><td>(P) \(\supseteq \left\{\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\right\}\)</td></tr><tr><td>(II) \(Y\)</td><td>(Q) an arithmetic progression</td></tr><tr><td>(III) \(Z\)</td><td>(R) NOT an arithmetic progression</td></tr><tr><td>(IV) \(W\)</td><td>(S) \(\supseteq \left\{\frac{\pi}{6}, \frac{7\pi}{6}, \frac{13\pi}{6}\right\}\)</td></tr><tr><td></td><td>(T) \(\supseteq \left\{\frac{\pi}{3}, \frac{2\pi}{3}, \pi\right\}\)</td></tr><tr><td></td><td>(U) \(\supseteq \left\{\frac{\pi}{6}, \frac{3\pi}{4}\right\}\)</td></tr></table><p>Which of the following is the only CORRECT combination?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(x &gt; 0\), \(f(x) = \sin(\pi \cos x)\) and \(g(x) = \cos(2\pi \sin x)\), with \(X = \{x : f(x) = 0\}\) and \(Y = \{x : f'(x) = 0\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All sets are restricted to \(x &gt; 0\) and written in increasing order.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- \(\sin(\theta) = 0 \iff \theta = k\pi\) for \(k \in \mathbb{Z}\).<br/>- \(\cos(\theta) = 0 \iff \theta = \left(k + \frac{1}{2}\right)\pi\) for \(k \in \mathbb{Z}\).<br/>- Chain rule: \(f'(x) = -\pi \sin x \cos(\pi \cos x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, determine \(X\):<br/>\[\sin(\pi \cos x) = 0 \iff \pi \cos x = k\pi \iff \cos x = k\]<br/>Since \(-1 \leq \cos x \leq 1\), we must have \(\cos x \in \{-1, 0, 1\}\), which gives:<br/>\[X = \left\{\frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi, \dots\right\} = \left\{\frac{n\pi}{2} : n \in \mathbb{Z}^+\right\}\]<br/>Thus, \(X\) is an arithmetic progression with common difference \(\frac{\pi}{2}\), and \(X \supseteq \left\{\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\right\}\). However, \(\frac{\pi}{6}, \frac{3\pi}{4} \notin X\).<br/><br/>Next, determine \(Y\):<br/>\[f'(x) = -\pi \sin x \cos(\pi \cos x) = 0\]<br/>This holds if \(\sin x = 0\) (so \(\cos x = \pm 1\)) or \(\cos(\pi \cos x) = 0\) (so \(\cos x = \pm \frac{1}{2}\)).<br/>- \(\sin x = 0 \implies x = n\pi\) for \(n \in \mathbb{Z}^+\).<br/>- \(\cos x = \pm \frac{1}{2} \implies x = n\pi \pm \frac{\pi}{3}\) for \(n \in \mathbb{Z}_{\geq 0}\) (with \(x &gt; 0\)).<br/>Combining these gives:<br/>\[Y = \left\{\frac{\pi}{3}, \frac{2\pi}{3}, \pi, \frac{4\pi}{3}, \frac{5\pi}{3}, 2\pi, \dots\right\} = \left\{\frac{n\pi}{3} : n \in \mathbb{Z}^+\right\}\]<br/>Thus, \(Y\) is an arithmetic progression with common difference \(\frac{\pi}{3}\), and \(Y \supseteq \left\{\frac{\pi}{3}, \frac{2\pi}{3}, \pi\right\}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Comparing with the given combinations for \(X\) and \(Y\), \(Y\) is an arithmetic progression and contains \(\left\{\frac{\pi}{3}, \frac{2\pi}{3}, \pi\right\}\). Therefore, the combination corresponding to \(Y\), an arithmetic progression, and \(\supseteq \left\{\frac{\pi}{3}, \frac{2\pi}{3}, \pi\right\}\) is the only correct combination.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>(I), (P), (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(II), (Q), (T)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>(I), (Q), (U)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>(II), (R), (S)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2019_SECTION3_Q16 - List matching zeros and extrema of composite trigonometric functions II</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = \sin(\pi \cos x)\) and \(g(x) = \cos(2\pi \sin x)\) be two functions defined for \(x &gt; 0\). Define the following sets whose elements are written in the increasing order:</p><p>\[X = \{x : f(x) = 0\}, \quad Y = \{x : f'(x) = 0\},\]</p><p>\[Z = \{x : g(x) = 0\}, \quad W = \{x : g'(x) = 0\}.\]</p><p>List – I contains the sets \(X\), \(Y\), \(Z\) and \(W\). List – II contains some information regarding these sets.</p><table><tr><th>List–I</th><th>List–II</th></tr><tr><td>(I) \(X\)</td><td>(P) \(\supseteq \left\{\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\right\}\)</td></tr><tr><td>(II) \(Y\)</td><td>(Q) an arithmetic progression</td></tr><tr><td>(III) \(Z\)</td><td>(R) NOT an arithmetic progression</td></tr><tr><td>(IV) \(W\)</td><td>(S) \(\supseteq \left\{\frac{\pi}{6}, \frac{7\pi}{6}, \frac{13\pi}{6}\right\}\)</td></tr><tr><td></td><td>(T) \(\supseteq \left\{\frac{\pi}{3}, \frac{2\pi}{3}, \pi\right\}\)</td></tr><tr><td></td><td>(U) \(\supseteq \left\{\frac{\pi}{6}, \frac{3\pi}{4}\right\}\)</td></tr></table><p>Which of the following is the only CORRECT combination?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For \(x &gt; 0\), \(g(x) = \cos(2\pi \sin x)\), with \(Z = \{x : g(x) = 0\}\) and \(W = \{x : g'(x) = 0\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All sets are restricted to \(x &gt; 0\) and written in increasing order.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>- \(\cos(\theta) = 0 \iff \theta = \left(k + \frac{1}{2}\right)\pi\) for \(k \in \mathbb{Z}\).<br/>- \(\sin(\theta) = 0 \iff \theta = k\pi\) for \(k \in \mathbb{Z}\).<br/>- Chain rule: \(g'(x) = -2\pi \cos x \sin(2\pi \sin x)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, determine \(Z\):<br/>\[\cos(2\pi \sin x) = 0 \iff 2\pi \sin x = \left(k + \frac{1}{2}\right)\pi \iff \sin x = \frac{2k + 1}{4}\]<br/>Since \(-1 \leq \sin x \leq 1\), we have \(\sin x \in \left\{-\frac{3}{4}, -\frac{1}{4}, \frac{1}{4}, \frac{3}{4}\right\}\). Note that \(\sin\left(\frac{\pi}{6}\right) = \frac{1}{2}\) and \(\sin\left(\frac{3\pi}{4}\right) = \frac{1}{\sqrt{2}}\), so neither \(\frac{\pi}{6}\) nor \(\frac{3\pi}{4}\) belongs to \(Z\).<br/><br/>Next, determine \(W\):<br/>\[g'(x) = -2\pi \cos x \sin(2\pi \sin x) = 0\]<br/>This holds if \(\cos x = 0\) (so \(\sin x = \pm 1\)) or \(\sin(2\pi \sin x) = 0\) (so \(\sin x = \frac{k}{2}\), giving \(\sin x \in \left\{-1, -\frac{1}{2}, 0, \frac{1}{2}, 1\right\}\)).<br/>In \((0, \pi]\), the elements of \(W\) in increasing order are \(\frac{\pi}{6}, \frac{\pi}{2}, \frac{5\pi}{6}, \pi\). The differences between consecutive terms are \(\frac{\pi}{3}, \frac{\pi}{3}, \frac{\pi}{6}\), which are not constant, so \(W\) is NOT an arithmetic progression.<br/>Furthermore:<br/>- At \(\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\), the values of \(\sin x\) are \(1, -1, 0, 0\), respectively, all of which belong to \(\left\{-1, -\frac{1}{2}, 0, \frac{1}{2}, 1\right\}\). Hence \(W \supseteq \left\{\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\right\}\).<br/>- At \(\frac{\pi}{6}, \frac{7\pi}{6}, \frac{13\pi}{6}\), the values of \(\sin x\) are \(\frac{1}{2}, -\frac{1}{2}, \frac{1}{2}\), respectively, all of which belong to \(\left\{-1, -\frac{1}{2}, 0, \\frac{1}{2}, 1\right\}\). Hence \(W \supseteq \left\{\frac{\pi}{6}, \frac{7\pi}{6}, \frac{13\pi}{6}\right\}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(W\) is not an arithmetic progression and contains both \(\left\{\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\right\}\) and \(\left\{\frac{\pi}{6}, \frac{7\pi}{6}, \frac{13\pi}{6}\right\}\), the combination corresponding to \(W\), \(\supseteq \left\{\frac{\pi}{2}, \frac{3\pi}{2}, 4\pi, 7\pi\right\}\), NOT an arithmetic progression, and \(\supseteq \left\{\frac{\pi}{6}, \frac{7\pi}{6}, \frac{13\pi}{6}\right\}\) is the only correct combination.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>(III), (R), (U)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(IV), (P), (R), (S)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>(III), (P), (Q), (U)</p>]]></text></answer>
+    <answer fraction="-33.3333333" format="html"><text><![CDATA[<p>(IV), (Q), (T)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

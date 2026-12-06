@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_NUMERICAL_Q05 - Maximum height of stone detaching from rolling disk</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>At time \(t = 0\), a disk of radius \(1\text{ m}\) starts to roll without slipping on a horizontal plane with an angular acceleration of \(\alpha = \frac{2}{3}\text{ rad s}^{-2}\). A small stone is stuck to the disk. At \(t = 0\), it is at the contact point of the disk and the plane. Later, at time \(t = \sqrt{\pi}\text{ s}\), the stone detaches itself and flies off tangentially from the disk. The maximum height (in \(\text{m}\)) reached by the stone measured from the plane is \(\frac{1}{2} + \frac{x}{10}\). The value of \(x\) is ______. [Take \(g = 10\text{ m s}^{-2}\).]</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the disk \(R = 1\text{ m}\), angular acceleration \(\alpha = \frac{2}{3}\text{ rad s}^{-2}\), initial angular velocity \(\omega_0 = 0\). At \(t = 0\), the stone is at the bottom contact point. At \(t = \sqrt{\pi}\text{ s}\), the stone detaches. Acceleration due to gravity is \(g = 10\text{ m s}^{-2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Assume the disk rolls without slipping to the right on the horizontal plane \(y = 0\). Let \(\theta\) be the angle rotated clockwise by the radius vector to the stone from the vertically downward direction.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For pure rolling without slipping, the speed of the center of the disk is \(v_c = \omega R\), where \(\omega = \alpha t\) and \(\theta = \frac{1}{2}\alpha t^2\). The stone's velocity at detachment is \(\vec{v} = \vec{v}_c + \vec{v}_{\text{rel}}\). After detachment, it moves as a projectile under gravity, reaching additional height \(\frac{v_y^2}{2g}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>At \(t = \sqrt{\pi}\text{ s}\):<br/>\[\theta = \frac{1}{2}\alpha t^2 = \frac{1}{2}\left(\frac{2}{3}\right)\pi = \frac{\pi}{3}\text{ rad}.\]<br/>\[\omega = \alpha t = \frac{2}{3}\sqrt{\pi}\text{ rad s}^{-1} \implies v_c = \omega R = \frac{2}{3}\sqrt{\pi}\text{ m s}^{-1}.\]<br/>The height of the stone above the plane at detachment is:<br/>\[h_0 = R(1 - \cos\theta) = 1\left(1 - \cos\frac{\pi}{3}\right) = 1 - \frac{1}{2} = \frac{1}{2}\text{ m}.\]<br/>The velocity of the center is horizontal \((v_c, 0)\), and the tangential velocity of the stone relative to the center has magnitude \(\omega R = v_c\) directed at angle \(\theta = \frac{\pi}{3}\) above the negative horizontal axis. Thus, the vertical component of the stone's velocity at detachment is:<br/>\[v_y = 0 + v_c \sin\theta = \frac{2}{3}\sqrt{\pi} \cdot \sin\frac{\pi}{3} = \frac{2}{3}\sqrt{\pi} \cdot \frac{\sqrt{3}}{2} = \sqrt{\frac{\pi}{3}}\text{ m s}^{-1}.\]<br/>The maximum height reached by the stone from the plane is:<br/>\[h_{\max} = h_0 + \frac{v_y^2}{2g} = \frac{1}{2} + \frac{\pi / 3}{2 \times 10} = \frac{1}{2} + \frac{\pi}{60}\text{ m}.\]<br/>Comparing with \(\frac{1}{2} + \frac{x}{10}\):<br/>\[\frac{x}{10} = \frac{\pi}{60} \implies x = \frac{\pi}{6} \approx 0.5236.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All units are in SI, and \(\theta = \frac{\pi}{3} &lt; \pi\) confirms the stone is rising at detachment (\(v_y &gt; 0\)). Rounding to two decimal places gives \(0.52\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.52</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_NUMERICAL_Q06 - Acceleration of solid sphere rolling down incline</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A solid sphere of mass \(1\text{ kg}\) and radius \(1\text{ m}\) rolls without slipping on a fixed inclined plane with an angle of inclination \(\theta = 30^\circ\) from the horizontal. Two forces of magnitude \(1\text{ N}\) each, parallel to the incline, act on the sphere, both at distance \(r = 0.5\text{ m}\) from the center of the sphere, as shown in the figure. The acceleration of the sphere down the plane is ____ \(\text{m s}^{-2}\). (Take \(g = 10\text{ m s}^{-2}\).)</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Solid sphere on inclined plane with two forces" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A solid sphere of mass \(M = 1\text{ kg}\) and radius \(R = 1\text{ m}\) rolls without slipping down a fixed incline of angle \(\theta = 30^\circ\). Two forces of magnitude \(F = 1\text{ N}\) each act parallel to the incline at perpendicular distance \(r = 0.5\text{ m}\) from the center: one directed down the incline below the center, and one directed up the incline above the center. Take \(g = 10\text{ m s}^{-2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the positive translational direction down the incline and the positive rotational direction clockwise (corresponding to rolling down the incline). Let \(f\) be the static friction force acting up the incline.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a solid sphere, the moment of inertia about its center is \(I = \frac{2}{5}MR^2\). For rolling without slipping, \(a = \alpha R\). Newton's second law for translation gives \(\sum F_{\parallel} = Ma\), and for rotation about the center gives \(\sum \tau = I\alpha\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Notice that the two applied forces \(F = 1\text{ N}\) have opposite directions, so their net translational force is \(F - F = 0\). However, both produce counter-clockwise torques of magnitude \(Fr\) about the center, opposing the clockwise rolling:<br/>1. Translational equation (down the incline):<br/>\[Mg\sin\theta - f = Ma.\]<br/>2. Rotational equation (clockwise about center):<br/>\[fR - 2Fr = I\alpha = \left(\frac{2}{5}MR^2\right)\left(\frac{a}{R}\right) = \frac{2}{5}MRa \implies f = \frac{2}{5}Ma + \frac{2Fr}{R}.\]<br/>Substitute \(f\) into the translational equation:<br/>\[Mg\sin\theta - \frac{2}{5}Ma - \frac{2Fr}{R} = Ma \implies \frac{7}{5}Ma = Mg\sin\theta - \frac{2Fr}{R}.\]<br/>Substitute the given numerical values (\(M = 1\text{ kg}, g = 10\text{ m s}^{-2}, \sin 30^\circ = 0.5, F = 1\text{ N}, r = 0.5\text{ m}, R = 1\text{ m}\)):<br/>\[\frac{7}{5}(1)a = (1)(10)(0.5) - \frac{2(1)(0.5)}{1} = 5 - 1 = 4\]<br/>\[a = \frac{20}{7} \approx 2.857\text{ m s}^{-2}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a &gt; 0\), the sphere accelerates down the incline as assumed. Rounding to two decimal places gives \(2.86\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.86</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_NUMERICAL_Q07 - Maximum current in LC circuit with increasing flux</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider an \(LC\) circuit, with inductance \(L = 0.1\text{ H}\) and capacitance \(C = 10^{-3}\text{ F}\), kept on a plane. The area of the circuit is \(1\text{ m}^2\). It is placed in a constant magnetic field of strength \(B_0\) which is perpendicular to the plane of the circuit. At time \(t = 0\), the magnetic field strength starts increasing linearly as \(B = B_0 + \beta t\) with \(\beta = 0.04\text{ T s}^{-1}\). The maximum magnitude of the current in the circuit is ____ \(\text{mA}\).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Inductance \(L = 0.1\text{ H}\), capacitance \(C = 10^{-3}\text{ F}\), area \(A = 1\text{ m}^2\). The magnetic field perpendicular to the plane is \(B(t) = B_0 + \beta t\) for \(t \ge 0\) with \(\beta = 0.04\text{ T s}^{-1}\). Initially at \(t = 0\), the circuit has zero charge and zero current.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The circuit resistance is negligible. The linearly increasing magnetic flux induces a constant electromotive force (EMF) \(\mathcal{E}\) in the loop for \(t &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Faraday's law, the induced EMF is \(\mathcal{E} = \left|\frac{d\Phi_B}{dt}\right| = A\frac{dB}{dt} = A\beta\). By Kirchhoff's loop rule, \(L\frac{di}{dt} + \frac{q}{C} = \mathcal{E}\), where \(i = \frac{dq}{dt}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The constant induced EMF for \(t &gt; 0\) is:<br/>\[\mathcal{E} = A\beta = (1\text{ m}^2)(0.04\text{ T s}^{-1}) = 0.04\text{ V}.\]<br/>The differential equation for charge \(q(t)\) is:<br/>\[L\frac{d^2 q}{dt^2} + \frac{q}{C} = \mathcal{E}.\]<br/>With initial conditions \(q(0) = 0\) and \(i(0) = \frac{dq}{dt}(0) = 0\), the solution is:<br/>\[q(t) = C\mathcal{E}(1 - \cos\omega t), \quad \text{where } \omega = \frac{1}{\sqrt{LC}}.\]<br/>Differentiating with respect to time gives the current:<br/>\[i(t) = \frac{dq}{dt} = C\mathcal{E}\omega\sin\omega t = \mathcal{E}\sqrt{\frac{C}{L}}\sin\omega t.\]<br/>Therefore, the maximum magnitude of the current is:<br/>\[I_{\max} = \mathcal{E}\sqrt{\frac{C}{L}} = 0.04 \sqrt{\frac{10^{-3}}{0.1}} = 0.04 \times \sqrt{10^{-2}} = 0.04 \times 0.1 = 0.004\text{ A} = 4\text{ mA}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Using energy conservation at maximum current (\(q = C\mathcal{E}\)), \(\frac{1}{2}LI_{\max}^2 + \frac{(C\mathcal{E})^2}{2C} = \mathcal{E}(C\mathcal{E}) \implies \frac{1}{2}LI_{\max}^2 = \frac{1}{2}C\mathcal{E}^2\), confirming \(I_{\max} = \mathcal{E}\sqrt{\frac{C}{L}} = 4\text{ mA}\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION1_NUMERICAL_Q08 - Range of projectile entering different gravity region</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A projectile is fired from horizontal ground with speed \(v\) and projection angle \(\theta\). When the acceleration due to gravity is \(g\), the range of the projectile is \(d\). If at the highest point in its trajectory, the projectile enters a different region where the effective acceleration due to gravity is \(g' = \frac{g}{0.81}\), then the new range is \(d' = nd\). The value of \(n\) is ______.</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A projectile is launched with speed \(v\) at angle \(\theta\) to the horizontal. Under uniform gravity \(g\), its horizontal range is \(d\). At its highest point, it enters a region with effective gravity \(g' = \frac{g}{0.81}\). The total horizontal range becomes \(d' = nd\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air resistance is neglected. The horizontal velocity component \(v_x = v\cos\theta\) remains constant throughout the entire flight, while the vertical velocity at the highest point is \(v_y = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Under gravity \(g\), the maximum height is \(H = \frac{v^2\sin^2\theta}{2g}\), the time to reach maximum height is \(t_1 = \frac{v\sin\theta}{g}\), and the range is \(d = 2 v_x t_1 = \frac{v^2\sin(2\theta)}{g}\). The time to fall vertically from height \(H\) under gravity \(g'\) starting from rest is \(t_2 = \sqrt{\frac{2H}{g'}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In the first half of the trajectory (up to the highest point), the horizontal distance covered is \(\frac{d}{2} = v_x t_1\).<br/>In the second half of the trajectory (from height \(H\) to the ground under \(g'\)), the time of descent is:<br/>\[t_2 = \sqrt{\frac{2H}{g'}} = \sqrt{\frac{v^2\sin^2\theta}{g g'}} = \frac{v\sin\theta}{g}\sqrt{\frac{g}{g'}} = t_1 \sqrt{0.81} = 0.9\,t_1.\]<br/>Therefore, the horizontal distance covered in the second half is:<br/>\[x_2 = v_x t_2 = 0.9\,v_x t_1 = 0.9\left(\frac{d}{2}\right) = 0.45\,d.\]<br/>The total new range is:<br/>\[d' = \frac{d}{2} + x_2 = 0.5\,d + 0.45\,d = 0.95\,d.\]<br/>Comparing with \(d' = nd\), we get \(n = 0.95\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(g' &gt; g\), the projectile falls faster in the second half, so \(d' &lt; d\), which is physically consistent with \(n = 0.95 &lt; 1\).</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.95</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION2_MCQ_Q09 - Parallel plate capacitor with dielectric and moved plates</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A medium having dielectric constant \(K &gt; 1\) fills the space between the plates of a parallel plate capacitor. The plates have large area, and the distance between them is \(d\). The capacitor is connected to a battery of voltage \(V\), as shown in Figure (a). Now, both the plates are moved by a distance of \(d/2\) from their original positions, as shown in Figure (b).</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Capacitor configuration Figure a" /></p><p>Figure (a)</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Capacitor configuration Figure b" /></p><p>Figure (b)</p><p>In the process of going from the configuration depicted in Figure (a) to that in Figure (b), which of the following statement(s) is(are) correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initially, a parallel-plate capacitor of plate area \(A\) and separation \(d\) is completely filled with a dielectric of constant \(K &gt; 1\) and connected to a battery of constant voltage \(V\). Each plate is then moved outward by \(\frac{d}{2}\), creating two air gaps of thickness \(\frac{d}{2}\) each on either side of the dielectric slab of thickness \(d\), while remaining connected to the battery of voltage \(V\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Fringing effects at the plate edges are neglected because the plate area \(A\) is large. The battery maintains a constant potential difference \(V\) across the plates throughout the process.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Capacitance of a parallel-plate capacitor with air is \(C_0 = \frac{\varepsilon_0 A}{d}\). For capacitors in series, \(\frac{1}{C_{\text{eq}}} = \sum \frac{1}{C_i}\). Electric field in a dielectric of constant \(K\) is \(E = \frac{\sigma}{K\varepsilon_0} = \frac{Q}{K\varepsilon_0 A}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Initial capacitance: \(C_a = \frac{K\varepsilon_0 A}{d} = K C_0\). Initial electric field in the dielectric: \(E_a = \frac{V}{d}\).<br/>2. Final configuration: three capacitors in series—two air gaps of thickness \(\frac{d}{2}\) (each with capacitance \(2C_0\)) and the dielectric slab of thickness \(d\) (with capacitance \(K C_0\)):<br/>\[\frac{1}{C_b} = \frac{1}{2C_0} + \frac{1}{K C_0} + \frac{1}{2C_0} = \frac{1}{C_0}\left(1 + \frac{1}{K}\right) = \frac{K + 1}{K C_0} \implies C_b = \frac{K C_0}{K + 1} = \frac{C_a}{K + 1}.\]<br/>Thus, the capacitance is decreased by a factor of \(\frac{1}{K + 1}\).<br/>3. Since the battery remains connected, the voltage between the plates remains \(V\) (unchanged).<br/>4. Final charge on the plates: \(Q_b = C_b V = \frac{K\varepsilon_0 A V}{d(K + 1)}\). The electric field inside the dielectric is:<br/>\[E_b = \frac{Q_b}{K\varepsilon_0 A} = \frac{V}{d(K + 1)} = \frac{E_a}{K + 1},\]<br/>which is reduced by a factor of \(K + 1\) (not \(2K\)).<br/>5. External work done in the process at constant voltage \(V\) is:<br/>\[W_{\text{ext}} = \Delta U - W_{\text{battery}} = \frac{1}{2}(C_b - C_a)V^2 - (C_b - C_a)V^2 = \frac{1}{2}(C_a - C_b)V^2 = \frac{1}{2}C_0 V^2 \left(\frac{K^2}{K + 1}\right),\]<br/>which clearly depends on the dielectric constant \(K\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Only the statement that the capacitance is decreased by a factor of \(\frac{1}{K + 1}\) is correct.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The electric field inside the dielectric material is reduced by a factor of \(2K\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The capacitance is decreased by a factor of \(\frac{1}{K+1}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The voltage between the capacitor plates is increased by a factor of \((K + 1)\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The work done in the process DOES NOT depend on the presence of the dielectric material.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION2_MCQ_Q10 - Currents in symmetric eight resistor bridge circuit</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The figure shows a circuit having eight resistances of \(1\,\Omega\) each, labelled \(R_1\) to \(R_8\), and two ideal batteries with voltages \(\mathcal{E}_1 = 12\text{ V}\) and \(\mathcal{E}_2 = 6\text{ V}\).</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Eight resistor bridge circuit with two batteries" /></p><p>Which of the following statement(s) is(are) correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>All eight resistors have resistance \(R = 1\,\Omega\). The ideal batteries have EMFs \(\mathcal{E}_1 = 12\text{ V}\) and \(\mathcal{E}_2 = 6\text{ V}\), arranged in the symmetric diamond network shown.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the central junction \(O\) (where \(R_2, R_4, R_3\), and the positive terminal of \(\mathcal{E}_1\) meet) as the reference node \(V_O = 0\text{ V}\). Let \(V_L, V_R, V_T, V_B\) be the potentials at the left, right, top, and bottom corners, respectively. By top-bottom symmetry of the circuit, \(V_T = V_B\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Kirchhoff's Current Law (KCL) states that the algebraic sum of currents leaving any node is zero: \(\sum \frac{V_{\text{node}} - V_{\text{adj}}}{R} = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. KCL at the top node \(T\):<br/>\[\frac{V_T - V_L}{1} + \frac{V_T - V_R}{1} + \frac{V_T - 0}{1} = 0 \implies 3V_T = V_L + V_R \implies V_T = \frac{V_L + V_R}{3}.\]<br/>2. KCL at the left node \(L\) (noting \(\mathcal{E}_2 = 6\text{ V}\) has its positive terminal at \(L\)):<br/>\[2(V_L - V_T) + (V_L - 6) = 0 \implies 3V_L - 2\left(\frac{V_L + V_R}{3}\right) = 6 \implies 7V_L - 2V_R = 18.\]<br/>3. KCL at the right node \(R\) (noting \(\mathcal{E}_1 = 12\text{ V}\) has its positive terminal at \(O\)):<br/>\[2(V_R - V_T) + (V_R + 12) = 0 \implies 3V_R - 2\left(\frac{V_L + V_R}{3}\right) = -12 \implies -2V_L + 7V_R = -36.\]<br/>Solving the two linear equations simultaneously:<br/>Multiply the first by \(7\) and the second by \(2\) and add:<br/>\[45V_L = 126 - 72 = 54 \implies V_L = 1.2\text{ V}.\]<br/>Then \(2V_R = 7(1.2) - 18 = -9.6 \implies V_R = -4.8\text{ V}\), and \(V_T = V_B = \frac{1.2 - 4.8}{3} = -1.2\text{ V}\).<br/>Now compute the magnitude of current through each resistor (\(R = 1\,\Omega\)):<br/>- Through \(R_1\): \(I_{R_1} = \frac{|V_R - (-12)|}{1} = |-4.8 + 12| = 7.2\text{ A}\).<br/>- Through \(R_2\): \(I_{R_2} = \frac{|V_T - 0|}{1} = |-1.2| = 1.2\text{ A}\).<br/>- Through \(R_3\): \(I_{R_3} = \frac{|V_L - 6|}{1} = |1.2 - 6| = 4.8\text{ A}\).<br/>- Through \(R_5\): \(I_{R_5} = \frac{|V_L - V_B|}{1} = |1.2 - (-1.2)| = 2.4\text{ A}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Check KCL at \(O\): current entering from \(R_2\) and \(R_4\) is \(2(1.2) = 2.4\text{ A}\), current entering from \(R_3\) is \(4.8\text{ A}\), total entering \(= 7.2\text{ A}\), which equals the current leaving through \(R_1\) (\(7.2\text{ A}\)). All four statements are correct.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>The magnitude of current flowing through \(R_1\) is \(7.2\text{ A}\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>The magnitude of current flowing through \(R_2\) is \(1.2\text{ A}\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>The magnitude of current flowing through \(R_3\) is \(4.8\text{ A}\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>The magnitude of current flowing through \(R_5\) is \(2.4\text{ A}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION2_MCQ_Q11 - Adiabatic steady flow of ideal gas through chimney</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An ideal gas of density \(\rho = 0.2\text{ kg m}^{-3}\) enters a chimney of height \(h\) at the rate of \(\alpha = 0.8\text{ kg s}^{-1}\) from its lower end, and escapes through the upper end as shown in the figure. The cross-sectional area of the lower end is \(A_1 = 0.1\text{ m}^2\) and the upper end is \(A_2 = 0.4\text{ m}^2\). The pressure and the temperature of the gas at the lower end are \(600\text{ Pa}\) and \(300\text{ K}\), respectively, while its temperature at the upper end is \(150\text{ K}\). The chimney is heat insulated so that the gas undergoes adiabatic expansion. Take \(g = 10\text{ m s}^{-2}\) and the ratio of specific heats of the gas \(\gamma = 2\). Ignore atmospheric pressure.</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Ideal gas flowing through insulated chimney" /></p><p>Which of the following statement(s) is(are) correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>At the lower end (1): \(\rho_1 = 0.2\text{ kg m}^{-3}\), \(A_1 = 0.1\text{ m}^2\), \(P_1 = 600\text{ Pa}\), \(T_1 = 300\text{ K}\). Mass flow rate \(\alpha = 0.8\text{ kg s}^{-1}\). At the upper end (2): \(A_2 = 0.4\text{ m}^2\), \(T_2 = 150\text{ K}\). Adiabatic index \(\gamma = 2\), \(g = 10\text{ m s}^{-2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Steady, one-dimensional, inviscid, adiabatic flow of an ideal gas in a gravitational field. Reference height at the lower end is \(y_1 = 0\), and at the upper end is \(y_2 = h\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Continuity equation: \(\alpha = \rho_1 A_1 v_1 = \rho_2 A_2 v_2\).<br/>2. Adiabatic relation: \(T^{\gamma} P^{1 - \gamma} = \text{constant}\), and ideal gas law: \(\frac{P}{\rho T} = \text{constant}\).<br/>3. Steady-flow energy equation (compressible Bernoulli equation):<br/>\[\frac{1}{2}v_1^2 + \frac{\gamma}{\gamma - 1}\frac{P_1}{\rho_1} + g y_1 = \frac{1}{2}v_2^2 + \frac{\gamma}{\gamma - 1}\frac{P_2}{\rho_2} + g y_2.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Velocity at the lower end:<br/>\[v_1 = \frac{\alpha}{\rho_1 A_1} = \frac{0.8}{0.2 \times 0.1} = 40\text{ m s}^{-1}.\]<br/>2. Pressure at the upper end from the adiabatic relation:<br/>\[\frac{P_2}{P_1} = \left(\frac{T_2}{T_1}\right)^{\frac{\gamma}{\gamma - 1}} = \left(\frac{150}{300}\right)^{\frac{2}{2 - 1}} = \left(\frac{1}{2}\right)^2 = \frac{1}{4} \implies P_2 = \frac{600}{4} = 150\text{ Pa}.\]<br/>3. Density at the upper end from the ideal gas law:<br/>\[\rho_2 = \rho_1 \left(\frac{P_2}{P_1}\right)\left(\frac{T_1}{T_2}\right) = 0.2 \times \frac{1}{4} \times 2 = 0.1\text{ kg m}^{-3}.\]<br/>4. Velocity at the upper end:<br/>\[v_2 = \frac{\alpha}{\rho_2 A_2} = \frac{0.8}{0.1 \times 0.4} = 20\text{ m s}^{-1}.\]<br/>5. Height \(h\) from the steady-flow energy equation:<br/>\[\frac{1}{2}(40)^2 + \frac{2}{2 - 1}\left(\frac{600}{0.2}\right) = \frac{1}{2}(20)^2 + \frac{2}{2 - 1}\left(\frac{150}{0.1}\right) + 10h\]<br/>\[800 + 6000 = 200 + 3000 + 10h \implies 6800 = 3200 + 10h \implies 10h = 3600 \implies h = 360\text{ m}.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>We find \(P_2 = 150\text{ Pa}\), \(\rho_2 = 0.1\text{ kg m}^{-3}\), \(h = 360\text{ m}\), and \(v_1 = 40\text{ m s}^{-1}, v_2 = 20\text{ m s}^{-1}\). Thus, only the statement giving the velocities at the lower and upper ends as \(40\text{ m s}^{-1}\) and \(20\text{ m s}^{-1}\) is correct.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The pressure of the gas at the upper end of the chimney is \(300\text{ Pa}\).</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>The velocity of the gas at the lower end of the chimney is \(40\text{ m s}^{-1}\) and at the upper end is \(20\text{ m s}^{-1}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The height of the chimney is \(590\text{ m}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The density of the gas at the upper end is \(0.05\text{ kg m}^{-3}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2022_SECTION2_MCQ_Q12 - Ray reflections inside equilateral triangular mirror</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Three plane mirrors form an equilateral triangle with each side of length \(L\). There is a small hole at a distance \(l &gt; 0\) from one of the corners as shown in the figure. A ray of light is passed through the hole at an angle \(\theta\) and can only come out through the same hole. The cross section of the mirror configuration and the ray of light lie on the same plane.</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Equilateral triangle of three plane mirrors with small hole" /></p><p>Which of the following statement(s) is(are) correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An equilateral triangle of side \(L\) is formed by three plane mirrors. A small hole lies on the bottom mirror at distance \(l \in (0, L)\) from the right corner. A ray enters through the hole at angle \(\theta\) to the bottom mirror (towards the left mirror) and can exit only through the same hole.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The hole is small enough that reflection occurs everywhere else on the mirrors, and the ray obeys the law of reflection (angle of incidence equals angle of reflection).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>If a ray strikes a plane mirror at normal incidence (\(90^\circ\) to the mirror surface), it retraces its path back to the source. For an equilateral triangle, the interior angles are \(60^\circ\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Case \(\theta = 30^\circ\): The ray makes \(30^\circ\) with the bottom mirror, and the left mirror makes \(60^\circ\) with the bottom mirror. In the triangle formed by the ray, the bottom mirror, and the left mirror, the angle at which the ray hits the left mirror is \(180^\circ - 30^\circ - 60^\circ = 90^\circ\). Because it strikes the left mirror perpendicularly, it reflects straight back along its incoming path and exits through the hole for any \(0 &lt; l &lt; L\).<br/>2. Case \(l = \frac{L}{2}\) and \(\theta = 60^\circ\): The ray starts at the midpoint of the bottom mirror and travels parallel to the right mirror, hitting the midpoint of the left mirror at \(60^\circ\) to the mirror. It reflects horizontally to the midpoint of the right mirror, where it reflects back at \(60^\circ\) directly to the midpoint of the bottom mirror (the hole), exiting after \(2\) reflections.<br/>3. Case \(\theta = 60^\circ\) with \(l \neq \frac{L}{2}\) (including \(l = \frac{L}{3}\) and \(0 &lt; l &lt; \frac{L}{2}\)):<br/>- Reflection 1 (left mirror): hits at distance \(L - l\) from the bottom-left corner (distance \(l\) from the top corner).<br/>- Reflection 2 (right mirror): travels horizontally and hits at distance \(l\) from the top corner.<br/>- Reflection 3 (bottom mirror): travels parallel to the left mirror and hits at distance \(l\) from the bottom-left corner (not the hole, since \(l \neq \frac{L}{2}\)).<br/>- Reflection 4 (right mirror): reflects at \(60^\circ\) to the bottom mirror (parallel to the left mirror? No, symmetric to the first segment: hits the right mirror at distance \(l\) from the bottom-right corner).<br/>- Reflection 5 (left mirror): travels horizontally and hits the left mirror at distance \(l\) from the bottom-left corner.<br/>- Exit: travels parallel to the right mirror and reaches the bottom mirror at distance \(l\) from the bottom-right corner, which is the exact position of the hole!<br/>Thus, for any \(l \neq \frac{L}{2}\) (including \(l = \frac{L}{3}\) and \(0 &lt; l &lt; \frac{L}{2}\)), the ray exits after \(5\) reflections (not \(6\), and it does come out).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the ray comes out for \(\theta = 30^\circ\) for all \(0 &lt; l &lt; L\), and there is an angle (\(\theta = 60^\circ\)) for \(l = \frac{L}{2}\) at which it comes out after two reflections. The other two statements are false because for \(\theta = 60^\circ\) and \(l \neq \frac{L}{2}\), the ray exits after \(5\) reflections.</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The ray of light will come out for \(\theta = 30^\circ\), for \(0 &lt; l &lt; L\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There is an angle for \(l = \frac{L}{2}\) at which the ray of light will come out after two reflections.</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The ray of light will NEVER come out for \(\theta = 60^\circ\), and \(l = \frac{L}{3}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The ray of light will come out for \(\theta = 60^\circ\), and \(0 &lt; l &lt; \frac{L}{2}\) after six reflections.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

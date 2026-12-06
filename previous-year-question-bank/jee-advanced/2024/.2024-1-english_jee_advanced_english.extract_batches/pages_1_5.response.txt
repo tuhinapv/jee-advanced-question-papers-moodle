@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q01 - Linear differential equation from limit of function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x)\) be a continuously differentiable function on the interval \((0, \infty)\) such that \(f(1) = 2\) and</p><p>\[\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1\]</p><p>for each \(x &gt; 0\). Then, for all \(x &gt; 0\), \(f(x)\) is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(f(x)\) is continuously differentiable on \((0, \infty)\) with the initial condition \(f(1) = 2\). For every \(x &gt; 0\), the limit \(\lim_{t \to x} \frac{t^{10} f(x) - x^{10} f(t)}{t^9 - x^9} = 1\) holds.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(x \in (0, \infty)\), we have \(x &gt; 0\), so division by powers of \(x\) is valid and \(\ln x\) is well-defined. As \(t \to x\), both the numerator \(t^{10} f(x) - x^{10} f(t)\) and the denominator \(t^9 - x^9\) approach \(0\), giving a \(\frac{0}{0}\) indeterminate form.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By L'Hôpital's rule with respect to \(t\) (since \(f\) is continuously differentiable), the limit equals \(\lim_{t \to x} \frac{\frac{d}{dt}\left(t^{10} f(x) - x^{10} f(t)\right)}{\frac{d}{dt}\left(t^9 - x^9\right)}\). A first-order linear differential equation \(f'(x) + P(x) f(x) = Q(x)\) has integrating factor \(\mu(x) = e^{\int P(x)\,dx}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying L'Hôpital's rule with respect to \(t\):<br/>\[\lim_{t \to x} \frac{10 t^9 f(x) - x^{10} f'(t)}{9 t^8} = \frac{10 x^9 f(x) - x^{10} f'(x)}{9 x^8} = \frac{10 x f(x) - x^2 f'(x)}{9} = 1\]<br/>Rearranging gives:<br/>\[x^2 f'(x) - 10 x f(x) = -9 \implies f'(x) - \frac{10}{x} f(x) = -\frac{9}{x^2}\]<br/>The integrating factor is:<br/>\[\mu(x) = \exp\left(-\int \frac{10}{x}\,dx\right) = e^{-10 \ln x} = x^{-10}\]<br/>Multiplying the differential equation by \(x^{-10}\):<br/>\[\frac{d}{dx}\left(x^{-10} f(x)\right) = -9 x^{-12}\]<br/>Integrating both sides with respect to \(x\):<br/>\[x^{-10} f(x) = \int -9 x^{-12}\,dx = \frac{9}{11} x^{-11} + C\]<br/>Multiplying by \(x^{10}\):<br/>\[f(x) = \frac{9}{11x} + C x^{10}\]<br/>Using the condition \(f(1) = 2\):<br/>\[2 = \frac{9}{11} + C \implies C = 2 - \frac{9}{11} = \frac{13}{11}\]<br/>Hence, \(f(x) = \frac{9}{11x} + \frac{13}{11} x^{10}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 1\), \(f(1) = \frac{9}{11} + \frac{13}{11} = \frac{22}{11} = 2\). Also, \(f'(x) = -\frac{9}{11x^2} + \frac{130}{11} x^9\), so \(\frac{10x f(x) - x^2 f'(x)}{9} = \frac{1}{9}\left(\frac{90}{11} + \frac{130}{11} x^{11} + \frac{9}{11} - \frac{130}{11} x^{11}\right) = \frac{99}{99} = 1\). Therefore, \(f(x) = \frac{9}{11x} + \frac{13}{11}x^{10}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{31}{11x} - \frac{9}{11}x^{10}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{9}{11x} + \frac{13}{11}x^{10}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{-9}{11x} + \frac{31}{11}x^{10}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{13}{11x} + \frac{9}{11}x^{10}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q02 - Probability of knowing answer using Bayes theorem</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A student appears for a quiz consisting of only true-false type questions and answers all the questions. The student knows the answers of some questions and guesses the answers for the remaining questions. Whenever the student knows the answer of a question, he gives the correct answer. Assume that the probability of the student giving the correct answer for a question, given that he has guessed it, is \(\frac{1}{2}\). Also assume that the probability of the answer for a question being guessed, given that the student's answer is correct, is \(\frac{1}{6}\). Then the probability that the student knows the answer of a randomly chosen question is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Every question is answered either by knowing the answer or by guessing. Let \(K\) be the event that the student knows the answer, \(G\) be the event that the student guesses the answer, and \(C\) be the event that the student gives the correct answer. We are given \(P(C \mid K) = 1\), \(P(C \mid G) = \frac{1}{2}\), and \(P(G \mid C) = \frac{1}{6}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the student answers every question and either knows or guesses the answer, \(K\) and \(G\) form a partition of the sample space. Let \(P(K) = p\), so that \(P(G) = 1 - p\), with \(0 \le p \le 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the law of total probability and Bayes' theorem:<br/>\[P(G \mid C) = \frac{P(G)\,P(C \mid G)}{P(K)\,P(C \mid K) + P(G)\,P(C \mid G)}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting the given probabilities into Bayes' theorem:<br/>\[\frac{1}{6} = \frac{(1 - p)\left(\frac{1}{2}\right)}{p(1) + (1 - p)\left(\frac{1}{2}\right)}\]<br/>Multiplying the numerator and denominator on the right-hand side by \(2\):<br/>\[\frac{1}{6} = \frac{1 - p}{2p + 1 - p} = \frac{1 - p}{1 + p}\]<br/>Cross-multiplying gives:<br/>\[1 + p = 6(1 - p) \implies 1 + p = 6 - 6p \implies 7p = 5 \implies p = \frac{5}{7}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>If \(P(K) = \frac{5}{7}\), then \(P(G) = \frac{2}{7}\), \(P(C) = \frac{5}{7}(1) + \frac{2}{7}\left(\frac{1}{2}\right) = \frac{6}{7}\), and \(P(G \mid C) = \frac{\frac{1}{7}}{\frac{6}{7}} = \frac{1}{6}\), which matches the given condition. Therefore, the probability that the student knows the answer of a randomly chosen question is \(\frac{5}{7}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{12}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{1}{7}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{7}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{5}{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q03 - Trigonometric identity and half-angle evaluation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\frac{\pi}{2} &lt; x &lt; \pi\) be such that \(\cot x = \frac{-5}{\sqrt{11}}\). Then</p><p>\[\left( \sin \frac{11x}{2} \right) (\sin 6x - \cos 6x) + \left( \cos \frac{11x}{2} \right) (\sin 6x + \cos 6x)\]</p><p>is equal to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\frac{\pi}{2} &lt; x &lt; \pi\) and \(\cot x = -\frac{5}{\sqrt{11}}\). We need to evaluate \(E = \left(\sin \frac{11x}{2}\right)(\sin 6x - \cos 6x) + \left(\cos \frac{11x}{2}\right)(\sin 6x + \cos 6x)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{\pi}{2} &lt; x &lt; \pi\), \(x\) lies in the second quadrant, so \(\sin x &gt; 0\). Also, dividing by \(2\) gives \(\frac{\pi}{4} &lt; \frac{x}{2} &lt; \frac{\pi}{2}\), which is in the first quadrant, so \(\sin \frac{x}{2} &gt; 0\) and \(\cos \frac{x}{2} &gt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the compound-angle identities \(\sin(A - B) = \sin A \cos B - \cos A \sin B\) and \(\cos(A - B) = \cos A \cos B + \sin A \sin B\), along with \(\csc^2 x = 1 + \cot^2 x\) and \(\left(\sin \frac{x}{2} + \cos \frac{x}{2}\right)^2 = 1 + \sin x\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding and regrouping terms in \(E\):<br/>\[E = \left(\sin 6x \cos \frac{11x}{2} - \cos 6x \sin \frac{11x}{2}\right) + \left(\cos 6x \cos \frac{11x}{2} + \sin 6x \sin \frac{11x}{2}\right)\]<br/>\[E = \sin\left(6x - \frac{11x}{2}\right) + \cos\left(6x - \frac{11x}{2}\right) = \sin \frac{x}{2} + \cos \frac{x}{2}\]<br/>Next, find \(\sin x\) from \(\cot x = -\frac{5}{\sqrt{11}}\):<br/>\[\csc^2 x = 1 + \cot^2 x = 1 + \frac{25}{11} = \frac{36}{11} \implies \sin x = \frac{\sqrt{11}}{6}\]<br/>(taking the positive root because \(\sin x &gt; 0\) in the second quadrant).<br/>Now compute the square of \(E\):<br/>\[E^2 = \left(\sin \frac{x}{2} + \cos \frac{x}{2}\right)^2 = 1 + \sin x = 1 + \frac{\sqrt{11}}{6} = \frac{6 + \sqrt{11}}{6} = \frac{12 + 2\sqrt{11}}{12} = \frac{(\sqrt{11} + 1)^2}{12}\]<br/>Since \(\sin \frac{x}{2} + \cos \frac{x}{2} &gt; 0\), taking the positive square root yields:<br/>\[E = \frac{\sqrt{11} + 1}{\sqrt{12}} = \frac{\sqrt{11} + 1}{2\sqrt{3}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\frac{\pi}{4} &lt; \frac{x}{2} &lt; \frac{\pi}{2}\), \(\sin \frac{x}{2} + \cos \frac{x}{2}\) lies between \(1\) and \(\sqrt{2}\). Numerically, \(\frac{\sqrt{11}+1}{2\sqrt{3}} \approx \frac{4.317}{3.464} \approx 1.246\), which is indeed in \((1, \sqrt{2})\). Therefore, the value of the expression is \(\frac{\sqrt{11}+1}{2\sqrt{3}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}-1}{2\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}+1}{2\sqrt{3}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}+1}{3\sqrt{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{\sqrt{11}-1}{3\sqrt{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION1_Q04 - Tangents to ellipse and triangle area</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the ellipse \(\frac{x^2}{9} + \frac{y^2}{4} = 1\). Let \(S(p, q)\) be a point in the first quadrant such that \(\frac{p^2}{9} + \frac{q^2}{4} &gt; 1\). Two tangents are drawn from \(S\) to the ellipse, of which one meets the ellipse at one end point of the minor axis and the other meets the ellipse at a point \(T\) in the fourth quadrant. Let \(R\) be the vertex of the ellipse with positive \(x\)-coordinate and \(O\) be the center of the ellipse. If the area of the triangle \(\triangle ORT\) is \(\frac{3}{2}\), then which of the following options is correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The ellipse is \(\frac{x^2}{9} + \frac{y^2}{4} = 1\) with center \(O(0, 0)\), semi-major axis \(a = 3\), and semi-minor axis \(b = 2\). The vertex with positive \(x\)-coordinate is \(R(3, 0)\). Point \(S(p, q)\) lies in the first quadrant (\(p &gt; 0, q &gt; 0\)) outside the ellipse. One tangent from \(S\) touches the ellipse at an endpoint of the minor axis, and the other touches it at \(T\) in the fourth quadrant. The area of \(\triangle ORT\) is \(\frac{3}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The endpoints of the minor axis are \((0, 2)\) and \((0, -2)\). Since \(S(p, q)\) is in the first quadrant (\(q &gt; 0\)), the tangent from \(S\) to an endpoint of the minor axis must be \(y = 2\) (touching at \((0, 2)\)), because the tangent at \((0, -2)\) is \(y = -2\), which has no points in the first quadrant. Let \(T = (3\cos\theta, 2\sin\theta)\), where \(T\) in the fourth quadrant implies \(\cos\theta &gt; 0\) and \(\sin\theta &lt; 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The area of \(\triangle ORT\) with base \(OR\) along the \(x\)-axis is \(\frac{1}{2} \cdot OR \cdot |y_T|\). The equation of the tangent to \(\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1\) at \((x_1, y_1)\) is \(\frac{x x_1}{a^2} + \frac{y y_1}{b^2} = 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the tangent \(y = 2\) passing through \(S(p, q)\), we immediately obtain \(q = 2\).<br/>Using the area of \(\triangle ORT\):<br/>\[\frac{1}{2} \cdot 3 \cdot |2\sin\theta| = \frac{3}{2} \implies 3|\sin\theta| = \frac{3}{2} \implies |\sin\theta| = \frac{1}{2}\]<br/>Since \(T\) lies in the fourth quadrant, \(\sin\theta = -\frac{1}{2}\) and \(\cos\theta = \frac{\sqrt{3}}{2}\). Thus:<br/>\[T = \left(\frac{3\sqrt{3}}{2}, -1\right)\]<br/>The equation of the tangent to the ellipse at \(T\) is:<br/>\[\frac{x \cdot \frac{3\sqrt{3}}{2}}{9} + \frac{y \cdot (-1)}{4} = 1 \implies \frac{\sqrt{3}}{6} x - \frac{y}{4} = 1\]<br/>Since this tangent passes through \(S(p, 2)\):<br/>\[\frac{\sqrt{3}}{6} p - \frac{2}{4} = 1 \implies \frac{\sqrt{3}}{6} p = \frac{3}{2} \implies p = \frac{9}{\sqrt{3}} = 3\sqrt{3}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(S(3\sqrt{3}, 2)\), \(\frac{p^2}{9} + \frac{q^2}{4} = \frac{27}{9} + \frac{4}{4} = 4 &gt; 1\), confirming \(S\) is outside the ellipse in the first quadrant. Therefore, \(q = 2\) and \(p = 3\sqrt{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(q = 2, p = 3\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q = 2, p = 4\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q = 1, p = 5\sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(q = 1, p = 6\sqrt{3}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q05 - Properties of ring Z root 2</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}\), \(T_1 = \{(-1 + \sqrt{2})^n : n \in \mathbb{N}\}\), and \(T_2 = \{(1 + \sqrt{2})^n : n \in \mathbb{N}\}\). Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(S = \{a + b\sqrt{2} : a, b \in \mathbb{Z}\}\), \(T_1 = \{(-1 + \sqrt{2})^n : n \in \mathbb{N}\}\), and \(T_2 = \{(1 + \sqrt{2})^n : n \in \mathbb{N}\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Here \(\mathbb{N} = \{1, 2, 3, \dots\}\), and \(\sqrt{2}\) is irrational with \(1 &lt; \sqrt{2} &lt; 2\) (in fact, \(0 &lt; -1 + \sqrt{2} &lt; \frac{1}{2}\) and \(1 + \sqrt{2} &gt; 2\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The set \(S = \mathbb{Z}[\sqrt{2}]\) is closed under addition and multiplication because \((a_1 + b_1\sqrt{2})(a_2 + b_2\sqrt{2}) = (a_1 a_2 + 2 b_1 b_2) + (a_1 b_2 + a_2 b_1)\sqrt{2} \in S\). Also, Euler's formula gives \(\cos\theta + i\sin\theta = e^{i\theta}\), which equals an integer if and only if \(\theta\) is an integer multiple of \(\pi\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For any \(a \in \mathbb{Z}\), \(a = a + 0\sqrt{2} \in S\), so \(\mathbb{Z} \subset S\). Since \(-1 + \sqrt{2} \in S\) and \(1 + \sqrt{2} \in S\), and \(S\) is closed under multiplication, every positive integer power \((-1 + \sqrt{2})^n\) and \((1 + \sqrt{2})^n\) belongs to \(S\). Thus \(\mathbb{Z} \cup T_1 \cup T_2 \subset S\) is true.<br/>2. Since \(0 &lt; -1 + \sqrt{2} &lt; \frac{1}{2}\), we have \((-1 + \sqrt{2})^n &lt; \frac{1}{2^n}\). For \(n = 11\), \(\frac{1}{2^{11}} = \frac{1}{2048} &lt; \frac{1}{2024}\), so \((-1 + \sqrt{2})^{11} \in T_1 \cap \left(0, \frac{1}{2024}\right)\). Thus \(T_1 \cap \left(0, \frac{1}{2024}\right) = \phi\) is false.<br/>3. Since \(1 + \sqrt{2} &gt; 2\), we have \((1 + \sqrt{2})^n &gt; 2^n\). For \(n = 11\), \((1 + \sqrt{2})^{11} &gt; 2048 &gt; 2024\), so \(T_2 \cap (2024, \infty) \neq \phi\) is true.<br/>4. Let \(z = \cos(\pi(a + b\sqrt{2})) + i\sin(\pi(a + b\sqrt{2}))\). If \(b = 0\), then \(z = \cos(\pi a) + i\sin(\pi a) = (-1)^a \in \mathbb{Z}\). Conversely, if \(z \in \mathbb{Z}\), since \(|z| = 1\), we must have \(z \in \{-1, 1\}\), so \(\sin(\pi(a + b\sqrt{2})) = 0\). This implies \(a + b\sqrt{2} = k\) for some \(k \in \mathbb{Z}\), so \(b\sqrt{2} = k - a \in \mathbb{Z}\). Because \(\sqrt{2}\) is irrational and \(b \in \mathbb{Z}\), this forces \(b = 0\). Thus the biconditional statement is true.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Evaluating all four statements shows that \(\mathbb{Z} \cup T_1 \cup T_2 \subset S\), \(T_2 \cap (2024, \infty) \neq \phi\), and the complex exponential integer condition holding if and only if \(b = 0\) are true, while \(T_1 \cap (0, \frac{1}{2024}) = \phi\) is false.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\mathbb{Z}\bigcup T_1\bigcup T_2\subset S\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(T_{1} \cap \left(0, \frac{1}{2024}\right) = \phi\), where \(\phi\) denotes the empty set.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(T_{2} \cap (2024, \infty) \neq \phi\)</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>For any given \(a, b \in \mathbb{Z}\), \(\cos\left(\pi(a + b\sqrt{2})\right) + i\sin\left(\pi(a + b\sqrt{2})\right) \in \mathbb{Z}\) if and only if \(b = 0\), where \(i = \sqrt{-1}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q06 - Positive definite quadratic forms and linear systems</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}^2\) denote \(\mathbb{R} \times \mathbb{R}\). Let</p><p>\[S = \{(a, b, c) : a, b, c \in \mathbb{R} \text{ and } ax^2 + 2bxy + cy^2 &gt; 0 \text{ for all } (x, y) \in \mathbb{R}^2 - \{(0, 0)\}\}.\]</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The set \(S\) consists of all triples \((a, b, c) \in \mathbb{R}^3\) such that the quadratic form \(Q(x, y) = ax^2 + 2bxy + cy^2\) is strictly positive for all \((x, y) \neq (0, 0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Setting \((x, y) = (1, 0)\) gives \(a &gt; 0\), and setting \((x, y) = (0, 1)\) gives \(c &gt; 0\). Completing the square in \(x\) (since \(a &gt; 0\)) gives \(Q(x, y) = a\left(x + \frac{b}{a}y\right)^2 + \frac{ac - b^2}{a}y^2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A real binary quadratic form \(ax^2 + 2bxy + cy^2\) is positive definite (i.e., \((a, b, c) \in S\)) if and only if \(a &gt; 0\) and \(ac - b^2 &gt; 0\) (which also implies \(c &gt; 0\)). A \(2 \times 2\) system of linear equations has a unique solution if and only if the determinant of its coefficient matrix is nonzero.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(\left(2, \frac{7}{2}, 6\right)\), we have \(ac - b^2 = 2(6) - \left(\frac{7}{2}\right)^2 = 12 - \frac{49}{4} = -\frac{1}{4} &lt; 0\). Thus \(\left(2, \frac{7}{2}, 6\right) \notin S\), so that membership claim is false.<br/>2. If \(\left(3, b, \frac{1}{12}\right) \in S\), then \(a = 3 &gt; 0\) and \(ac - b^2 = 3\left(\frac{1}{12}\right) - b^2 &gt; 0 \implies b^2 &lt; \frac{1}{4} \implies |b| &lt; \frac{1}{2} \implies |2b| &lt; 1\). Thus this implication is true.<br/>3. For any \((a, b, c) \in S\), the system \(ax + by = 1\), \(bx + cy = -1\) has coefficient determinant \(\Delta_1 = ac - b^2 &gt; 0 \neq 0\). Hence it has a unique solution. This statement is true.<br/>4. For any \((a, b, c) \in S\), the homogeneous system \((a + 1)x + by = 0\), \(bx + (c + 1)y = 0\) has coefficient determinant \(\Delta_2 = (a + 1)(c + 1) - b^2 = (ac - b^2) + a + c + 1\). Since \(ac - b^2 &gt; 0\), \(a &gt; 0\), and \(c &gt; 0\), we have \(\Delta_2 &gt; 1 &gt; 0 \neq 0\). Hence the system has a unique solution (namely \(x = 0, y = 0\)). This statement is true.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the determinant conditions confirms that the bound \(|2b| &lt; 1\) for \(\left(3, b, \frac{1}{12}\right) \in S\) and the unique-solution properties of both linear systems for any \((a, b, c) \in S\) are true, whereas \(\left(2, \frac{7}{2}, 6\right) \in S\) is false.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\left(2, \frac{7}{2}, 6\right) \in S\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(\left(3, b, \frac{1}{12}\right) \in S\), then \(|2b| &lt; 1\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For any given \((a, b, c) \in S\), the system of linear equations \(ax + by = 1\), \(bx + cy = -1\) has a unique solution.</p>]]></text></answer>
+    <answer fraction="33.33334" format="html"><text><![CDATA[<p>For any given \((a, b, c) \in S\), the system of linear equations \((a + 1)x + by = 0\), \(bx + (c + 1)y = 0\) has a unique solution.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION2_Q07 - Parallel planes and polygons in 3D space</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}^3\) denote the three-dimensional space. Take two points \(P = (1, 2, 3)\) and \(Q = (4, 2, 7)\). Let \(\text{dist}(X, Y)\) denote the distance between two points \(X\) and \(Y\) in \(\mathbb{R}^3\). Let</p><p>\[S = \left\{X \in \mathbb{R}^3 : (\text{dist}(X, P))^2 - (\text{dist}(X, Q))^2 = 50\right\} \text{ and}\]</p><p>\[T = \left\{Y \in \mathbb{R}^3 : (\text{dist}(Y, Q))^2 - (\text{dist}(Y, P))^2 = 50\right\}.\]</p><p>Then which of the following statements is (are) TRUE?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Points \(P = (1, 2, 3)\) and \(Q = (4, 2, 7)\) are in \(\mathbb{R}^3\). Sets \(S\) and \(T\) are defined by \((\text{dist}(X, P))^2 - (\text{dist}(X, Q))^2 = 50\) and \((\text{dist}(Y, Q))^2 - (\text{dist}(Y, P))^2 = 50\), respectively.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let a general point be \((x, y, z) \in \mathbb{R}^3\), using the standard Euclidean distance \((\text{dist}(X, P))^2 = (x - 1)^2 + (y - 2)^2 + (z - 3)^2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The distance between two parallel planes \(Ax + By + Cz = D_1\) and \(Ax + By + Cz = D_2\) is \(d = \frac{|D_1 - D_2|}{\sqrt{A^2 + B^2 + C^2}}\). Every plane in \(\mathbb{R}^3\) is convex and contains triangles of any positive area.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute \((\text{dist}(X, P))^2 - (\text{dist}(X, Q))^2\):<br/>\[((x - 1)^2 + (y - 2)^2 + (z - 3)^2) - ((x - 4)^2 + (y - 2)^2 + (z - 7)^2) = (6x - 15) + (8z - 40) = 6x + 8z - 55\]<br/>Thus \(S\) is the plane \(6x + 8z = 105\), and \(T\) is the plane \(-(6x + 8z - 55) = 50 \implies 6x + 8z = 5\).<br/>These are two parallel planes separated by distance:<br/>\[d = \frac{|105 - 5|}{\sqrt{6^2 + 8^2}} = \frac{100}{10} = 10\]<br/>1. Since \(S\) is a plane, it contains triangles of any positive area, including area \(1\). This statement is true.<br/>2. Since \(T\) is a plane (hence convex), for any two distinct points \(L, M \in T\), the entire line segment \(LM\) lies in \(T\). This statement is true.<br/>3. Taking a segment \(AB\) of length \(14\) in \(S\) and translating it by the vector of length \(10\) perpendicular to both planes to \(CD\) in \(T\) produces a rectangle \(ABCD\) with side lengths \(14\) and \(10\), hence perimeter \(2(14 + 10) = 48\). Translating or rotating \(AB\) in \(S\) gives infinitely many such rectangles. This statement is true.<br/>4. A square of perimeter \(48\) has side length \(12\). Since the distance between the parallel planes \(S\) and \(T\) is \(10 &lt; 12\), we can choose a vector \(\vec{u} = (0, 1, 0)\) parallel to \(S\) and a vector \(\vec{v}\) from \(S\) to \(T\) in the \(xz\)-plane of length \(12\) (with component \(10\) normal to \(S\) and \(\sqrt{12^2 - 10^2} = \sqrt{44}\) parallel to \(S\)). Since \(\vec{u} \perp \vec{v}\) and \(|\vec{u}| = 1\), taking \(A \in S\), \(B = A + 12\vec{u} \in S\), \(D = A + \vec{v} \in T\), and \(C = B + \vec{v} \in T\) yields a square of side \(12\) and perimeter \(48\). This statement is true.</p><p><strong>Step 5: Check and Final Answer</strong><br/>All four geometric statements hold for the parallel planes \(6x + 8z = 105\) and \(6x + 8z = 5\) separated by distance \(10\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There is a triangle whose area is 1 and all of whose vertices are from \(S\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There are two distinct points \(L\) and \(M\) in \(T\) such that each point on the line segment \(LM\) is also in \(T\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There are infinitely many rectangles of perimeter 48, two of whose vertices are from \(S\) and the other two vertices are from \(T\).</p>]]></text></answer>
+    <answer fraction="25" format="html"><text><![CDATA[<p>There is a square of perimeter 48, two of whose vertices are from \(S\) and the other two vertices are from \(T\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q08 - System of linear equations with logarithms</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a = 3\sqrt{2}\) and \(b = \frac{1}{5^{1/6}\sqrt{6}}\). If \(x, y \in \mathbb{R}\) are such that</p><p>\[3x + 2y = \log_a (18)^{\frac{5}{4}} \quad \text{and}\]</p><p>\[2x - y = \log_b (\sqrt{1080}),\]</p><p>then \(4x + 5y\) is equal to ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(a = 3\sqrt{2}\), \(b = \frac{1}{5^{1/6}\sqrt{6}}\), \(3x + 2y = \log_a (18)^{5/4}\), and \(2x - y = \log_b (\sqrt{1080})\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both bases \(a &gt; 1\) and \(0 &lt; b &lt; 1\) are positive and not equal to \(1\), so both logarithms are well-defined real numbers.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the logarithm power rule \(\log_{u^p}(u^q) = \frac{q}{p}\) for \(u &gt; 0, u \neq 1\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, express \(a\) in terms of \(18\):<br/>\[a = 3\sqrt{2} = \sqrt{9 \cdot 2} = 18^{1/2}\]<br/>Therefore:<br/>\[3x + 2y = \log_{18^{1/2}} (18^{5/4}) = \frac{5/4}{1/2} = \frac{5}{2}\]<br/>Next, express \(b\) in terms of \(1080\):<br/>\[1080 = 5 \cdot 216 = 5 \cdot 6^3 \implies b = \frac{1}{5^{1/6} 6^{3/6}} = (5 \cdot 6^3)^{-1/6} = 1080^{-1/6}\]<br/>Since \(\sqrt{1080} = 1080^{1/2}\):<br/>\[2x - y = \log_{1080^{-1/6}} (1080^{1/2}) = \frac{1/2}{-1/6} = -3\]<br/>From \(2x - y = -3\), we get \(y = 2x + 3\). Substituting into \(3x + 2y = \frac{5}{2}\):<br/>\[3x + 2(2x + 3) = \frac{5}{2} \implies 7x + 6 = \frac{5}{2} \implies 7x = -\frac{7}{2} \implies x = -\frac{1}{2}\]<br/>Then \(y = 2\left(-\frac{1}{2}\right) + 3 = 2\).<br/>Finally:<br/>\[4x + 5y = 4\left(-\frac{1}{2}\right) + 5(2) = -2 + 10 = 8\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(x = -\frac{1}{2}\) and \(y = 2\): \(3(-\frac{1}{2}) + 2(2) = \frac{5}{2}\) and \(2(-\frac{1}{2}) - 2 = -3\), both satisfied. Thus \(4x + 5y = 8\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q09 - Sum of squared moduli of quartic roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f(x) = x^4 + ax^3 + bx^2 + c\) be a polynomial with real coefficients such that \(f(1) = -9\). Suppose that \(i\sqrt{3}\) is a root of the equation \(4x^3 + 3ax^2 + 2bx = 0\), where \(i = \sqrt{-1}\). If \(\alpha_1, \alpha_2, \alpha_3\), and \(\alpha_4\) are all the roots of the equation \(f(x) = 0\), then \(|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2\) is equal to ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The polynomial is \(f(x) = x^4 + ax^3 + bx^2 + c\) with \(a, b, c \in \mathbb{R}\), \(f(1) = -9\), and \(x = i\sqrt{3}\) is a root of \(4x^3 + 3ax^2 + 2bx = 0\). The four roots of \(f(x) = 0\) are \(\alpha_1, \alpha_2, \alpha_3, \alpha_4\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(a, b \in \mathbb{R}\), substituting \(x = i\sqrt{3}\) into \(4x^3 + 3ax^2 + 2bx = 0\) allows us to equate the real and imaginary parts separately to zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>A complex number \(u + iv = 0\) with \(u, v \in \mathbb{R}\) if and only if \(u = 0\) and \(v = 0\). For any complex number \(z\), \(|z|^2 = z\bar{z}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = i\sqrt{3}\) into \(4x^3 + 3ax^2 + 2bx = 0\):<br/>\[4(i\sqrt{3})^3 + 3a(i\sqrt{3})^2 + 2b(i\sqrt{3}) = 0\]<br/>Since \((i\sqrt{3})^2 = -3\) and \((i\sqrt{3})^3 = -3i\sqrt{3}\):<br/>\[-9a + i\sqrt{3}(2b - 12) = 0\]<br/>Equating real and imaginary parts to zero gives \(-9a = 0 \implies a = 0\) and \(2b - 12 = 0 \implies b = 6\).<br/>Using \(f(1) = -9\):<br/>\[1 + a + b + c = -9 \implies 1 + 0 + 6 + c = -9 \implies c = -16\]<br/>Thus \(f(x) = x^4 + 6x^2 - 16 = (x^2 + 8)(x^2 - 2)\).<br/>The roots of \(f(x) = 0\) are \(\alpha_1 = \sqrt{2}\), \(\alpha_2 = -\sqrt{2}\), \(\alpha_3 = i\sqrt{8}\), and \(\alpha_4 = -i\sqrt{8}\).<br/>Summing the squares of their moduli:<br/>\[|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2 = 2 + 2 + 8 + 8 = 20\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking \(f(1) = 1 + 6 - 16 = -9\), and \(f'(i\sqrt{3}) = 4(-3i\sqrt{3}) + 12(i\sqrt{3}) = 0\). Therefore, \(|\alpha_1|^2 + |\alpha_2|^2 + |\alpha_3|^2 + |\alpha_4|^2 = 20\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>20</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q10 - Counting binary matrices with unit determinant</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(S = \left\{A = \begin{pmatrix} 0 &amp; 1 &amp; c \\ 1 &amp; a &amp; d \\ 1 &amp; b &amp; e \end{pmatrix} : a, b, c, d, e \in \{0, 1\} \text{ and } |A| \in \{-1, 1\}\right\}\), where \(|A|\) denotes the determinant of \(A\). Then the number of elements in \(S\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Each matrix \(A \in S\) has entries determined by five parameters \(a, b, c, d, e \in \{0, 1\}\), and its determinant satisfies \(|A| \in \{-1, 1\}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Each of \(a, b, c, d, e\) independently takes values in \(\{0, 1\}\), so there are \(2^5 = 32\) possible matrices in total before applying the determinant condition.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Expanding the determinant of a \(3 \times 3\) matrix along the first row:<br/>\[|A| = 0 - 1(e - d) + c(b - a) = (d - e) + c(b - a)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>We count the tuples \((a, b, c, d, e) \in \{0, 1\}^5\) such that \((d - e) + c(b - a) \in \{-1, 1\}\).<br/>Case 1: \(c = 0\).<br/>Then \(|A| = d - e\). We need \(d - e \in \{-1, 1\}\), which occurs when \((d, e) \in \{(1, 0), (0, 1)\}\) (\(2\) choices). Since \(a, b \in \{0, 1\}\) are unrestricted (\(2 \times 2 = 4\) choices), this case gives \(4 \times 2 = 8\) matrices.<br/>Case 2: \(c = 1\).<br/>Then \(|A| = (d - e) + (b - a)\). Note that \(d - e \in \{-1, 0, 1\}\) and \(b - a \in \{-1, 0, 1\}\). Their sum is in \(\{-1, 1\}\) if and only if one of \((d - e)\) and \((b - a)\) is \(0\) and the other is in \(\{-1, 1\}\):<br/>- If \(d - e = 0\) (\(2\) choices: \((0,0), (1,1)\)) and \(b - a \in \{-1, 1\}\) (\(2\) choices: \((0,1), (1,0)\)), we get \(2 \times 2 = 4\) matrices.<br/>- If \(d - e \in \{-1, 1\}\) (\(2\) choices) and \(b - a = 0\) (\(2\) choices), we get \(2 \times 2 = 4\) matrices.<br/>Thus Case 2 gives \(4 + 4 = 8\) matrices.<br/>Adding both cases gives \(8 + 8 = 16\) matrices.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that for any \((a, b, c, d, e)\), \((d - e) + c(b - a) \in \{-2, -1, 0, 1, 2\}\) and is odd if and only if \(d - e\) and \(c(b - a)\) have opposite parity, which yields exactly \(8 + 8 = 16\) out of \(32\) matrices. Therefore, the number of elements in \(S\) is \(16\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>16</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2024_SECTION3_Q11 - Counting restricted partitions of nine students</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A group of 9 students, \(s_1, s_2, \ldots, s_9\), is to be divided to form three teams \(X, Y\), and \(Z\) of sizes 2, 3, and 4, respectively. Suppose that \(s_1\) cannot be selected for the team \(X\), and \(s_2\) cannot be selected for the team \(Y\). Then the number of ways to form such teams, is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are \(9\) distinct students \(s_1, s_2, \dots, s_9\) to be partitioned into three labeled teams \(X, Y, Z\) of sizes \(2, 3, 4\), respectively, subject to \(s_1 \notin X\) and \(s_2 \notin Y\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Teams \(X, Y, Z\) are distinct (labeled), and the order of students within each team does not matter.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of ways to partition \(n\) distinct objects into labeled groups of sizes \(n_1, n_2, n_3\) (with \(n_1 + n_2 + n_3 = n\)) is \(\frac{n!}{n_1!\,n_2!\,n_3!}\). By the Principle of Inclusion–Exclusion:<br/>\[|A^c \cap B^c| = |U| - |A| - |B| + |A \cap B|\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(U\) be the set of all partitions without restrictions, \(A\) be the set of partitions with \(s_1 \in X\), and \(B\) be the set of partitions with \(s_2 \in Y\).<br/>1. Total unrestricted ways:<br/>\[|U| = \frac{9!}{2!\,3!\,4!} = \frac{362880}{2 \cdot 6 \cdot 24} = 1260\]<br/>2. Ways with \(s_1 \in X\) (assign \(s_1\) to \(X\), leaving \(8\) students to fill sizes \(1, 3, 4\)):<br/>\[|A| = \frac{8!}{1!\,3!\,4!} = \frac{40320}{1 \cdot 6 \cdot 24} = 280\]<br/>3. Ways with \(s_2 \in Y\) (assign \(s_2\) to \(Y\), leaving \(8\) students to fill sizes \(2, 2, 4\)):<br/>\[|B| = \frac{8!}{2!\,2!\,4!} = \frac{40320}{2 \cdot 2 \cdot 24} = 420\]<br/>4. Ways with both \(s_1 \in X\) and \(s_2 \in Y\) (leaving \(7\) students to fill sizes \(1, 2, 4\)):<br/>\[|A \cap B| = \frac{7!}{1!\,2!\,4!} = \frac{5040}{1 \cdot 2 \cdot 24} = 105\]<br/>By Inclusion–Exclusion:<br/>\[|A^c \cap B^c| = 1260 - 280 - 420 + 105 = 665\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, directly: \(s_1\) can be in \(Y\) or \(Z\). If \(s_1 \in Y\) and \(s_2 \in X\): \(\binom{7}{1}\binom{6}{2} = 105\); if \(s_1 \in Y\) and \(s_2 \in Z\): \(\binom{7}{2}\binom{5}{2} = 210\); if \(s_1 \in Z\) and \(s_2 \in X\): \(\binom{7}{1}\binom{6}{3} = 140\); if \(s_1 \in Z\) and \(s_2 \in Z\): \(\binom{7}{2}\binom{5}{3} = 210\). Total: \(105 + 210 + 140 + 210 = 665\). Therefore, the number of ways is \(665\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>665</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

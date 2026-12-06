@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q01 - Complex plane transformations of a moving particle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle \(P\) starts from the point \(z_0 = 1 + 2i\), where \(i = \sqrt{-1}\). It moves first horizontally away from origin by \(5\) units and then vertically away from origin by \(3\) units to reach a point \(z_1\). From \(z_1\) the particle moves \(\sqrt{2}\) units in the direction of the vector \(\hat{i} + \hat{j}\) and then it moves through an angle \(\frac{\pi}{2}\) in anticlockwise direction on a circle with centre at origin, to reach a point \(z_2\). The point \(z_2\) is given by</p>
+<hr/>
+<p>एक कण \(P\) बिंदु \(z_0 = 1 + 2i\) से प्रारंभ होता है, जहाँ \(i = \sqrt{-1}\) है। यह पहले मूल बिंदु से दूर क्षैतिज रूप से \(5\) इकाई और फिर मूल बिंदु से दूर ऊर्ध्वाधर रूप से \(3\) इकाई चलकर बिंदु \(z_1\) पर पहुँचता है। \(z_1\) से कण सदिश \(\hat{i} + \hat{j}\) की दिशा में \(\sqrt{2}\) इकाई चलता है और फिर मूल बिंदु पर केंद्र वाले एक वृत्त पर वामावर्त दिशा में \(\frac{\pi}{2}\) कोण से घूमकर बिंदु \(z_2\) पर पहुँचता है। बिंदु \(z_2\) किसके द्वारा दिया जाता है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial position of particle \(P\) is \(z_0 = 1 + 2i\). First, it moves horizontally away from the origin by \(5\) units and vertically away from the origin by \(3\) units to reach \(z_1\). Next, it moves \(\sqrt{2}\) units along \(\hat{i} + \hat{j}\), and finally rotates anticlockwise by \(\frac{\pi}{2}\) about the origin to reach \(z_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the Argand plane, the point \(z_0 = 1 + 2i\) lies in the first quadrant (\(x = 1 &gt; 0, y = 2 &gt; 0\)). Moving horizontally away from the origin increases the real part, and moving vertically away from the origin increases the imaginary part. Anticlockwise rotation by angle \(\theta\) about the origin corresponds to multiplication by \(e^{i\theta}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Unit vector along \(\hat{i} + \hat{j}\) is \(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\), which corresponds to the complex number \(\frac{1 + i}{\sqrt{2}}\).<br/>2. Anticlockwise rotation by \(\frac{\pi}{2}\) about the origin multiplies the complex number by \(e^{i\pi/2} = i\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Adding \(5\) to the real part and \(3\) to the imaginary part of \(z_0 = 1 + 2i\):<br/>\[z_1 = (1 + 5) + (2 + 3)i = 6 + 5i\]<br/>Next, the displacement of \(\sqrt{2}\) units in the direction of \(\hat{i} + \hat{j}\) is:<br/>\[\Delta z = \sqrt{2} \left(\frac{1 + i}{\sqrt{2}}\right) = 1 + i\]<br/>So the intermediate position is:<br/>\[z_1' = z_1 + \Delta z = (6 + 5i) + (1 + i) = 7 + 6i\]<br/>Finally, rotating \(z_1'\) anticlockwise by \(\frac{\pi}{2}\) about the origin gives:<br/>\[z_2 = i(7 + 6i) = 7i + 6i^2 = -6 + 7i\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The modulus of \(z_1'\) is \(\sqrt{7^2 + 6^2} = \sqrt{85}\), and the modulus of \(z_2 = -6 + 7i\) is \(\sqrt{(-6)^2 + 7^2} = \sqrt{85}\), confirming a pure rotation about the origin. Also, \(z_2\) lies in the second quadrant as expected after a \(\frac{\pi}{2}\) anticlockwise rotation from the first quadrant. Therefore, \(z_2 = -6 + 7i\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>कण \(P\) की प्रारंभिक स्थिति \(z_0 = 1 + 2i\) है। पहले यह मूल बिंदु से दूर क्षैतिज रूप से \(5\) इकाई और ऊर्ध्वाधर रूप से \(3\) इकाई चलकर \(z_1\) पर पहुँचता है। इसके बाद, यह \(\hat{i} + \hat{j}\) की दिशा में \(\sqrt{2}\) इकाई चलता है, और अंत में मूल बिंदु के परितः वामावर्त दिशा में \(\frac{\pi}{2}\) कोण से घूमकर \(z_2\) पर पहुँचता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>आर्गंड समतल में बिंदु \(z_0 = 1 + 2i\) प्रथम चतुर्थांश (\(x = 1 &gt; 0, y = 2 &gt; 0\)) में स्थित है। मूल बिंदु से दूर क्षैतिज रूप से चलने पर वास्तविक भाग बढ़ता है, और मूल बिंदु से दूर ऊर्ध्वाधर रूप से चलने पर काल्पनिक भाग बढ़ता है। मूल बिंदु के परितः \(\theta\) कोण से वामावर्त घूर्णन \(e^{i\theta}\) से गुणा करने के संगत होता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\hat{i} + \hat{j}\) की दिशा में इकाई सदिश \(\frac{\hat{i} + \hat{j}}{\sqrt{2}}\) है, जो समिश्र संख्या \(\frac{1 + i}{\sqrt{2}}\) के संगत है।<br/>2. मूल बिंदु के परितः \(\frac{\pi}{2}\) का वामावर्त घूर्णन समिश्र संख्या को \(e^{i\pi/2} = i\) से गुणा करता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(z_0 = 1 + 2i\) के वास्तविक भाग में \(5\) और काल्पनिक भाग में \(3\) जोड़ने पर:<br/>\[z_1 = (1 + 5) + (2 + 3)i = 6 + 5i\]<br/>अगला, \(\hat{i} + \hat{j}\) की दिशा में \(\sqrt{2}\) इकाई का विस्थापन है:<br/>\[\Delta z = \sqrt{2} \left(\frac{1 + i}{\sqrt{2}}\right) = 1 + i\]<br/>अतः मध्यवर्ती स्थिति है:<br/>\[z_1' = z_1 + \Delta z = (6 + 5i) + (1 + i) = 7 + 6i\]<br/>अंत में, \(z_1'\) को मूल बिंदु के परितः वामावर्त दिशा में \(\frac{\pi}{2}\) घुमाने पर प्राप्त होता है:<br/>\[z_2 = i(7 + 6i) = 7i + 6i^2 = -6 + 7i\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(z_1'\) का मापांक \(\sqrt{7^2 + 6^2} = \sqrt{85}\) है और \(z_2 = -6 + 7i\) का मापांक \(\sqrt{(-6)^2 + 7^2} = \sqrt{85}\) है, जो मूल बिंदु के परितः शुद्ध घूर्णन की पुष्टि करता है। साथ ही, प्रथम चतुर्थांश से \(\frac{\pi}{2}\) वामावर्त घूर्णन के बाद \(z_2\) द्वितीय चतुर्थांश में स्थित है। अतः \(z_2 = -6 + 7i\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(6 + 7i\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-7 + 6i\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(7 + 6i\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-6 + 7i\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q02 - Parity and monotonicity of inverse tangent function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let the function \(g: (-\infty, \infty) \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) be given by \(g(u) = 2\tan^{-1}(e^u) - \frac{\pi}{2}\). Then, \(g\) is</p>
+<hr/>
+<p>मान लीजिए फलन \(g: (-\infty, \infty) \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(g(u) = 2\tan^{-1}(e^u) - \frac{\pi}{2}\) द्वारा दिया गया है। तब, \(g\) है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The function \(g: (-\infty, \infty) \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) is defined by \(g(u) = 2\tan^{-1}(e^u) - \frac{\pi}{2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The domain \((-\infty, \infty)\) is symmetric about \(0\). A function \(g\) is even if \(g(-u) = g(u)\) and odd if \(g(-u) = -g(u)\). A differentiable function on an interval is strictly increasing if \(g'(u) &gt; 0\) throughout the interval.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For \(x &gt; 0\), \(\tan^{-1}\left(\frac{1}{x}\right) = \cot^{-1}(x) = \frac{\pi}{2} - \tan^{-1}(x)\).<br/>2. \(\frac{d}{du}\tan^{-1}(e^u) = \frac{e^u}{1 + e^{2u}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, check the parity of \(g(u)\) by evaluating \(g(-u)\):<br/>\[g(-u) = 2\tan^{-1}(e^{-u}) - \frac{\pi}{2} = 2\tan^{-1}\left(\frac{1}{e^u}\right) - \frac{\pi}{2}\]<br/>Since \(e^u &gt; 0\) for all \(u \in (-\infty, \infty)\):<br/>\[g(-u) = 2\left(\frac{\pi}{2} - \tan^{-1}(e^u)\right) - \frac{\pi}{2} = \pi - 2\tan^{-1}(e^u) - \frac{\pi}{2} = -\left(2\tan^{-1}(e^u) - \frac{\pi}{2}\right) = -g(u)\]<br/>Thus, \(g\) is an odd function.<br/>Next, differentiate \(g(u)\) with respect to \(u\):<br/>\[g'(u) = \frac{2e^u}{1 + e^{2u}}\]<br/>Since \(e^u &gt; 0\) and \(1 + e^{2u} &gt; 0\) for all \(u \in (-\infty, \infty)\), we have \(g'(u) &gt; 0\) for all \(u \in (-\infty, \infty)\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(u = 0\), \(g(0) = 2\tan^{-1}(1) - \frac{\pi}{2} = 0\), which is consistent with \(g\) being odd. As \(u \to \infty\), \(g(u) \to \frac{\pi}{2}\), and as \(u \to -\infty\), \(g(u) \to -\frac{\pi}{2}\). Hence, \(g\) is odd and strictly increasing in \((-\infty, \infty)\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>फलन \(g: (-\infty, \infty) \to \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\), \(g(u) = 2\tan^{-1}(e^u) - \frac{\pi}{2}\) द्वारा परिभाषित है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>प्रांत \((-\infty, \infty)\), \(0\) के सापेक्ष सममित है। कोई फलन \(g\) सम होता है यदि \(g(-u) = g(u)\) और विषम होता है यदि \(g(-u) = -g(u)\)। किसी अंतराल पर एक अवकलनीय फलन निरंतर वर्धमान होता है यदि पूरे अंतराल में \(g'(u) &gt; 0\) हो।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x &gt; 0\) के लिए, \(\tan^{-1}\left(\frac{1}{x}\right) = \cot^{-1}(x) = \frac{\pi}{2} - \tan^{-1}(x)\)<br/>2. \(\frac{d}{du}\tan^{-1}(e^u) = \frac{e^u}{1 + e^{2u}}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सबसे पहले, \(g(-u)\) का मान ज्ञात करके \(g(u)\) की सम-विषम प्रकृति की जाँच करते हैं:<br/>\[g(-u) = 2\tan^{-1}(e^{-u}) - \frac{\pi}{2} = 2\tan^{-1}\left(\frac{1}{e^u}\right) - \frac{\pi}{2}\]<br/>चूँकि सभी \(u \in (-\infty, \infty)\) के लिए \(e^u &gt; 0\) है:<br/>\[g(-u) = 2\left(\frac{\pi}{2} - \tan^{-1}(e^u)\right) - \frac{\pi}{2} = \pi - 2\tan^{-1}(e^u) - \frac{\pi}{2} = -\left(2\tan^{-1}(e^u) - \frac{\pi}{2}\right) = -g(u)\]<br/>अतः \(g\) एक विषम फलन है।<br/>अब, \(u\) के सापेक्ष \(g(u)\) का अवकलन करने पर:<br/>\[g'(u) = \frac{2e^u}{1 + e^{2u}}\]<br/>चूँकि सभी \(u \in (-\infty, \infty)\) के लिए \(e^u &gt; 0\) और \(1 + e^{2u} &gt; 0\) है, इसलिए सभी \(u \in (-\infty, \infty)\) के लिए \(g'(u) &gt; 0\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(u = 0\) पर, \(g(0) = 2\tan^{-1}(1) - \frac{\pi}{2} = 0\), जो \(g\) के विषम होने के अनुरूप है। जैसे-जैसे \(u \to \infty\), \(g(u) \to \frac{\pi}{2}\), और जैसे-जैसे \(u \to -\infty\), \(g(u) \to -\frac{\pi}{2}\)। अतः \(g\) विषम है और \((-\infty, \infty)\) में निरंतर वर्धमान है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>even and is strictly increasing in \((0,\infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>odd and is strictly decreasing in \((-\infty, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>odd and is strictly increasing in \((-\infty, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>neither even nor odd, but is strictly increasing in \((-\infty, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q03 - Area of triangle formed by hyperbola vertex, focus, and latus rectum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a branch of the hyperbola</p>
+\[x^2 - 2y^2 - 2\sqrt{2}x - 4\sqrt{2}y - 6 = 0\]
+<p>with vertex at the point \(A\). Let \(B\) be one of the end points of its latus rectum. If \(C\) is the focus of the hyperbola nearest to the point \(A\), then the area of the triangle \(ABC\) is</p>
+<hr/>
+<p>अतिपरवलय</p>
+\[x^2 - 2y^2 - 2\sqrt{2}x - 4\sqrt{2}y - 6 = 0\]
+<p>की एक शाखा पर विचार कीजिए जिसका शीर्ष बिंदु \(A\) पर है। मान लीजिए \(B\) इसके नाभिलंब के अंत्य बिंदुओं में से एक है। यदि \(C\) बिंदु \(A\) के निकटतम अतिपरवलय की नाभि है, तो त्रिभुज \(ABC\) का क्षेत्रफल है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The equation of the hyperbola is \(x^2 - 2y^2 - 2\sqrt{2}x - 4\sqrt{2}y - 6 = 0\). On one branch of this hyperbola, \(A\) is the vertex, \(C\) is the focus nearest to \(A\), and \(B\) is an end point of its latus rectum.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The latus rectum through focus \(C\) is perpendicular to the transverse axis \(AC\), so \(\triangle ABC\) is right-angled at \(C\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Standard horizontal hyperbola: \(\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1\).<br/>2. Eccentricity: \(e = \sqrt{1 + \frac{b^2}{a^2}}\).<br/>3. Distance between a vertex and its nearest focus is \(AC = ae - a = a(e - 1)\).<br/>4. Semi-latus rectum is \(BC = \frac{b^2}{a}\).<br/>5. Area of right triangle \(ABC\) is \(\frac{1}{2} \times AC \times BC\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Complete the squares in the given equation:<br/>\[(x^2 - 2\sqrt{2}x + 2) - 2(y^2 + 2\sqrt{2}y + 2) - 6 - 2 + 4 = 0\]<br/>\[(x - \sqrt{2})^2 - 2(y + \sqrt{2})^2 = 4\]<br/>Dividing by \(4\):<br/>\[\frac{(x - \sqrt{2})^2}{4} - \frac{(y + \sqrt{2})^2}{2} = 1\]<br/>Thus, \(a^2 = 4 \implies a = 2\) and \(b^2 = 2\).<br/>The eccentricity is:<br/>\[e = \sqrt{1 + \frac{2}{4}} = \sqrt{\frac{3}{2}}\]<br/>Therefore, the lengths of the legs of \(\triangle ABC\) are:<br/>\[AC = a(e - 1) = 2\left(\sqrt{\frac{3}{2}} - 1\right)\]<br/>\[BC = \frac{b^2}{a} = \frac{2}{2} = 1\]<br/>The area of \(\triangle ABC\) is:<br/>\[\text{Area} = \frac{1}{2} \times 2\left(\sqrt{\frac{3}{2}} - 1\right) \times 1 = \sqrt{\frac{3}{2}} - 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(e = \sqrt{\frac{3}{2}} &gt; 1\), the area \(\sqrt{\frac{3}{2}} - 1 &gt; 0\) is positive and geometrically valid. Hence, the area of triangle \(ABC\) is \(\sqrt{\frac{3}{2}} - 1\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>अतिपरवलय का समीकरण \(x^2 - 2y^2 - 2\sqrt{2}x - 4\sqrt{2}y - 6 = 0\) है। इस अतिपरवलय की एक शाखा पर, \(A\) शीर्ष है, \(C\) बिंदु \(A\) के निकटतम नाभि है, और \(B\) इसके नाभिलंब का एक अंत्य बिंदु है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>नाभि \(C\) से गुजरने वाला नाभिलंब अनुप्रस्थ अक्ष \(AC\) के लंबवत होता है, इसलिए \(\triangle ABC\) बिंदु \(C\) पर समकोण है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. मानक क्षैतिज अतिपरवलय: \(\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1\)<br/>2. उत्केंद्रता: \(e = \sqrt{1 + \frac{b^2}{a^2}}\)<br/>3. शीर्ष और उसकी निकटतम नाभि के बीच की दूरी \(AC = ae - a = a(e - 1)\) है।<br/>4. अर्ध-नाभिलंब \(BC = \frac{b^2}{a}\) है।<br/>5. समकोण त्रिभुज \(ABC\) का क्षेत्रफल \(\frac{1}{2} \times AC \times BC\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दिए गए समीकरण में पूर्ण वर्ग बनाने पर:<br/>\[(x^2 - 2\sqrt{2}x + 2) - 2(y^2 + 2\sqrt{2}y + 2) - 6 - 2 + 4 = 0\]<br/>\[(x - \sqrt{2})^2 - 2(y + \sqrt{2})^2 = 4\]<br/>\(4\) से भाग देने पर:<br/>\[\frac{(x - \sqrt{2})^2}{4} - \frac{(y + \sqrt{2})^2}{2} = 1\]<br/>इस प्रकार, \(a^2 = 4 \implies a = 2\) और \(b^2 = 2\) है।<br/>उत्केंद्रता है:<br/>\[e = \sqrt{1 + \frac{2}{4}} = \sqrt{\frac{3}{2}}\]<br/>अतः \(\triangle ABC\) की लंब भुजाओं की लंबाइयाँ हैं:<br/>\[AC = a(e - 1) = 2\left(\sqrt{\frac{3}{2}} - 1\right)\]<br/>\[BC = \frac{b^2}{a} = \frac{2}{2} = 1\]<br/>\(\triangle ABC\) का क्षेत्रफल है:<br/>\[\text{क्षेत्रफल} = \frac{1}{2} \times 2\left(\sqrt{\frac{3}{2}} - 1\right) \times 1 = \sqrt{\frac{3}{2}} - 1\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(e = \sqrt{\frac{3}{2}} &gt; 1\) है, क्षेत्रफल \(\sqrt{\frac{3}{2}} - 1 &gt; 0\) धनात्मक और ज्यामितीय रूप से मान्य है। अतः त्रिभुज \(ABC\) का क्षेत्रफल \(\sqrt{\frac{3}{2}} - 1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 - \sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{3}{2}} - 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(1 + \sqrt{\frac{2}{3}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{\frac{3}{2}} + 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:hyperbola</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q04 - Area bounded by trigonometric radical curves</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The area of the region between the curves \(y = \sqrt{\frac{1 + \sin x}{\cos x}}\) and \(y = \sqrt{\frac{1 - \sin x}{\cos x}}\) bounded by the lines \(x = 0\) and \(x = \frac{\pi}{4}\) is</p>
+<hr/>
+<p>रेखाओं \(x = 0\) और \(x = \frac{\pi}{4}\) से घिरे वक्रों \(y = \sqrt{\frac{1 + \sin x}{\cos x}}\) और \(y = \sqrt{\frac{1 - \sin x}{\cos x}}\) के बीच के क्षेत्र का क्षेत्रफल है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need the area between \(y_1 = \sqrt{\frac{1 + \sin x}{\cos x}}\) and \(y_2 = \sqrt{\frac{1 - \sin x}{\cos x}}\) from \(x = 0\) to \(x = \frac{\pi}{4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in \left[0, \frac{\pi}{4}\right]\), we have \(\sin x \ge 0\) and \(\cos x &gt; 0\), so \(y_1 \ge y_2\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Area \(= \int_{0}^{\pi/4} (y_1 - y_2)\,dx\).<br/>2. Half-angle tangent substitution: \(t = \tan\frac{x}{2}\), so \(\sin x = \frac{2t}{1 + t^2}\), \(\cos x = \frac{1 - t^2}{1 + t^2}\), and \(dx = \frac{2\,dt}{1 + t^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(t = \tan\frac{x}{2}\). When \(x = 0\), \(t = 0\); when \(x = \frac{\pi}{4}\), \(t = \tan\frac{\pi}{8} = \sqrt{2} - 1\).<br/>In terms of \(t\):<br/>\[\frac{1 + \sin x}{\cos x} = \frac{1 + \frac{2t}{1 + t^2}}{\frac{1 - t^2}{1 + t^2}} = \frac{(1 + t)^2}{1 - t^2}\]<br/>\[\frac{1 - \sin x}{\cos x} = \frac{1 - \frac{2t}{1 + t^2}}{\frac{1 - t^2}{1 + t^2}} = \frac{(1 - t)^2}{1 - t^2}\]<br/>Since \(0 \le t \le \sqrt{2} - 1 &lt; 1\), both \(1 + t &gt; 0\) and \(1 - t &gt; 0\), so:<br/>\[y_1 - y_2 = \frac{1 + t}{\sqrt{1 - t^2}} - \frac{1 - t}{\sqrt{1 - t^2}} = \frac{2t}{\sqrt{1 - t^2}}\]<br/>Now substitute into the area integral with \(dx = \frac{2\,dt}{1 + t^2}\):<br/>\[\text{Area} = \int_{0}^{\sqrt{2}-1} \frac{2t}{\sqrt{1 - t^2}} \cdot \frac{2\,dt}{1 + t^2} = \int_{0}^{\sqrt{2}-1} \frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\,dt\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The integrand \(\frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\) is positive on \((0, \sqrt{2} - 1]\) and well-defined since \(t &lt; 1\). Thus, the area is \(\int_{0}^{\sqrt{2}-1} \frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\,dt\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>हमें \(x = 0\) से \(x = \frac{\pi}{4}\) तक \(y_1 = \sqrt{\frac{1 + \sin x}{\cos x}}\) और \(y_2 = \sqrt{\frac{1 - \sin x}{\cos x}}\) के बीच का क्षेत्रफल ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x \in \left[0, \frac{\pi}{4}\right]\) के लिए, \(\sin x \ge 0\) और \(\cos x &gt; 0\) है, इसलिए \(y_1 \ge y_2\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. क्षेत्रफल \(= \int_{0}^{\pi/4} (y_1 - y_2)\,dx\)<br/>2. अर्ध-कोण स्पर्शज्या प्रतिस्थापन: \(t = \tan\frac{x}{2}\), जिससे \(\sin x = \frac{2t}{1 + t^2}\), \(\cos x = \frac{1 - t^2}{1 + t^2}\), और \(dx = \frac{2\,dt}{1 + t^2}\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(t = \tan\frac{x}{2}\) रखने पर, जब \(x = 0\) है तो \(t = 0\); जब \(x = \frac{\pi}{4}\) है तो \(t = \tan\frac{\pi}{8} = \sqrt{2} - 1\) है।<br/>\(t\) के पदों में:<br/>\[\frac{1 + \sin x}{\cos x} = \frac{1 + \frac{2t}{1 + t^2}}{\frac{1 - t^2}{1 + t^2}} = \frac{(1 + t)^2}{1 - t^2}\]<br/>\[\frac{1 - \sin x}{\cos x} = \frac{1 - \frac{2t}{1 + t^2}}{\frac{1 - t^2}{1 + t^2}} = \frac{(1 - t)^2}{1 - t^2}\]<br/>चूँकि \(0 \le t \le \sqrt{2} - 1 &lt; 1\) है, इसलिए \(1 + t &gt; 0\) और \(1 - t &gt; 0\) दोनों धनात्मक हैं, अतः:<br/>\[y_1 - y_2 = \frac{1 + t}{\sqrt{1 - t^2}} - \frac{1 - t}{\sqrt{1 - t^2}} = \frac{2t}{\sqrt{1 - t^2}}\]<br/>अब \(dx = \frac{2\,dt}{1 + t^2}\) के साथ क्षेत्रफल समाकल में प्रतिस्थापित करने पर:<br/>\[\text{क्षेत्रफल} = \int_{0}^{\sqrt{2}-1} \frac{2t}{\sqrt{1 - t^2}} \cdot \frac{2\,dt}{1 + t^2} = \int_{0}^{\sqrt{2}-1} \frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\,dt\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>समाकल्य \(\frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\), \((0, \sqrt{2} - 1]\) पर धनात्मक है और \(t &lt; 1\) होने के कारण सुपरिभाषित है। अतः क्षेत्रफल \(\int_{0}^{\sqrt{2}-1} \frac{4t}{(1 + t^2)\sqrt{1 - t^2}}\,dt\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}-1} \frac{t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}-1} \frac{4t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}+1} \frac{4t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\int_{0}^{\sqrt{2}-1} \frac{t}{(1+t^2)\sqrt{1-t^2}} dt\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:area-under-curves</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q05 - Collinearity check of three trigonometric points</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider three points \(P = (-\sin(\beta - \alpha), -\cos \beta)\), \(Q = (\cos(\beta - \alpha), \sin \beta)\) and \(R = (\cos(\beta - \alpha + \theta), \sin(\beta - \theta))\), where \(0 &lt; \alpha, \beta, \theta &lt; \frac{\pi}{4}\). Then,</p>
+<hr/>
+<p>तीन बिंदुओं \(P = (-\sin(\beta - \alpha), -\cos \beta)\), \(Q = (\cos(\beta - \alpha), \sin \beta)\) और \(R = (\cos(\beta - \alpha + \theta), \sin(\beta - \theta))\) पर विचार कीजिए, जहाँ \(0 &lt; \alpha, \beta, \theta &lt; \frac{\pi}{4}\) है। तब,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three points are \(P = (-\sin(\beta - \alpha), -\cos\beta)\), \(Q = (\cos(\beta - \alpha), \sin\beta)\), and \(R = (\cos(\beta - \alpha + \theta), \sin(\beta - \theta))\), with \(0 &lt; \alpha, \beta, \theta &lt; \frac{\pi}{4}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(\vec{OP}, \vec{OQ}, \vec{OR}\) be the position vectors of \(P, Q, R\) with respect to the origin \(O(0, 0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\cos(A + \theta) = \cos A \cos\theta - \sin A \sin\theta\) and \(\sin(B - \theta) = \sin B \cos\theta - \cos B \sin\theta\).<br/>2. Three points \(P, Q, R\) are collinear if and only if \(\vec{OR} = \lambda\vec{OQ} + \mu\vec{OP}\) with \(\lambda + \mu = 1\) (when \(O, P, Q\) are not collinear).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expand the coordinates of \(R\):<br/>\[x_R = \cos(\beta - \alpha + \theta) = \cos(\beta - \alpha)\cos\theta - \sin(\beta - \alpha)\sin\theta = x_Q \cos\theta + x_P \sin\theta\]<br/>\[y_R = \sin(\beta - \theta) = \sin\beta \cos\theta - \cos\beta \sin\theta = y_Q \cos\theta + y_P \sin\theta\]<br/>Thus, \(\vec{OR} = (\cos\theta)\vec{OQ} + (\sin\theta)\vec{OP}\).<br/>Now check whether \(O, P, Q\) are collinear by computing \(x_P y_Q - x_Q y_P\):<br/>\[x_P y_Q - x_Q y_P = -\sin(\beta - \alpha)\sin\beta + \cos(\beta - \alpha)\cos\beta = \cos((\beta - \alpha) + \beta) = \cos(2\beta - \alpha)\]<br/>Since \(0 &lt; \alpha, \beta &lt; \frac{\pi}{4}\), we have \(-\frac{\pi}{4} &lt; 2\beta - \alpha &lt; \frac{\pi}{2}\), so \(\cos(2\beta - \alpha) &gt; 0\). Hence, \(\vec{OP}\) and \(\vec{OQ}\) are linearly independent.<br/>For \(P, Q, R\) to be collinear, we must have \(\cos\theta + \sin\theta = 1\). However, for \(0 &lt; \theta &lt; \frac{\pi}{4}\):<br/>\[\cos\theta + \sin\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right) &gt; \sqrt{2}\sin\left(\frac{\pi}{4}\right) = 1\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\vec{OP}\) and \(\vec{OQ}\) are linearly independent and \(\cos\theta + \sin\theta \neq 1\), the points \(P, Q, R\) cannot lie on a single straight line. Therefore, \(P, Q, R\) are non-collinear.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>तीन बिंदु \(P = (-\sin(\beta - \alpha), -\cos\beta)\), \(Q = (\cos(\beta - \alpha), \sin\beta)\), और \(R = (\cos(\beta - \alpha + \theta), \sin(\beta - \theta))\) हैं, जहाँ \(0 &lt; \alpha, \beta, \theta &lt; \frac{\pi}{4}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए मूल बिंदु \(O(0, 0)\) के सापेक्ष \(P, Q, R\) के स्थिति सदिश क्रमशः \(\vec{OP}, \vec{OQ}, \vec{OR}\) हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\cos(A + \theta) = \cos A \cos\theta - \sin A \sin\theta\) तथा \(\sin(B - \theta) = \sin B \cos\theta - \cos B \sin\theta\)<br/>2. तीन बिंदु \(P, Q, R\) संरेख होते हैं यदि और केवल यदि \(\vec{OR} = \lambda\vec{OQ} + \mu\vec{OP}\) जहाँ \(\lambda + \mu = 1\) हो (जब \(O, P, Q\) संरेख न हों)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(R\) के निर्देशांकों का प्रसार करने पर:<br/>\[x_R = \cos(\beta - \alpha + \theta) = \cos(\beta - \alpha)\cos\theta - \sin(\beta - \alpha)\sin\theta = x_Q \cos\theta + x_P \sin\theta\]<br/>\[y_R = \sin(\beta - \theta) = \sin\beta \cos\theta - \cos\beta \sin\theta = y_Q \cos\theta + y_P \sin\theta\]<br/>इस प्रकार, \(\vec{OR} = (\cos\theta)\vec{OQ} + (\sin\theta)\vec{OP}\) है।<br/>अब \(x_P y_Q - x_Q y_P\) की गणना करके जाँचते हैं कि क्या \(O, P, Q\) संरेख हैं:<br/>\[x_P y_Q - x_Q y_P = -\sin(\beta - \alpha)\sin\beta + \cos(\beta - \alpha)\cos\beta = \cos((\beta - \alpha) + \beta) = \cos(2\beta - \alpha)\]<br/>चूँकि \(0 &lt; \alpha, \beta &lt; \frac{\pi}{4}\) है, इसलिए \(-\frac{\pi}{4} &lt; 2\beta - \alpha &lt; \frac{\pi}{2}\) है, अतः \(\cos(2\beta - \alpha) &gt; 0\) है। इसलिए \(\vec{OP}\) और \(\vec{OQ}\) रैखिकतः स्वतंत्र हैं।<br/>\(P, Q, R\) के संरेख होने के लिए \(\cos\theta + \sin\theta = 1\) होना आवश्यक है। परंतु \(0 &lt; \theta &lt; \frac{\pi}{4}\) के लिए:<br/>\[\cos\theta + \sin\theta = \sqrt{2}\sin\left(\theta + \frac{\pi}{4}\right) &gt; \sqrt{2}\sin\left(\frac{\pi}{4}\right) = 1\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\vec{OP}\) और \(\vec{OQ}\) रैखिकतः स्वतंत्र हैं तथा \(\cos\theta + \sin\theta \neq 1\) है, बिंदु \(P, Q, R\) एक ही सरल रेखा पर स्थित नहीं हो सकते। अतः \(P, Q, R\) असंरेख हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(P\) lies on the line segment \(RQ\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(Q\) lies on the line segment \(PR\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(R\) lies on the line segment \(QP\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(P, Q, R\) are non-collinear</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:straight-lines</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q06 - Number of outcomes for independent events</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An experiment has \(10\) equally likely outcomes. Let \(A\) and \(B\) be two non-empty events of the experiment. If \(A\) consists of \(4\) outcomes, the number of outcomes that \(B\) must have so that \(A\) and \(B\) are independent, is</p>
+<hr/>
+<p>एक प्रयोग में \(10\) समप्रायिक परिणाम हैं। मान लीजिए \(A\) और \(B\) प्रयोग की दो अरिक्त घटनाएँ हैं। यदि \(A\) में \(4\) परिणाम हैं, तो \(A\) और \(B\) के स्वतंत्र होने के लिए \(B\) में परिणामों की संख्या होनी चाहिए</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total number of equally likely outcomes in the sample space is \(n(S) = 10\). Events \(A\) and \(B\) are non-empty, and \(n(A) = 4\). Events \(A\) and \(B\) are independent.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(n(B) = k\), where \(1 \le k \le 10\) since \(B\) is non-empty, and let \(n(A \cap B) = m\) be a non-negative integer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For equally likely outcomes, \(P(E) = \frac{n(E)}{n(S)}\).<br/>2. Two events \(A\) and \(B\) are independent if and only if \(P(A \cap B) = P(A) P(B)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We have \(P(A) = \frac{4}{10} = \frac{2}{5}\) and \(P(B) = \frac{k}{10}\).<br/>Using the independence condition:<br/>\[\frac{n(A \cap B)}{10} = \frac{2}{5} \cdot \frac{k}{10}\]<br/>\[n(A \cap B) = \frac{2k}{5}\]<br/>Since \(n(A \cap B)\) must be an integer and \(\gcd(2, 5) = 1\), \(k\) must be divisible by \(5\).<br/>Given \(1 \le k \le 10\), the only possible values of \(k\) are \(5\) and \(10\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>If \(k = 5\), then \(n(A \cap B) = 2\), which is valid since \(2 \le \min(4, 5)\). If \(k = 10\), then \(B = S\) and \(n(A \cap B) = 4\), which is also valid. Thus, \(B\) must have \(5\) or \(10\) outcomes.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>प्रतिदर्श समष्टि में समप्रायिक परिणामों की कुल संख्या \(n(S) = 10\) है। घटनाएँ \(A\) और \(B\) अरिक्त हैं, और \(n(A) = 4\) है। घटनाएँ \(A\) और \(B\) स्वतंत्र हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(n(B) = k\), जहाँ \(1 \le k \le 10\) (चूँकि \(B\) अरिक्त है), और \(n(A \cap B) = m\) एक ऋणेतर पूर्णांक है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. समप्रायिक परिणामों के लिए, \(P(E) = \frac{n(E)}{n(S)}\)<br/>2. दो घटनाएँ \(A\) और \(B\) स्वतंत्र होती हैं यदि और केवल यदि \(P(A \cap B) = P(A) P(B)\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>यहाँ \(P(A) = \frac{4}{10} = \frac{2}{5}\) और \(P(B) = \frac{k}{10}\) है।<br/>स्वतंत्रता की शर्त का उपयोग करने पर:<br/>\[\frac{n(A \cap B)}{10} = \frac{2}{5} \cdot \frac{k}{10}\]<br/>\[n(A \cap B) = \frac{2k}{5}\]<br/>चूँकि \(n(A \cap B)\) एक पूर्णांक होना चाहिए और \(\gcd(2, 5) = 1\) है, इसलिए \(k\) को \(5\) से विभाज्य होना चाहिए।<br/>\(1 \le k \le 10\) के अंतर्गत, \(k\) के केवल दो ही संभावित मान \(5\) और \(10\) हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>यदि \(k = 5\) है, तो \(n(A \cap B) = 2\) है, जो मान्य है क्योंकि \(2 \le \min(4, 5)\) है। यदि \(k = 10\) है, तो \(B = S\) और \(n(A \cap B) = 4\) है, जो भी मान्य है। अतः \(B\) में \(5\) या \(10\) परिणाम होने चाहिए।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2, 4\) or \(8\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3, 6\) or \(9\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\) or \(8\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5\) or \(10\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q07 - Maximum distance of moving vector point from origin</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let two non-collinear unit vectors \(\hat{a}\) and \(\hat{b}\) form an acute angle. A point \(P\) moves so that at any time \(t\) the position vector \(\vec{OP}\) (where \(O\) is the origin) is given by \(\hat{a} \cos t + \hat{b} \sin t\). When \(P\) is farthest from origin \(O\), let \(M\) be the length of \(\vec{OP}\) and \(\hat{u}\) be the unit vector along \(\vec{OP}\). Then,</p>
+<hr/>
+<p>मान लीजिए दो असंरेख इकाई सदिश \(\hat{a}\) और \(\hat{b}\) एक न्यून कोण बनाते हैं। एक बिंदु \(P\) इस प्रकार गति करता है कि किसी भी समय \(t\) पर स्थिति सदिश \(\vec{OP}\) (जहाँ \(O\) मूल बिंदु है) \(\hat{a} \cos t + \hat{b} \sin t\) द्वारा दिया जाता है। जब \(P\) मूल बिंदु \(O\) से सबसे दूर होता है, तो मान लीजिए \(\vec{OP}\) की लंबाई \(M\) है और \(\vec{OP}\) के अनुदिश इकाई सदिश \(\hat{u}\) है। तब,</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\hat{a}\) and \(\hat{b}\) are unit vectors (\(|\hat{a}| = |\hat{b}| = 1\)) forming an acute angle, and \(\vec{OP} = \hat{a}\cos t + \hat{b}\sin t\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\hat{a}\) and \(\hat{b}\) form an acute angle, their dot product satisfies \(\hat{a} \cdot \hat{b} &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(|\vec{OP}|^2 = \vec{OP} \cdot \vec{OP}\).<br/>2. \(2\sin t \cos t = \sin(2t)\), whose maximum value is \(1\) at \(2t = \frac{\pi}{2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the square of the distance from the origin:<br/>\[|\vec{OP}|^2 = |\hat{a}\cos t + \hat{b}\sin t|^2 = |\hat{a}|^2\cos^2 t + |\hat{b}|^2\sin^2 t + 2(\hat{a} \cdot \hat{b})\sin t \cos t\]<br/>Since \(|\hat{a}| = |\hat{b}| = 1\) and \(\cos^2 t + \sin^2 t = 1\):<br/>\[|\vec{OP}|^2 = 1 + (\hat{a} \cdot \hat{b})\sin(2t)\]<br/>Because \(\hat{a} \cdot \hat{b} &gt; 0\), \(|\vec{OP}|^2\) is maximized when \(\sin(2t) = 1\), which gives \(t = \frac{\pi}{4}\) (or \(\frac{5\pi}{4}\)).<br/>Thus, the maximum length is:<br/>\[M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\]<br/>At \(t = \frac{\pi}{4}\), \(\vec{OP} = \frac{1}{\sqrt{2}}(\hat{a} + \hat{b})\), so the unit vector along \(\vec{OP}\) is:<br/>\[\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the magnitude of \(\hat{a} + \hat{b}\): \(|\hat{a} + \hat{b}| = \sqrt{1 + 1 + 2\hat{a}\cdot\hat{b}} = \sqrt{2(1 + \hat{a}\cdot\hat{b})}\), so at \(t = \frac{\pi}{4}\), \(|\vec{OP}| = \frac{1}{\sqrt{2}}\sqrt{2(1 + \hat{a}\cdot\hat{b})} = (1 + \hat{a}\cdot\hat{b})^{\frac{1}{2}}\), confirming both expressions. Therefore, \(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(\hat{a}\) और \(\hat{b}\) इकाई सदिश (\(|\hat{a}| = |\hat{b}| = 1\)) हैं जो एक न्यून कोण बनाते हैं, तथा \(\vec{OP} = \hat{a}\cos t + \hat{b}\sin t\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\hat{a}\) और \(\hat{b}\) एक न्यून कोण बनाते हैं, उनका अदिश गुणनफल \(\hat{a} \cdot \hat{b} &gt; 0\) को संतुष्ट करता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(|\vec{OP}|^2 = \vec{OP} \cdot \vec{OP}\)<br/>2. \(2\sin t \cos t = \sin(2t)\), जिसका अधिकतम मान \(2t = \frac{\pi}{2}\) पर \(1\) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>मूल बिंदु से दूरी का वर्ग ज्ञात करने पर:<br/>\[|\vec{OP}|^2 = |\hat{a}\cos t + \hat{b}\sin t|^2 = |\hat{a}|^2\cos^2 t + |\hat{b}|^2\sin^2 t + 2(\hat{a} \cdot \hat{b})\sin t \cos t\]<br/>चूँकि \(|\hat{a}| = |\hat{b}| = 1\) और \(\cos^2 t + \sin^2 t = 1\) है:<br/>\[|\vec{OP}|^2 = 1 + (\hat{a} \cdot \hat{b})\sin(2t)\]<br/>चूँकि \(\hat{a} \cdot \hat{b} &gt; 0\) है, \(|\vec{OP}|^2\) तब अधिकतम होता है जब \(\sin(2t) = 1\) हो, जिससे \(t = \frac{\pi}{4}\) (या \(\frac{5\pi}{4}\)) प्राप्त होता है।<br/>अतः अधिकतम लंबाई है:<br/>\[M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\]<br/>\(t = \frac{\pi}{4}\) पर, \(\vec{OP} = \frac{1}{\sqrt{2}}(\hat{a} + \hat{b})\) है, इसलिए \(\vec{OP}\) के अनुदिश इकाई सदिश है:<br/>\[\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\hat{a} + \hat{b}\) का परिमाण जाँचने पर: \(|\hat{a} + \hat{b}| = \sqrt{1 + 1 + 2\hat{a}\cdot\hat{b}} = \sqrt{2(1 + \hat{a}\cdot\hat{b})}\), अतः \(t = \frac{\pi}{4}\) पर \(|\vec{OP}| = \frac{1}{\sqrt{2}}\sqrt{2(1 + \hat{a}\cdot\hat{b})} = (1 + \hat{a}\cdot\hat{b})^{\frac{1}{2}}\) प्राप्त होता है, जो दोनों व्यंजकों की पुष्टि करता है। अतः \(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) और \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} - \hat{b}}{|\hat{a} - \hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \\hat{b}|}\) and \(M = (1 + \hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} + \hat{b}}{|\hat{a} + \hat{b}|}\) and \(M = (1 + 2\hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\hat{u} = \frac{\hat{a} - \hat{b}}{|\hat{a} - \hat{b}|}\) and \(M = (1 + 2\hat{a} \cdot \hat{b})^{\frac{1}{2}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:vectors</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q08 - Difference of two exponential indefinite integrals</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p>
+\[I = \int \frac{e^x}{e^{4x} + e^{2x} + 1} \, dx, \quad J = \int \frac{e^{-x}}{e^{-4x} + e^{-2x} + 1} \, dx.\]
+<p>Then, for an arbitrary constant \(C\), the value of \(J - I\) equals</p>
+<hr/>
+<p>मान लीजिए</p>
+\[I = \int \frac{e^x}{e^{4x} + e^{2x} + 1} \, dx, \quad J = \int \frac{e^{-x}}{e^{-4x} + e^{-2x} + 1} \, dx\]
+<p>तब, एक स्वेच्छ अचर \(C\) के लिए, \(J - I\) का मान बराबर है</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(I = \int \frac{e^x}{e^{4x} + e^{2x} + 1}\,dx\) and \(J = \int \frac{e^{-x}}{e^{-4x} + e^{-2x} + 1}\,dx\), and we need to evaluate \(J - I\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^x &gt; 0\) for all \(x \in \mathbb{R}\), we can substitute \(t = e^x &gt; 0\) and rewrite \(J\) with positive exponents of \(e^x\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Substitution \(t = e^x \implies dt = e^x\,dx\).<br/>2. \(\int \frac{du}{u^2 - 1} = \frac{1}{2}\log\left|\frac{u - 1}{u + 1}\right| + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply numerator and denominator of the integrand in \(J\) by \(e^{4x}\):<br/>\[J = \int \frac{e^{3x}}{1 + e^{2x} + e^{4x}}\,dx\]<br/>Subtracting \(I\) from \(J\):<br/>\[J - I = \int \frac{e^{3x} - e^x}{e^{4x} + e^{2x} + 1}\,dx\]<br/>Substitute \(t = e^x\), so \(dt = e^x\,dx\):<br/>\[J - I = \int \frac{t^2 - 1}{t^4 + t^2 + 1}\,dt\]<br/>Divide numerator and denominator by \(t^2\):<br/>\[J - I = \int \frac{1 - \frac{1}{t^2}}{t^2 + 1 + \frac{1}{t^2}}\,dt = \int \frac{1 - \frac{1}{t^2}}{\left(t + \frac{1}{t}\right)^2 - 1}\,dt\]<br/>Let \(u = t + \frac{1}{t}\), so \(du = \left(1 - \frac{1}{t^2}\right)dt\):<br/>\[J - I = \int \frac{du}{u^2 - 1} = \frac{1}{2}\log\left|\frac{u - 1}{u + 1}\right| + C\]<br/>Since \(u = t + \frac{1}{t} \ge 2 &gt; 1\) for \(t &gt; 0\), the argument is positive:<br/>\[J - I = \frac{1}{2}\log\left(\frac{t + \frac{1}{t} - 1}{t + \frac{1}{t} + 1}\right) + C = \frac{1}{2}\log\left(\frac{t^2 - t + 1}{t^2 + t + 1}\right) + C\]<br/>Substituting back \(t = e^x\):<br/>\[J - I = \frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right) + C\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Differentiating \(\frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right)\) gives \(\frac{1}{2}\left(\frac{2e^{2x} - e^x}{e^{2x} - e^x + 1} - \frac{2e^{2x} + e^x}{e^{2x} + e^x + 1}\right) = \frac{e^{3x} - e^x}{e^{4x} + e^{2x} + 1}\), confirming the result. Thus, \(J - I = \frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right) + C\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>हमें \(I = \int \frac{e^x}{e^{4x} + e^{2x} + 1}\,dx\) और \(J = \int \frac{e^{-x}}{e^{-4x} + e^{-2x} + 1}\,dx\) दिए गए हैं, और हमें \(J - I\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि सभी \(x \in \mathbb{R}\) के लिए \(e^x &gt; 0\) है, हम \(t = e^x &gt; 0\) प्रतिस्थापित कर सकते हैं और \(J\) को \(e^x\) के धनात्मक घातांकों के रूप में लिख सकते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. प्रतिस्थापन \(t = e^x \implies dt = e^x\,dx\)<br/>2. \(\int \frac{du}{u^2 - 1} = \frac{1}{2}\log\left|\frac{u - 1}{u + 1}\right| + C\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(J\) के समाकल्य के अंश और हर को \(e^{4x}\) से गुणा करने पर:<br/>\[J = \int \frac{e^{3x}}{1 + e^{2x} + e^{4x}}\,dx\]<br/>\(J\) में से \(I\) को घटाने पर:<br/>\[J - I = \int \frac{e^{3x} - e^x}{e^{4x} + e^{2x} + 1}\,dx\]<br/>\(t = e^x\) रखने पर \(dt = e^x\,dx\) प्राप्त होता है:<br/>\[J - I = \int \frac{t^2 - 1}{t^4 + t^2 + 1}\,dt\]<br/>अंश और हर को \(t^2\) से भाग देने पर:<br/>\[J - I = \int \frac{1 - \frac{1}{t^2}}{t^2 + 1 + \frac{1}{t^2}}\,dt = \int \frac{1 - \frac{1}{t^2}}{\left(t + \frac{1}{t}\right)^2 - 1}\,dt\]<br/>मान लीजिए \(u = t + \frac{1}{t}\), जिससे \(du = \left(1 - \frac{1}{t^2}\right)dt\):<br/>\[J - I = \int \frac{du}{u^2 - 1} = \frac{1}{2}\log\left|\frac{u - 1}{u + 1}\right| + C\]<br/>चूँकि \(t &gt; 0\) के लिए \(u = t + \frac{1}{t} \ge 2 &gt; 1\) है, इसलिए लॉग के अंदर की राशि धनात्मक है:<br/>\[J - I = \frac{1}{2}\log\left(\frac{t + \frac{1}{t} - 1}{t + \frac{1}{t} + 1}\right) + C = \frac{1}{2}\log\left(\frac{t^2 - t + 1}{t^2 + t + 1}\right) + C\]<br/>\(t = e^x\) वापस रखने पर:<br/>\[J - I = \frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right) + C\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right)\) का अवकलन करने पर \(\frac{e^{3x} - e^x}{e^{4x} + e^{2x} + 1}\) प्राप्त होता है, जो परिणाम की पुष्टि करता है। अतः \(J - I = \frac{1}{2}\log\left(\frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1}\right) + C\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{4x} - e^{2x} + 1}{e^{4x} + e^{2x} + 1} \right) + C\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{2x} + e^x + 1}{e^{2x} - e^x + 1} \right) + C\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{2x} - e^x + 1}{e^{2x} + e^x + 1} \right) + C\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2} \log \left( \frac{e^{4x} + e^{2x} + 1}{e^{4x} - e^{2x} + 1} \right) + C\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:indefinite-integration</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q09 - Second derivative telescoping sum of functional logarithm</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(g(x) = \log f(x)\) where \(f(x)\) is a twice differentiable positive function on \((0, \infty)\) such that \(f(x + 1) = x f(x)\). Then, for \(N = 1, 2, 3, \ldots\),</p>
+\[g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) =\]
+<hr/>
+<p>मान लीजिए \(g(x) = \log f(x)\) है जहाँ \(f(x)\), \((0, \infty)\) पर एक दो बार अवकलनीय धनात्मक फलन है इस प्रकार कि \(f(x + 1) = x f(x)\) है। तब, \(N = 1, 2, 3, \ldots\) के लिए,</p>
+\[g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) =\]]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \log f(x)\), where \(f(x) &gt; 0\) is twice differentiable on \((0, \infty)\) and satisfies \(f(x + 1) = x f(x)\). Here \(N \in \{1, 2, 3, \ldots\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Taking the natural logarithm is valid on \((0, \infty)\) since \(f(x) &gt; 0\) and \(x &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\log(ab) = \log a + \log b\).<br/>2. \(\frac{d^2}{dx^2}(\log x) = -\frac{1}{x^2}\).<br/>3. Telescoping sum: \(\sum_{k=0}^{N-1} \left(g''\left(k + \frac{3}{2}\right) - g''\left(k + \frac{1}{2}\right)\right) = g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking logarithms on both sides of \(f(x + 1) = x f(x)\):<br/>\[\log f(x + 1) = \log x + \log f(x)\]<br/>\[g(x + 1) = \log x + g(x)\]<br/>Differentiating with respect to \(x\):<br/>\[g'(x + 1) - g'(x) = \frac{1}{x}\]<br/>Differentiating once more with respect to \(x\):<br/>\[g''(x + 1) - g''(x) = -\frac{1}{x^2}\]<br/>Setting \(x = k + \frac{1}{2}\) for \(k = 0, 1, 2, \ldots, N - 1\) and summing:<br/>\[g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) = \sum_{k=0}^{N-1} \left(g''\left(k + \frac{3}{2}\right) - g''\left(k + \frac{1}{2}\right)\right) = -\sum_{k=0}^{N-1} \frac{1}{\left(k + \frac{1}{2}\right)^2}\]<br/>\[= -4\sum_{k=0}^{N-1} \frac{1}{(2k + 1)^2} = -4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(N = 1\), the formula gives \(g''(3/2) - g''(1/2) = -\frac{1}{(1/2)^2} = -4\), which matches \(-4\{1\}\). Thus, \(g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) = -4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(g(x) = \log f(x)\) है, जहाँ \(f(x) &gt; 0\), \((0, \infty)\) पर दो बार अवकलनीय है और \(f(x + 1) = x f(x)\) को संतुष्ट करता है। यहाँ \(N \in \{1, 2, 3, \ldots\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\((0, \infty)\) पर प्राकृतिक लघुगणक लेना मान्य है क्योंकि \(f(x) &gt; 0\) और \(x &gt; 0\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(\log(ab) = \log a + \log b\)<br/>2. \(\frac{d^2}{dx^2}(\log x) = -\frac{1}{x^2}\)<br/>3. दूरदर्शी योग (Telescoping sum): \(\sum_{k=0}^{N-1} \left(g''\left(k + \frac{3}{2}\right) - g''\left(k + \frac{1}{2}\right)\right) = g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right)\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(f(x + 1) = x f(x)\) के दोनों पक्षों का लघुगणक लेने पर:<br/>\[\log f(x + 1) = \log x + \log f(x)\]<br/>\[g(x + 1) = \log x + g(x)\]<br/>\(x\) के सापेक्ष अवकलन करने पर:<br/>\[g'(x + 1) - g'(x) = \frac{1}{x}\]<br/>\(x\) के सापेक्ष एक बार फिर अवकलन करने पर:<br/>\[g''(x + 1) - g''(x) = -\frac{1}{x^2}\]<br/>\(k = 0, 1, 2, \ldots, N - 1\) के लिए \(x = k + \frac{1}{2}\) रखकर योग करने पर:<br/>\[g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) = \sum_{k=0}^{N-1} \left(g''\left(k + \frac{3}{2}\right) - g''\left(k + \frac{1}{2}\right)\right) = -\sum_{k=0}^{N-1} \frac{1}{\left(k + \frac{1}{2}\right)^2}\]<br/>\[= -4\sum_{k=0}^{N-1} \frac{1}{(2k + 1)^2} = -4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(N = 1\) के लिए, सूत्र से \(g''(3/2) - g''(1/2) = -\frac{1}{(1/2)^2} = -4\) प्राप्त होता है, जो \(-4\{1\}\) से मेल खाता है। अतः \(g''\left(N + \frac{1}{2}\right) - g''\left(\frac{1}{2}\right) = -4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(-4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N - 1)^2}\right\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(-4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N + 1)^2}\right\}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4\left\{1 + \frac{1}{9} + \frac{1}{25} + \cdots + \frac{1}{(2N + 1)^2}\right\}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q10 - Progression of partial sums of a geometric sequence</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Suppose four distinct positive numbers \(a_1, a_2, a_3, a_4\) are in G.P. Let \(b_1 = a_1\), \(b_2 = b_1 + a_2\), \(b_3 = b_2 + a_3\) and \(b_4 = b_3 + a_4\).</p>
+<p>STATEMENT-1: The numbers \(b_1, b_2, b_3, b_4\) are neither in A.P. nor in G.P.</p>
+<p>and</p>
+<p>STATEMENT-2: The numbers \(b_1, b_2, b_3, b_4\) are in H.P.</p>
+<hr/>
+<p>मान लीजिए चार भिन्न धनात्मक संख्याएँ \(a_1, a_2, a_3, a_4\) गुणोत्तर श्रेढ़ी (G.P.) में हैं। मान लीजिए \(b_1 = a_1\), \(b_2 = b_1 + a_2\), \(b_3 = b_2 + a_3\) और \(b_4 = b_3 + a_4\) है।</p>
+<p>कथन-1: संख्याएँ \(b_1, b_2, b_3, b_4\) न तो समांतर श्रेढ़ी (A.P.) में हैं और न ही गुणोत्तर श्रेढ़ी (G.P.) में हैं।</p>
+<p>और</p>
+<p>कथन-2: संख्याएँ \(b_1, b_2, b_3, b_4\) हरात्मक श्रेढ़ी (H.P.) में हैं।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four distinct positive numbers \(a_1, a_2, a_3, a_4\) are in G.P., and \(b_1 = a_1\), \(b_2 = b_1 + a_2\), \(b_3 = b_2 + a_3\), \(b_4 = b_3 + a_4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(a_1 = a &gt; 0\) and let the common ratio be \(r\). Since the four numbers are distinct and positive, \(r &gt; 0\) and \(r \neq 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Three numbers \(x, y, z\) are in A.P. if \(y - x = z - y\); in G.P. if \(y^2 = xz\); and in H.P. if \(\frac{2}{y} = \frac{1}{x} + \frac{1}{z}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We have \(b_1 = a\), \(b_2 = a(1 + r)\), \(b_3 = a(1 + r + r^2)\), and \(b_4 = a(1 + r + r^2 + r^3)\).<br/>Check for A.P.:<br/>\[b_2 - b_1 = ar, \quad b_3 - b_2 = ar^2\]<br/>Since \(r \neq 1\) and \(r &gt; 0\), \(ar \neq ar^2\), so \(b_1, b_2, b_3, b_4\) are not in A.P.<br/>Check for G.P.:<br/>\[b_2^2 - b_1 b_3 = a^2(1 + r)^2 - a^2(1 + r + r^2) = a^2 r &gt; 0\]<br/>Since \(b_2^2 \neq b_1 b_3\), \(b_1, b_2, b_3, b_4\) are not in G.P. Hence, the first statement is true.<br/>Check for H.P.:<br/>If \(b_1, b_2, b_3\) were in H.P., then:<br/>\[\frac{2}{a(1 + r)} = \frac{1}{a} + \frac{1}{a(1 + r + r^2)} \implies \frac{2}{1 + r} = \frac{2 + r + r^2}{1 + r + r^2}\]<br/>Cross-multiplying gives:<br/>\[2 + 2r + 2r^2 = 2 + 3r + 2r^2 + r^3 \implies r(1 + r^2) = 0\]<br/>Since \(r &gt; 0\), this has no solution. Thus, \(b_1, b_2, b_3, b_4\) are not in H.P., so the second statement is false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Testing with \(a = 1, r = 2\) gives \(b_1 = 1, b_2 = 3, b_3 = 7, b_4 = 15\), which are clearly not in A.P., G.P., or H.P. Therefore, the first statement is true and the second statement is false.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>चार भिन्न धनात्मक संख्याएँ \(a_1, a_2, a_3, a_4\) गुणोत्तर श्रेढ़ी में हैं, और \(b_1 = a_1\), \(b_2 = b_1 + a_2\), \(b_3 = b_2 + a_3\), \(b_4 = b_3 + a_4\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(a_1 = a &gt; 0\) और सार्वअनुपात \(r\) है। चूँकि चारों संख्याएँ भिन्न और धनात्मक हैं, इसलिए \(r &gt; 0\) और \(r \neq 1\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>तीन संख्याएँ \(x, y, z\) समांतर श्रेढ़ी में होती हैं यदि \(y - x = z - y\); गुणोत्तर श्रेढ़ी में होती हैं यदि \(y^2 = xz\); और हरात्मक श्रेढ़ी में होती हैं यदि \(\frac{2}{y} = \frac{1}{x} + \frac{1}{z}\) हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>यहाँ \(b_1 = a\), \(b_2 = a(1 + r)\), \(b_3 = a(1 + r + r^2)\), और \(b_4 = a(1 + r + r^2 + r^3)\) है।<br/>समांतर श्रेढ़ी की जाँच:<br/>\[b_2 - b_1 = ar, \quad b_3 - b_2 = ar^2\]<br/>चूँकि \(r \neq 1\) और \(r &gt; 0\) है, \(ar \neq ar^2\), इसलिए \(b_1, b_2, b_3, b_4\) समांतर श्रेढ़ी में नहीं हैं।<br/>गुणोत्तर श्रेढ़ी की जाँच:<br/>\[b_2^2 - b_1 b_3 = a^2(1 + r)^2 - a^2(1 + r + r^2) = a^2 r &gt; 0\]<br/>चूँकि \(b_2^2 \neq b_1 b_3\) है, \(b_1, b_2, b_3, b_4\) गुणोत्तर श्रेढ़ी में नहीं हैं। अतः पहला कथन सत्य है।<br/>हरात्मक श्रेढ़ी की जाँच:<br/>यदि \(b_1, b_2, b_3\) हरात्मक श्रेढ़ी में होते, तो:<br/>\[\frac{2}{a(1 + r)} = \frac{1}{a} + \frac{1}{a(1 + r + r^2)} \implies \frac{2}{1 + r} = \frac{2 + r + r^2}{1 + r + r^2}\]<br/>तिर्यक गुणा करने पर:<br/>\[2 + 2r + 2r^2 = 2 + 3r + 2r^2 + r^3 \implies r(1 + r^2) = 0\]<br/>चूँकि \(r &gt; 0\) है, इसका कोई हल नहीं है। अतः \(b_1, b_2, b_3, b_4\) हरात्मक श्रेढ़ी में नहीं हैं, इसलिए दूसरा कथन असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = 1, r = 2\) रखने पर \(b_1 = 1, b_2 = 3, b_3 = 7, b_4 = 15\) प्राप्त होते हैं, जो स्पष्ट रूप से न तो A.P., न G.P., और न ही H.P. में हैं। अतः पहला कथन सत्य है और दूसरा कथन असत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:sequences-and-series</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q11 - Discriminants and coefficients of two quadratic equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c, p, q\) be real numbers. Suppose \(\alpha, \beta\) are the roots of the equation \(x^2 + 2px + q = 0\) and \(\alpha, \frac{1}{\beta}\) are the roots of the equation \(ax^2 + 2bx + c = 0\), where \(\beta^2 \notin \{-1, 0, 1\}\).</p>
+<p>STATEMENT-1: \((p^2 - q)(b^2 - ac) \geq 0\)</p>
+<p>and</p>
+<p>STATEMENT-2: \(b \neq pa\) or \(c \neq qa\)</p>
+<hr/>
+<p>मान लीजिए \(a, b, c, p, q\) वास्तविक संख्याएँ हैं। मान लीजिए \(\alpha, \beta\) समीकरण \(x^2 + 2px + q = 0\) के मूल हैं और \(\alpha, \frac{1}{\beta}\) समीकरण \(ax^2 + 2bx + c = 0\) के मूल हैं, जहाँ \(\beta^2 \notin \{-1, 0, 1\}\) है।</p>
+<p>कथन-1: \((p^2 - q)(b^2 - ac) \geq 0\)</p>
+<p>और</p>
+<p>कथन-2: \(b \neq pa\) या \(c \neq qa\)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Coefficients \(a, b, c, p, q \in \mathbb{R}\). The roots of \(x^2 + 2px + q = 0\) are \(\alpha, \beta\), and the roots of \(ax^2 + 2bx + c = 0\) are \(\alpha, \frac{1}{\beta}\), with \(\beta^2 \notin \{-1, 0, 1\}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(ax^2 + 2bx + c = 0\) has two roots \(\alpha\) and \(\frac{1}{\beta}\), we have \(a \neq 0\). Non-real roots of a quadratic with real coefficients occur in complex conjugate pairs.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Discriminant of \(x^2 + 2px + q = 0\) is \(4(p^2 - q)\), and of \(ax^2 + 2bx + c = 0\) is \(4(b^2 - ac)\).<br/>2. A quadratic equation with real coefficients has real roots if and only if its discriminant is non-negative.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, examine whether \(\alpha\) can be non-real. If \(\alpha \notin \mathbb{R}\), then the other root of both real-coefficient quadratics must be \(\bar{\alpha}\). Hence \(\beta = \bar{\alpha}\) and \(\frac{1}{\beta} = \bar{\alpha}\), which implies \(\beta = \frac{1}{\beta}\), or \(\beta^2 = 1\). This contradicts \(\beta^2 \notin \{-1, 0, 1\}\).<br/>Therefore, \(\alpha\) must be real, which forces \(\beta = -2p - \alpha\) and \(\frac{1}{\beta}\) to also be real. Consequently, both quadratic equations have real roots, so:<br/>\[p^2 - q \ge 0 \quad \text{and} \quad b^2 - ac \ge 0\]<br/>Multiplying these two non-negative quantities gives \((p^2 - q)(b^2 - ac) \ge 0\). Thus, the first statement is true.<br/>Next, suppose for contradiction that \(b = pa\) and \(c = qa\). Then the second equation becomes \(a(x^2 + 2px + q) = 0\), which has the exact same root set \(\{\alpha, \beta\}\) as the first equation. Since \(\{\alpha, \beta\} = \{\alpha, \frac{1}{\beta}\}\), we must have \(\beta = \frac{1}{\beta}\), i.e., \(\beta^2 = 1\), contradicting \(\beta^2 \notin \{-1, 0, 1\}\). Hence, \(b \neq pa\) or \(c \neq qa\), so the second statement is also true.<br/>However, the second statement merely states that the two equations are not scalar multiples of each other; it does not explain why the roots must be real (nor why both discriminants are non-negative).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both statements are true, and the second statement is not a correct explanation for the first statement.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>गुणांक \(a, b, c, p, q \in \mathbb{R}\) हैं। \(x^2 + 2px + q = 0\) के मूल \(\alpha, \beta\) हैं, और \(ax^2 + 2bx + c = 0\) के मूल \(\alpha, \frac{1}{\beta}\) हैं, जहाँ \(\beta^2 \notin \{-1, 0, 1\}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(ax^2 + 2bx + c = 0\) के दो मूल \(\alpha\) और \(\frac{1}{\beta}\) हैं, इसलिए \(a \neq 0\) है। वास्तविक गुणांकों वाले द्विघात समीकरण के अवास्तविक मूल संयुग्मी युग्मों में आते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x^2 + 2px + q = 0\) का विविक्तकर \(4(p^2 - q)\) है, और \(ax^2 + 2bx + c = 0\) का विविक्तकर \(4(b^2 - ac)\) है।<br/>2. वास्तविक गुणांकों वाले द्विघात समीकरण के मूल वास्तविक होते हैं यदि और केवल यदि उसका विविक्तकर ऋणेतर हो।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सबसे पहले जाँचते हैं कि क्या \(\alpha\) अवास्तविक हो सकता है। यदि \(\alpha \notin \mathbb{R}\), तो दोनों वास्तविक-गुणांक वाले द्विघात समीकरणों का दूसरा मूल \(\bar{\alpha}\) होना चाहिए। अतः \(\beta = \bar{\alpha}\) और \(\frac{1}{\beta} = \bar{\alpha}\), जिससे \(\beta = \frac{1}{\beta}\) अर्थात् \(\beta^2 = 1\) प्राप्त होता है। यह \(\beta^2 \notin \{-1, 0, 1\}\) का खंडन करता है।<br/>इसलिए, \(\alpha\) को वास्तविक होना होगा, जिससे \(\beta = -2p - \alpha\) और \(\frac{1}{\beta}\) भी वास्तविक होंगे। परिणामस्वरूप, दोनों द्विघात समीकरणों के मूल वास्तविक हैं, अतः:<br/>\[p^2 - q \ge 0 \quad \text{तथा} \quad b^2 - ac \ge 0\]<br/>इन दोनों ऋणेतर राशियों का गुणनफल \((p^2 - q)(b^2 - ac) \ge 0\) होता है। इस प्रकार पहला कथन सत्य है।<br/>अब, मान लीजिए कि \(b = pa\) और \(c = qa\) है। तब दूसरा समीकरण \(a(x^2 + 2px + q) = 0\) बन जाता है, जिसके मूल पहले समीकरण के समान \(\{\alpha, \beta\}\) हैं। चूँकि \(\{\alpha, \beta\} = \{\alpha, \frac{1}{\beta}\}\), इसलिए \(\beta = \frac{1}{\beta}\) अर्थात् \(\beta^2 = 1\) होना चाहिए, जो \(\beta^2 \notin \{-1, 0, 1\}\) का खंडन करता है। अतः \(b \neq pa\) या \(c \neq qa\) सत्य है, इसलिए दूसरा कथन भी सत्य है।<br/>परंतु दूसरा कथन केवल यह बताता है कि दोनों समीकरण एक-दूसरे के अदिश गुणज नहीं हैं; यह इस बात की व्याख्या नहीं करता कि मूल वास्तविक क्यों हैं।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों कथन सत्य हैं, लेकिन दूसरा कथन पहले कथन का सही स्पष्टीकरण नहीं है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q12 - Parallel lines as chords and diameters of a circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider</p>
+\[L_{1}: 2x + 3y + p - 3 = 0\]
+\[L_{2}: 2x + 3y + p + 3 = 0,\]
+<p>where \(p\) is a real number, and \(C: x^2 + y^2 + 6x - 10y + 30 = 0\).</p>
+<p>STATEMENT-1: If line \(L_{1}\) is a chord of circle \(C\), then line \(L_{2}\) is not always a diameter of circle \(C\).</p>
+<p>and</p>
+<p>STATEMENT-2: If line \(L_{1}\) is a diameter of circle \(C\), then line \(L_{2}\) is not a chord of circle \(C\).</p>
+<hr/>
+<p>मान लीजिए</p>
+\[L_{1}: 2x + 3y + p - 3 = 0\]
+\[L_{2}: 2x + 3y + p + 3 = 0,\]
+<p>जहाँ \(p\) एक वास्तविक संख्या है, और \(C: x^2 + y^2 + 6x - 10y + 30 = 0\) है।</p>
+<p>कथन-1: यदि रेखा \(L_{1}\) वृत्त \(C\) की एक जीवा है, तो रेखा \(L_{2}\) सदैव वृत्त \(C\) का व्यास नहीं होती है।</p>
+<p>और</p>
+<p>कथन-2: यदि रेखा \(L_{1}\) वृत्त \(C\) का एक व्यास है, तो रेखा \(L_{2}\) वृत्त \(C\) की जीवा नहीं होती है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Lines \(L_1: 2x + 3y + p - 3 = 0\) and \(L_2: 2x + 3y + p + 3 = 0\) with \(p \in \mathbb{R}\), and circle \(C: x^2 + y^2 + 6x - 10y + 30 = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A line is a chord of a circle of radius \(r\) if its perpendicular distance from the center is strictly less than \(r\) (and it is a diameter if that distance is \(0\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Center of \(x^2 + y^2 + 2gx + 2fy + c = 0\) is \((-g, -f)\) and radius is \(\sqrt{g^2 + f^2 - c}\).<br/>2. Distance between parallel lines \(ax + by + c_1 = 0\) and \(ax + by + c_2 = 0\) is \(\frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For circle \(C\), center is \(O = (-3, 5)\) and radius is:<br/>\[r = \sqrt{(-3)^2 + 5^2 - 30} = \sqrt{9 + 25 - 30} = 2\]<br/>The perpendicular distance between the parallel lines \(L_1\) and \(L_2\) is:<br/>\[d = \frac{|(p + 3) - (p - 3)|}{\sqrt{2^2 + 3^2}} = \frac{6}{\sqrt{13}}\]<br/>Since \(\sqrt{13} &gt; 3\), we have \(d = \frac{6}{\sqrt{13}} &lt; \frac{6}{3} = 2 = r\).<br/>For the first statement: \(L_2\) is a diameter only when it passes through \((-3, 5)\), i.e., \(2(-3) + 3(5) + p + 3 = 0 \implies p = -12\). However, \(L_1\) is a chord whenever its distance from \((-3, 5)\) is less than \(2\), which holds for an entire interval of \(p\) values (e.g., \(p = -6\) makes \(L_1\) a diameter and hence a chord, while \(L_2\) is not a diameter). Thus, the first statement is true.<br/>For the second statement: if \(L_1\) is a diameter of circle \(C\), then \(L_1\) passes through the center \((-3, 5)\), so the perpendicular distance from the center to \(L_2\) equals the distance between \(L_1\) and \(L_2\), which is \(d = \frac{6}{\sqrt{13}} &lt; 2 = r\). Since this distance is strictly less than the radius, \(L_2\) intersects circle \(C\) at two distinct points and is therefore a chord of \(C\). Thus, the second statement is false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(6^2 = 36 &lt; 52 = 4 \times 13\), confirming \(\frac{6}{\sqrt{13}} &lt; 2\). Hence, the first statement is true and the second statement is false.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>रेखाएँ \(L_1: 2x + 3y + p - 3 = 0\) और \(L_2: 2x + 3y + p + 3 = 0\) जहाँ \(p \in \mathbb{R}\) है, तथा वृत्त \(C: x^2 + y^2 + 6x - 10y + 30 = 0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>त्रिज्या \(r\) वाले वृत्त की कोई रेखा जीवा तब होती है जब केंद्र से उसकी लंबवत दूरी \(r\) से कम हो (और यदि यह दूरी \(0\) हो, तो वह व्यास होती है)।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(x^2 + y^2 + 2gx + 2fy + c = 0\) का केंद्र \((-g, -f)\) और त्रिज्या \(\sqrt{g^2 + f^2 - c}\) होती है।<br/>2. समांतर रेखाओं \(ax + by + c_1 = 0\) और \(ax + by + c_2 = 0\) के बीच की दूरी \(\frac{|c_1 - c_2|}{\sqrt{a^2 + b^2}}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>वृत्त \(C\) का केंद्र \(O = (-3, 5)\) है और त्रिज्या है:<br/>\[r = \sqrt{(-3)^2 + 5^2 - 30} = \sqrt{9 + 25 - 30} = 2\]<br/>समांतर रेखाओं \(L_1\) और \(L_2\) के बीच की लंबवत दूरी है:<br/>\[d = \frac{|(p + 3) - (p - 3)|}{\sqrt{2^2 + 3^2}} = \frac{6}{\sqrt{13}}\]<br/>चूँकि \(\sqrt{13} &gt; 3\) है, इसलिए \(d = \frac{6}{\sqrt{13}} &lt; \frac{6}{3} = 2 = r\) है।<br/>पहले कथन के लिए: \(L_2\) केवल तब व्यास होती है जब वह \((-3, 5)\) से गुजरे, अर्थात् \(p = -12\) हो। परंतु \(L_1\) एक जीवा तब होती है जब केंद्र से उसकी दूरी \(2\) से कम हो, जो \(p\) के एक पूरे अंतराल के लिए सत्य है (उदाहरण के लिए \(p = -6\) पर \(L_1\) व्यास और अतः जीवा है, जबकि \(L_2\) व्यास नहीं है)। अतः पहला कथन सत्य है।<br/>दूसरे कथन के लिए: यदि \(L_1\) वृत्त \(C\) का व्यास है, तो \(L_1\) केंद्र \((-3, 5)\) से गुजरती है, इसलिए केंद्र से \(L_2\) की लंबवत दूरी \(L_1\) और \(L_2\) के बीच की दूरी के बराबर होगी, जो \(d = \frac{6}{\sqrt{13}} &lt; 2 = r\) है। चूँकि यह दूरी त्रिज्या से कम है, \(L_2\) वृत्त \(C\) को दो भिन्न बिंदुओं पर काटती है और इसलिए \(C\) की एक जीवा है। अतः दूसरा कथन असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(6^2 = 36 &lt; 52 = 4 \times 13\) से पुष्टि होती है कि \(\frac{6}{\sqrt{13}} &lt; 2\) है। अतः पहला कथन सत्य है और दूसरा कथन असत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:circles</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q13 - Solution of separable differential equation with initial condition</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let a solution \(y = y(x)\) of the differential equation</p>
+\[x\sqrt{x^2 - 1}\,dy - y\sqrt{y^2 - 1}\,dx = 0\]
+<p>satisfy \(y(2) = \frac{2}{\sqrt{3}}\).</p>
+<p>STATEMENT-1: \(y(x) = \sec\left(\sec^{-1}x - \frac{\pi}{6}\right)\)</p>
+<p>and</p>
+<p>STATEMENT-2: \(y(x)\) is given by</p>
+\[\frac{1}{y} = \frac{2\sqrt{3}}{x} - \sqrt{1 - \frac{1}{x^2}}\]
+<hr/>
+<p>मान लीजिए अवकल समीकरण</p>
+\[x\sqrt{x^2 - 1}\,dy - y\sqrt{y^2 - 1}\,dx = 0\]
+<p>का एक हल \(y = y(x)\), \(y(2) = \frac{2}{\sqrt{3}}\) को संतुष्ट करता है।</p>
+<p>कथन-1: \(y(x) = \sec\left(\sec^{-1}x - \frac{\pi}{6}\right)\)</p>
+<p>और</p>
+<p>कथन-2: \(y(x)\) निम्नलिखित द्वारा दिया गया है</p>
+\[\frac{1}{y} = \frac{2\sqrt{3}}{x} - \sqrt{1 - \frac{1}{x^2}}\]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Differential equation: \(x\sqrt{x^2 - 1}\,dy - y\sqrt{y^2 - 1}\,dx = 0\), with initial condition \(y(2) = \frac{2}{\sqrt{3}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Around \(x = 2 &gt; 1\) and \(y = \frac{2}{\sqrt{3}} &gt; 1\), both \(x &gt; 1\) and \(y &gt; 1\), so \(\sec^{-1}x \in \left(0, \frac{\pi}{2}\right)\) and \(\sec^{-1}y \in \left(0, \frac{\pi}{2}\right)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(\int \frac{dt}{t\sqrt{t^2 - 1}} = \sec^{-1}t + C\) for \(t &gt; 1\).<br/>2. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Separating the variables:<br/>\[\frac{dy}{y\sqrt{y^2 - 1}} = \frac{dx}{x\sqrt{x^2 - 1}}\]<br/>Integrating both sides (for \(x &gt; 1, y &gt; 1\)):<br/>\[\sec^{-1}y = \sec^{-1}x + C\]<br/>Applying the initial condition \(y(2) = \frac{2}{\sqrt{3}}\):<br/>\[\sec^{-1}\left(\frac{2}{\sqrt{3}}\right) = \sec^{-1}(2) + C \implies \frac{\pi}{6} = \frac{\pi}{3} + C \implies C = -\frac{\pi}{6}\]<br/>Thus:<br/>\[\sec^{-1}y = \sec^{-1}x - \frac{\pi}{6} \implies y(x) = \sec\left(\sec^{-1}x - \frac{\pi}{6}\right)\]<br/>So the first statement is true.<br/>Now take the reciprocal to check the second statement:<br/>\[\frac{1}{y} = \cos\left(\sec^{-1}x - \frac{\pi}{6}\right) = \cos(\sec^{-1}x)\cos\frac{\pi}{6} + \sin(\sec^{-1}x)\sin\frac{\pi}{6}\]<br/>For \(x &gt; 1\), \(\cos(\sec^{-1}x) = \frac{1}{x}\) and \(\sin(\sec^{-1}x) = \sqrt{1 - \frac{1}{x^2}}\). Therefore:<br/>\[\frac{1}{y} = \frac{1}{x}\cdot\frac{\sqrt{3}}{2} + \sqrt{1 - \frac{1}{x^2}}\cdot\frac{1}{2} = \frac{\sqrt{3}}{2x} + \frac{1}{2}\sqrt{1 - \frac{1}{x^2}}\]<br/>This does not match \(\frac{2\sqrt{3}}{x} - \sqrt{1 - \frac{1}{x^2}}\) (for example, at \(x = 2\), the expression in the second statement gives \(\frac{2\sqrt{3}}{2} - \frac{\sqrt{3}}{2} = \frac{\sqrt{3}}{2}\), which happens to match \(\frac{1}{y(2)}\), whereas at \(x = \frac{2}{\sqrt{3}}\) the first statement gives \(y = \sec(0) = 1\) while the second statement gives \(\frac{1}{y} = 3 - \frac{1}{2} = \frac{5}{2} \neq 1\)). Hence, the second statement is false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 2\), \(y = \sec(\frac{\pi}{3} - \frac{\pi}{6}) = \sec\frac{\pi}{6} = \frac{2}{\sqrt{3}}\), confirming the first statement. Thus, the first statement is true and the second statement is false.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>अवकल समीकरण: \(x\sqrt{x^2 - 1}\,dy - y\sqrt{y^2 - 1}\,dx = 0\), प्रारंभिक शर्त \(y(2) = \frac{2}{\sqrt{3}}\) के साथ।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x = 2 &gt; 1\) और \(y = \frac{2}{\sqrt{3}} &gt; 1\) के आस-पास, \(x &gt; 1\) और \(y &gt; 1\) दोनों हैं, इसलिए \(\sec^{-1}x \in \left(0, \frac{\pi}{2}\right)\) और \(\sec^{-1}y \in \left(0, \frac{\pi}{2}\right)\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. \(t &gt; 1\) के लिए \(\int \frac{dt}{t\sqrt{t^2 - 1}} = \sec^{-1}t + C\)<br/>2. \(\cos(A - B) = \cos A \cos B + \sin A \sin B\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चरों को पृथक करने पर:<br/>\[\frac{dy}{y\sqrt{y^2 - 1}} = \frac{dx}{x\sqrt{x^2 - 1}}\]<br/>दोनों पक्षों का समाकलन करने पर (\(x &gt; 1, y &gt; 1\) के लिए):<br/>\[\sec^{-1}y = \sec^{-1}x + C\]<br/>प्रारंभिक शर्त \(y(2) = \frac{2}{\sqrt{3}}\) लागू करने पर:<br/>\[\sec^{-1}\left(\frac{2}{\sqrt{3}}\right) = \sec^{-1}(2) + C \implies \frac{\pi}{6} = \frac{\pi}{3} + C \implies C = -\frac{\pi}{6}\]<br/>अतः:<br/>\[\sec^{-1}y = \sec^{-1}x - \frac{\pi}{6} \implies y(x) = \sec\left(\sec^{-1}x - \frac{\pi}{6}\right)\]<br/>इसलिए पहला कथन सत्य है।<br/>अब दूसरे कथन की जाँच के लिए व्युत्क्रम लेने पर:<br/>\[\frac{1}{y} = \cos\left(\sec^{-1}x - \frac{\pi}{6}\right) = \cos(\sec^{-1}x)\cos\frac{\pi}{6} + \sin(\sec^{-1}x)\sin\frac{\pi}{6}\]<br/>\(x &gt; 1\) के लिए, \(\cos(\sec^{-1}x) = \frac{1}{x}\) और \(\sin(\sec^{-1}x) = \sqrt{1 - \frac{1}{x^2}}\) है। अतः:<br/>\[\frac{1}{y} = \frac{1}{x}\cdot\frac{\sqrt{3}}{2} + \sqrt{1 - \frac{1}{x^2}}\cdot\frac{1}{2} = \frac{\sqrt{3}}{2x} + \frac{1}{2}\sqrt{1 - \frac{1}{x^2}}\]<br/>यह \(\frac{2\sqrt{3}}{x} - \sqrt{1 - \frac{1}{x^2}}\) से मेल नहीं खाता (उदाहरण के लिए, \(x = \frac{2}{\sqrt{3}}\) पर पहला कथन \(y = \sec(0) = 1\) देता है जबकि दूसरा कथन \(\frac{1}{y} = 3 - \frac{1}{2} = \frac{5}{2} \neq 1\) देता है)। अतः दूसरा कथन असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 2\) पर \(y = \sec(\frac{\pi}{3} - \frac{\pi}{6}) = \sec\frac{\pi}{6} = \frac{2}{\sqrt{3}}\), जो पहले कथन की पुष्टि करता है। अतः पहला कथन सत्य है और दूसरा कथन असत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is True; STATEMENT-2 is NOT a correct explanation for STATEMENT-1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>STATEMENT-1 is True, STATEMENT-2 is False</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>STATEMENT-1 is False, STATEMENT-2 is True</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differential-equations</text></tag>
+      <tag><text>typology:assertion-reason</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q14 - Second derivative relation of rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph for Question Nos. 14 to 16</strong></p>
+<p>Consider the function \(f: (-\infty, \infty) \to (-\infty, \infty)\) defined by</p>
+\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2.\]
+<p>Which of the following is true?</p>
+<hr/>
+<p><strong>प्रश्न संख्या 14 से 16 के लिए अनुच्छेद</strong></p>
+<p>फलन \(f: (-\infty, \infty) \to (-\infty, \infty)\) पर विचार कीजिए जो</p>
+\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2\]
+<p>द्वारा परिभाषित है।</p>
+<p>निम्नलिखित में से कौन-सा सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) with \(0 &lt; a &lt; 2\). Note that \(x^2 + ax + 1 = \left(x + \frac{a}{2}\right)^2 + \left(1 - \frac{a^2}{4}\right) &gt; 0\) for all \(x \in \mathbb{R}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We can rewrite \(f(x) = 1 - \frac{2ax}{x^2 + ax + 1}\) to simplify differentiation.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quotient rule: \(\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}\).<br/>2. Symmetry property: \(f(-x) = \frac{1}{f(x)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiate \(f(x) = 1 - \frac{2ax}{x^2 + ax + 1}\):<br/>\[f'(x) = -2a\frac{(x^2 + ax + 1) - x(2x + a)}{(x^2 + ax + 1)^2} = \frac{2a(x^2 - 1)}{(x^2 + ax + 1)^2}\]<br/>Evaluating at \(x = 1\) and \(x = -1\):<br/>\[f'(1) = 0, \quad f'(-1) = 0\]<br/>So \(f'(1)f'(-1) = 0\), which rules out non-zero products like \((2 - a)^2\) or \(-(2 + a)^2\).<br/>Now differentiate \(f'(x)\) to find \(f''(x)\):<br/>\[f''(x) = 2a\frac{2x(x^2 + ax + 1)^2 - (x^2 - 1)\cdot 2(x^2 + ax + 1)(2x + a)}{(x^2 + ax + 1)^4}\]<br/>At \(x = 1\), the \((x^2 - 1)\) term vanishes:<br/>\[f''(1) = 2a\frac{2(1)}{(1 + a + 1)^2} = \frac{4a}{(2 + a)^2} \implies (2 + a)^2 f''(1) = 4a\]<br/>At \(x = -1\), the \((x^2 - 1)\) term also vanishes:<br/>\[f''(-1) = 2a\frac{2(-1)}{(1 - a + 1)^2} = \frac{-4a}{(2 - a)^2} \implies (2 - a)^2 f''(-1) = -4a\]<br/>Adding the two equations:<br/>\[(2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 4a - 4a = 0\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Also check \((2 - a)^2 f''(1) - (2 + a)^2 f''(-1) = 4a\frac{(2-a)^2}{(2+a)^2} + 4a\frac{(2+a)^2}{(2-a)^2} &gt; 0 \neq 0\). Thus, \((2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 0\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) जहाँ \(0 &lt; a &lt; 2\) है। ध्यान दें कि सभी \(x \in \mathbb{R}\) के लिए \(x^2 + ax + 1 = \left(x + \frac{a}{2}\right)^2 + \left(1 - \frac{a^2}{4}\right) &gt; 0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अवकलन को सरल बनाने के लिए हम \(f(x) = 1 - \frac{2ax}{x^2 + ax + 1}\) लिख सकते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. भागफल नियम: \(\left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}\)<br/>2. सममिति गुण: \(f(-x) = \frac{1}{f(x)}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(f(x) = 1 - \frac{2ax}{x^2 + ax + 1}\) का अवकलन करने पर:<br/>\[f'(x) = -2a\frac{(x^2 + ax + 1) - x(2x + a)}{(x^2 + ax + 1)^2} = \frac{2a(x^2 - 1)}{(x^2 + ax + 1)^2}\]<br/>\(x = 1\) और \(x = -1\) पर मान ज्ञात करने पर:<br/>\[f'(1) = 0, \quad f'(-1) = 0\]<br/>अतः \(f'(1)f'(-1) = 0\) है।<br/>अब \(f''(x)\) ज्ञात करने के लिए \(f'(x)\) का अवकलन करने पर:<br/>\[f''(x) = 2a\frac{2x(x^2 + ax + 1)^2 - (x^2 - 1)\cdot 2(x^2 + ax + 1)(2x + a)}{(x^2 + ax + 1)^4}\]<br/>\(x = 1\) पर, \((x^2 - 1)\) वाला पद शून्य हो जाता है:<br/>\[f''(1) = 2a\frac{2(1)}{(1 + a + 1)^2} = \frac{4a}{(2 + a)^2} \implies (2 + a)^2 f''(1) = 4a\]<br/>\(x = -1\) पर भी \((x^2 - 1)\) वाला पद शून्य हो जाता है:<br/>\[f''(-1) = 2a\frac{2(-1)}{(1 - a + 1)^2} = \frac{-4a}{(2 - a)^2} \implies (2 - a)^2 f''(-1) = -4a\]<br/>दोनों समीकरणों को जोड़ने पर:<br/>\[(2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 4a - 4a = 0\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \((2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 0\) सत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\((2 + a)^2 f''(1) + (2 - a)^2 f''(-1) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\((2 - a)^2 f''(1) - (2 + a)^2 f''(-1) = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(1)f'(-1) = (2 - a)^2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f'(1)f'(-1) = -(2 + a)^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q15 - Monotonicity and local extremum of rational function</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph for Question Nos. 14 to 16</strong></p>
+<p>Consider the function \(f: (-\infty, \infty) \to (-\infty, \infty)\) defined by</p>
+\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2.\]
+<p>Which of the following is true?</p>
+<hr/>
+<p><strong>प्रश्न संख्या 14 से 16 के लिए अनुच्छेद</strong></p>
+<p>फलन \(f: (-\infty, \infty) \to (-\infty, \infty)\) पर विचार कीजिए जो</p>
+\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2\]
+<p>द्वारा परिभाषित है।</p>
+<p>निम्नलिखित में से कौन-सा सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) with \(0 &lt; a &lt; 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function is decreasing on an interval if \(f'(x) &lt; 0\) there, and has a local minimum at \(x = c\) if \(f'(c) = 0\) and \(f''(c) &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>From differentiation of \(f(x)\):<br/>\[f'(x) = \frac{2a(x^2 - 1)}{(x^2 + ax + 1)^2}\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(0 &lt; a &lt; 2\), we have \(2a &gt; 0\) and \((x^2 + ax + 1)^2 &gt; 0\) for all \(x \in \mathbb{R}\).<br/>Thus, the sign of \(f'(x)\) is determined solely by \(x^2 - 1\):<br/>- For \(x \in (-1, 1)\), \(x^2 - 1 &lt; 0\), so \(f'(x) &lt; 0\). Therefore, \(f(x)\) is strictly decreasing on \((-1, 1)\).<br/>- For \(x &gt; 1\), \(x^2 - 1 &gt; 0\), so \(f'(x) &gt; 0\).<br/>Since \(f'(x)\) changes sign from negative to positive as \(x\) crosses \(1\) (and \(f''(1) = \frac{4a}{(2 + a)^2} &gt; 0\)), \(f(x)\) has a local minimum at \(x = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(f(0) = 1\); at \(x = 1\), \(f(1) = \frac{2 - a}{2 + a} &lt; 1\), consistent with \(f\) decreasing on \((-1, 1)\) and attaining a local minimum at \(x = 1\). Thus, \(f(x)\) is decreasing on \((-1, 1)\) and has a local minimum at \(x = 1\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}\) जहाँ \(0 &lt; a &lt; 2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई फलन किसी अंतराल पर ह्रासमान होता है यदि वहाँ \(f'(x) &lt; 0\) हो, और \(x = c\) पर स्थानीय निम्निष्ठ रखता है यदि \(f'(c) = 0\) तथा \(f''(c) &gt; 0\) हो।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(f(x)\) के अवकलन से:<br/>\[f'(x) = \frac{2a(x^2 - 1)}{(x^2 + ax + 1)^2}\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(0 &lt; a &lt; 2\) है, सभी \(x \in \mathbb{R}\) के लिए \(2a &gt; 0\) और \((x^2 + ax + 1)^2 &gt; 0\) है।<br/>अतः \(f'(x)\) का चिह्न केवल \(x^2 - 1\) द्वारा निर्धारित होता है:<br/>- \(x \in (-1, 1)\) के लिए, \(x^2 - 1 &lt; 0\), इसलिए \(f'(x) &lt; 0\) है। अतः \(f(x)\), \((-1, 1)\) पर ह्रासमान है।<br/>- \(x &gt; 1\) के लिए, \(x^2 - 1 &gt; 0\), इसलिए \(f'(x) &gt; 0\) है।<br/>चूँकि \(x = 1\) को पार करने पर \(f'(x)\) का चिह्न ऋणात्मक से धनात्मक में बदलता है (और \(f''(1) = \frac{4a}{(2 + a)^2} &gt; 0\) है), इसलिए \(f(x)\) का \(x = 1\) पर एक स्थानीय निम्निष्ठ है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 0\) पर \(f(0) = 1\) और \(x = 1\) पर \(f(1) = \frac{2 - a}{2 + a} &lt; 1\) है, जो \((-1, 1)\) पर ह्रासमान होने और \(x = 1\) पर स्थानीय निम्निष्ठ होने के अनुरूप है। अतः \(f(x)\), \((-1, 1)\) पर ह्रासमान है और \(x = 1\) पर इसका एक स्थानीय निम्निष्ठ है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(f(x)\) is decreasing on \((-1, 1)\) and has a local minimum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is increasing on \((-1, 1)\) and has a local maximum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is increasing on \((-1, 1)\) but has neither a local maximum nor a local minimum at \(x = 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(x)\) is decreasing on \((-1, 1)\) but has neither a local maximum nor a local minimum at \(x = 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:application-of-derivatives</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2008_Q16 - Sign of derivative of integral function</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>Paragraph for Question Nos. 14 to 16</strong></p>
+<p>Consider the function \(f: (-\infty, \infty) \to (-\infty, \infty)\) defined by</p>
+\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2.\]
+<p>Let</p>
+\[g(x) = \int_{0}^{e^x} \frac{f'(t)}{1 + t^2} \, dt.\]
+<p>Which of the following is true?</p>
+<hr/>
+<p><strong>प्रश्न संख्या 14 से 16 के लिए अनुच्छेद</strong></p>
+<p>फलन \(f: (-\infty, \infty) \to (-\infty, \infty)\) पर विचार कीजिए जो</p>
+\[f(x) = \frac{x^2 - ax + 1}{x^2 + ax + 1}, \quad 0 &lt; a &lt; 2\]
+<p>द्वारा परिभाषित है।</p>
+<p>मान लीजिए</p>
+\[g(x) = \int_{0}^{e^x} \frac{f'(t)}{1 + t^2} \, dt\]
+<p>निम्नलिखित में से कौन-सा सत्य है?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{0}^{e^x} \frac{f'(t)}{1 + t^2}\,dt\), where \(f(t) = \frac{t^2 - at + 1}{t^2 + at + 1}\) and \(0 &lt; a &lt; 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For all \(x \in \mathbb{R}\), \(e^x &gt; 0\). Specifically, \(0 &lt; e^x &lt; 1\) for \(x \in (-\infty, 0)\), and \(e^x &gt; 1\) for \(x \in (0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Leibniz integral rule: \(\frac{d}{dx}\int_{0}^{h(x)} \phi(t)\,dt = \phi(h(x))\,h'(x)\).<br/>2. \(f'(t) = \frac{2a(t^2 - 1)}{(t^2 + at + 1)^2}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating \(g(x)\) using the Leibniz rule:<br/>\[g'(x) = \frac{f'(e^x)}{1 + e^{2x}} \cdot e^x = \frac{2a(e^{2x} - 1)}{(e^{2x} + ae^x + 1)^2} \cdot \frac{e^x}{1 + e^{2x}}\]<br/>Since \(2a &gt; 0\), \(e^x &gt; 0\), \((e^{2x} + ae^x + 1)^2 &gt; 0\), and \(1 + e^{2x} &gt; 0\) for all \(x \in \mathbb{R}\), the sign of \(g'(x)\) is the same as the sign of \(e^{2x} - 1\):<br/>- For \(x \in (-\infty, 0)\), \(e^{2x} &lt; 1\), so \(e^{2x} - 1 &lt; 0 \implies g'(x) &lt; 0\) (negative).<br/>- For \(x \in (0, \infty)\), \(e^{2x} &gt; 1\), so \(e^{2x} - 1 &gt; 0 \implies g'(x) &gt; 0\) (positive).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(x = 0\), \(g'(0) = 0\), and \(g'(x)\) changes sign from negative on \((-\infty, 0)\) to positive on \((0, \infty)\). Thus, \(g'(x)\) is negative on \((-\infty, 0)\) and positive on \((0, \infty)\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(g(x) = \int_{0}^{e^x} \frac{f'(t)}{1 + t^2}\,dt\), जहाँ \(f(t) = \frac{t^2 - at + 1}{t^2 + at + 1}\) और \(0 &lt; a &lt; 2\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी \(x \in \mathbb{R}\) के लिए \(e^x &gt; 0\) है। विशेष रूप से, \(x \in (-\infty, 0)\) के लिए \(0 &lt; e^x &lt; 1\) और \(x \in (0, \infty)\) के लिए \(e^x &gt; 1\) है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. लाइब्निज़ समाकलन नियम: \(\frac{d}{dx}\int_{0}^{h(x)} \phi(t)\,dt = \phi(h(x))\,h'(x)\)<br/>2. \(f'(t) = \frac{2a(t^2 - 1)}{(t^2 + at + 1)^2}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>लाइब्निज़ नियम का उपयोग करके \(g(x)\) का अवकलन करने पर:<br/>\[g'(x) = \frac{f'(e^x)}{1 + e^{2x}} \cdot e^x = \frac{2a(e^{2x} - 1)}{(e^{2x} + ae^x + 1)^2} \cdot \frac{e^x}{1 + e^{2x}}\]<br/>चूँकि सभी \(x \in \mathbb{R}\) के लिए \(2a &gt; 0\), \(e^x &gt; 0\), \((e^{2x} + ae^x + 1)^2 &gt; 0\), और \(1 + e^{2x} &gt; 0\) हैं, इसलिए \(g'(x)\) का चिह्न \(e^{2x} - 1\) के चिह्न के समान है:<br/>- \(x \in (-\infty, 0)\) के लिए, \(e^{2x} &lt; 1\), इसलिए \(e^{2x} - 1 &lt; 0 \implies g'(x) &lt; 0\) (ऋणात्मक)।<br/>- \(x \in (0, \infty)\) के लिए, \(e^{2x} &gt; 1\), इसलिए \(e^{2x} - 1 &gt; 0 \implies g'(x) &gt; 0\) (धनात्मक)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 0\) पर \(g'(0) = 0\) है, और \(g'(x)\) का चिह्न \((-\infty, 0)\) पर ऋणात्मक से \((0, \infty)\) पर धनात्मक में बदलता है। अतः \(g'(x)\), \((-\infty, 0)\) पर ऋणात्मक है और \((0, \infty)\) पर धनात्मक है।</p>]]></text></generalfeedback>
+    <defaultgrade>1.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g^{\prime}(x)\) is positive on \((-\infty, 0)\) and negative on \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g^{\prime}(x)\) is negative on \((-\infty, 0)\) and positive on \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g^{\prime}(x)\) changes sign on both \((-\infty, 0)\) and \((0, \infty)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g^{\prime}(x)\) does not change sign on \((-\infty, \infty)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2008</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

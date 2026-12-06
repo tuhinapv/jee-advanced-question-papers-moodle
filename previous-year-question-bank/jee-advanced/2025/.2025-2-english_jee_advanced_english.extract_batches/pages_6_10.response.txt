@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q13 - Principal argument of sum of powers of omega</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a non-zero complex number \(z\), let \(\arg(z)\) denote the principal argument of \(z\), with \(-\pi < \arg(z) \leq \pi\). Let \(\omega\) be the cube root of unity for which \(0 < \arg(\omega) < \pi\). Let</p><p>\[\alpha = \arg \left( \sum_{n=1}^{2025} (-\omega)^n \right).\]</p><p>Then the value of \(\frac{3\alpha}{\pi}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given a complex cube root of unity \(\omega\) with \(0 < \arg(\omega) < \pi\), and \(\alpha = \arg\left(\sum_{n=1}^{2025} (-\omega)^n\right)\), where \(\arg(z) \in (-\pi, \pi]\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(0 < \arg(\omega) < \pi\), \(\omega = e^{i 2\pi/3}\), which satisfies \(\omega^3 = 1\) and \(1 + \omega + \omega^2 = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the geometric sequence \((-\omega)^n\), notice \((-\omega)^6 = \omega^6 = 1\), and the sum of any six consecutive terms is zero because \((-\omega) + \omega^2 - 1 + \omega - \omega^2 + 1 = 0\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Divide \(2025\) by \(6\):<br/>\[2025 = 6 \times 337 + 3\]<br/>Since the first \(2022\) terms sum to zero in groups of \(6\), the sum reduces to the last three terms (or equivalently, the first three terms):<br/>\[\sum_{n=1}^{2025} (-\omega)^n = (-\omega)^1 + (-\omega)^2 + (-\omega)^3 = -\omega + \omega^2 - 1\]<br/>Using \(1 + \omega = -\omega^2\):<br/>\[-\omega + \omega^2 - 1 = \omega^2 - (1 + \omega) = \omega^2 - (-\omega^2) = 2\omega^2\]<br/>Since \(\omega = e^{i 2\pi/3}\), we have \(\omega^2 = e^{i 4\pi/3} = e^{-i 2\pi/3}\). Thus the principal argument of \(2\omega^2\) is:<br/>\[\alpha = \arg(2\omega^2) = -\frac{2\pi}{3}\]<br/>Therefore:<br/>\[\frac{3\alpha}{\pi} = \frac{3(-2\pi/3)}{\pi} = -2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(-\frac{2\pi}{3} \in (-\pi, \pi]\), \(\alpha\) is the valid principal argument. Thus, \(\frac{3\alpha}{\pi} = -2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>-2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:complex-numbers</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q14 - Derivative of composite inverse function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to (0, 4)\) be functions defined by</p><p>\[f(x) = \log_e(x^2 + 2x + 4), \quad \text{and} \quad g(x) = \frac{4}{1 + e^{-2x}}.\]</p><p>Define the composite function \(f \circ g^{-1}\) by \((f \circ g^{-1})(x) = f(g^{-1}(x))\), where \(g^{-1}\) is the inverse of the function \(g\).</p><p>Then the value of the derivative of the composite function \(f \circ g^{-1}\) at \(x = 2\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = \log_e(x^2 + 2x + 4)\) and \(g(x) = \frac{4}{1 + e^{-2x}}\), and we need \((f \circ g^{-1})'(2)\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Since \(g: \mathbb{R} \to (0, 4)\) is strictly increasing and differentiable with \(g'(x) > 0\), its inverse \(g^{-1}\) is differentiable on \((0, 4)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Chain Rule and Inverse Function Theorem:<br/>\[(f \circ g^{-1})'(x) = f'(g^{-1}(x)) \cdot (g^{-1})'(x) = \frac{f'(g^{-1}(x))}{g'(g^{-1}(x))}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First find \(y = g^{-1}(2)\) by solving \(g(y) = 2\):<br/>\[\frac{4}{1 + e^{-2y}} = 2 \implies 1 + e^{-2y} = 2 \implies e^{-2y} = 1 \implies y = 0\]<br/>Next, differentiate \(f(x)\) and \(g(x)\):<br/>\[f'(x) = \frac{2x + 2}{x^2 + 2x + 4} \implies f'(0) = \frac{2}{4} = \frac{1}{2}\]<br/>\[g'(x) = \frac{8e^{-2x}}{(1 + e^{-2x})^2} \implies g'(0) = \frac{8(1)}{(1 + 1)^2} = 2\]<br/>Therefore:<br/>\[(f \circ g^{-1})'(2) = \frac{f'(0)}{g'(0)} = \frac{1/2}{2} = \frac{1}{4} = 0.25\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both \(f\) and \(g\) are smooth near \(0\) and \(g'(0) \neq 0\). Thus, the value of the derivative at \(x = 2\) is \(0.25\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.25</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:differentiation</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q15 - Telescoping sum of cosecant products</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let</p><p>\[\alpha = \frac{1}{\sin 60^\circ \sin 61^\circ} + \frac{1}{\sin 62^\circ \sin 63^\circ} + \dots + \frac{1}{\sin 118^\circ \sin 119^\circ}.\]</p><p>Then the value of</p><p>\[\left( \frac{\csc 1^\circ}{\alpha} \right)^2\]</p><p>is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given the sum of \(30\) terms:<br/>\[\alpha = \sum_{k=0}^{29} \frac{1}{\sin(60^\circ + 2k^\circ)\sin(61^\circ + 2k^\circ)}\]<br/>and we need to evaluate \(\left(\frac{\csc 1^\circ}{\alpha}\right)^2\).</p><p><strong>Step 2: Model and Conventions</strong><br/>Multiplying \(\alpha\) by \(\sin 1^\circ\) converts each term into a difference of cotangents. Pairing terms symmetrically around \(90^\circ\) allows the entire sum to telescope.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We use the identity \(\frac{\sin 1^\circ}{\sin\theta \sin(\theta + 1^\circ)} = \cot\theta - \cot(\theta + 1^\circ)\) and the supplementary angle relation \(\cot(180^\circ - \phi) = -\cot\phi\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Multiply \(\alpha\) by \(\sin 1^\circ\):<br/>\[\alpha \sin 1^\circ = \sum_{k=0}^{29} \left[\cot(60^\circ + 2k^\circ) - \cot(61^\circ + 2k^\circ)\right]\]<br/>Split the sum into \(0 \le k \le 14\) and \(15 \le k \le 29\). In the second sum, let \(k = 29 - m\) for \(0 \le m \le 14\):<br/>\[\cot(60^\circ + 2(29 - m)^\circ) - \cot(61^\circ + 2(29 - m)^\circ) = \cot(118^\circ - 2m^\circ) - \cot(119^\circ - 2m^\circ)\]\[= -\cot(62^\circ + 2m^\circ) + \cot(61^\circ + 2m^\circ)\]<br/>Adding the \(m\)-th term from the first sum and the corresponding term from the second sum gives:<br/>\[\left[\cot(60^\circ + 2m^\circ) - \cot(61^\circ + 2m^\circ)\right] + \left[\cot(61^\circ + 2m^\circ) - \cot(62^\circ + 2m^\circ)\right] = \cot(60^\circ + 2m^\circ) - \cot(62^\circ + 2m^\circ)\]<br/>Summing from \(m = 0\) to \(14\) telescopes to:<br/>\[\alpha \sin 1^\circ = \cot 60^\circ - \cot 90^\circ = \frac{1}{\sqrt{3}} - 0 = \frac{1}{\sqrt{3}}\]<br/>Hence:<br/>\[^\text{Since } \frac{\csc 1^\circ}{\alpha} = \frac{1}{\alpha \sin 1^\circ} = \sqrt{3}, \quad \left(\frac{\csc 1^\circ}{\alpha}\right)^2 = (\sqrt{3})^2 = 3.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Every term in the original sum is positive and the telescoping cancellation is exact. Thus, the value is \(3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:trigonometric-identities</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_Q16 - Definite integral using reciprocal substitution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>If</p><p>\[\alpha = \int_{\frac{1}{2}}^{2} \frac{\tan^{-1} x}{2x^2 - 3x + 2} \, dx,\]</p><p>then the value of \(\sqrt{7} \tan \left( \frac{2\alpha\sqrt{7}}{\pi} \right)\) is ____.</p><p>(Here, the inverse trigonometric function \(\tan^{-1} x\) assumes values in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\alpha = \int_{1/2}^{2} \frac{\tan^{-1} x}{2x^2 - 3x + 2}\,dx\), with \(\tan^{-1} x \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\).</p><p><strong>Step 2: Model and Conventions</strong><br/>On the interval \(\left[\frac{1}{2}, 2\right]\), \(x > 0\) and \(2x^2 - 3x + 2 = 2\left(x - \frac{3}{4}\right)^2 + \frac{7}{8} > 0\), so the integrand is continuous and positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(t > 0\), \(\tan^{-1}\left(\frac{1}{t}\right) + \tan^{-1} t = \frac{\pi}{2}\). Also \(\int \frac{du}{u^2 + a^2} = \frac{1}{a}\tan^{-1}\left(\frac{u}{a}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(x = \frac{1}{t}\), so \(dx = -\frac{dt}{t^2}\):<br/>\[\alpha = \int_{1/2}^{2} \frac{\tan^{-1}(1/t)}{2/t^2 - 3/t + 2} \cdot \frac{dt}{t^2} = \int_{1/2}^{2} \frac{\frac{\pi}{2} - \tan^{-1} t}{2t^2 - 3t + 2}\,dt\]<br/>Adding this to the original integral for \(\alpha\) gives:<br/>\[2\alpha = \frac{\pi}{2} \int_{1/2}^{2} \frac{dx}{2x^2 - 3x + 2} \implies \alpha = \frac{\pi}{4} \int_{1/2}^{2} \frac{dx}{2\left[\left(x - \frac{3}{4}\right)^2 + \frac{7}{16}\right]}\]<br/>Evaluating the integral:<br/>\[\alpha = \frac{\pi}{8} \cdot \frac{4}{\sqrt{7}} \left[\tan^{-1}\left(\frac{4x - 3}{\sqrt{7}}\right)\right]_{1/2}^{2} = \frac{\pi}{2\sqrt{7}} \left[\tan^{-1}\left(\frac{5}{\sqrt{7}}\right) + \tan^{-1}\left(\frac{1}{\sqrt{7}}\right)\right]\]<br/>Since \(\frac{5}{\sqrt{7}} \cdot \frac{1}{\sqrt{7}} = \frac{5}{7} < 1\):<br/>\[\tan^{-1}\left(\frac{5}{\sqrt{7}}\right) + \tan^{-1}\left(\frac{1}{\sqrt{7}}\right) = \tan^{-1}\left(\frac{\frac{6}{\sqrt{7}}}{1 - \frac{5}{7}}\right) = \tan^{-1}(3\sqrt{7})\]<br/>Thus \(\frac{2\alpha\sqrt{7}}{\pi} = \tan^{-1}(3\sqrt{7})\), which yields:<br/>\[\sqrt{7}\tan\left(\frac{2\alpha\sqrt{7}}{\pi}\right) = \sqrt{7}(3\sqrt{7}) = 21\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The product condition \(\frac{5}{7} < 1\) ensures no \(\pi\) shift in the \(\tan^{-1}\) addition formula. Therefore, the value is \(21\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>21</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION1_Q01 - Dimensional formula of thermoelectric figure of merit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A temperature difference can generate e.m.f. in some materials. Let \(S\) be the e.m.f. produced per unit temperature difference between the ends of a wire, \(\sigma\) the electrical conductivity and \(\kappa\) the thermal conductivity of the material of the wire. Taking \(M\), \(L\), \(T\), \(I\) and \(K\) as dimensions of mass, length, time, current and temperature, respectively, the dimensional formula of the quantity \(Z = \frac{S^2\sigma}{\kappa}\) is:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(S\) is e.m.f. per unit temperature difference, \(\sigma\) is electrical conductivity, \(\kappa\) is thermal conductivity, and \(Z = \frac{S^2 \sigma}{\kappa}\). Base dimensions are \(M, L, T, I, K\).</p><p><strong>Step 2: Model and Conventions</strong><br/>We express the dimensions of \(S\), \(\sigma\), and \(\kappa\) in terms of potential \(V\) (or power \(P = VI\)) and the base dimensions \(M, L, T, I, K\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \([S] = \frac{[V]}{[K]}\).<br/>2. From Ohm's law \(J = \sigma E\), \([\sigma] = \frac{[I/L^2]}{[V/L]} = \frac{[I]}{[V][L]}\).<br/>3. From Fourier's law \(\frac{dQ}{dt} = \kappa A \frac{dT}{dx}\), \([\kappa] = \frac{[P]}{[L][K]}\), where \([P] = [V][I] = [M^1 L^2 T^{-3}]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the dimensions of \(S^2 \sigma\):<br/>\[[S^2 \sigma] = \left(\frac{[V]}{[K]}\right)^2 \cdot \frac{[I]}{[V][L]} = \frac{[V][I]}{[L][K]^2} = \frac{[P]}{[L][K]^2}\]<br/>Divide by the dimensions of \(\kappa\):<br/>\[[Z] = \frac{[S^2 \sigma]}{[\kappa]} = \frac{[P]/([L][K]^2)}{[P]/([L][K])} = [K^{-1}] = [M^0 L^0 T^0 I^0 K^{-1}]\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice \(Z\) is the thermoelectric figure of merit, for which \(ZT\) is dimensionless, confirming \([Z] = [K^{-1}]\). Thus, the dimensional formula is \([M^0 L^0 T^0 I^0 K^{-1}]\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([M^0 L^0 T^0 I^0 K^0]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\([M^0 L^0 T^0 I^0 K^{-1}]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([M^1 L^2 T^{-2} I^{-1} K^{-1}]\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\([M^1 L^2 T^{-4} I^{-1} K^{-1}]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:units-and-dimensions</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION1_Q02 - Electric flux through plane cutting coaxial cylinders</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two co-axial conducting cylinders of same length \(\ell\) with radii \(\sqrt{2}R\) and \(2R\) are kept, as shown in Fig. 1. The charge on the inner cylinder is \(Q\) and the outer cylinder is grounded. The annular region between the cylinders is filled with a material of dielectric constant \(\kappa = 5\). Consider an imaginary plane of the same length \(\ell\) at a distance \(R\) from the common axis of the cylinders. This plane is parallel to the axis of the cylinders. The cross-sectional view of this arrangement is shown in Fig. 2. Ignoring edge effects, the flux of the electric field through the plane is (\(\epsilon_0\) is the permittivity of free space):</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Fig. 1" /></p><p>Fig. 1</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Fig. 2" /></p><p>Fig. 2</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two coaxial conducting cylinders of length \(\ell\) have inner radius \(a = \sqrt{2}R\) and outer radius \(b = 2R\). The inner cylinder carries charge \(Q\), the outer cylinder is grounded, and the annular region has dielectric constant \(\kappa = 5\). An imaginary plane of length \(\ell\) is parallel to the common axis at perpendicular distance \(R\) from it.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Ignoring edge effects, the electric field is purely radial in the annular region \(\sqrt{2}R < r < 2R\), and zero for \(r < \sqrt{2}R\) and \(r > 2R\). By symmetry, the flux through the upper and lower halves of the plane in the annular region is identical.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Gauss's law in a linear dielectric, the radial electric field in the annular region is:<br/>\[E(r) = \frac{Q}{2\pi \kappa \epsilon_0 r \ell}\]<br/>The flux through the plane is \(\Phi = \int \vec{E} \cdot d\vec{A}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In the cross-section, let \(y\) be the distance along the plane from the point closest to the axis. Then \(r = \sqrt{R^2 + y^2}\), and the component of \(\vec{E}\) normal to the plane is \(E(r) \cos\theta = E(r)\frac{R}{r}\).<br/>The limits of \(y\) in the annular region \(\sqrt{2}R < r < 2R\) are from \(y_1 = \sqrt{(\sqrt{2}R)^2 - R^2} = R\) (corresponding to \(\theta_1 = \frac{\pi}{4}\)) to \(y_2 = \sqrt{(2R)^2 - R^2} = \sqrt{3}R\) (corresponding to \(\theta_2 = \frac{\pi}{3}\)).<br/>Including both symmetric halves:<br/>\[\Phi = 2 \int_{R}^{\sqrt{3}R} \frac{Q}{2\pi \kappa \epsilon_0 r \ell} \cdot \frac{R}{r} \cdot \ell\,dy = \frac{QR}{\pi \kappa \epsilon_0} \int_{R}^{\sqrt{3}R} \frac{dy}{R^2 + y^2}\]<br/>Substituting \(y = R\tan\theta\) (\(dy = R\sec^2\theta\,d\theta\)):<br/>\[\Phi = \frac{Q}{\pi \kappa \epsilon_0} \int_{\pi/4}^{\pi/3} d\theta = \frac{Q}{\pi \kappa \epsilon_0}\left(\frac{\pi}{3} - \frac{\pi}{4}\right) = \frac{Q}{12\kappa\epsilon_0}\]<br/>Substituting \(\kappa = 5\):<br/>\[\Phi = \frac{Q}{12 \times 5 \epsilon_0} = \frac{Q}{60\epsilon_0}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Equivalently, the plane intercepts an angular sector of \(2\left(\frac{\pi}{3} - \frac{\pi}{4}\right) = \frac{\pi}{6}\) out of \(2\pi\), which is \(\frac{1}{12}\) of the total flux \(\frac{Q}{\kappa \epsilon_0}\). Thus, the electric flux through the plane is \(\frac{Q}{60\epsilon_0}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{Q}{30\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{Q}{15\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{Q}{60\epsilon_0}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{Q}{120\epsilon_0}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION1_Q03 - Frequency ratio of spring-hinged rod oscillations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>As shown in the figures, a uniform rod \(OO'\) of length \(l\) is hinged at the point \(O\) and held in place vertically between two walls using two massless springs of same spring constant. The springs are connected at the midpoint and at the top-end (\(O'\)) of the rod, as shown in Fig. 1 and the rod is made to oscillate by a small angular displacement. The frequency of oscillation of the rod is \(f_1\). On the other hand, if both the springs are connected at the midpoint of the rod, as shown in Fig. 2 and the rod is made to oscillate by a small angular displacement, then the frequency of oscillation is \(f_2\). Ignoring gravity and assuming motion only in the plane of the diagram, the value of \(\frac{f_1}{f_2}\) is:</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Fig. 1" /></p><p>Fig. 1</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Fig. 2" /></p><p>Fig. 2</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform rod \(OO'\) of length \(l\) is hinged at \(O\) and held vertically by two massless springs each of spring constant \(k\). In the first configuration, the springs are attached at distances \(\frac{l}{2}\) and \(l\) from \(O\) (frequency \(f_1\)). In the second configuration, both springs are attached at distance \(\frac{l}{2}\) from \(O\) (frequency \(f_2\)). Gravity is ignored.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a small angular displacement \(\theta\) from the vertical, a spring attached at distance \(d\) from \(O\) is stretched or compressed by \(x \approx d\theta\), producing a restoring torque \(\tau = -k d^2 \theta\) about \(O\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For angular simple harmonic motion \(\tau = -I\alpha = -\kappa_{\text{eff}}\theta\), the angular frequency is \(\omega = \sqrt{\frac{\kappa_{\text{eff}}}{I}}\), and the frequency is \(f = \frac{\omega}{2\pi}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>In the first configuration (springs at \(\frac{l}{2}\) and \(l\)):<br/>\[\kappa_{\text{eff},1} = k\left(\frac{l}{2}\right)^2 + k(l)^2 = \frac{5}{4}kl^2\]<br/>In the second configuration (both springs at \(\frac{l}{2}\)):<br/>\[\kappa_{\text{eff},2} = k\left(\frac{l}{2}\right)^2 + k\left(\frac{l}{2}\right)^2 = \frac{1}{2}kl^2\]<br/>Since the moment of inertia \(I\) of the rod about \(O\) is the same in both cases:<br/>\[\frac{f_1}{f_2} = \sqrt{\frac{\kappa_{\text{eff},1}}{\kappa_{\text{eff},2}}} = \sqrt{\frac{5/4}{1/2}} = \sqrt{\frac{5}{2}}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Having one spring at \(O'\) instead of the midpoint increases the restoring torque, so \(f_1 > f_2\), consistent with \(\sqrt{\frac{5}{2}} > 1\). Thus, \(\frac{f_1}{f_2} = \sqrt{\frac{5}{2}}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{2}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5}{2}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{5}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:simple-harmonic-motion</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION1_Q04 - Orbital separation rate in binary star mass transfer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a star of mass \(m_2\) kg revolving in a circular orbit around another star of mass \(m_1\) kg with \(m_1 \gg m_2\). The heavier star slowly acquires mass from the lighter star at a constant rate of \(\gamma\) kg/s. In this transfer process, there is no other loss of mass. If the separation between the centers of the stars is \(r\), then its relative rate of change \(\frac{1}{r}\frac{dr}{dt}\) (in \(\text{s}^{-1}\)) is given by:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two stars of masses \(m_1\) and \(m_2\) (\(m_1 \gg m_2\)) revolve in a circular orbit of separation \(r\). Mass transfers from the lighter star to the heavier star at a constant rate \(\gamma\), with no external mass loss, so \(\frac{dm_1}{dt} = +\gamma\), \(\frac{dm_2}{dt} = -\gamma\), and \(M = m_1 + m_2\) is constant.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since there is no external torque or mass loss from the binary system, the total orbital angular momentum \(L\) of the two-body system is conserved.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a circular binary orbit, the total orbital angular momentum is:<br/>\[L = \mu \sqrt{G M r} = \frac{m_1 m_2}{\sqrt{m_1 + m_2}}\sqrt{G r}\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the natural logarithm of \(L\) and differentiating with respect to time \(t\) (noting \(L\) and \(m_1 + m_2\) are constant):<br/>\[\frac{1}{m_1}\frac{dm_1}{dt} + \frac{1}{m_2}\frac{dm_2}{dt} + \frac{1}{2r}\frac{dr}{dt} = 0\]<br/>Substituting \(\frac{dm_1}{dt} = \gamma\) and \(\frac{dm_2}{dt} = -\gamma\):<br/>\[\frac{\gamma}{m_1} - \frac{\gamma}{m_2} + \frac{1}{2r}\frac{dr}{dt} = 0 \implies \frac{1}{r}\frac{dr}{dt} = 2\gamma\left(\frac{1}{m_2} - \frac{1}{m_1}\right)\]<br/>Using \(m_1 \gg m_2\), we have \(\frac{1}{m_1} \ll \frac{1}{m_2}\), so:<br/>\[\frac{1}{r}\frac{dr}{dt} \approx +\frac{2\gamma}{m_2}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because mass transfers from the lighter star to the heavier star, the separation \(r\) must increase (\(\frac{1}{r}\frac{dr}{dt} > 0\)). None of the four original choices matches this positive result (all four original choices are negative, and the official key awarded marks to all). Therefore, the editorial choice stating that none of the original options is correct is added here and is not part of the source paper.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-\frac{3\gamma}{2m_2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-\frac{2\gamma}{m_2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-\frac{2\gamma}{m_1}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(-\frac{3\gamma}{2m_1}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>None of the original options is correct.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:gravitation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION2_Q05 - Electrostatic potential and charge on grounded sphere</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A positive point charge of \(10^{-8}\text{ C}\) is kept at a distance of \(20\text{ cm}\) from the center of a neutral conducting sphere of radius \(10\text{ cm}\). The sphere is then grounded and the charge on the sphere is measured. The grounding is then removed and subsequently the point charge is moved by a distance of \(10\text{ cm}\) further away from the center of the sphere along the radial direction. Taking \(\frac{1}{4\pi\epsilon_0} = 9 \times 10^9\text{ Nm}^2/\text{C}^2\) (where \(\epsilon_0\) is the permittivity of free space), which of the following statements is/are correct:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A point charge \(q = 10^{-8}\text{ C}\) is initially at distance \(d_1 = 20\text{ cm} = 0.2\text{ m}\) from the center of a neutral conducting sphere of radius \(R = 10\text{ cm} = 0.1\text{ m}\). Later, the sphere is grounded, ungrounded, and \(q\) is moved to \(d_2 = 30\text{ cm} = 0.3\text{ m}\). We have \(\frac{1}{4\pi\epsilon_0} = 9 \times 10^9\text{ Nm}^2/\text{C}^2\).</p><p><strong>Step 2: Model and Conventions</strong><br/>A conducting sphere is an equipotential surface. Since any charge on the sphere lies on its surface at distance \(R\) from the center, its contribution to the potential at the center is \(\frac{1}{4\pi\epsilon_0}\frac{q_{\text{sphere}}}{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The electrostatic potential of the sphere equals the potential at its center:<br/>\[V_{\text{sphere}} = \frac{1}{4\pi\epsilon_0}\left(\frac{q}{d} + \frac{q_{\text{sphere}}}{R}\right)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Before grounding, \(q_{\text{sphere}} = 0\) and \(d = d_1 = 0.2\text{ m}\):<br/>\[V_{\text{initial}} = \frac{9 \times 10^9 \times 10^{-8}}{0.2} = 450\text{ V}\]<br/>2. When grounded, \(V_{\text{sphere}} = 0\):<br/>\[\frac{q}{d_1} + \frac{q'}{R} = 0 \implies q' = -\frac{R}{d_1}q = -\frac{0.1}{0.2}(10^{-8}) = -5 \times 10^{-9}\text{ C}\]<br/>Since the sphere started with \(0\) charge and ended with \(-5 \times 10^{-9}\text{ C}\), a charge of \(+5 \times 10^{-9}\text{ C}\) flowed from the sphere to the ground.<br/>3. After removing the grounding, \(q' = -5 \times 10^{-9}\text{ C}\) remains constant on the sphere. Moving \(q\) to \(d_2 = 0.3\text{ m}\) gives the final potential:<br/>\[V_{\text{final}} = 9 \times 10^9 \left(\frac{10^{-8}}{0.3} + \frac{-5 \times 10^{-9}}{0.1}\right) = 300 - 450 = -150\text{ V}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Thus, before grounding the potential is \(450\text{ V}\), the charge flowing to the ground is \(5 \times 10^{-9}\text{ C}\), and the charge on the sphere after ungrounding is \(-5 \times 10^{-9}\text{ C}\) (whereas the final potential is \(-150\text{ V}\), not \(300\text{ V}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Before the grounding, the electrostatic potential of the sphere is \(450\text{ V}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Charge flowing from the sphere to the ground because of grounding is \(5 \times 10^{-9}\text{ C}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>After the grounding is removed, the charge on the sphere is \(-5 \times 10^{-9}\text{ C}\).</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The final electrostatic potential of the sphere is \(300\text{ V}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

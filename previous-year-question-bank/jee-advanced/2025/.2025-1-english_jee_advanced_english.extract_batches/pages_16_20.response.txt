@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION3_NUMERICAL_Q08 - Maximum variation of weight in oscillating elevator</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A person sitting inside an elevator performs a weighing experiment with an object of mass \(50\text{ kg}\). Suppose that the variation of the height \(y\) (in \(\text{m}\)) of the elevator, from the ground, with time \(t\) (in \(\text{s}\)) is given by</p>
+\[y = 8 \left[ 1 + \sin \left( \frac{2\pi t}{T} \right) \right],\]
+<p>where \(T = 40\pi\text{ s}\). Taking acceleration due to gravity, \(g = 10\text{ m/s}^2\), the maximum variation of the object's weight (in \(\text{N}\)) as observed in the experiment is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of object \(m = 50\text{ kg}\), elevator height \(y(t) = 8\left[1 + \sin\left(\frac{2\pi t}{T}\right)\right]\text{ m}\), time period \(T = 40\pi\text{ s}\), and \(g = 10\text{ m/s}^2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Take the upward vertical direction as positive. The apparent weight of the object is the normal reaction \(N = m(g + a_y)\), where \(a_y = \frac{d^2 y}{dt^2}\) is the upward acceleration of the elevator.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angular frequency: \(\omega = \frac{2\pi}{T}\).<br/>
+2. Maximum variation in apparent weight: \(\Delta W = N_{\max} - N_{\min} = 2 m a_{\max}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The angular frequency of the elevator's oscillation is:<br/>
+\[\omega = \frac{2\pi}{40\pi} = \frac{1}{20}\text{ rad/s}.\]
+Differentiating \(y(t)\) twice with respect to \(t\) gives the acceleration:<br/>
+\[v_y = \frac{dy}{dt} = 8\omega \cos(\omega t),\]
+\[a_y = \frac{d^2 y}{dt^2} = -8\omega^2 \sin(\omega t) = -8\left(\frac{1}{20}\right)^2 \sin(\omega t) = -0.02\sin(\omega t)\text{ m/s}^2.\]
+Thus, the apparent weight at time \(t\) is:<br/>
+\[N(t) = m(g + a_y) = 50\left(10 - 0.02\sin(\omega t)\right) = 500 - 1.0\sin(\omega t)\text{ N}.\]
+The maximum and minimum observed weights are:<br/>
+\[N_{\max} = 500 + 1 = 501\text{ N}, \qquad N_{\min} = 500 - 1 = 499\text{ N}.\]
+Therefore, the maximum variation in the object's weight is:<br/>
+\[\Delta W = N_{\max} - N_{\min} = 501 - 499 = 2\text{ N}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(a_{\max} = 0.02\text{ m/s}^2 \ll g\), the object never loses contact with the weighing scale. Thus, the maximum variation of the object's weight is \(2\text{ N}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:apparent-weight-and-shm</text></tag>
+      <tag><text>chapter:laws-of-motion</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION3_NUMERICAL_Q09 - Magnetic field amplitude of electromagnetic wave from photon density</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A cube of unit volume contains \(35 \times 10^7\) photons of frequency \(10^{15}\text{ Hz}\). If the energy of all the photons is viewed as the average energy being contained in the electromagnetic waves within the same volume, then the amplitude of the magnetic field is \(\alpha \times 10^{-9}\text{ T}\). Taking permeability of free space \(\mu_0 = 4\pi \times 10^{-7}\text{ Tm/A}\), Planck's constant \(h = 6 \times 10^{-34}\text{ Js}\) and \(\pi = \frac{22}{7}\), the value of \(\alpha\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Number of photons per unit volume \(n = 35 \times 10^7\text{ m}^{-3}\), frequency \(\nu = 10^{15}\text{ Hz}\), \(\mu_0 = 4\pi \times 10^{-7}\text{ T}\cdot\text{m/A}\), \(h = 6 \times 10^{-34}\text{ J}\cdot\text{s}\), and \(\pi = \frac{22}{7}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In an electromagnetic wave in vacuum, the average energy density is equally shared between the electric and magnetic fields.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Photon energy density: \(u = n h \nu\).<br/>
+2. Average energy density of an electromagnetic wave in terms of magnetic field amplitude \(B_0\): \(u = \frac{B_0^2}{2\mu_0}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Compute the total photon energy per unit volume:<br/>
+\[u = (35 \times 10^7) \times (6 \times 10^{-34}) \times 10^{15} = 210 \times 10^{-12} = 2.1 \times 10^{-10}\text{ J/m}^3.\]
+Equating this to the average energy density \(\frac{B_0^2}{2\mu_0}\):<br/>
+\[\frac{B_0^2}{2\mu_0} = 2.1 \times 10^{-10} \implies B_0^2 = 2 \times \left(4 \times \frac{22}{7} \times 10^{-7}\right) \times 2.1 \times 10^{-10}.\]
+Simplifying:<br/>
+\[B_0^2 = 8 \times 22 \times 0.3 \times 10^{-17} = 52.8 \times 10^{-17} = 5.28 \times 10^{-16}\text{ T}^2.\]
+Taking the square root:<br/>
+\[B_0 = \sqrt{5.28} \times 10^{-8}\text{ T} \approx 2.298 \times 10^{-8}\text{ T} = 22.98 \times 10^{-9}\text{ T}.\]
+Comparing with \(B_0 = \alpha \times 10^{-9}\text{ T}\), we obtain \(\alpha \approx 22.98\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking: \(2.3^2 = 5.29 \approx 5.28\), so \(B_0 \approx 23 \times 10^{-9}\text{ T}\). Thus, \(\alpha \approx 22.98\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>23</text>
+      <tolerance>2</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:energy-density-of-electromagnetic-waves</text></tag>
+      <tag><text>chapter:electromagnetic-waves</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION3_NUMERICAL_Q10 - Ratio of radiative heat transfer with radiation shields</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two identical plates \(P\) and \(Q\), radiating as perfect black bodies, are kept in vacuum at constant absolute temperatures \(T_P\) and \(T_Q\), respectively, with \(T_Q &lt; T_P\), as shown in Fig. 1. The radiated power transferred per unit area from \(P\) to \(Q\) is \(W_0\). Subsequently, two more plates, identical to \(P\) and \(Q\), are introduced between \(P\) and \(Q\), as shown in Fig. 2. Assume that heat transfer takes place only between adjacent plates. If the power transferred per unit area in the direction from \(P\) to \(Q\) (Fig. 2) in the steady state is \(W_S\), then the ratio \(\frac{W_0}{W_S}\) is ____.</p>
+<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Fig. 1: Two blackbody plates P and Q" /></p>
+<p>Fig. 1</p>
+<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Fig. 2: Two blackbody plates P and Q with two intermediate plates" /></p>
+<p>Fig. 2</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two identical blackbody plates \(P\) and \(Q\) are maintained at temperatures \(T_P\) and \(T_Q\) (\(T_Q &lt; T_P\)). In Fig. 1, the net radiated power per unit area from \(P\) to \(Q\) is \(W_0\). In Fig. 2, two identical blackbody plates are placed between \(P\) and \(Q\), and the steady-state power per unit area is \(W_S\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let the steady-state absolute temperatures of the two intermediate plates (from \(P\) to \(Q\)) be \(T_1\) and \(T_2\). All plates are large parallel blackbody planes (emissivity \(e = 1\), view factor \(1\)).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Stefan-Boltzmann law, the net radiative power transferred per unit area between two parallel blackbody plates at temperatures \(T_{\text{hot}}\) and \(T_{\text{cold}}\) is:<br/>
+\[W = \sigma (T_{\text{hot}}^4 - T_{\text{cold}}^4).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In Fig. 1 (no intermediate plates):<br/>
+\[W_0 = \sigma (T_P^4 - T_Q^4).\]
+In Fig. 2, in the steady state, the net heat flux \(W_S\) between each pair of adjacent plates is identical:<br/>
+\[W_S = \sigma (T_P^4 - T_1^4),\]
+\[W_S = \sigma (T_1^4 - T_2^4),\]
+\[W_S = \sigma (T_2^4 - T_Q^4).\]
+Adding these three equations cancels \(T_1^4\) and \(T_2^4\):<br/>
+\[3 W_S = \sigma (T_P^4 - T_Q^4) = W_0.\]
+Therefore, the ratio is:<br/>
+\[\frac{W_0}{W_S} = 3.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>In general, introducing \(N\) identical blackbody radiation shields reduces the radiative heat flux by a factor of \(N + 1\). For \(N = 2\), the factor is \(2 + 1 = 3\). Thus, \(\frac{W_0}{W_S} = 3\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:stefan-boltzmann-law-and-radiation</text></tag>
+      <tag><text>chapter:thermal-properties-of-matter</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION3_NUMERICAL_Q11 - Brewster angle reflection inside glass sphere with air cavity</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A solid glass sphere of refractive index \(n = \sqrt{3}\) and radius \(R\) contains a spherical air cavity of radius \(\frac{R}{2}\), as shown in the figure. A very thin glass layer is present at the point \(O\) so that the air cavity (refractive index \(n = 1\)) remains inside the glass sphere. An unpolarized, unidirectional and monochromatic light source \(S\) emits a light ray from a point inside the glass sphere towards the periphery of the glass sphere. If the light is reflected from the point \(O\) and is fully polarized, then the angle of incidence at the inner surface of the glass sphere is \(\theta\). The value of \(\sin\theta\) is ____.</p>
+<p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Solid glass sphere of radius R with spherical air cavity of radius R/2" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A solid glass sphere of radius \(R\) and refractive index \(n = \sqrt{3}\) contains a spherical air cavity (\(n_{\text{air}} = 1\)) of radius \(\frac{R}{2}\) tangent to the outer sphere at point \(O\). A light ray inside the glass strikes the inner surface of the glass sphere at angle of incidence \(\theta\), reflects, and subsequently reflects at \(O\) as fully polarized light.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For reflected light to be completely linearly polarized, the reflection must occur at Brewster's angle \(\theta_B\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Brewster's law for reflection from a medium of refractive index \(n_2\) when incident from medium \(n_1\): \(\tan\theta_B = \frac{n_2}{n_1}\).<br/>
+2. Law of reflection: angle of incidence equals angle of reflection.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For the ray inside glass (\(n_1 = \sqrt{3}\)) reflecting at the glass-air interface (\(n_2 = 1\)), Brewster's angle is:<br/>
+\[\tan\theta_B = \frac{1}{\sqrt{3}} \implies \theta_B = 30^\circ.\]
+By the geometry of the circle of radius \(R\), any chord of the outer sphere makes equal angles with the normals (radii) at both of its endpoints. Since the ray reflects at the outer sphere with angle of incidence \(\theta\) and reaches point \(O\) on the outer sphere, its angle of incidence at \(O\) is also \(\theta\).<br/>
+For the reflected ray from \(O\) to be fully polarized, we must have \(\theta = \theta_B = 30^\circ\).<br/>
+Therefore:<br/>
+\[\sin\theta = \sin 30^\circ = 0.5.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that \(\theta = 30^\circ\) is less than the critical angle \(\theta_c = \sin^{-1}\left(\frac{1}{\sqrt{3}}\right) \approx 35.26^\circ\), so partial reflection occurs at Brewster's angle without total internal reflection. Thus, \(\sin\theta = 0.5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:polarization-and-brewsters-law</text></tag>
+      <tag><text>chapter:wave-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION3_NUMERICAL_Q12 - Absolute error in slit width from single slit diffraction</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A single slit diffraction experiment is performed to determine the slit width using the equation, \(\frac{bd}{D} = m\lambda\), where \(b\) is the slit width, \(D\) the shortest distance between the slit and the screen, \(d\) the distance between the \(m^{\text{th}}\) diffraction maximum and the central maximum, and \(\lambda\) is the wavelength. \(D\) and \(d\) are measured with scales of least count of \(1\text{ cm}\) and \(1\text{ mm}\), respectively. The values of \(\lambda\) and \(m\) are known precisely to be \(600\text{ nm}\) and \(3\), respectively. The absolute error (in \(\mu\text{m}\)) in the value of \(b\) estimated using the diffraction maximum that occurs for \(m = 3\) with \(d = 5\text{ mm}\) and \(D = 1\text{ m}\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\frac{bd}{D} = m\lambda\) with \(m = 3\), \(\lambda = 600\text{ nm} = 0.6\text{ }\mu\text{m}\), \(D = 1\text{ m} = 100\text{ cm}\), \(\Delta D = 1\text{ cm}\), \(d = 5\text{ mm}\), and \(\Delta d = 1\text{ mm}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(m\) and \(\lambda\) are known precisely, \(\Delta m = 0\) and \(\Delta \lambda = 0\). Maximum absolute error is computed by adding the fractional errors of \(D\) and \(d\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(b = \frac{m\lambda D}{d}\), the maximum fractional error is:<br/>
+\[\frac{\Delta b}{b} = \frac{\Delta D}{D} + \frac{\Delta d}{d}.\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, calculate the estimated value of \(b\):<br/>
+\[b = \frac{3 \times (600 \times 10^{-9}\text{ m}) \times 1\text{ m}}{5 \times 10^{-3}\text{ m}} = 360 \times 10^{-6}\text{ m} = 360\text{ }\mu\text{m}.\]
+Next, compute the fractional error in \(b\):<br/>
+\[\frac{\Delta b}{b} = \frac{1\text{ cm}}{100\text{ cm}} + \frac{1\text{ mm}}{5\text{ mm}} = 0.01 + 0.20 = 0.21.\]
+Multiply by \(b\) to find the absolute error \(\Delta b\):<br/>
+\[\Delta b = 0.21 \times 360\text{ }\mu\text{m} = 75.6\text{ }\mu\text{m}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The dominant contribution to the error comes from the \(20\%\) uncertainty in \(d\). Thus, the absolute error in \(b\) is \(75.6\text{ }\mu\text{m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>75.6</text>
+      <tolerance>2</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:error-analysis-and-diffraction</text></tag>
+      <tag><text>chapter:units-and-measurements</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION3_NUMERICAL_Q13 - Neutron temperature from de Broglie wavelength of Bohr electron</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an electron in the \(n = 3\) orbit of a hydrogen-like atom with atomic number \(Z\). At absolute temperature \(T\), a neutron having thermal energy \(k_B T\) has the same de Broglie wavelength as that of this electron. If this temperature is given by \(T = \frac{Z^2 h^2}{\alpha \pi^2 a_0^2 m_N k_B}\), (where \(h\) is the Planck's constant, \(k_B\) is the Boltzmann constant, \(m_N\) is the mass of the neutron and \(a_0\) is the first Bohr radius of hydrogen atom) then the value of \(\alpha\) is ____.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electron is in the \(n = 3\) Bohr orbit of a hydrogen-like atom of atomic number \(Z\). A neutron of mass \(m_N\) and kinetic energy \(E = k_B T\) has the same de Broglie wavelength as the electron.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the non-relativistic de Broglie relation for the neutron and the Bohr quantization condition for the electron.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Bohr radius of the \(n^{\text{th}}\) orbit: \(r_n = \frac{n^2 a_0}{Z}\).<br/>
+2. Standing-wave condition for the \(n^{\text{th}}\) Bohr orbit: \(2\pi r_n = n \lambda_e\).<br/>
+3. de Broglie wavelength of a particle of mass \(m_N\) and kinetic energy \(E\): \(\lambda_N = \frac{h}{\sqrt{2 m_N E}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the Bohr quantization condition for \(n = 3\):<br/>
+\[\lambda_e = \frac{2\pi r_3}{3} = \frac{2\pi}{3} \cdot \frac{3^2 a_0}{Z} = \frac{6\pi a_0}{Z}.\]
+The de Broglie wavelength of the neutron with thermal energy \(k_B T\) is:<br/>
+\[\lambda_N = \frac{h}{\sqrt{2 m_N k_B T}}.\]
+Equating \(\lambda_N = \lambda_e\):<br/>
+\[\frac{h}{\sqrt{2 m_N k_B T}} = \frac{6\pi a_0}{Z}.\]
+Squaring both sides:<br/>
+\[\frac{h^2}{2 m_N k_B T} = \frac{36 \pi^2 a_0^2}{Z^2} \implies T = \frac{Z^2 h^2}{72 \pi^2 a_0^2 m_N k_B}.\]
+Comparing with \(T = \frac{Z^2 h^2}{\alpha \pi^2 a_0^2 m_N k_B}\), we find \(\alpha = 72\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Dimensional check: \(\frac{h^2}{a_0^2 m_N k_B}\) has dimensions \(\frac{(\text{J}\cdot\text{s})^2}{\text{m}^2 \cdot \text{kg} \cdot (\text{J/K})} = \text{K}\). Thus, \(\alpha = 72\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>72</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:de-broglie-wavelength-and-bohr-model</text></tag>
+      <tag><text>chapter:dual-nature-of-radiation-and-matter</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2025_SECTION4_MATCHLIST_Q14 - Electric field at midpoint of two ideal dipoles</text></name>
+    <questiontext format="html"><text><![CDATA[<p>List-I shows four configurations, each consisting of a pair of ideal electric dipoles. Each dipole has a dipole moment of magnitude \(p\), oriented as marked by arrows in the figures. In all the configurations the dipoles are fixed such that they are at a distance \(2r\) apart along the \(x\) direction. The midpoint of the line joining the two dipoles is \(X\). The possible resultant electric fields \(\vec{E}\) at \(X\) are given in List-II.</p>
+<p>Choose the option that describes the correct match between the entries in List-I to those in List-II.</p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) <img src="@@PLUGINFILE@@/img-14.jpeg" alt="Configuration P: both dipoles along +j" /></td><td>(1) \(\vec{E} = 0\)</td></tr>
+    <tr><td>(Q) <img src="@@PLUGINFILE@@/img-15.jpeg" alt="Configuration Q: left dipole +j, right dipole -j" /></td><td>(2) \(\vec{E} = -\frac{p}{2\pi\epsilon_0 r^3}\hat{j}\)</td></tr>
+    <tr><td>(R) <img src="@@PLUGINFILE@@/img-16.jpeg" alt="Configuration R: left dipole +j, right dipole +i" /></td><td>(3) \(\vec{E} = -\frac{p}{4\pi\epsilon_0 r^3}(\hat{i} - \hat{j})\)</td></tr>
+    <tr><td>(S) <img src="@@PLUGINFILE@@/img-17.jpeg" alt="Configuration S: both dipoles along +i" /></td><td>(4) \(\vec{E} = \frac{p}{4\pi\epsilon_0 r^3}(2\hat{i} - \hat{j})\)</td></tr>
+    <tr><td></td><td>(5) \(\vec{E} = \frac{p}{\pi\epsilon_0 r^3}\hat{i}\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two ideal dipoles of moment magnitude \(p\) are located at \((-r, 0)\) and \((+r, 0)\). The midpoint \(X\) is at \((0, 0)\), at distance \(r\) from each dipole.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the standard coordinate axes \(\hat{i}\) (to the right) and \(\hat{j}\) (upward) shown in the figures.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Axial electric field of a dipole \(\vec{p}\) at distance \(r\): \(\vec{E}_{\text{axial}} = \frac{2\vec{p}}{4\pi\epsilon_0 r^3}\) (in the same direction as \(\vec{p}\) on both sides along the dipole axis).<br/>
+2. Equatorial electric field of a dipole \(\vec{p}\) at distance \(r\): \(\vec{E}_{\text{eq}} = -\frac{\vec{p}}{4\pi\epsilon_0 r^3}\) (opposite to \(\vec{p}\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(E_0 = \frac{p}{4\pi\epsilon_0 r^3}\). By superposition, \(\vec{E} = \vec{E}_1 + \vec{E}_2\):<br/>
+- For (P): Both dipoles point along \(+\hat{j}\) (equatorial position for \(X\)), so \(\vec{E}_1 = -E_0\hat{j}\) and \(\vec{E}_2 = -E_0\hat{j}\). Thus:<br/>
+\[\vec{E} = -2E_0\hat{j} = -\frac{p}{2\pi\epsilon_0 r^3}\hat{j},\]
+which matches (2).<br/>
+- For (Q): The left dipole points along \(+\hat{j}\) (\(\vec{E}_1 = -E_0\hat{j}\)) and the right dipole points along \(-\hat{j}\) (\(\vec{E}_2 = +E_0\hat{j}\)). Thus:<br/>
+\[\vec{E} = -E_0\hat{j} + E_0\hat{j} = \vec{0},\]
+which matches (1).<br/>
+- For (R): The left dipole points along \(+\hat{j}\) (\(\vec{E}_1 = -E_0\hat{j}\)) and the right dipole points along \(+\hat{i}\) (axial position for \(X\), so \(\vec{E}_2 = +2E_0\hat{i}\)). Thus:<br/>
+\[\vec{E} = E_0(2\hat{i} - \hat{j}) = \frac{p}{4\pi\epsilon_0 r^3}(2\hat{i} - \hat{j}),\]
+which matches (4).<br/>
+- For (S): Both dipoles point along \(+\hat{i}\) (axial position for \(X\)), so \(\vec{E}_1 = +2E_0\hat{i}\) and \(\vec{E}_2 = +2E_0\hat{i}\). Thus:<br/>
+\[\vec{E} = 4E_0\hat{i} = \frac{p}{\pi\epsilon_0 r^3}\hat{i},\]
+which matches (5).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, the correct matching is (P) \(\to\) (2), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (5).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P \(\to\) 3, Q \(\to\) 1, R \(\to\) 2, S \(\to\) 4</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P \(\to\) 4, Q \(\to\) 5, R \(\to\) 3, S \(\to\) 1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P \(\to\) 2, Q \(\to\) 1, R \(\to\) 4, S \(\to\) 5</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>P \(\to\) 2, Q \(\to\) 1, R \(\to\) 3, S \(\to\) 5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:electric-dipole-field</text></tag>
+      <tag><text>chapter:electrostatics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

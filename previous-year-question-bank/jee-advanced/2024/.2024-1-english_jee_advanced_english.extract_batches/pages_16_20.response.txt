@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION4_Q14 - Cyclic thermodynamic process on P-T diagram</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of a monatomic ideal gas undergoes the cyclic process \(J \rightarrow K \rightarrow L \rightarrow M \rightarrow J\), as shown in the P-T diagram.</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" /></p><p>Match the quantities mentioned in List-I with their values in List-II and choose the correct option.</p><p>[R is the gas constant.]</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) Work done in the complete cyclic process</td><td>(1) \(RT_0 - 4RT_0\ln 2\)</td></tr><tr><td>(Q) Change in the internal energy of the gas in the process JK</td><td>(2) \(0\)</td></tr><tr><td>(R) Heat given to the gas in the process KL</td><td>(3) \(3RT_0\)</td></tr><tr><td>(S) Change in the internal energy of the gas in the process MJ</td><td>(4) \(-2RT_0\ln 2\)</td></tr><tr><td></td><td>(5) \(-3RT_0\ln 2\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>One mole (\(n = 1\)) of a monatomic ideal gas undergoes the cycle \(J(T_0, P_0) \to K(3T_0, P_0) \to L(3T_0, 2P_0) \to M(T_0, 2P_0) \to J(T_0, P_0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a monatomic ideal gas, \(C_V = \frac{3}{2}R\). Work done by the gas is \(W = \int P\,dV\), and heat given to the gas is \(Q = \Delta U + W\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(n = 1\) mole of an ideal gas: \(\Delta U = C_V \Delta T = \frac{3}{2}R\Delta T\). For an isobaric process, \(W = P\Delta V = R\Delta T\). For an isothermal process at temperature \(T\), \(\Delta U = 0\) and \(W = Q = RT\ln\left(\frac{P_i}{P_f}\right)\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Process \(J \to K\) (isobaric at \(P_0\), \(T_0 \to 3T_0\)):<br/>\[W_{JK} = R(3T_0 - T_0) = 2RT_0, \quad \Delta U_{JK} = \frac{3}{2}R(3T_0 - T_0) = 3RT_0\]<br/>2. Process \(K \to L\) (isothermal at \(3T_0\), \(P_0 \to 2P_0\)):<br/>\[\Delta U_{KL} = 0, \quad W_{KL} = R(3T_0)\ln\left(\frac{P_0}{2P_0}\right) = -3RT_0\ln 2\]<br/>\[Q_{KL} = \Delta U_{KL} + W_{KL} = -3RT_0\ln 2\]<br/>3. Process \(L \to M\) (isobaric at \(2P_0\), \(3T_0 \to T_0\)):<br/>\[W_{LM} = R(T_0 - 3T_0) = -2RT_0\]<br/>4. Process \(M \to J\) (isothermal at \(T_0\), \(2P_0 \to P_0\)):<br/>\[\Delta U_{MJ} = 0, \quad W_{MJ} = RT_0\ln\left(\frac{2P_0}{P_0}\right) = RT_0\ln 2\]<br/>5. Total work in the complete cycle:<br/>\[W_{\text{total}} = W_{JK} + W_{KL} + W_{LM} + W_{MJ} = 2RT_0 - 3RT_0\ln 2 - 2RT_0 + RT_0\ln 2 = -2RT_0\ln 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The matching is (P) \(\to\) \(-2RT_0\ln 2\), (Q) \(\to\) \(3RT_0\), (R) \(\to\) \(-3RT_0\ln 2\), and (S) \(\to\) \(0\), which corresponds to P \(\to\) 4, Q \(\to\) 3, R \(\to\) 5, S \(\to\) 2.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 1;\mathrm{Q}\rightarrow 3;\mathrm{R}\rightarrow 5;\mathrm{S}\rightarrow 4\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 4;\mathrm{Q}\rightarrow 3;\mathrm{R}\rightarrow 5;\mathrm{S}\rightarrow 2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 4;\mathrm{Q}\rightarrow 1;\mathrm{R}\rightarrow 2;\mathrm{S}\rightarrow 2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 2;\mathrm{Q}\rightarrow 5;\mathrm{R}\rightarrow 3;\mathrm{S}\rightarrow 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION4_Q15 - Equivalent capacitance of four parallel metal sheets</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Four identical thin, square metal sheets, \(S_1\), \(S_2\), \(S_3\) and \(S_4\), each of side \(a\) are kept parallel to each other with equal distance \(d\) (\(\ll a\)) between them, as shown in the figure. Let \(C_0 = \varepsilon_0 a^2 / d\), where \(\varepsilon_0\) is the permittivity of free space.</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" /></p><p>Match the quantities mentioned in List-I with their values in List-II and choose the correct option.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) The capacitance between \(S_1\) and \(S_4\), with \(S_2\) and \(S_3\) not connected, is</td><td>(1) \(3C_0\)</td></tr><tr><td>(Q) The capacitance between \(S_1\) and \(S_4\), with \(S_2\) shorted to \(S_3\), is</td><td>(2) \(C_0/2\)</td></tr><tr><td>(R) The capacitance between \(S_1\) and \(S_3\), with \(S_2\) shorted to \(S_4\), is</td><td>(3) \(C_0/3\)</td></tr><tr><td>(S) The capacitance between \(S_1\) and \(S_2\), with \(S_3\) shorted to \(S_1\), and \(S_2\) shorted to \(S_4\), is</td><td>(4) \(2C_0/3\)</td></tr><tr><td></td><td>(5) \(2C_0\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Four identical square metal sheets \(S_1, S_2, S_3, S_4\) of side \(a\) are arranged parallel with equal adjacent spacing \(d \ll a\), so each adjacent pair \((S_1, S_2)\), \((S_2, S_3)\), and \((S_3, S_4)\) forms a parallel-plate capacitor of capacitance \(C_0 = \frac{\varepsilon_0 a^2}{d}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Neglecting edge/fringing effects since \(d \ll a\), electric fields exist only between adjacent plates.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For capacitors in series, \(\frac{1}{C_{\text{eq}}} = \sum \frac{1}{C_i}\); for capacitors in parallel, \(C_{\text{eq}} = \sum C_i\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For (P): Between \(S_1\) and \(S_4\) with \(S_2, S_3\) isolated, the three capacitors \((S_1, S_2)\), \((S_2, S_3)\), and \((S_3, S_4)\) are in series:<br/>\[C_{\text{eq}} = \frac{C_0}{3}\]<br/>2. For (Q): With \(S_2\) shorted to \(S_3\), the middle capacitor \((S_2, S_3)\) has zero potential difference and carries no charge, leaving \((S_1, S_2)\) and \((S_3, S_4)\) in series:<br/>\[C_{\text{eq}} = \frac{C_0}{2}\]<br/>3. For (R): Between \(S_1\) and \(S_3\) with \(S_2\) shorted to \(S_4\), \((S_2, S_3)\) and \((S_3, S_4)\) are connected in parallel between node \((S_2, S_4)\) and \(S_3\) (giving \(2C_0\)), and this parallel combination is in series with \((S_1, S_2)\) (capacitance \(C_0\)):<br/>\[C_{\text{eq}} = \frac{C_0 \cdot 2C_0}{C_0 + 2C_0} = \frac{2}{3}C_0\]<br/>4. For (S): With \(S_3\) shorted to \(S_1\) and \(S_2\) shorted to \(S_4\), all three capacitors \((S_1, S_2)\), \((S_2, S_3)\), and \((S_3, S_4)\) are connected across the two terminals \((S_1, S_3)\) and \((S_2, S_4)\) in parallel:<br/>\[C_{\text{eq}} = C_0 + C_0 + C_0 = 3C_0\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The matching is (P) \(\to\) \(C_0/3\), (Q) \(\to\) \(C_0/2\), (R) \(\to\) \(2C_0/3\), and (S) \(\to\) \(3C_0\), which corresponds to P \(\to\) 3, Q \(\to\) 2, R \(\to\) 4, S \(\to\) 1.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P \(\to\) 3; Q \(\to\) 2; R \(\to\) 4; S \(\to\) 5</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P \(\to\) 2; Q \(\to\) 3; R \(\to\) 2; S \(\to\) 1</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P \(\to\) 3; Q \(\to\) 2; R \(\to\) 4; S \(\to\) 1</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P \(\to\) 3; Q \(\to\) 2; R \(\to\) 2; S \(\to\) 5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION4_Q16 - Deviation of light ray in dielectric sphere</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A light ray is incident on the surface of a sphere of refractive index \(n\) at an angle of incidence \(\theta_0\). The ray partially refracts into the sphere with angle of refraction \(\phi_0\) and then partly reflects from the back surface. The reflected ray then emerges out of the sphere after a partial refraction. The total angle of deviation of the emergent ray with respect to the incident ray is \(\alpha\). Match the quantities mentioned in List-I with their values in List-II and choose the correct option.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) If \(n = 2\) and \(\alpha = 180^\circ\), then all the possible values of \(\theta_0\) will be</td><td>(1) \(30^\circ\) and \(0^\circ\)</td></tr><tr><td>(Q) If \(n = \sqrt{3}\) and \(\alpha = 180^\circ\), then all the possible values of \(\theta_0\) will be</td><td>(2) \(60^\circ\) and \(0^\circ\)</td></tr><tr><td>(R) If \(n = \sqrt{3}\) and \(\alpha = 180^\circ\), then all the possible values of \(\phi_0\) will be</td><td>(3) \(45^\circ\) and \(0^\circ\)</td></tr><tr><td>(S) If \(n = \sqrt{2}\) and \(\theta_0 = 45^\circ\), then all the possible values of \(\alpha\) will be</td><td>(4) \(150^\circ\)</td></tr><tr><td></td><td>(5) \(0^\circ\)</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A light ray enters a sphere of refractive index \(n\) at angle of incidence \(\theta_0\) (\(0^\circ \le \theta_0 &lt; 90^\circ\)), refracts at angle \(\phi_0\), reflects once from the back surface, and emerges with total deviation \(\alpha\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All three deflections (first refraction, internal reflection, and second refraction) occur in the same rotational sense.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Snell's law, \(\sin\theta_0 = n\sin\phi_0\). The individual deviations are \(\delta_1 = \theta_0 - \phi_0\), \(\delta_2 = 180^\circ - 2\phi_0\), and \(\delta_3 = \theta_0 - \phi_0\), giving total deviation:<br/>\[\alpha = 180^\circ + 2\theta_0 - 4\phi_0\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. For (P): With \(\alpha = 180^\circ\), we have \(2\theta_0 - 4\phi_0 = 0 \implies \theta_0 = 2\phi_0\). Substituting into Snell's law with \(n = 2\):<br/>\[\sin(2\phi_0) = 2\sin\phi_0 \implies 2\sin\phi_0(\cos\phi_0 - 1) = 0\]<br/>Thus \(\sin\phi_0 = 0\) or \(\cos\phi_0 = 1\), both giving \(\phi_0 = 0^\circ\) and \(\theta_0 = 0^\circ\).<br/>2. For (Q) and (R): With \(\alpha = 180^\circ\) (\(\theta_0 = 2\phi_0\)) and \(n = \sqrt{3}\):<br/>\[\sin(2\phi_0) = \sqrt{3}\sin\phi_0 \implies \sin\phi_0(2\cos\phi_0 - \sqrt{3}) = 0\]<br/>Either \(\sin\phi_0 = 0 \implies \phi_0 = 0^\circ, \; \theta_0 = 0^\circ\), or \(\cos\phi_0 = \frac{\sqrt{3}}{2} \implies \phi_0 = 30^\circ, \; \theta_0 = 60^\circ\). Thus \(\theta_0 \in \{60^\circ, 0^\circ\}\) and \(\phi_0 \in \{30^\circ, 0^\circ\}\).<br/>3. For (S): With \(n = \sqrt{2}\) and \(\theta_0 = 45^\circ\):<br/>\[\sin 45^\circ = \sqrt{2}\sin\phi_0 \implies \sin\phi_0 = \frac{1}{2} \implies \phi_0 = 30^\circ\]<br/>Hence \(\alpha = 180^\circ + 2(45^\circ) - 4(30^\circ) = 150^\circ\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The matching is (P) \(\to\) \(0^\circ\), (Q) \(\to\) \(60^\circ\) and \(0^\circ\), (R) \(\to\) \(30^\circ\) and \(0^\circ\), and (S) \(\to\) \(150^\circ\), which corresponds to P \(\to\) 5, Q \(\to\) 2, R \(\to\) 1, S \(\to\) 4.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>P \(\to\) 5; Q \(\to\) 2; R \(\to\) 1; S \(\to\) 4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P \(\to\) 5; Q \(\to\) 1; R \(\to\) 2; S \(\to\) 4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P \(\to\) 3; Q \(\to\) 2; R \(\to\) 1; S \(\to\) 4</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>P \(\to\) 3; Q \(\to\) 1; R \(\to\) 2; S \(\to\) 5</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2024_SECTION4_Q17 - LR growth and LC oscillation circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The circuit shown in the figure contains an inductor L, a capacitor \(C_0\), a resistor \(R_0\) and an ideal battery. The circuit also contains two keys \(K_1\) and \(K_2\). Initially, both the keys are open and there is no charge on the capacitor. At an instant, key \(K_1\) is closed and immediately after this the current in \(R_0\) is found to be \(I_1\). After a long time, the current attains a steady state value \(I_2\). Thereafter, \(K_2\) is closed and simultaneously \(K_1\) is opened and the voltage across \(C_0\) oscillates with amplitude \(V_0\) and angular frequency \(\omega_0\).</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" /></p><p>Match the quantities mentioned in List-I with their values in List-II and choose the correct option.</p><table><thead><tr><th>List-I</th><th>List-II</th></tr></thead><tbody><tr><td>(P) The value of \(I_1\) in Ampere is</td><td>(1) 0</td></tr><tr><td>(Q) The value of \(I_2\) in Ampere is</td><td>(2) 2</td></tr><tr><td>(R) The value of \(\omega_0\) in kilo-radians/s is</td><td>(3) 4</td></tr><tr><td>(S) The value of \(V_0\) in Volt is</td><td>(4) 20</td></tr><tr><td></td><td>(5) 200</td></tr></tbody></table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the circuit diagram, \(C_0 = 10\,\mu\text{F} = 10^{-5}\text{ F}\), \(L = 25\text{ mH} = 2.5 \times 10^{-2}\text{ H}\), \(R_0 = 5\,\Omega\), and the battery EMF is \(E = 20\text{ V}\). Initially both \(K_1\) and \(K_2\) are open and the capacitor is uncharged.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The inductor and capacitor are ideal (zero internal resistance).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>An inductor opposes instantaneous changes in current. In DC steady state, an ideal inductor acts as a short circuit. In an \(LC\) tank circuit, \(\omega_0 = \frac{1}{\sqrt{LC_0}}\), and by conservation of energy, \(\frac{1}{2}C_0 V_0^2 = \frac{1}{2}L I_2^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Immediately after \(K_1\) is closed (with \(K_2\) open), the inductor current cannot change instantaneously from zero, so \(I_1 = 0\text{ A}\).<br/>2. After a long time in steady state, the inductor offers zero opposition, so:<br/>\[I_2 = \frac{E}{R_0} = \frac{20}{5} = 4\text{ A}\]<br/>3. When \(K_2\) is closed and \(K_1\) is simultaneously opened, \(L\) and \(C_0\) form an isolated \(LC\) circuit:<br/>\[\omega_0 = \frac{1}{\sqrt{L C_0}} = \frac{1}{\sqrt{(25 \times 10^{-3})(10 \times 10^{-6})}} = \frac{1}{\sqrt{25 \times 10^{-8}}} = 2000\text{ rad/s} = 2\text{ krad/s}\]<br/>4. By conservation of energy in the \(LC\) oscillation:<br/>\[V_0 = I_2 \sqrt{\frac{L}{C_0}} = 4 \sqrt{\frac{25 \times 10^{-3}}{10 \times 10^{-6}}} = 4 \sqrt{2500} = 4 \times 50 = 200\text{ V}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The matching is (P) \(\to\) \(0\), (Q) \(\to\) \(4\), (R) \(\to\) \(2\), and (S) \(\to\) \(200\), which corresponds to P \(\to\) 1, Q \(\to\) 3, R \(\to\) 2, S \(\to\) 5.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 1;\mathrm{Q}\rightarrow 3;\mathrm{R}\rightarrow 2;\mathrm{S}\rightarrow 5\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 1;\mathrm{Q}\rightarrow 2;\mathrm{R}\rightarrow 3;\mathrm{S}\rightarrow 5\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 1;\mathrm{Q}\rightarrow 3;\mathrm{R}\rightarrow 2;\mathrm{S}\rightarrow 4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{P}\rightarrow 2;\mathrm{Q}\rightarrow 5;\mathrm{R}\rightarrow 3;\mathrm{S}\rightarrow 4\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2024_SECTION1_Q01 - Ratio of rms velocities of ideal gases</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A closed vessel contains 10 g of an ideal gas <strong>X</strong> at 300 K, which exerts 2 atm pressure. At the same temperature, 80 g of another ideal gas <strong>Y</strong> is added to it and the pressure becomes 6 atm. The ratio of root mean square velocities of <strong>X</strong> and <strong>Y</strong> at 300 K is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of gas X is \(m_X = 10\text{ g}\) exerting partial pressure \(P_X = 2\text{ atm}\) at \(T = 300\text{ K}\). Adding \(m_Y = 80\text{ g}\) of gas Y at the same volume \(V\) and temperature \(T = 300\text{ K}\) raises the total pressure to \(6\text{ atm}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both X and Y behave as ideal gases and do not react with each other, so Dalton's law of partial pressures applies.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the ideal gas law, \(PV = \frac{m}{M}RT\). At constant \(V\) and \(T\), \(P \propto \frac{m}{M}\). The root mean square velocity is \(v_{\text{rms}} = \sqrt{\frac{3RT}{M}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>By Dalton's law, the partial pressure of gas Y is:<br/>\[P_Y = P_{\text{total}} - P_X = 6 - 2 = 4\text{ atm}\]<br/>Taking the ratio of partial pressures:<br/>\[\frac{P_X}{P_Y} = \frac{m_X / M_X}{m_Y / M_Y} \implies \frac{2}{4} = \frac{10 / M_X}{80 / M_Y} \implies \frac{1}{2} = \frac{M_Y}{8M_X} \implies \frac{M_Y}{M_X} = 4\]<br/>Taking the ratio of root mean square velocities at \(300\text{ K}\):<br/>\[\frac{v_{\text{rms}, X}}{v_{\text{rms}, Y}} = \sqrt{\frac{M_Y}{M_X}} = \sqrt{4} = \frac{2}{1}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Gas Y has \(8\) times the mass of gas X but exerts only \(2\) times the pressure, so its molar mass must be \(4\) times that of X, making its rms speed half that of X. Therefore, the ratio is \(2 : 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\sqrt{2} : \sqrt{3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\sqrt{2} : 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(1 : 2\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(2 : 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2024_SECTION1_Q02 - Disproportionation of aqueous nitrous acid</text></name>
+    <questiontext format="html"><text><![CDATA[<p>At room temperature, disproportionation of an aqueous solution of <em>in situ</em> generated nitrous acid (\(\text{HNO}_2\)) gives the species</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An aqueous solution of <em>in situ</em> generated nitrous acid (\(\text{HNO}_2\)) undergoes disproportionation at room temperature.</p><p><strong>Step 2: Conceptual Principle</strong><br/>In \(\text{HNO}_2\), nitrogen is in the \(+3\) oxidation state, which is an intermediate oxidation state and is unstable in aqueous solution at room temperature, undergoing disproportionation to higher (\(+5\)) and lower (\(+2\)) oxidation states.</p><p><strong>Step 3: Evaluation and Application</strong><br/>Nitrous acid disproportionates in water to form nitric acid (\(\text{HNO}_3\)) and nitric oxide (\(\text{NO}\)):<br/>\[3\,\text{HNO}_2(\text{aq}) \longrightarrow \text{HNO}_3(\text{aq}) + 2\,\text{NO}(\text{g}) + \text{H}_2\text{O}(\text{l})\]<br/>Since \(\text{HNO}_3\) is a strong acid in water, it ionizes completely to give hydronium ions (\(\text{H}_3\text{O}^+\)) and nitrate ions (\(\text{NO}_3^-\)):<br/>\[3\,\text{HNO}_2(\text{aq}) \longrightarrow \text{H}_3\text{O}^+(\text{aq}) + \text{NO}_3^-(\text{aq}) + 2\,\text{NO}(\text{g})\]</p><p><strong>Step 4: Final Conclusion</strong><br/>The species formed by the disproportionation of aqueous nitrous acid at room temperature are \(\text{H}_3\text{O}^+\), \(\text{NO}_3^-\), and \(\text{NO}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{H}_3\text{O}^+\), \(\text{NO}_3^-\) and \(\text{NO}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{H}_3\text{O}^+\), \(\text{NO}_3^-\) and \(\text{NO}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{H}_3\text{O}^+\), \(\text{NO}^-\) and \(\text{NO}_2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{H}_3\text{O}^+\), \(\text{NO}_3^-\) and \(\text{N}_2\text{O}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2024_SECTION1_Q03 - Chemical structure of dipeptide sweetener aspartame</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Aspartame, an artificial sweetener, is a dipeptide aspartyl phenylalanine methyl ester. The structure of aspartame is</p><p>Structures of phenylalanine and aspartic acid are given below.</p><p>Phenylalanine: <img src="@@PLUGINFILE@@/img-8.jpeg" /></p><p>Aspartic acid: <img src="@@PLUGINFILE@@/img-9.jpeg" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Aspartame is the dipeptide aspartyl phenylalanine methyl ester, formed from the given L-phenylalanine and L-aspartic acid.</p><p><strong>Step 2: Conceptual Principle</strong><br/>In a peptide named "aspartyl phenylalanine methyl ester", the N-terminal amino acid is aspartic acid (with a free \(\alpha\)-\(\text{NH}_2\) group and its \(\alpha\)-\(\text{COOH}\) group forming the peptide bond), and the C-terminal amino acid is phenylalanine whose \(\alpha\)-\(\text{COOH}\) group is esterified to a methyl ester (\(-\text{COOMe}\)). Both chiral centers must retain their original L-configuration.</p><p><strong>Step 3: Evaluation and Application</strong><br/>1. Connectivity: The \(\alpha\)-carboxyl group of aspartic acid condenses with the \(\alpha\)-amino group of phenylalanine to form the \(-\text{CONH}-\) linkage, leaving the side-chain \(-\text{CH}_2\text{COOH}\) of aspartic acid intact and converting the C-terminal carboxyl of phenylalanine into \(-\text{COOMe}\).<br/>2. Stereochemistry: In the given L-aspartic acid, the \(\alpha\)-carbon has \(-\text{NH}_2\) at bottom-left, \(-\text{CH}_2\text{COOH}\) on a wedge at top-left, and the \(\alpha\)-carbonyl at bottom-right. In the given L-phenylalanine, rotating top-to-bottom in 3D places the \(-\text{NH}-\) at top-left, \(-\text{COOMe}\) at top-right, and the \(-\text{CH}_2\text{Ph}\) group on a dash at the bottom, preserving the \((S)\)-configuration at both stereocenters.</p><p><strong>Step 4: Final Conclusion</strong><br/>The structure having L-aspartic acid at the N-terminus linked via its \(\alpha\)-carboxyl group to L-phenylalanine methyl ester at the C-terminus (with \(-\text{CH}_2\text{COOH}\) on a wedge and \(-\text{CH}_2\text{Ph}\) on a dash in the flipped orientation) is the correct structure of aspartame.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-13.jpeg" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2024_SECTION1_Q04 - Geometrical and ionization isomerism in coordination complexes</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Among the following options, select the option in which each complex in Set-I shows geometrical isomerism and the two complexes in Set-II are ionization isomers of each other.</p><p>[\(\text{en} = \text{H}_2\text{NCH}_2\text{CH}_2\text{NH}_2\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We must identify the pair of sets where both complexes in Set-I exhibit geometrical isomerism and the two complexes in Set-II are ionization isomers of each other.</p><p><strong>Step 2: Conceptual Principle</strong><br/>Geometrical isomerism occurs in square planar complexes of type \(MA_2B_2\) and in octahedral complexes such as \(MA_3B_3\) (<em>fac</em>/<em>mer</em>), \(M(AA)_2B_2\) (<em>cis</em>/<em>trans</em>), and \(M(AA)B_2C_2\), whereas tetrahedral \(ML_4\) and octahedral \(MA_5B\) complexes do not show geometrical isomerism. Ionization isomers have the same formula and differ in which anionic ligand is inside the coordination sphere versus outside as a counter-ion.</p><p><strong>Step 3: Evaluation and Application</strong><br/>- Set-I containing \([\text{Co(NH}_3)_3(\text{NO}_2)_3]\) (octahedral \(MA_3B_3\), showing <em>fac</em> and <em>mer</em> isomers) and \([\text{Co(en)}_2\text{Cl}_2]\) (octahedral \(M(AA)_2B_2\), showing <em>cis</em> and <em>trans</em> isomers) has both complexes showing geometrical isomerism.<br/>- Set-II containing \([\text{Co(NH}_3)_5\text{Cl}]\text{SO}_4\) and \([\text{Co(NH}_3)_5(\text{SO}_4)]\text{Cl}\) gives different ions in solution (\(\text{SO}_4^{2-}\) versus \(\text{Cl}^-\)), so these two complexes are ionization isomers.<br/>- By contrast, \([\text{Ni(CO)}_4]\) (tetrahedral) and \([\text{Cr(NH}_3)_5\text{Cl}]\text{Cl}_2\) (\(MA_5B\)) do not show geometrical isomerism; \([\text{Co(NH}_3)_6][\text{Cr(CN)}_6]\) and \([\text{Cr(NH}_3)_6][\text{Co(CN)}_6]\) are coordination isomers; and \([\text{Cr(H}_2\text{O})_6]\text{Cl}_3\) and \([\text{Cr(H}_2\text{O})_5\text{Cl}]\text{Cl}_2\cdot\text{H}_2\text{O}\) are solvate (hydrate) isomers.</p><p><strong>Step 4: Final Conclusion</strong><br/>The correct pair of sets is Set-I: \([\text{Co(NH}_3)_3(\text{NO}_2)_3]\) and \([\text{Co(en)}_2\text{Cl}_2]\); Set-II: \([\text{Co(NH}_3)_5\text{Cl}]\text{SO}_4\) and \([\text{Co(NH}_3)_5(\text{SO}_4)]\text{Cl}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Set-I: \([\text{Ni(CO)}_4]\) and \([\text{PdCl}_2(\text{PPh}_3)_2]\); Set-II: \([\text{Co(NH}_3)_5\text{Cl}]\text{SO}_4\) and \([\text{Co(NH}_3)_5(\text{SO}_4)]\text{Cl}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Set-I: \([\text{Co(en)(NH}_3)_2\text{Cl}_2]\) and \([\text{PdCl}_2(\text{PPh}_3)_2]\); Set-II: \([\text{Co(NH}_3)_6][\text{Cr(CN)}_6]\) and \([\text{Cr(NH}_3)_6][\text{Co(CN)}_6]\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>Set-I: \([\text{Co(NH}_3)_3(\text{NO}_2)_3]\) and \([\text{Co(en)}_2\text{Cl}_2]\); Set-II: \([\text{Co(NH}_3)_5\text{Cl}]\text{SO}_4\) and \([\text{Co(NH}_3)_5(\text{SO}_4)]\text{Cl}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>Set-I: \([\text{Cr(NH}_3)_5\text{Cl}]\text{Cl}_2\) and \([\text{Co(en)(NH}_3)_2\text{Cl}_2]\); Set-II: \([\text{Cr(H}_2\text{O})_6]\text{Cl}_3\) and \([\text{Cr(H}_2\text{O})_5\text{Cl}]\text{Cl}_2\cdot\text{H}_2\text{O}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2024</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

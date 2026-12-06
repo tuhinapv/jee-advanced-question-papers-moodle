@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION1_Q01 - Rolling smaller disks on stationary large disk</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a large disk of radius \(R\) and two smaller disks, each of radius \(r = R/50\), lying on its circumference, as shown in the figure. The smaller disks are initially in contact with each other, with an angular separation \(\Delta\theta\) between their centers. They are made to roll without slipping in opposite directions, with constant angular velocities \(\omega\) and \(2\omega\) while the large disk is held stationary. The time \(\tau\) at which the smaller disks are again in contact is:</p>
+<p>[Use \(\sin(\Delta\theta) = \Delta\theta\) and ignore gravity.]</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Two smaller disks rolling on a large stationary disk" /></p>
+<hr/>
+<p>चित्र में दर्शाए अनुसार \(R\) त्रिज्या की एक बड़ी चकती और उसकी परिधि पर स्थित \(r = R/50\) त्रिज्या की दो छोटी चकतियों पर विचार करें। छोटी चकतियाँ प्रारंभ में एक-दूसरे के संपर्क में हैं, तथा उनके केंद्रों के बीच कोणीय पृथक्करण \(\Delta\theta\) है। बड़ी चकती को स्थिर रखते हुए, उन्हें क्रमशः \(\omega\) और \(2\omega\) नियत कोणीय वेगों से विपरीत दिशाओं में बिना फिसले लुढ़काया जाता है। वह समय \(\tau\) जब छोटी चकतियाँ पुनः संपर्क में आती हैं, है:</p>
+<p>[\(\sin(\Delta\theta) = \Delta\theta\) का उपयोग करें और गुरुत्वाकर्षण की उपेक्षा करें।]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Radius of the large stationary disk is \(R\). Each smaller disk has radius \(r = \frac{R}{50}\). They roll without slipping in opposite directions with angular velocities \(\omega\) and \(2\omega\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the small-angle approximation \(\sin(\Delta\theta) \approx \Delta\theta\) (so \(\sin(\Delta\theta/2) \approx \Delta\theta/2\)), and taking \(\omega\) and \(2\omega\) as the angular speeds of rotation of the smaller disks in the lab frame.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. For rolling without slipping on a stationary surface, the linear speed of the center of a disk of radius \(r\) is \(v = \omega_{\text{spin}} r\).<br/>
+2. The angular speed of the center of a smaller disk about the center of the large disk is \(\Omega = \frac{v}{R + r}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The distance from the center of the large disk to the center of each smaller disk is:
+\[R + r = R + \frac{R}{50} = \frac{51R}{50}.\]
+When the two smaller disks are in contact, the distance between their centers is \(2r\), so the angular separation \(\Delta\theta\) subtended at the center of the large disk satisfies:
+\[\sin\left(\frac{\Delta\theta}{2}\right) = \frac{r}{R + r} = \frac{R/50}{51R/50} = \frac{1}{51}.\]
+Using the small-angle approximation:
+\[\frac{\Delta\theta}{2} = \frac{1}{51} \implies \Delta\theta = \frac{2}{51}.\]
+The angular speeds of the centers of the two smaller disks about the center of the large disk are:
+\[\Omega_1 = \frac{\omega r}{R + r} = \frac{\omega}{51}, \qquad \Omega_2 = \frac{2\omega r}{R + r} = \frac{2\omega}{51}.\]
+Since they move in opposite directions, their relative angular speed is:
+\[\Omega_{\text{rel}} = \Omega_1 + \Omega_2 = \frac{3\omega}{51}.\]
+To come into contact again on the opposite side, the relative angular displacement between their centers must be \(2\pi - 2\Delta\theta = 2\pi - \frac{4}{51}\). Thus, the time taken is:
+\[\tau = \frac{2\pi - 2\Delta\theta}{\Omega_{\text{rel}}} = \frac{2\pi - \frac{4}{51}}{3\omega/51} = \frac{51 \times \left(2\pi - \frac{4}{51}\right)}{3\omega}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \(\omega\) has units of \(\text{s}^{-1}\), so \(\tau\) has units of \(\text{s}\). Thus, the time at which the smaller disks are again in contact is \(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/3\omega\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>बड़ी स्थिर चकती की त्रिज्या \(R\) है। प्रत्येक छोटी चकती की त्रिज्या \(r = \frac{R}{50}\) है। वे विपरीत दिशाओं में क्रमशः \(\omega\) और \(2\omega\) कोणीय वेगों से बिना फिसले लुढ़कती हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>लघु-कोण सन्निकटन \(\sin(\Delta\theta) \approx \Delta\theta\) (अतः \(\sin(\Delta\theta/2) \approx \Delta\theta/2\)) का उपयोग करते हुए, तथा \(\omega\) और \(2\omega\) को प्रयोगशाला फ्रेम में छोटी चकतियों के घूर्णन की कोणीय चाल मानते हुए।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. किसी स्थिर सतह पर बिना फिसले लुढ़कने के लिए, \(r\) त्रिज्या की चकती के केंद्र की रैखिक चाल \(v = \omega_{\text{spin}} r\) होती है।<br/>
+2. बड़ी चकती के केंद्र के परितः छोटी चकती के केंद्र की कोणीय चाल \(\Omega = \frac{v}{R + r}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>बड़ी चकती के केंद्र से प्रत्येक छोटी चकती के केंद्र की दूरी है:
+\[R + r = R + \frac{R}{50} = \frac{51R}{50}.\]
+जब दोनों छोटी चकतियाँ संपर्क में होती हैं, तो उनके केंद्रों के बीच की दूरी \(2r\) होती है, अतः बड़ी चकती के केंद्र पर अंतरित कोणीय पृथक्करण \(\Delta\theta\) निम्न को संतुष्ट करता है:
+\[\sin\left(\frac{\Delta\theta}{2}\right) = \frac{r}{R + r} = \frac{R/50}{51R/50} = \frac{1}{51}.\]
+लघु-कोण सन्निकटन का उपयोग करने पर:
+\[\frac{\Delta\theta}{2} = \frac{1}{51} \implies \Delta\theta = \frac{2}{51}.\]
+बड़ी चकती के केंद्र के परितः दोनों छोटी चकतियों के केंद्रों की कोणीय चालें हैं:
+\[\Omega_1 = \frac{\omega r}{R + r} = \frac{\omega}{51}, \qquad \Omega_2 = \frac{2\omega r}{R + r} = \frac{2\omega}{51}.\]
+चूंकि वे विपरीत दिशाओं में गति करती हैं, इसलिए उनकी सापेक्ष कोणीय चाल है:
+\[\Omega_{\text{rel}} = \Omega_1 + \Omega_2 = \frac{3\omega}{51}.\]
+पुनः संपर्क में आने के लिए उनके केंद्रों के बीच सापेक्ष कोणीय विस्थापन \(2\pi - 2\Delta\theta = 2\pi - \frac{4}{51}\) होना चाहिए। अतः लगा समय है:
+\[\tau = \frac{2\pi - 2\Delta\theta}{\Omega_{\text{rel}}} = \frac{2\pi - \frac{4}{51}}{3\omega/51} = \frac{51 \times \left(2\pi - \frac{4}{51}\right)}{3\omega}.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>विमाओं की जांच करने पर: \(\omega\) की इकाई \(\text{s}^{-1}\) है, अतः \(\tau\) की इकाई \(\text{s}\) है। इसलिए वह समय जब छोटी चकतियाँ पुनः संपर्क में आती हैं, \(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/3\omega\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/\omega\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{2}{51}\right)/3\omega\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{4}{51}\right)/3\omega\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\tau = 51 \times \left(2\pi - \frac{2}{51}\right)/\omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION1_Q02 - Resonant frequency of coupled coaxial solenoids</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a circuit consisting of a capacitor of capacitance \(C\) and a coil with \(N\) turns per unit length, cross sectional area \(S\) and length \(d\), where \(d^2 \gg S\). There is another coil of length \(d/2\), cross sectional area \(S/2\) and \(2N\) turns per unit length completely inside the larger coil, as shown in the figure. The ends of this smaller coil are connected with each other by an insulated conducting wire. The self-inductance of the larger coil is \(L\). Neglecting edge effects and all the Ohmic resistances, the resonant frequency of the circuit is:</p>
+<p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="LC circuit with a short-circuited inner coaxial solenoid" /></p>
+<hr/>
+<p>चित्र में दर्शाए अनुसार धारिता \(C\) के एक संधारित्र और \(N\) फेरे प्रति इकाई लंबाई, अनुप्रस्थ काट क्षेत्रफल \(S\) तथा लंबाई \(d\) (\(d^2 \gg S\)) की एक कुंडली से बने परिपथ पर विचार करें। बड़ी कुंडली के पूर्णतः भीतर \(d/2\) लंबाई, \(S/2\) अनुप्रस्थ काट क्षेत्रफल और \(2N\) फेरे प्रति इकाई लंबाई की एक अन्य कुंडली है। इस छोटी कुंडली के सिरों को एक विद्युत-रोधी चालक तार द्वारा आपस में जोड़ा गया है। बड़ी कुंडली का स्व-प्रेरकत्व \(L\) है। सिरे के प्रभावों (edge effects) और सभी ओमीय प्रतिरोधों की उपेक्षा करते हुए, परिपथ की अनुनादी आवृत्ति है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Larger coil: \(N\) turns/length, area \(S\), length \(d\), self-inductance \(L_1 = L\).<br/>
+Smaller inner coil (short-circuited): \(2N\) turns/length, area \(S/2\), length \(d/2\).<br/>
+Capacitor has capacitance \(C\), and all Ohmic resistances and edge effects are neglected.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(d^2 \gg S\), both coils behave as ideal long solenoids with uniform magnetic field inside.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Self-inductance of a long solenoid: \(L_{\text{sol}} = \mu_0 n^2 A l\).<br/>
+2. Mutual inductance between coaxial solenoids: \(M = \frac{\Phi_{21}}{I_1}\).<br/>
+3. Resonant angular frequency of an \(L_{\text{eff}}C\) circuit: \(\omega_0 = \frac{1}{\sqrt{L_{\text{eff}} C}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The self-inductance of the larger coil is:
+\[L_1 = L = \mu_0 N^2 S d.\]
+The self-inductance of the smaller coil is:
+\[L_2 = \mu_0 (2N)^2 \left(\frac{S}{2}\right)\left(\frac{d}{2}\right) = \mu_0 N^2 S d = L.\]
+When current \(I_1\) flows in the larger coil, the magnetic field inside it is \(B_1 = \mu_0 N I_1\). The magnetic flux linked with the smaller coil (which has \((2N)(d/2) = Nd\) turns and area \(S/2\)) is:
+\[\Phi_{21} = (Nd) \cdot (\mu_0 N I_1) \cdot \left(\frac{S}{2}\right) = \frac{1}{2}\mu_0 N^2 S d \, I_1 = \frac{L}{2} I_1 \implies M = \frac{L}{2}.\]
+Since the smaller coil is short-circuited with zero resistance, its circuit equation is:
+\[L_2 \frac{dI_2}{dt} + M \frac{dI_1}{dt} = 0 \implies \frac{dI_2}{dt} = -\frac{M}{L_2}\frac{dI_1}{dt}.\]
+The induced EMF across the larger coil is therefore:
+\[V_1 = L_1 \frac{dI_1}{dt} + M \frac{dI_2}{dt} = \left(L_1 - \frac{M^2}{L_2}\right)\frac{dI_1}{dt} = L_{\text{eff}}\frac{dI_1}{dt},\]
+where:
+\[L_{\text{eff}} = L - \frac{(L/2)^2}{L} = \frac{3}{4}L.\]
+Thus, the resonant angular frequency is:
+\[\omega_0 = \frac{1}{\sqrt{L_{\text{eff}} C}} = \frac{1}{\sqrt{\frac{3}{4}LC}} = \frac{2}{\sqrt{3LC}}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking limits: if the inner coil were absent (\(M = 0\)), \(\omega_0 = \frac{1}{\sqrt{LC}}\); here flux opposition reduces \(L_{\text{eff}}\) to \(\frac{3}{4}L\), increasing \(\omega_0\) to \(\frac{2}{\sqrt{3LC}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>बड़ी कुंडली: \(N\) फेरे/लंबाई, क्षेत्रफल \(S\), लंबाई \(d\), स्व-प्रेरकत्व \(L_1 = L\)।<br/>
+छोटी आंतरिक कुंडली (लघुपथित): \(2N\) फेरे/लंबाई, क्षेत्रफल \(S/2\), लंबाई \(d/2\)।<br/>
+संधारित्र की धारिता \(C\) है, तथा सभी ओमीय प्रतिरोध और सिरे के प्रभाव नगण्य हैं।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>चूंकि \(d^2 \gg S\), इसलिए दोनों कुंडलियाँ अंदर एकसमान चुंबकीय क्षेत्र वाली आदर्श लंबी परिनालिकाओं की तरह व्यवहार करती हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. लंबी परिनालिका का स्व-प्रेरकत्व: \(L_{\text{sol}} = \mu_0 n^2 A l\)।<br/>
+2. समाक्षीय परिनालिकाओं के बीच अन्योन्य प्रेरकत्व: \(M = \frac{\Phi_{21}}{I_1}\)।<br/>
+3. \(L_{\text{eff}}C\) परिपथ की अनुनादी कोणीय आवृत्ति: \(\omega_0 = \frac{1}{\sqrt{L_{\text{eff}} C}}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>बड़ी कुंडली का स्व-प्रेरकत्व है:
+\[L_1 = L = \mu_0 N^2 S d.\]
+छोटी कुंडली का स्व-प्रेरकत्व है:
+\[L_2 = \mu_0 (2N)^2 \left(\frac{S}{2}\right)\left(\frac{d}{2}\right) = \mu_0 N^2 S d = L.\]
+जब बड़ी कुंडली में धारा \(I_1\) प्रवाहित होती है, तो इसके अंदर चुंबकीय क्षेत्र \(B_1 = \mu_0 N I_1\) होता है। छोटी कुंडली (जिसमें \((2N)(d/2) = Nd\) फेरे और क्षेत्रफल \(S/2\) है) से बद्ध चुंबकीय फ्लक्स है:
+\[\Phi_{21} = (Nd) \cdot (\mu_0 N I_1) \cdot \left(\frac{S}{2}\right) = \frac{1}{2}\mu_0 N^2 S d \, I_1 = \frac{L}{2} I_1 \implies M = \frac{L}{2}.\]
+चूंकि छोटी कुंडली शून्य प्रतिरोध से लघुपथित है, इसलिए इसका परिपथ समीकरण है:
+\[L_2 \frac{dI_2}{dt} + M \frac{dI_1}{dt} = 0 \implies \frac{dI_2}{dt} = -\frac{M}{L_2}\frac{dI_1}{dt}.\]
+अतः बड़ी कुंडली के सिरों पर प्रेरित विभव है:
+\[V_1 = L_1 \frac{dI_1}{dt} + M \frac{dI_2}{dt} = \left(L_1 - \frac{M^2}{L_2}\right)\frac{dI_1}{dt} = L_{\text{eff}}\frac{dI_1}{dt},\]
+जहाँ:
+\[L_{\text{eff}} = L - \frac{(L/2)^2}{L} = \frac{3}{4}L.\]
+अतः अनुनादी कोणीय आवृत्ति है:
+\[\omega_0 = \frac{1}{\sqrt{L_{\text{eff}} C}} = \frac{1}{\sqrt{\frac{3}{4}LC}} = \frac{2}{\sqrt{3LC}}.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>सीमा की जांच: यदि आंतरिक कुंडली न होती (\(M = 0\)), तो \(\omega_0 = \frac{1}{\sqrt{LC}}\) होता; यहाँ फ्लक्स विरोध के कारण \(L_{\text{eff}}\) घटकर \(\frac{3}{4}L\) हो जाता है, जिससे \(\omega_0\) बढ़कर \(\frac{2}{\sqrt{3LC}}\) हो जाती है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{4}{\sqrt{15\,LC}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{6}{\sqrt{5\,LC}}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2}{\sqrt{3\,LC}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{2}{3\,LC}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION1_Q03 - Solid cylinder losing contact at vertical edge</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A solid cylinder of radius \(R\) rolls without slipping with a center of mass speed \(v_0 = \sqrt{\frac{gR}{3}}\) on a horizontal surface with a vertical edge, as shown in the figure. Here, \(g\) is the acceleration due to the gravity. At the moment when the cylinder loses contact with the surface due to rotation around the corner, the speed of its center of mass is:</p>
+<p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Solid cylinder rolling toward a vertical edge" /></p>
+<hr/>
+<p>चित्र में दर्शाए अनुसार \(R\) त्रिज्या का एक ठोस बेलन एक ऊर्ध्वाधर किनारे वाली क्षैतिज सतह पर द्रव्यमान केंद्र की चाल \(v_0 = \sqrt{\frac{gR}{3}}\) से बिना फिसले लुढ़क रहा है। यहाँ \(g\) गुरुत्वीय त्वरण है। किनारे के परितः घूर्णन के कारण जिस क्षण बेलन सतह से संपर्क खो देता है, उस क्षण उसके द्रव्यमान केंद्र की चाल है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A solid cylinder of radius \(R\) rolls without slipping with initial center-of-mass speed \(v_0 = \sqrt{\frac{gR}{3}}\) before pivoting around the vertical corner.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The cylinder rotates about the corner without slipping until the normal reaction \(N\) drops to zero. Let \(\theta\) be the angle turned by the radius vector from the corner to the center of mass relative to the vertical.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a solid cylinder about its axis is \(\frac{1}{2}mR^2\); by the parallel-axis theorem, about the corner it is \(I = \frac{1}{2}mR^2 + mR^2 = \frac{3}{2}mR^2\).<br/>
+2. Conservation of mechanical energy during pure rotation about the corner.<br/>
+3. Radial equation of motion: \(mg\cos\theta - N = \frac{mv^2}{R}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At angle \(\theta\) (where \(v\) is the center-of-mass speed and \(\omega = v/R\)), the center of mass has descended by \(R(1 - \cos\theta)\). By conservation of energy:
+\[\frac{1}{2} I \left(\frac{v^2 - v_0^2}{R^2}\right) = mgR(1 - \cos\theta) \implies \frac{1}{2}\left(\frac{3}{2}mR^2\right)\frac{v^2 - v_0^2}{R^2} = mgR(1 - \cos\theta).\]
+Simplifying:
+\[\frac{3}{4}(v^2 - v_0^2) = gR(1 - \cos\theta) \implies v^2 = v_0^2 + \frac{4}{3}gR(1 - \cos\theta).\]
+At the moment of losing contact, \(N = 0\), so the radial equation gives:
+\[v^2 = gR\cos\theta.\]
+Equating the two expressions for \(v^2\) and substituting \(v_0^2 = \frac{gR}{3}\):
+\[gR\cos\theta = \frac{gR}{3} + \frac{4}{3}gR(1 - \cos\theta) \implies \cos\theta = \frac{5}{3} - \frac{4}{3}\cos\theta.\]
+Solving for \(\cos\theta\):
+\[\frac{7}{3}\cos\theta = \frac{5}{3} \implies \cos\theta = \frac{5}{7}.\]
+Therefore, the speed of the center of mass at the moment of losing contact is:
+\[v = \sqrt{gR\cos\theta} = \sqrt{\frac{5gR}{7}}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(\cos\theta = \frac{5}{7} \in (0, 1)\) and \(v = \sqrt{\frac{5gR}{7}} &gt; v_0 = \sqrt{\frac{gR}{3}}\), the result is physically consistent. Thus, the speed of the center of mass is \(\sqrt{\frac{5gR}{7}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>\(R\) त्रिज्या का एक ठोस बेलन ऊर्ध्वाधर किनारे के परितः घूमने से पहले द्रव्यमान केंद्र की प्रारंभिक चाल \(v_0 = \sqrt{\frac{gR}{3}}\) से बिना फिसले लुढ़क रहा है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>बेलन किनारे के परितः बिना फिसले तब तक घूमता है जब तक अभिलंब प्रतिक्रिया \(N\) शून्य न हो जाए। मान लीजिए किनारे से द्रव्यमान केंद्र को मिलाने वाला त्रिज्या सदिश ऊर्ध्वाधर से कोण \(\theta\) बनाता है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. ठोस बेलन का अपनी अक्ष के परितः जड़त्व आघूर्ण \(\frac{1}{2}mR^2\) है; समांतर अक्ष प्रमेय से किनारे के परितः \(I = \frac{1}{2}mR^2 + mR^2 = \frac{3}{2}mR^2\) है।<br/>
+2. किनारे के परितः शुद्ध घूर्णन के दौरान यांत्रिक ऊर्जा संरक्षण।<br/>
+3. त्रिज्यीय गति का समीकरण: \(mg\cos\theta - N = \frac{mv^2}{R}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>कोण \(\theta\) पर (जहाँ द्रव्यमान केंद्र की चाल \(v\) और \(\omega = v/R\) है), द्रव्यमान केंद्र \(R(1 - \cos\theta)\) नीचे उतरता है। ऊर्जा संरक्षण से:
+\[\frac{1}{2} I \left(\frac{v^2 - v_0^2}{R^2}\right) = mgR(1 - \cos\theta) \implies \frac{1}{2}\left(\frac{3}{2}mR^2\right)\frac{v^2 - v_0^2}{R^2} = mgR(1 - \cos\theta).\]
+सरल करने पर:
+\[\frac{3}{4}(v^2 - v_0^2) = gR(1 - \cos\theta) \implies v^2 = v_0^2 + \frac{4}{3}gR(1 - \cos\theta).\]
+संपर्क टूटने के क्षण \(N = 0\) होता है, अतः त्रिज्यीय समीकरण से:
+\[v^2 = gR\cos\theta.\]
+\(v^2\) के दोनों व्यंजकों को बराबर करने और \(v_0^2 = \frac{gR}{3}\) रखने पर:
+\[gR\cos\theta = \frac{gR}{3} + \frac{4}{3}gR(1 - \cos\theta) \implies \cos\theta = \frac{5}{3} - \frac{4}{3}\cos\theta.\]
+\(\cos\theta\) के लिए हल करने पर:
+\[\frac{7}{3}\cos\theta = \frac{5}{3} \implies \cos\theta = \frac{5}{7}.\]
+अतः संपर्क टूटने के क्षण द्रव्यमान केंद्र की चाल है:
+\[v = \sqrt{gR\cos\theta} = \sqrt{\frac{5gR}{7}}.\]</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>चूंकि \(\cos\theta = \frac{5}{7} \in (0, 1)\) और \(v = \sqrt{\frac{5gR}{7}} &gt; v_0 = \sqrt{\frac{gR}{3}}\), परिणाम भौतिक रूप से संगत है। अतः द्रव्यमान केंद्र की चाल \(\sqrt{\frac{5gR}{7}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\sqrt{\frac{5gR}{7}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{gR}{15}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\sqrt{\frac{3gR}{7}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION1_Q04 - Power of double convex lens in liquid</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A double convex lens made of glass of refractive index \(1.5\) and radii of curvature of the curved surfaces \(20\text{ cm}\) each is immersed in a liquid of refractive index \(n_L\). The correct plot showing the variation of the power, in the units of diopter (\(D\)), as a function of \(n_L\) is:</p>
+<hr/>
+<p>\(1.5\) अपवर्तनांक वाले कांच से बना एक उभयोत्तल लेंस, जिसके वक्र पृष्ठों की वक्रता त्रिज्याएँ प्रत्येक \(20\text{ cm}\) हैं, को \(n_L\) अपवर्तनांक वाले द्रव में डुबोया जाता है। \(n_L\) के फलन के रूप में लेंस की क्षमता (डायोप्टर \(D\) में) के परिवर्तन को दर्शाने वाला सही आलेख है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Refractive index of glass \(n_g = 1.5\); radii of curvature \(R_1 = +20\text{ cm} = +0.2\text{ m}\) and \(R_2 = -20\text{ cm} = -0.2\text{ m}\); refractive index of the surrounding liquid is \(n_L\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Using the standard Cartesian sign convention for thin spherical lenses and the definition of lens power \(P = \frac{1}{f}\) (in diopters when \(f\) is in meters).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lens Maker's Formula in a medium of refractive index \(n_L\):
+\[P = \frac{1}{f} = \left(\frac{n_g}{n_L} - 1\right)\left(\frac{1}{R_1} - \frac{1}{R_2}\right).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substitute \(n_g = 1.5\), \(R_1 = 0.2\text{ m}\), and \(R_2 = -0.2\text{ m}\):
+\[\frac{1}{R_1} - \frac{1}{R_2} = \frac{1}{0.2} - \frac{1}{-0.2} = 5 + 5 = 10\text{ m}^{-1}.\]
+Thus, the power as a function of \(n_L\) is:
+\[P(n_L) = 10\left(\frac{1.5}{n_L} - 1\right) = \frac{15}{n_L} - 10\text{ D}.\]
+Evaluating at key points:<br/>
+- At \(n_L = 1.0\): \(P = \frac{15}{1.0} - 10 = +5\text{ D}\).<br/>
+- At \(n_L = 1.5\): \(P = \frac{15}{1.5} - 10 = 0\text{ D}\).<br/>
+- At \(n_L = 2.0\): \(P = \frac{15}{2.0} - 10 = -2.5\text{ D}\).<br/>
+Furthermore, \(\frac{dP}{dn_L} = -\frac{15}{n_L^2} &lt; 0\) and \(\frac{d^2 P}{dn_L^2} = \frac{30}{n_L^3} &gt; 0\), so the curve is strictly decreasing and concave upward (a rectangular hyperbola).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The plot that starts at \((1.0, 5\text{ D})\), passes through \((1.5, 0\text{ D})\), and curves upward-concavely to \((2.0, -2.5\text{ D})\) is the correct representation.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>कांच का अपवर्तनांक \(n_g = 1.5\); वक्रता त्रिज्याएँ \(R_1 = +20\text{ cm} = +0.2\text{ m}\) और \(R_2 = -20\text{ cm} = -0.2\text{ m}\); चारों ओर के द्रव का अपवर्तनांक \(n_L\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>पतले गोलीय लेंसों के लिए मानक कार्तीय चिह्न परिपाटी और लेंस क्षमता की परिभाषा \(P = \frac{1}{f}\) (डायोप्टर में, जब \(f\) मीटर में हो) का उपयोग करते हुए।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>\(n_L\) अपवर्तनांक वाले माध्यम में लेंस निर्माता सूत्र:
+\[P = \frac{1}{f} = \left(\frac{n_g}{n_L} - 1\right)\left(\frac{1}{R_1} - \frac{1}{R_2}\right).\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(n_g = 1.5\), \(R_1 = 0.2\text{ m}\), और \(R_2 = -0.2\text{ m}\) रखने पर:
+\[\frac{1}{R_1} - \frac{1}{R_2} = \frac{1}{0.2} - \frac{1}{-0.2} = 5 + 5 = 10\text{ m}^{-1}.\]
+अतः \(n_L\) के फलन के रूप में क्षमता है:
+\[P(n_L) = 10\left(\frac{1.5}{n_L} - 1\right) = \frac{15}{n_L} - 10\text{ D}.\]
+मुख्य बिंदुओं पर मान:<br/>
+- \(n_L = 1.0\) पर: \(P = \frac{15}{1.0} - 10 = +5\text{ D}\)।<br/>
+- \(n_L = 1.5\) पर: \(P = \frac{15}{1.5} - 10 = 0\text{ D}\)।<br/>
+- \(n_L = 2.0\) पर: \(P = \frac{15}{2.0} - 10 = -2.5\text{ D}\)।<br/>
+इसके अतिरिक्त, \(\frac{dP}{dn_L} = -\frac{15}{n_L^2} &lt; 0\) और \(\frac{d^2 P}{dn_L^2} = \frac{30}{n_L^3} &gt; 0\), अतः वक्र निरंतर ह्रासमान और ऊपर की ओर अवतल (आयताकार अतिपरवलय) है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>वह आलेख जो \((1.0, 5\text{ D})\) से प्रारंभ होकर \((1.5, 0\text{ D})\) से गुजरता है और ऊपर की ओर अवतल वक्र के रूप में \((2.0, -2.5\text{ D})\) तक जाता है, सही निरूपण है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Hyperbolic decreasing curve from +5 D at n_L=1.0 through 0 at n_L=1.5 to -2.5 D at n_L=2.0" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Linear decreasing plot from +5 D at n_L=1.0 to -5 D at n_L=2.0" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Plot diverging to +infinity at n_L=1.5- and -infinity at n_L=1.5+" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Plot diverging to -infinity at n_L=1.5- and +infinity at n_L=1.5+" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION2_Q05 - Bohr model transitions in hydrogen atom</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a hydrogen atom with \(v_{k}, r_{k}\), and \(K_{k}\) denoting the velocity, orbital radius and kinetic energy of the electron in the \(k^{\text{th}}\) orbit, respectively. The electron undergoes a transition from the \(n^{\text{th}}\) orbit, emitting radiation corresponding to the Lyman series. Considering \(h\) to be the Planck's constant and \(\epsilon_0\) the permittivity of the free space, the correct statement(s) is/are:</p>
+<hr/>
+<p>एक हाइड्रोजन परमाणु पर विचार करें जिसमें \(v_{k}, r_{k}\), और \(K_{k}\) क्रमशः \(k\)-वीं कक्षा में इलेक्ट्रॉन के वेग, कक्षीय त्रिज्या और गतिज ऊर्जा को दर्शाते हैं। इलेक्ट्रॉन \(n\)-वीं कक्षा से संक्रमण करता है और लाइमन श्रेणी के संगत विकिरण उत्सर्जित करता है। \(h\) को प्लांक नियतांक और \(\epsilon_0\) को मुक्त आकाश की विद्युतशीलता मानते हुए, सही कथन है/हैं:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In a hydrogen atom (\(Z = 1\)), an electron transitions from the \(n^{\text{th}}\) orbit to the \(1^{\text{st}}\) orbit (Lyman series, \(n \ge 2\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>We use the Bohr model of the hydrogen atom with circular orbits.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Quantization of angular momentum: \(m v_k r_k = \frac{kh}{2\pi}\).<br/>
+2. Kinetic energy: \(K_k = \frac{1}{2}m v_k^2 = \frac{e^2}{8\pi\epsilon_0 r_k} = -E_k\), where \(E_k\) is the total energy.<br/>
+3. De Broglie condition: \(2\pi r_k = k\lambda_k\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. From \(m v_k r_k = \frac{kh}{2\pi}\), we have \(m v_k = \frac{kh}{2\pi r_k}\). Multiplying by \(\frac{v_k}{2}\) gives:
+\[K_k = \frac{1}{2}m v_k^2 = \frac{k h v_k}{4\pi r_k}.\]
+Therefore, the magnitude of change in kinetic energy between the \(n^{\text{th}}\) and \(1^{\text{st}}\) orbits is:
+\[|\Delta K| = |K_n - K_1| = \frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|.\]
+2. Since \(K_k = \frac{e^2}{8\pi\epsilon_0 r_k}\), we have \(\frac{e^2}{4\epsilon_0 K_k} = 2\pi r_k = k\lambda_k\). Thus:
+\[\frac{e^2}{4\epsilon_0}\left|\frac{1}{K_n} - \frac{1}{K_1}\right| = |n\lambda_n - \lambda_1| \neq |\lambda_n - \lambda_1| \quad (\text{since } n \ge 2).\]
+3. For the emitted radiation frequency \(\nu\):
+\[h\nu = E_n - E_1 = \left(-\frac{e^2}{8\pi\epsilon_0 r_n}\right) - \left(-\frac{e^2}{8\pi\epsilon_0 r_1}\right) = \frac{e^2}{8\pi\epsilon_0}\left(\frac{1}{r_1} - \frac{1}{r_n}\right) \implies \nu = \frac{e^2}{8\pi\epsilon_0 h}\left(\frac{1}{r_1} - \frac{1}{r_n}\right).\]
+4. Since \(E_k = -K_k\), the magnitude of change in total energy is equal to \(|\Delta K| = \frac{h}{4\pi}\left|\frac{v_1}{r_1} - \frac{n v_n}{r_n}\right|\), not \(\frac{h}{2\pi}\left|\frac{v_1}{r_1} - \frac{n v_n}{r_n}\right|\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Hence, the correct expressions are \(\frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|\) for the magnitude of change in kinetic energy, and \(\frac{e^2}{8\pi\epsilon_0 h}\left(\frac{1}{r_1} - \frac{1}{r_n}\right)\) for the frequency of the emitted radiation.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>हाइड्रोजन परमाणु (\(Z = 1\)) में एक इलेक्ट्रॉन \(n\)-वीं कक्षा से \(1\)-वीं कक्षा (लाइमन श्रेणी, \(n \ge 2\)) में संक्रमण करता है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>हम वृत्ताकार कक्षाओं वाले बोहर के हाइड्रोजन परमाणु मॉडल का उपयोग करते हैं।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. कोणीय संवेग का क्वांटमीकरण: \(m v_k r_k = \frac{kh}{2\pi}\)।<br/>
+2. गतिज ऊर्जा: \(K_k = \frac{1}{2}m v_k^2 = \frac{e^2}{8\pi\epsilon_0 r_k} = -E_k\), जहाँ \(E_k\) कुल ऊर्जा है।<br/>
+3. डी-ब्रोग्ली शर्त: \(2\pi r_k = k\lambda_k\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(m v_k r_k = \frac{kh}{2\pi}\) से \(m v_k = \frac{kh}{2\pi r_k}\) प्राप्त होता है। \(\frac{v_k}{2}\) से गुणा करने पर:
+\[K_k = \frac{1}{2}m v_k^2 = \frac{k h v_k}{4\pi r_k}.\]
+अतः \(n\)-वीं और \(1\)-वीं कक्षा के बीच गतिज ऊर्जा में परिवर्तन का परिमाण है:
+\[|\Delta K| = |K_n - K_1| = \frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|.\]
+2. चूंकि \(K_k = \frac{e^2}{8\pi\epsilon_0 r_k}\), इसलिए \(\frac{e^2}{4\epsilon_0 K_k} = 2\pi r_k = k\lambda_k\)। अतः:
+\[\frac{e^2}{4\epsilon_0}\left|\frac{1}{K_n} - \frac{1}{K_1}\right| = |n\lambda_n - \lambda_1| \neq |\lambda_n - \lambda_1| \quad (\text{क्योंकि } n \ge 2).\]
+3. उत्सर्जित विकिरण की आवृत्ति \(\nu\) के लिए:
+\[h\nu = E_n - E_1 = \left(-\frac{e^2}{8\pi\epsilon_0 r_n}\right) - \left(-\frac{e^2}{8\pi\epsilon_0 r_1}\right) = \frac{e^2}{8\pi\epsilon_0}\left(\frac{1}{r_1} - \frac{1}{r_n}\right) \implies \nu = \frac{e^2}{8\pi\epsilon_0 h}\left(\frac{1}{r_1} - \frac{1}{r_n}\right).\]
+4. चूंकि \(E_k = -K_k\), इसलिए कुल ऊर्जा में परिवर्तन का परिमाण \(|\Delta K| = \frac{h}{4\pi}\left|\frac{v_1}{r_1} - \frac{n v_n}{r_n}\right|\) के बराबर है, न कि \(\frac{h}{2\pi}\left|\frac{v_1}{r_1} - \frac{n v_n}{r_n}\right|\) के।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सही कथन हैं कि गतिज ऊर्जा में परिवर्तन का परिमाण \(\frac{h}{4\pi}\left|\frac{n v_n}{r_n} - \frac{v_1}{r_1}\right|\) है, तथा उत्सर्जित विकिरण की आवृत्ति \(\frac{e^2}{8\pi\epsilon_0 h}\left(\frac{1}{r_1} - \frac{1}{r_n}\right)\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Magnitude of change in kinetic energy of electron can be expressed as \(\frac{h}{4\pi} \left| \frac{nv_n}{r_n} - \frac{v_1}{r_1} \right|\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Magnitude of change in de Broglie wavelength of the electron can be expressed as \(\frac{e^2}{4\epsilon_0} \left| \frac{1}{K_n} - \frac{1}{K_1} \right|\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Frequency of the radiation emitted can be expressed as \(\frac{e^2}{8\pi\epsilon_0 h} \left( \frac{1}{r_1} - \frac{1}{r_n} \right)\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Magnitude of change in total energy of the electron can be expressed as \(\frac{h}{2\pi} \left| \frac{v_1}{r_1} - \frac{nv_n}{r_n} \right|\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION2_Q06 - Projectile passing through given height and distance</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle is thrown with a speed \(v\) from a point \(O\) at an angle \(\theta\) with the horizontal plane such that it passes through the point \(P\) at a height of \(1\text{ m}\) and horizontal distance of \(5\text{ m}\) from \(O\), as shown in the figure. If acceleration due to gravity is \(g\text{ ms}^{-2}\), then the correct statement(s) is/are:</p>
+<p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Projectile launched from O at angle theta passing through P(5 m, 1 m)" /></p>
+<hr/>
+<p>चित्र में दर्शाए अनुसार एक कण को बिंदु \(O\) से क्षैतिज तल से \(\theta\) कोण पर \(v\) चाल से इस प्रकार फेंका जाता है कि वह \(O\) से \(1\text{ m}\) की ऊँचाई और \(5\text{ m}\) की क्षैतिज दूरी पर स्थित बिंदु \(P\) से होकर गुजरता है। यदि गुरुत्वीय त्वरण \(g\text{ ms}^{-2}\) है, तो सही कथन है/हैं:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Launch point \(O = (0, 0)\), target point \(P = (5\text{ m}, 1\text{ m})\), launch speed \(v\), launch angle \(\theta\), acceleration due to gravity \(g\text{ ms}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Neglecting air resistance and assuming uniform downward gravity \(g\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Equation of trajectory: \(y = x\tan\theta - \frac{gx^2}{2v^2\cos^2\theta}\).<br/>
+2. Horizontal distance to maximum height: \(x_{\max} = \frac{v^2\sin(2\theta)}{2g}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(x = 5\text{ m}\) and \(y = 1\text{ m}\) into the trajectory equation:
+\[1 = 5\tan\theta - \frac{25g}{2v^2\cos^2\theta}.\]
+Case 1: \(\theta = 45^\circ\) (\(\tan 45^\circ = 1\), \(\cos^2 45^\circ = \frac{1}{2}\)):
+\[1 = 5 - \frac{25g}{v^2} \implies \frac{25g}{v^2} = 4 \implies v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}.\]
+Here, the horizontal distance to maximum height is:
+\[x_{\max} = \frac{v^2\sin 90^\circ}{2g} = \frac{25g/4}{2g} = \frac{25}{8}\text{ m} = 3.125\text{ m} &lt; 5\text{ m}.\]
+Thus, the particle reaches its maximum height before reaching \(P\).<br/>
+Case 2: \(\theta = 30^\circ\) (\(\tan 30^\circ = \frac{1}{\sqrt{3}}\), \(\cos^2 30^\circ = \frac{3}{4}\)):
+\[1 = \frac{5}{\sqrt{3}} - \frac{50g}{3v^2} \implies \frac{v^2}{g} = \frac{50\sqrt{3}}{3(5 - \sqrt{3})}.\]
+The horizontal distance to maximum height is:
+\[x_{\max} = \frac{v^2\sin 60^\circ}{2g} = \frac{\sqrt{3}}{4}\cdot\frac{50\sqrt{3}}{3(5 - \sqrt{3})} = \frac{12.5}{5 - \sqrt{3}} \approx 3.825\text{ m} &lt; 5\text{ m}.\]
+Thus, at \(\theta = 30^\circ\) as well, the particle reaches its maximum height before reaching \(P\), not after.<br/>
+Case 3: \(\theta = \tan^{-1}\left(\frac{1}{5}\right)\):
+Since \(5\tan\theta = 1\), the trajectory equation gives \(\frac{25g}{2v^2\cos^2\theta} = 0\), which has no finite solution for \(v\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Hence, the true statements are that if \(\theta = 45^\circ\) then \(v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}\), and if \(\theta = 45^\circ\) the particle reaches its maximum height before it reaches \(P\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>प्रक्षेपण बिंदु \(O = (0, 0)\), लक्ष्य बिंदु \(P = (5\text{ m}, 1\text{ m})\), प्रक्षेपण चाल \(v\), प्रक्षेपण कोण \(\theta\), गुरुत्वीय त्वरण \(g\text{ ms}^{-2}\) है।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>वायु प्रतिरोध की उपेक्षा करते हुए और नीचे की ओर एकसमान गुरुत्वाकर्षण \(g\) मानते हुए।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. प्रक्षेप पथ का समीकरण: \(y = x\tan\theta - \frac{gx^2}{2v^2\cos^2\theta}\)।<br/>
+2. अधिकतम ऊँचाई तक की क्षैतिज दूरी: \(x_{\max} = \frac{v^2\sin(2\theta)}{2g}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रक्षेप पथ के समीकरण में \(x = 5\text{ m}\) और \(y = 1\text{ m}\) रखने पर:
+\[1 = 5\tan\theta - \frac{25g}{2v^2\cos^2\theta}.\]
+स्थिति 1: \(\theta = 45^\circ\) (\(\tan 45^\circ = 1\), \(\cos^2 45^\circ = \frac{1}{2}\)):
+\[1 = 5 - \frac{25g}{v^2} \implies \frac{25g}{v^2} = 4 \implies v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}.\]
+यहाँ अधिकतम ऊँचाई तक की क्षैतिज दूरी है:
+\[x_{\max} = \frac{v^2\sin 90^\circ}{2g} = \frac{25g/4}{2g} = \frac{25}{8}\text{ m} = 3.125\text{ m} &lt; 5\text{ m}.\]
+अतः कण \(P\) तक पहुँचने से पहले अपनी अधिकतम ऊँचाई पर पहुँच जाता है।<br/>
+स्थिति 2: \(\theta = 30^\circ\) (\(\tan 30^\circ = \frac{1}{\sqrt{3}}\), \(\cos^2 30^\circ = \frac{3}{4}\)):
+\[1 = \frac{5}{\sqrt{3}} - \frac{50g}{3v^2} \implies \frac{v^2}{g} = \frac{50\sqrt{3}}{3(5 - \sqrt{3})}.\]
+अधिकतम ऊँचाई तक की क्षैतिज दूरी है:
+\[x_{\max} = \frac{v^2\sin 60^\circ}{2g} = \frac{\sqrt{3}}{4}\cdot\frac{50\sqrt{3}}{3(5 - \sqrt{3})} = \frac{12.5}{5 - \sqrt{3}} \approx 3.825\text{ m} &lt; 5\text{ m}.\]
+अतः \(\theta = 30^\circ\) पर भी कण \(P\) तक पहुँचने से पहले ही अधिकतम ऊँचाई पर पहुँच जाता है, बाद में नहीं।<br/>
+स्थिति 3: \(\theta = \tan^{-1}\left(\frac{1}{5}\right)\):
+चूंकि \(5\tan\theta = 1\), प्रक्षेप पथ का समीकरण \(\frac{25g}{2v^2\cos^2\theta} = 0\) देता है, जिसका \(v\) के किसी परिमित मान के लिए कोई हल नहीं है।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सत्य कथन हैं कि यदि \(\theta = 45^\circ\) हो तो \(v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}\) है, और यदि \(\theta = 45^\circ\) हो तो कण \(P\) तक पहुँचने से पहले अपनी अधिकतम ऊँचाई पर पहुँच जाता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\theta = 45^\circ\), then \(v = \frac{5\sqrt{g}}{2}\text{ ms}^{-1}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\theta = 45^\circ\), the particle reaches its maximum height before it reaches \(P\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(\theta = 30^\circ\), the particle reaches its maximum height after reaching \(P\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(\theta = \tan^{-1}\left(\frac{1}{5}\right)\), then \(v = 125\sqrt{g}\text{ ms}^{-1}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_PHYSICS_2026_SECTION2_Q07 - Thermodynamic cycle of monoatomic ideal gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A quasi-static cycle of a monoatomic ideal gas contains an isothermal process (\(ab\)), followed by an isochoric process (\(bc\)) and an adiabatic process (\(ca\)) as shown in the figure. The volumes of the gas are \(V_1\) and \(V_2\) at \(a\) and \(b\), respectively. If the cycle has heat input \(Q_{\text{in}}\) and output \(Q_{\text{out}}\), then the efficiency of the cycle is defined as \(\eta = \frac{Q_{\text{in}} - Q_{\text{out}}}{Q_{\text{in}}}\). The correct statement(s) is/are:</p>
+<p>[Given: \(\ln 2 \approx 0.7\)]</p>
+<p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="P-V diagram of isothermal, isochoric, and adiabatic cycle abca" /></p>
+<hr/>
+<p>चित्र में दर्शाए अनुसार एकपरमाणुक आदर्श गैस के एक स्थैतिककल्प (quasi-static) चक्र में एक समतापीय प्रक्रम (\(ab\)), उसके बाद एक समआयतनिक प्रक्रम (\(bc\)) और एक रुद्धोष्म प्रक्रम (\(ca\)) शामिल हैं। \(a\) और \(b\) पर गैस के आयतन क्रमशः \(V_1\) और \(V_2\) हैं। यदि चक्र में ऊष्मा निवेश \(Q_{\text{in}}\) और ऊष्मा निर्गत \(Q_{\text{out}}\) है, तो चक्र की दक्षता \(\eta = \frac{Q_{\text{in}} - Q_{\text{out}}}{Q_{\text{in}}}\) के रूप में परिभाषित है। सही कथन है/हैं:</p>
+<p>[दिया गया है: \(\ln 2 \approx 0.7\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Monoatomic ideal gas (\(\gamma = \frac{5}{3}\), \(C_V = \frac{3}{2}R\)). Process \(ab\): isothermal from \(V_1\) to \(V_2\) at \(T_a = T_b\). Process \(bc\): isochoric at \(V_2\) from \(T_b\) to \(T_c\). Process \(ca\): adiabatic from \(V_2\) to \(V_1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(n\) be the number of moles of the ideal gas. Heat absorbed is positive and heat released is negative.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Isothermal heat: \(Q_{ab} = nRT_a \ln\left(\frac{V_2}{V_1}\right)\).<br/>
+2. Isochoric heat: \(Q_{bc} = n C_V (T_c - T_b)\).<br/>
+3. Adiabatic relation: \(T_c V_2^{\gamma - 1} = T_a V_1^{\gamma - 1}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the adiabatic process \(ca\), with \(\gamma - 1 = \frac{2}{3}\):
+\[\frac{T_a}{T_c} = \left(\frac{V_2}{V_1}\right)^{2/3}.\]
+1. When \(\frac{V_2}{V_1} = 8\):
+\[\frac{T_a}{T_c} = 8^{2/3} = 4 \implies T_c = \frac{T_a}{4}.\]
+So the temperature at \(a\) is \(4\) times the temperature at \(c\).<br/>
+2. For \(\frac{V_2}{V_1} = 8\), heat absorbed in \(ab\) is:
+\[Q_{\text{in}} = Q_{ab} = n R T_a \ln 8 = 3 n R T_a \ln 2 \approx 2.1 n R T_a.\]
+Heat released in \(bc\) is:
+\[Q_{\text{out}} = |Q_{bc}| = \frac{3}{2} n R \left(T_a - \frac{T_a}{4}\right) = \frac{9}{8} n R T_a = 1.125 n R T_a.\]
+Since \(1.125 &lt; 2.1\), the heat released in \(bc\) is smaller than the heat absorbed in \(ab\).<br/>
+3. For a general \(\frac{V_2}{V_1}\):
+\[\eta = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{\frac{3}{2}n R T_a \left(1 - (V_1/V_2)^{2/3}\right)}{n R T_a \ln(V_2/V_1)} = 1 - \frac{3\left(1 - (V_1/V_2)^{2/3}\right)}{2\ln(V_2/V_1)},\]
+which is independent of the isothermal temperature \(T_a\).<br/>
+4. Since \(ab\) is isothermal, \(P_a V_1 = P_b V_2 \implies \frac{P_a}{P_b} = \frac{V_2}{V_1} = 8\), not \(4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: when \(V_2/V_1 = 8\), the heat released in \(bc\) is smaller than the heat absorbed in \(ab\); \(\eta\) does not depend on the isothermal temperature; and when \(V_2/V_1 = 8\), the temperature at \(a\) is \(4\) times the temperature at \(c\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आंकड़े और शर्तें</strong><br/>एकपरमाणुक आदर्श गैस (\(\gamma = \frac{5}{3}\), \(C_V = \frac{3}{2}R\))। प्रक्रम \(ab\): \(T_a = T_b\) पर \(V_1\) से \(V_2\) तक समतापीय। प्रक्रम \(bc\): \(V_2\) पर \(T_b\) से \(T_c\) तक समआयतनिक। प्रक्रम \(ca\): \(V_2\) से \(V_1\) तक रुद्धोष्म।</p>
+<p><strong>चरण 2: मान्यताएं और चिह्न परिपाटी</strong><br/>मान लीजिए आदर्श गैस के मोलों की संख्या \(n\) है। अवशोषित ऊष्मा धनात्मक और मुक्त ऊष्मा ऋणात्मक ली जाती है।</p>
+<p><strong>चरण 3: प्रासंगिक सूत्र और सिद्धांत</strong><br/>1. समतापीय ऊष्मा: \(Q_{ab} = nRT_a \ln\left(\frac{V_2}{V_1}\right)\)।<br/>
+2. समआयतनिक ऊष्मा: \(Q_{bc} = n C_V (T_c - T_b)\)।<br/>
+3. रुद्धोष्म संबंध: \(T_c V_2^{\gamma - 1} = T_a V_1^{\gamma - 1}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>रुद्धोष्म प्रक्रम \(ca\) से, \(\gamma - 1 = \frac{2}{3}\) के साथ:
+\[\frac{T_a}{T_c} = \left(\frac{V_2}{V_1}\right)^{2/3}.\]
+1. जब \(\frac{V_2}{V_1} = 8\):
+\[\frac{T_a}{T_c} = 8^{2/3} = 4 \implies T_c = \frac{T_a}{4}.\]
+अतः \(a\) पर तापमान \(c\) पर तापमान का \(4\) गुना है।<br/>
+2. \(\frac{V_2}{V_1} = 8\) के लिए, \(ab\) में अवशोषित ऊष्मा:
+\[Q_{\text{in}} = Q_{ab} = n R T_a \ln 8 = 3 n R T_a \ln 2 \approx 2.1 n R T_a.\]
+\(bc\) में मुक्त ऊष्मा:
+\[Q_{\text{out}} = |Q_{bc}| = \frac{3}{2} n R \left(T_a - \frac{T_a}{4}\right) = \frac{9}{8} n R T_a = 1.125 n R T_a.\]
+चूंकि \(1.125 &lt; 2.1\), इसलिए \(bc\) में मुक्त ऊष्मा \(ab\) में अवशोषित ऊष्मा से कम है।<br/>
+3. सामान्य \(\frac{V_2}{V_1}\) के लिए:
+\[\eta = 1 - \frac{Q_{\text{out}}}{Q_{\text{in}}} = 1 - \frac{\frac{3}{2}n R T_a \left(1 - (V_1/V_2)^{2/3}\right)}{n R T_a \ln(V_2/V_1)} = 1 - \frac{3\left(1 - (V_1/V_2)^{2/3}\right)}{2\ln(V_2/V_1)},\]
+जो समतापीय प्रक्रम के तापमान \(T_a\) पर निर्भर नहीं करती।<br/>
+4. चूंकि \(ab\) समतापीय है, \(P_a V_1 = P_b V_2 \implies \frac{P_a}{P_b} = \frac{V_2}{V_1} = 8\), न कि \(4\)।</p>
+<p><strong>चरण 5: जांच और अंतिम उत्तर</strong><br/>अतः सत्य कथन हैं कि यदि \(V_2/V_1 = 8\) है तो \(bc\) में मुक्त ऊष्मा \(ab\) में अवशोषित ऊष्मा से कम है, \(\eta\) समतापीय प्रक्रम के तापमान पर निर्भर नहीं करती है, तथा यदि \(V_2/V_1 = 8\) है तो \(a\) पर गैस का तापमान \(c\) पर गैस के तापमान का \(4\) गुना है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(V_2/V_1 = 8\), the heat released in the process \(bc\) is smaller than the heat absorbed in the process \(ab\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For a given value of \(V_2/V_1\), \(\eta\) does not depend on the temperature of the isothermal process.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(V_2/V_1 = 8\), then the temperature of the gas at \(a\) is 4 times the temperature of the gas at \(c\).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \(V_2/V_1 = 8\), then the pressure of the gas at \(a\) is 4 times the pressure of the gas at \(b\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

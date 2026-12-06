@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION1_Q01 - Principal argument and locus of complex numbers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For a non-zero complex number \(z\), let \(\arg(z)\) denote the principal argument with \(-\pi &lt; \arg(z) \leq \pi\). Then, which of the following statement(s) is (are) FALSE?</p>
+<hr/>
+<p>एक शून्येतर सम्मिश्र संख्या \(z\) के लिए, \(\arg(z)\) मुख्य कोणांक को निरूपित करता है जहाँ \(-\pi &lt; \arg(z) \leq \pi\) है। तब, निम्नलिखित में से कौन-सा/से कथन असत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For any non-zero complex number \(z\), the principal argument \(\arg(z)\) satisfies \(-\pi &lt; \arg(z) \leq \pi\), and \(i = \sqrt{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal argument is measured from the positive real axis, taking positive values in the upper half-plane (including the negative real axis as \(\pi\)) and negative values in the lower half-plane.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For \(z = x + iy\) in the third quadrant (\(x &lt; 0, y &lt; 0\)), \(\arg(z) = -\pi + \tan^{-1}\left(\left|\frac{y}{x}\right|\right)\). For non-zero \(z_1, z_2\), \(\arg(z_1/z_2) = \arg(z_1) - \arg(z_2) + 2k\pi\) for some \(k \in \{-1, 0, 1\}\). The condition \(\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi\) represents points concyclic with \(z_1, z_2, z_3\) when they are non-collinear.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(-1 - i\), the point lies in the third quadrant, so \(\arg(-1 - i) = -\pi + \frac{\pi}{4} = -\frac{3\pi}{4} \neq \frac{\pi}{4}\). Hence, the statement \(\arg(-1 - i) = \frac{\pi}{4}\) is false.<br/>2. For \(f(t) = \arg(-1 + it)\), we have \(f(0) = \arg(-1) = \pi\). As \(t \to 0^+\), \(-1 + it\) approaches \(-1\) from the second quadrant, so \(\lim_{t \to 0^+} f(t) = \pi\). As \(t \to 0^-\), \(-1 + it\) approaches \(-1\) from the third quadrant, so \(\lim_{t \to 0^-} f(t) = -\pi\). Since the left-hand and right-hand limits at \(t = 0\) are unequal, \(f\) is discontinuous at \(t = 0\). Hence, the statement that \(f\) is continuous everywhere on \(\mathbb{R}\) is false.<br/>3. For any two non-zero complex numbers \(z_1\) and \(z_2\), \(\arg\left(\frac{z_1}{z_2}\right) - \arg(z_1) + \arg(z_2) = 2k\pi\) where \(k \in \{-1, 0, 1\}\), which is always an integer multiple of \(2\pi\). Hence, this statement is true.<br/>4. The condition \(\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi\) means that the cross-ratio is a negative real number, so \(z\) lies on an arc of the circle passing through \(z_1, z_2, z_3\) when these three points are not collinear. Thus, the locus does not necessarily lie on a straight line, making this statement false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The false statements are: \(\arg(-1 - i) = \frac{\pi}{4}\); the continuity of \(f(t) = \arg(-1 + it)\) at all points of \(\mathbb{R}\); and the statement that the locus satisfying \(\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi\) lies on a straight line.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>किसी भी शून्येतर सम्मिश्र संख्या \(z\) के लिए, मुख्य कोणांक \(\arg(z)\) शर्त \(-\pi &lt; \arg(z) \leq \pi\) को संतुष्ट करता है, तथा \(i = \sqrt{-1}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मुख्य कोणांक को धनात्मक वास्तविक अक्ष से मापा जाता है; ऊपरी अर्ध-तल (ऋणात्मक वास्तविक अक्ष सहित जहाँ मान \(\pi\) होता है) में यह धनात्मक तथा निचले अर्ध-तल में ऋणात्मक होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>तृतीय चतुर्थांश में स्थित \(z = x + iy\) (\(x &lt; 0, y &lt; 0\)) के लिए \(\arg(z) = -\pi + \tan^{-1}\left(\left|\frac{y}{x}\right|\right)\) होता है। शून्येतर \(z_1, z_2\) के लिए \(\arg(z_1/z_2) = \arg(z_1) - \arg(z_2) + 2k\pi\) जहाँ \(k \in \{-1, 0, 1\}\) होता है। शर्त \(\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi\) असरेख \(z_1, z_2, z_3\) के लिए एक वृत्त पर स्थित बिंदुओं को निरूपित करती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(-1 - i\) तृतीय चतुर्थांश में स्थित है, इसलिए \(\arg(-1 - i) = -\pi + \frac{\pi}{4} = -\frac{3\pi}{4} \neq \frac{\pi}{4}\) है। अतः \(\arg(-1 - i) = \frac{\pi}{4}\) असत्य है।<br/>2. \(f(t) = \arg(-1 + it)\) के लिए \(f(0) = \arg(-1) = \pi\) है। जब \(t \to 0^+\), तब \(-1 + it\) द्वितीय चतुर्थांश से \(-1\) की ओर अग्रसर होता है, अतः \(\lim_{t \to 0^+} f(t) = \pi\)। जब \(t \to 0^-\), तब \(-1 + it\) तृतीय चतुर्थांश से \(-1\) की ओर अग्रसर होता है, अतः \(\lim_{t \to 0^-} f(t) = -\pi\)। चूँकि \(t = 0\) पर बाएँ और दाएँ पक्ष की सीमाएँ बराबर नहीं हैं, \(f\) बिंदु \(t = 0\) पर असतत है। अतः \(f\) के \(\mathbb{R}\) के सभी बिंदुओं पर सतत होने का कथन असत्य है।<br/>3. किन्हीं भी दो शून्येतर सम्मिश्र संख्याओं \(z_1, z_2\) के लिए \(\arg\left(\frac{z_1}{z_2}\right) - \arg(z_1) + \arg(z_2) = 2k\pi\) (\(k \in \{-1, 0, 1\}\)), जो \(2\pi\) का एक पूर्णांक गुणज है। अतः यह कथन सत्य है।<br/>4. शर्त \(\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi\) का अर्थ है कि यह व्यंजक एक ऋणात्मक वास्तविक संख्या है, जिससे \(z\) तीन असरेख बिंदुओं \(z_1, z_2, z_3\) से होकर जाने वाले वृत्त के चाप पर स्थित होता है। अतः बिंदुपथ का सदैव एक सरल रेखा पर होना असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>असत्य कथन हैं: \(\arg(-1 - i) = \frac{\pi}{4}\); फलन \(f(t) = \arg(-1 + it)\) का \(\mathbb{R}\) के सभी बिंदुओं पर सतत होना; तथा यह कथन कि \(\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi\) को संतुष्ट करने वाले बिंदु \(z\) का बिंदुपथ एक सरल रेखा पर स्थित होता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\arg(-1 - i) = \frac{\pi}{4}\), where \(i = \sqrt{-1}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The function \(f: \mathbb{R} \to (-\pi, \pi]\), defined by \(f(t) = \arg(-1 + it)\) for all \(t \in \mathbb{R}\), is continuous at all points of \(\mathbb{R}\), where \(i = \sqrt{-1}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>For any two non-zero complex numbers \(z_1\) and \(z_2\), \[\arg\left(\frac{z_1}{z_2}\right) - \arg(z_1) + \arg(z_2)\] is an integer multiple of \(2\pi\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For any three given distinct complex numbers \(z_1\), \(z_2\) and \(z_3\), the locus of the point \(z\) satisfying the condition \[\arg\left(\frac{(z-z_1)(z_2-z_3)}{(z-z_3)(z_2-z_1)}\right) = \pi,\] lies on a straight line</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION1_Q02 - Properties of triangle PQR</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a triangle \(PQR\), let \(\angle PQR = 30^\circ\) and the sides \(PQ\) and \(QR\) have lengths \(10\sqrt{3}\) and \(10\), respectively. Then, which of the following statement(s) is (are) TRUE?</p>
+<hr/>
+<p>एक त्रिभुज \(PQR\) में, \(\angle PQR = 30^\circ\) है तथा भुजाओं \(PQ\) और \(QR\) की लंबाइयाँ क्रमशः \(10\sqrt{3}\) और \(10\) हैं। तब, निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In \(\triangle PQR\), \(\angle PQR = 30^\circ\), \(PQ = 10\sqrt{3}\), and \(QR = 10\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard Euclidean triangle geometry applies with positive side lengths and interior angles summing to \(180^\circ\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Cosine rule: \(PR^2 = PQ^2 + QR^2 - 2(PQ)(QR)\cos(\angle PQR)\).<br/>Area of triangle: \(\Delta = \frac{1}{2}(PQ)(QR)\sin(\angle PQR)\).<br/>Inradius: \(r = \frac{\Delta}{s}\), where \(s = \frac{PQ + QR + PR}{2}\).<br/>Circumradius: \(R = \frac{PR}{2\sin(\angle PQR)}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Using the cosine rule:<br/>\[PR^2 = (10\sqrt{3})^2 + 10^2 - 2(10\sqrt{3})(10)\cos 30^\circ = 300 + 100 - 200\sqrt{3}\left(\frac{\sqrt{3}}{2}\right) = 400 - 300 = 100\]<br/>Thus, \(PR = 10\).<br/>2. Since \(QR = PR = 10\), \(\triangle PQR\) is isosceles with \(\angle QPR = \angle PQR = 30^\circ\). Therefore, \(\angle QPR = 45^\circ\) is false, and \(\angle QRP = 180^\circ - 30^\circ - 30^\circ = 120^\circ\).<br/>3. Area of \(\triangle PQR\):<br/>\[\Delta = \frac{1}{2}(10\sqrt{3})(10)\sin 30^\circ = 50\sqrt{3} \times \frac{1}{2} = 25\sqrt{3}\]<br/>4. Semi-perimeter \(s = \frac{10\sqrt{3} + 10 + 10}{2} = 10 + 5\sqrt{3} = 5(2 + \sqrt{3})\). The inradius is:<br/>\[r = \frac{25\sqrt{3}}{5(2 + \sqrt{3})} = 5\sqrt{3}(2 - \sqrt{3}) = 10\sqrt{3} - 15\]<br/>5. The circumradius is:<br/>\[R = \frac{PR}{2\sin 30^\circ} = \frac{10}{2(1/2)} = 10\]<br/>Hence, the area of the circumcircle is \(\pi R^2 = 100\pi\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All calculations are consistent with an isosceles \(30^\circ\text{–}30^\circ\text{–}120^\circ\) triangle. The true statements are: the area of \(\triangle PQR\) is \(25\sqrt{3}\) and \(\angle QRP = 120^\circ\); the inradius is \(10\sqrt{3} - 15\); and the area of the circumcircle is \(100\pi\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(\triangle PQR\) में, \(\angle PQR = 30^\circ\), \(PQ = 10\sqrt{3}\), तथा \(QR = 10\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक यूक्लिडियन त्रिभुज ज्यामिति लागू होती है जिसमें भुजाओं की लंबाई धनात्मक तथा आंतरिक कोणों का योग \(180^\circ\) होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>कोज्या नियम: \(PR^2 = PQ^2 + QR^2 - 2(PQ)(QR)\cos(\angle PQR)\)<br/>त्रिभुज का क्षेत्रफल: \(\Delta = \frac{1}{2}(PQ)(QR)\sin(\angle PQR)\)<br/>अंतःत्रिज्या: \(r = \frac{\Delta}{s}\), जहाँ \(s = \frac{PQ + QR + PR}{2}\)<br/>परित्रिज्या: \(R = \frac{PR}{2\sin(\angle PQR)}\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. कोज्या नियम से:<br/>\[PR^2 = (10\sqrt{3})^2 + 10^2 - 2(10\sqrt{3})(10)\cos 30^\circ = 300 + 100 - 200\sqrt{3}\left(\frac{\sqrt{3}}{2}\right) = 400 - 300 = 100\]<br/>अतः \(PR = 10\)।<br/>2. चूँकि \(QR = PR = 10\), इसलिए \(\triangle PQR\) एक समद्विबाहु त्रिभुज है जिसमें \(\angle QPR = \angle PQR = 30^\circ\) है। अतः \(\angle QPR = 45^\circ\) असत्य है, तथा \(\angle QRP = 180^\circ - 30^\circ - 30^\circ = 120^\circ\) है।<br/>3. \(\triangle PQR\) का क्षेत्रफल:<br/>\[\Delta = \frac{1}{2}(10\sqrt{3})(10)\sin 30^\circ = 50\sqrt{3} \times \frac{1}{2} = 25\sqrt{3}\]<br/>4. अर्ध-परिमाप \(s = \frac{10\sqrt{3} + 10 + 10}{2} = 10 + 5\sqrt{3} = 5(2 + \sqrt{3})\)। अंतःत्रिज्या:<br/>\[r = \frac{25\sqrt{3}}{5(2 + \sqrt{3})} = 5\sqrt{3}(2 - \sqrt{3}) = 10\sqrt{3} - 15\]<br/>5. परित्रिज्या:<br/>\[R = \frac{PR}{2\sin 30^\circ} = \frac{10}{2(1/2)} = 10\]<br/>अतः परिवृत्त का क्षेत्रफल \(\pi R^2 = 100\pi\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी गणनाएँ \(30^\circ\text{–}30^\circ\text{–}120^\circ\) समद्विबाहु त्रिभुज के अनुरूप हैं। सत्य कथन हैं: \(\triangle PQR\) का क्षेत्रफल \(25\sqrt{3}\) है और \(\angle QRP = 120^\circ\) है; अंतःत्रिज्या \(10\sqrt{3} - 15\) है; तथा परिवृत्त का क्षेत्रफल \(100\pi\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\angle QPR = 45^\circ\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The area of the triangle \(PQR\) is \(25\sqrt{3}\) and \(\angle QRP = 120^\circ\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The radius of the incircle of the triangle \(PQR\) is \(10\sqrt{3} - 15\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The area of the circumcircle of the triangle \(PQR\) is \(100\pi\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION1_Q03 - Planes P1 P2 and line of intersection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P_1: 2x + y - z = 3\) and \(P_2: x + 2y + z = 2\) be two planes. Then, which of the following statement(s) is (are) TRUE?</p>
+<hr/>
+<p>माना \(P_1: 2x + y - z = 3\) और \(P_2: x + 2y + z = 2\) दो समतल हैं। तब, निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Planes \(P_1: 2x + y - z = 3\) and \(P_2: x + 2y + z = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard 3D Cartesian coordinate system with normal vectors \(\vec{n}_1 = (2, 1, -1)\) and \(\vec{n}_2 = (1, 2, 1)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Direction vector of the line of intersection: \(\vec{d} = \vec{n}_1 \times \vec{n}_2\).<br/>2. Acute angle \(\theta\) between two planes: \(\cos\theta = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}\).<br/>3. Distance from point \((x_0, y_0, z_0)\) to plane \(ax + by + cz + d = 0\): \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Direction vector of the line of intersection:<br/>\[\vec{d} = \vec{n}_1 \times \vec{n}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 1 &amp; -1 \\ 1 &amp; 2 &amp; 1 \end{vmatrix} = (1 + 2)\hat{i} - (2 + 1)\hat{j} + (4 - 1)\hat{k} = (3, -3, 3)\]<br/>Thus, the direction ratios are proportional to \((1, -1, 1)\), not \((1, 2, -1)\).<br/>2. Rewriting the given line \(\frac{3x - 4}{9} = \frac{1 - 3y}{9} = \frac{z}{3}\) in standard symmetric form:<br/>\[\frac{x - 4/3}{3} = \frac{y - 1/3}{-3} = \frac{z}{3}\]<br/>Its direction ratios are \((3, -3, 3)\), which are parallel (not perpendicular) to the line of intersection.<br/>3. Acute angle \(\theta\) between \(P_1\) and \(P_2\):<br/>\[\cos\theta = \frac{|2(1) + 1(2) + (-1)(1)|}{\sqrt{2^2 + 1^2 + (-1)^2}\sqrt{1^2 + 2^2 + 1^2}} = \frac{3}{\sqrt{6}\sqrt{6}} = \frac{1}{2} \implies \theta = 60^\circ\]<br/>4. Plane \(P_3\) passes through \((4, 2, -2)\) and is perpendicular to the line of intersection, so its normal vector is \((1, -1, 1)\). Its equation is:<br/>\[1(x - 4) - 1(y - 2) + 1(z + 2) = 0 \implies x - y + z = 0\]<br/>The distance of the point \((2, 1, 1)\) from \(P_3\) is:<br/>\[\frac{|2 - 1 + 1|}{\sqrt{1^2 + (-1)^2 + 1^2}} = \frac{2}{\sqrt{3}}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(\vec{n}_1 \cdot \vec{d} = 0\) and \(\vec{n}_2 \cdot \vec{d} = 0\) hold, confirming \(\vec{d} = (1, -1, 1)\). The true statements are: the acute angle between \(P_1\) and \(P_2\) is \(60^\circ\); and the distance of \((2, 1, 1)\) from \(P_3\) is \(\frac{2}{\sqrt{3}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>समतल \(P_1: 2x + y - z = 3\) और \(P_2: x + 2y + z = 2\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मानक 3D कार्तीय निर्देशांक पद्धति, जिसमें अभिलंब सदिश \(\vec{n}_1 = (2, 1, -1)\) और \(\vec{n}_2 = (1, 2, 1)\) हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. प्रतिच्छेदन रेखा का दिक्-सदिश: \(\vec{d} = \vec{n}_1 \times \vec{n}_2\)।<br/>2. दो समतलों के बीच न्यून कोण \(\theta\): \(\cos\theta = \frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}\)।<br/>3. बिंदु \((x_0, y_0, z_0)\) की समतल \(ax + by + cz + d = 0\) से दूरी: \(\frac{|ax_0 + by_0 + cz_0 + d|}{\sqrt{a^2 + b^2 + c^2}}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. प्रतिच्छेदन रेखा का दिक्-सदिश:<br/>\[\vec{d} = \vec{n}_1 \times \vec{n}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 1 &amp; -1 \\ 1 &amp; 2 &amp; 1 \end{vmatrix} = (1 + 2)\hat{i} - (2 + 1)\hat{j} + (4 - 1)\hat{k} = (3, -3, 3)\]<br/>अतः दिक्-अनुपात \((1, -1, 1)\) के समानुपाती हैं, न कि \((1, 2, -1)\) के।<br/>2. दी गई रेखा \(\frac{3x - 4}{9} = \frac{1 - 3y}{9} = \frac{z}{3}\) को मानक सममित रूप में लिखने पर:<br/>
+\[\frac{x - 4/3}{3} = \frac{y - 1/3}{-3} = \frac{z}{3}\]<br/>इसके दिक्-अनुपात \((3, -3, 3)\) हैं, जो प्रतिच्छेदन रेखा के समांतर हैं, न कि लंबवत।<br/>3. \(P_1\) और \(P_2\) के बीच न्यून कोण \(\theta\):<br/>\[\cos\theta = \frac{|2(1) + 1(2) + (-1)(1)|}{\sqrt{2^2 + 1^2 + (-1)^2}\sqrt{1^2 + 2^2 + 1^2}} = \frac{3}{\sqrt{6}\sqrt{6}} = \frac{1}{2} \implies \theta = 60^\circ\]<br/>4. समतल \(P_3\) बिंदु \((4, 2, -2)\) से होकर जाता है और प्रतिच्छेदन रेखा के लंबवत है, इसलिए इसका अभिलंब सदिश \((1, -1, 1)\) है। इसका समीकरण है:<br/>\[1(x - 4) - 1(y - 2) + 1(z + 2) = 0 \implies x - y + z = 0\]<br/>बिंदु \((2, 1, 1)\) की समतल \(P_3\) से दूरी:<br/>\[\frac{|2 - 1 + 1|}{\sqrt{1^2 + (-1)^2 + 1^2}} = \frac{2}{\sqrt{3}}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\vec{n}_1 \cdot \vec{d} = 0\) और \(\vec{n}_2 \cdot \vec{d} = 0\) दोनों संतुष्ट होते हैं, जो \(\vec{d} = (1, -1, 1)\) की पुष्टि करते हैं। सत्य कथन हैं: \(P_1\) और \(P_2\) के बीच न्यून कोण \(60^\circ\) है; तथा समतल \(P_3\) से बिंदु \((2, 1, 1)\) की दूरी \(\frac{2}{\sqrt{3}}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The line of intersection of \(P_1\) and \(P_2\) has direction ratios \(1, 2, -1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The line \[\frac{3x - 4}{9} = \frac{1 - 3y}{9} = \frac{z}{3}\] is perpendicular to the line of intersection of \(P_1\) and \(P_2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The acute angle between \(P_1\) and \(P_2\) is \(60^\circ\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(P_3\) is the plane passing through the point \((4, 2, -2)\) and perpendicular to the line of intersection of \(P_1\) and \(P_2\), then the distance of the point \((2, 1, 1)\) from the plane \(P_3\) is \(\frac{2}{\sqrt{3}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION1_Q04 - Twice differentiable bounded function properties</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For every twice differentiable function \(f: \mathbb{R} \to [-2, 2]\) with \((f(0))^2 + (f'(0))^2 = 85\), which of the following statement(s) is (are) TRUE?</p>
+<hr/>
+<p>प्रत्येक दो बार अवकलनीय फलन \(f: \mathbb{R} \to [-2, 2]\) के लिए, जहाँ \((f(0))^2 + (f'(0))^2 = 85\) है, निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: \mathbb{R} \to [-2, 2]\) is twice differentiable, so \(|f(x)| \leq 2\) for all \(x \in \mathbb{R}\), and \((f(0))^2 + (f'(0))^2 = 85\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(f\) is twice differentiable, both \(f\) and \(f'\) are continuous on \(\mathbb{R}\), allowing application of the Mean Value Theorem and Rolle's Theorem.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Mean Value Theorem: on \([a, b]\), there exists \(c \in (a, b)\) such that \(f'(c) = \frac{f(b) - f(a)}{b - a}\).<br/>Auxiliary function \(g(x) = (f(x))^2 + (f'(x))^2\), whose derivative is \(g'(x) = 2f'(x)\big(f(x) + f''(x)\big)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \((f(0))^2 \leq 4\), we have \((f'(0))^2 = 85 - (f(0))^2 \geq 81\), so \(|f'(0)| \geq 9 \neq 0\). By continuity of \(f'\), there exists an open interval \((r, s)\) containing \(0\) on which \(f'(x)\) maintains the same non-zero sign, making \(f\) strictly monotonic and hence one-one on \((r, s)\).<br/>2. By the Mean Value Theorem on \([-4, 0]\), there exists \(x_0 \in (-4, 0)\) such that:<br/>\[|f'(x_0)| = \left|\frac{f(0) - f(-4)}{0 - (-4)}\right| \leq \frac{|f(0)| + |f(-4)|}{4} \leq \frac{2 + 2}{4} = 1\]<br/>Thus, there exists \(x_0 \in (-4, 0)\) with \(|f'(x_0)| \leq 1\).<br/>3. Consider \(f(x) = 2\sin\left(\frac{\sqrt{85}}{2}x\right)\). It maps \(\mathbb{R} \to [-2, 2]\), satisfies \((f(0))^2 + (f'(0))^2 = 0 + 85 = 85\), and \(\lim_{x \to \infty} f(x)\) does not exist. Hence, \(\lim_{x \to \infty} f(x) = 1\) is not necessarily true.<br/>4. Similarly, by the Mean Value Theorem on \([0, 4]\), there exists \(x_1 \in (0, 4)\) such that \(|f'(x_1)| \leq 1\). Let \(g(x) = (f(x))^2 + (f'(x))^2\). Then \(g(0) = 85\), while \(g(x_0) \leq 4 + 1 = 5\) and \(g(x_1) \leq 4 + 1 = 5\). Since \(g\) is continuous on \([x_0, x_1]\), \(g\) attains its maximum on \([x_0, x_1]\) at an interior point \(\alpha \in (x_0, x_1) \subset (-4, 4)\), where \(g(\alpha) \geq g(0) = 85\). At \(\alpha\), \(g'(\alpha) = 0\), so \(2f'(\alpha)\big(f(\alpha) + f''(\alpha)\big) = 0\). Also, \((f'(\alpha))^2 = g(\alpha) - (f(\alpha))^2 \geq 85 - 4 = 81\), so \(f'(\alpha) \neq 0\). Dividing by \(2f'(\alpha)\) gives \(f(\alpha) + f''(\alpha) = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are: there exist \(r &lt; s\) such that \(f\) is one-one on \((r, s)\); there exists \(x_0 \in (-4, 0)\) such that \(|f'(x_0)| \leq 1\); and there exists \(\alpha \in (-4, 4)\) such that \(f(\alpha) + f''(\alpha) = 0\) and \(f'(\alpha) \neq 0\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(f: \mathbb{R} \to [-2, 2]\) दो बार अवकलनीय है, अतः सभी \(x \in \mathbb{R}\) के लिए \(|f(x)| \leq 2\) तथा \((f(0))^2 + (f'(0))^2 = 85\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(f\) दो बार अवकलनीय है, इसलिए \(f\) और \(f'\) दोनों \(\mathbb{R}\) पर सतत हैं, जिससे माध्य मान प्रमेय लागू किया जा सकता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>माध्य मान प्रमेय: \([a, b]\) पर एक \(c \in (a, b)\) का अस्तित्व होता है जहाँ \(f'(c) = \frac{f(b) - f(a)}{b - a}\)।<br/>सहायक फलन \(g(x) = (f(x))^2 + (f'(x))^2\), जिसका अवकलज \(g'(x) = 2f'(x)\big(f(x) + f''(x)\big)\) है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. चूँकि \((f(0))^2 \leq 4\), इसलिए \((f'(0))^2 = 85 - (f(0))^2 \geq 81\), अतः \(|f'(0)| \geq 9 \neq 0\)। \(f'\) की सांतत्यता के कारण \(0\) को समाहित करने वाला एक विवृत अंतराल \((r, s)\) विद्यमान है जिस पर \(f'(x)\) का चिह्न अपरिवर्तित और शून्येतर रहता है, जिससे \(f\) अंतराल \((r, s)\) पर एकैकी (one-one) होता है।<br/>2. \([-4, 0]\) पर माध्य मान प्रमेय से, एक \(x_0 \in (-4, 0)\) का अस्तित्व है ताकि:<br/>\[|f'(x_0)| = \left|\frac{f(0) - f(-4)}{0 - (-4)}\right| \leq \frac{|f(0)| + |f(-4)|}{4} \leq \frac{2 + 2}{4} = 1\]<br/>अतः \(x_0 \in (-4, 0)\) के लिए \(|f'(x_0)| \leq 1\) सत्य है।<br/>3. उदाहरण \(f(x) = 2\sin\left(\frac{\sqrt{85}}{2}x\right)\) सभी शर्तों को संतुष्ट करता है, परंतु \(\lim_{x \to \infty} f(x)\) का अस्तित्व नहीं है। अतः \(\lim_{x \to \infty} f(x) = 1\) आवश्यक रूप से सत्य नहीं है।<br/>4. इसी प्रकार \([0, 4]\) पर माध्य मान प्रमेय से \(x_1 \in (0, 4)\) का अस्तित्व है जहाँ \(|f'(x_1)| \leq 1\)। माना \(g(x) = (f(x))^2 + (f'(x))^2\)। तब \(g(0) = 85\), जबकि \(g(x_0) \leq 5\) और \(g(x_1) \leq 5\)। चूँकि \(g\) अंतराल \([x_0, x_1]\) पर सतत है, अतः यह अपना उच्चतम मान किसी आंतरिक बिंदु \(\alpha \in (x_0, x_1) \subset (-4, 4)\) पर प्राप्त करता है, जहाँ \(g(\alpha) \geq 85\)। बिंदु \(\alpha\) पर \(g'(\alpha) = 0 \implies 2f'(\alpha)\big(f(\alpha) + f''(\alpha)\big) = 0\)। साथ ही \((f'(\alpha))^2 \geq 85 - 4 = 81\), अतः \(f'(\alpha) \neq 0\), जिससे \(f(\alpha) + f''(\alpha) = 0\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सत्य कथन हैं: ऐसे \(r &lt; s\) का अस्तित्व है कि \(f\) अंतराल \((r, s)\) पर एकैकी है; एक \(x_0 \in (-4, 0)\) का अस्तित्व है जहाँ \(|f'(x_0)| \leq 1\); तथा एक \(\alpha \in (-4, 4)\) का अस्तित्व है जहाँ \(f(\alpha) + f''(\alpha) = 0\) और \(f'(\alpha) \neq 0\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exist \(r, s \in \mathbb{R}\), where \(r &lt; s\), such that \(f\) is one-one on the open interval \((r, s)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists \(x_0 \in (-4, 0)\) such that \(|f'(x_0)| \leq 1\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\lim_{x \to \infty} f(x) = 1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>There exists \(\alpha \in (-4, 4)\) such that \(f(\alpha) + f''(\alpha) = 0\) and \(f'(\alpha) \neq 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION1_Q05 - Differential relation between f and g</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f: \mathbb{R} \to \mathbb{R}\) and \(g: \mathbb{R} \to \mathbb{R}\) be two non-constant differentiable functions. If</p>
+<p>\[f'(x) = (e^{(f(x) - g(x))})g'(x) \text{ for all } x \in \mathbb{R},\]</p>
+<p>and \(f(1) = g(2) = 1\), then which of the following statement(s) is (are) TRUE?</p>
+<hr/>
+<p>माना \(f: \mathbb{R} \to \mathbb{R}\) और \(g: \mathbb{R} \to \mathbb{R}\) दो अचर-भिन्न (non-constant) अवकलनीय फलन हैं। यदि</p>
+<p>\[f'(x) = (e^{(f(x) - g(x))})g'(x) \text{ सभी } x \in \mathbb{R} \text{ के लिए},\]</p>
+<p>तथा \(f(1) = g(2) = 1\) है, तो निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f, g: \mathbb{R} \to \mathbb{R}\) are non-constant differentiable functions satisfying \(f'(x) = e^{f(x) - g(x)}g'(x)\) for all \(x \in \mathbb{R}\), with \(f(1) = 1\) and \(g(2) = 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Rearrange the differential equation by separating functions of \(f(x)\) and \(g(x)\) using the positive exponential factor \(e^{-f(x)}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(\frac{d}{dx}\big(e^{-f(x)}\big) = -e^{-f(x)}f'(x)\) and \(\frac{d}{dx}\big(e^{-g(x)}\big) = -e^{-g(x)}g'(x)\). Also, since \(f\) and \(g\) are non-constant, the constant of integration can be related to values at \(x = 1\) and \(x = 2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Multiplying both sides of \(f'(x) = e^{f(x) - g(x)}g'(x)\) by \(e^{-f(x)}\) gives:<br/>\[e^{-f(x)}f'(x) = e^{-g(x)}g'(x)\]<br/>Integrating with respect to \(x\):<br/>\[-e^{-f(x)} = -e^{-g(x)} + C \implies e^{-f(x)} - e^{-g(x)} = k\]<br/>where \(k\) is a constant.<br/>At \(x = 1\), \(f(1) = 1\), so \(e^{-1} - e^{-g(1)} = k\).<br/>At \(x = 2\), \(g(2) = 1\), so \(e^{-f(2)} - e^{-1} = k\).<br/>Wait: we have \(e^{-f(x)} - e^{-g(x)} = e^{-1} - e^{-g(1)} = e^{-f(2)} - e^{-1}\).<br/>Notice that \(e^{-f(x)} = e^{-g(x)} + k\). Let us check if \(k\) can be zero: if \(k = 0\), then \(e^{-f(x)} = e^{-g(x)} \implies f(x) = g(x)\) for all \(x\). Is that possible? If \(f(x) = g(x)\), then \(f(1) = g(1) = 1\) and \(g(2) = f(2) = 1\). In that case, \(f(2) = 1 &gt; 1 - \log_e 2\) and \(g(1) = 1 &gt; 1 - \log_e 2\).<br/>What if \(k \neq 0\)? Regardless of the sign of \(k\):<br/>Since \(e^{-f(2)} - e^{-1} = e^{-1} - e^{-g(1)}\), we get:<br/>\[e^{-f(2)} + e^{-g(1)} = \frac{2}{e}\]<br/>Because \(e^{-g(1)} &gt; 0\) and \(e^{-f(2)} &gt; 0\), we must have:<br/>\[e^{-f(2)} &lt; \frac{2}{e} \quad \text{and} \quad e^{-g(1)} &lt; \frac{2}{e}\]<br/>Taking the natural logarithm on both sides (since \(\ln\) is strictly increasing):<br/>\[-f(2) &lt; \log_e 2 - 1 \implies f(2) &gt; 1 - \log_e 2\]<br/>and<br/>\[-g(1) &lt; \log_e 2 - 1 \implies g(1) &gt; 1 - \log_e 2\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both inequalities hold unconditionally for all non-constant differentiable functions \(f\) and \(g\) satisfying the given conditions. Thus, \(f(2) &gt; 1 - \log_e 2\) and \(g(1) &gt; 1 - \log_e 2\) are true.</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(f, g: \mathbb{R} \to \mathbb{R}\) दो अचर-भिन्न अवकलनीय फलन हैं जो सभी \(x \in \mathbb{R}\) के लिए \(f'(x) = e^{f(x) - g(x)}g'(x)\) को संतुष्ट करते हैं, तथा \(f(1) = 1\) और \(g(2) = 1\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>धनात्मक चरघातांकी गुणक \(e^{-f(x)}\) से गुणा करके \(f(x)\) और \(g(x)\) के पदों को अलग करते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\frac{d}{dx}\big(e^{-f(x)}\big) = -e^{-f(x)}f'(x)\) और \(\frac{d}{dx}\big(e^{-g(x)}\big) = -e^{-g(x)}g'(x)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>समीकरण \(f'(x) = e^{f(x) - g(x)}g'(x)\) के दोनों पक्षों को \(e^{-f(x)}\) से गुणा करने पर:<br/>\[e^{-f(x)}f'(x) = e^{-g(x)}g'(x)\]<br/>\(x\) के सापेक्ष समाकलन करने पर:<br/>\[-e^{-f(x)} = -e^{-g(x)} + C \implies e^{-f(x)} - e^{-g(x)} = k\]<br/>जहाँ \(k\) एक अचर है।<br/>\(x = 1\) पर \(f(1) = 1\) रखने से \(e^{-1} - e^{-g(1)} = k\)।<br/>\(x = 2\) पर \(g(2) = 1\) रखने से \(e^{-f(2)} - e^{-1} = k\)।<br/>दोनों को बराबर रखने पर:<br/>\[e^{-f(2)} + e^{-g(1)} = \frac{2}{e}\]<br/>चूँकि \(e^{-g(1)} &gt; 0\) तथा \(e^{-f(2)} &gt; 0\), इसलिए:<br/>\[e^{-f(2)} &lt; \frac{2}{e} \quad \text{और} \quad e^{-g(1)} &lt; \frac{2}{e}\]<br/>दोनों पक्षों का प्राकृतिक लघुगणक लेने पर:<br/>\[-f(2) &lt; \log_e 2 - 1 \implies f(2) &gt; 1 - \log_e 2\]<br/>तथा<br/>\[-g(1) &lt; \log_e 2 - 1 \implies g(1) &gt; 1 - \log_e 2\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों असमिकाएँ दी गई सभी शर्तों के लिए सदैव सत्य हैं। अतः \(f(2) &gt; 1 - \log_e 2\) और \(g(1) &gt; 1 - \log_e 2\) सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(f(2) &lt; 1 - \log_e 2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(f(2) &gt; 1 - \log_e 2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(g(1) &gt; 1 - \log_e 2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g(1) &lt; 1 - \log_e 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION1_Q06 - Integral equation and area bounded by curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(f:[0, \infty) \to \mathbb{R}\) be a continuous function such that</p>
+<p>\[f(x) = 1 - 2x + \int_{0}^{x} e^{x-t}f(t)dt\]</p>
+<p>for all \(x \in [0, \infty)\). Then, which of the following statement(s) is (are) TRUE?</p>
+<hr/>
+<p>माना \(f:[0, \infty) \to \mathbb{R}\) एक सतत फलन है जो सभी \(x \in [0, \infty)\) के लिए</p>
+<p>\[f(x) = 1 - 2x + \int_{0}^{x} e^{x-t}f(t)dt\]</p>
+<p>को संतुष्ट करता है। तब, निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f: [0, \infty) \to \mathbb{R}\) is continuous and satisfies \(f(x) = 1 - 2x + e^x \int_0^x e^{-t}f(t)\,dt\) for all \(x \geq 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(e^{-t}f(t)\) is continuous, \(\int_0^x e^{-t}f(t)\,dt\) is differentiable by the Fundamental Theorem of Calculus, so \(f(x)\) is differentiable on \([0, \infty)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Differentiating an integral equation using the product rule and Fundamental Theorem of Calculus, and integrating a linear differential equation.<br/>Area between \(y = f(x)\) and \(y = \sqrt{1 - x^2}\) on \([0, 1]\) when \(f(x) \leq \sqrt{1 - x^2}\) is \(\int_0^1 \big(\sqrt{1 - x^2} - f(x)\big)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. At \(x = 0\), \(f(0) = 1 - 0 + 0 = 1\).<br/>2. Rewriting the equation as \(e^{-x}f(x) = (1 - 2x)e^{-x} + \int_0^x e^{-t}f(t)\,dt\) and differentiating both sides with respect to \(x\):<br/>\[e^{-x}f'(x) - e^{-x}f(x) = -2e^{-x} - (1 - 2x)e^{-x} + e^{-x}f(x)\]<br/>Multiplying by \(e^x\):<br/>\[f'(x) - f(x) = 2x - 3 + f(x) \implies f'(x) - 2f(x) = 2x - 3\]<br/>Wait—let us re-verify! Look carefully at the differentiation:<br/>From \(f(x) = 1 - 2x + e^x \int_0^x e^{-t}f(t)\,dt\):<br/>\[f'(x) = -2 + e^x \int_0^x e^{-t}f(t)\,dt + e^x \cdot e^{-x}f(x)\]<br/>Since \(e^x \int_0^x e^{-t}f(t)\,dt = f(x) - 1 + 2x\), substituting this gives:<br/>\[f'(x) = -2 + \big(f(x) - 1 + 2x\big) + f(x) = 2f(x) + 2x - 3\]<br/>Wait: let's check both ways! Yes, \(f'(x) - 2f(x) = 2x - 3\).<br/>The integrating factor is \(e^{-2x}\):<br/>\[\frac{d}{dx}\big(e^{-2x}f(x)\big) = (2x - 3)e^{-2x}\]<br/>Integrating both sides:<br/>\[e^{-2x}f(x) = (2x - 3)\left(\frac{e^{-2x}}{-2}\right) - \int 2\left(\frac{e^{-2x}}{-2}\right)dx = -\frac{2x - 3}{2}e^{-2x} - \frac{e^{-2x}}{2} + C = (1 - x)e^{-2x} + C\]<br/>Thus, \(f(x) = 1 - x + Ce^{2x}\).<br/>Using \(f(0) = 1\): \(1 = 1 - 0 + C \implies C = 0\).<br/>Hence, \(f(x) = 1 - x\) for all \(x \in [0, \infty)\).<br/>3. Checking points:<br/>At \(x = 1\), \(f(1) = 1 - 1 = 0 \neq 2\), so \((1, 2)\) is not on the curve.<br/>At \(x = 2\), \(f(2) = 1 - 2 = -1\), so the curve passes through \((2, -1)\).<br/>4. Area of the region \(\{(x, y) \in [0, 1] \times \mathbb{R} : 1 - x \leq y \leq \sqrt{1 - x^2}\}\):<br/>On \([0, 1]\), \(1 - x \leq \sqrt{1 - x^2}\) (since \((1-x)^2 = 1 - 2x + x^2 \leq 1 - x^2 \iff 2x(x-1) \leq 0\)).<br/>The area is:<br/>\[A = \int_0^1 \left(\sqrt{1 - x^2} - (1 - x)\right)dx = \frac{\pi(1)^2}{4} - \left[x - \frac{x^2}{2}\right]_0^1 = \frac{\pi}{4} - \frac{1}{2} = \frac{\pi - 2}{4}\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(f(t) = 1 - t\) back into the original integral equation confirms \(f(x) = 1 - x\). The true statements are: the curve \(y = f(x)\) passes through \((2, -1)\); and the area of the region is \(\frac{\pi - 2}{4}\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(f: [0, \infty) \to \mathbb{R}\) सतत है और सभी \(x \geq 0\) के लिए \(f(x) = 1 - 2x + e^x \int_0^x e^{-t}f(t)\,dt\) को संतुष्ट करता है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(e^{-t}f(t)\) सतत है, इसलिए कलन के मूलभूत प्रमेय से \(\int_0^x e^{-t}f(t)\,dt\) अवकलनीय है, अतः \(f(x)\) भी \([0, \infty)\) पर अवकलनीय है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समाकल समीकरण का अवकलन करके रैखिक अवकल समीकरण प्राप्त करना, तथा \([0, 1]\) पर \(y = f(x)\) और \(y = \sqrt{1 - x^2}\) के बीच का क्षेत्रफल \(\int_0^1 \big(\sqrt{1 - x^2} - f(x)\big)\,dx\) द्वारा ज्ञात करना।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(x = 0\) पर, \(f(0) = 1 - 0 + 0 = 1\)।<br/>2. दोनों पक्षों का \(x\) के सापेक्ष अवकलन करने पर:<br/>\[f'(x) = -2 + e^x \int_0^x e^{-t}f(t)\,dt + e^x \cdot e^{-x}f(x)\]<br/>चूँकि \(e^x \int_0^x e^{-t}f(t)\,dt = f(x) - 1 + 2x\), इसे रखने पर:<br/>\[f'(x) = -2 + f(x) - 1 + 2x + f(x) \implies f'(x) - 2f(x) = 2x - 3\]<br/>समाकलन गुणक \(e^{-2x}\) से गुणा करके समाकलन करने पर:<br/>\[e^{-2x}f(x) = (1 - x)e^{-2x} + C \implies f(x) = 1 - x + Ce^{2x}\]<br/>\(f(0) = 1\) रखने पर \(C = 0\), अतः सभी \(x \in [0, \infty)\) के लिए \(f(x) = 1 - x\)।<br/>3. बिंदुओं की जाँच: \(x = 1\) पर \(f(1) = 0 \neq 2\); और \(x = 2\) पर \(f(2) = -1\), अतः वक्र \((2, -1)\) से होकर जाता है।<br/>4. क्षेत्र का क्षेत्रफल:<br/>\[A = \int_0^1 \left(\sqrt{1 - x^2} - (1 - x)\right)dx = \frac{\pi}{4} - \left[x - \frac{x^2}{2}\right]_0^1 = \frac{\pi}{4} - \frac{1}{2} = \frac{\pi - 2}{4}\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(f(t) = 1 - t\) को मूल समीकरण में रखने पर यह पूर्णतः संतुष्ट होता है। सत्य कथन हैं: वक्र \(y = f(x)\) बिंदु \((2, -1)\) से होकर जाता है; तथा क्षेत्र का क्षेत्रफल \(\frac{\pi - 2}{4}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.5</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The curve \(y = f(x)\) passes through the point \((1, 2)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The curve \(y = f(x)\) passes through the point \((2, -1)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) \in [0, 1] \times \mathbb{R} : f(x) \leq y \leq \sqrt{1 - x^2}\}\) is \(\frac{\pi - 2}{4}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The area of the region \(\{(x, y) \in [0, 1] \times \mathbb{R} : f(x) \leq y \leq \sqrt{1 - x^2}\}\) is \(\frac{\pi - 1}{4}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q07 - Logarithmic exponential expression value</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The value of</p>
+<p>\[((\log_2 9)^2)^{\frac{1}{\log_2 (\log_2 9)}} \times (\sqrt{7})^{\frac{1}{\log_4 7}}\]</p>
+<p>is ____.</p>
+<hr/>
+<p>व्यंजक</p>
+<p>\[((\log_2 9)^2)^{\frac{1}{\log_2 (\log_2 9)}} \times (\sqrt{7})^{\frac{1}{\log_4 7}}\]</p>
+<p>का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Evaluate \(E = \big((\log_2 9)^2\big)^{\frac{1}{\log_2 (\log_2 9)}} \times (\sqrt{7})^{\frac{1}{\log_4 7}}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All logarithmic bases and arguments are positive and not equal to \(1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Change of base identity: \(\frac{1}{\log_a b} = \log_b a\) and \(b^{\log_b x} = x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For the first factor, let \(u = \log_2 9 &gt; 0\). Then:<br/>\[(u^2)^{\frac{1}{\log_2 u}} = u^{\frac{2}{\log_2 u}} = u^{2\log_u 2} = \big(u^{\log_u 2}\big)^2 = 2^2 = 4\]<br/>2. For the second factor:<br/>\[(\sqrt{7})^{\frac{1}{\log_4 7}} = 7^{\frac{1}{2}\log_7 4} = 7^{\log_7 2} = 2\]<br/>3. Multiplying the two factors:<br/>\[E = 4 \times 2 = 8\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both factors simplify to exact integers (\(4\) and \(2\)), giving \(8\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(E = \big((\log_2 9)^2\big)^{\frac{1}{\log_2 (\log_2 9)}} \times (\sqrt{7})^{\frac{1}{\log_4 7}}\) का मान ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी लघुगणक आधार और मान धनात्मक हैं तथा \(1\) के बराबर नहीं हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>आधार परिवर्तन सर्वसमिका: \(\frac{1}{\log_a b} = \log_b a\) तथा \(b^{\log_b x} = x\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. पहले गुणनखंड के लिए, माना \(u = \log_2 9 &gt; 0\)। तब:<br/>\[(u^2)^{\frac{1}{\log_2 u}} = u^{\frac{2}{\log_2 u}} = u^{2\log_u 2} = \big(u^{\log_u 2}\big)^2 = 2^2 = 4\]<br/>2. दूसरे गुणनखंड के लिए:<br/>\[(\sqrt{7})^{\frac{1}{\log_4 7}} = 7^{\frac{1}{2}\log_7 4} = 7^{\log_7 2} = 2\]<br/>3. दोनों गुणनखंडों का गुणनफल:<br/>\[E = 4 \times 2 = 8\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>दोनों गुणनखंड क्रमशः \(4\) और \(2\) के बराबर हैं, अतः अंतिम मान \(8\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q08 - Five digit numbers divisible by 4</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of 5 digit numbers which are divisible by 4, with digits from the set \(\{1,2,3,4,5\}\) and the repetition of digits is allowed, is ____.</p>
+<hr/>
+<p>समुच्चय \(\{1,2,3,4,5\}\) के अंकों से बनने वाली 5-अंकीय संख्याओं की संख्या, जो 4 से विभाज्य हैं तथा जिनमें अंकों की पुनरावृत्ति की अनुमति है, ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>5-digit numbers are formed using digits from \(\{1, 2, 3, 4, 5\}\) with repetition allowed, and each number must be divisible by \(4\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A 5-digit number \(d_1 d_2 d_3 d_4 d_5\) is divisible by \(4\) if and only if the two-digit number \(d_4 d_5\) formed by its last two digits is divisible by \(4\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Fundamental principle of counting (multiplication rule).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Each of the first three digits \(d_1, d_2, d_3\) can be chosen independently in \(5\) ways, giving \(5^3 = 125\) choices.<br/>2. The last two digits \(d_4 d_5\) formed from \(\{1, 2, 3, 4, 5\}\) must be divisible by \(4\). The valid two-digit endings are:<br/>\(12, 24, 32, 44, 52\) — a total of \(5\) possibilities.<br/>3. Total number of 5-digit numbers divisible by \(4\):<br/>\[5 \times 5 \times 5 \times 5 = 625\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every fifth number? In fact, for each choice of \(d_4 \in \{1,2,3,4,5\}\), there is exactly one choice of \(d_5 \in \{1,2,3,4,5\}\) making \(d_4 d_5\) divisible by \(4\) (\(12, 24, 32, 44, 52\)). Thus, the answer is \(625\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>समुच्चय \(\{1, 2, 3, 4, 5\}\) के अंकों से पुनरावृत्ति की अनुमति के साथ 5-अंकीय संख्याएँ बनाई जाती हैं, जो \(4\) से विभाज्य होनी चाहिए।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>एक 5-अंकीय संख्या \(d_1 d_2 d_3 d_4 d_5\) तभी \(4\) से विभाज्य होती है जब इसके अंतिम दो अंकों से बनी संख्या \(d_4 d_5\) भी \(4\) से विभाज्य हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>गणना का मूलभूत सिद्धांत (गुणन नियम)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. पहले तीन अंकों \(d_1, d_2, d_3\) में से प्रत्येक को \(5\) प्रकार से चुना जा सकता है, जिससे \(5^3 = 125\) विकल्प मिलते हैं।<br/>2. \(\{1, 2, 3, 4, 5\}\) से बनने वाले अंतिम दो अंक \(d_4 d_5\) जो \(4\) से विभाज्य हैं, वे हैं:<br/>\(12, 24, 32, 44, 52\) — कुल \(5\) संभावनाएँ।<br/>3. \(4\) से विभाज्य कुल 5-अंकीय संख्याएँ:<br/>\[5 \times 5 \times 5 \times 5 = 625\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(d_4\) के प्रत्येक मान के लिए \(d_5\) का ठीक एक ही मान \(4\) से विभाज्यता देता है, अतः कुल संख्या \(625\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>625</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q09 - Union of two arithmetic progressions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(X\) be the set consisting of the first 2018 terms of the arithmetic progression \(1, 6, 11, \ldots\), and \(Y\) be the set consisting of the first 2018 terms of the arithmetic progression \(9, 16, 23, \ldots\). Then, the number of elements in the set \(X \cup Y\) is ____.</p>
+<hr/>
+<p>माना \(X\) समांतर श्रेढ़ी \(1, 6, 11, \ldots\) के प्रथम 2018 पदों का समुच्चय है, और \(Y\) समांतर श्रेढ़ी \(9, 16, 23, \ldots\) के प्रथम 2018 पदों का समुच्चय है। तब, समुच्चय \(X \cup Y\) में अवयवों की संख्या ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(X\) has \(2018\) terms of the AP \(1, 6, 11, \ldots\) (first term \(a_1 = 1\), common difference \(d_1 = 5\)).<br/>\(Y\) has \(2018\) terms of the AP \(9, 16, 23, \ldots\) (first term \(a_2 = 9\), common difference \(d_2 = 7\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both sequences are strictly increasing, so \(|X| = 2018\) and \(|Y| = 2018\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inclusion–Exclusion Principle: \(|X \cup Y| = |X| + |Y| - |X \cap Y|\).<br/>Common terms of two APs with common differences \(d_1, d_2\) form an AP with common difference \(\text{lcm}(d_1, d_2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. The \(2018\)-th term of \(X\) is \(1 + 2017 \times 5 = 10086\).<br/>2. The \(2018\)-th term of \(Y\) is \(9 + 2017 \times 7 = 14128\).<br/>3. A common term \(t \in X \cap Y\) satisfies \(t \equiv 1 \pmod 5\) and \(t \equiv 2 \pmod 7\), with \(t \leq \min(10086, 14128) = 10086\).<br/>Testing terms of \(Y\): \(9, 16, 23, \ldots\): \(16 \equiv 1 \pmod 5\) and \(16 \equiv 2 \pmod 7\). So the first common term is \(16\).<br/>4. The common difference of \(X \cap Y\) is \(\text{lcm}(5, 7) = 35\).<br/>Thus, the \(k\)-th common term is \(16 + (k - 1)35 \leq 10086\):<br/>\[(k - 1)35 \leq 10070 \implies k - 1 \leq \frac{10070}{35} = 287.71\ldots\]<br/>So \(k - 1 = 287 \implies k = 288\), meaning \(|X \cap Y| = 288\).<br/>5. Using the Inclusion–Exclusion Principle:<br/>\[|X \cup Y| = 2018 + 2018 - 288 = 3748\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the \(288\)-th common term: \(16 + 287 \times 35 = 16 + 10045 = 10061 \leq 10086\), and the next term is \(10096 &gt; 10086\). Thus \(|X \cup Y| = 3748\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(X\) समांतर श्रेढ़ी \(1, 6, 11, \ldots\) के \(2018\) पदों का समुच्चय है (\(a_1 = 1, d_1 = 5\))।<br/>\(Y\) समांतर श्रेढ़ी \(9, 16, 23, \ldots\) के \(2018\) पदों का समुच्चय है (\(a_2 = 9, d_2 = 7\))।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>दोनों श्रेढ़ियाँ निरंतर वर्धमान हैं, अतः \(|X| = 2018\) और \(|Y| = 2018\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>समावेशन-अपवर्जन सिद्धांत: \(|X \cup Y| = |X| + |Y| - |X \cap Y|\)।<br/>दो समांतर श्रेढ़ियों के उभयनिष्ठ पद \(\text{lcm}(d_1, d_2)\) सार्व अंतर वाली एक समांतर श्रेढ़ी बनाते हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(X\) का \(2018\)-वाँ पद \(= 1 + 2017 \times 5 = 10086\)।<br/>2. \(Y\) का \(2018\)-वाँ पद \(= 9 + 2017 \times 7 = 14128\)।<br/>3. उभयनिष्ठ पद \(t \in X \cap Y\) के लिए \(t \equiv 1 \pmod 5\), \(t \equiv 2 \pmod 7\) तथा \(t \leq 10086\)। पहला उभयनिष्ठ पद \(16\) है और सार्व अंतर \(\text{lcm}(5, 7) = 35\) है।<br/>4. \(k\)-वाँ उभयनिष्ठ पद \(16 + (k - 1)35 \leq 10086 \implies k - 1 \leq \frac{10070}{35} = 287.71\ldots\)। अतः \(k = 288\), अर्थात् \(|X \cap Y| = 288\)।<br/>5. अतः \(|X \cup Y| = 2018 + 2018 - 288 = 3748\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(288\)-वाँ उभयनिष्ठ पद \(16 + 287 \times 35 = 10061 \leq 10086\) है तथा अगला पद \(10096 &gt; 10086\) है। अतः सही उत्तर \(3748\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3748</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q10 - Real solutions of inverse trigonometric equation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The number of real solutions of the equation</p>
+<p>\[\sin^{-1} \left( \sum_{i=1}^{\infty} x^{i+1} - x \sum_{i=1}^{\infty} \left( \frac{x}{2} \right)^i \right) = \frac{\pi}{2} - \cos^{-1} \left( \sum_{i=1}^{\infty} \left( -\frac{x}{2} \right)^i - \sum_{i=1}^{\infty} (-x)^i \right)\]</p>
+<p>lying in the interval \(\left(-\frac{1}{2}, \frac{1}{2}\right)\) is ____.</p>
+<p>(Here, the inverse trigonometric functions \(\sin^{-1}x\) and \(\cos^{-1}x\) assume values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) and \([0, \pi]\), respectively.)</p>
+<hr/>
+<p>समीकरण</p>
+<p>\[\sin^{-1} \left( \sum_{i=1}^{\infty} x^{i+1} - x \sum_{i=1}^{\infty} \left( \frac{x}{2} \right)^i \right) = \frac{\pi}{2} - \cos^{-1} \left( \sum_{i=1}^{\infty} \left( -\frac{x}{2} \right)^i - \sum_{i=1}^{\infty} (-x)^i \right)\]</p>
+<p>के अंतराल \(\left(-\frac{1}{2}, \frac{1}{2}\right)\) में स्थित वास्तविक हलों की संख्या ____ है।</p>
+<p>(यहाँ, प्रतिलोम त्रिकोणमितीय फलन \(\sin^{-1}x\) और \(\cos^{-1}x\) क्रमशः \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) और \([0, \pi]\) में मान ग्रहण करते हैं।)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We seek real solutions \(x \in \left(-\frac{1}{2}, \frac{1}{2}\right)\) of the given equation involving infinite geometric series and inverse trigonometric functions.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in \left(-\frac{1}{2}, \frac{1}{2}\right)\), \(|x| &lt; 1\) and \(|x/2| &lt; 1\), so all four infinite geometric series converge.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of an infinite geometric series: \(\sum_{i=1}^{\infty} r^i = \frac{r}{1 - r}\) for \(|r| &lt; 1\).<br/>Inverse trigonometric identity: \(\frac{\pi}{2} - \cos^{-1}(u) = \sin^{-1}(u)\) for \(u \in [-1, 1]\). Since \(\sin^{-1}\) is one-one on \([-1, 1]\), \(\sin^{-1}(A) = \sin^{-1}(B) \iff A = B\) when \(A, B \in [-1, 1]\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Simplify the argument \(A(x)\) on the left-hand side:<br/>\[A(x) = \sum_{i=1}^{\infty} x^{i+1} - x \sum_{i=1}^{\infty} \left(\frac{x}{2}\right)^i = \frac{x^2}{1 - x} - x\left(\frac{x/2}{1 - x/2}\right) = \frac{x^2}{1 - x} - \frac{x^2}{2 - x} = \frac{x^2}{(1 - x)(2 - x)}\]<br/>2. Simplify the argument \(B(x)\) on the right-hand side:<br/>\[B(x) = \sum_{i=1}^{\infty} \left(-\frac{x}{2}\right)^i - \sum_{i=1}^{\infty} (-x)^i = \frac{-x/2}{1 + x/2} - \frac{-x}{1 + x} = -\frac{x}{2 + x} + \frac{x}{1 + x} = \frac{x}{(1 + x)(2 + x)}\]<br/>3. For \(x \in (-1/2, 1/2)\), \(|A(x)| &lt; \frac{1/4}{(1/2)(3/2)} = \frac{1}{3} &lt; 1\) and \(|B(x)| &lt; \frac{1/2}{(1/2)(3/2)} = \frac{2}{3} &lt; 1\), so both arguments lie in \([-1, 1]\).<br/>4. Equating \(A(x) = B(x)\):<br/>\[\frac{x^2}{(1 - x)(2 - x)} = \frac{x}{(1 + x)(2 + x)}\]<br/>One solution is \(x = 0\).<br/>For \(x \neq 0\), dividing by \(x\) and cross-multiplying:<br/>\[x(1 + x)(2 + x) = (1 - x)(2 - x)\]<br/>\[x(x^2 + 3x + 2) = x^2 - 3x + 2\]<br/>\[x^3 + 2x^2 + 5x - 2 = 0\]<br/>5. Let \(h(x) = x^3 + 2x^2 + 5x - 2\). Its derivative is \(h'(x) = 3x^2 + 4x + 5\), whose discriminant is \(4^2 - 4(3)(5) = -44 &lt; 0\), so \(h'(x) &gt; 0\) everywhere and \(h\) is strictly increasing.<br/>Evaluating \(h(x)\) at the endpoints of \((-1/2, 1/2)\):<br/>\[h\left(-\frac{1}{2}\right) = -\frac{1}{8} + \frac{1}{2} - \frac{5}{2} - 2 = -\frac{33}{8} &lt; 0\]<br/>\[h\left(\frac{1}{2}\right) = \frac{1}{8} + \frac{1}{2} + \frac{5}{2} - 2 = \frac{9}{8} &gt; 0\]<br/>By the Intermediate Value Theorem and strict monotonicity, \(h(x) = 0\) has exactly one real root in \((-1/2, 1/2)\) (and since \(h(0) = -2 \neq 0\), this root is non-zero).<br/>6. Counting all real solutions in \((-1/2, 1/2)\): \(x = 0\) and one non-zero root of \(h(x) = 0\), giving \(2\) solutions in total.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both \(x = 0\) and the unique root in \((0, 1/2)\) satisfy \(|A(x)|, |B(x)| \leq 1\). Hence, the number of real solutions is \(2\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>हमें अंतराल \(\left(-\frac{1}{2}, \frac{1}{2}\right)\) में दिए गए समीकरण के वास्तविक हलों की संख्या ज्ञात करनी है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x \in \left(-\frac{1}{2}, \frac{1}{2}\right)\) के लिए \(|x| &lt; 1\) और \(|x/2| &lt; 1\) है, इसलिए सभी चारों अनंत गुणोत्तर श्रेणियाँ अभिसारी हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अनंत गुणोत्तर श्रेणी का योग: \(\sum_{i=1}^{\infty} r^i = \frac{r}{1 - r}\) (\(|r| &lt; 1\))।<br/>सर्वसमिका: \(\frac{\pi}{2} - \cos^{-1}(u) = \sin^{-1}(u)\) (\(u \in [-1, 1]\))।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. बाएँ पक्ष का व्यंजक \(A(x)\):<br/>\[A(x) = \frac{x^2}{1 - x} - \frac{x^2}{2 - x} = \frac{x^2}{(1 - x)(2 - x)}\]<br/>2. दाएँ पक्ष का व्यंजक \(B(x)\):<br/>\[B(x) = -\frac{x}{2 + x} + \frac{x}{1 + x} = \frac{x}{(1 + x)(2 + x)}\]<br/>3. \(x \in (-1/2, 1/2)\) के लिए \(|A(x)| &lt; 1\) और \(|B(x)| &lt; 1\) है।<br/>4. \(A(x) = B(x)\) रखने पर:<br/>\[\frac{x^2}{(1 - x)(2 - x)} = \frac{x}{(1 + x)(2 + x)}\]<br/>एक हल \(x = 0\) है। \(x \neq 0\) के लिए:<br/>\[x^3 + 2x^2 + 5x - 2 = 0\]<br/>5. माना \(h(x) = x^3 + 2x^2 + 5x - 2\)। तब \(h'(x) = 3x^2 + 4x + 5 &gt; 0\) सभी \(x \in \mathbb{R}\) के लिए, अतः \(h(x)\) निरंतर वर्धमान है। चूँकि \(h(-1/2) = -\frac{33}{8} &lt; 0\) और \(h(1/2) = \frac{9}{8} &gt; 0\), तथा \(h(0) = -2 \neq 0\), इसलिए \((-1/2, 1/2)\) में \(h(x) = 0\) का ठीक एक शून्येतर वास्तविक मूल है।<br/>6. कुल वास्तविक हलों की संख्या \(= 1 + 1 = 2\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः अंतराल \(\left(-\frac{1}{2}, \frac{1}{2}\right)\) में वास्तविक हलों की संख्या \(2\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q11 - Limit of product as Riemann sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For each positive integer \(n\), let</p>
+<p>\[y_n = \frac{1}{n} \big( (n+1)(n+2) \cdots (n+n) \big)^{\frac{1}{n}}.\]</p>
+<p>For \(x \in \mathbb{R}\), let \([x]\) be the greatest integer less than or equal to \(x\). If \(\lim_{n \to \infty} y_n = L\), then the value of \([L]\) is ____.</p>
+<hr/>
+<p>प्रत्येक धनात्मक पूर्णांक \(n\) के लिए, माना</p>
+<p>\[y_n = \frac{1}{n} \big( (n+1)(n+2) \cdots (n+n) \big)^{\frac{1}{n}}\]</p>
+<p>है। \(x \in \mathbb{R}\) के लिए, माना \([x]\) उस महत्तम पूर्णांक को निरूपित करता है जो \(x\) से कम या बराबर है। यदि \(\lim_{n \to \infty} y_n = L\) है, तो \([L]\) का मान ____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(y_n = \frac{1}{n} \big( (n+1)(n+2) \cdots (n+n) \big)^{\frac{1}{n}}\) for positive integers \(n\), \(L = \lim_{n \to \infty} y_n\), and \([L]\) denotes the greatest integer \(\leq L\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(y_n &gt; 0\), we take the natural logarithm to convert the product into a Riemann sum.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Riemann sum limit: \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^n f\left(\frac{r}{n}\right) = \int_0^1 f(x)\,dx\).<br/>Integral: \(\int \ln(1 + x)\,dx = (1 + x)\ln(1 + x) - x\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Rewrite \(y_n\) by factoring \(n^n\) out of the product:<br/>\[y_n = \left( \left(1 + \frac{1}{n}\right)\left(1 + \frac{2}{n}\right) \cdots \left(1 + \frac{n}{n}\right) \right)^{\frac{1}{n}}\]<br/>2. Taking the natural logarithm:<br/>\[\ln y_n = \frac{1}{n} \sum_{r=1}^n \ln\left(1 + \frac{r}{n}\right)\]<br/>3. Taking the limit as \(n \to \infty\):<br/>\[\ln L = \int_0^1 \ln(1 + x)\,dx = \big[(1 + x)\ln(1 + x) - x\big]_0^1 = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right)\]<br/>4. Therefore, \(L = \frac{4}{e}\). Since \(e \approx 2.718\), we have \(L \approx \frac{4}{2.718} \approx 1.4715\), so \([L] = 1\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(2 &lt; e &lt; 4\), it follows that \(1 &lt; \frac{4}{e} &lt; 2\), confirming \([L] = 1\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>धनात्मक पूर्णांकों \(n\) के लिए \(y_n = \frac{1}{n} \big( (n+1)(n+2) \cdots (n+n) \big)^{\frac{1}{n}}\), \(L = \lim_{n \to \infty} y_n\), तथा \([L]\) महत्तम पूर्णांक फलन है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(y_n &gt; 0\), गुणनफल को रीमान योग में बदलने के लिए प्राकृतिक लघुगणक लेते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>रीमान योग की सीमा: \(\lim_{n \to \infty} \frac{1}{n} \sum_{r=1}^n f\left(\frac{r}{n}\right) = \int_0^1 f(x)\,dx\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(y_n\) को पुनर्व्यवस्थित करने पर:<br/>\[y_n = \left( \left(1 + \frac{1}{n}\right)\left(1 + \frac{2}{n}\right) \cdots \left(1 + \frac{n}{n}\right) \right)^{\frac{1}{n}}\]<br/>2. प्राकृतिक लघुगणक लेने पर:<br/>\[\ln y_n = \frac{1}{n} \sum_{r=1}^n \ln\left(1 + \frac{r}{n}\right)\]<br/>3. \(n \to \infty\) पर सीमा लेने पर:<br/>\[\ln L = \int_0^1 \ln(1 + x)\,dx = \big[(1 + x)\ln(1 + x) - x\big]_0^1 = 2\ln 2 - 1 = \ln\left(\frac{4}{e}\right)\]<br/>4. अतः \(L = \frac{4}{e}\)। चूँकि \(2 &lt; e &lt; 4\), इसलिए \(1 &lt; \frac{4}{e} &lt; 2\), जिससे \([L] = 1\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(L \approx 1.47\), अतः \([L] = 1\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q12 - Orthogonal unit vectors and dot product</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{a}\) and \(\vec{b}\) be two unit vectors such that \(\vec{a} \cdot \vec{b} = 0\). For some \(x, y \in \mathbb{R}\), let \(\vec{c} = x\vec{a} + y\vec{b} + (\vec{a} \times \vec{b})\). If \(|\vec{c}| = 2\) and the vector \(\vec{c}\) is inclined at the same angle \(\alpha\) to both \(\vec{a}\) and \(\vec{b}\), then the value of \(8\cos^2 \alpha\) is _____.</p>
+<hr/>
+<p>माना \(\vec{a}\) और \(\vec{b}\) दो मात्रक सदिश हैं इस प्रकार कि \(\vec{a} \cdot \vec{b} = 0\) है। किन्हीं \(x, y \in \mathbb{R}\) के लिए, माना \(\vec{c} = x\vec{a} + y\vec{b} + (\vec{a} \times \vec{b})\) है। यदि \(|\vec{c}| = 2\) है तथा सदिश \(\vec{c}\) दोनों सदिशों \(\vec{a}\) और \(\vec{b}\) से समान कोण \(\alpha\) पर झुका हुआ है, तो \(8\cos^2 \alpha\) का मान _____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\vec{a}| = |\vec{b}| = 1\), \(\vec{a} \cdot \vec{b} = 0\), \(\vec{c} = x\vec{a} + y\vec{b} + (\vec{a} \times \vec{b})\), \(|\vec{c}| = 2\), and the angle between \(\vec{c}\) and \(\vec{a}\) equals the angle between \(\vec{c}\) and \(\vec{b}\), both equal to \(\alpha\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{a}\) and \(\vec{b}\) are orthogonal unit vectors, \(\vec{a}, \vec{b}, \vec{a} \times \vec{b}\) form a mutually orthogonal triad of unit vectors, with \(|\vec{a} \times \vec{b}| = 1\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Dot product: \(\vec{c} \cdot \vec{a} = |\vec{c}||\vec{a}|\cos\alpha\) and \(\vec{c} \cdot \vec{b} = |\vec{c}||\vec{b}|\cos\alpha\).<br/>Squared magnitude in an orthonormal basis: \(|\vec{c}|^2 = x^2 + y^2 + 1\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Taking the dot product of \(\vec{c}\) with \(\vec{a}\) and \(\vec{b}\):<br/>\[\vec{c} \cdot \vec{a} = x = 2\cos\alpha\]<br/>\[\vec{c} \cdot \vec{b} = y = 2\cos\alpha\]<br/>2. Using \(|\vec{c}|^2 = 4\):<br/>\[x^2 + y^2 + 1 = 4 \implies x^2 + y^2 = 3\]<br/>3. Substituting \(x = y = 2\cos\alpha\):<br/>\[4\cos^2\alpha + 4\cos^2\alpha = 3 \implies 8\cos^2\alpha = 3\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(\cos^2\alpha = \frac{3}{8} \leq 1\), \(\alpha\) is a valid real angle. Thus, \(8\cos^2\alpha = 3\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(|\vec{a}| = |\vec{b}| = 1\), \(\vec{a} \cdot \vec{b} = 0\), \(\vec{c} = x\vec{a} + y\vec{b} + (\vec{a} \times \vec{b})\), \(|\vec{c}| = 2\), तथा \(\vec{c}\) का \(\vec{a}\) और \(\vec{b}\) दोनों के साथ कोण \(\alpha\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\vec{a}\) और \(\vec{b}\) लंबवत मात्रक सदिश हैं, इसलिए \(\vec{a}, \vec{b}, \vec{a} \times \vec{b}\) परस्पर लंबवत मात्रक सदिशों का एक त्रिक बनाते हैं, जहाँ \(|\vec{a} \times \vec{b}| = 1\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अदिश गुणनफल: \(\vec{c} \cdot \vec{a} = |\vec{c}||\vec{a}|\cos\alpha\) और \(\vec{c} \cdot \vec{b} = |\vec{c}||\vec{b}|\cos\alpha\)।<br/>परिमाण का वर्ग: \(|\vec{c}|^2 = x^2 + y^2 + 1\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(\vec{c}\) का \(\vec{a}\) और \(\vec{b}\) के साथ अदिश गुणनफल लेने पर:<br/>\[x = 2\cos\alpha, \quad y = 2\cos\alpha\]<br/>2. \(|\vec{c}|^2 = 4\) का उपयोग करने पर:<br/>\[x^2 + y^2 + 1 = 4 \implies x^2 + y^2 = 3\]<br/>3. \(x = y = 2\cos\alpha\) रखने पर:<br/>\[4\cos^2\alpha + 4\cos^2\alpha = 3 \implies 8\cos^2\alpha = 3\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\cos^2\alpha = \frac{3}{8} \leq 1\) एक वैध मान है। अतः \(8\cos^2\alpha = 3\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q13 - Roots of trigonometric equation with sum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b, c\) be three non-zero real numbers such that the equation</p>
+<p>\[\sqrt{3}a\cos x + 2b\sin x = c,\ x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right],\]</p>
+<p>has two distinct real roots \(\alpha\) and \(\beta\) with \(\alpha + \beta = \frac{\pi}{3}\). Then, the value of \(\frac{b}{a}\) is _____.</p>
+<hr/>
+<p>माना \(a, b, c\) तीन शून्येतर वास्तविक संख्याएँ हैं इस प्रकार कि समीकरण</p>
+<p>\[\sqrt{3}a\cos x + 2b\sin x = c,\ x \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right],\]</p>
+<p>के दो भिन्न वास्तविक मूल \(\alpha\) और \(\beta\) हैं जहाँ \(\alpha + \beta = \frac{\pi}{3}\) है। तब, \(\frac{b}{a}\) का मान _____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b, c \neq 0\) are real numbers. The equation \(\sqrt{3}a\cos x + 2b\sin x = c\) has two distinct roots \(\alpha, \beta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) with \(\alpha + \beta = \frac{\pi}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\alpha \neq \beta\) and both satisfy the equation, we can subtract the two equations obtained by substituting \(x = \alpha\) and \(x = \beta\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum-to-product identities:<br/>\(\cos\alpha - \cos\beta = -2\sin\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right)\)<br/>\(\sin\alpha - \sin\beta = 2\cos\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Substituting \(\alpha\) and \(\beta\) into the equation:<br/>\[\sqrt{3}a\cos\alpha + 2b\sin\alpha = c\]<br/>\[\sqrt{3}a\cos\beta + 2b\sin\beta = c\]<br/>2. Subtracting the second equation from the first:<br/>\[\sqrt{3}a(\cos\alpha - \cos\beta) + 2b(\sin\alpha - \sin\beta) = 0\]<br/>3. Applying sum-to-product identities:<br/>\[-2\sqrt{3}a\sin\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right) + 4b\cos\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right) = 0\]<br/>4. Since \(\alpha \neq \beta\) and \(\alpha, \beta \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), we have \(\frac{\alpha - \beta}{2} \in \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \setminus \{0\}\), so \(\sin\left(\frac{\alpha - \beta}{2}\right) \neq 0\). Dividing by \(2\sin\left(\frac{\alpha - \beta}{2}\right)\) and substituting \(\frac{\alpha + \beta}{2} = \frac{\pi}{6}\):<br/>\[-\sqrt{3}a\sin\left(\frac{\pi}{6}\right) + 2b\cos\left(\frac{\pi}{6}\right) = 0\]<br/>\[-\sqrt{3}a\left(\frac{1}{2}\right) + 2b\left(\frac{\sqrt{3}}{2}\right) = 0 \implies 2b = a \implies \frac{b}{a} = \frac{1}{2} = 0.5\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>When \(\frac{b}{a} = 0.5\), the equation becomes \(a\big(\sqrt{3}\cos x + \sin x\big) = c \implies 2a\cos\left(x - \frac{\pi}{6}\right) = c\), which is symmetric about \(x = \frac{\pi}{6}\), so any two distinct roots sum to \(\frac{\pi}{3}\). Thus, \(\frac{b}{a} = 0.5\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>\(a, b, c \neq 0\) वास्तविक संख्याएँ हैं। समीकरण \(\sqrt{3}a\cos x + 2b\sin x = c\) के \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\) में दो भिन्न मूल \(\alpha, \beta\) हैं जहाँ \(\alpha + \beta = \frac{\pi}{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\alpha \neq \beta\) दोनों समीकरण को संतुष्ट करते हैं, इसलिए हम \(x = \alpha\) और \(x = \beta\) रखकर प्राप्त समीकरणों को घटा सकते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>योग-से-गुणनफल सर्वसमिकाएँ:<br/>\(\cos\alpha - \cos\beta = -2\sin\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right)\)<br/>\(\sin\alpha - \sin\beta = 2\cos\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right)\)</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(\alpha\) और \(\beta\) को समीकरण में रखकर घटाने पर:<br/>\[\sqrt{3}a(\cos\alpha - \cos\beta) + 2b(\sin\alpha - \sin\beta) = 0\]<br/>2. सर्वसमिकाएँ लगाने पर:<br/>\[-2\sqrt{3}a\sin\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right) + 4b\cos\left(\frac{\alpha + \beta}{2}\right)\sin\left(\frac{\alpha - \beta}{2}\right) = 0\]<br/>3. चूँकि \(\sin\left(\frac{\alpha - \beta}{2}\right) \neq 0\), इससे भाग देने तथा \(\frac{\alpha + \beta}{2} = \frac{\pi}{6}\) रखने पर:<br/>\[-\sqrt{3}a\left(\frac{1}{2}\right) + 2b\left(\frac{\sqrt{3}}{2}\right) = 0 \implies 2b = a \implies \frac{b}{a} = \frac{1}{2} = 0.5\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{b}{a} = 0.5\) के लिए समीकरण \(x = \frac{\pi}{6}\) के परितः सममित हो जाता है, जिससे दो भिन्न मूलों का योग \(\frac{\pi}{3}\) होता है। अतः सही उत्तर \(0.5\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.5</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2018_SECTION2_Q14 - Area between line PQ and curve</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A farmer \(F_1\) has a land in the shape of a triangle with vertices at \(P(0,0)\), \(Q(1,1)\) and \(R(2,0)\). From this land, a neighbouring farmer \(F_2\) takes away the region which lies between the side \(PQ\) and a curve of the form \(y = x^n\) (\(n &gt; 1\)). If the area of the region taken away by the farmer \(F_2\) is exactly \(30\%\) of the area of \(\Delta PQR\), then the value of \(n\) is _____.</p>
+<hr/>
+<p>एक किसान \(F_1\) के पास एक त्रिभुजाकार भूमि है जिसके शीर्ष \(P(0,0)\), \(Q(1,1)\) और \(R(2,0)\) हैं। इस भूमि में से एक पड़ोसी किसान \(F_2\) वह क्षेत्र ले लेता है जो भुजा \(PQ\) और \(y = x^n\) (\(n &gt; 1\)) रूप के एक वक्र के बीच स्थित है। यदि किसान \(F_2\) द्वारा लिए गए क्षेत्र का क्षेत्रफल \(\Delta PQR\) के क्षेत्रफल का ठीक \(30\%\) है, तो \(n\) का मान _____ है।</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Triangle \(PQR\) has vertices \(P(0,0)\), \(Q(1,1)\), and \(R(2,0)\). The curve \(y = x^n\) (\(n &gt; 1\)) passes through \(P(0,0)\) and \(Q(1,1)\). The area between side \(PQ\) and \(y = x^n\) is \(30\%\) of \(\text{Area}(\Delta PQR)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(x \in [0, 1]\) and \(n &gt; 1\), \(x \geq x^n\), so the line segment \(PQ\) (equation \(y = x\)) lies above the curve \(y = x^n\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Area of \(\Delta PQR\): \(\frac{1}{2} \times \text{base} \times \text{height}\).<br/>Area between \(y = x\) and \(y = x^n\) on \([0, 1]\): \(\int_0^1 (x - x^n)\,dx\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. The base \(PR\) lies on the \(x\)-axis from \((0,0)\) to \((2,0)\) of length \(2\), and the height at \(Q(1,1)\) is \(1\). Thus:<br/>\[\text{Area}(\Delta PQR) = \frac{1}{2} \times 2 \times 1 = 1\]<br/>2. The area of the region taken away by \(F_2\) is:<br/>\[A = \int_0^1 (x - x^n)\,dx = \left[\frac{x^2}{2} - \frac{x^{n+1}}{n+1}\right]_0^1 = \frac{1}{2} - \frac{1}{n+1}\]<br/>3. Since \(A = 30\%\text{ of }1 = 0.3 = \frac{3}{10}\):<br/>\[\frac{1}{2} - \frac{1}{n+1} = \frac{3}{10} \implies \frac{1}{n+1} = \frac{1}{2} - \frac{3}{10} = \frac{2}{10} = \frac{1}{5}\]<br/>4. Therefore, \(n + 1 = 5 \implies n = 4\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For \(n = 4 &gt; 1\), \(\int_0^1 (x - x^4)\,dx = \frac{1}{2} - \frac{1}{5} = 0.3\), which is \(30\%\) of \(1\). Hence, \(n = 4\).</p>
+<hr/>
+<p><strong>चरण 1: दिया गया डेटा और शर्तें</strong><br/>त्रिभुज \(PQR\) के शीर्ष \(P(0,0)\), \(Q(1,1)\) और \(R(2,0)\) हैं। वक्र \(y = x^n\) (\(n &gt; 1\)) बिंदुओं \(P(0,0)\) और \(Q(1,1)\) से होकर जाता है। भुजा \(PQ\) और \(y = x^n\) के बीच का क्षेत्रफल \(\Delta PQR\) के क्षेत्रफल का \(30\%\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x \in [0, 1]\) और \(n &gt; 1\) के लिए \(x \geq x^n\) है, अतः रेखाखंड \(PQ\) (\(y = x\)) वक्र \(y = x^n\) के ऊपर स्थित है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\Delta PQR\) का क्षेत्रफल: \(\frac{1}{2} \times \text{आधार} \times \text{ऊँचाई}\)।<br/>\([0, 1]\) पर \(y = x\) और \(y = x^n\) के बीच का क्षेत्रफल: \(\int_0^1 (x - x^n)\,dx\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(\Delta PQR\) का आधार \(PR = 2\) और ऊँचाई \(= 1\) है, अतः:<br/>\[\text{क्षेत्रफल}(\Delta PQR) = \frac{1}{2} \times 2 \times 1 = 1\]<br/>2. \(F_2\) द्वारा लिए गए क्षेत्र का क्षेत्रफल:<br/>\[A = \int_0^1 (x - x^n)\,dx = \left[\frac{x^2}{2} - \frac{x^{n+1}}{n+1}\right]_0^1 = \frac{1}{2} - \frac{1}{n+1}\]<br/>3. चूँकि \(A = 1\) का \(30\% = \frac{3}{10}\):<br/>\[\frac{1}{2} - \frac{1}{n+1} = \frac{3}{10} \implies \frac{1}{n+1} = \frac{1}{5} \implies n + 1 = 5 \implies n = 4\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(n = 4 &gt; 1\) के लिए \(\int_0^1 (x - x^4)\,dx = 0.5 - 0.2 = 0.3\) है। अतः \(n = 4\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

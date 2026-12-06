@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q01 - Circular orbit in central harmonic potential</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The potential energy of a particle of mass \(m\) at a distance \(r\) from a fixed point \(O\) is given by \(V(r) = \frac{kr^2}{2}\), where \(k\) is a positive constant of appropriate dimensions. This particle is moving in a circular orbit of radius \(R\) about the point \(O\). If \(v\) is the speed of the particle and \(L\) is the magnitude of its angular momentum about \(O\), which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass of the particle is \(m\). The potential energy at distance \(r\) from the fixed point \(O\) is \(V(r) = \frac{kr^2}{2}\) with \(k &gt; 0\). The particle moves in a circular orbit of radius \(R\) about \(O\) with speed \(v\) and angular momentum magnitude \(L\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The force is central and purely radial, directed toward \(O\) when negative in the radial coordinate \(r\). Motion is confined to a plane with uniform circular speed \(v\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Central force from potential energy: \(F(r) = -\frac{dV}{dr}\). Centripetal force for circular motion: \(F_{\text{c}} = \frac{mv^2}{R}\). Magnitude of angular momentum about the centre of a circular orbit: \(L = mvR\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Differentiating the potential energy gives \(F(r) = -\frac{d}{dr}\left(\frac{kr^2}{2}\right) = -kr\). At \(r = R\), the inward radial force has magnitude \(kR\). Equating this to the required centripetal force yields \(\frac{mv^2}{R} = kR\), so \(v^2 = \frac{k}{m}R^2\) and \(v = \sqrt{\frac{k}{m}}\,R\). Substituting \(v\) into the angular momentum expression gives \(L = mvR = m\left(\sqrt{\frac{k}{m}}\,R\right)R = \sqrt{mk}\,R^2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking dimensions: \([k] = \text{M T}^{-2}\), so \(\left[\sqrt{\frac{k}{m}}\,R\right] = \text{L T}^{-1}\) (speed) and \(\left[\sqrt{mk}\,R^2\right] = \text{M L}^2\text{T}^{-1}\) (angular momentum). Therefore, the true statements are \(v = \sqrt{\frac{k}{m}}\,R\) and \(L = \sqrt{mk}\,R^2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(v = \sqrt{\frac{k}{2m}} R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(v = \sqrt{\frac{k}{m}} R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(L = \sqrt{mk} R^2\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(L = \sqrt{\frac{mk}{2}} R^2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q02 - Torque, velocity, and displacement under time-dependent force</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider a body of mass \(1.0\,\text{kg}\) at rest at the origin at time \(t = 0\). A force \(\vec{F} = (\alpha t\,\hat{i} + \beta\,\hat{j})\) is applied on the body, where \(\alpha = 1.0\,\text{N s}^{-1}\) and \(\beta = 1.0\,\text{N}\). The torque acting on the body about the origin at time \(t = 1.0\,\text{s}\) is \(\vec{\tau}\). Which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Mass \(m = 1.0\,\text{kg}\), initial position \(\vec{r}(0) = \vec{0}\), and initial velocity \(\vec{v}(0) = \vec{0}\). The applied force is \(\vec{F}(t) = \alpha t\,\hat{i} + \beta\,\hat{j}\) with \(\alpha = 1.0\,\text{N s}^{-1}\) and \(\beta = 1.0\,\text{N}\). Evaluation time is \(t = 1.0\,\text{s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use a standard right-handed Cartesian coordinate system \((\hat{i}, \hat{j}, \hat{k})\) where \(\hat{i} \times \hat{j} = +\hat{k}\) and \(\hat{j} \times \hat{i} = -\hat{k}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Newton's second law: \(\vec{a}(t) = \frac{\vec{F}(t)}{m}\). Velocity and position by integration: \(\vec{v}(t) = \int_0^t \vec{a}(t')\,dt'\) and \(\vec{r}(t) = \int_0^t \vec{v}(t')\,dt'\). Torque about the origin: \(\vec{\tau} = \vec{r} \times \vec{F}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Acceleration is \(\vec{a}(t) = \frac{1.0 t\,\hat{i} + 1.0\,\hat{j}}{1.0} = (t\,\hat{i} + \hat{j})\,\text{m s}^{-2}\). Integrating with \(\vec{v}(0) = \vec{0}\) gives \(\vec{v}(t) = \frac{t^2}{2}\hat{i} + t\,\hat{j}\). At \(t = 1.0\,\text{s}\), \(\vec{v}(1) = \frac{1}{2}\hat{i} + \hat{j} = \frac{1}{2}(\hat{i} + 2\hat{j})\,\text{m s}^{-1}\). Integrating velocity with \(\vec{r}(0) = \vec{0}\) gives \(\vec{r}(t) = \frac{t^3}{6}\hat{i} + \frac{t^2}{2}\hat{j}\). At \(t = 1.0\,\text{s}\), \(\vec{r}(1) = \frac{1}{6}\hat{i} + \frac{1}{2}\hat{j}\,\text{m}\), so the displacement magnitude is \(|\vec{r}(1)| = \sqrt{\left(\frac{1}{6}\right)^2 + \left(\frac{1}{2}\right)^2} = \frac{\sqrt{10}}{6}\,\text{m}\). At \(t = 1.0\,\text{s}\), \(\vec{F}(1) = (\hat{i} + \hat{j})\,\text{N}\). The torque is \(\vec{\tau} = \left(\frac{1}{6}\hat{i} + \frac{1}{2}\hat{j}\right) \times (\hat{i} + \hat{j}) = \left(\frac{1}{6} - \frac{1}{2}\right)\hat{k} = -\frac{1}{3}\hat{k}\,\text{N m}\), which has magnitude \(|\vec{\tau}| = \frac{1}{3}\,\text{N m}\) and points along \(-\hat{k}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Units of \(\vec{v}\), \(\vec{r}\), and \(\vec{\tau}\) are consistent. Thus, the true statements are \(|\vec{\tau}| = \frac{1}{3}\,\text{N m}\) and \(\vec{v} = \frac{1}{2}(\hat{i} + 2\hat{j})\,\text{m s}^{-1}\) at \(t = 1\,\text{s}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(|\vec{\tau}| = \frac{1}{3}\,\text{N m}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The torque \(\vec{\tau}\) is in the direction of the unit vector \(+\hat{k}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The velocity of the body at \(t = 1\,\text{s}\) is \(\vec{v} = \frac{1}{2}(\hat{i} + 2\hat{j})\,\text{m s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>The magnitude of displacement of the body at \(t = 1\,\text{s}\) is \(\frac{1}{6}\,\text{m}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q03 - Capillary rise height dependence on radius and acceleration</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A uniform capillary tube of inner radius \(r\) is dipped vertically into a beaker filled with water. The water rises to a height \(h\) in the capillary tube above the water surface in the beaker. The surface tension of water is \(\sigma\). The angle of contact between water and the wall of the capillary tube is \(\theta\). Ignore the mass of water in the meniscus. Which of the following statements is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>In capillary rise, the upward vertical component of the surface tension force along the line of contact supports the weight of the liquid column of height \(h\) inside the tube of inner radius \(r\).</p>
+<p><strong>Step 2: Formula Derivation</strong><br/>Ignoring the mass of the meniscus, force balance gives \(2\pi r \sigma \cos\theta = (\pi r^2 h)\rho g\), where \(\rho\) is the density of water and \(g\) is the effective acceleration due to gravity. Solving for \(h\) yields \(h = \frac{2\sigma \cos\theta}{\rho g r}\).</p>
+<p><strong>Step 3: Evaluation of Relationships</strong><br/>For a given capillary material and liquid, \(\theta\), \(\sigma\), and \(\rho\) are fixed, so \(h \propto \frac{1}{r}\); thus \(h\) decreases as \(r\) increases. Also, \(h\) is directly proportional to \(\sigma\) and \(\cos\theta\) (not \(\theta\) itself). If the experiment is performed in a lift accelerating upward with constant acceleration \(a\), the effective gravity increases to \(g_{\text{eff}} = g + a\), so \(h = \frac{2\sigma \cos\theta}{\rho (g + a) r}\) decreases.</p>
+<p><strong>Step 4: Final Conclusion</strong><br/>Therefore, the true statements are that \(h\) decreases with increase in \(r\) for a given material of the capillary tube, and \(h\) decreases when the experiment is performed in a lift going up with constant acceleration.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For a given material of the capillary tube, \(h\) decreases with increase in \(r\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>For a given material of the capillary tube, \(h\) is independent of \(\sigma\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If this experiment is performed in a lift going up with a constant acceleration, then \(h\) decreases</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(h\) is proportional to contact angle \(\theta\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q04 - Maximum current and time in two-loop RL circuit</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the figure below, the switches \(S_1\) and \(S_2\) are closed simultaneously at \(t = 0\) and a current starts to flow in the circuit. Both the batteries have the same magnitude of the electromotive force (emf) and the polarities are as indicated in the figure. Ignore mutual inductance between the inductors. The current \(I\) in the middle wire reaches its maximum magnitude \(I_{\text{max}}\) at time \(t = \tau\). Which of the following statements is (are) true?</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Two-loop RL circuit with batteries, switches, and middle wire" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The circuit consists of two loops sharing a resistanceless middle wire carrying downward current \(I\). The left loop contains a battery of emf \(V\) (positive terminal at top), a resistor \(R\), an inductor \(L\), and switch \(S_1\). The right loop contains a battery of emf \(V\) (positive terminal at bottom), a resistor \(R\), an inductor \(2L\), and switch \(S_2\). Both switches are closed at \(t = 0\), and mutual inductance is negligible.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Because the shared middle wire has zero resistance, the potential difference across it is zero, decoupling the two \(RL\) loops completely. Take downward direction in the middle wire as positive for \(I\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Current growth in a series \(RL\) circuit with emf \(V\), resistance \(R\), and inductance \(L_{\text{eff}}\) closed at \(t = 0\) is \(i(t) = \frac{V}{R}\left(1 - e^{-Rt/L_{\text{eff}}}\right)\). By Kirchhoff's current law, \(I(t) = I_1(t) - I_2(t)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>In the left loop, the positive terminal is at the top, so current \(I_1(t) = \frac{V}{R}\left(1 - e^{-Rt/L}\right)\) flows downward through the middle wire. In the right loop, the positive terminal is at the bottom, so current \(I_2(t) = \frac{V}{R}\left(1 - e^{-Rt/(2L)}\right)\) flows upward through the middle wire. Thus, the net downward current is \(I(t) = I_1(t) - I_2(t) = \frac{V}{R}\left(e^{-Rt/(2L)} - e^{-Rt/L}\right)\). Let \(x = e^{-Rt/(2L)}\), so \(I(x) = \frac{V}{R}(x - x^2)\) for \(0 &lt; x \le 1\). Setting \(\frac{dI}{dx} = \frac{V}{R}(1 - 2x) = 0\) gives \(x = \frac{1}{2}\), which corresponds to a maximum because \(\frac{d^2I}{dx^2} = -\frac{2V}{R} &lt; 0\). At \(x = \frac{1}{2}\), the maximum current is \(I_{\text{max}} = \frac{V}{R}\left(\frac{1}{2} - \frac{1}{4}\right) = \frac{V}{4R}\). From \(e^{-R\tau/(2L)} = \frac{1}{2}\), we obtain \(\tau = \frac{2L}{R}\ln 2\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 0\), \(I(0) = 0\), and as \(t \to \infty\), \(I(t) \to 0\), confirming a positive peak in between. Therefore, the true statements are \(I_{\text{max}} = \frac{V}{4R}\) and \(\tau = \frac{2L}{R}\ln 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(I_{\text{max}} = \frac{V}{2R}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(I_{\text{max}} = \frac{V}{4R}\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>\(\tau = \frac{L}{R}\ln 2\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\tau = \frac{2L}{R}\ln 2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q05 - Magnetic field due to two wires and circular loop</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two infinitely long straight wires lie in the \(xy\)-plane along the lines \(x = \pm R\). The wire located at \(x = +R\) carries a constant current \(I_1\) and the wire located at \(x = -R\) carries a constant current \(I_2\). A circular loop of radius \(R\) is suspended with its centre at \((0, 0, \sqrt{3}R)\) and in a plane parallel to the \(xy\)-plane. This loop carries a constant current \(I\) in the clockwise direction as seen from above the loop. The current in the wire is taken to be positive if it is in the \(+\hat{j}\) direction. Which of the following statements regarding the magnetic field \(\vec{B}\) is (are) true?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two infinitely long straight wires lie along \(x = +R, z = 0\) (current \(I_1\)) and \(x = -R, z = 0\) (current \(I_2\)), with positive current defined along \(+\hat{j}\). A circular loop of radius \(R\) in a plane parallel to the \(xy\)-plane has its centre at \((0, 0, \sqrt{3}R)\) and carries current \(I\) clockwise when viewed from above (from \(+z\)).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use a right-handed Cartesian system \((\hat{i}, \hat{j}, \hat{k})\). By the right-hand rule, a clockwise current viewed from \(+z\) produces a magnetic field along \(-\hat{k}\) on the loop's axis.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Magnetic field of an infinite straight wire at perpendicular distance \(d\): \(\vec{B} = \frac{\mu_0 i}{2\pi d}(\hat{u} \times \hat{r}_{\perp})\). Magnetic field on the axis of a circular loop of radius \(R\) at axial distance \(z\) from its centre: \(\vec{B}_{\text{loop}} = -\frac{\mu_0 I R^2}{2(R^2 + z^2)^{3/2}}\hat{k}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>At the origin \((0, 0, 0)\), the axial distance from the loop centre is \(z = \sqrt{3}R\), so \(\vec{B}_{\text{loop}}(0,0,0) = -\frac{\mu_0 I R^2}{2(R^2 + 3R^2)^{3/2}}\hat{k} = -\frac{\mu_0 I}{16R}\hat{k}\). The wire at \(x = +R\) has \(\vec{r}_{\perp} = -\hat{i}\), giving \(\vec{B}_1(0,0,0) = \frac{\mu_0 I_1}{2\pi R}(\hat{j} \times (-\hat{i})) = +\frac{\mu_0 I_1}{2\pi R}\hat{k}\). The wire at \(x = -R\) has \(\vec{r}_{\perp} = +\hat{i}\), giving \(\vec{B}_2(0,0,0) = \frac{\mu_0 I_2}{2\pi R}(\hat{j} \times \hat{i}) = -\frac{\mu_0 I_2}{2\pi R}\hat{k}\). Thus, the total field at the origin is \(\vec{B}(0,0,0) = \left[\frac{\mu_0(I_1 - I_2)}{2\pi R} - \frac{\mu_0 I}{16R}\right]\hat{k}\). If \(I_1 = I_2\), \(\vec{B}(0,0,0) = -\frac{\mu_0 I}{16R}\hat{k} \neq \vec{0}\). If \(I_1 &gt; 0\) and \(I_2 &lt; 0\), then \(I_1 - I_2 &gt; 0\), so the first term is positive and can cancel \(-\frac{\mu_0 I}{16R}\) to yield \(\vec{B}(0,0,0) = \vec{0}\). Conversely, if \(I_1 &lt; 0\) and \(I_2 &gt; 0\), both terms are negative and cannot cancel. At the centre of the loop \((0, 0, \sqrt{3}R)\), the distance to each wire is \(d = \sqrt{R^2 + 3R^2} = 2R\), and the \(z\)-components of the fields from the two wires are \(B_{1z} = +\frac{\mu_0 I_1}{2\pi(2R)}\cdot\frac{R}{2R} = +\frac{\mu_0 I_1}{8\pi R}\) and \(B_{2z} = -\frac{\mu_0 I_2}{2\pi(2R)}\cdot\frac{R}{2R} = -\frac{\mu_0 I_2}{8\pi R}\). When \(I_1 = I_2\), \(B_{1z} + B_{2z} = 0\), leaving only the loop's contribution \(B_z = -\frac{\mu_0 I}{2R}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>All vector directions and symmetry cancellations are consistent. Therefore, the true statements are: if \(I_1 = I_2\) then \(\vec{B}\) cannot be zero at the origin; if \(I_1 &gt; 0\) and \(I_2 &lt; 0\) then \(\vec{B}\) can be zero at the origin; and if \(I_1 = I_2\) then the \(z\)-component of the magnetic field at the centre of the loop is \(-\frac{\mu_0 I}{2R}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>If \(I_1 = I_2\), then \(\vec{B}\) cannot be equal to zero at the origin \((0, 0, 0)\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>If \(I_1 &gt; 0\) and \(I_2 &lt; 0\), then \(\vec{B}\) can be equal to zero at the origin \((0, 0, 0)\)</p>]]></text></answer>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>If \(I_1 &lt; 0\) and \(I_2 &gt; 0\), then \(\vec{B}\) can be equal to zero at the origin \((0, 0, 0)\)</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>If \(I_1 = I_2\), then the \(z\)-component of the magnetic field at the centre of the loop is \(\left(-\frac{\mu_0 I}{2R}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION1_Q06 - Cyclic thermodynamic process on T-V diagram</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of a monatomic ideal gas undergoes a cyclic process as shown in the figure (where \(V\) is the volume and \(T\) is the temperature). Which of the statements below is (are) true?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="T-V diagram of cyclic process with four paths I, II, III, IV" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Conceptual Principle</strong><br/>On a \(T\)-\(V\) diagram for an ideal gas (\(PV = nRT\)): an isochoric process (\(V = \text{constant}\)) is a vertical line, an isobaric process (\(P = \text{constant}\)) is a straight line passing through the origin with positive slope (\(T = \frac{P}{nR}V\)), and an isothermal process (\(T = \text{constant}\)) is a horizontal line. By the first law of thermodynamics, \(Q = \Delta U + W\).</p>
+<p><strong>Step 2: Evaluation of Each Process</strong><br/>In process I, \(T\) increases while \(V\) decreases along a curve, so \(V\) is not constant (not isochoric) and \(T\) does not increase linearly with \(V\) (not isobaric). In process III, \(T\) decreases while \(V\) increases along a curve, so it is also not isobaric. In process II, \(T\) is constant while \(V\) increases (isothermal expansion), so \(\Delta U = 0\) and \(W &gt; 0\), meaning \(Q = W &gt; 0\) and the gas absorbs heat. In process IV, \(T\) is constant while \(V\) decreases (isothermal compression), so \(\Delta U = 0\) and \(W &lt; 0\), meaning \(Q = W &lt; 0\) and the gas releases heat.</p>
+<p><strong>Step 3: Final Conclusion</strong><br/>Therefore, the true statements are that in process II the gas absorbs heat, in process IV the gas releases heat, and processes I and III are not isobaric.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-100" format="html"><text><![CDATA[<p>Process I is an isochoric process</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>In process II, gas absorbs heat</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>In process IV, gas releases heat</p>]]></text></answer>
+    <answer fraction="33.3333333" format="html"><text><![CDATA[<p>Processes I and III are <strong>not</strong> isobaric</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q07 - Time when sum and difference of rotating vectors satisfy ratio</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two vectors \(\vec{A}\) and \(\vec{B}\) are defined as \(\vec{A} = a\hat{i}\) and \(\vec{B} = a(\cos\omega t\,\hat{i} + \sin\omega t\,\hat{j})\), where \(a\) is a constant and \(\omega = \frac{\pi}{6}\,\text{rad s}^{-1}\). If \(|\vec{A} + \vec{B}| = \sqrt{3}\,|\vec{A} - \vec{B}|\) at time \(t = \tau\) for the first time, the value of \(\tau\), in seconds, is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Vector \(\vec{A} = a\hat{i}\) and vector \(\vec{B} = a(\cos\omega t\,\hat{i} + \sin\omega t\,\hat{j})\), with constant \(a\) and angular frequency \(\omega = \frac{\pi}{6}\,\text{rad s}^{-1}\). The condition \(|\vec{A} + \vec{B}| = \sqrt{3}\,|\vec{A} - \vec{B}|\) holds for the first time at \(t = \tau &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both vectors have equal magnitude \(|\vec{A}| = |\vec{B}| = a\), and the angle between them at time \(t\) is \(\theta = \omega t\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\(|\vec{A} \pm \vec{B}|^2 = |\vec{A}|^2 + |\vec{B}|^2 \pm 2|\vec{A}||\vec{B}|\cos\theta\), along with half-angle identities \(1 + \cos\theta = 2\cos^2(\theta/2)\) and \(1 - \cos\theta = 2\sin^2(\theta/2)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Computing the squared magnitudes gives \(|\vec{A} + \vec{B}|^2 = 2a^2(1 + \cos\theta) = 4a^2\cos^2(\theta/2)\) and \(|\vec{A} - \vec{B}|^2 = 2a^2(1 - \cos\theta) = 4a^2\sin^2(\theta/2)\). Squaring the given condition \(|\vec{A} + \vec{B}| = \sqrt{3}\,|\vec{A} - \vec{B}|\) gives \(4a^2\cos^2(\theta/2) = 3 \times 4a^2\sin^2(\theta/2)\), so \(\tan^2(\theta/2) = \frac{1}{3}\) and \(\tan(\theta/2) = \pm\frac{1}{\sqrt{3}}\). For the first occurrence after \(t = 0\), we take the smallest positive angle: \(\frac{\theta}{2} = \frac{\pi}{6}\), hence \(\theta = \frac{\pi}{3}\). Setting \(\omega\tau = \frac{\pi}{3}\) with \(\omega = \frac{\pi}{6}\,\text{rad s}^{-1}\) yields \(\tau = \frac{\pi/3}{\pi/6} = 2\,\text{s}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>At \(t = 2\,\text{s}\), \(\theta = \frac{\pi}{3}\), so \(|\vec{A} + \vec{B}| = \sqrt{3}\,a\) and \(|\vec{A} - \vec{B}| = a\), satisfying the condition. The value of \(\tau\) is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q08 - Beat frequency heard by stationary observer above two walking men</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two men are walking along a horizontal straight line in the same direction. The man in front walks at a speed \(1.0\,\text{m s}^{-1}\) and the man behind walks at a speed \(2.0\,\text{m s}^{-1}\). A third man is standing at a height \(12\,\text{m}\) above the same horizontal line such that all three men are in a vertical plane. The two walking men are blowing identical whistles which emit a sound of frequency \(1430\,\text{Hz}\). The speed of sound in air is \(330\,\text{m s}^{-1}\). At the instant, when the moving men are \(10\,\text{m}\) apart, the stationary man is equidistant from them. The frequency of beats in \(\text{Hz}\), heard by the stationary man at this instant, is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Speed of the front man: \(v_1 = 1.0\,\text{m s}^{-1}\); speed of the behind man: \(v_2 = 2.0\,\text{m s}^{-1}\), both moving in the same horizontal direction. Height of the stationary observer above the line: \(h = 12\,\text{m}\). Distance between the moving men at the instant of interest: \(d = 10\,\text{m}\), with the stationary observer equidistant from both. Emitted frequency: \(f_0 = 1430\,\text{Hz}\); speed of sound in air: \(v = 330\,\text{m s}^{-1}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air is stationary. Because the observer is equidistant from the two sources, he lies on the perpendicular bisector of the segment joining them, at horizontal distance \(x = \frac{10}{2} = 5\,\text{m}\) from each. The man behind is approaching the observer, while the man in front is receding from the observer.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Doppler effect for a moving source and stationary observer: \(f' = f_0 \frac{v}{v - v_s \cos\theta}\), where \(v_s \cos\theta\) is the component of source velocity along the line of sight toward the observer. Beat frequency: \(f_{\text{beat}} = |f_2' - f_1'|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The distance from each walking man to the observer is \(r = \sqrt{x^2 + h^2} = \sqrt{5^2 + 12^2} = 13\,\text{m}\), so \(\cos\theta = \frac{x}{r} = \frac{5}{13}\). For the man behind (approaching), the line-of-sight speed toward the observer is \(v_2\cos\theta = 2.0 \times \frac{5}{13} = \frac{10}{13}\,\text{m s}^{-1}\), giving \(f_2' = 1430 \times \frac{330}{330 - \frac{10}{13}} \approx 1433.34\,\text{Hz}\). For the man in front (receding), the line-of-sight speed away from the observer is \(v_1\cos\theta = 1.0 \times \frac{5}{13} = \frac{5}{13}\,\text{m s}^{-1}\), giving \(f_1' = 1430 \times \frac{330}{330 + \frac{5}{13}} \approx 1428.34\,\text{Hz}\). Subtracting gives \(f_{\text{beat}} = f_2' - f_1' \approx 5.006\,\text{Hz}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the small-velocity approximation \(f_{\text{beat}} \approx f_0 \frac{(v_2 + v_1)\cos\theta}{v} = 1430 \times \frac{3 \times (5/13)}{330} = 5.00\,\text{Hz}\), which matches to two decimal places. Rounded to the second decimal place, the beat frequency is \(5.00\,\text{Hz}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5.00</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2018_SECTION2_Q09 - Rolling ring and disc time difference on inclined plane</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A ring and a disc are initially at rest, side by side, at the top of an inclined plane which makes an angle \(60^\circ\) with the horizontal. They start to roll without slipping at the same instant of time along the shortest path. If the time difference between their reaching the ground is \(\frac{2 - \sqrt{3}}{\sqrt{10}}\,\text{s}\), then the height of the top of the inclined plane, in metres, is ________. Take \(g = 10\,\text{m s}^{-2}\).</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniform ring and a uniform disc start from rest at the top of an incline of angle \(\theta = 60^\circ\) and vertical height \(h\), rolling without slipping along the shortest path. Acceleration due to gravity \(g = 10\,\text{m s}^{-2}\), and the time difference between reaching the bottom is \(\Delta t = \frac{2 - \sqrt{3}}{\sqrt{10}}\,\text{s}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both bodies have pure rolling motion down the incline of length \(s = \frac{h}{\sin\theta}\). The dimensionless moment-of-inertia factor \(\beta = \frac{I}{mR^2}\) is \(\beta_{\text{ring}} = 1\) for the ring and \(\beta_{\text{disc}} = \frac{1}{2}\) for the disc.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Translational acceleration down an incline for pure rolling: \(a = \frac{g\sin\theta}{1 + \beta}\). Time taken from rest over distance \(s\): \(t = \sqrt{\frac{2s}{a}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The incline length is \(s = \frac{h}{\sin 60^\circ} = \frac{2h}{\sqrt{3}}\). For the ring (\(\beta = 1\)), \(a_{\text{ring}} = \frac{g\sin 60^\circ}{2} = \frac{g\sqrt{3}}{4}\), so \(t_{\text{ring}} = \sqrt{\frac{2(2h/\sqrt{3})}{g\sqrt{3}/4}} = \sqrt{\frac{16h}{3g}} = \frac{4}{\sqrt{3g}}\sqrt{h}\). For the disc (\(\beta = \frac{1}{2}\)), \(a_{\text{disc}} = \frac{g\sin 60^\circ}{3/2} = \frac{g\sqrt{3}}{3}\), so \(t_{\text{disc}} = \sqrt{\frac{2(2h/\sqrt{3})}{g\sqrt{3}/3}} = \sqrt{\frac{4h}{g}} = \frac{2}{\sqrt{g}}\sqrt{h}\). The time difference is \(\Delta t = t_{\text{ring}} - t_{\text{disc}} = \sqrt{\frac{h}{g}}\left(\frac{4}{\sqrt{3}} - 2\right) = \sqrt{\frac{h}{10}} \cdot \frac{2(2 - \sqrt{3})}{\sqrt{3}}\). Equating this to \(\frac{2 - \sqrt{3}}{\sqrt{10}}\) gives \(\frac{2\sqrt{h}}{\sqrt{3}} = 1\), so \(\sqrt{h} = \frac{\sqrt{3}}{2}\) and \(h = \frac{3}{4} = 0.75\,\text{m}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Substituting \(h = 0.75\,\text{m}\) back gives \(t_{\text{ring}} = \frac{2}{\sqrt{10}}\,\text{s}\) and \(t_{\text{disc}} = \frac{\sqrt{3}}{\sqrt{10}}\,\text{s}\), whose difference is \(\frac{2 - \sqrt{3}}{\sqrt{10}}\,\text{s}\). Thus, the height of the top of the inclined plane is \(0.75\,\text{m}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

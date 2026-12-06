@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2020_SEC3_Q13 - Non-consecutive factory visits in 15 days</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An engineer is required to visit a factory for exactly four days during the first \(15\) days of every month and it is mandatory that no two visits take place on consecutive days. Then the number of all possible ways in which such visits to the factory can be made by the engineer during \(1\)-\(15\) June \(2021\) is ____</p><hr/><p>एक इंजीनियर को प्रत्येक महीने के पहले \(15\) दिनों के दौरान ठीक चार दिनों के लिए एक कारखाने का दौरा करना आवश्यक है और यह अनिवार्य है कि कोई भी दो दौरे क्रमागत दिनों पर न हों। तब \(1\)-\(15\) जून \(2021\) के दौरान इंजीनियर द्वारा कारखाने के ऐसे दौरे किए जाने के सभी संभावित तरीकों की संख्या ____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Total available days, \(n = 15\); number of visit days to choose, \(r = 4\); no two chosen days may be consecutive.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Represent the \(4\) visit days as \(1 \le d_1 &lt; d_2 &lt; d_3 &lt; d_4 \le 15\) with \(d_{k+1} - d_k \ge 2\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The number of ways to select \(r\) non-consecutive items from \(n\) linearly arranged items is \(\binom{n - r + 1}{r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting \(n = 15\) and \(r = 4\):<br/>\[\binom{15 - 4 + 1}{4} = \binom{12}{4} = \frac{12 \times 11 \times 10 \times 9}{4 \times 3 \times 2 \times 1} = 495.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The number of all possible ways is \(495\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>कुल उपलब्ध दिन, \(n = 15\); चुनने के लिए दिनों की संख्या, \(r = 4\); कोई भी दो चुने गए दिन क्रमागत नहीं होने चाहिए।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(4\) दिनों को \(1 \le d_1 &lt; d_2 &lt; d_3 &lt; d_4 \le 15\) के रूप में लें जहाँ \(d_{k+1} - d_k \ge 2\) है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(n\) क्रमागत वस्तुओं में से \(r\) अक्रमागत वस्तुएँ चुनने के तरीकों की संख्या \(\binom{n - r + 1}{r}\) होती है।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>\(n = 15\) और \(r = 4\) रखने पर:<br/>\[\binom{15 - 4 + 1}{4} = \binom{12}{4} = \frac{12 \times 11 \times 10 \times 9}{24} = 495.\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी संभावित तरीकों की संख्या \(495\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>495</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2020_SEC3_Q14 - Accommodating 6 persons in 4 hotel rooms</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a hotel, four rooms are available. Six persons are to be accommodated in these four rooms in such a way that each of these rooms contains at least one person and at most two persons. Then the number of all possible ways in which this can be done is ____</p><hr/><p>एक होटल में चार कमरे उपलब्ध हैं। छह व्यक्तियों को इन चार कमरों में इस प्रकार ठहराया जाना है कि इनमें से प्रत्येक कमरे में कम से कम एक व्यक्ति और अधिकतम दो व्यक्ति हों। तब ऐसा करने के सभी संभावित तरीकों की संख्या ____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(4\) distinct rooms, \(6\) distinct persons. Each room must contain \(1\) or \(2\) persons.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both persons and rooms are distinguishable.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Integer partition of \(6\) into \(4\) parts each in \(\{1, 2\}\): \((2, 2, 1, 1)\).<br/>2. Number of ways to assign \(6\) persons to room capacities \((2, 2, 1, 1)\) across \(4\) rooms: \(\binom{4}{2} \times \frac{6!}{2!2!1!1!}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Ways to choose which \(2\) of the \(4\) rooms get \(2\) persons each: \(\binom{4}{2} = 6\).<br/>Ways to distribute \(6\) distinct persons into the rooms with capacities \(2, 2, 1, 1\): \(\frac{6!}{2!2!1!1!} = \frac{720}{4} = 180\).<br/>Total ways \(= 6 \times 180 = 1080\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The number of all possible ways is \(1080\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(4\) भिन्न कमरे, \(6\) भिन्न व्यक्ति। प्रत्येक कमरे में \(1\) या \(2\) व्यक्ति होने चाहिए।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>व्यक्ति और कमरे दोनों भिन्न हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(6\) का \(4\) भागों में विभाजन जहाँ प्रत्येक भाग \(\{1, 2\}\) में हो: \((2, 2, 1, 1)\)।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>\(4\) में से \(2\) कमरे चुनने के तरीके जिन्हें \(2-2\) व्यक्ति मिलें: \(\binom{4}{2} = 6\)।<br/>\(6\) व्यक्तियों को \((2, 2, 1, 1)\) में वितरित करने के तरीके: \(\frac{6!}{2!2!1!1!} = 180\)।<br/>कुल तरीके \(= 6 \times 180 = 1080\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सभी संभावित तरीकों की संख्या \(1080\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1080</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-11</text></tag>
+      <tag><text>topic:permutations-and-combinations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2020_SEC3_Q15 - Conditional probability of odd perfect square sum on two dice</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Two fair dice, each with faces numbered \(1, 2, 3, 4, 5\) and \(6\), are rolled together and the sum of the numbers on the faces is observed. This process is repeated till the sum is either a prime number or a perfect square. Suppose the sum turns out to be a perfect square before it turns out to be a prime number. If \(p\) is the probability that this perfect square is an odd number, then the value of \(14p\) is ____</p><hr/><p>दो निष्पक्ष पासे, जिनमें से प्रत्येक के फलकों पर \(1, 2, 3, 4, 5\) और \(6\) अंकित हैं, एक साथ उछाले जाते हैं और फलकों पर आई संख्याओं का योग देखा जाता है। यह प्रक्रिया तब तक दोहराई जाती है जब तक कि योग या तो एक अभाज्य संख्या या एक पूर्ण वर्ग न हो जाए। मान लीजिए कि योग अभाज्य संख्या बनने से पहले एक पूर्ण वर्ग बन जाता है। यदि \(p\) इस बात की प्रायिकता है कि यह पूर्ण वर्ग एक विषम संख्या है, तो \(14p\) का मान ____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two fair 6-sided dice rolled repeatedly until the sum is either a prime number or a perfect square. Given that a perfect square occurs before a prime number.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Possible sums range from \(2\) to \(12\). The perfect squares in this range are \(4\) (even) and \(9\) (odd).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In independent repeated trials, the conditional probability that the stopping event is \(9\) given that it stopped on \(\{4, 9\}\) is \(\frac{P(\text{sum} = 9)}{P(\text{sum} = 4) + P(\text{sum} = 9)}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Number of outcomes out of \(36\) giving sum \(4\): \((1,3), (2,2), (3,1) \implies 3\) ways.<br/>Number of outcomes out of \(36\) giving sum \(9\): \((3,6), (4,5), (5,4), (6,3) \implies 4\) ways.<br/>Therefore:<br/>\[p = \frac{4}{3 + 4} = \frac{4}{7} \implies 14p = 14 \times \frac{4}{7} = 8.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(14p\) is \(8\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दो निष्पक्ष पासे तब तक उछाले जाते हैं जब तक कि योग अभाज्य या पूर्ण वर्ग न हो जाए। दिया है कि अभाज्य से पहले पूर्ण वर्ग प्राप्त होता है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(2\) से \(12\) के बीच पूर्ण वर्ग \(4\) (सम) और \(9\) (विषम) हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सप्रतिबंध प्रायिकता \(p = \frac{P(\text{योग} = 9)}{P(\text{योग} = 4) + P(\text{योग} = 9)}\)।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>योग \(4\) के लिए \(3\) परिणाम और योग \(9\) के लिए \(4\) परिणाम हैं। अतः:<br/>\[p = \frac{4}{3 + 4} = \frac{4}{7} \implies 14p = 14 \times \frac{4}{7} = 8.\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(14p\) का मान \(8\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:probability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2020_SEC3_Q16 - Summation of f(k/40) using symmetry f(x)+f(1-x)=1</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let the function \(f\colon [0, 1] \to \mathbb{R}\) be defined by</p>\[f(x) = \frac{4^x}{4^x + 2}.\]<p>Then the value of</p>\[f\left(\frac{1}{40}\right) + f\left(\frac{2}{40}\right) + f\left(\frac{3}{40}\right) + \dots + f\left(\frac{39}{40}\right) - f\left(\frac{1}{2}\right)\]<p>is ____</p><hr/><p>माना फलन \(f\colon [0, 1] \to \mathbb{R}\) निम्नलिखित द्वारा परिभाषित है:</p>\[f(x) = \frac{4^x}{4^x + 2}.\]<p>तब</p>\[f\left(\frac{1}{40}\right) + f\left(\frac{2}{40}\right) + f\left(\frac{3}{40}\right) + \dots + f\left(\frac{39}{40}\right) - f\left(\frac{1}{2}\right)\]<p>का मान ____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(x) = \frac{4^x}{4^x + 2}\) on \([0, 1]\). Evaluate \(\sum_{k=1}^{39} f\left(\frac{k}{40}\right) - f\left(\frac{1}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Group terms symmetrically as \(k\) and \(40 - k\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[f(1 - x) = \frac{4^{1-x}}{4^{1-x} + 2} = \frac{4}{4 + 2\cdot 4^x} = \frac{2}{4^x + 2} \implies f(x) + f(1 - x) = 1.\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Splitting the sum into \(19\) symmetric pairs \((k, 40 - k)\) for \(k = 1, 2, \dots, 19\) plus the middle term \(f\left(\frac{20}{40}\right) = f\left(\frac{1}{2}\right)\):<br/>\[\sum_{k=1}^{39} f\left(\frac{k}{40}\right) - f\left(\frac{1}{2}\right) = \sum_{k=1}^{19} \left[f\left(\frac{k}{40}\right) + f\left(1 - \frac{k}{40}\right)\right] = \sum_{k=1}^{19} 1 = 19.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value of the expression is \(19\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\([0, 1]\) पर \(f(x) = \frac{4^x}{4^x + 2}\)। \(\sum_{k=1}^{39} f\left(\frac{k}{40}\right) - f\left(\frac{1}{2}\right)\) का मान ज्ञात करना है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>पदों को \(k\) और \(40 - k\) के सममित युग्मों में समूहीकृत करें।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(f(1 - x) = \frac{2}{4^x + 2} \implies f(x) + f(1 - x) = 1\)।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>\(k = 1, \dots, 19\) के लिए \(19\) युग्मों का योग \(19 \times 1 = 19\) है, और मध्य पद \(f\left(\frac{1}{2}\right)\) निरस्त हो जाता है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>व्यंजक का मान \(19\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>19</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:functions</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2020_SEC3_Q17 - Finding f(0) from definite integral with F(x)</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f\colon \mathbb{R} \to \mathbb{R}\) be a differentiable function such that its derivative \(f'\) is continuous and \(f(\pi) = -6\). If \(F\colon [0, \pi] \to \mathbb{R}\) is defined by \(F(x) = \int_0^x f(t)\,dt\), and if</p>\[\int_0^\pi (f'(x) + F(x))\cos x\,dx = 2,\]<p>then the value of \(f(0)\) is ____</p><hr/><p>माना \(f\colon \mathbb{R} \to \mathbb{R}\) एक अवकलनीय फलन है इस प्रकार कि इसका अवकलज \(f'\) संतत है और \(f(\pi) = -6\) है। यदि \(F\colon [0, \pi] \to \mathbb{R}\), \(F(x) = \int_0^x f(t)\,dt\) द्वारा परिभाषित है, और यदि</p>\[\int_0^\pi (f'(x) + F(x))\cos x\,dx = 2,\]<p>तो \(f(0)\) का मान ____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(\pi) = -6\), \(F(x) = \int_0^x f(t)\,dt\), and \(\int_0^\pi (f'(x) + F(x))\cos x\,dx = 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the Fundamental Theorem of Calculus, \(F'(x) = f(x)\) and \(F(0) = 0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Integration by parts: \(\int u\,dv = uv - \int v\,du\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating the first term by parts:<br/>\[\int_0^\pi f'(x)\cos x\,dx = \left[f(x)\cos x\right]_0^\pi + \int_0^\pi f(x)\sin x\,dx = -f(\pi) - f(0) + \int_0^\pi f(x)\sin x\,dx.\]<br/>Integrating the second term by parts (\(u = F(x), dv = \cos x\,dx\)):<br/>\[\int_0^\pi F(x)\cos x\,dx = \left[F(x)\sin x\right]_0^\pi - \int_0^\pi f(x)\sin x\,dx = -\int_0^\pi f(x)\sin x\,dx.\]<br/>Adding the two equations:<br/>\[-f(\pi) - f(0) = 2 \implies -(-6) - f(0) = 2 \implies f(0) = 4.\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(f(0)\) is \(4\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(f(\pi) = -6\), \(F(x) = \int_0^x f(t)\,dt\), और \(\int_0^\pi (f'(x) + F(x))\cos x\,dx = 2\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कलन के मूलभूत प्रमेय से, \(F'(x) = f(x)\) और \(F(0) = 0\)।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>खंडशः समाकलन: \(\int u\,dv = uv - \int v\,du\)।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>दोनों पदों का खंडशः समाकलन करके जोड़ने पर \(\int_0^\pi f(x)\sin x\,dx\) निरस्त हो जाता है और \(-f(\pi) - f(0) = 2 \implies 6 - f(0) = 2 \implies f(0) = 4\) प्राप्त होता है।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(f(0)\) का मान \(4\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>4</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:definite-integration</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2020_SEC3_Q18 - Sum of local minima parameters for trigonometric function</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let the function \(f\colon (0, \pi) \to \mathbb{R}\) be defined by</p>\[f(\theta) = (\sin\theta + \cos\theta)^2 + (\sin\theta - \cos\theta)^4.\]<p>Suppose the function \(f\) has a local minimum at \(\theta\) precisely when \(\theta \in \{\lambda_1\pi, \dots, \lambda_r\pi\}\), where \(0 &lt; \lambda_1 &lt; \dots &lt; \lambda_r &lt; 1\). Then the value of \(\lambda_1 + \dots + \lambda_r\) is ____</p><hr/><p>माना फलन \(f\colon (0, \pi) \to \mathbb{R}\) निम्नलिखित द्वारा परिभाषित है:</p>\[f(\theta) = (\sin\theta + \cos\theta)^2 + (\sin\theta - \cos\theta)^4.\]<p>मान लीजिए कि फलन \(f\) का \(\theta\) पर स्थानीय निम्निष्ठ ठीक तब होता है जब \(\theta \in \{\lambda_1\pi, \dots, \lambda_r\pi\}\), जहाँ \(0 &lt; \lambda_1 &lt; \dots &lt; \lambda_r &lt; 1\) है। तब \(\lambda_1 + \dots + \lambda_r\) का मान ____ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(f(\theta) = (\sin\theta + \cos\theta)^2 + (\sin\theta - \cos\theta)^4\) for \(\theta \in (0, \pi)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Substitute \(t = \sin 2\theta \in [-1, 1]\) for \(\theta \in (0, \pi)\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\((\sin\theta + \cos\theta)^2 = 1 + \sin 2\theta = 1 + t\) and \((\sin\theta - \cos\theta)^2 = 1 - \sin 2\theta = 1 - t\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>\[f(\theta) = g(t) = (1 + t) + (1 - t)^2 = t^2 - t + 2 = \left(t - \frac{1}{2}\right)^2 + \frac{7}{4}.\]<br/>The quadratic \(g(t)\) attains its global minimum at \(t = \frac{1}{2}\). On \(\theta \in (0, \pi)\), \(\sin 2\theta = \frac{1}{2}\) gives two interior local minima:<br/>\[2\theta = \frac{\pi}{6}, \frac{5\pi}{6} \implies \theta = \frac{\pi}{12}, \frac{5\pi}{12}.\]<br/>At the extreme points \(t = 1\) (\(\theta = \frac{\pi}{4}\)) and \(t = -1\) (\(\theta = \frac{3\pi}{4}\)), \(g'(1) = 1 &gt; 0\) and \(g'(-1) = -3 &lt; 0\), so both are local maxima of \(f(\theta)\).<br/>Hence \(\lambda_1 = \frac{1}{12}\) and \(\lambda_2 = \frac{5}{12}\), giving \(\lambda_1 + \lambda_2 = \frac{1}{12} + \frac{5}{12} = \frac{1}{2} = 0.50\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>The value of \(\lambda_1 + \dots + \lambda_r\) is \(0.50\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\theta \in (0, \pi)\) के लिए \(f(\theta) = (\sin\theta + \cos\theta)^2 + (\sin\theta - \cos\theta)^4\)।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(t = \sin 2\theta \in [-1, 1]\) प्रतिस्थापित करें।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\((\sin\theta + \cos\theta)^2 = 1 + t\) और \((\sin\theta - \cos\theta)^2 = 1 - t\)।</p><p><strong>चरण 4: चरणबद्ध गणना</strong><br/>\[f(\theta) = g(t) = t^2 - t + 2 = \left(t - \frac{1}{2}\right)^2 + \frac{7}{4}.\]<br/>\(g(t)\) का निम्निष्ठ \(t = \frac{1}{2}\) पर है, जिससे \(\theta = \frac{\pi}{12}, \frac{5\pi}{12}\) पर स्थानीय निम्निष्ठ प्राप्त होते हैं (जबकि \(t = \pm 1\) पर स्थानीय उच्चिष्ठ हैं)।<br/>अतः \(\lambda_1 + \lambda_2 = \frac{1}{12} + \frac{5}{12} = 0.50\)।</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\lambda_1 + \dots + \lambda_r\) का मान \(0.50\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.50</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2020</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>class:class-12</text></tag>
+      <tag><text>topic:applications-of-derivatives</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

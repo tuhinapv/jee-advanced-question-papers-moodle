@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION3_Q18 - Maximum transit time via total internal reflection</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A planar structure of length \(L\) and width \(W\) is made of two different optical media of refractive indices \(n_1 = 1.5\) and \(n_2 = 1.44\) as shown in figure. If \(L \gg W\), a ray entering from end AB will emerge from end CD only if the total internal reflection condition is met inside the structure. For \(L = 9.6\,\text{m}\), if the incident angle \(\theta\) is varied, the maximum time taken by a ray to exit the plane CD is \(t \times 10^{-9}\,\text{s}\), where \(t\) is</p><p>[Speed of light \(c = 3 \times 10^8\,\text{m/s}\)]</p><p><img src="@@PLUGINFILE@@/img-8.jpeg" alt="Planar optical waveguide structure with media n1 and n2" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Length of the planar waveguide \(L = 9.6\text{ m}\), with \(L \gg W\). Core refractive index \(n_1 = 1.5\), cladding refractive index \(n_2 = 1.44\), and speed of light in vacuum \(c = 3 \times 10^8\text{ m/s}\). A ray enters end AB from air at angle of incidence \(\theta\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(r\) be the angle of refraction inside medium \(n_1\) at end AB. Since the interface between \(n_1\) and \(n_2\) is perpendicular to end AB, the angle of incidence at the \(n_1\text{-}n_2\) interface is \(90^\circ - r\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Snell's law at end AB: \(\sin\theta = n_1 \sin r\).<br/>2. Total internal reflection (TIR) condition at the \(n_1\text{-}n_2\) interface: \(\sin(90^\circ - r) \ge \frac{n_2}{n_1} \implies \cos r \ge \frac{n_2}{n_1}\).<br/>3. Speed of light in medium \(n_1\): \(v = \frac{c}{n_1}\).<br/>4. Total path length along the waveguide: \(s = \frac{L}{\cos r}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The time taken by the ray to travel from end AB to end CD is:<br/>\[T = \frac{s}{v} = \frac{L / \cos r}{c / n_1} = \frac{n_1 L}{c \cos r}\]<br/>To maximize \(T\), we must minimize \(\cos r\) subject to the TIR condition \(\cos r \ge \frac{n_2}{n_1}\). Thus, the minimum allowed value is:<br/>\[\cos r_{\min} = \frac{n_2}{n_1} = \frac{1.44}{1.5} = 0.96\]<br/>Checking that this angle is achievable from air: \(\sin r = \sqrt{1 - 0.96^2} = 0.28\), so \(\sin\theta = 1.5 \times 0.28 = 0.42 \le 1\), which is physically valid.<br/>Substituting \(\cos r_{\min} = \frac{n_2}{n_1}\) into the transit time expression:<br/>\[T_{\max} = \frac{n_1^2 L}{c n_2} = \frac{(1.5)^2 \times 9.6}{3 \times 10^8 \times 1.44} = \frac{2.25 \times 9.6}{4.32 \times 10^8} = \frac{21.6}{4.32 \times 10^8} = 5 \times 10^{-8}\text{ s} = 50 \times 10^{-9}\text{ s}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>For \(\theta = 0^\circ\), \(T = \frac{n_1 L}{c} = 48 \times 10^{-9}\text{ s} &lt; 50 \times 10^{-9}\text{ s}\), confirming \(T_{\max}\) is indeed larger than the straight-through time. Thus, \(t = 50\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>50</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION1_Q01 - Green colour in borax bead test of chromium(III)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The green colour produced in the borax bead test of a chromium(III) salt is due to</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> In the borax bead test, borax (\(\text{Na}_2\text{B}_4\text{O}_7 \cdot 10\text{H}_2\text{O}\)) on heating loses water and decomposes into a glassy bead of sodium metaborate (\(\text{NaBO}_2\)) and boric anhydride (\(\text{B}_2\text{O}_3\)).</p><p><strong>Application:</strong> When a chromium(III) salt is heated with this bead in a Bunsen flame, it forms \(\text{Cr}_2\text{O}_3\), which reacts with \(\text{B}_2\text{O}_3\) to yield chromium(III) metaborate:<br/>\[\text{Cr}_2\text{O}_3 + 3\text{B}_2\text{O}_3 \to 2\text{Cr(BO}_2)_3\]</p><p><strong>Final Conclusion:</strong> The green colour of the bead is due to the formation of \(\text{Cr(BO}_2)_3\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\text{Cr(BO}_2)_3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Cr}_2(\text{B}_4\text{O}_7)_3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{Cr}_2\text{O}_3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\text{CrB}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:qualitative-analysis</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION1_Q02 - Chemical formulae of calamine, malachite, magnetite, cryolite</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Calamine, malachite, magnetite and cryolite, respectively, are</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> Standard mineral ores have fixed stoichiometric chemical compositions.</p><p><strong>Evaluation:</strong><br/>1. Calamine is zinc carbonate: \(\text{ZnCO}_3\).<br/>2. Malachite is basic copper(II) carbonate: \(\text{CuCO}_3 \cdot \text{Cu(OH)}_2\).<br/>3. Magnetite is mixed iron(II,III) oxide: \(\text{Fe}_3\text{O}_4\).<br/>4. Cryolite is sodium hexafluoroaluminate: \(\text{Na}_3\text{AlF}_6\).</p><p><strong>Final Conclusion:</strong> The correct sequence of formulae is \(\text{ZnCO}_3\), \(\text{CuCO}_3 \cdot \text{Cu(OH)}_2\), \(\text{Fe}_3\text{O}_4\), \(\text{Na}_3\text{AlF}_6\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{ZnSO_4}\), \(\mathrm{CuCO_3}\), \(\mathrm{Fe_2O_3}\), \(\mathrm{AlF_3}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{ZnSO_4}\), \(\mathrm{Cu(OH)_2}\), \(\mathrm{Fe_3O_4}\), \(\mathrm{Na_3AlF_6}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathrm{ZnCO_3}\), \(\mathrm{CuCO_3} \cdot \mathrm{Cu(OH)_2}\), \(\mathrm{Fe_3O_4}\), \(\mathrm{Na_3AlF_6}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathrm{ZnCO_3}\), \(\mathrm{CuCO_3}\), \(\mathrm{Fe_2O_3}\), \(\mathrm{Na_3AlF_6}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:metallurgy</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION1_Q03 - Molar conductivity plot for micelle formation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Molar conductivity (\(\Lambda_m\)) of aqueous solution of sodium stearate, which behaves as a strong electrolyte, is recorded at varying concentrations (\(c\)) of sodium stearate. Which one of the following plots provides the correct representation of micelle formation in the solution?</p><p>(critical micelle concentration (CMC) is marked with an arrow in the figures)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> Below the critical micelle concentration (CMC), an ionic surfactant such as sodium stearate behaves as a normal strong electrolyte, so its molar conductivity \(\Lambda_m\) decreases linearly with \(\sqrt{c}\) according to the Debye-Hückel-Onsager equation (\(\Lambda_m = \Lambda_m^\circ - A\sqrt{c}\)).</p><p><strong>Application:</strong> Above the CMC, surfactant anions aggregate into large micelles, which have much lower ionic mobility than free monomeric ions and bind a fraction of the counter-ions (\(\text{Na}^+\)), reducing the effective number of charge carriers per mole of dissolved electrolyte. Consequently, above the CMC, \(\Lambda_m\) decreases much more steeply with increasing \(\sqrt{c}\).</p><p><strong>Final Conclusion:</strong> The correct plot shows a linear decrease of \(\Lambda_m\) with \(\sqrt{c}\) up to the CMC, followed by a sharper downward slope beyond the CMC.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-9.jpeg" alt="Molar conductivity plot flattening after CMC" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-10.jpeg" alt="Molar conductivity plot rising then falling" /></p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-11.jpeg" alt="Molar conductivity plot with steeper drop after CMC" /></p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p><img src="@@PLUGINFILE@@/img-12.jpeg" alt="Molar conductivity plot falling then rising" /></p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:surface-chemistry</text></tag>
+      <tag><text>typology:diagram-image</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION1_Q04 - Order of acid strength of carboxylic acids</text></name>
+    <questiontext format="html"><text><![CDATA[<p>The correct order of acid strength of the following carboxylic acids is</p><p><img src="@@PLUGINFILE@@/img-13.jpeg" alt="Acid I: propiolic acid" /> <img src="@@PLUGINFILE@@/img-14.jpeg" alt="Acid II: acrylic acid" /> <img src="@@PLUGINFILE@@/img-15.jpeg" alt="Acid III: p-methoxybenzoic acid" /> <img src="@@PLUGINFILE@@/img-16.jpeg" alt="Acid IV: propanoic acid" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> Carboxylic acid strength increases with electron-withdrawing inductive (\(-I\)) effects that stabilize the carboxylate conjugate base and decreases with electron-donating (\(+I\) or \(+M\)) effects.</p><p><strong>Evaluation:</strong><br/>1. Propiolic acid (\(\text{HC}\equiv\text{C-COOH}\)): The carboxyl carbon is attached to an \(sp\)-hybridized carbon, which is strongly electronegative (\(50\%\) \(s\)-character), exerting a powerful \(-I\) effect (\(pK_a \approx 1.84\)). It is the strongest acid.<br/>2. Acrylic acid (\(\text{CH}_2=\text{CH-COOH}\)): The carboxyl carbon is attached to an \(sp^2\)-hybridized carbon (\(33.3\%\) \(s\)-character, \(pK_a \approx 4.25\)).<br/>3. \(p\)-Methoxybenzoic acid (\(\text{MeO-C}_6\text{H}_4\text{-COOH}\)): Although attached to an \(sp^2\)-hybridized phenyl ring, the \(para\)-methoxy group donates electron density by resonance (\(+M\)), destabilizing the carboxylate anion and making it slightly weaker than acrylic acid (\(pK_a \approx 4.47\)).<br/>4. Propanoic acid (\(\text{CH}_3\text{CH}_2\text{COOH}\)): The ethyl group is \(sp^3\)-hybridized and exerts an electron-donating \(+I\) effect (\(pK_a \approx 4.87\)), making it the weakest acid.</p><p><strong>Final Conclusion:</strong> The decreasing order of acid strength is I &gt; II &gt; III &gt; IV.</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>III &gt; II &gt; I &gt; IV</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>I &gt; II &gt; III &gt; IV</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>I &gt; III &gt; II &gt; IV</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>II &gt; I &gt; IV &gt; III</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:general-organic-chemistry</text></tag>
+      <tag><text>typology:conceptual-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION2_Q05 - Reactions and structure of tin chloride Q</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A tin chloride \(\mathbf{Q}\) undergoes the following reactions (not balanced)</p><p>\(\mathbf{Q} + \text{Cl}^- \to \mathbf{X}\)</p><p>\(\mathbf{Q} + \text{Me}_3\text{N} \to \mathbf{Y}\)</p><p>\(\mathbf{Q} + \text{CuCl}_2 \to \mathbf{Z} + \text{CuCl}\)</p><p>\(\mathbf{X}\) is a monoanion having pyramidal geometry. Both \(\mathbf{Y}\) and \(\mathbf{Z}\) are neutral compounds. Choose the correct option(s)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> Tin exhibits stable oxidation states of \(+2\) and \(+4\). \(\text{Sn(II)}\) compounds act as reducing agents and Lewis acids.</p><p><strong>Evaluation:</strong><br/>In the reaction \(\mathbf{Q} + \text{CuCl}_2 \to \mathbf{Z} + \text{CuCl}\), \(\text{Cu(II)}\) is reduced to \(\text{Cu(I)}\), so \(\mathbf{Q}\) must be the reducing tin(II) chloride, \(\text{SnCl}_2\), which is oxidized to neutral tin(IV) chloride, \(\mathbf{Z} = \text{SnCl}_4\).<br/>1. \(\text{SnCl}_2 + \text{Cl}^- \to [\text{SnCl}_3]^-\) (\(\mathbf{X}\)): The central \(\text{Sn}\) atom has \(3\) \(\sigma\)-bond pairs and \(1\) lone pair (steric number \(4\)), giving \(sp^3\) hybridization and trigonal pyramidal geometry.<br/>2. \(\text{SnCl}_2 + \text{Me}_3\text{N} \to \text{Me}_3\text{N} \to \text{SnCl}_2\) (\(\mathbf{Y}\)): \(\text{SnCl}_2\) accepts a lone pair from \(\text{Me}_3\text{N}\) into its vacant orbital, forming a coordinate (dative) bond.<br/>3. In \(\mathbf{Z} = \text{SnCl}_4\), the oxidation state of \(\text{Sn}\) is \(+4\) (not \(+2\)), and it has \(0\) lone pairs (tetrahedral geometry).</p><p><strong>Final Conclusion:</strong> The central atom in \(\mathbf{X}\) is \(sp^3\) hybridized and there is a coordinate bond in \(\mathbf{Y}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The central atom in \(\mathbf{X}\) is \(sp^3\) hybridized</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There is a coordinate bond in \(\mathbf{Y}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The oxidation state of the central atom in \(\mathbf{Z}\) is \(+2\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The central atom in \(\mathbf{Z}\) has one lone pair of electrons</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:p-block-elements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION2_Q06 - Properties of manganate and permanganate ions</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Fusion of \(\text{MnO}_2\) with \(\text{KOH}\) in presence of \(\text{O}_2\) produces a salt \(\mathbf{W}\). Alkaline solution of \(\mathbf{W}\) upon electrolytic oxidation yields another salt \(\mathbf{X}\). The manganese containing ions present in \(\mathbf{W}\) and \(\mathbf{X}\), respectively, are \(\mathbf{Y}\) and \(\mathbf{Z}\). Correct statement(s) is(are)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> \(\text{MnO}_2\) fused with \(\text{KOH}\) and \(\text{O}_2\) forms potassium manganate (\(\mathbf{W} = \text{K}_2\text{MnO}_4\)), containing the manganate ion \(\mathbf{Y} = \text{MnO}_4^{2-}\). Electrolytic oxidation of alkaline \(\text{K}_2\text{MnO}_4\) produces potassium permanganate (\(\mathbf{X} = \text{KMnO}_4\)), containing the permanganate ion \(\mathbf{Z} = \text{MnO}_4^-\).</p><p><strong>Evaluation:</strong><br/>1. In aqueous acidic medium, \(\text{MnO}_4^{2-}\) (\(+6\) oxidation state) disproportionates into \(\text{MnO}_4^-\) (\(+7\)) and \(\text{MnO}_2\) (\(+4\)):<br/>\[3\text{MnO}_4^{2-} + 4\text{H}^+ \to 2\text{MnO}_4^- + \text{MnO}_2 + 2\text{H}_2\text{O}\]<br/>2. Both \(\text{MnO}_4^{2-}\) (green) and \(\text{MnO}_4^-\) (purple) are coloured due to charge-transfer transitions and have tetrahedral geometry.<br/>3. In \(\text{MnO}_4^{2-}\), \(\text{Mn}^{6+}\) has a \(3d^1\) configuration (one unpaired electron, hence paramagnetic). In \(\text{MnO}_4^-\), \(\text{Mn}^{7+}\) has a \(3d^0\) configuration (no unpaired electrons, hence diamagnetic).<br/>4. In both ions, \(\pi\)-bonding occurs via \(p\pi\text{-}d\pi\) overlap between filled \(2p\)-orbitals of oxygen and vacant \(3d\)-orbitals of manganese.</p><p><strong>Final Conclusion:</strong> \(\mathbf{Y}\) disproportionates in acidic solution to \(\mathbf{Z}\) and \(\text{MnO}_2\), both \(\mathbf{Y}\) and \(\mathbf{Z}\) are coloured and tetrahedral, and both exhibit \(p\pi\text{-}d\pi\) bonding between oxygen and manganese.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>In aqueous acidic solution, \(\mathbf{Y}\) undergoes disproportionation reaction to give \(\mathbf{Z}\) and \(\text{MnO}_2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Both \(\mathbf{Y}\) and \(\mathbf{Z}\) are coloured and have tetrahedral shape</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\mathbf{Y}\) is diamagnetic in nature while \(\mathbf{Z}\) is paramagnetic</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>In both \(\mathbf{Y}\) and \(\mathbf{Z}\), \(\pi\)-bonding occurs between \(p\)-orbitals of oxygen and \(d\)-orbitals of manganese</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:d-and-f-block-elements</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION2_Q07 - Standard enthalpy of reaction equal to formation</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Choose the reaction(s) from the following options, for which the standard enthalpy of reaction is equal to the standard enthalpy of formation.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> The standard enthalpy of formation (\(\Delta H_f^\circ\)) of a compound is the enthalpy change when \(1\text{ mol}\) of the substance is formed from its constituent elements in their standard (most stable reference) states at \(298\text{ K}\) and \(1\text{ bar}\).</p><p><strong>Evaluation:</strong><br/>1. \(2\text{H}_2(g) + \text{O}_2(g) \to 2\text{H}_2\text{O}(l)\): Forms \(2\text{ mol}\) of \(\text{H}_2\text{O}(l)\), so \(\Delta H_r^\circ = 2\Delta H_f^\circ(\text{H}_2\text{O}(l))\).<br/>2. \(2\text{C}(g) + 3\text{H}_2(g) \to \text{C}_2\text{H}_6(g)\): Uses gaseous carbon \(\text{C}(g)\) instead of graphite \(\text{C}(\text{graphite}, s)\), which is the standard state of carbon.<br/>3. \(\frac{3}{2}\text{O}_2(g) \to \text{O}_3(g)\): Forms \(1\text{ mol}\) of \(\text{O}_3(g)\) from \(\text{O}_2(g)\), the standard state of oxygen.<br/>4. \(\frac{1}{8}\text{S}_8(s) + \text{O}_2(g) \to \text{SO}_2(g)\): Forms \(1\text{ mol}\) of \(\text{SO}_2(g)\) from rhombic sulfur \(\text{S}_8(s)\) and \(\text{O}_2(g)\), both in their standard states.</p><p><strong>Final Conclusion:</strong> The standard enthalpy of reaction equals the standard enthalpy of formation for \(\frac{3}{2}\text{O}_2(g) \to \text{O}_3(g)\) and \(\frac{1}{8}\text{S}_8(s) + \text{O}_2(g) \to \text{SO}_2(g)\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\text{H}_2(g) + \text{O}_2(g) \to 2\text{H}_2\text{O}(l)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2\text{C}(g) + 3\text{H}_2(g) \to \text{C}_2\text{H}_6(g)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{3}{2}\text{O}_2(g) \to \text{O}_3(g)\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\frac{1}{8}\text{S}_8(s) + \text{O}_2(g) \to \text{SO}_2(g)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION2_Q08 - Root mean square speed and average kinetic energy</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which of the following statement(s) is(are) correct regarding the root mean square speed (\(u_{\text{rms}}\)) and average translational kinetic energy (\(\varepsilon_{\text{av}}\)) of a molecule in a gas at equilibrium?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> According to the kinetic theory of gases, for a gas at absolute temperature \(T\) and molar mass \(M\), the root mean square speed is \(u_{\text{rms}} = \sqrt{\frac{3RT}{M}}\), and the average translational kinetic energy per molecule is \(\varepsilon_{\text{av}} = \frac{3}{2} k_B T\).</p><p><strong>Evaluation:</strong><br/>1. Since \(u_{\text{rms}} \propto \sqrt{T}\), increasing the absolute temperature \(T\) by a factor of \(4\) doubles \(u_{\text{rms}}\).<br/>2. Since \(\varepsilon_{\text{av}} \propto T\), increasing \(T\) by a factor of \(4\) quadruples \(\varepsilon_{\text{av}}\) (rather than doubling it).<br/>3. \(\varepsilon_{\text{av}} = \frac{3}{2} k_B T\) depends only on temperature and is independent of molecular mass.<br/>4. \(u_{\text{rms}} = \sqrt{\frac{3RT}{M}}\) is inversely proportional to \(\sqrt{M}\).</p><p><strong>Final Conclusion:</strong> \(u_{\text{rms}}\) doubles when \(T\) is increased four times, \(\varepsilon_{\text{av}}\) at a given temperature is independent of molecular mass, and \(u_{\text{rms}}\) is inversely proportional to the square root of molecular mass.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(u_{\text{rms}}\) is doubled when its temperature is increased four times</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\varepsilon_{\text{av}}\) is doubled when its temperature is increased four times</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\varepsilon_{\text{av}}\) at a given temperature does not depend on its molecular mass</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(u_{\text{rms}}\) is inversely proportional to the square root of its molecular mass</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:gaseous-state</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_CHEMISTRY_2019_SECTION2_Q09 - Sets of molecules with permanent dipole moment</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Each of the following options contains a set of four molecules. Identify the option(s) where all four molecules possess permanent dipole moment at room temperature.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Conceptual Principle:</strong> A molecule possesses a permanent dipole moment (\(\mu \neq 0\)) when the vector sum of its individual bond dipoles and lone-pair contributions does not cancel by molecular symmetry.</p><p><strong>Evaluation:</strong><br/>1. Set \(\text{BeCl}_2, \text{CO}_2, \text{BCl}_3, \text{CHCl}_3\): \(\text{BeCl}_2\) and \(\text{CO}_2\) are symmetric linear (\(\mu = 0\)), and \(\text{BCl}_3\) is symmetric trigonal planar (\(\mu = 0\)).<br/>2. Set \(\text{NO}_2, \text{NH}_3, \text{POCl}_3, \text{CH}_3\text{Cl}\): \(\text{NO}_2\) (bent), \(\text{NH}_3\) (trigonal pyramidal), \(\text{POCl}_3\) (asymmetric tetrahedral), and \(\text{CH}_3\text{Cl}\) (asymmetric tetrahedral) all have non-zero permanent dipole moments.<br/>3. Set \(\text{BF}_3, \text{O}_3, \text{SF}_6, \text{XeF}_6\): \(\text{BF}_3\) (trigonal planar) and \(\text{SF}_6\) (octahedral) are symmetric with \(\mu = 0\).<br/>4. Set \(\text{SO}_2, \text{C}_6\text{H}_5\text{Cl}, \text{H}_2\text{Se}, \text{BrF}_5\): \(\text{SO}_2\) (bent), \(\text{C}_6\text{H}_5\text{Cl}\) (monosubstituted benzene), \(\text{H}_2\text{Se}\) (bent), and \(\text{BrF}_5\) (square pyramidal) all have non-zero permanent dipole moments.</p><p><strong>Final Conclusion:</strong> All four molecules possess a permanent dipole moment in the sets \(\{\text{NO}_2, \text{NH}_3, \text{POCl}_3, \text{CH}_3\text{Cl}\}\) and \(\{\text{SO}_2, \text{C}_6\text{H}_5\text{Cl}, \text{H}_2\text{Se}, \text{BrF}_5\}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\text{BeCl}_2, \text{CO}_2, \text{BCl}_3, \text{CHCl}_3\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{NO}_2, \text{NH}_3, \text{POCl}_3, \text{CH}_3\text{Cl}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\text{BF}_3, \text{O}_3, \text{SF}_6, \text{XeF}_6\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(\text{SO}_2, \text{C}_6\text{H}_5\text{Cl}, \text{H}_2\text{Se}, \text{BrF}_5\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:chemical-bonding</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

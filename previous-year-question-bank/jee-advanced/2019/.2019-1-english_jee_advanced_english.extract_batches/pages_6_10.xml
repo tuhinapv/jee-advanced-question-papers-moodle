@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q07 - RC circuit with two switches and batteries</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In the circuit shown, initially there is no charge on capacitors and keys \(S_1\) and \(S_2\) are open. The values of the capacitors are \(C_1 = 10\,\mu\text{F}\), \(C_2 = 30\,\mu\text{F}\) and \(C_3 = C_4 = 80\,\mu\text{F}\).</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="RC circuit with switches S1 and S2" /></p><p>Which of the statement(s) is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Capacitances are \(C_1 = 10\,\mu\text{F}\), \(C_2 = 30\,\mu\text{F}\), and \(C_3 = C_4 = 80\,\mu\text{F}\), initially uncharged. Keys \(S_1\) and \(S_2\) are initially open. The right loop has a \(5\text{ V}\) battery (positive terminal on the left), a \(30\,\Omega\) resistor, and a \(100\,\Omega\) resistor. The left branch has \(C_1\) and a \(70\,\Omega\) resistor. The middle branch between \(P\) and \(Q\) has \(S_2\), \(C_2\), a \(30\,\Omega\) resistor, and a \(10\text{ V}\) battery (positive terminal at the bottom).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>At \(t = 0\) when a switch is closed, an uncharged capacitor acts as a short circuit (\(0\text{ V}\) across it), and a charged capacitor acts as a constant voltage source equal to its instantaneous potential difference.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Series capacitance: \(\frac{1}{C_{\text{eq}}} = \sum \frac{1}{C_i}\).<br/>2. Capacitor voltage: \(V = \frac{q}{C}\).<br/>3. Kirchhoff's Current Law (KCL) and Voltage Law (KVL).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. At \(t = 0\), when \(S_1\) is closed (with \(S_2\) open), all capacitors \(C_1, C_3, C_4\) are uncharged, so the total resistance in the closed outer loop is \(R_{\text{total}} = 70 + 30 + 100 = 200\,\Omega\), driven by the \(5\text{ V}\) battery. The instantaneous current is:<br/>\[I = \frac{5\text{ V}}{200\,\Omega} = 0.025\text{ A} = 25\text{ mA}\]<br/>2. After a long time with \(S_1\) closed and \(S_2\) open, steady state is reached and current becomes zero. Capacitors \(C_1, C_3, C_4\) are in series with equivalent capacitance:<br/>\[\frac{1}{C_{\text{eq}}} = \frac{1}{10} + \frac{1}{80} + \frac{1}{80} = \frac{10}{80} \implies C_{\text{eq}} = 8\,\mu\text{F}\]<br/>The charge on each capacitor is \(q = C_{\text{eq}} \times 5\text{ V} = 40\,\mu\text{C}\). Thus, the voltage across \(C_1\) is:<br/>\[V_1 = \frac{40\,\mu\text{C}}{10\,\mu\text{F}} = 4\text{ V}\]<br/>Since there is no current through the \(70\,\Omega\) resistor, the potential difference between \(P\) and \(Q\) is \(V_P - V_Q = 4\text{ V}\) (not \(10\text{ V}\)). Also, \(V_{C3} = V_{C4} = \frac{40\,\mu\text{C}}{80\,\mu\text{F}} = 0.5\text{ V}\).<br/>3. Now \(S_2\) is closed with \(C_2\) initially uncharged. Let \(V_Q = 0\) and \(V_P = v\). Writing KCL at node \(P\) for currents leaving \(P\) towards \(Q\) through the left, middle, and right branches:<br/>\[\frac{v - 4}{70} + \frac{v + 10}{30} + \frac{v - 4}{130} = 0\]<br/>Multiplying by \(2730\):<br/>\[39(v - 4) + 91(v + 10) + 21(v - 4) = 0 \implies 151v = -670 \implies v \approx -4.44\text{ V}\]<br/>The instantaneous current through the \(30\,\Omega\) resistor in the middle branch between \(P\) and \(Q\) is:<br/>\[I_2 = \frac{v + 10}{30} = \frac{-4.44 + 10}{30} \approx 0.185\text{ A} \approx 0.2\text{ A}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All three currents and voltages match Kirchhoff's laws. Thus, the instantaneous current at \(t=0\) is \(25\text{ mA}\), the steady-state voltage across \(C_1\) is \(4\text{ V}\), and the instantaneous current through the \(30\,\Omega\) resistor between \(P\) and \(Q\) upon closing \(S_2\) is \(0.2\text{ A}\) (rounded to one decimal place).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>At time \( t = 0 \), the key \( S_{1} \) is closed, the instantaneous current in the closed circuit will be \( 25\mathrm{mA} \).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If key \( S_{1} \) is kept closed for long time such that capacitors are fully charged, the voltage across the capacitor \( C_{1} \) will be \( 4\mathrm{V} \).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The key \( S_{1} \) is kept closed for long time such that capacitors are fully charged. Now key \( S_{2} \) is closed, at this time, the instantaneous current across \( 30\Omega \) resistor (between points P and Q) will be \( 0.2\mathrm{A} \) (round off to \( 1^{\mathrm{st}} \) decimal place).</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If key \( S_{1} \) is kept closed for long time such that capacitors are fully charged, the voltage difference between points P and Q will be \( 10\mathrm{V} \).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:circuit</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q08 - Electric flux of charged shell through cylinder</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A charged shell of radius \(R\) carries a total charge \(Q\). Given \(\Phi\) as the flux of electric field through a closed cylindrical surface of height \(h\), radius \(r\) and with its center same as that of the shell. Here, center of the cylinder is a point on the axis of the cylinder which is equidistant from its top and bottom surfaces. Which of the following option(s) is/are correct?</p><p>[\(\varepsilon_0\) is the permittivity of free space]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A uniformly charged spherical shell of radius \(R\) carries total charge \(Q\). A closed cylindrical Gaussian surface of height \(h\) and radius \(r\) is concentric with the shell, extending axially from \(z = -\frac{h}{2}\) to \(z = +\frac{h}{2}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The charge \(Q\) is uniformly distributed over the spherical shell of surface area \(4\pi R^2\). By Gauss's Law, the total electric flux \(\Phi\) through the closed cylindrical surface depends only on the charge \(q_{\text{enc}}\) enclosed within it.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Gauss's Law: \(\Phi = \frac{q_{\text{enc}}}{\varepsilon_0}\).<br/>2. Surface area of a spherical cap of height \(h_{\text{cap}}\) on a sphere of radius \(R\): \(A_{\text{cap}} = 2\pi R h_{\text{cap}}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Case 1: \(h &gt; 2R\) and \(r &gt; R\).<br/>The entire spherical shell lies inside the cylinder, so \(q_{\text{enc}} = Q\) and \(\Phi = \frac{Q}{\varepsilon_0}\).<br/><br/>Case 2: \(h &lt; \frac{8R}{5}\) and \(r = \frac{3R}{5}\).<br/>For any point on the spherical shell with cylindrical radial coordinate \(\rho &lt; \frac{3R}{5}\), its axial coordinate satisfies:<br/>\[|z| = \sqrt{R^2 - \rho^2} &gt; \sqrt{R^2 - \left(\frac{3R}{5}\right)^2} = \frac{4R}{5}\]<br/>Since the cylinder only spans \(|z| \le \frac{h}{2} &lt; \frac{4R}{5}\), no part of the spherical shell lies inside the cylinder. Thus \(q_{\text{enc}} = 0\) and \(\Phi = 0\).<br/><br/>Case 3: \(h &gt; 2R\) and \(r = \frac{3R}{5}\).<br/>The cylinder intersects the sphere at \(z = \pm\sqrt{R^2 - r^2} = \pm\frac{4R}{5}\). Two spherical caps (one at the top, one at the bottom) lie inside the cylinder, each of height \(h_{\text{cap}} = R - \frac{4R}{5} = \frac{R}{5}\). The enclosed area is:<br/>\[A_{\text{enc}} = 2 \times \left(2\pi R \cdot \frac{R}{5}\right) = \frac{4\pi R^2}{5}\]<br/>Therefore, \(q_{\text{enc}} = Q \cdot \frac{4\pi R^2 / 5}{4\pi R^2} = \frac{Q}{5}\), giving \(\Phi = \frac{Q}{5\varepsilon_0}\).<br/><br/>Case 4: \(h &gt; 2R\) and \(r = \frac{4R}{5}\).<br/>Here \(|z| = \frac{3R}{5}\), so each cap has height \(R - \frac{3R}{5} = \frac{2R}{5}\), giving \(A_{\text{enc}} = \frac{8\pi R^2}{5}\) and \(\Phi = \frac{2Q}{5\varepsilon_0} \neq \frac{Q}{5\varepsilon_0}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking limiting behavior: as \(r \to R\) with \(h &gt; 2R\), \(h_{\text{cap}} \to R\) and \(A_{\text{enc}} \to 4\pi R^2\), recovering \(\Phi = Q/\varepsilon_0\). Thus, the correct flux values are \(\Phi = Q/\varepsilon_0\) for \(h &gt; 2R, r &gt; R\); \(\Phi = 0\) for \(h &lt; 8R/5, r = 3R/5\); and \(\Phi = Q/(5\varepsilon_0)\) for \(h &gt; 2R, r = 3R/5\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \( h &gt; 2R \) and \( r &gt; R \) then \( \Phi = Q / \varepsilon_0 \)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \( h &lt; 8R / 5 \) and \( r = 3R / 5 \) then \( \Phi = 0 \)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \( h &gt; 2R \) and \( r = 3R / 5 \) then \( \Phi = Q / 5\varepsilon_0 \)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If \( h &gt; 2R \) and \( r = 4R / 5 \) then \( \Phi = Q / 5\varepsilon_0 \)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q09 - Thermodynamic cycle on V-T diagram</text></name>
+    <questiontext format="html"><text><![CDATA[<p>One mole of a monatomic ideal gas goes through a thermodynamic cycle, as shown in the volume versus temperature (\(V\)-\(T\)) diagram. The correct statement(s) is/are:</p><p>[\(R\) is the gas constant]</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="V-T diagram of thermodynamic cycle 1-2-3-4-1" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>One mole (\(n = 1\)) of a monatomic ideal gas undergoes the cycle \(1 \to 2 \to 3 \to 4 \to 1\) shown in the \(V\)-\(T\) diagram. The coordinates \((T, V)\) of the states are: State 1 \((T_0, V_0)\), State 2 \((2T_0, 2V_0)\), State 3 \((T_0, 2V_0)\), and State 4 \((T_0/2, V_0)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a monatomic ideal gas, \(C_V = \frac{3}{2}R\) and \(C_P = \frac{5}{2}R\). Work done by the gas is \(W = \int P\,dV\), and heat absorbed by the gas is positive.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Ideal gas law: \(PV = nRT = RT\).<br/>2. Isobaric process (\(V \propto T\)): \(W = P\Delta V\), \(Q = n C_P \Delta T\).<br/>3. Isochoric process (\(V = \text{constant}\)): \(W = 0\), \(Q = n C_V \Delta T\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Identifying the processes:<br/>- \(1 \to 2\): \(\frac{V_1}{T_1} = \frac{V_0}{T_0} = \frac{2V_0}{2T_0} = \frac{V_2}{T_2}\), so the line passes through the origin and the process is isobaric at pressure \(P_1 = \frac{RT_0}{V_0}\).<br/>- \(2 \to 3\): Volume is constant at \(2V_0\), so the process is isochoric.<br/>- \(3 \to 4\): \(\frac{V_3}{T_3} = \frac{2V_0}{T_0} = \frac{V_0}{T_0/2} = \frac{V_4}{T_4}\), so the line passes through the origin and the process is isobaric at pressure \(P_2 = \frac{RT_0}{2V_0}\).<br/>- \(4 \to 1\): Volume is constant at \(V_0\), so the process is isochoric.<br/>Thus, the cycle consists of isobaric and isochoric processes (not adiabatic).<br/><br/>Work done in the cycle:<br/>\[W = W_{12} + W_{23} + W_{34} + W_{41} = P_1(2V_0 - V_0) + 0 + P_2(V_0 - 2V_0) + 0\]<br/>\[W = \frac{RT_0}{V_0}(V_0) + \frac{RT_0}{2V_0}(-V_0) = RT_0 - \frac{1}{2}RT_0 = \frac{1}{2}RT_0\]<br/>So \(|W| = \frac{1}{2}RT_0\).<br/><br/>Heat transfers:<br/>\[Q_{1\to 2} = C_P(2T_0 - T_0) = \frac{5}{2}RT_0\]<br/>\[Q_{2\to 3} = C_V(T_0 - 2T_0) = -\frac{3}{2}RT_0\]<br/>\[Q_{3\to 4} = C_P\left(\frac{T_0}{2} - T_0\right) = -\frac{5}{4}RT_0\]<br/>Therefore:<br/>\[\left|\frac{Q_{1\to 2}}{Q_{2\to 3}}\right| = \frac{5/2}{3/2} = \frac{5}{3}, \qquad \left|\frac{Q_{1\to 2}}{Q_{3\to 4}}\right| = \frac{5/2}{5/4} = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the First Law of Thermodynamics over the complete cycle: \(\Delta U_{\text{cycle}} = 0\) and \(Q_{4\to 1} = \frac{3}{2}R(T_0 - T_0/2) = \frac{3}{4}RT_0\), so \(Q_{\text{net}} = \frac{5}{2}RT_0 - \frac{3}{2}RT_0 - \frac{5}{4}RT_0 + \frac{3}{4}RT_0 = \frac{1}{2}RT_0 = W\), which is consistent. Thus, the work done is \(|W| = \frac{1}{2}RT_0\) and the heat transfer ratio \(|Q_{1\to 2}/Q_{2\to 3}| = \frac{5}{3}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Work done in this thermodynamic cycle (\(1 \to 2 \to 3 \to 4 \to 1\)) is \(|W| = \frac{1}{2} RT_0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The above thermodynamic cycle exhibits only isochoric and adiabatic processes.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The ratio of heat transfer during processes \(1 \to 2\) and \(2 \to 3\) is \(|Q_{1\to 2}/Q_{2\to 3}| = \frac{5}{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The ratio of heat transfer during processes \(1 \to 2\) and \(3 \to 4\) is \(|Q_{1\to 2}/Q_{3\to 4}| = \frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q10 - Focal length of biconvex lens of two materials</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin convex lens is made of two materials with refractive indices \(n_1\) and \(n_2\), as shown in figure. The radius of curvature of the left and right spherical surfaces are equal. \(f\) is the focal length of the lens when \(n_1 = n_2 = n\). The focal length is \(f + \Delta f\) when \(n_1 = n\) and \(n_2 = n + \Delta n\). Assuming \(\Delta n \ll (n - 1)\) and \(1 &lt; n &lt; 2\), the correct statement(s) is/are,</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Thin convex lens made of two materials n1 and n2" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin equiconvex lens with surface radii of curvature \(R\) consists of two halves of refractive indices \(n_1\) and \(n_2\). When \(n_1 = n_2 = n\), the focal length is \(f\). When \(n_1 = n\) and \(n_2 = n + \Delta n\), the focal length is \(f + \Delta f\), with \(\Delta n \ll (n - 1)\) and \(1 &lt; n &lt; 2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The lens can be treated as two thin plano-convex lenses in contact. By the Cartesian sign convention for light incident from the left, the left surface has radius \(+R\) and the right surface has radius \(-R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Lens maker's formula: \(\frac{1}{f_i} = (n_i - 1)\left(\frac{1}{R_1} - \frac{1}{R_2}\right)\).<br/>2. Combination of thin lenses in contact: \(\frac{1}{F} = \frac{1}{f_1} + \frac{1}{f_2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For the left half (\(+R, \infty\)) and right half (\(\infty, -R\)):<br/>\[\frac{1}{f_1} = \frac{n_1 - 1}{R}, \qquad \frac{1}{f_2} = \frac{n_2 - 1}{R}\]<br/>Combining both halves:<br/>\[\frac{1}{F} = \frac{n_1 + n_2 - 2}{R}\]<br/>When \(n_1 = n_2 = n\), \(\frac{1}{f} = \frac{2(n - 1)}{R}\).<br/>When \(n_1 = n\) and \(n_2 = n + \Delta n\):<br/>\[\frac{1}{f + \Delta f} = \frac{2(n - 1) + \Delta n}{R} = \frac{1}{f}\left(1 + \frac{\Delta n}{2(n - 1)}\right)\]<br/>Using \(\Delta n \ll (n - 1)\) and taking differentials:<br/>\[-\frac{\Delta f}{f} = \frac{\Delta n}{2(n - 1)} \implies \frac{\Delta f}{f} = -\frac{\Delta n}{2(n - 1)}\]<br/>Evaluating each condition:<br/>1. For \(1 &lt; n &lt; 2\), we have \(n - 2(n - 1) = 2 - n &gt; 0 \implies 2(n - 1) &lt; n \implies \frac{1}{2(n - 1)} &gt; \frac{1}{n}\). Thus \(\left|\frac{\Delta f}{f}\right| &gt; \left|\frac{\Delta n}{n}\right|\).<br/>2. For \(n = 1.5\), \(\Delta n = 10^{-3}\), and \(f = 20\text{ cm}\):<br/>\[|\Delta f| = 20 \times \frac{10^{-3}}{2(1.5 - 1)} = 0.02\text{ cm}\]<br/>3. If \(\frac{\Delta n}{n} &lt; 0\), then \(\Delta n &lt; 0\) (since \(n &gt; 1\)), so \(\frac{\Delta f}{f} = -\frac{\Delta n}{2(n - 1)} &gt; 0\).<br/>4. If both convex surfaces are replaced by concave surfaces of the same radius of curvature, \(R \to -R\), which sends \(f \to -f\) and \(\Delta f \to -\Delta f\), leaving the relation \(\frac{\Delta f}{f} = -\frac{\Delta n}{2(n - 1)}\) unchanged.</p><p><strong>Step 5: Check and Final Answer</strong><br/>An increase in refractive index increases the focusing power and shortens the focal length, matching the negative sign in \(\frac{\Delta f}{f} = -\frac{\Delta n}{2(n-1)}\). Thus, \(|\Delta f| = 0.02\text{ cm}\) for the given values, \(\frac{\Delta f}{f} &gt; 0\) when \(\frac{\Delta n}{n} &lt; 0\), and the relation remains unchanged for concave surfaces of the same radius of curvature.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left|\frac{\Delta f}{f}\right| &lt; \left|\frac{\Delta n}{n}\right|\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(n = 1.5\), \(\Delta n = 10^{-3}\) and \(f = 20\text{ cm}\), the value of \(|\Delta f|\) will be \(0.02\text{ cm}\) (round off to 2nd decimal place).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(\frac{\Delta n}{n} &lt; 0\) then \(\frac{\Delta f}{f} &gt; 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The relation between \(\frac{\Delta f}{f}\) and \(\frac{\Delta n}{n}\) remains unchanged if both the convex surfaces are replaced by concave surfaces of the same radius of curvature.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q11 - Dimensional analysis with dimensionless mass and angular momentum</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let us consider a system of units in which mass and angular momentum are dimensionless. If length has dimension of \(L\), which of the following statement(s) is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In the given system of units, mass \(M\) and angular momentum \(J\) are dimensionless (\([M] = 1\), \([J] = 1\)), and length has dimension \(L\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Standard mechanical definitions of angular momentum, linear momentum, energy, force, and power apply.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Angular momentum: \([J] = [M][L]^2[T]^{-1}\).<br/>2. Linear momentum: \([p] = [M][L][T]^{-1}\).<br/>3. Energy: \([E] = [M][L]^2[T]^{-2}\).<br/>4. Force: \([F] = [M][L][T]^{-2}\).<br/>5. Power: \([P] = [E][T]^{-1}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Using \([J] = 1\) and \([M] = 1\):<br/>\[[M][L]^2[T]^{-1} = 1 \implies L^2 T^{-1} = 1 \implies [T] = L^2\]<br/>Now express the dimensions of the required quantities in terms of \(L\):<br/>1. Linear momentum: \([p] = 1 \cdot L \cdot (L^2)^{-1} = L^{-1}\).<br/>2. Energy: \([E] = 1 \cdot L^2 \cdot (L^2)^{-2} = L^{-2}\).<br/>3. Force: \([F] = 1 \cdot L \cdot (L^2)^{-2} = L^{-3}\).<br/>4. Power: \([P] = \frac{[E]}{[T]} = \frac{L^{-2}}{L^2} = L^{-4} \neq L^{-5}\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking consistency: \([F] \cdot L = L^{-3} \cdot L = L^{-2} = [E]\), and \([p]^2 / [M] = L^{-2} = [E]\). Thus, the dimensions of linear momentum, energy, and force are \(L^{-1}\), \(L^{-2}\), and \(L^{-3}\), respectively.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The dimension of linear momentum is \(L^{-1}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The dimension of energy is \(L^{-2}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The dimension of force is \(L^{-3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The dimension of power is \(L^{-5}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:units-and-dimensions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION2_Q12 - Galvanometer conversion to voltmeter and ammeter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two identical moving coil galvanometers have \(10\,\Omega\) resistance and full scale deflection at \(2\,\mu\text{A}\) current. One of them is converted into a voltmeter of \(100\text{ mV}\) full scale reading and the other into an Ammeter of \(1\text{ mA}\) full scale current using appropriate resistors. These are then used to measure the voltage and current in the Ohm's law experiment with \(R = 1000\,\Omega\) resistor by using an ideal cell. Which of the following statement(s) is/are correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Galvanometer resistance \(G = 10\,\Omega\), full-scale deflection current \(I_g = 2\,\mu\text{A} = 2 \times 10^{-6}\text{ A}\). Voltmeter full-scale range \(V = 100\text{ mV} = 0.1\text{ V}\). Ammeter full-scale range \(I = 1\text{ mA} = 10^{-3}\text{ A}\). Test resistor \(R = 1000\,\Omega\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the standard Ohm's law experiment setup, the voltmeter is connected in parallel across the resistor \(R\), and the ammeter is connected in series with this parallel combination.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Voltmeter resistance: \(R_V = \frac{V}{I_g}\).<br/>2. Ammeter resistance: \(I_g G = (I - I_g)S\) and \(R_A = \frac{GS}{G + S} = \frac{I_g G}{I}\).<br/>3. Measured resistance: \(R_{\text{meas}} = \frac{V_{\text{meas}}}{I_{\text{meas}}} = \frac{R R_V}{R + R_V}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>1. Resistance of the voltmeter:<br/>\[R_V = \frac{0.1\text{ V}}{2 \times 10^{-6}\text{ A}} = 50,000\,\Omega = 50\text{ k}\Omega\]<br/>2. Resistance of the ammeter:<br/>\[R_A = \frac{I_g G}{I} = \frac{2 \times 10^{-6} \times 10}{10^{-3}} = 0.02\,\Omega\]<br/>3. Measured value of \(R\) when the voltmeter is in parallel with \(R\):<br/>\[R_{\text{meas}} = \frac{R R_V}{R + R_V} = \frac{1000 \times 50000}{1000 + 50000} = \frac{50000}{51} \approx 980.39\,\Omega\]<br/>This lies in the range \(978\,\Omega &lt; R_{\text{meas}} &lt; 982\,\Omega\).<br/>4. If the ideal cell is replaced by a cell with internal resistance \(5\,\Omega\), the ratio of the voltmeter reading to the ammeter reading still equals the equivalent resistance of the \(R \parallel R_V\) combination (\(980.39\,\Omega\)), which is independent of the cell's internal resistance and remains less than \(1000\,\Omega\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because \(R_V \gg R\), the parallel combination \(R \parallel R_V\) is slightly less than \(R\). Thus, the resistance of the ammeter is \(0.02\,\Omega\) and the measured value of \(R\) lies between \(978\,\Omega\) and \(982\,\Omega\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The resistance of the Voltmeter will be \(100\text{k}\Omega\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The resistance of the Ammeter will be \(0.02\Omega\) (round off to \(2^{\mathrm{nd}}\) decimal place)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The measured value of \(R\) will be \(978\Omega &lt; R &lt; 982\Omega\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If the ideal cell is replaced by a cell having internal resistance of \(5\Omega\) then the measured value of \(R\) will be more than \(1000\Omega\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:current-electricity</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION3_Q13 - Work done along closed path by non-conservative force</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle is moved along a path AB-BC-CD-DE-EF-FA, as shown in figure, in presence of a force \(\vec{F} = (\alpha y\hat{i} + 2\alpha x\hat{j})\text{ N}\), where \(x\) and \(y\) are in meter and \(\alpha = -1\text{ Nm}^{-1}\). The work done on the particle by this force \(\vec{F}\) will be ___ Joule.</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Closed path AB-BC-CD-DE-EF-FA in xy-plane" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Force \(\vec{F} = (\alpha y\hat{i} + 2\alpha x\hat{j})\text{ N}\) with \(\alpha = -1\text{ N/m}\). The closed path in the \(xy\)-plane has vertices \(A(0,1)\), \(B(1,1)\), \(C(1,0.5)\), \(D(0.5,0.5)\), \(E(0.5,0)\), and \(F(0,0)\), traversed clockwise.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Infinitesimal displacement is \(d\vec{r} = dx\,\hat{i} + dy\,\hat{j}\), and work done is \(W = \oint \vec{F} \cdot d\vec{r}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>\[W = \oint (F_x\,dx + F_y\,dy) = \oint (\alpha y\,dx + 2\alpha x\,dy)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating the work done along each segment:<br/>- Segment \(AB\) (\(y = 1\), \(dy = 0\), \(x: 0 \to 1\)): \(W_{AB} = \int_0^1 \alpha(1)\,dx = (-1)(1) = -1\text{ J}\).<br/>- Segment \(BC\) (\(x = 1\), \(dx = 0\), \(y: 1 \to 0.5\)): \(W_{BC} = \int_1^{0.5} 2\alpha(1)\,dy = 2(-1)(0.5 - 1) = +1\text{ J}\).<br/>- Segment \(CD\) (\(y = 0.5\), \(dy = 0\), \(x: 1 \to 0.5\)): \(W_{CD} = \int_1^{0.5} \alpha(0.5)\,dx = (-0.5)(0.5 - 1) = +0.25\text{ J}\).<br/>- Segment \(DE\) (\(x = 0.5\), \(dx = 0\), \(y: 0.5 \to 0\)): \(W_{DE} = \int_{0.5}^0 2\alpha(0.5)\,dy = (-1)(0 - 0.5) = +0.5\text{ J}\).<br/>- Segment \(EF\) (\(y = 0\), \(dy = 0\)): \(W_{EF} = 0\text{ J}\).<br/>- Segment \(FA\) (\(x = 0\), \(dx = 0\)): \(W_{FA} = 0\text{ J}\).<br/>Summing all segments:<br/>\[W = -1 + 1 + 0.25 + 0.5 + 0 + 0 = 0.75\text{ J}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>By Green's theorem for a clockwise loop, \(W = -\iint \left(\frac{\partial F_y}{\partial x} - \frac{\partial F_x}{\partial y}\right) dA = -\iint (2\alpha - \alpha)\,dA = -\alpha \cdot \text{Area} = -(-1)(0.5 + 0.25) = 0.75\text{ J}\). Thus, the work done is \(0.75\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.75</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:work-power-and-energy</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION3_Q14 - Ratio of elongations of copper and steel wires</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A block of weight \(100\text{ N}\) is suspended by copper and steel wires of same cross sectional area \(0.5\text{ cm}^2\) and, length \(\sqrt{3}\text{ m}\) and \(1\text{ m}\), respectively. Their other ends are fixed on a ceiling as shown in figure. The angles subtended by copper and steel wires with ceiling are \(30^\circ\) and \(60^\circ\), respectively. If elongation in copper wire is \((\Delta l_C)\) and elongation in steel wire is \((\Delta l_S)\), then the ratio \(\frac{\Delta l_C}{\Delta l_S}\) is ___.</p><p>[Young's modulus for copper and steel are \(1 \times 10^{11}\text{ N/m}^2\) and \(2 \times 10^{11}\text{ N/m}^2\), respectively.]</p><p><img src="@@PLUGINFILE@@/img-6.jpeg" alt="Block suspended by copper and steel wires from ceiling" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Weight of block \(W = 100\text{ N}\). Cross-sectional area \(A = 0.5\text{ cm}^2\) for both wires. Copper wire: \(l_C = \sqrt{3}\text{ m}\), angle with ceiling \(\theta_C = 30^\circ\), \(Y_C = 1 \times 10^{11}\text{ N/m}^2\). Steel wire: \(l_S = 1\text{ m}\), angle with ceiling \(\theta_S = 60^\circ\), \(Y_S = 2 \times 10^{11}\text{ N/m}^2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The system is in static equilibrium, so the net horizontal force on the block is zero.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Horizontal force balance: \(T_C \cos 30^\circ = T_S \cos 60^\circ\).<br/>2. Hooke's law for elongation: \(\Delta l = \frac{T l}{A Y}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From horizontal equilibrium:<br/>\[T_C \cos 30^\circ = T_S \cos 60^\circ \implies T_C \frac{\sqrt{3}}{2} = T_S \frac{1}{2} \implies \frac{T_C}{T_S} = \frac{1}{\sqrt{3}}\]<br/>Now taking the ratio of elongations:<br/>\[\frac{\Delta l_C}{\Delta l_S} = \frac{T_C l_C / (A Y_C)}{T_S l_S / (A Y_S)} = \left(\frac{T_C}{T_S}\right) \left(\frac{l_C}{l_S}\right) \left(\frac{Y_S}{Y_C}\right)\]<br/>Substituting the values:<br/>\[\frac{\Delta l_C}{\Delta l_S} = \left(\frac{1}{\sqrt{3}}\right) \left(\frac{\sqrt{3}}{1}\right) \left(\frac{2 \times 10^{11}}{1 \times 10^{11}}\right) = 2\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>The ratio is dimensionless and independent of the numerical value of \(A\) and \(W\). Thus, \(\frac{\Delta l_C}{\Delta l_S} = 2\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:properties-of-matter</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION3_Q15 - Beat frequency heard by moving observer</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A train S1, moving with a uniform velocity of \(108\text{ km/h}\), approaches another train S2 standing on a platform. An observer O moves with a uniform velocity of \(36\text{ km/h}\) towards S2, as shown in figure. Both the trains are blowing whistles of same frequency \(120\text{ Hz}\). When O is \(600\text{ m}\) away from S2 and distance between S1 and S2 is \(800\text{ m}\), the number of beats heard by O is _________.</p><p>[Speed of the sound \(= 330\text{ m/s}\)]</p><p><img src="@@PLUGINFILE@@/img-7.jpeg" alt="Trains S1 and S2 with moving observer O" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Speed of train S1: \(v_{S1} = 108\text{ km/h} = 30\text{ m/s}\) towards S2. Train S2 is stationary (\(v_{S2} = 0\)). Speed of observer O: \(v_O = 36\text{ km/h} = 10\text{ m/s}\) towards S2. Whistle frequency \(f_0 = 120\text{ Hz}\). Speed of sound \(v = 330\text{ m/s}\). At the given instant, \(S_2O = 600\text{ m}\) and \(S_1S_2 = 800\text{ m}\) along perpendicular lines.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In the Doppler effect formula, only the velocity components along the line joining the source and the observer contribute to the frequency shift.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Doppler-shifted frequency: \(f = f_0 \left(\frac{v + v_{O,\parallel}}{v - v_{S,\parallel}}\right)\), where \(v_{O,\parallel}\) is the observer's velocity component towards the source and \(v_{S,\parallel}\) is the source's velocity component towards the observer.<br/>2. Beat frequency: \(f_{\text{beat}} = |f_1 - f_2|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The distance between S1 and O is \(\sqrt{800^2 + 600^2} = 1000\text{ m}\).<br/>- For stationary train S2, observer O moves directly towards S2 at \(v_O = 10\text{ m/s}\):<br/>\[f_2 = 120 \left(\frac{330 + 10}{330}\right) = 120 \times \frac{340}{330} = \frac{1360}{11}\text{ Hz} \approx 123.636\text{ Hz}\]<br/>- For moving train S1, the component of \(v_{S1}\) along the line S1-O towards O is:<br/>\[v_{S1,\parallel} = 30 \times \frac{800}{1000} = 24\text{ m/s}\]<br/>The component of \(v_O\) along the line O-S1 towards S1 is:<br/>\[v_{O,\parallel} = 10 \times \frac{600}{1000} = 6\text{ m/s}\]<br/>Thus, the frequency received from S1 is:<br/>\[f_1 = 120 \left(\frac{330 + 6}{330 - 24}\right) = 120 \times \frac{336}{306} = \frac{2240}{17}\text{ Hz} \approx 131.765\text{ Hz}\]<br/>The beat frequency heard by O is:<br/>\[f_{\text{beat}} = |f_1 - f_2| = 131.765 - 123.636 \approx 8.13\text{ Hz}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Both sources are approaching relative to the observer, so both apparent frequencies exceed \(120\text{ Hz}\), with \(f_1 &gt; f_2\). Rounded to two decimal places, the number of beats heard by O is \(8.13\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8.13</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:waves-and-sound</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION3_Q16 - Capacitance of parallel plate with N dielectric layers</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A parallel plate capacitor of capacitance \(C\) has spacing \(d\) between two plates having area \(A\). The region between the plates is filled with \(N\) dielectric layers, parallel to its plates, each with thickness \(\delta = \frac{d}{N}\). The dielectric constant of the \(m^{\text{th}}\) layer is \(K_m = K\left(1 + \frac{m}{N}\right)\). For a very large \(N\) (\(N &gt; 10^3\)), the capacitance \(C\) is \(\alpha\left(\frac{K\varepsilon_0 A}{d\ln 2}\right)\). The value of \(\alpha\) will be _________.</p><p>[\(\varepsilon_0\) is the permittivity of free space]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parallel plate capacitor of plate area \(A\) and plate separation \(d\), filled with \(N\) dielectric layers parallel to the plates. Each layer has thickness \(\delta = \frac{d}{N}\) and dielectric constant \(K_m = K\left(1 + \frac{m}{N}\right)\) for \(m = 1, 2, \dots, N\), with \(N &gt; 10^3\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the dielectric layers are parallel to the plates, they act as \(N\) capacitors connected in series.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Capacitance of the \(m^{\text{th}}\) layer: \(C_m = \frac{K_m \varepsilon_0 A}{\delta}\).<br/>2. Series combination: \(\frac{1}{C} = \sum_{m=1}^{N} \frac{1}{C_m}\).<br/>3. Riemann sum approximation for large \(N\): \(\lim_{N\to\infty} \frac{1}{N} \sum_{m=1}^{N} f\left(\frac{m}{N}\right) = \int_0^1 f(x)\,dx\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Summing the reciprocal capacitances of the \(N\) series layers:<br/>\[\frac{1}{C} = \sum_{m=1}^{N} \frac{\delta}{K_m \varepsilon_0 A} = \frac{d}{K \varepsilon_0 A} \left[ \frac{1}{N} \sum_{m=1}^{N} \frac{1}{1 + \frac{m}{N}} \right]\]<br/>For very large \(N\), replacing the Riemann sum by the definite integral with \(x = \frac{m}{N}\):<br/>\[\frac{1}{N} \sum_{m=1}^{N} \frac{1}{1 + \frac{m}{N}} \approx \int_0^1 \frac{dx}{1 + x} = \left[\ln(1 + x)\right]_0^1 = \ln 2\]<br/>Therefore:<br/>\[\frac{1}{C} = \frac{d \ln 2}{K \varepsilon_0 A} \implies C = \frac{K \varepsilon_0 A}{d \ln 2}\]<br/>Comparing this with \(C = \alpha\left(\frac{K \varepsilon_0 A}{d \ln 2}\right)\), we obtain \(\alpha = 1\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(K_m\) ranges from \(K\) to \(2K\), the effective dielectric constant \(\frac{K}{\ln 2} \approx 1.44K\) lies between \(K\) and \(2K\), as expected. Thus, \(\alpha = 1\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:capacitance</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION3_Q17 - Ratio of latent heat to specific heat</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A liquid at \(30^\circ\text{C}\) is poured very slowly into a Calorimeter that is at temperature of \(110^\circ\text{C}\). The boiling temperature of the liquid is \(80^\circ\text{C}\). It is found that the first \(5\text{ gm}\) of the liquid completely evaporates. After pouring another \(80\text{ gm}\) of the liquid the equilibrium temperature is found to be \(50^\circ\text{C}\). The ratio of the Latent heat of the liquid to its specific heat will be _________\(^\circ\text{C}\).</p><p>[Neglect the heat exchange with surrounding]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Initial temperature of calorimeter \(T_i = 110^\circ\text{C}\). Initial temperature of liquid \(T_l = 30^\circ\text{C}\). Boiling point of liquid \(T_b = 80^\circ\text{C}\). First \(m_1 = 5\text{ g}\) of liquid completely evaporates. Adding another \(m_2 = 80\text{ g}\) of liquid brings the calorimeter and liquid to equilibrium at \(T_f = 50^\circ\text{C}\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>There is no heat exchange with the surroundings. Since the first \(5\text{ g}\) is poured very slowly and is the exact amount that completely evaporates, the calorimeter cools down to the boiling point \(80^\circ\text{C}\) at the end of the first stage.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By conservation of energy (calorimetry): Heat lost by the calorimeter equals heat gained by the liquid.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Let \(C_c\) be the heat capacity of the calorimeter, \(s\) be the specific heat of the liquid, and \(L\) be the latent heat of vaporization of the liquid.<br/>For the first stage (cooling of calorimeter from \(110^\circ\text{C}\) to \(80^\circ\text{C}\)):<br/>\[C_c (110 - 80) = m_1 s (80 - 30) + m_1 L\]<br/>\[30 C_c = 5 s (50) + 5 L \implies 30 C_c = 250 s + 5 L \implies 6 C_c = 50 s + L\]<br/>For the second stage (calorimeter cools from \(80^\circ\text{C}\) to \(50^\circ\text{C}\) while \(80\text{ g}\) of liquid heats from \(30^\circ\text{C}\) to \(50^\circ\text{C}\)):<br/>\[C_c (80 - 50) = m_2 s (50 - 30)\]<br/>\[30 C_c = 80 s (20) = 1600 s \implies C_c = \frac{160}{3} s\]<br/>Substituting \(C_c = \frac{160}{3} s\) into the first-stage equation:<br/>\[6 \left(\frac{160}{3} s\right) = 50 s + L \implies 320 s = 50 s + L \implies L = 270 s\]<br/>Thus, the ratio of latent heat to specific heat is:<br/>\[\frac{L}{s} = 270^\circ\text{C}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \([L/s] = (\text{J/g}) / (\text{J/(g}\cdot^\circ\text{C)}) = ^\circ\text{C}\). Thus, the ratio of the latent heat of the liquid to its specific heat is \(270\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>270</text>
+      <tolerance>0.01</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:thermal-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

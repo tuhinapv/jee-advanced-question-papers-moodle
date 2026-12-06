@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q06 - Series LCR circuit driven by AC source</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In the circuit shown, \(L = 1\text{ }\mu\text{H}\), \(C = 1\text{ }\mu\text{F}\) and \(R = 1\text{ k}\Omega\). They are connected in series with an a.c. source \(V = V_0 \sin \omega t\) as shown. Which of the following options is/are correct?</p><p>\(L = 1\text{ }\mu\text{H} \quad C = 1\text{ }\mu\text{F} \quad R = 1\text{ k}\Omega\)</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Series LCR circuit connected to an AC voltage source" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A series \(LCR\) circuit has inductance \(L = 1\text{ }\mu\text{H} = 10^{-6}\text{ H}\), capacitance \(C = 1\text{ }\mu\text{F} = 10^{-6}\text{ F}\), and resistance \(R = 1\text{ k}\Omega = 10^3\text{ }\Omega\), connected to an AC source \(V = V_0 \sin \omega t\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All circuit elements are ideal, and steady-state sinusoidal AC analysis applies.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Inductive reactance: \(X_L = \omega L\).<br/>Capacitive reactance: \(X_C = \frac{1}{\omega C}\).<br/>Series \(LCR\) impedance: \(Z = \sqrt{R^2 + (X_L - X_C)^2}\), and phase angle \(\phi\) satisfies \(\tan\phi = \frac{X_L - X_C}{R}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>The current is in phase with the applied voltage when \(\phi = 0\), which occurs at resonance (\(X_L = X_C\)):<br/>\[\omega_0 L = \frac{1}{\omega_0 C} \implies \omega_0 = \frac{1}{\sqrt{LC}} = \frac{1}{\sqrt{10^{-6} \times 10^{-6}}} = 10^6\text{ rad}\cdot\text{s}^{-1}\]<br/>Thus, the current is in phase with the voltage at \(\omega = 10^6\text{ rad}\cdot\text{s}^{-1}\) (not \(10^4\text{ rad}\cdot\text{s}^{-1}\)), and this resonance frequency depends only on \(L\) and \(C\), making it independent of \(R\).<br/>At very low angular frequency (\(\omega \sim 0\)), the capacitive reactance \(X_C = \frac{1}{\omega C}\) approaches \(\infty\), so the total impedance \(Z \to \infty\) and the current \(I = \frac{V}{Z}\) becomes nearly zero.<br/>At high angular frequency (\(\omega \gg 10^6\text{ rad}\cdot\text{s}^{-1}\), i.e., \(\omega \gg \omega_0\)), \(X_L = \omega L \gg \frac{1}{\omega C} = X_C\), so the net reactance \(X_L - X_C > 0\) is inductive; therefore, the circuit behaves like an inductor, not a capacitor.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>At \(\omega = \omega_0 = 10^6\text{ rad}\cdot\text{s}^{-1}\), \(X_L = X_C = 1\text{ }\Omega\). Therefore, the frequency at which the current is in phase with the voltage is independent of \(R\), and at \(\omega \sim 0\) the current flowing through the circuit becomes nearly zero.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The current will be in phase with the voltage if \(\omega = 10^{4}\text{ rad}\cdot\text{s}^{-1}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The frequency at which the current will be in phase with the voltage is independent of \(R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>At \(\omega \sim 0\) the current flowing through the circuit becomes nearly zero</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>At \(\omega \gg 10^{6}\text{ rad}\cdot\text{s}^{-1}\), the circuit behaves like a capacitor</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:alternating-current</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION1_Q07 - Refraction and minimum deviation in isosceles prism</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For an isosceles prism of angle \(A\) and refractive index \(\mu\), it is found that the angle of minimum deviation \(\delta_m = A\). Which of the following options is/are correct?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>An isosceles prism has apex angle \(A\) (meaning the two refracting faces make equal angles with the base) and refractive index \(\mu\). The angle of minimum deviation is \(\delta_m = A\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Angles of incidence and refraction at the first refracting surface are \(i_1\) and \(r_1\), respectively, and at the second refracting surface are \(r_2\) (inside) and \(i_2\) (emergent), measured from the respective normals. The surrounding medium is air with refractive index \(1\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Prism geometry: \(r_1 + r_2 = A\) and deviation \(\delta = i_1 + i_2 - A\).<br/>Snell's law: \(\sin i_1 = \mu \sin r_1\) and \(\mu \sin r_2 = \sin i_2\).<br/>Minimum deviation condition: \(i_1 = i_2\), \(r_1 = r_2 = \frac{A}{2}\), and \(\mu = \frac{\sin\left(\frac{A + \delta_m}{2}\right)}{\sin\left(\frac{A}{2}\right)}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Angle of incidence at minimum deviation:</em> Since \(\delta_m = 2i_1 - A\) and we are given \(\delta_m = A\):<br/>\[2i_1 - A = A \implies i_1 = A\]<br/>Because the prism is isosceles and at minimum deviation \(r_1 = r_2 = \frac{A}{2}\), the ray inside the prism is parallel to the base of the prism when \(i_1 = A\). Furthermore, at minimum deviation, \(r_1 = \frac{A}{2} = \frac{i_1}{2}\).<br/>2. <em>Relation between \(\mu\) and \(A\):</em> Substituting \(\delta_m = A\) into the prism formula:<br/>\[\mu = \frac{\sin\left(\frac{A + A}{2}\right)}{\sin\left(\frac{A}{2}\right)} = \frac{\sin A}{\sin\left(\frac{A}{2}\right)} = \frac{2\sin\left(\frac{A}{2}\right)\cos\left(\frac{A}{2}\right)}{\sin\left(\frac{A}{2}\right)} = 2\cos\left(\frac{A}{2}\right)\]<br/>Solving for \(A\) gives \(A = 2\cos^{-1}\left(\frac{\mu}{2}\right)\), not \(\frac{1}{2}\cos^{-1}\left(\frac{\mu}{2}\right)\).<br/>3. <em>Grazing emergence at the second surface:</em> When the emergent ray is tangential to the second surface, \(i_2 = 90^\circ\), so \(\mu \sin r_2 = 1 \implies \sin r_2 = \frac{1}{\mu}\) and \(\cos r_2 = \frac{\sqrt{\mu^2 - 1}}{\mu}\). Using \(r_1 = A - r_2\) and Snell's law at the first surface:<br/>\[\sin i_1 = \mu \sin(A - r_2) = \mu(\sin A \cos r_2 - \cos A \sin r_2) = \sin A\sqrt{\mu^2 - 1} - \cos A\]<br/>Substituting \(\mu = 2\cos\left(\frac{A}{2}\right)\):<br/>\[i_1 = \sin^{-1}\left[\sin A\sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>For an equilateral prism (\(A = 60^\circ\)), \(\mu = 2\cos 30^\circ = \sqrt{3}\), \(\delta_m = 60^\circ = A\), and \(i_1 = 60^\circ = A\) gives \(r_1 = 30^\circ = i_1/2\), confirming all relations. Thus, at \(i_1 = A\) the internal ray is parallel to the base, at minimum deviation \(r_1 = i_1/2\), and grazing emergence occurs at \(i_1 = \sin^{-1}\left[\sin A\sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For the angle of incidence \(i_1 = A\), the ray inside the prism is parallel to the base of the prism</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>For this prism, the refractive index \(\mu\) and the angle of prism \(A\) are related as \(A = \frac{1}{2}\cos^{-1}\left(\frac{\mu}{2}\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>At minimum deviation, the incident angle \(i_1\) and the refracting angle \(r_1\) at the first refracting surface are related by \(r_1 = (i_1 / 2)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For this prism, the emergent ray at the second surface will be tangential to the surface when the angle of incidence at the first surface is \(i_1 = \sin^{-1}\left[\sin A\sqrt{4\cos^2\frac{A}{2} - 1} - \cos A\right]\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION2_Q08 - Surface energy change on dividing liquid drop</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A drop of liquid of radius \(R = 10^{-2}\text{ m}\) having surface tension \(S = \frac{0.1}{4\pi}\text{ N m}^{-1}\) divides itself into \(K\) identical drops. In this process the total change in the surface energy \(\Delta U = 10^{-3}\text{ J}\). If \(K = 10^\alpha\) then the value of \(\alpha\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Initial drop radius \(R = 10^{-2}\text{ m}\), surface tension \(S = \frac{0.1}{4\pi}\text{ N m}^{-1}\), number of identical smaller drops \(K = 10^\alpha\), and change in surface energy \(\Delta U = 10^{-3}\text{ J}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The liquid is incompressible, so total volume is conserved during the division, and temperature remains constant so surface tension \(S\) is unchanged.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Volume of a sphere: \(V = \frac{4}{3}\pi r^3\).<br/>Surface area of a sphere: \(A = 4\pi r^2\).<br/>Change in surface energy: \(\Delta U = S \Delta A\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>By conservation of volume, if each smaller drop has radius \(r\):<br/>\[\frac{4}{3}\pi R^3 = K \cdot \frac{4}{3}\pi r^3 \implies r = \frac{R}{K^{1/3}}\]<br/>The change in total surface area is:<br/>\Delta A = K(4\pi r^2) - 4\pi R^2 = 4\pi R^2 \left(K \cdot K^{-2/3} - 1\right) = 4\pi R^2 \left(K^{1/3} - 1\right)<br/>Substituting into the surface energy expression:<br/>\[\Delta U = S \Delta A = \left(\frac{0.1}{4\pi}\right) \cdot 4\pi (10^{-2})^2 \left(K^{1/3} - 1\right) = 10^{-5} \left(K^{1/3} - 1\right)\]<br/>Equating this to the given \(\Delta U = 10^{-3}\text{ J}\):<br/>\[10^{-3} = 10^{-5} \left(K^{1/3} - 1\right) \implies K^{1/3} - 1 = 100 \implies K^{1/3} = 101 \approx 10^2\]<br/>Therefore, \(K \approx (10^2)^3 = 10^6\), which gives \(\alpha = 6\).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Checking units: \(S \cdot R^2\) has units \(\text{N m}^{-1} \cdot \text{m}^2 = \text{N}\cdot\text{m} = \text{J}\). Since \(K = 10^\alpha\) and \(\alpha\) is a single-digit integer, \(\alpha = 6\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:surface-tension</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION2_Q09 - Electron transition and potential energy ratio in hydrogen</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An electron in a hydrogen atom undergoes a transition from an orbit with quantum number \(n_i\) to another with quantum number \(n_f\). \(V_i\) and \(V_f\) are respectively the initial and final potential energies of the electron. If \(\frac{V_i}{V_f} = 6.25\), then the <em>smallest possible</em> \(n_f\) is</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>An electron in a hydrogen atom transitions from principal quantum number \(n_i\) to \(n_f\). The ratio of initial to final electrostatic potential energy is \(\frac{V_i}{V_f} = 6.25\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Use the Bohr model of the hydrogen atom with the zero of electrostatic potential energy at infinite separation.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In the \(n\)-th Bohr orbit of hydrogen, the radius is \(r_n \propto n^2\), so the electrostatic potential energy is:<br/>\[V_n = -\frac{1}{4\pi\varepsilon_0}\frac{e^2}{r_n} \propto -\frac{1}{n^2}\]</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Taking the ratio of the initial and final potential energies:<br/>\[\frac{V_i}{V_f} = \frac{-1/n_i^2}{-1/n_f^2} = \frac{n_f^2}{n_i^2} = 6.25 = \frac{25}{4}\]<br/>Taking the positive square root (since \(n_i\) and \(n_f\) are positive integers):<br/>\[\frac{n_f}{n_i} = \frac{5}{2}\]<br/>Because \(\gcd(5, 2) = 1\), the smallest positive integer solution is \(n_i = 2\) and \(n_f = 5\).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>For \(n_i = 2\) and \(n_f = 5\), \(\left(\frac{5}{2}\right)^2 = 6.25\). Thus, the smallest possible value of \(n_f\) is \(5\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:atomic-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION2_Q10 - Refraction through stack of decreasing index slabs</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A monochromatic light is travelling in a medium of refractive index \(n = 1.6\). It enters a stack of glass layers from the bottom side at an angle \(\theta = 30^\circ\). The interfaces of the glass layers are parallel to each other. The refractive indices of different glass layers are monotonically decreasing as \(n_m = n - m\Delta n\), where \(n_m\) is the refractive index of the \(m^{\text{th}}\) slab and \(\Delta n = 0.1\) (see the figure). The ray is refracted out parallel to the interface between the \((m - 1)^{\text{th}}\) and \(m^{\text{th}}\) slabs from the right side of the stack. What is the value of \(m\)?</p><p><img src="@@PLUGINFILE@@/img-4.jpeg" alt="Light ray refracting through a stack of parallel glass layers of decreasing refractive index" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Incident medium refractive index \(n = 1.6\), angle of incidence \(\theta = 30^\circ\). The stack consists of parallel glass slabs with refractive index \(n_m = n - m\Delta n\) for the \(m^{\text{th}}\) slab, where \(\Delta n = 0.1\). The ray refracts out parallel to the interface between the \((m - 1)^{\text{th}}\) and \(m^{\text{th}}\) slabs.</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All interfaces are parallel, so the normal to every interface is vertical. Angles are measured with respect to the normal.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For refraction across a series of parallel interfaces, Snell's law gives the invariant quantity:<br/>\[n_k \sin\theta_k = \text{constant} = n \sin\theta\]</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>At the interface between the \((m - 1)^{\text{th}}\) and \(m^{\text{th}}\) slabs, the ray is refracted parallel to the interface, which means the angle of refraction into the \(m^{\text{th}}\) slab is \(\theta_m = 90^\circ\). Applying Snell's law invariant between the initial medium and the \(m^{\text{th}}\) slab:<br/>\[n_m \sin 90^\circ = n \sin\theta\]<br/>Substituting \(n_m = n - m\Delta n\), \(n = 1.6\), \(\theta = 30^\circ\), and \(\Delta n = 0.1\):<br/>\[(1.6 - 0.1m) \times 1 = 1.6 \sin 30^\circ = 1.6 \times 0.5 = 0.8\]<br/>Solving for \(m\):<br/>\[0.1m = 1.6 - 0.8 = 0.8 \implies m = 8\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>For \(m = 8\), \(n_8 = 1.6 - 8(0.1) = 0.8 > 0\), and \(n_7 = 0.9 > 0.8\), so total internal reflection does not occur before reaching the \(8^{\text{th}}\) slab. Thus, \(m = 8\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION2_Q11 - Beat frequency from Doppler-shifted reflected sound</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>A stationary source emits sound of frequency \(f_0 = 492\text{ Hz}\). The sound is reflected by a large car approaching the source with a speed of \(2\text{ m s}^{-1}\). The reflected signal is received by the source and superposed with the original. What will be the beat frequency of the resulting signal in Hz? (Given that the speed of sound in air is \(330\text{ m s}^{-1}\) and the car reflects the sound at the frequency it has received).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Frequency of stationary source \(f_0 = 492\text{ Hz}\), speed of approaching car \(v_c = 2\text{ m s}^{-1}\), speed of sound in air \(v = 330\text{ m s}^{-1}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Air is stationary. The Doppler effect occurs in two stages: first with the car as a moving observer approaching the stationary source, and second with the car as a moving source approaching the stationary receiver.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Doppler shift formula: \(f' = f \left(\frac{v + v_o}{v - v_s}\right)\) when observer and source approach each other.<br/>Beat frequency: \(f_{\text{beat}} = |f_2 - f_0|\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>In the first stage, the car approaches the stationary source, so the frequency received (and reflected) by the car is:<br/>\[f_1 = f_0 \left(\frac{v + v_c}{v}\right)\]<br/>In the second stage, the car acts as a source of frequency \(f_1\) approaching the stationary receiver, so the reflected frequency received at the source is:<br/>\[f_2 = f_1 \left(\frac{v}{v - v_c}\right) = f_0 \left(\frac{v + v_c}{v - v_c}\right)\]<br/>The beat frequency between the reflected signal \(f_2\) and the original signal \(f_0\) is:<br/>\[f_{\text{beat}} = f_2 - f_0 = f_0 \left(\frac{v + v_c}{v - v_c} - 1\right) = f_0 \left(\frac{2v_c}{v - v_c}\right)\]<br/>Substituting the given values:<br/>\[f_{\text{beat}} = 492 \times \frac{2 \times 2}{330 - 2} = 492 \times \frac{4}{328} = \frac{492}{82} = 6\text{ Hz}\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Using the small-speed approximation \(\Delta f \approx f_0 \frac{2v_c}{v} = 492 \times \frac{4}{330} \approx 5.96\text{ Hz}\), which confirms the exact value \(6\text{ Hz}\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:doppler-effect</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION2_Q12 - Blood volume estimation using radioactive iodine</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>\(^{131}\text{I}\) is an isotope of Iodine that \(\beta\) decays to an isotope of Xenon with a half-life of \(8\text{ days}\). A small amount of a serum labelled with \(^{131}\text{I}\) is injected into the blood of a person. The activity of the amount of \(^{131}\text{I}\) injected was \(2.4 \times 10^5\text{ Becquerel (Bq)}\). It is known that the injected serum will get distributed uniformly in the blood stream in less than half an hour. After \(11.5\text{ hours}\), \(2.5\text{ ml}\) of blood is drawn from the person's body, and gives an activity of \(115\text{ Bq}\). The total volume of blood in the person's body, in liters is approximately (you may use \(e^x \approx 1 + x\) for \(|x| \ll 1\) and \(\ln 2 \approx 0.7\)).</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>Half-life of \(^{131}\text{I}\): \(T_{1/2} = 8\text{ days} = 8 \times 24 = 192\text{ hours}\). Initial injected activity: \(A_0 = 2.4 \times 10^5\text{ Bq}\). Elapsed time: \(t = 11.5\text{ hours}\). Sample volume drawn: \(V_s = 2.5\text{ ml} = 2.5 \times 10^{-3}\text{ L}\), with sample activity \(A_s = 115\text{ Bq}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The radioactive isotope is uniformly distributed throughout the total blood volume \(V\) well before \(11.5\text{ hours}\), and biological elimination of iodine from the bloodstream is negligible over this interval.</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Radioactive decay law: \(A(t) = A_0 e^{-\lambda t}\), where \(\lambda = \frac{\ln 2}{T_{1/2}}\).<br/>Uniform concentration relation: \(\frac{A(t)}{V} = \frac{A_s}{V_s}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Calculate \(\lambda t\):<br/>\[\lambda t = \frac{\ln 2}{T_{1/2}} t = \frac{0.7}{192} \times 11.5 = \frac{8.05}{192} \approx 0.0419\]<br/>Since \(\lambda t \ll 1\), using \(e^{-\lambda t} \approx 1 - \lambda t\), the total activity remaining in the blood at \(t = 11.5\text{ hours}\) is:<br/>\[A(t) \approx A_0 (1 - \lambda t) = 2.4 \times 10^5 \left(1 - \frac{8.05}{192}\right) = 2.4 \times 10^5 - \frac{2.4 \times 10^5 \times 8.05}{192} = 2.4 \times 10^5 - 1.006 \times 10^4 \approx 2.3 \times 10^5\text{ Bq}\]<br/>By uniform distribution in total blood volume \(V\):<br/>\[V = V_s \cdot \frac{A(t)}{A_s} = 2.5 \times 10^{-3}\text{ L} \times \frac{2.3 \times 10^5}{115} = 2.5 \times 10^{-3} \times 2000 = 5\text{ L}\]</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>\(5\text{ L}\) is physiologically realistic for human total blood volume. Thus, the total volume of blood in the person's body is \(5\text{ liters}\).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:nuclear-physics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

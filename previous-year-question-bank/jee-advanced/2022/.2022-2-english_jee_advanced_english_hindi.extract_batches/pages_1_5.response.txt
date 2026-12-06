@@ -1,0 +1,561 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q01 - Greatest integer of trigonometric expression</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be real numbers such that \(-\frac{\pi}{4} &lt; \beta &lt; 0 &lt; \alpha &lt; \frac{\pi}{4}\). If \(\sin(\alpha + \beta) = \frac{1}{3}\) and \(\cos(\alpha - \beta) = \frac{2}{3}\), then the greatest integer less than or equal to \[\left( \frac{\sin \alpha}{\cos \beta} + \frac{\cos \beta}{\sin \alpha} + \frac{\cos \alpha}{\sin \beta} + \frac{\sin \beta}{\cos \alpha} \right)^2\] is ________.</p><hr/><p>मान लीजिए \(\alpha\) और \(\beta\) ऐसी वास्तविक संख्याएँ हैं कि \(-\frac{\pi}{4} &lt; \beta &lt; 0 &lt; \alpha &lt; \frac{\pi}{4}\)। यदि \(\sin(\alpha + \beta) = \frac{1}{3}\) और \(\cos(\alpha - \beta) = \frac{2}{3}\), तो \[\left( \frac{\sin \alpha}{\cos \beta} + \frac{\cos \beta}{\sin \alpha} + \frac{\cos \alpha}{\sin \beta} + \frac{\sin \beta}{\cos \alpha} \right)^2\] से कम या उसके बराबर महत्तम पूर्णांक ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(-\frac{\pi}{4} &lt; \beta &lt; 0 &lt; \alpha &lt; \frac{\pi}{4}\), \(\sin(\alpha + \beta) = \frac{1}{3}\), and \(\cos(\alpha - \beta) = \frac{2}{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 &lt; \alpha &lt; \frac{\pi}{4}\) and \(-\frac{\pi}{4} &lt; \beta &lt; 0\), we have \(-\frac{\pi}{4} &lt; \alpha + \beta &lt; \frac{\pi}{4}\) and \(0 &lt; \alpha - \beta &lt; \frac{\pi}{2}\). Thus \(\cos(\alpha + \beta) &gt; 0\) and \(\sin(\alpha - \beta) &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using trigonometric identities: \(\sin(\alpha + \beta) + \sin(\alpha - \beta) = 2\sin\alpha\cos\beta\), \(\sin(\alpha + \beta) - \sin(\alpha - \beta) = 2\cos\alpha\sin\beta\), \(\cos(\alpha - \beta) + \cos(\alpha + \beta) = 2\cos\alpha\cos\beta\), and \(\cos(\alpha - \beta) - \cos(\alpha + \beta) = 2\sin\alpha\sin\beta\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>First, \(\cos(\alpha + \beta) = \sqrt{1 - \frac{1}{9}} = \frac{2\sqrt{2}}{3}\) and \(\sin(\alpha - \beta) = \sqrt{1 - \frac{4}{9}} = \frac{\sqrt{5}}{3}\).<br/>Group the expression as \(E = \left(\frac{\sin\alpha}{\cos\beta} + \frac{\cos\alpha}{\sin\beta}\right) + \left(\frac{\cos\beta}{\sin\alpha} + \frac{\sin\beta}{\cos\alpha}\right)\).<br/>Simplifying each group:<br/>\[\frac{\sin\alpha\sin\beta + \cos\alpha\cos\beta}{\sin\beta\cos\beta} = \frac{\cos(\alpha - \beta)}{\sin\beta\cos\beta} = \frac{2\cos(\alpha - \beta)}{\sin(2\beta)}\]<br/>\[\frac{\cos\alpha\cos\beta + \sin\alpha\sin\beta}{\sin\alpha\cos\alpha} = \frac{\cos(\alpha - \beta)}{\sin\alpha\cos\alpha} = \frac{2\cos(\alpha - \beta)}{\sin(2\alpha)}\]<br/>Hence, \(E = 2\cos(\alpha - \beta)\left(\frac{1}{\sin(2\alpha)} + \frac{1}{\sin(2\beta)}\right) = 2\cos(\alpha - \beta)\frac{\sin(2\alpha) + \sin(2\beta)}{\sin(2\alpha)\sin(2\beta)}\).<br/>Using \(\sin(2\alpha) + \sin(2\beta) = 2\sin(\alpha + \beta)\cos(\alpha - \beta)\) and \(2\sin(2\alpha)\sin(2\beta) = \cos(2(\alpha - \beta)) - \cos(2(\alpha + \beta))\):<br/>We have \(\cos(2(\alpha - \beta)) = 2\cos^2(\alpha - \beta) - 1 = 2\left(\frac{4}{9}\right) - 1 = -\frac{1}{9}\), and \(\cos(2(\alpha + \beta)) = 1 - 2\sin^2(\alpha + \beta) = 1 - \frac{2}{9} = \frac{7}{9}\).<br/>Therefore, \(\sin(2\alpha)\sin(2\beta) = \frac{1}{2}\left(-\frac{1}{9} - \frac{7}{9}\right) = -\frac{4}{9}\).<br/>Substituting these values gives:<br/>\[E = \frac{4\cos^2(\alpha - \beta)\sin(\alpha + \beta)}{\sin(2\alpha)\sin(2\beta)} = \frac{4 \cdot \frac{4}{9} \cdot \frac{1}{3}}{-\frac{4}{9}} = -\frac{4}{3}.\]<br/>Squaring gives \(E^2 = \left(-\frac{4}{3}\right)^2 = \frac{16}{9}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(1 &lt; \frac{16}{9} &lt; 2\), the greatest integer less than or equal to \(\frac{16}{9}\) is \(1\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें दिया गया है कि \(-\frac{\pi}{4} &lt; \beta &lt; 0 &lt; \alpha &lt; \frac{\pi}{4}\), \(\sin(\alpha + \beta) = \frac{1}{3}\) और \(\cos(\alpha - \beta) = \frac{2}{3}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(0 &lt; \alpha &lt; \frac{\pi}{4}\) और \(-\frac{\pi}{4} &lt; \beta &lt; 0\), इसलिए \(-\frac{\pi}{4} &lt; \alpha + \beta &lt; \frac{\pi}{4}\) तथा \(0 &lt; \alpha - \beta &lt; \frac{\pi}{2}\)। अतः \(\cos(\alpha + \beta) &gt; 0\) और \(\sin(\alpha - \beta) &gt; 0\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>त्रिकोणमितीय सर्वसमिकाओं \(\sin(2\alpha) + \sin(2\beta) = 2\sin(\alpha + \beta)\cos(\alpha - \beta)\) तथा \(2\sin(2\alpha)\sin(2\beta) = \cos(2(\alpha - \beta)) - \cos(2(\alpha + \beta))\) का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>व्यंजक को \(E = \left(\frac{\sin\alpha}{\cos\beta} + \frac{\cos\alpha}{\sin\beta}\right) + \left(\frac{\cos\beta}{\sin\alpha} + \frac{\sin\beta}{\cos\alpha}\right)\) के रूप में लिखें।<br/>प्रत्येक भाग को सरल करने पर:<br/>\[\frac{\sin\alpha\sin\beta + \cos\alpha\cos\beta}{\sin\beta\cos\beta} = \frac{2\cos(\alpha - \beta)}{\sin(2\beta)}, \quad \frac{\cos\alpha\cos\beta + \sin\alpha\sin\beta}{\sin\alpha\cos\alpha} = \frac{2\cos(\alpha - \beta)}{\sin(2\alpha)}.\]<br/>अतः \(E = 2\cos(\alpha - \beta)\frac{\sin(2\alpha) + \sin(2\beta)}{\sin(2\alpha)\sin(2\beta)} = \frac{4\cos^2(\alpha - \beta)\sin(\alpha + \beta)}{\sin(2\alpha)\sin(2\beta)}\)।<br/>अब, \(\cos(2(\alpha - \beta)) = 2\left(\frac{2}{3}\right)^2 - 1 = -\frac{1}{9}\) और \(\cos(2(\alpha + \beta)) = 1 - 2\left(\frac{1}{3}\right)^2 = \frac{7}{9}\)।<br/>इसलिए \(\sin(2\alpha)\sin(2\beta) = \frac{1}{2}\left(-\frac{1}{9} - \frac{7}{9}\right) = -\frac{4}{9}\)।<br/>मान रखने पर:<br/>\[E = \frac{4 \cdot \frac{4}{9} \cdot \frac{1}{3}}{-\frac{4}{9}} = -\frac{4}{3}.\]<br/>वर्ग करने पर \(E^2 = \left(-\frac{4}{3}\right)^2 = \frac{16}{9}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(1 &lt; \frac{16}{9} &lt; 2\), इसलिए \(\frac{16}{9}\) से कम या उसके बराबर महत्तम पूर्णांक \(1\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q02 - Solution of first order differential equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \(y(x)\) is the solution of the differential equation \[x \, dy - (y^2 - 4y) \, dx = 0 \text{ for } x &gt; 0, \quad y(1) = 2,\] and the slope of the curve \(y = y(x)\) is never zero, then the value of \(10 y(\sqrt{2})\) is ________.</p><hr/><p>यदि \(y(x)\) अवकल समीकरण \[x \, dy - (y^2 - 4y) \, dx = 0, \quad x &gt; 0, \quad y(1) = 2\] का हल है, और वक्र \(y = y(x)\) की प्रवणता कभी शून्य नहीं होती है, तो \(10 y(\sqrt{2})\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The differential equation is \(x \, dy - (y^2 - 4y) \, dx = 0\) for \(x &gt; 0\) with initial condition \(y(1) = 2\), and \(\frac{dy}{dx} \neq 0\) everywhere.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\frac{dy}{dx} = \frac{y(y - 4)}{x} \neq 0\), we have \(y \neq 0\) and \(y \neq 4\). As \(y(1) = 2\) and \(y(x)\) is continuous, \(0 &lt; y(x) &lt; 4\) for all \(x &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Separating variables and using partial fractions: \(\frac{1}{y(y-4)} = \frac{1}{4}\left(\frac{1}{y-4} - \frac{1}{y}\right)\), and \(\int \frac{du}{u} = \ln|u| + C\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Separating variables:<br/>\[\frac{dy}{y(y - 4)} = \frac{dx}{x}\]<br/>Integrating both sides:<br/>\[\frac{1}{4} \int \left(\frac{1}{y - 4} - \frac{1}{y}\right) dy = \int \frac{dx}{x}\]<br/>\[\frac{1}{4} \ln\left|\frac{y - 4}{y}\right| = \ln x + C \implies \left|\frac{y - 4}{y}\right| = K x^4\]<br/>Since \(0 &lt; y &lt; 4\), \(\left|\frac{y - 4}{y}\right| = \frac{4 - y}{y}\). Using \(y(1) = 2\):<br/>\[\frac{4 - 2}{2} = K(1)^4 \implies K = 1.\]<br/>Thus, \(\frac{4 - y}{y} = x^4 \implies \frac{4}{y} - 1 = x^4 \implies y(x) = \frac{4}{1 + x^4}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Evaluating at \(x = \sqrt{2}\): \(y(\sqrt{2}) = \frac{4}{1 + (\sqrt{2})^4} = \frac{4}{1 + 4} = \frac{4}{5}\). Therefore, \(10 y(\sqrt{2}) = 10 \times \frac{4}{5} = 8\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अवकल समीकरण \(x \, dy - (y^2 - 4y) \, dx = 0\), \(x &gt; 0\) के लिए प्रारंभिक शर्त \(y(1) = 2\) के साथ दिया गया है, और \(\frac{dy}{dx} \neq 0\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\frac{dy}{dx} = \frac{y(y - 4)}{x} \neq 0\), इसलिए \(y \neq 0\) और \(y \neq 4\)। चूँकि \(y(1) = 2\), सभी \(x &gt; 0\) के लिए \(0 &lt; y(x) &lt; 4\) होगा।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>चरों को पृथक करके आंशिक भिन्नों का उपयोग करने पर: \(\frac{1}{y(y-4)} = \frac{1}{4}\left(\frac{1}{y-4} - \frac{1}{y}\right)\) तथा \(\int \frac{du}{u} = \ln|u| + C\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चरों को पृथक करने पर:<br/>\[\frac{dy}{y(y - 4)} = \frac{dx}{x}\]<br/>दोनों पक्षों का समाकलन करने पर:<br/>\[\frac{1}{4}\ln\left|\frac{y - 4}{y}\right| = \ln x + C \implies \left|\frac{y - 4}{y}\right| = K x^4.\]<br/>चूँकि \(0 &lt; y &lt; 4\), अतः \(\frac{4 - y}{y} = K x^4\)। शर्त \(y(1) = 2\) रखने पर:<br/>\[\frac{4 - 2}{2} = K(1)^4 \implies K = 1.\]<br/>इस प्रकार, \(\frac{4}{y} - 1 = x^4 \implies y(x) = \frac{4}{1 + x^4}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = \sqrt{2}\) पर, \(y(\sqrt{2}) = \frac{4}{1 + (\sqrt{2})^4} = \frac{4}{5}\)। अतः \(10 y(\sqrt{2}) = 10 \times \frac{4}{5} = 8\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>8</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q03 - Sum of definite integrals of inverse functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The greatest integer less than or equal to \[\int_1^2 \log_2(x^3 + 1) \, dx + \int_1^{\log_2 9} (2^x - 1)^{\frac{1}{3}} \, dx\] is ________.</p><hr/><p>\[\int_1^2 \log_2(x^3 + 1) \, dx + \int_1^{\log_2 9} (2^x - 1)^{\frac{1}{3}} \, dx\] से कम या उसके बराबर महत्तम पूर्णांक ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We need to find the greatest integer less than or equal to \(I = \int_1^2 \log_2(x^3 + 1) \, dx + \int_1^{\log_2 9} (2^x - 1)^{\frac{1}{3}} \, dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(f(x) = \log_2(x^3 + 1)\) for \(x \in [1, 2]\). Since \(f\) is strictly increasing and continuous, it is invertible on \([1, 2]\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For a continuous, strictly increasing function \(f : [a, b] \to [f(a), f(b)]\), the inverse integral identity states: \[\int_a^b f(x) \, dx + \int_{f(a)}^{f(b)} f^{-1}(y) \, dy = b f(b) - a f(a).\]</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Setting \(y = \log_2(x^3 + 1)\), we get \(2^y = x^3 + 1 \implies x = (2^y - 1)^{\frac{1}{3}}\), so \(f^{-1}(y) = (2^y - 1)^{\frac{1}{3}}\).<br/>At the endpoints: \(f(1) = \log_2(1^3 + 1) = \log_2 2 = 1\) and \(f(2) = \log_2(2^3 + 1) = \log_2 9\).<br/>Therefore, the given sum of integrals is exactly:<br/>\[I = \int_1^2 f(x) \, dx + \int_{f(1)}^{f(2)} f^{-1}(y) \, dy = 2 f(2) - 1 f(1) = 2\log_2 9 - 1.\]<br/>Since \(2\log_2 9 = \log_2 81\), we have \(6 = \log_2 64 &lt; \log_2 81 &lt; \log_2 128 = 7\).<br/>Hence \(5 &lt; \log_2 81 - 1 &lt; 6\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The greatest integer less than or equal to \(I\) is \(5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(I = \int_1^2 \log_2(x^3 + 1) \, dx + \int_1^{\log_2 9} (2^x - 1)^{\frac{1}{3}} \, dx\) से कम या उसके बराबर महत्तम पूर्णांक ज्ञात करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(x \in [1, 2]\) के लिए \(f(x) = \log_2(x^3 + 1)\) है। चूँकि \(f\) निरंतर वर्धमान और संतत है, यह \([1, 2]\) पर व्युत्क्रमणीय है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>संतत, निरंतर वर्धमान फलन \(f : [a, b] \to [f(a), f(b)]\) के लिए: \[\int_a^b f(x) \, dx + \int_{f(a)}^{f(b)} f^{-1}(y) \, dy = b f(b) - a f(a).\]</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(y = \log_2(x^3 + 1)\) रखने पर, \(x = (2^y - 1)^{\frac{1}{3}} = f^{-1}(y)\) प्राप्त होता है।<br/>सीमा बिंदुओं पर, \(f(1) = \log_2 2 = 1\) और \(f(2) = \log_2 9\) है।<br/>अतः दिया गया योग है:<br/>\[I = 2 f(2) - 1 f(1) = 2\log_2 9 - 1 = \log_2 81 - 1.\]<br/>चूँकि \(\log_2 64 = 6 &lt; \log_2 81 &lt; 7 = \log_2 128\), इसलिए \(5 &lt; \log_2 81 - 1 &lt; 6\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(I\) से कम या उसके बराबर महत्तम पूर्णांक \(5\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q04 - Product of positive real roots of logarithmic equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>The product of all positive real values of \(x\) satisfying the equation \[x^{(16(\log_5 x)^3 - 68 \log_5 x)} = 5^{-16}\] is ________.</p><hr/><p>समीकरण \[x^{(16(\log_5 x)^3 - 68 \log_5 x)} = 5^{-16}\] को संतुष्ट करने वाले \(x\) के सभी धनात्मक वास्तविक मानों का गुणनफल ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(x^{(16(\log_5 x)^3 - 68 \log_5 x)} = 5^{-16}\) with \(x &gt; 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t = \log_5 x\), so \(x = 5^t\) and \(t \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Taking \(\log_5\) on both sides and using \(\log_5(a^b) = b\log_5 a\), along with Vieta's formulas for the sum of roots of a polynomial equation.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Taking \(\log_5\) of both sides:<br/>\[(16 t^3 - 68 t) \cdot t = -16\]<br/>\[16 t^4 - 68 t^2 + 16 = 0 \implies 4 t^4 - 17 t^2 + 4 = 0\]<br/>Factoring the quadratic in \(t^2\):<br/>\[(4 t^2 - 1)(t^2 - 4) = 0 \implies t^2 = \frac{1}{4} \text{ or } t^2 = 4.\]<br/>Thus all four roots are real: \(t \in \left\{-\frac{1}{2}, \frac{1}{2}, -2, 2\right\}\).<br/>Their sum is \(\sum t = -\frac{1}{2} + \frac{1}{2} - 2 + 2 = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The product of the corresponding values of \(x = 5^t\) is \(\prod x = 5^{\sum t} = 5^0 = 1\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समीकरण \(x^{(16(\log_5 x)^3 - 68 \log_5 x)} = 5^{-16}\) दिया गया है, जहाँ \(x &gt; 0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(t = \log_5 x\), जिससे \(x = 5^t\) और \(t \in \mathbb{R}\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>दोनों पक्षों का आधार \(5\) पर लघुगणक (\(\log_5\)) लेने तथा बहुपद के मूलों के योग के सूत्र का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों पक्षों का \(\log_5\) लेने पर:<br/>\[(16 t^3 - 68 t) t = -16 \implies 4 t^4 - 17 t^2 + 4 = 0.\]<br/>गुणनखंड करने पर:<br/>\[(4 t^2 - 1)(t^2 - 4) = 0 \implies t = \pm \frac{1}{2}, \pm 2.\]<br/>सभी चारों मूल वास्तविक हैं और इनका योग \(\sum t = -\frac{1}{2} + \frac{1}{2} - 2 + 2 = 0\) है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(x = 5^t\) के सभी मानों का गुणनफल \(\prod x = 5^{\sum t} = 5^0 = 1\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q05 - Limit using Taylor series expansion</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>If \[\beta = \lim_{x \to 0} \frac{e^{x^3} - (1 - x^3)^{\frac{1}{3}} + \left((1 - x^2)^{\frac{1}{2}} - 1\right) \sin x}{x \sin^2 x},\] then the value of \(6\beta\) is ________.</p><hr/><p>यदि \[\beta = \lim_{x \to 0} \frac{e^{x^3} - (1 - x^3)^{\frac{1}{3}} + \left((1 - x^2)^{\frac{1}{2}} - 1\right) \sin x}{x \sin^2 x},\] तो \(6\beta\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\beta = \lim_{x \to 0} \frac{e^{x^3} - (1 - x^3)^{\frac{1}{3}} + \left((1 - x^2)^{\frac{1}{2}} - 1\right) \sin x}{x \sin^2 x}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>As \(x \to 0\), the denominator \(x \sin^2 x \sim x^3\), so we expand every term in the numerator up to \(O(x^3)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Standard Maclaurin expansions as \(u \to 0\): \(e^u = 1 + u + O(u^2)\), \((1 + u)^n = 1 + nu + O(u^2)\), and \(\sin x = x + O(x^3)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Expanding each term in the numerator:<br/>\(e^{x^3} = 1 + x^3 + O(x^6)\)<br/>\((1 - x^3)^{\frac{1}{3}} = 1 - \frac{1}{3} x^3 + O(x^6)\)<br/>\((1 - x^2)^{\frac{1}{2}} - 1 = \left(1 - \frac{1}{2} x^2 + O(x^4)\right) - 1 = -\frac{1}{2} x^2 + O(x^4)\)<br/>Multiplying by \(\sin x = x + O(x^3)\):<br/>\(\left((1 - x^2)^{\frac{1}{2}} - 1\right)\sin x = -\frac{1}{2} x^3 + O(x^5)\).<br/>Combining the numerator terms:<br/>\[\text{Numerator} = (1 + x^3) - \left(1 - \frac{1}{3} x^3\right) - \frac{1}{2} x^3 + O(x^5) = \left(1 + \frac{1}{3} - \frac{1}{2}\right) x^3 + O(x^5) = \frac{5}{6} x^3 + O(x^5).\]<br/>Dividing by \(x \sin^2 x = x^3 \left(\frac{\sin x}{x}\right)^2\):<br/>\[\beta = \lim_{x \to 0} \frac{\frac{5}{6} x^3 + O(x^5)}{x^3 \left(\frac{\sin x}{x}\right)^2} = \frac{5}{6}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(6\beta = 6 \times \frac{5}{6} = 5\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें दिया गया है कि \(\beta = \lim_{x \to 0} \frac{e^{x^3} - (1 - x^3)^{\frac{1}{3}} + \left((1 - x^2)^{\frac{1}{2}} - 1\right) \sin x}{x \sin^2 x}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(x \to 0\) पर हर \(x \sin^2 x \sim x^3\) है, हम अंश के प्रत्येक पद का प्रसार \(x^3\) की घात तक करेंगे।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>मानक प्रसार: \(e^u = 1 + u + O(u^2)\), \((1 + u)^n = 1 + nu + O(u^2)\), और \(\sin x = x + O(x^3)\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>अंश के पदों का प्रसार करने पर:<br/>\(e^{x^3} = 1 + x^3 + O(x^6)\)<br/>\((1 - x^3)^{\frac{1}{3}} = 1 - \frac{1}{3} x^3 + O(x^6)\)<br/>\(((1 - x^2)^{\frac{1}{2}} - 1)\sin x = \left(-\frac{1}{2} x^2 + O(x^4)\right)(x + O(x^3)) = -\frac{1}{2} x^3 + O(x^5)\).<br/>अतः अंश का मान \(\left(1 + \frac{1}{3} - \frac{1}{2}\right) x^3 + O(x^5) = \frac{5}{6} x^3 + O(x^5)\) है।<br/>\(x \sin^2 x\) से भाग देने और \(x \to 0\) लेने पर \(\beta = \frac{5}{6}\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(6\beta = 6 \times \frac{5}{6} = 5\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>5</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q06 - Singular matrix polynomial condition</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\beta\) be a real number. Consider the matrix \[A = \begin{pmatrix} \beta &amp; 0 &amp; 1 \\ 2 &amp; 1 &amp; -2 \\ 3 &amp; 1 &amp; -2 \end{pmatrix}.\] If \(A^7 - (\beta - 1)A^6 - \beta A^5\) is a singular matrix, then the value of \(9\beta\) is ________.</p><hr/><p>मान लीजिए \(\beta\) एक वास्तविक संख्या है। आव्यूह \[A = \begin{pmatrix} \beta &amp; 0 &amp; 1 \\ 2 &amp; 1 &amp; -2 \\ 3 &amp; 1 &amp; -2 \end{pmatrix}\] पर विचार कीजिए। यदि \(A^7 - (\beta - 1)A^6 - \beta A^5\) एक अव्युत्क्रमणीय आव्यूह है, तो \(9\beta\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We have \(A = \begin{pmatrix} \beta &amp; 0 &amp; 1 \\ 2 &amp; 1 &amp; -2 \\ 3 &amp; 1 &amp; -2 \end{pmatrix}\) and the matrix \(M = A^7 - (\beta - 1)A^6 - \beta A^5\) is singular, meaning \(\det(M) = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(I\) denote the \(3 \times 3\) identity matrix.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Factoring matrix polynomials and using the multiplicative property of determinants: \(\det(PQ) = \det(P)\det(Q)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Factoring \(M\):<br/>\[M = A^5\left(A^2 - (\beta - 1)A - \beta I\right) = A^5(A - \beta I)(A + I).\]<br/>Taking determinants:<br/>\[\det(M) = (\det A)^5 \det(A - \beta I) \det(A + I) = 0.\]<br/>Now compute each determinant:<br/>1) \(\det(A) = \beta(-2 + 2) - 0 + 1(2 - 3) = -1 \neq 0\).<br/>2) \(\det(A + I) = \begin{vmatrix} \beta + 1 &amp; 0 &amp; 1 \\ 2 &amp; 2 &amp; -2 \\ 3 &amp; 1 &amp; -1 \end{vmatrix} = (\beta + 1)(-2 + 2) + 1(2 - 6) = -4 \neq 0\).<br/>3) Since \(\det(A) \neq 0\) and \(\det(A + I) \neq 0\), we must have \(\det(A - \beta I) = 0\):<br/>\[\det(A - \beta I) = \begin{vmatrix} 0 &amp; 0 &amp; 1 \\ 2 &amp; 1 - \beta &amp; -2 \\ 3 &amp; 1 &amp; -2 - \beta \end{vmatrix} = 1\left(2 - 3(1 - \beta)\right) = 3\beta - 1 = 0.\]<br/>Thus \(\beta = \frac{1}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(9\beta = 9 \times \frac{1}{3} = 3\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>आव्यूह \(A = \begin{pmatrix} \beta &amp; 0 &amp; 1 \\ 2 &amp; 1 &amp; -2 \\ 3 &amp; 1 &amp; -2 \end{pmatrix}\) दिया गया है तथा \(M = A^7 - (\beta - 1)A^6 - \beta A^5\) अव्युत्क्रमणीय है, अर्थात \(\det(M) = 0\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(I\) एक \(3 \times 3\) तत्समक आव्यूह है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>आव्यूह बहुपद के गुणनखंड तथा सारणिक के गुणन नियम \(\det(PQ) = \det(P)\det(Q)\) का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>गुणनखंड करने पर \(M = A^5(A - \beta I)(A + I)\) प्राप्त होता है।<br/>सारणिक लेने पर \(\det(M) = (\det A)^5 \det(A - \beta I) \det(A + I) = 0\)।<br/>यहाँ \(\det(A) = 1(2 - 3) = -1 \neq 0\) और \(\det(A + I) = 1(2 - 6) = -4 \neq 0\)।<br/>अतः \(\det(A - \beta I) = 0\) होना चाहिए:<br/>\[\begin{vmatrix} 0 &amp; 0 &amp; 1 \\ 2 &amp; 1 - \beta &amp; -2 \\ 3 &amp; 1 &amp; -2 - \beta \end{vmatrix} = 2 - 3(1 - \beta) = 3\beta - 1 = 0 \implies \beta = \frac{1}{3}.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(9\beta = 9 \times \frac{1}{3} = 3\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>3</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q07 - Reflection property and focal distances of hyperbola</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the hyperbola \[\frac{x^2}{100} - \frac{y^2}{64} = 1\] with foci at \(S\) and \(S_1\), where \(S\) lies on the positive \(x\)-axis. Let \(P\) be a point on the hyperbola, in the first quadrant. Let \(\angle SPS_1 = \alpha\), with \(\alpha &lt; \frac{\pi}{2}\). The straight line passing through the point \(S\) and having the same slope as that of the tangent at \(P\) to the hyperbola, intersects the straight line \(S_1P\) at \(P_1\). Let \(\delta\) be the distance of \(P\) from the straight line \(SP_1\), and \(\beta = S_1P\). Then the greatest integer less than or equal to \(\frac{\beta\delta}{9} \sin \frac{\alpha}{2}\) is ________.</p><hr/><p>अतिपरवलय \[\frac{x^2}{100} - \frac{y^2}{64} = 1\] पर विचार कीजिए जिसकी नाभियाँ \(S\) और \(S_1\) हैं, जहाँ \(S\) धनात्मक \(x\)-अक्ष पर स्थित है। मान लीजिए \(P\) प्रथम चतुर्थांश में अतिपरवलय पर एक बिंदु है। मान लीजिए \(\angle SPS_1 = \alpha\), जहाँ \(\alpha &lt; \frac{\pi}{2}\) है। बिंदु \(S\) से गुजरने वाली तथा \(P\) पर अतिपरवलय की स्पर्श रेखा के समान प्रवणता वाली सरल रेखा, सरल रेखा \(S_1P\) को \(P_1\) पर प्रतिच्छेद करती है। मान लीजिए \(\delta\), सरल रेखा \(SP_1\) से बिंदु \(P\) की दूरी है, और \(\beta = S_1P\) है। तब \(\frac{\beta\delta}{9} \sin \frac{\alpha}{2}\) से कम या उसके बराबर महत्तम पूर्णांक ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For the hyperbola \(\frac{x^2}{100} - \frac{y^2}{64} = 1\), we have \(a^2 = 100\) (\(a = 10\)) and \(b^2 = 64\) (\(b = 8\)). The point \(P\) is in the first quadrant, \(\angle SPS_1 = \alpha\), \(\beta = S_1P\), and \(\delta\) is the perpendicular distance from \(P\) to the line through \(S\) parallel to the tangent at \(P\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(P\) is in the first quadrant and \(S = (ae, 0)\), \(S_1 = (-ae, 0)\), we have \(S_1P - SP = 2a\) and \(S_1S = 2ae\), where \(e^2 = 1 + \frac{b^2}{a^2}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1) Reflection property of the hyperbola: the tangent at \(P\) bisects the interior angle \(\angle S_1PS = \alpha\).<br/>2) Law of cosines in \(\triangle S_1PS\): \(S_1S^2 = S_1P^2 + SP^2 - 2(S_1P)(SP)\cos\alpha\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since the tangent at \(P\) bisects \(\angle S_1PS = \alpha\), the angle between \(PS\) and the tangent at \(P\) is \(\frac{\alpha}{2}\). Because the line \(SP_1\) is parallel to the tangent at \(P\), the alternate interior angle \(\angle PSP_1 = \frac{\alpha}{2}\).<br/>Therefore, the perpendicular distance \(\delta\) from \(P\) to the line \(SP_1\) is:<br/>\[\delta = SP \sin\frac{\alpha}{2}.\]<br/>Thus,<br/>\[\beta\delta \sin\frac{\alpha}{2} = (S_1P)(SP)\sin^2\frac{\alpha}{2}.\]<br/>From the law of cosines in \(\triangle S_1PS\):<br/>\[S_1S^2 = (S_1P - SP)^2 + 2(S_1P)(SP)(1 - \cos\alpha) = (S_1P - SP)^2 + 4(S_1P)(SP)\sin^2\frac{\alpha}{2}.\]<br/>Substituting \(S_1S = 2ae\) and \(S_1P - SP = 2a\):<br/>\[4a^2e^2 = 4a^2 + 4(S_1P)(SP)\sin^2\frac{\alpha}{2} \implies (S_1P)(SP)\sin^2\frac{\alpha}{2} = a^2(e^2 - 1) = b^2 = 64.\]<br/>Hence, \(\frac{\beta\delta}{9}\sin\frac{\alpha}{2} = \frac{64}{9} = 7.111\ldots\)</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The greatest integer less than or equal to \(\frac{64}{9}\) is \(7\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अतिपरवलय \(\frac{x^2}{100} - \frac{y^2}{64} = 1\) के लिए \(a^2 = 100\) और \(b^2 = 64\) है। प्रथम चतुर्थांश में स्थित बिंदु \(P\) के लिए \(\angle SPS_1 = \alpha\), \(\beta = S_1P\) तथा \(\delta\) रेखा \(SP_1\) से \(P\) की लंबवत दूरी है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(P\) प्रथम चतुर्थांश में है, \(S_1P - SP = 2a\) तथा नाभियों के बीच की दूरी \(S_1S = 2ae\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अतिपरवलय के परावर्तन गुण के अनुसार \(P\) पर स्पर्श रेखा \(\angle S_1PS = \alpha\) को समद्विभाजित करती है। \(\triangle S_1PS\) में कोज्या नियम से \(S_1S^2 = S_1P^2 + SP^2 - 2(S_1P)(SP)\cos\alpha\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(SP_1\), \(P\) पर स्पर्श रेखा के समानांतर है, एकांतर कोण \(\angle PSP_1 = \frac{\alpha}{2}\) होगा।<br/>अतः \(P\) से \(SP_1\) की लंबवत दूरी \(\delta = SP \sin\frac{\alpha}{2}\) है, जिससे:<br/>\[\beta\delta\sin\frac{\alpha}{2} = (S_1P)(SP)\sin^2\frac{\alpha}{2}.\]<br/>कोज्या नियम को पुनर्व्यवस्थित करने पर:<br/>\[S_1S^2 = (S_1P - SP)^2 + 4(S_1P)(SP)\sin^2\frac{\alpha}{2} \implies 4a^2e^2 = 4a^2 + 4(S_1P)(SP)\sin^2\frac{\alpha}{2}.\]<br/>इससे \((S_1P)(SP)\sin^2\frac{\alpha}{2} = a^2(e^2 - 1) = b^2 = 64\) प्राप्त होता है।<br/>अतः \(\frac{\beta\delta}{9}\sin\frac{\alpha}{2} = \frac{64}{9} = 7.111\ldots\)</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\frac{64}{9}\) से कम या उसके बराबर महत्तम पूर्णांक \(7\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>7</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION1_Q08 - Area bounded by minimum of two functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Consider the functions \(f, g : \mathbb{R} \to \mathbb{R}\) defined by \[f(x) = x^2 + \frac{5}{12} \qquad \text{and} \qquad g(x) = \begin{cases} 2\left(1 - \frac{4|x|}{3}\right), &amp; |x| \le \frac{3}{4}, \\ 0, &amp; |x| &gt; \frac{3}{4}. \end{cases}\] If \(\alpha\) is the area of the region \[\left\{(x, y) \in \mathbb{R} \times \mathbb{R} : |x| \le \frac{3}{4}, \ 0 \le y \le \min\{f(x), g(x)\}\right\},\] then the value of \(9\alpha\) is ________.</p><hr/><p>फलनों \(f, g : \mathbb{R} \to \mathbb{R}\) पर विचार कीजिए जो \[f(x) = x^2 + \frac{5}{12} \qquad \text{तथा} \qquad g(x) = \begin{cases} 2\left(1 - \frac{4|x|}{3}\right), &amp; |x| \le \frac{3}{4}, \\ 0, &amp; |x| &gt; \frac{3}{4} \end{cases}\] द्वारा परिभाषित हैं। यदि \(\alpha\) क्षेत्र \[\left\{(x, y) \in \mathbb{R} \times \mathbb{R} : |x| \le \frac{3}{4}, \ 0 \le y \le \min\{f(x), g(x)\}\right\}\] का क्षेत्रफल है, तो \(9\alpha\) का मान ________ है।</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f(x) = x^2 + \frac{5}{12}\) and \(g(x) = 2\left(1 - \frac{4|x|}{3}\right)\) for \(|x| \le \frac{3}{4}\). The area \(\alpha\) is \(\int_{-3/4}^{3/4} \min\{f(x), g(x)\} \, dx\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Both \(f(x)\) and \(g(x)\) are even functions, so the region is symmetric about the \(y\)-axis: \(\alpha = 2 \int_{0}^{3/4} \min\{f(x), g(x)\} \, dx\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>We find the intersection point of \(f(x)\) and \(g(x)\) on \(\left[0, \frac{3}{4}\right]\) and integrate piecewise.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>For \(x \in \left[0, \frac{3}{4}\right]\), setting \(f(x) = g(x)\):<br/>\[x^2 + \frac{5}{12} = 2 - \frac{8x}{3} \implies 12x^2 + 32x - 19 = 0 \implies (2x - 1)(6x + 19) = 0.\]<br/>Since \(x \ge 0\), the intersection occurs at \(x = \frac{1}{2}\).<br/>At \(x = 0\), \(f(0) = \frac{5}{12} &lt; 2 = g(0)\), so \(f(x) \le g(x)\) on \(\left[0, \frac{1}{2}\right]\).<br/>At \(x = \frac{3}{4}\), \(g\left(\frac{3}{4}\right) = 0 &lt; f\left(\frac{3}{4}\right)\), so \(g(x) \le f(x)\) on \(\left[\frac{1}{2}, \frac{3}{4}\right]\).<br/>Integrating piecewise:<br/>\[\int_0^{1/2} \left(x^2 + \frac{5}{12}\right) dx = \left[\frac{x^3}{3} + \frac{5}{12} x\right]_0^{1/2} = \frac{1}{24} + \frac{5}{24} = \frac{6}{24} = \frac{1}{4}.\]<br/>\[\int_{1/2}^{3/4} 2\left(1 - \frac{4x}{3}\right) dx = \left[2x - \frac{4x^2}{3}\right]_{1/2}^{3/4} = \left(\frac{3}{2} - \frac{3}{4}\right) - \left(1 - \frac{1}{3}\right) = \frac{3}{4} - \frac{2}{3} = \frac{1}{12}.\]<br/>Thus, \(\alpha = 2\left(\frac{1}{4} + \frac{1}{12}\right) = 2 \times \frac{1}{3} = \frac{2}{3}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(9\alpha = 9 \times \frac{2}{3} = 6\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>फलन \(f(x) = x^2 + \frac{5}{12}\) और \(|x| \le \frac{3}{4}\) के लिए \(g(x) = 2\left(1 - \frac{4|x|}{3}\right)\) दिए गए हैं। क्षेत्रफल \(\alpha = \int_{-3/4}^{3/4} \min\{f(x), g(x)\} \, dx\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(f(x)\) और \(g(x)\) दोनों सम फलन हैं, इसलिए \(\alpha = 2 \int_{0}^{3/4} \min\{f(x), g(x)\} \, dx\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>हम \(\left[0, \frac{3}{4}\right]\) में दोनों वक्रों का प्रतिच्छेद बिंदु ज्ञात करके खंडशः समाकलन करते हैं।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(x \in \left[0, \frac{3}{4}\right]\) के लिए \(f(x) = g(x)\) रखने पर:<br/>\[x^2 + \frac{5}{12} = 2 - \frac{8x}{3} \implies 12x^2 + 32x - 19 = 0 \implies (2x - 1)(6x + 19) = 0.\]<br/>अतः \(x \ge 0\) के लिए प्रतिच्छेद बिंदु \(x = \frac{1}{2}\) है।<br/>अंतराल \(\left[0, \frac{1}{2}\right]\) में \(f(x) \le g(x)\) तथा \(\left[\frac{1}{2}, \frac{3}{4}\right]\) में \(g(x) \le f(x)\) है।<br/>समाकलन करने पर:<br/>\[\int_0^{1/2} \left(x^2 + \frac{5}{12}\right) dx = \frac{1}{24} + \frac{5}{24} = \frac{1}{4},\]<br/>\[\int_{1/2}^{3/4} 2\left(1 - \frac{4x}{3}\right) dx = \frac{3}{4} - \frac{2}{3} = \frac{1}{12}.\]<br/>अतः \(\alpha = 2\left(\frac{1}{4} + \frac{1}{12}\right) = \frac{2}{3}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(9\alpha = 9 \times \frac{2}{3} = 6\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>6</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q09 - Sine rule in quadrilateral</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(PQRS\) be a quadrilateral in a plane, where \(QR = 1\), \(\angle PQR = \angle QRS = 70^{\circ}\), \(\angle PQS = 15^{\circ}\) and \(\angle PRS = 40^{\circ}\). If \(\angle RPS = \theta^{\circ}\), \(PQ = \alpha\) and \(PS = \beta\), then the interval(s) that contain(s) the value of \(4\alpha \beta \sin \theta^{\circ}\) is/are</p><hr/><p>मान लीजिए \(PQRS\) एक समतल में एक चतुर्भुज है, जहाँ \(QR = 1\), \(\angle PQR = \angle QRS = 70^{\circ}\), \(\angle PQS = 15^{\circ}\) और \(\angle PRS = 40^{\circ}\) हैं। यदि \(\angle RPS = \theta^{\circ}\), \(PQ = \alpha\) और \(PS = \beta\) हैं, तो वे अंतराल जिनमें \(4\alpha \beta \sin \theta^{\circ}\) का मान स्थित है/हैं</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In quadrilateral \(PQRS\): \(QR = 1\), \(\angle PQR = \angle QRS = 70^\circ\), \(\angle PQS = 15^\circ\), \(\angle PRS = 40^\circ\), \(\angle RPS = \theta^\circ\), \(PQ = \alpha\), and \(PS = \beta\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\angle PQS = 15^\circ &lt; \angle PQR = 70^\circ\) and \(\angle PRS = 40^\circ &lt; \angle QRS = 70^\circ\), the diagonals \(QS\) and \(PR\) intersect inside the convex quadrilateral \(PQRS\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The Law of Sines in triangles \(\triangle PQR\), \(\triangle QRS\), and \(\triangle PRS\), along with \(\sin(2A) = 2\sin A \cos A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1) In \(\triangle PQR\): \(\angle PQR = 70^\circ\) and \(\angle PRQ = \angle QRS - \angle PRS = 70^\circ - 40^\circ = 30^\circ\).<br/>Thus \(\angle QPR = 180^\circ - 70^\circ - 30^\circ = 80^\circ\).<br/>By the Law of Sines in \(\triangle PQR\):<br/>\[\frac{\alpha}{\sin 30^\circ} = \frac{QR}{\sin 80^\circ} \implies \alpha = \frac{\sin 30^\circ}{\sin 80^\circ} = \frac{1}{2\sin 80^\circ}.\]<br/>2) In \(\triangle QRS\): \(\angle SQR = \angle PQR - \angle PQS = 70^\circ - 15^\circ = 55^\circ\) and \(\angle QRS = 70^\circ\).<br/>Thus \(\angle QSR = 180^\circ - 55^\circ - 70^\circ = 55^\circ\).<br/>Since \(\angle SQR = \angle QSR = 55^\circ\), \(\triangle QRS\) is isosceles with \(RS = QR = 1\).<br/>3) In \(\triangle PRS\): \(\angle PRS = 40^\circ\) and \(\angle RPS = \theta^\circ\). By the Law of Sines:<br/>\[\frac{\beta}{\sin 40^\circ} = \frac{RS}{\sin\theta^\circ} \implies \beta \sin\theta^\circ = RS \sin 40^\circ = \sin 40^\circ.\]<br/>4) Combining these results:<br/>\[4\alpha\beta\sin\theta^\circ = 4 \cdot \frac{1}{2\sin 80^\circ} \cdot \sin 40^\circ = \frac{2\sin 40^\circ}{2\sin 40^\circ \cos 40^\circ} = \frac{1}{\cos 40^\circ} = \sec 40^\circ.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Since \(0^\circ &lt; 40^\circ &lt; 45^\circ\), we have \(\frac{1}{\sqrt{2}} &lt; \cos 40^\circ &lt; 1\), which implies \(1 &lt; \sec 40^\circ &lt; \sqrt{2} \approx 1.414\).<br/>Therefore, \(4\alpha\beta\sin\theta^\circ\) lies in both \((0, \sqrt{2})\) and \((1, 2)\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>चतुर्भुज \(PQRS\) में \(QR = 1\), \(\angle PQR = \angle QRS = 70^\circ\), \(\angle PQS = 15^\circ\), \(\angle PRS = 40^\circ\), \(\angle RPS = \theta^\circ\), \(PQ = \alpha\) और \(PS = \beta\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\angle PQS = 15^\circ &lt; 70^\circ\) और \(\angle PRS = 40^\circ &lt; 70^\circ\), यह एक उत्तल चतुर्भुज है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>त्रिभुजों \(\triangle PQR\), \(\triangle QRS\) और \(\triangle PRS\) में ज्या नियम (Sine rule) का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1) \(\triangle PQR\) में, \(\angle PRQ = 70^\circ - 40^\circ = 30^\circ\) और \(\angle QPR = 180^\circ - 70^\circ - 30^\circ = 80^\circ\)।<br/>ज्या नियम से: \(\alpha = \frac{QR \sin 30^\circ}{\sin 80^\circ} = \frac{1}{2\sin 80^\circ}\)।<br/>2) \(\triangle QRS\) में, \(\angle SQR = 70^\circ - 15^\circ = 55^\circ\) और \(\angle QSR = 180^\circ - 55^\circ - 70^\circ = 55^\circ\)।<br/>अतः \(RS = QR = 1\)।<br/>3) \(\triangle PRS\) में ज्या नियम से: \(\beta\sin\theta^\circ = RS\sin 40^\circ = \sin 40^\circ\)।<br/>4) मान रखने पर:<br/>\[4\alpha\beta\sin\theta^\circ = 4 \cdot \frac{1}{2\sin 80^\circ} \cdot \sin 40^\circ = \frac{2\sin 40^\circ}{2\sin 40^\circ \cos 40^\circ} = \frac{1}{\cos 40^\circ} = \sec 40^\circ.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>चूँकि \(\frac{1}{\sqrt{2}} &lt; \cos 40^\circ &lt; 1\), इसलिए \(1 &lt; \sec 40^\circ &lt; \sqrt{2}\)। अतः इसका मान \((0, \sqrt{2})\) और \((1, 2)\) दोनों अंतरालों में स्थित है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((0, \sqrt{2})\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\((1, 2)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((\sqrt{2}, 3)\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\((2\sqrt{2}, 3\sqrt{2})\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q10 - Extrema of exponential function with geometric series</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \[\alpha = \sum_{k=1}^{\infty} \sin^{2k} \left( \frac{\pi}{6} \right).\] Let \(g : [0, 1] \to \mathbb{R}\) be the function defined by \[g(x) = 2^{\alpha x} + 2^{\alpha(1-x)}.\] Then, which of the following statements is/are TRUE?</p><hr/><p>मान लीजिए \[\alpha = \sum_{k=1}^{\infty} \sin^{2k} \left( \frac{\pi}{6} \right)\] है। मान लीजिए \(g : [0, 1] \to \mathbb{R}\) एक फलन है जो \[g(x) = 2^{\alpha x} + 2^{\alpha(1-x)}\] द्वारा परिभाषित है। तब निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\alpha = \sum_{k=1}^{\infty} \sin^{2k}\left(\frac{\pi}{6}\right)\) and \(g(x) = 2^{\alpha x} + 2^{\alpha(1-x)}\) on \([0, 1]\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(0 &lt; \sin^2\left(\frac{\pi}{6}\right) = \frac{1}{4} &lt; 1\), the infinite geometric series converges.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Sum of an infinite geometric series \(\sum_{k=1}^\infty r^k = \frac{r}{1-r}\) for \(|r| &lt; 1\); AM-GM inequality \(a + b \ge 2\sqrt{ab}\) with equality iff \(a = b\); and convexity of \(a^x\) on a closed interval.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating \(\alpha\):<br/>\[\alpha = \sum_{k=1}^{\infty} \left(\frac{1}{4}\right)^k = \frac{1/4}{1 - 1/4} = \frac{1}{3}.\]<br/>Thus \(g(x) = 2^{x/3} + 2^{(1-x)/3}\) for \(x \in [0, 1]\).<br/>For the minimum value, by AM-GM:<br/>\[g(x) = 2^{x/3} + 2^{(1-x)/3} \ge 2\sqrt{2^{x/3} \cdot 2^{(1-x)/3}} = 2 \cdot 2^{1/6} = 2^{\frac{7}{6}}.\]<br/>Equality holds if and only if \(2^{x/3} = 2^{(1-x)/3} \iff x = \frac{1}{2}\). Thus the minimum value \(2^{\frac{7}{6}}\) is attained at a unique point \(x = \frac{1}{2}\).<br/>Furthermore, \(g''(x) = \left(\frac{\ln 2}{3}\right)^2 \left(2^{x/3} + 2^{(1-x)/3}\right) &gt; 0\), so \(g\) is strictly convex on \([0, 1]\). Its maximum is attained at the endpoints \(x = 0\) and \(x = 1\):<br/>\[g(0) = 2^0 + 2^{1/3} = 1 + 2^{\frac{1}{3}}, \quad g(1) = 2^{1/3} + 2^0 = 1 + 2^{\frac{1}{3}}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The minimum value of \(g(x)\) is \(2^{\frac{7}{6}}\) (attained uniquely at \(x = \frac{1}{2}\)), and the maximum value is \(1 + 2^{\frac{1}{3}}\) (attained at two points, \(x = 0\) and \(x = 1\)).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(\alpha = \sum_{k=1}^{\infty} \sin^{2k}\left(\frac{\pi}{6}\right)\) और \([0, 1]\) पर \(g(x) = 2^{\alpha x} + 2^{\alpha(1-x)}\) दिया गया है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\sin^2\left(\frac{\pi}{6}\right) = \frac{1}{4} &lt; 1\), अनंत गुणोत्तर श्रेणी अभिसारी है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अनंत गुणोत्तर श्रेणी का योग \(\frac{r}{1-r}\), समांतर माध्य-गुणोत्तर माध्य (AM-GM) असमिका, तथा उत्तल फलन के चरम मानों के गुणधर्म का उपयोग किया जाता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\alpha\) का मान:<br/>\[\alpha = \sum_{k=1}^{\infty} \left(\frac{1}{4}\right)^k = \frac{1/4}{1 - 1/4} = \frac{1}{3}.\]<br/>अतः \(g(x) = 2^{x/3} + 2^{(1-x)/3}\)।<br/>AM-GM असमिका से:<br/>\[g(x) \ge 2\sqrt{2^{x/3} \cdot 2^{(1-x)/3}} = 2 \cdot 2^{1/6} = 2^{\frac{7}{6}}.\]<br/>समानता केवल \(x = \frac{1}{2}\) पर प्राप्त होती है। अतः न्यूनतम मान \(2^{\frac{7}{6}}\) केवल एक बिंदु पर प्राप्त होता है।<br/>चूँकि \(g''(x) &gt; 0\) है, \(g\) एक निरंतर उत्तल फलन है, इसलिए इसका अधिकतम मान अंत्य बिंदुओं \(x = 0\) और \(x = 1\) पर प्राप्त होता है:<br/>\[g(0) = g(1) = 1 + 2^{\frac{1}{3}}.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(g(x)\) का न्यूनतम मान \(2^{\frac{7}{6}}\) है, अधिकतम मान \(1 + 2^{\frac{1}{3}}\) है, और यह अधिकतम मान एक से अधिक बिंदु (\(x=0, 1\)) पर प्राप्त होता है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The minimum value of \(g(x)\) is \(2^{\frac{7}{6}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The maximum value of \(g(x)\) is \(1 + 2^{\frac{1}{3}}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The function \(g(x)\) attains its maximum at more than one point</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The function \(g(x)\) attains its minimum at more than one point</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q11 - Possible modulus of complex number with integer parts</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\bar{z}\) denote the complex conjugate of a complex number \(z\). If \(z\) is a non-zero complex number for which both real and imaginary parts of \[(\bar{z})^2 + \frac{1}{z^2}\] are integers, then which of the following is/are possible value(s) of \(|z|\)?</p><hr/><p>मान लीजिए \(\bar{z}\) एक सम्मिश्र संख्या \(z\) के संयुग्मी को दर्शाता है। यदि \(z\) एक शून्येतर सम्मिश्र संख्या है जिसके लिए \[(\bar{z})^2 + \frac{1}{z^2}\] के वास्तविक और काल्पनिक दोनों भाग पूर्णांक हैं, तो निम्नलिखित में से \(|z|\) का/के कौन-सा/से संभावित मान है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(z \neq 0\) is a complex number such that \(w = (\bar{z})^2 + \frac{1}{z^2} = m + in\), where \(m, n \in \mathbb{Z}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Write \(z = r e^{i\theta}\) in polar form with \(r = |z| &gt; 0\) and \(\theta \in \mathbb{R}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using polar form: \(\bar{z} = r e^{-i\theta}\), so \((\bar{z})^2 = r^2 e^{-2i\theta}\) and \(\frac{1}{z^2} = \frac{1}{r^2} e^{-2i\theta}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>We have:<br/>\[w = \left(r^2 + \frac{1}{r^2}\right) e^{-2i\theta} = m + in.\]<br/>Taking the squared modulus of both sides:<br/>\[\left(r^2 + \frac{1}{r^2}\right)^2 = m^2 + n^2.\]<br/>Thus \(\left(r^2 + \frac{1}{r^2}\right)^2 = r^4 + \frac{1}{r^4} + 2\) must be an integer that can be expressed as the sum of two squares of integers \(m^2 + n^2 \ge 4\).<br/>Checking each candidate value of \(r\):<br/>1) For \(r = \left(\frac{43 + 3\sqrt{205}}{2}\right)^{\frac{1}{4}}\):<br/>\(r^4 = \frac{43 + 3\sqrt{205}}{2}\) and \(\frac{1}{r^4} = \frac{2}{43 + 3\sqrt{205}} = \frac{2(43 - 3\sqrt{205})}{1849 - 1845} = \frac{43 - 3\sqrt{205}}{2}\).<br/>Then \(r^4 + \frac{1}{r^4} + 2 = 43 + 2 = 45 = 6^2 + 3^2\), which is a sum of two integer squares (with \(m=6, n=3\) and suitable \(\theta\)).<br/>2) For \(r = \left(\frac{7 + \sqrt{33}}{4}\right)^{\frac{1}{4}}\): \(r^4 + \frac{1}{r^4} + 2 = \frac{7+\sqrt{33}}{4} + \frac{7-\sqrt{33}}{4} + 2 = \frac{7}{2} + 2 = \frac{11}{2} \notin \mathbb{Z}\).<br/>3) For \(r = \left(\frac{9 + \sqrt{65}}{4}\right)^{\frac{1}{4}}\): \(r^4 + \frac{1}{r^4} + 2 = \frac{9+\sqrt{65}}{4} + \frac{9-\sqrt{65}}{4} + 2 = \frac{9}{2} + 2 = \frac{13}{2} \notin \mathbb{Z}\).<br/>4) For \(r = \left(\frac{7 + \sqrt{13}}{6}\right)^{\frac{1}{4}}\): \(r^4 + \frac{1}{r^4} + 2 = \frac{7+\sqrt{13}}{6} + \frac{7-\sqrt{13}}{6} + 2 = \frac{7}{3} + 2 = \frac{13}{3} \notin \mathbb{Z}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Only \(|z| = \left(\frac{43 + 3\sqrt{205}}{2}\right)^{\frac{1}{4}}\) yields a valid sum of two integer squares.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(z \neq 0\) एक ऐसी सम्मिश्र संख्या है कि \(w = (\bar{z})^2 + \frac{1}{z^2} = m + in\), जहाँ \(m, n \in \mathbb{Z}\) हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>ध्रुवीय रूप में \(z = r e^{i\theta}\) लिखें, जहाँ \(r = |z| &gt; 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\bar{z} = r e^{-i\theta}\) का उपयोग करने पर \((\bar{z})^2 + \frac{1}{z^2} = \left(r^2 + \frac{1}{r^2}\right) e^{-2i\theta}\) प्राप्त होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>दोनों पक्षों के मापांक का वर्ग लेने पर:<br/>\[\left(r^2 + \frac{1}{r^2}\right)^2 = r^4 + \frac{1}{r^4} + 2 = m^2 + n^2.\]<br/>अतः \(r^4 + \frac{1}{r^4} + 2\) को दो पूर्णांकों के वर्गों के योग के रूप में व्यक्त किया जाना चाहिए।<br/>प्रत्येक संभावित मान की जाँच करने पर:<br/>1) \(r = \left(\frac{43 + 3\sqrt{205}}{2}\right)^{\frac{1}{4}}\) के लिए, \(\frac{1}{r^4} = \frac{43 - 3\sqrt{205}}{2}\), जिससे \(r^4 + \frac{1}{r^4} + 2 = 43 + 2 = 45 = 6^2 + 3^2\) प्राप्त होता है।<br/>2) \(r = \left(\frac{7 + \sqrt{33}}{4}\right)^{\frac{1}{4}}\) के लिए, \(r^4 + \frac{1}{r^4} + 2 = \frac{11}{2} \notin \mathbb{Z}\)।<br/>3) \(r = \left(\frac{9 + \sqrt{65}}{4}\right)^{\frac{1}{4}}\) के लिए, \(r^4 + \frac{1}{r^4} + 2 = \frac{13}{2} \notin \mathbb{Z}\)।<br/>4) \(r = \left(\frac{7 + \sqrt{13}}{6}\right)^{\frac{1}{4}}\) के लिए, \(r^4 + \frac{1}{r^4} + 2 = \frac{13}{3} \notin \mathbb{Z}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः केवल \(|z| = \left(\frac{43 + 3\sqrt{205}}{2}\right)^{\frac{1}{4}}\) ही संभव मान है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left( \frac{43+3\sqrt{205}}{2} \right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left( \frac{7+\sqrt{33}}{4} \right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left( \frac{9+\sqrt{65}}{4} \right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\left( \frac{7+\sqrt{13}}{6} \right)^{\frac{1}{4}}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q12 - Chain of tangent circles around a central circle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(G\) be a circle of radius \(R &gt; 0\). Let \(G_1, G_2, \ldots, G_n\) be \(n\) circles of equal radius \(r &gt; 0\). Suppose each of the \(n\) circles \(G_1, G_2, \ldots, G_n\) touches the circle \(G\) externally. Also, for \(i = 1, 2, \ldots, n - 1\), the circle \(G_i\) touches \(G_{i+1}\) externally, and \(G_n\) touches \(G_1\) externally. Then, which of the following statements is/are TRUE?</p><hr/><p>मान लीजिए \(G\) त्रिज्या \(R &gt; 0\) का एक वृत्त है। मान लीजिए \(G_1, G_2, \ldots, G_n\) समान त्रिज्या \(r &gt; 0\) के \(n\) वृत्त हैं। मान लीजिए कि \(n\) वृत्तों \(G_1, G_2, \ldots, G_n\) में से प्रत्येक वृत्त, वृत्त \(G\) को बाह्य रूप से स्पर्श करता है। साथ ही, \(i = 1, 2, \ldots, n - 1\) के लिए, वृत्त \(G_i\), \(G_{i+1}\) को बाह्य रूप से स्पर्श करता है, और \(G_n\), \(G_1\) को बाह्य रूप से स्पर्श करता है। तब, निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Circle \(G\) has radius \(R &gt; 0\). Circles \(G_1, \ldots, G_n\) each have radius \(r &gt; 0\), touch \(G\) externally, and form a closed ring of mutually externally tangent circles.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(O\) be the center of \(G\) and \(O_i\) be the center of \(G_i\). By symmetry, the centers \(O_1, \ldots, O_n\) form a regular \(n\)-gon centered at \(O\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>In \(\triangle O O_i O_{i+1}\), \(OO_i = OO_{i+1} = R + r\), \(O_i O_{i+1} = 2r\), and \(\angle O_i O O_{i+1} = \frac{2\pi}{n}\). Dropping the perpendicular from \(O\) to \(O_iO_{i+1}\) gives \((R + r)\sin\left(\frac{\pi}{n}\right) = r\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \((R + r)\sin\left(\frac{\pi}{n}\right) = r\), we get:<br/>\[\frac{R}{r} = \frac{1}{\sin\left(\frac{\pi}{n}\right)} - 1.\]<br/>Now check each value of \(n\):<br/>1) If \(n = 4\): \(\sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}\), so \(R = (\sqrt{2} - 1)r\). Thus the strict inequality \((\sqrt{2} - 1)r &lt; R\) is false.<br/>2) If \(n = 5\): \(\sin\frac{\pi}{5} = \sin 36^\circ &gt; \sin 30^\circ = \frac{1}{2}\), so \(\frac{1}{\sin(\pi/5)} &lt; 2 \implies \frac{R}{r} &lt; 1 \implies R &lt; r\). Thus \(r &lt; R\) is false.<br/>3) If \(n = 8\): \(\sin\frac{\pi}{8} &lt; \sin\frac{\pi}{4} = \frac{1}{\sqrt{2}}\), so \(\frac{R}{r} = \frac{1}{\sin(\pi/8)} - 1 &gt; \sqrt{2} - 1\). Thus \((\sqrt{2} - 1)r &lt; R\) is true.<br/>4) If \(n = 12\): \(\sin\frac{\pi}{12} = \sin 15^\circ = \frac{\sqrt{3} - 1}{2\sqrt{2}}\), so \(\frac{1}{\sin(\pi/12)} = \frac{2\sqrt{2}}{\sqrt{3} - 1} = \sqrt{2}(\sqrt{3} + 1)\).<br/>Hence \(R = \left(\sqrt{2}(\sqrt{3} + 1) - 1\right)r &lt; \sqrt{2}(\sqrt{3} + 1)r\), so \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\) is true.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The true statements are: if \(n = 8\), then \((\sqrt{2} - 1)r &lt; R\); and if \(n = 12\), then \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>वृत्त \(G\) की त्रिज्या \(R &gt; 0\) है और \(n\) वृत्तों \(G_1, \ldots, G_n\) में से प्रत्येक की त्रिज्या \(r &gt; 0\) है जो \(G\) तथा अपने पड़ोसी वृत्तों को बाह्य रूप से स्पर्श करते हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>मान लीजिए \(O\), \(G\) का केंद्र है और \(O_i\), \(G_i\) का केंद्र है। सममिति से \(O_1, \ldots, O_n\) एक सम \(n\)-भुज बनाते हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\triangle O O_i O_{i+1}\) में \(OO_i = R + r\), \(O_iO_{i+1} = 2r\), तथा \(\angle O_i O O_{i+1} = \frac{2\pi}{n}\), जिससे \((R + r)\sin\left(\frac{\pi}{n}\right) = r\) प्राप्त होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>सम्बन्ध \(\frac{R}{r} = \frac{1}{\sin(\pi/n)} - 1\) से प्रत्येक \(n\) की जाँच करने पर:<br/>1) \(n = 4\) के लिए: \(R = (\sqrt{2} - 1)r\), अतः \((\sqrt{2} - 1)r &lt; R\) असत्य है।<br/>2) \(n = 5\) के लिए: \(\sin 36^\circ &gt; \frac{1}{2} \implies R &lt; r\), अतः \(r &lt; R\) असत्य है।<br/>3) \(n = 8\) के लिए: \(\sin\frac{\pi}{8} &lt; \sin\frac{\pi}{4} \implies \frac{R}{r} &gt; \sqrt{2} - 1\), अतः \((\sqrt{2} - 1)r &lt; R\) सत्य है।<br/>4) \(n = 12\) के लिए: \(\sin 15^\circ = \frac{\sqrt{3} - 1}{2\sqrt{2}} \implies R = \left(\sqrt{2}(\sqrt{3} + 1) - 1\right)r &lt; \sqrt{2}(\sqrt{3} + 1)r\), अतः \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\) सत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>सत्य कथन हैं: यदि \(n = 8\), तो \((\sqrt{2} - 1)r &lt; R\); तथा यदि \(n = 12\), तो \(\sqrt{2}(\sqrt{3} + 1)r &gt; R\)।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If \(n = 4\), then \((\sqrt{2} - 1)r &lt; R\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If \(n = 5\), then \(r &lt; R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(n = 8\), then \((\sqrt{2} - 1)r &lt; R\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(n = 12\), then \(\sqrt{2} (\sqrt{3} + 1)r &gt; R\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2022_SECTION2_Q13 - Vector cross product matrix equation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(\hat{i}, \hat{j}\) and \(\hat{k}\) be the unit vectors along the three positive coordinate axes. Let \[\begin{array}{l} \vec{a} = 3\hat{i} + \hat{j} - \hat{k}, \\ \vec{b} = \hat{i} + b_2\hat{j} + b_3\hat{k}, \quad b_2, b_3 \in \mathbb{R}, \\ \vec{c} = c_1\hat{i} + c_2\hat{j} + c_3\hat{k}, \quad c_1, c_2, c_3 \in \mathbb{R} \end{array}\] be three vectors such that \(b_2b_3 &gt; 0\), \(\vec{a} \cdot \vec{b} = 0\) and \[\left( \begin{array}{ccc} 0 &amp; -c_3 &amp; c_2 \\ c_3 &amp; 0 &amp; -c_1 \\ -c_2 &amp; c_1 &amp; 0 \end{array} \right) \left( \begin{array}{c} 1 \\ b_2 \\ b_3 \end{array} \right) = \left( \begin{array}{c} 3 - c_1 \\ 1 - c_2 \\ -1 - c_3 \end{array} \right).\] Then, which of the following is/are TRUE?</p><hr/><p>मान लीजिए \(\hat{i}, \hat{j}\) और \(\hat{k}\) तीनों धनात्मक निर्देशांक अक्षों के अनुदिश इकाई सदिश हैं। मान लीजिए \[\begin{array}{l} \vec{a} = 3\hat{i} + \hat{j} - \hat{k}, \\ \vec{b} = \hat{i} + b_2\hat{j} + b_3\hat{k}, \quad b_2, b_3 \in \mathbb{R}, \\ \vec{c} = c_1\hat{i} + c_2\hat{j} + c_3\hat{k}, \quad c_1, c_2, c_3 \in \mathbb{R} \end{array}\] तीन ऐसे सदिश हैं कि \(b_2b_3 &gt; 0\), \(\vec{a} \cdot \vec{b} = 0\) और \[\left( \begin{array}{ccc} 0 &amp; -c_3 &amp; c_2 \\ c_3 &amp; 0 &amp; -c_1 \\ -c_2 &amp; c_1 &amp; 0 \end{array} \right) \left( \begin{array}{c} 1 \\ b_2 \\ b_3 \end{array} \right) = \left( \begin{array}{c} 3 - c_1 \\ 1 - c_2 \\ -1 - c_3 \end{array} \right)\] हैं। तब, निम्नलिखित में से कौन-सा/से सत्य है/हैं?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\vec{a} = (3, 1, -1)\), \(\vec{b} = (1, b_2, b_3)\), \(\vec{c} = (c_1, c_2, c_3)\), \(b_2 b_3 &gt; 0\), and \(\vec{a} \cdot \vec{b} = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The skew-symmetric matrix multiplication represents the cross product \(\vec{c} \times \vec{b}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1) Orthogonality of cross product: \((\vec{c} \times \vec{b}) \cdot \vec{b} = 0\) and \((\vec{c} \times \vec{b}) \cdot \vec{c} = 0\).<br/>2) When \(\vec{b} \cdot \vec{c} = 0\), \(|\vec{c} \times \vec{b}| = |\vec{c}||\vec{b}|\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Rewriting the matrix equation as a vector equation:<br/>\[\vec{c} \times \vec{b} = \vec{a} - \vec{c}.\]<br/>1) Taking the dot product with \(\vec{b}\):<br/>\[(\vec{c} \times \vec{b}) \cdot \vec{b} = \vec{a} \cdot \vec{b} - \vec{c} \cdot \vec{b} \implies 0 = 0 - \vec{b} \cdot \vec{c} \implies \vec{b} \cdot \vec{c} = 0.\]<br/>2) Taking the dot product with \(\vec{c}\):<br/>\[(\vec{c} \times \vec{b}) \cdot \vec{c} = \vec{a} \cdot \vec{c} - |\vec{c}|^2 \implies \vec{a} \cdot \vec{c} = |\vec{c}|^2.\]<br/>Note that \(\vec{c} \neq \vec{0}\) (otherwise \(\vec{0} = \vec{a}\), impossible), so \(\vec{a} \cdot \vec{c} = |\vec{c}|^2 &gt; 0 \neq 0\).<br/>3) From \(\vec{a} \cdot \vec{b} = 0\), we have \(3 + b_2 - b_3 = 0 \implies b_3 = b_2 + 3\).<br/>Since \(b_2 b_3 &gt; 0\), \(b_2(b_2 + 3) &gt; 0\), which means \(b_2 &gt; 0\) or \(b_2 &lt; -3\).<br/>Then:<br/>\[|\vec{b}|^2 = 1 + b_2^2 + b_3^2 = 1 + b_2^2 + (b_2 + 3)^2 = 2b_2(b_2 + 3) + 10 &gt; 10 \implies |\vec{b}| &gt; \sqrt{10}.\]<br/>4) From \(\vec{c} \times \vec{b} + \vec{c} = \vec{a}\), since \((\vec{c} \times \vec{b}) \perp \vec{c}\) and \(\vec{b} \perp \vec{c}\):<br/>\[|\vec{c} \times \vec{b}|^2 + |\vec{c}|^2 = |\vec{a}|^2 \implies |\vec{c}|^2 |\vec{b}|^2 + |\vec{c}|^2 = 3^2 + 1^2 + (-1)^2 = 11.\]<br/>Thus \(|\vec{c}|^2 = \frac{11}{|\vec{b}|^2 + 1} &lt; \frac{11}{11} = 1 &lt; 11\), so \(|\vec{c}| \le \sqrt{11}\) holds.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, \(\vec{b} \cdot \vec{c} = 0\), \(|\vec{b}| &gt; \sqrt{10}\), and \(|\vec{c}| \le \sqrt{11}\) are true.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\vec{a} = (3, 1, -1)\), \(\vec{b} = (1, b_2, b_3)\), \(\vec{c} = (c_1, c_2, c_3)\), \(b_2 b_3 &gt; 0\), तथा \(\vec{a} \cdot \vec{b} = 0\) दिए गए हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>दिया गया विषम-सममित आव्यूह गुणन सदिश गुणनफल \(\vec{c} \times \vec{b}\) को दर्शाता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>सदिश गुणनफल लंबवत होता है: \((\vec{c} \times \vec{b}) \cdot \vec{b} = 0\) और \((\vec{c} \times \vec{b}) \cdot \vec{c} = 0\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>आव्यूह समीकरण को सदिश रूप में लिखने पर \(\vec{c} \times \vec{b} = \vec{a} - \vec{c}\) प्राप्त होता है।<br/>1) \(\vec{b}\) के साथ अदिश गुणन लेने पर: \(0 = \vec{a} \cdot \vec{b} - \vec{b} \cdot \vec{c} \implies \vec{b} \cdot \vec{c} = 0\)।<br/>2) \(\vec{c}\) के साथ अदिश गुणन लेने पर: \(\vec{a} \cdot \vec{c} = |\vec{c}|^2 &gt; 0\) (चूँकि \(\vec{c} \neq \vec{0}\)), अतः \(\vec{a} \cdot \vec{c} = 0\) असत्य है।<br/>3) \(\vec{a} \cdot \vec{b} = 0 \implies b_3 = b_2 + 3\)। चूँकि \(b_2(b_2 + 3) &gt; 0\), इसलिए:<br/>\[|\vec{b}|^2 = 1 + b_2^2 + (b_2 + 3)^2 = 2b_2(b_2 + 3) + 10 &gt; 10 \implies |\vec{b}| &gt; \sqrt{10}.\]<br/>4) चूँकि \((\vec{c} \times \vec{b}) \perp \vec{c}\) और \(\vec{b} \perp \vec{c}\), अतः:<br/>\[|\vec{c}|^2(|\vec{b}|^2 + 1) = |\vec{a}|^2 = 11 \implies |\vec{c}|^2 = \frac{11}{|\vec{b}|^2 + 1} &lt; 1 &lt; 11 \implies |\vec{c}| \le \sqrt{11}.\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः \(\vec{b} \cdot \vec{c} = 0\), \(|\vec{b}| &gt; \sqrt{10}\), तथा \(|\vec{c}| \le \sqrt{11}\) सत्य हैं।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(\vec{a} \cdot \vec{c} = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(\vec{b} \cdot \vec{c} = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\vec{b}| &gt; \sqrt{10}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(|\vec{c}| \leq \sqrt{11}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2022</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

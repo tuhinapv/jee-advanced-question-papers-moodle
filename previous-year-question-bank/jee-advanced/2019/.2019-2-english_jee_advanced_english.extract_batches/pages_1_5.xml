@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q01 - Falling uniform rod rotating without slipping</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A thin and uniform rod of mass \(M\) and length \(L\) is held vertical on a floor with large friction. The rod is released from rest so that it falls by rotating about its contact-point with the floor without slipping. Which of the following statement(s) is/are correct, when the rod makes an angle \(60^\circ\) with vertical?</p><p>[\(g\) is the acceleration due to gravity]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A thin uniform rod of mass \(M\) and length \(L\) is initially vertical and at rest on a rough floor. It falls by rotating about its bottom contact point without slipping. We need to evaluate the angular speed, angular acceleration, radial acceleration of the center of mass, and the normal reaction force from the floor when the rod makes an angle \(\theta = 60^\circ\) with the vertical.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The rod is rigid and uniform, so its center of mass is at a distance \(r = \frac{L}{2}\) from the contact point. Because there is no slipping, the contact point acts as a stationary pivot, and static friction does no work. Gravitational potential energy is measured relative to the floor, and downward vertical acceleration is taken as positive when finding the normal force.</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Moment of inertia of a uniform rod about one end: \(I = \frac{1}{3}ML^2\).<br/>2. Conservation of mechanical energy: \(\Delta K + \Delta U = 0\), where \(K = \frac{1}{2}I\omega^2\).<br/>3. Torque equation about the pivot: \(\tau = I\alpha = Mg\frac{L}{2}\sin\theta\).<br/>4. Radial and tangential accelerations of the center of mass: \(a_r = \omega^2 \frac{L}{2}\) and \(a_t = \alpha \frac{L}{2}\).<br/>5. Vertical equation of motion for the center of mass: \(Mg - N = M a_y\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>When the rod turns through \(\theta = 60^\circ\) from the vertical, the center of mass descends by a vertical height:<br/>\[\Delta h = \frac{L}{2}(1 - \cos 60^\circ) = \frac{L}{2}\left(1 - \frac{1}{2}\right) = \frac{L}{4}\]<br/>Applying conservation of mechanical energy:<br/>\[\frac{1}{2}\left(\frac{1}{3}ML^2\right)\omega^2 = Mg\left(\frac{L}{4}\right) \implies \omega^2 = \frac{3g}{2L} \implies \omega = \sqrt{\frac{3g}{2L}}\]<br/>Next, the gravitational torque about the contact point is \(\tau = Mg\frac{L}{2}\sin 60^\circ\). Using \(\tau = I\alpha\):<br/>\[\left(\frac{1}{3}ML^2\right)\alpha = Mg\frac{L}{2}\left(\frac{\sqrt{3}}{2}\right) \implies \alpha = \frac{3\sqrt{3}g}{4L}\]<br/>The radial acceleration of the center of mass is directed toward the pivot:<br/>\[a_r = \omega^2 \left(\frac{L}{2}\right) = \left(\frac{3g}{2L}\right)\left(\frac{L}{2}\right) = \frac{3g}{4}\]<br/>The tangential acceleration of the center of mass is perpendicular to the rod:<br/>\[a_t = \alpha \left(\frac{L}{2}\right) = \left(\frac{3\sqrt{3}g}{4L}\right)\left(\frac{L}{2}\right) = \frac{3\sqrt{3}g}{8}\]<br/>Resolving \(a_r\) and \(a_t\) along the downward vertical direction:<br/>\[a_y = a_r \cos 60^\circ + a_t \sin 60^\circ = \left(\frac{3g}{4}\right)\left(\frac{1}{2}\right) + \left(\frac{3\sqrt{3}g}{8}\right)\left(\frac{\sqrt{3}}{2}\right) = \frac{3g}{8} + \frac{9g}{16} = \frac{15g}{16}\]<br/>From the vertical equation of motion \(Mg - N = Ma_y\):<br/>\[N = Mg - M\left(\frac{15g}{16}\right) = \frac{Mg}{16}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>All expressions have the correct dimensions: \(\omega\) has units of \(\text{s}^{-1}\), \(\alpha\) has units of \(\text{s}^{-2}\), \(a_r\) has units of \(\text{m/s}^2\), and \(N\) is positive and less than \(Mg\). Thus, at \(60^\circ\) with the vertical, the angular speed is \(\sqrt{\frac{3g}{2L}}\), the radial acceleration of the center of mass is \(\frac{3g}{4}\), and the normal reaction force from the floor is \(\frac{Mg}{16}\) (whereas the angular acceleration is \(\frac{3\sqrt{3}g}{4L}\), not \(\frac{2g}{L}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The angular speed of the rod will be \(\sqrt{\frac{3g}{2L}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The angular acceleration of the rod will be \(\frac{2g}{L}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The radial acceleration of the rod's center of mass will be \(\frac{3g}{4}\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The normal reaction force from the floor on the rod will be \(\frac{Mg}{16}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:rotational-dynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q02 - Block attached to spring and pulley system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A block of mass \(2M\) is attached to a massless spring with spring-constant \(k\). This block is connected to two other blocks of masses \(M\) and \(2M\) using two massless pulleys and strings. The accelerations of the blocks are \(a_1, a_2\) and \(a_3\) as shown in the figure. The system is released from rest with the spring in its unstretched state. The maximum extension of the spring is \(x_0\). Which of the following option(s) is/are correct?</p><p>[\(g\) is the acceleration due to gravity. Neglect friction]</p><p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Spring-mass-pulley system" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A block of mass \(2M\) rests on a smooth horizontal surface, attached to a spring of spring constant \(k\) on one side and a string passing over a fixed pulley to a movable massless pulley on the other side. Hanging over the movable pulley are two blocks of masses \(M\) and \(2M\). The system starts from rest with the spring unstretched (\(x = 0\)). The accelerations are \(a_1\) (rightward for the horizontal block \(2M\)), \(a_2\) (downward for the hanging block \(M\)), and \(a_3\) (downward for the hanging block \(2M\)).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Strings are inextensible and massless, and pulleys are massless and frictionless. Rightward displacement \(x\) of the horizontal block equals the downward displacement of the movable pulley. Let \(T\) be the tension in the string passing over the movable pulley; then the tension in the string attached to the horizontal block is \(2T\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. String constraint for a movable pulley: \((x_2 - x_1) + (x_3 - x_1) = 0 \implies a_2 + a_3 = 2a_1\).<br/>2. Newton's second law for each block.<br/>3. Simple harmonic motion (SHM) equation: \(a_1 = -\omega^2 (x - x_{\text{eq}})\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>From the string constraint \(a_2 + a_3 = 2a_1\), rearranging gives:<br/>\[a_2 - a_1 = a_1 - a_3\]<br/>Writing Newton's second law for the three blocks at instantaneous spring extension \(x\):<br/>\[2T - kx = 2Ma_1\]<br/>\[Mg - T = Ma_2 \implies a_2 = g - \frac{T}{M}\]<br/>\[2Mg - T = 2Ma_3 \implies a_3 = g - \frac{T}{2M}\]<br/>Substituting \(a_2\) and \(a_3\) into \(a_2 + a_3 = 2a_1\):<br/>\[2a_1 = 2g - \frac{3T}{2M} \implies T = \frac{4M}{3}(g - a_1)\]<br/>Substituting \(2T = \frac{8M}{3}(g - a_1)\) into the horizontal block's equation:<br/>\[\frac{8M}{3}(g - a_1) - kx = 2Ma_1 \implies \frac{8}{3}Mg - kx = \frac{14M}{3}a_1\]<br/>\[a_1 = \frac{4g}{7} - \frac{3k}{14M}x = -\frac{3k}{14M}\left(x - \frac{8Mg}{3k}\right)\]<br/>This is SHM with equilibrium extension \(x_{\text{eq}} = \frac{8Mg}{3k}\) and angular frequency \(\omega = \sqrt{\frac{3k}{14M}}\). Since the horizontal block starts from rest at \(x = 0\), its maximum extension is:<br/>\[x_0 = 2x_{\text{eq}} = \frac{16Mg}{3k}\]<br/>At \(x = \frac{x_0}{2} = x_{\text{eq}}\), the speed of the horizontal block is maximum:<br/>\[v_1 = \omega x_{\text{eq}} = \sqrt{\frac{3k}{14M}} \cdot \frac{8Mg}{3k} = 4g\sqrt{\frac{2M}{21k}}\]<br/>At \(x = \frac{x_0}{4} = \frac{4Mg}{3k}\), the magnitude of acceleration \(a_1\) is:<br/>\[a_1 = \frac{4g}{7} - \frac{3k}{14M}\left(\frac{4Mg}{3k}\right) = \frac{4g}{7} - \frac{2g}{7} = \frac{2g}{7}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Checking the units, \(x_0 = \frac{16Mg}{3k}\) has dimensions of length, \(v_1\) has dimensions of speed, and \(a_1\) has dimensions of acceleration. Only the kinematic constraint relation \(a_2 - a_1 = a_1 - a_3\) holds true among the given statements, whereas the maximum extension is \(\frac{16Mg}{3k}\), the speed at \(\frac{x_0}{2}\) is \(4g\sqrt{\frac{2M}{21k}}\), and the acceleration at \(\frac{x_0}{4}\) is \(\frac{2g}{7}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(x_0 = \frac{4Mg}{k}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>When spring achieves an extension of \(\frac{x_0}{2}\) for the first time, the speed of the block connected to the spring is \(3g\sqrt{\frac{M}{5k}}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>At an extension of \(\frac{x_0}{4}\) of the spring, the magnitude of acceleration of the block connected to the spring is \(\frac{3g}{10}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_2 - a_1 = a_1 - a_3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:laws-of-motion-and-shm</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:heavy</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q03 - Particle colliding elastically with movable piston</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A small particle of mass \(m\) moving inside a heavy, hollow and straight tube along the tube axis undergoes elastic collision at two ends. The tube has no friction and it is closed at one end by a flat surface while the other end is fitted with a heavy movable flat piston as shown in figure. When the distance of the piston from closed end is \(L = L_0\) the particle speed is \(v = v_0\). The piston is moved inward at a very low speed \(V\) such that \(V \ll \frac{dL}{L} v_0\), where \(dL\) is the infinitesimal displacement of the piston. Which of the following statement(s) is/are correct?</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Particle moving inside a tube with a movable piston" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>A small particle of mass \(m\) bounces elastically back and forth along a frictionless tube of instantaneous length \(L\) between a fixed closed end and a heavy movable piston moving inward with speed \(V\). Initially, at \(L = L_0\), the particle speed is \(v = v_0\). Also, \(V \ll \frac{dL}{L}v_0\), ensuring many collisions occur during an infinitesimal displacement \(dL\) of the piston.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since the piston is heavy, its mass is treated as infinite compared to \(m\), so its speed \(V\) remains unchanged after each elastic collision. Because \(V \ll v\), the distance traveled by the particle between successive collisions with the piston is approximately \(2L\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Elastic collision with a massive moving wall: relative speed of approach equals relative speed of separation.<br/>2. Collision frequency with the piston: \(f = \frac{1}{\Delta t}\), where \(\Delta t \approx \frac{2L}{v}\).<br/>3. Kinetic energy: \(K = \frac{1}{2}mv^2\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>First, between two consecutive collisions with the piston, the particle travels from the piston to the fixed end and back, covering a distance \(2L\) in time \(\Delta t = \frac{2L}{v}\). Thus, the rate at which the particle strikes the piston is:<br/>\[f = \frac{v}{2L}\]<br/>Second, in the reference frame of the piston moving inward at speed \(V\), the particle approaches with speed \(v + V\). Since the collision is elastic and the piston is infinitely massive, the particle rebounds with speed \(v + V\) relative to the piston. Transforming back to the laboratory frame, the particle's speed after collision is:<br/>\[v' = (v + V) + V = v + 2V\]<br/>Thus, the speed increases by \(2V\) after each collision with the piston.<br/>Third, as the piston moves inward by \(dL\), the time elapsed is \(dt = \frac{dL}{V}\). The number of collisions with the piston in this time is:<br/>\[dN = f \, dt = \left(\frac{v}{2L}\right)\left(\frac{dL}{V}\right)\]<br/>Therefore, the total increase in the particle's speed is:<br/>\[dv = (2V) \, dN = 2V \left(\frac{v}{2L}\right)\left(\frac{dL}{V}\right) = v\frac{dL}{L}\]<br/>Fourth, since \(dL\) is the inward displacement, the change in tube length is \(dL_{\text{tube}} = -dL\). Integrating:<br/>\[\frac{dv}{v} = -\frac{dL_{\text{tube}}}{L_{\text{tube}}} \implies v L_{\text{tube}} = v_0 L_0\]<br/>When the piston moves inward from \(L_0\) to \(\frac{1}{2}L_0\), the particle speed doubles to \(v = 2v_0\). Consequently, the kinetic energy becomes:<br/>\[K = \frac{1}{2}m(2v_0)^2 = 4\left(\frac{1}{2}mv_0^2\right)\]<br/>which is an increase by a factor of \(4\).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that \(vL = \text{constant}\) corresponds to the adiabatic invariant for a 1D gas undergoing quasi-static adiabatic compression. Hence, after each collision with the piston the particle speed increases by \(2V\), and the particle's kinetic energy increases by a factor of \(4\) when the length is halved from \(L_0\) to \(\frac{1}{2}L_0\) (whereas the striking rate is \(\frac{v}{2L}\) and the speed increase for displacement \(dL\) is \(v\frac{dL}{L}\)).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The rate at which the particle strikes the piston is \(\frac{v}{L}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>After each collision with the piston, the particle speed increases by \(2V\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>If the piston moves inward by \(dL\), the particle speed increases by \(2v\frac{dL}{L}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The particle's kinetic energy increases by a factor of \(4\) when the piston is moved inward from \(L_0\) to \(\frac{1}{2} L_0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:collisions-and-kinetic-theory</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q04 - Electric dipole in uniform electric field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>An electric dipole with dipole moment \(\frac{p_0}{\sqrt{2}}(\hat{i} + \hat{j})\) is held fixed at the origin \(O\) in the presence of an uniform electric field of magnitude \(E_0\). If the potential is constant on a circle of radius \(R\) centered at the origin as shown in figure, then the correct statement(s) is/are: (\(\epsilon_0\) is permittivity of free space. \(R \gg\) dipole size)</p><p><img src="@@PLUGINFILE@@/img-2.jpeg" alt="Electric dipole at origin with circle of radius R" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An electric dipole of moment \(\vec{p} = \frac{p_0}{\sqrt{2}}(\hat{i} + \hat{j})\) is fixed at the origin \(O\) in a uniform electric field \(\vec{E}_{\text{ext}}\) of magnitude \(E_0\). The electrostatic potential is constant everywhere on a circle of radius \(R\) centered at \(O\) in the \(xy\)-plane, with \(R \gg\) dipole size. Point \(A\) lies on the circle along the direction of \(\vec{p}\) (at \(45^\circ\) to the \(+x\) and \(+y\) axes), and point \(B\) lies on the circle perpendicular to \(\vec{p}\) (in the second quadrant at \(45^\circ\) to the \(+y\) axis).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(R\) is much larger than the dipole size, the far-field dipole potential and field expressions apply. The reference potential at the origin due to the uniform field is taken as \(V_0\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Potential due to a dipole at \(\vec{r}\): \(V_{\text{dipole}}(\vec{r}) = \frac{\vec{p} \cdot \vec{r}}{4\pi\epsilon_0 r^3}\).<br/>2. Potential due to a uniform electric field: \(V_{\text{ext}}(\vec{r}) = V_0 - \vec{E}_{\text{ext}} \cdot \vec{r}\).<br/>3. Electric field due to a dipole: \(\vec{E}_{\text{dipole}}(\vec{r}) = \frac{1}{4\pi\epsilon_0 r^3}\left[3(\vec{p}\cdot\hat{r})\hat{r} - \vec{p}\right]\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>The total potential at any point \(\vec{r}\) on the circle of radius \(R\) in the \(xy\)-plane is:<br/>\[V(\vec{r}) = V_0 + \left(\frac{\vec{p}}{4\pi\epsilon_0 R^3} - \vec{E}_{\text{ext}}\right) \cdot \vec{r}\]<br/>For \(V(\vec{r})\) to be constant for all \(\vec{r}\) on the circle, the net coefficient of \(\vec{r}\) in the \(xy\)-plane must vanish, which requires:<br/>\[\vec{E}_{\text{ext}} = \frac{\vec{p}}{4\pi\epsilon_0 R^3}\]<br/>Taking magnitudes on both sides:<br/>\[E_0 = \frac{p_0}{4\pi\epsilon_0 R^3} \implies R = \left(\frac{p_0}{4\pi\epsilon_0 E_0}\right)^{1/3}\]<br/>Moreover, \(\vec{E}_{\text{ext}} = \frac{E_0}{\sqrt{2}}(\hat{i} + \hat{j})\).<br/>At point \(A\), \(\hat{r}_A = \frac{\hat{i} + \hat{j}}{\sqrt{2}}\) is parallel to \(\vec{p}\) (an axial position). The dipole field there is:<br/>\[\vec{E}_{\text{dipole}, A} = \frac{2\vec{p}}{4\pi\epsilon_0 R^3} = 2\vec{E}_{\text{ext}}\]<br/>Thus, the total electric field at \(A\) is:<br/>\[\vec{E}_A = 2\vec{E}_{\text{ext}} + \vec{E}_{\text{ext}} = 3\vec{E}_{\text{ext}} = \frac{3E_0}{\sqrt{2}}(\hat{i} + \hat{j})\]<br/>At point \(B\), \(\vec{p} \cdot \hat{r}_B = 0\) (an equatorial position). The dipole field there is:<br/>\[\vec{E}_{\text{dipole}, B} = -\frac{\vec{p}}{4\pi\epsilon_0 R^3} = -\vec{E}_{\text{ext}}\]<br/>Thus, the total electric field at \(B\) is:<br/>\[\vec{E}_B = -\vec{E}_{\text{ext}} + \vec{E}_{\text{ext}} = 0\]<br/>Since \(|\vec{E}_A| = 3E_0\) and \(|\vec{E}_B| = 0\), the magnitude of the total electric field is not the same at all points on the circle.</p><p><strong>Step 5: Check and Final Answer</strong><br/>Notice that the circle is an equipotential surface only in the \(xy\)-plane, so the electric field on it must be purely radial (no tangential component), which is satisfied at every point. Therefore, \(R = \left(\frac{p_0}{4\pi\epsilon_0 E_0}\right)^{1/3}\) and \(\vec{E}_B = 0\) are correct, while \(\vec{E}_A = \frac{3E_0}{\sqrt{2}}(\hat{i}+\hat{j})\) and the field magnitude varies along the circle.</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(R = \left(\frac{p_0}{4\pi\epsilon_0 E_0}\right)^{1/3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Total electric field at point A is \(\vec{E}_A = \sqrt{2}E_0(\hat{i} + \hat{j})\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Total electric field at point B is \(\vec{E}_B = 0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The magnitude of total electric field on any two points of the circle will be same.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q05 - Adiabatic compression of ideal gas mixture</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A mixture of ideal gas containing \(5\) moles of monatomic gas and \(1\) mole of rigid diatomic gas is initially at pressure \(P_0\), volume \(V_0\), and temperature \(T_0\). If the gas mixture is adiabatically compressed to a volume \(V_0/4\), then the correct statement(s) is/are, (Given \(2^{1.2} = 2.3\); \(2^{3.2} = 9.2\); \(R\) is gas constant)</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>An ideal gas mixture consists of \(n_1 = 5\text{ mol}\) of a monatomic gas and \(n_2 = 1\text{ mol}\) of a rigid diatomic gas. Initial state: pressure \(P_0\), volume \(V_0\), temperature \(T_0\). The mixture is compressed adiabatically to final volume \(V_f = \frac{V_0}{4}\). Given: \(2^{1.2} = 2.3\) and \(2^{3.2} = 9.2\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The compression is reversible (quasi-static) and adiabatic. For a monatomic gas, \(C_{V1} = \frac{3}{2}R\); for a rigid diatomic gas (no vibrational modes), \(C_{V2} = \frac{5}{2}R\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Molar heat capacity of a mixture at constant volume: \(C_{V,\text{mix}} = \frac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2}\).<br/>2. Adiabatic constant: \(\gamma = 1 + \frac{R}{C_{V,\text{mix}}}\).<br/>3. Adiabatic relations: \(PV^\gamma = \text{constant}\) and \(TV^{\gamma - 1} = \text{constant}\).<br/>4. Magnitude of work done in an adiabatic process: \(|W| = |\Delta U| = n C_{V,\text{mix}} |T_f - T_0|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Total number of moles is \(n = n_1 + n_2 = 5 + 1 = 6\text{ mol}\).<br/>The molar heat capacity at constant volume for the mixture is:<br/>\[C_{V,\text{mix}} = \frac{5\left(\frac{3}{2}R\right) + 1\left(\frac{5}{2}R\right)}{6} = \frac{10R}{6} = \frac{5}{3}R\]<br/>Then \(C_{P,\text{mix}} = C_{V,\text{mix}} + R = \frac{8}{3}R\), so the adiabatic constant is:<br/>\[\gamma = \frac{C_{P,\text{mix}}}{C_{V,\text{mix}}} = \frac{8/3}{5/3} = \frac{8}{5} = 1.6\]<br/>Using \(P_f V_f^\gamma = P_0 V_0^\gamma\):<br/>\[P_f = P_0 \left(\frac{V_0}{V_0/4}\right)^{1.6} = P_0 (4)^{1.6} = P_0 (2)^{3.2} = 9.2 P_0\]<br/>This lies between \(9P_0\) and \(10P_0\).<br/>Using \(T_f V_f^{\gamma - 1} = T_0 V_0^{\gamma - 1}\):<br/>\[T_f = T_0 \left(\frac{V_0}{V_0/4}\right)^{0.6} = T_0 (4)^{0.6} = T_0 (2)^{1.2} = 2.3 T_0\]<br/>The magnitude of work done during the adiabatic compression is:<br/>\[|W| = n C_{V,\text{mix}} (T_f - T_0) = 6\left(\frac{5}{3}R\right)(2.3 T_0 - T_0) = 10R (1.3 T_0) = 13RT_0\]<br/>The total internal kinetic energy (average kinetic energy of the gas mixture) after compression is:<br/>\[K_{\text{avg}} = n C_{V,\text{mix}} T_f = 6\left(\frac{5}{3}R\right)(2.3 T_0) = 23RT_0\]<br/>(Even considering only translational kinetic energy, \(\frac{3}{2}nRT_f = 9R(2.3T_0) = 20.7RT_0\), which is not between \(18RT_0\) and \(19RT_0\).)</p><p><strong>Step 5: Check and Final Answer</strong><br/>All values are dimensionally consistent. Thus, the adiabatic constant is \(1.6\), the final pressure is \(9.2P_0\) (between \(9P_0\) and \(10P_0\)), and the magnitude of work done is \(13RT_0\), whereas the average kinetic energy after compression is \(23RT_0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The work \(|W|\) done during the process is \(13RT_0\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>The average kinetic energy of the gas mixture after compression is in between \(18RT_0\) and \(19RT_0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The final pressure of the gas mixture after compression is in between \(9P_0\) and \(10P_0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>Adiabatic constant of the gas mixture is \(1.6\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:thermodynamics-and-ktg</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="bsconditional">
+    <name><text>JEEADVANCED_PHYSICS_2019_SECTION1_Q06 - Apparent depth in flat and curved glass cylinders</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Three glass cylinders of equal height \(H = 30\text{ cm}\) and same refractive index \(n = 1.5\) are placed on a horizontal surface as shown in figure. Cylinder I has a flat top, cylinder II has a convex top and cylinder III has a concave top. The radii of curvature of the two curved tops are same (\(R = 3\text{ m}\)). If \(H_1\), \(H_2\), and \(H_3\) are the apparent depths of a point \(X\) on the bottom of the three cylinders, respectively, the correct statement(s) is/are:</p><p><img src="@@PLUGINFILE@@/img-3.jpeg" alt="Three glass cylinders with flat, convex, and concave tops" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Three glass cylinders of height \(H = 30\text{ cm}\) and refractive index \(n_1 = 1.5\) stand in air (\(n_2 = 1\)). Cylinder I has a flat top (\(R_{\text{surf}} = \infty\)), cylinder II has a convex top of radius \(R = 3\text{ m} = 300\text{ cm}\), and cylinder III has a concave top of radius \(R = 300\text{ cm}\). A point object \(X\) is at the bottom of each cylinder, viewed from above near the axis.</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Paraxial rays are assumed, and the sagitta of the curved tops is negligible compared to \(H = 30\text{ cm}\) since \(R = 300\text{ cm}\). Light travels upward from glass (\(n_1 = 1.5\)) into air (\(n_2 = 1\)), so the upward direction is taken as positive. Therefore, the object distance is \(u = -H = -30\text{ cm}\). For the convex top, the center of curvature lies below the surface (in glass), so \(R_{\text{II}} = -300\text{ cm}\); for the concave top, the center of curvature lies above the surface (in air), so \(R_{\text{III}} = +300\text{ cm}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Refraction at a spherical surface:<br/>\[\frac{n_2}{v} - \frac{n_1}{u} = \frac{n_2 - n_1}{R_{\text{surf}}}\]<br/>The apparent depth is \(|v|\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For Cylinder I (flat top, \(R_{\text{I}} = \infty\)):<br/>\[\frac{1}{v_1} - \frac{1.5}{-30} = 0 \implies \frac{1}{v_1} = -\frac{1}{20} \implies H_1 = |v_1| = 20\text{ cm}\]<br/>For Cylinder II (convex top, \(R_{\text{II}} = -300\text{ cm}\)):<br/>\[\frac{1}{v_2} - \frac{1.5}{-30} = \frac{1 - 1.5}{-300} = \frac{1}{600}\]<br/>\[\frac{1}{v_2} = \frac{1}{600} - \frac{1}{20} = -\frac{29}{600} \implies H_2 = |v_2| = \frac{600}{29}\text{ cm} \approx 20.69\text{ cm}\]<br/>For Cylinder III (concave top, \(R_{\text{III}} = +300\text{ cm}\)):<br/>\[\frac{1}{v_3} - \frac{1.5}{-30} = \frac{1 - 1.5}{+300} = -\frac{1}{600}\]<br/>\[\frac{1}{v_3} = -\frac{1}{600} - \frac{1}{20} = -\frac{31}{600} \implies H_3 = |v_3| = \frac{600}{31}\text{ cm} \approx 19.35\text{ cm}\]<br/>Comparing the apparent depths:<br/>\[H_2 \approx 20.69\text{ cm} > H_1 = 20\text{ cm} > H_3 \approx 19.35\text{ cm}\]<br/>Furthermore, the difference \(H_2 - H_1\) is:<br/>\[H_2 - H_1 = \frac{600}{29} - 20 = \frac{20}{29}\text{ cm} \approx 0.69\text{ cm}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>Since \(H_2 > H_1 > H_3\), both \(H_2 > H_1\) and \(H_2 > H_3\) are true, whereas \(H_3 > H_1\) is false and \(H_2 - H_1 \approx 0.69\text{ cm}\) does not lie between \(0.8\text{ cm}\) and \(0.9\text{ cm}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <partialfraction>0.25</partialfraction><wrongfraction>-0.25</wrongfraction><exactonly>0</exactonly><single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(H_{2} > H_{1}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(H_{3} > H_{1}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>\(H_{2} > H_{3}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(0.8\mathrm{cm} < \left(H_{2} - H_{1}\right) < 0.9\mathrm{cm}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2019</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

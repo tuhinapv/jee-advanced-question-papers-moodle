@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION3_Q16 - Committee formation combinations with constraints</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>In a high school, a committee has to be formed from a group of 6 boys \(M_1, M_2, M_3, M_4, M_5, M_6\) and 5 girls \(G_1, G_2, G_3, G_4, G_5\).</p>
+<p>(i) Let \(\alpha_1\) be the total number of ways in which the committee can be formed such that the committee has 5 members, having exactly 3 boys and 2 girls.<br/>
+(ii) Let \(\alpha_2\) be the total number of ways in which the committee can be formed such that the committee has at least 2 members, and having an equal number of boys and girls.<br/>
+(iii) Let \(\alpha_3\) be the total number of ways in which the committee can be formed such that the committee has 5 members, at least 2 of them being girls.<br/>
+(iv) Let \(\alpha_4\) be the total number of ways in which the committee can be formed such that the committee has 4 members, having at least 2 girls and such that both \(M_1\) and \(G_1\) are <strong>NOT</strong> in the committee together.</p>
+<table>
+  <thead>
+    <tr>
+      <th>LIST-I</th>
+      <th>LIST-II</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> The value of \(\alpha_1\) is</td>
+      <td><strong>1.</strong> 136</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> The value of \(\alpha_2\) is</td>
+      <td><strong>2.</strong> 189</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> The value of \(\alpha_3\) is</td>
+      <td><strong>3.</strong> 192</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> The value of \(\alpha_4\) is</td>
+      <td><strong>4.</strong> 200</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>5.</strong> 381</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>6.</strong> 461</td>
+    </tr>
+  </tbody>
+</table>
+<p>The correct option is:</p>
+<hr/>
+<p>एक उच्च विद्यालय में 6 लड़कों \(M_1, M_2, M_3, M_4, M_5, M_6\) तथा 5 लड़कियों \(G_1, G_2, G_3, G_4, G_5\) के एक समूह से एक समिति बनानी है।</p>
+<p>(i) माना \(\alpha_1\) उन तरीकों की कुल संख्या है जिनसे समिति बनाई जा सकती है ताकि समिति में 5 सदस्य हों, जिनमें ठीक 3 लड़के और 2 लड़कियाँ हों।<br/>
+(ii) माना \(\alpha_2\) उन तरीकों की कुल संख्या है जिनसे समिति बनाई जा सकती है ताकि समिति में कम से कम 2 सदस्य हों, और लड़कों तथा लड़कियों की संख्या बराबर हो।<br/>
+(iii) माना \(\alpha_3\) उन तरीकों की कुल संख्या है जिनसे समिति बनाई जा सकती है ताकि समिति में 5 सदस्य हों, जिनमें से कम से कम 2 लड़कियाँ हों।<br/>
+(iv) माना \(\alpha_4\) उन तरीकों की कुल संख्या है जिनसे समिति बनाई जा सकती है ताकि समिति में 4 सदस्य हों, जिनमें कम से कम 2 लड़कियाँ हों और ताकि \(M_1\) तथा \(G_1\) दोनों एक साथ समिति में <strong>न</strong> हों।</p>
+<table>
+  <thead>
+    <tr>
+      <th>सूची-I (LIST-I)</th>
+      <th>सूची-II (LIST-II)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> \(\alpha_1\) का मान है</td>
+      <td><strong>1.</strong> 136</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> \(\alpha_2\) का मान है</td>
+      <td><strong>2.</strong> 189</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> \(\alpha_3\) का मान है</td>
+      <td><strong>3.</strong> 192</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> \(\alpha_4\) का मान है</td>
+      <td><strong>4.</strong> 200</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>5.</strong> 381</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><strong>6.</strong> 461</td>
+    </tr>
+  </tbody>
+</table>
+<p>सही विकल्प है:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>There are 6 distinct boys and 5 distinct girls. Four committee counts \(\alpha_1, \alpha_2, \alpha_3, \alpha_4\) are defined under specific size and composition constraints.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Order of selection within a committee does not matter, so combinations \(\binom{n}{r}\) are used throughout.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Multiplication principle and combination formula \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\).<br/>2. Vandermonde's identity: \(\sum_{k=0}^{5} \binom{6}{k}\binom{5}{5-k} = \binom{11}{5}\).<br/>3. Complementary counting for excluding forbidden pairs.</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- For \(\alpha_1\) (5 members: 3 boys and 2 girls):<br/>\[
+\alpha_1 = \binom{6}{3}\binom{5}{2} = 20 \times 10 = 200.
+\]
+- For \(\alpha_2\) (at least 2 members, equal number \(k\) of boys and girls, so \(k \in \{1, 2, 3, 4, 5\}\)):<br/>\[
+\alpha_2 = \sum_{k=1}^{5} \binom{6}{k}\binom{5}{k} = \sum_{k=1}^{5} \binom{6}{k}\binom{5}{5-k} = \binom{11}{5} - \binom{6}{0}\binom{5}{5} = 462 - 1 = 461.
+\]
+- For \(\alpha_3\) (5 members, at least 2 girls):<br/>\[
+\alpha_3 = \binom{5}{2}\binom{6}{3} + \binom{5}{3}\binom{6}{2} + \binom{5}{4}\binom{6}{1} + \binom{5}{5}\binom{6}{0} = 200 + 150 + 30 + 1 = 381.
+\]
+- For \(\alpha_4\) (4 members, at least 2 girls, \(M_1\) and \(G_1\) not together):<br/>Total 4-member committees with at least 2 girls:<br/>\[
+\binom{5}{2}\binom{6}{2} + \binom{5}{3}\binom{6}{1} + \binom{5}{4}\binom{6}{0} = 10 \times 15 + 10 \times 6 + 5 \times 1 = 150 + 60 + 5 = 215.
+\]
+Number of such committees containing both \(M_1\) and \(G_1\) (choose 2 more from 5 remaining boys and 4 remaining girls, with at least 1 more girl):<br/>\[
+\binom{4}{1}\binom{5}{1} + \binom{4}{2}\binom{5}{0} = 20 + 6 = 26.
+\]
+Subtracting these forbidden cases:<br/>\[
+\alpha_4 = 215 - 26 = 189.
+\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Verifying \(\alpha_2\) term-by-term: \(6(5) + 15(10) + 20(10) + 15(5) + 6(1) = 30 + 150 + 200 + 75 + 6 = 461\). Thus, \(\alpha_1 = 200\), \(\alpha_2 = 461\), \(\alpha_3 = 381\), and \(\alpha_4 = 189\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>समूह में 6 भिन्न लड़के और 5 भिन्न लड़कियाँ हैं। विशिष्ट आकार और संरचना शर्तों के अंतर्गत चार समिति गणनाएँ \(\alpha_1, \alpha_2, \alpha_3, \alpha_4\) परिभाषित हैं।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>समिति के भीतर चयन का क्रम मायने नहीं रखता, इसलिए प्रत्येक स्थान पर संचय \(\binom{n}{r}\) का उपयोग किया जाता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. गुणन सिद्धांत तथा संचय सूत्र \(\binom{n}{r} = \frac{n!}{r!(n-r)!}\)।<br/>2. वांडरमोंड (Vandermonde) की सर्वसमिका: \(\sum_{k=0}^{5} \binom{6}{k}\binom{5}{5-k} = \binom{11}{5}\)।<br/>3. वर्जित युग्मों को बाहर रखने के लिए पूरक गणना।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>- \(\alpha_1\) के लिए (5 सदस्य: 3 लड़के और 2 लड़कियाँ):<br/>\[
+\alpha_1 = \binom{6}{3}\binom{5}{2} = 20 \times 10 = 200.
+\]
+- \(\alpha_2\) के लिए (कम से कम 2 सदस्य, लड़कों और लड़कियों की बराबर संख्या \(k\), जहाँ \(k \in \{1, 2, 3, 4, 5\}\)):<br/>\[
+\alpha_2 = \sum_{k=1}^{5} \binom{6}{k}\binom{5}{k} = \sum_{k=1}^{5} \binom{6}{k}\binom{5}{5-k} = \binom{11}{5} - \binom{6}{0}\binom{5}{5} = 462 - 1 = 461.
+\]
+- \(\alpha_3\) के लिए (5 सदस्य, कम से कम 2 लड़कियाँ):<br/>\[
+\alpha_3 = \binom{5}{2}\binom{6}{3} + \binom{5}{3}\binom{6}{2} + \binom{5}{4}\binom{6}{1} + \binom{5}{5}\binom{6}{0} = 200 + 150 + 30 + 1 = 381.
+\]
+- \(\alpha_4\) के लिए (4 सदस्य, कम से कम 2 लड़कियाँ, \(M_1\) और \(G_1\) एक साथ नहीं):<br/>कम से कम 2 लड़कियों वाली कुल 4-सदस्यीय समितियाँ:<br/>\[
+\binom{5}{2}\binom{6}{2} + \binom{5}{3}\binom{6}{1} + \binom{5}{4}\binom{6}{0} = 10 \times 15 + 10 \times 6 + 5 \times 1 = 150 + 60 + 5 = 215.
+\]
+ऐसी समितियों की संख्या जिनमें \(M_1\) और \(G_1\) दोनों शामिल हैं (शेष 5 लड़कों और 4 लड़कियों में से 2 और चुनना, जिनमें कम से कम 1 और लड़की हो):<br/>\[
+\binom{4}{1}\binom{5}{1} + \binom{4}{2}\binom{5}{0} = 20 + 6 = 26.
+\]
+इन वर्जित स्थितियों को घटाने पर:<br/>\[
+\alpha_4 = 215 - 26 = 189.
+\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(\alpha_2\) की पद-दर-पद जाँच: \(6(5) + 15(10) + 20(10) + 15(5) + 6(1) = 30 + 150 + 200 + 75 + 6 = 461\)। अतः \(\alpha_1 = 200\), \(\alpha_2 = 461\), \(\alpha_3 = 381\), तथा \(\alpha_4 = 189\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 6; \mathbf{R} \to 2; \mathbf{S} \to 1\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 1; \mathbf{Q} \to 4; \mathbf{R} \to 2; \mathbf{S} \to 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 6; \mathbf{R} \to 5; \mathbf{S} \to 2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 2; \mathbf{R} \to 3; \mathbf{S} \to 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION3_Q17 - Hyperbola properties from conjugate axis angle</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(H\): \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), where \(a &gt; b &gt; 0\), be a hyperbola in the \(xy\)-plane whose conjugate axis \(LM\) subtends an angle of \(60^\circ\) at one of its vertices \(N\). Let the area of the triangle \(LMN\) be \(4\sqrt{3}\).</p>
+<table>
+  <thead>
+    <tr>
+      <th>LIST-I</th>
+      <th>LIST-II</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> The length of the conjugate axis of \(H\) is</td>
+      <td><strong>1.</strong> 8</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> The eccentricity of \(H\) is</td>
+      <td><strong>2.</strong> \(\frac{4}{\sqrt{3}}\)</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> The distance between the foci of \(H\) is</td>
+      <td><strong>3.</strong> \(\frac{2}{\sqrt{3}}\)</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> The length of the latus rectum of \(H\) is</td>
+      <td><strong>4.</strong> 4</td>
+    </tr>
+  </tbody>
+</table>
+<p>The correct option is:</p>
+<hr/>
+<p>माना \(xy\)-समतल में \(H\): \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\), जहाँ \(a &gt; b &gt; 0\) है, एक अतिपरवलय है जिसका संयुग्मी अक्ष (conjugate axis) \(LM\) इसके एक शीर्ष \(N\) पर \(60^\circ\) का कोण अंतरित करता है। माना त्रिभुज \(LMN\) का क्षेत्रफल \(4\sqrt{3}\) है।</p>
+<table>
+  <thead>
+    <tr>
+      <th>सूची-I (LIST-I)</th>
+      <th>सूची-II (LIST-II)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> \(H\) के संयुग्मी अक्ष की लंबाई है</td>
+      <td><strong>1.</strong> 8</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> \(H\) की उत्केंद्रता (eccentricity) है</td>
+      <td><strong>2.</strong> \(\frac{4}{\sqrt{3}}\)</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> \(H\) की नाभियों के बीच की दूरी है</td>
+      <td><strong>3.</strong> \(\frac{2}{\sqrt{3}}\)</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> \(H\) के नाभिलंब (latus rectum) की लंबाई है</td>
+      <td><strong>4.</strong> 4</td>
+    </tr>
+  </tbody>
+</table>
+<p>सही विकल्प है:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The hyperbola is \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) with \(a &gt; b &gt; 0\). Its conjugate axis \(LM\) has endpoints \(L(0, b)\) and \(M(0, -b)\), and subtends \(\angle LNM = 60^\circ\) at a vertex \(N(a, 0)\). The area of \(\triangle LMN\) is \(4\sqrt{3}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By symmetry of the hyperbola about the \(x\)-axis, \(LN = MN\) and \(ON\) bisects \(\angle LNM\), where \(O(0, 0)\) is the centre.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>For the hyperbola \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\):<br/>1. Length of conjugate axis \(= 2b\).<br/>2. Eccentricity \(e = \sqrt{1 + \frac{b^2}{a^2}}\).<br/>3. Distance between foci \(= 2ae\).<br/>4. Length of latus rectum \(= \frac{2b^2}{a}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(ON \perp LM\) and \(ON\) bisects \(\angle LNM = 60^\circ\), we have \(\angle LNO = 30^\circ\). In right \(\triangle LON\):<br/>\[
+\tan 30^\circ = \frac{OL}{ON} = \frac{b}{a} \implies \frac{b}{a} = \frac{1}{\sqrt{3}} \implies a = \sqrt{3}b.
+\]
+The area of \(\triangle LMN\) is:<br/>\[
+\text{Area}(\triangle LMN) = \frac{1}{2} \times LM \times ON = \frac{1}{2}(2b)(a) = ab = 4\sqrt{3}.
+\]
+Substituting \(a = \sqrt{3}b\):<br/>\[
+\sqrt{3}b^2 = 4\sqrt{3} \implies b^2 = 4 \implies b = 2, \quad a = 2\sqrt{3}.
+\]
+Note that \(a = 2\sqrt{3} &gt; b = 2 &gt; 0\), which satisfies the given condition. Now compute each quantity:<br/>- Length of conjugate axis: \(2b = 2(2) = 4\).<br/>- Eccentricity: \(e = \sqrt{1 + \frac{b^2}{a^2}} = \sqrt{1 + \frac{4}{12}} = \sqrt{\frac{4}{3}} = \frac{2}{\sqrt{3}}\).<br/>- Distance between foci: \(2ae = 2(2\sqrt{3})\left(\frac{2}{\sqrt{3}}\right) = 8\).<br/>- Length of latus rectum: \(\frac{2b^2}{a} = \frac{2(4)}{2\sqrt{3}} = \frac{4}{\sqrt{3}}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>With \(a = 2\sqrt{3}\) and \(b = 2\), \(\triangle LMN\) is equilateral of side \(4\) and area \(\frac{\sqrt{3}}{4}(4^2) = 4\sqrt{3}\), matching the given area. Thus, the length of the conjugate axis is \(4\), the eccentricity is \(\frac{2}{\sqrt{3}}\), the distance between the foci is \(8\), and the length of the latus rectum is \(\frac{4}{\sqrt{3}}\).</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>अतिपरवलय \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) है जहाँ \(a &gt; b &gt; 0\) है। इसके संयुग्मी अक्ष \(LM\) के अंत्य-बिंदु \(L(0, b)\) और \(M(0, -b)\) हैं, और यह शीर्ष \(N(a, 0)\) पर \(\angle LNM = 60^\circ\) का कोण अंतरित करता है। \(\triangle LMN\) का क्षेत्रफल \(4\sqrt{3}\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(x\)-अक्ष के परितः अतिपरवलय की सममिति से, \(LN = MN\) है और \(ON\), \(\angle LNM\) को समद्विभाजित करता है, जहाँ \(O(0, 0)\) केंद्र है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>अतिपरवलय \(\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1\) के लिए:<br/>1. संयुग्मी अक्ष की लंबाई \(= 2b\)।<br/>2. उत्केंद्रता \(e = \sqrt{1 + \frac{b^2}{a^2}}\)।<br/>3. नाभियों के बीच की दूरी \(= 2ae\)।<br/>4. नाभिलंब की लंबाई \(= \frac{2b^2}{a}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(ON \perp LM\) और \(ON\), \(\angle LNM = 60^\circ\) को समद्विभाजित करता है, इसलिए \(\angle LNO = 30^\circ\) है। समकोण \(\triangle LON\) में:<br/>\[
+\tan 30^\circ = \frac{OL}{ON} = \frac{b}{a} \implies \frac{b}{a} = \frac{1}{\sqrt{3}} \implies a = \sqrt{3}b.
+\]
+\(\triangle LMN\) का क्षेत्रफल:<br/>\[
+\text{क्षेत्रफल}(\triangle LMN) = \frac{1}{2} \times LM \times ON = \frac{1}{2}(2b)(a) = ab = 4\sqrt{3}.
+\]
+\(a = \sqrt{3}b\) रखने पर:<br/>\[
+\sqrt{3}b^2 = 4\sqrt{3} \implies b^2 = 4 \implies b = 2, \quad a = 2\sqrt{3}.
+\]
+ध्यान दें कि \(a = 2\sqrt{3} &gt; b = 2 &gt; 0\), जो दी गई शर्त को संतुष्ट करता है। अब प्रत्येक राशि की गणना करते हैं:<br/>- संयुग्मी अक्ष की लंबाई: \(2b = 2(2) = 4\)।<br/>- उत्केंद्रता: \(e = \sqrt{1 + \frac{b^2}{a^2}} = \sqrt{1 + \frac{4}{12}} = \sqrt{\frac{4}{3}} = \frac{2}{\sqrt{3}}\)।<br/>- नाभियों के बीच की दूरी: \(2ae = 2(2\sqrt{3})\left(\frac{2}{\sqrt{3}}\right) = 8\)।<br/>- नाभिलंब की लंबाई: \(\frac{2b^2}{a} = \frac{2(4)}{2\sqrt{3}} = \frac{4}{\sqrt{3}}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(a = 2\sqrt{3}\) और \(b = 2\) के साथ, \(\triangle LMN\) भुजा \(4\) वाला एक समबाहु त्रिभुज है जिसका क्षेत्रफल \(\frac{\sqrt{3}}{4}(4^2) = 4\sqrt{3}\) है, जो दिए गए क्षेत्रफल से मेल खाता है। अतः संयुग्मी अक्ष की लंबाई \(4\), उत्केंद्रता \(\frac{2}{\sqrt{3}}\), नाभियों के बीच की दूरी \(8\), तथा नाभिलंब की लंबाई \(\frac{4}{\sqrt{3}}\) है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 2; \mathbf{R} \to 1; \mathbf{S} \to 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 3; \mathbf{R} \to 1; \mathbf{S} \to 2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 1; \mathbf{R} \to 3; \mathbf{S} \to 2\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 3; \mathbf{Q} \to 4; \mathbf{R} \to 2; \mathbf{S} \to 1\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2018_SECTION3_Q18 - Continuity and differentiability of four functions</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>Let \(f_1: \mathbb{R} \to \mathbb{R}\), \(f_2: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}\), \(f_3: \left(-1, e^{\frac{\pi}{2}} - 2\right) \to \mathbb{R}\) and \(f_4: \mathbb{R} \to \mathbb{R}\) be functions defined by</p>
+<p>(i) \(f_1(x) = \sin\left(\sqrt{1 - e^{-x^2}}\right)\),</p>
+<p>(ii) \(f_2(x) = \begin{cases} \frac{|\sin x|}{\tan^{-1} x} &amp; \text{if } x \neq 0 \\ 1 &amp; \text{if } x = 0 \end{cases}\), where the inverse trigonometric function \(\tan^{-1} x\) assumes values in \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\),</p>
+<p>(iii) \(f_3(x) = [\sin(\log_e(x + 2))]\), where, for \(t \in \mathbb{R}\), \([t]\) denotes the greatest integer less than or equal to \(t\),</p>
+<p>(iv) \(f_4(x) = \begin{cases} x^2 \sin\left(\frac{1}{x}\right) &amp; \text{if } x \neq 0 \\ 0 &amp; \text{if } x = 0 \end{cases}\).</p>
+<table>
+  <thead>
+    <tr>
+      <th>LIST-I</th>
+      <th>LIST-II</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> The function \(f_1\) is</td>
+      <td><strong>1.</strong> NOT continuous at \(x = 0\)</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> The function \(f_2\) is</td>
+      <td><strong>2.</strong> continuous at \(x = 0\) and NOT differentiable at \(x = 0\)</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> The function \(f_3\) is</td>
+      <td><strong>3.</strong> differentiable at \(x = 0\) and its derivative is NOT continuous at \(x = 0\)</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> The function \(f_4\) is</td>
+      <td><strong>4.</strong> differentiable at \(x = 0\) and its derivative is continuous at \(x = 0\)</td>
+    </tr>
+  </tbody>
+</table>
+<p>The correct option is:</p>
+<hr/>
+<p>माना \(f_1: \mathbb{R} \to \mathbb{R}\), \(f_2: \left(-\frac{\pi}{2}, \frac{\pi}{2}\right) \to \mathbb{R}\), \(f_3: \left(-1, e^{\frac{\pi}{2}} - 2\right) \to \mathbb{R}\) तथा \(f_4: \mathbb{R} \to \mathbb{R}\) निम्नलिखित द्वारा परिभाषित फलन हैं:</p>
+<p>(i) \(f_1(x) = \sin\left(\sqrt{1 - e^{-x^2}}\right)\),</p>
+<p>(ii) \(f_2(x) = \begin{cases} \frac{|\sin x|}{\tan^{-1} x} &amp; \text{यदि } x \neq 0 \\ 1 &amp; \text{यदि } x = 0 \end{cases}\), जहाँ प्रतिलोम त्रिकोणमितीय फलन \(\tan^{-1} x\) के मान \(\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)\) में हैं,</p>
+<p>(iii) \(f_3(x) = [\sin(\log_e(x + 2))]\), जहाँ \(t \in \mathbb{R}\) के लिए, \([t]\), \(t\) से कम या बराबर महत्तम पूर्णांक को दर्शाता है,</p>
+<p>(iv) \(f_4(x) = \begin{cases} x^2 \sin\left(\frac{1}{x}\right) &amp; \text{यदि } x \neq 0 \\ 0 &amp; \text{यदि } x = 0 \end{cases}\)।</p>
+<table>
+  <thead>
+    <tr>
+      <th>सूची-I (LIST-I)</th>
+      <th>सूची-II (LIST-II)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>P.</strong> फलन \(f_1\)</td>
+      <td><strong>1.</strong> \(x = 0\) पर संतत नहीं है</td>
+    </tr>
+    <tr>
+      <td><strong>Q.</strong> फलन \(f_2\)</td>
+      <td><strong>2.</strong> \(x = 0\) पर संतत है और \(x = 0\) पर अवकलनीय नहीं है</td>
+    </tr>
+    <tr>
+      <td><strong>R.</strong> फलन \(f_3\)</td>
+      <td><strong>3.</strong> \(x = 0\) पर अवकलनीय है और इसका अवकलज \(x = 0\) पर संतत नहीं है</td>
+    </tr>
+    <tr>
+      <td><strong>S.</strong> फलन \(f_4\)</td>
+      <td><strong>4.</strong> \(x = 0\) पर अवकलनीय है और इसका अवकलज \(x = 0\) पर संतत है</td>
+    </tr>
+  </tbody>
+</table>
+<p>सही विकल्प है:</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four functions \(f_1, f_2, f_3, f_4\), all defined in an open neighbourhood of \(x = 0\), and we must classify their continuity, differentiability, and continuity of the derivative at \(x = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>A function \(f\) is continuous at \(0\) if \(\lim_{x \to 0^+} f(x) = \lim_{x \to 0^-} f(x) = f(0)\). It is differentiable at \(0\) if the right-hand derivative (RHD) and left-hand derivative (LHD) at \(0\) exist and are equal. The derivative \(f'\) is continuous at \(0\) if \(\lim_{x \to 0} f'(x) = f'(0)\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Standard limits: \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), \(\lim_{u \to 0} \frac{\tan^{-1} u}{u} = 1\), \(\lim_{u \to 0} \frac{1 - e^{-u}}{u} = 1\).<br/>2. Greatest integer function \([t]\) is constant (\(0\)) on \((0, 1)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. For \(f_1(x) = \sin\left(\sqrt{1 - e^{-x^2}}\right)\):<br/>Clearly \(\lim_{x \to 0} f_1(x) = \sin(0) = 0 = f_1(0)\), so \(f_1\) is continuous at \(x = 0\).<br/>For differentiability at \(x = 0\):<br/>\[
+\lim_{x \to 0^+} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{x} = \lim_{x \to 0^+} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{\sqrt{1 - e^{-x^2}}} \cdot \frac{\sqrt{1 - e^{-x^2}}}{\sqrt{x^2}} = 1 \cdot 1 = 1,
+\]
+whereas for \(x \to 0^-\), \(\sqrt{x^2} = -x\), so:<br/>\[
+\lim_{x \to 0^-} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{x} = \lim_{x \to 0^-} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{\sqrt{1 - e^{-x^2}}} \cdot \left(-\sqrt{\frac{1 - e^{-x^2}}{x^2}}\right) = -1.
+\]
+Since RHD \(\neq\) LHD, \(f_1\) is continuous at \(x = 0\) and NOT differentiable at \(x = 0\).<br/>2. For \(f_2(x)\):<br/>\[
+\lim_{x \to 0^+} \frac{|\sin x|}{\tan^{-1} x} = \lim_{x \to 0^+} \frac{\sin x}{\tan^{-1} x} = 1, \quad \lim_{x \to 0^-} \frac{|\sin x|}{\tan^{-1} x} = \lim_{x \to 0^-} \frac{-\sin x}{\tan^{-1} x} = -1.
+\]
+Since the right-hand limit and left-hand limit are unequal, \(f_2\) is NOT continuous at \(x = 0\).<br/>3. For \(f_3(x) = [\sin(\log_e(x + 2))]\) on \(\left(-1, e^{\frac{\pi}{2}} - 2\right)\):<br/>For all \(x \in \left(-1, e^{\frac{\pi}{2}} - 2\right)\), we have \(1 &lt; x + 2 &lt; e^{\frac{\pi}{2}}\), so \(0 &lt; \log_e(x + 2) &lt; \frac{\pi}{2}\). Hence \(0 &lt; \sin(\log_e(x + 2)) &lt; 1\), which implies \(f_3(x) = [\sin(\log_e(x + 2))] = 0\) identically on its entire domain. Being identically zero on an open interval around \(0\), \(f_3\) is differentiable at \(x = 0\) with \(f_3'(x) = 0\), so its derivative is continuous at \(x = 0\).<br/>4. For \(f_4(x)\):<br/>At \(x = 0\), \(f_4'(0) = \lim_{h \to 0} \frac{h^2 \sin(1/h) - 0}{h} = \lim_{h \to 0} h \sin\left(\frac{1}{h}\right) = 0\) by the Squeeze Theorem. For \(x \neq 0\), \(f_4'(x) = 2x \sin\left(\frac{1}{x}\right) - \cos\left(\frac{1}{x}\right)\). As \(x \to 0\), \(2x \sin\left(\frac{1}{x}\right) \to 0\) while \(\cos\left(\frac{1}{x}\right)\) oscillates between \(-1\) and \(1\), so \(\lim_{x \to 0} f_4'(x)\) does not exist. Thus, \(f_4\) is differentiable at \(x = 0\) and its derivative is NOT continuous at \(x = 0\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Summarizing the properties at \(x = 0\): \(f_1\) is continuous and not differentiable; \(f_2\) is not continuous; \(f_3\) is differentiable with continuous derivative; and \(f_4\) is differentiable with discontinuous derivative.</p>
+<hr/>
+<p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>हमें \(x = 0\) के एक विवृत प्रतिवेश में परिभाषित चार फलन \(f_1, f_2, f_3, f_4\) दिए गए हैं, और हमें \(x = 0\) पर उनकी सांतत्यता, अवकलनीयता तथा अवकलज की सांतत्यता का वर्गीकरण करना है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोई फलन \(f\), \(0\) पर संतत होता है यदि \(\lim_{x \to 0^+} f(x) = \lim_{x \to 0^-} f(x) = f(0)\) हो। यह \(0\) पर अवकलनीय होता है यदि \(0\) पर दक्षिण-पक्ष अवकलज (RHD) और वाम-पक्ष अवकलज (LHD) का अस्तित्व हो और वे बराबर हों। अवकलज \(f'\), \(0\) पर संतत होता है यदि \(\lim_{x \to 0} f'(x) = f'(0)\) हो।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. मानक सीमाएँ: \(\lim_{u \to 0} \frac{\sin u}{u} = 1\), \(\lim_{u \to 0} \frac{\tan^{-1} u}{u} = 1\), \(\lim_{u \to 0} \frac{1 - e^{-u}}{u} = 1\)।<br/>2. महत्तम पूर्णांक फलन \([t]\), \((0, 1)\) पर अचर (\(0\)) होता है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. \(f_1(x) = \sin\left(\sqrt{1 - e^{-x^2}}\right)\) के लिए:<br/>स्पष्टतः \(\lim_{x \to 0} f_1(x) = \sin(0) = 0 = f_1(0)\) है, इसलिए \(f_1\), \(x = 0\) पर संतत है।<br/>\(x = 0\) पर अवकलनीयता के लिए:<br/>\[
+\lim_{x \to 0^+} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{x} = \lim_{x \to 0^+} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{\sqrt{1 - e^{-x^2}}} \cdot \frac{\sqrt{1 - e^{-x^2}}}{\sqrt{x^2}} = 1 \cdot 1 = 1,
+\]
+जबकि \(x \to 0^-\) के लिए \(\sqrt{x^2} = -x\) होता है, अतः:<br/>\[
+\lim_{x \to 0^-} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{x} = \lim_{x \to 0^-} \frac{\sin\left(\sqrt{1 - e^{-x^2}}\right)}{\sqrt{1 - e^{-x^2}}} \cdot \left(-\sqrt{\frac{1 - e^{-x^2}}{x^2}}\right) = -1.
+\]
+चूँकि RHD \(\neq\) LHD, इसलिए \(f_1\), \(x = 0\) पर संतत है और \(x = 0\) पर अवकलनीय नहीं है।<br/>2. \(f_2(x)\) के लिए:<br/>\[
+\lim_{x \to 0^+} \frac{|\sin x|}{\tan^{-1} x} = \lim_{x \to 0^+} \frac{\sin x}{\tan^{-1} x} = 1, \quad \lim_{x \to 0^-} \frac{|\sin x|}{\tan^{-1} x} = \lim_{x \to 0^-} \frac{-\sin x}{\tan^{-1} x} = -1.
+\]
+चूँकि दक्षिण-पक्ष सीमा और वाम-पक्ष सीमा असमान हैं, इसलिए \(f_2\), \(x = 0\) पर संतत नहीं है।<br/>3. \(\left(-1, e^{\frac{\pi}{2}} - 2\right)\) पर \(f_3(x) = [\sin(\log_e(x + 2))]\) के लिए:<br/>सभी \(x \in \left(-1, e^{\frac{\pi}{2}} - 2\right)\) के लिए, \(1 &lt; x + 2 &lt; e^{\frac{\pi}{2}}\) है, इसलिए \(0 &lt; \log_e(x + 2) &lt; \frac{\pi}{2}\) है। अतः \(0 &lt; \sin(\log_e(x + 2)) &lt; 1\), जिसका अर्थ है कि पूरे प्रांत पर \(f_3(x) = [\sin(\log_e(x + 2))] = 0\) सर्वसमिका के रूप में शून्य है। \(0\) के आसपास एक विवृत अंतराल पर सर्वसमिका के रूप में शून्य होने के कारण, \(f_3\), \(x = 0\) पर अवकलनीय है तथा \(f_3'(x) = 0\) है, अतः इसका अवकलज \(x = 0\) पर संतत है।<br/>4. \(f_4(x)\) के लिए:<br/>\(x = 0\) पर, \(f_4'(0) = \lim_{h \to 0} \frac{h^2 \sin(1/h) - 0}{h} = \lim_{h \to 0} h \sin\left(\frac{1}{h}\right) = 0\) (सैंडविच प्रमेय द्वारा)। \(x \neq 0\) के लिए, \(f_4'(x) = 2x \sin\left(\frac{1}{x}\right) - \cos\left(\frac{1}{x}\right)\) है। जैसे-जैसे \(x \to 0\), \(2x \sin\left(\frac{1}{x}\right) \to 0\) जबकि \(\cos\left(\frac{1}{x}\right)\), \(-1\) और \(1\) के बीच दोलन करता है, इसलिए \(\lim_{x \to 0} f_4'(x)\) का अस्तित्व नहीं है। इस प्रकार, \(f_4\), \(x = 0\) पर अवकलनीय है और इसका अवकलज \(x = 0\) पर संतत नहीं है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>\(x = 0\) पर गुणधर्मों का सारांश: \(f_1\) संतत है और अवकलनीय नहीं है; \(f_2\) संतत नहीं है; \(f_3\) अवकलनीय है और इसका अवकलज संतत है; तथा \(f_4\) अवकलनीय है और इसका अवकलज संतत नहीं है।</p>]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 2; \mathbf{Q} \to 3; \mathbf{R} \to 1; \mathbf{S} \to 4\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 1; \mathbf{R} \to 2; \mathbf{S} \to 3\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 4; \mathbf{Q} \to 2; \mathbf{R} \to 1; \mathbf{S} \to 3\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\mathbf{P} \to 2; \mathbf{Q} \to 1; \mathbf{R} \to 4; \mathbf{S} \to 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2018</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

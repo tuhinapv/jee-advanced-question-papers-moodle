@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC3_Q53 - Recurrence relation for linear combination of roots</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 2</strong></p><p>Let \(p, q\) be integers and let \(\alpha, \beta\) be the roots of the equation, \(x^2 - x - 1 = 0\), where \(\alpha \neq \beta\). For \(n = 0, 1, 2, \dots\), let \(a_n = p\alpha^n + q\beta^n\).</p><p><strong>FACT:</strong> If \(a\) and \(b\) are rational numbers and \(a + b\sqrt{5} = 0\), then \(a = 0 = b\).</p><p>\(a_{12} =\)</p><hr/><p><strong>अनुच्छेद 2</strong></p><p>मान लीजिए \(p, q\) पूर्णांक हैं और \(\alpha, \beta\) समीकरण \(x^2 - x - 1 = 0\) के मूल हैं, जहाँ \(\alpha \neq \beta\) है। \(n = 0, 1, 2, \dots\) के लिए, मान लीजिए \(a_n = p\alpha^n + q\beta^n\) है।</p><p><strong>तथ्य:</strong> यदि \(a\) और \(b\) परिमेय संख्याएँ हैं और \(a + b\sqrt{5} = 0\) है, तो \(a = 0 = b\) होता है।</p><p>\(a_{12} =\) है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha\) and \(\beta\) (\(\alpha \neq \beta\)) are the roots of \(x^2 - x - 1 = 0\), \(p, q \in \mathbb{Z}\), and \(a_n = p\alpha^n + q\beta^n\) for \(n = 0, 1, 2, \dots\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\alpha\) and \(\beta\) satisfy the quadratic equation \(x^2 - x - 1 = 0\), each root satisfies \(x^2 = x + 1\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Multiplying \(x^2 = x + 1\) by \(x^n\) gives the linear recurrence \(x^{n+2} = x^{n+1} + x^n\) for both \(x = \alpha\) and \(x = \beta\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>For \(n = 10\):
+\[\alpha^{12} = \alpha^{11} + \alpha^{10} \quad \text{and} \quad \beta^{12} = \beta^{11} + \beta^{10}\]
+Substituting these into \(a_{12} = p\alpha^{12} + q\beta^{12}\):
+\[a_{12} = p(\alpha^{11} + \alpha^{10}) + q(\beta^{11} + \beta^{10}) = (p\alpha^{11} + q\beta^{11}) + (p\alpha^{10} + q\beta^{10}) = a_{11} + a_{10}\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>In general, \(a_{n+2} = a_{n+1} + a_n\) for all \(n \ge 0\). Therefore, \(a_{12} = a_{11} + a_{10}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(\alpha\) और \(\beta\) (\(\alpha \neq \beta\)) समीकरण \(x^2 - x - 1 = 0\) के मूल हैं, \(p, q \in \mathbb{Z}\) हैं, तथा \(n = 0, 1, 2, \dots\) के लिए \(a_n = p\alpha^n + q\beta^n\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>चूँकि \(\alpha\) और \(\beta\) द्विघात समीकरण \(x^2 - x - 1 = 0\) को संतुष्ट करते हैं, इसलिए प्रत्येक मूल \(x^2 = x + 1\) को संतुष्ट करता है।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(x^2 = x + 1\) को \(x^n\) से गुणा करने पर \(x = \alpha\) और \(x = \beta\) दोनों के लिए रैखिक पुनरावृत्ति संबंध \(x^{n+2} = x^{n+1} + x^n\) प्राप्त होता है।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(n = 10\) के लिए:
+\[\alpha^{12} = \alpha^{11} + \alpha^{10} \quad \text{तथा} \quad \beta^{12} = \beta^{11} + \beta^{10}\]
+इन्हें \(a_{12} = p\alpha^{12} + q\beta^{12}\) में रखने पर:
+\[a_{12} = p(\alpha^{11} + \alpha^{10}) + q(\beta^{11} + \beta^{10}) = (p\alpha^{11} + q\beta^{11}) + (p\alpha^{10} + q\beta^{10}) = a_{11} + a_{10}\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>व्यापक रूप से, सभी \(n \ge 0\) के लिए \(a_{n+2} = a_{n+1} + a_n\) होता है। अतः, \(a_{12} = a_{11} + a_{10}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a_{11} - a_{10}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(a_{11} + a_{10}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2a_{11} + a_{10}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(a_{11} + 2a_{10}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2017_SEC3_Q54 - Finding p + 2q given a_4 = 28</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 2</strong></p><p>Let \(p, q\) be integers and let \(\alpha, \beta\) be the roots of the equation, \(x^2 - x - 1 = 0\), where \(\alpha \neq \beta\). For \(n = 0, 1, 2, \dots\), let \(a_n = p\alpha^n + q\beta^n\).</p><p><strong>FACT:</strong> If \(a\) and \(b\) are rational numbers and \(a + b\sqrt{5} = 0\), then \(a = 0 = b\).</p><p>If \(a_4 = 28\), then \(p + 2q =\)</p><hr/><p><strong>अनुच्छेद 2</strong></p><p>मान लीजिए \(p, q\) पूर्णांक हैं और \(\alpha, \beta\) समीकरण \(x^2 - x - 1 = 0\) के मूल हैं, जहाँ \(\alpha \neq \beta\) है। \(n = 0, 1, 2, \dots\) के लिए, मान लीजिए \(a_n = p\alpha^n + q\beta^n\) है।</p><p><strong>तथ्य:</strong> यदि \(a\) और \(b\) परिमेय संख्याएँ हैं और \(a + b\sqrt{5} = 0\) है, तो \(a = 0 = b\) होता है।</p><p>यदि \(a_4 = 28\) है, तो \(p + 2q =\) है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(p, q \in \mathbb{Z}\), \(\alpha, \beta\) are the distinct roots of \(x^2 - x - 1 = 0\), \(a_n = p\alpha^n + q\beta^n\), and \(a_4 = 28\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>By the quadratic formula, the roots are \(\alpha = \frac{1 + \sqrt{5}}{2}\) and \(\beta = \frac{1 - \sqrt{5}}{2}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using \(x^2 = x + 1\) repeatedly to express \(\alpha^4\) and \(\beta^4\) linearly, and applying the given rationality fact.</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Reducing \(\alpha^4\) using \(\alpha^2 = \alpha + 1\):
+\[\alpha^3 = \alpha^2 + \alpha = 2\alpha + 1 \implies \alpha^4 = 2\alpha^2 + \alpha = 2(\alpha + 1) + \alpha = 3\alpha + 2\]
+Similarly, \(\beta^4 = 3\beta + 2\). Therefore:
+\[a_4 = p(3\alpha + 2) + q(3\beta + 2) = 3(p\alpha + q\beta) + 2(p + q)\]
+Substituting \(\alpha = \frac{1 + \sqrt{5}}{2}\) and \(\beta = \frac{1 - \sqrt{5}}{2}\):
+\[a_4 = 3\left(p\frac{1 + \sqrt{5}}{2} + q\frac{1 - \sqrt{5}}{2}\right) + 2(p + q) = \frac{7}{2}(p + q) + \frac{3}{2}(p - q)\sqrt{5}\]
+Since \(a_4 = 28\):
+\[\left(\frac{7}{2}(p + q) - 28\right) + \frac{3}{2}(p - q)\sqrt{5} = 0\]
+Because \(p\) and \(q\) are integers, both \(\frac{7}{2}(p + q) - 28\) and \(\frac{3}{2}(p - q)\) are rational. By the given fact:
+\[\frac{3}{2}(p - q) = 0 \implies p = q\]
+\[\frac{7}{2}(p + q) - 28 = 0 \implies p + q = 8\]
+Solving these simultaneously yields \(p = 4\) and \(q = 4\). Hence:
+\[p + 2q = 4 + 2(4) = 12\]</p><p><strong>Step 5: Check and Final Answer</strong><br/>When \(p = q = 4\), \(a_n = 4(\alpha^n + \beta^n)\); with \(a_0 = 8\), \(a_1 = 4\), \(a_2 = 12\), \(a_3 = 16\), \(a_4 = 28\), confirming \(a_4 = 28\). Therefore, \(p + 2q = 12\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(p, q \in \mathbb{Z}\), \(\alpha, \beta\) समीकरण \(x^2 - x - 1 = 0\) के भिन्न मूल हैं, \(a_n = p\alpha^n + q\beta^n\), तथा \(a_4 = 28\) है।</p><p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>द्विघात सूत्र से, मूल \(\alpha = \frac{1 + \sqrt{5}}{2}\) और \(\beta = \frac{1 - \sqrt{5}}{2}\) हैं।</p><p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>\(\alpha^4\) और \(\beta^4\) को रैखिक रूप में व्यक्त करने के लिए \(x^2 = x + 1\) का बार-बार उपयोग करने और दिए गए परिमेयता तथ्य को लागू करने पर।</p><p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(\alpha^2 = \alpha + 1\) का उपयोग करके \(\alpha^4\) को सरल करने पर:
+\[\alpha^3 = \alpha^2 + \alpha = 2\alpha + 1 \implies \alpha^4 = 2\alpha^2 + \alpha = 2(\alpha + 1) + \alpha = 3\alpha + 2\]
+इसी प्रकार, \(\beta^4 = 3\beta + 2\)। अतः:
+\[a_4 = p(3\alpha + 2) + q(3\beta + 2) = 3(p\alpha + q\beta) + 2(p + q)\]
+\(\alpha = \frac{1 + \sqrt{5}}{2}\) और \(\beta = \frac{1 - \sqrt{5}}{2}\) रखने पर:
+\[a_4 = 3\left(p\frac{1 + \sqrt{5}}{2} + q\frac{1 - \sqrt{5}}{2}\right) + 2(p + q) = \frac{7}{2}(p + q) + \frac{3}{2}(p - q)\sqrt{5}\]
+चूँकि \(a_4 = 28\) है:
+\[\left(\frac{7}{2}(p + q) - 28\right) + \frac{3}{2}(p - q)\sqrt{5} = 0\]
+चूँकि \(p\) और \(q\) पूर्णांक हैं, इसलिए \(\frac{7}{2}(p + q) - 28\) और \(\frac{3}{2}(p - q)\) दोनों परिमेय हैं। दिए गए तथ्य से:
+\[\frac{3}{2}(p - q) = 0 \implies p = q\]
+\[\frac{7}{2}(p + q) - 28 = 0 \implies p + q = 8\]
+इन्हें एक साथ हल करने पर \(p = 4\) और \(q = 4\) प्राप्त होता है। अतः:
+\[p + 2q = 4 + 2(4) = 12\]</p><p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>जब \(p = q = 4\), तब \(a_n = 4(\alpha^n + \beta^n)\); जहाँ \(a_0 = 8\), \(a_1 = 4\), \(a_2 = 12\), \(a_3 = 16\), \(a_4 = 28\), जो \(a_4 = 28\) की पुष्टि करता है। अतः, \(p + 2q = 12\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>21</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>14</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>7</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>12</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:quadratic-equations</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>

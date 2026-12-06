@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?><quiz>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_NUMERICAL_Q11 - Limit involving integral and trigonometric function</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be the real numbers such that</p>
+\[\lim_{x \to 0} \frac{1}{x^3} \left( \frac{\alpha}{2} \int_0^x \frac{1}{1 - t^2} \, dt + \beta x \cos x \right) = 2.\]
+<p>Then the value of \(\alpha + \beta\) is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given real numbers \(\alpha\) and \(\beta\) satisfying \(\lim_{x \to 0} \frac{1}{x^3} \left( \frac{\alpha}{2} \int_0^x \frac{1}{1 - t^2} \, dt + \beta x \cos x \right) = 2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(|t| &lt; 1\), the integrand \(\frac{1}{1 - t^2}\) is analytic and admits a convergent Maclaurin series, which can be integrated term by term.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Geometric series: \(\frac{1}{1 - t^2} = 1 + t^2 + t^4 + O(t^6)\) for \(|t| &lt; 1\).<br/>
+2. Maclaurin series of cosine: \(\cos x = 1 - \frac{x^2}{2!} + O(x^4)\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Integrating the series for \(\frac{1}{1 - t^2}\) from \(0\) to \(x\):<br/>
+\[\int_0^x \frac{1}{1 - t^2} \, dt = \int_0^x (1 + t^2 + O(t^4)) \, dt = x + \frac{x^3}{3} + O(x^5).\]
+Multiplying by \(\frac{\alpha}{2}\) and adding \(\beta x \cos x = \beta x - \frac{\beta}{2} x^3 + O(x^5)\):<br/>
+\[\frac{\alpha}{2} \int_0^x \frac{1}{1 - t^2} \, dt + \beta x \cos x = \left(\frac{\alpha}{2} + \beta\right) x + \left(\frac{\alpha}{6} - \frac{\beta}{2}\right) x^3 + O(x^5).\]
+Dividing by \(x^3\) and taking the limit as \(x \to 0\):<br/>
+\[\lim_{x \to 0} \left[ \frac{\frac{\alpha}{2} + \beta}{x^2} + \left(\frac{\alpha}{6} - \frac{\beta}{2}\right) + O(x^2) \right] = 2.\]
+For this limit to be finite, the coefficient of \(x^{-2}\) must vanish:<br/>
+\[\frac{\alpha}{2} + \beta = 0 \implies \beta = -\frac{\alpha}{2}.\]
+Equating the constant term to \(2\):<br/>
+\[\frac{\alpha}{6} - \frac{\beta}{2} = 2.\]
+Substituting \(\beta = -\frac{\alpha}{2}\):<br/>
+\[\frac{\alpha}{6} + \frac{\alpha}{4} = 2 \implies \frac{5\alpha}{12} = 2 \implies \alpha = \frac{24}{5} = 4.8.\]
+Then \(\beta = -\frac{4.8}{2} = -2.4\), so:<br/>
+\[\alpha + \beta = 4.8 - 2.4 = 2.4.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Checking the coefficients: \(\frac{4.8}{2} + (-2.4) = 0\) and \(\frac{4.8}{6} - \frac{-2.4}{2} = 0.8 + 1.2 = 2\). Hence, \(\alpha + \beta = 2.4\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2.4</text>
+      <tolerance>0.05</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:limits-and-series-expansion</text></tag>
+      <tag><text>chapter:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_NUMERICAL_Q12 - Sum of terms using functional equation and AP</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. Let \(f: \mathbb{R} \to \mathbb{R}\) be a function such that \(f(x) &gt; 0\) for all \(x \in \mathbb{R}\), and \(f(x + y) = f(x)f(y)\) for all \(x, y \in \mathbb{R}\).</p>
+<p>Let the real numbers \(a_1, a_2, \ldots, a_{50}\) be in an arithmetic progression. If \(f(a_{31}) = 64f(a_{25})\), and</p>
+\[\sum_{i=1}^{50} f(a_i) = 3(2^{25} + 1),\]
+<p>then the value of</p>
+\[\sum_{i=6}^{30} f(a_i)\]
+<p>is ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(f: \mathbb{R} \to \mathbb{R}\) with \(f(x) &gt; 0\) and \(f(x + y) = f(x)f(y)\) for all \(x, y \in \mathbb{R}\). The sequence \(a_1, a_2, \ldots, a_{50}\) is an arithmetic progression, \(f(a_{31}) = 64f(a_{25})\), and \(\sum_{i=1}^{50} f(a_i) = 3(2^{25} + 1)\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(d\) be the common difference of the arithmetic progression, so \(a_i = a_1 + (i - 1)d\). By induction on \(f(x+y) = f(x)f(y)\), we have \(f(x + nd) = f(x)(f(d))^n\) for any integer \(n\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>The sequence \(b_i = f(a_i) = f(a_1) r^{i-1}\), where \(r = f(d) &gt; 0\), is a geometric progression with sum \(\sum_{i=m}^{m+k-1} b_i = b_m \frac{r^k - 1}{r - 1}\) (for \(r \neq 1\)).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(f(a_{31}) = 64f(a_{25})\) and \(a_{31} = a_{25} + 6d\):<br/>
+\[f(a_{25} + 6d) = f(a_{25})(f(d))^6 = 64 f(a_{25}).\]
+Since \(f(a_{25}) &gt; 0\) and \(r = f(d) &gt; 0\), we get:<br/>
+\[r^6 = 64 \implies r = 2.\]
+Let \(A = f(a_1)\). Using the sum of the first \(50\) terms:<br/>
+\[\sum_{i=1}^{50} f(a_i) = A \frac{2^{50} - 1}{2 - 1} = A(2^{50} - 1) = A(2^{25} - 1)(2^{25} + 1).\]
+Equating this to the given sum \(3(2^{25} + 1)\):<br/>
+\[A(2^{25} - 1)(2^{25} + 1) = 3(2^{25} + 1) \implies A(2^{25} - 1) = 3.\]
+Now, compute the required sum from \(i = 6\) to \(i = 30\) (which has \(25\) terms starting at \(f(a_6) = A \cdot 2^5\)):<br/>
+\[\sum_{i=6}^{30} f(a_i) = (A \cdot 2^5) \frac{2^{25} - 1}{2 - 1} = 32 \cdot A(2^{25} - 1) = 32 \times 3 = 96.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Every term \(f(a_i)\) is positive and \(r = 2 &gt; 0\) is unique. Therefore, \(\sum_{i=6}^{30} f(a_i) = 96\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>96</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:geometric-progression</text></tag>
+      <tag><text>chapter:sequences-and-series</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="numerical">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION3_NUMERICAL_Q13 - Limit of product of solutions to differential equations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>For all \(x &gt; 0\), let \(y_1(x)\), \(y_2(x)\), and \(y_3(x)\) be the functions satisfying</p>
+\[\frac{dy_1}{dx} - (\sin x)^2 y_1 = 0, \quad y_1(1) = 5,\]
+\[\frac{dy_2}{dx} - (\cos x)^2 y_2 = 0, \quad y_2(1) = \frac{1}{3},\]
+\[\frac{dy_3}{dx} - \left( \frac{2 - x^3}{x^3} \right) y_3 = 0, \quad y_3(1) = \frac{3}{5e},\]
+<p>respectively. Then</p>
+\[\lim_{x \to 0^+} \frac{y_1(x)y_2(x)y_3(x) + 2x}{e^{3x} \sin x}\]
+<p>is equal to ________.</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given three first-order separable differential equations on \(x &gt; 0\) with initial conditions at \(x = 1\): \(y_1(1) = 5\), \(y_2(1) = \frac{1}{3}\), and \(y_3(1) = \frac{3}{5e}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since all initial values at \(x = 1\) are positive and the equations are homogeneous linear, \(y_1(x), y_2(x), y_3(x) &gt; 0\) for all \(x &gt; 0\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Solution of \(\frac{dy}{dx} - p(x)y = 0\) with \(y(1) = y_0\) is \(y(x) = y_0 \exp\left(\int_1^x p(t)\,dt\right)\).<br/>
+2. Standard limits: \(\lim_{x \to 0^+} \frac{\sin x}{x} = 1\) and \(\lim_{x \to 0^+} \frac{e^{-1/x^2}}{x} = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Solving for \(y_1(x)\) and \(y_2(x)\):<br/>
+\[y_1(x) = 5 \exp\left(\int_1^x \sin^2 t \, dt\right), \quad y_2(x) = \frac{1}{3} \exp\left(\int_1^x \cos^2 t \, dt\right).\]
+Multiplying them together and using \(\sin^2 t + \cos^2 t = 1\):<br/>
+\[y_1(x) y_2(x) = \frac{5}{3} \exp\left(\int_1^x 1 \, dt\right) = \frac{5}{3} e^{x - 1}.\]
+Solving for \(y_3(x)\):<br/>
+\[\int_1^x \left(\frac{2}{t^3} - 1\right) dt = \left[-\frac{1}{t^2} - t\right]_1^x = -\frac{1}{x^2} - x + 2.\]
+Thus:<br/>
+\[y_3(x) = \frac{3}{5e} \exp\left(2 - x - \frac{1}{x^2}\right) = \frac{3}{5} \exp\left(1 - x - \frac{1}{x^2}\right).\]
+Taking the product \(y_1(x)y_2(x)y_3(x)\):<br/>
+\[y_1(x)y_2(x)y_3(x) = \left(\frac{5}{3} e^{x - 1}\right) \left(\frac{3}{5} e^{1 - x - \frac{1}{x^2}}\right) = e^{-1/x^2}.\]
+Substituting this into the required limit:<br/>
+\[\lim_{x \to 0^+} \frac{e^{-1/x^2} + 2x}{e^{3x} \sin x} = \lim_{x \to 0^+} \frac{\frac{e^{-1/x^2}}{x} + 2}{e^{3x} \cdot \frac{\sin x}{x}}.\]
+As \(x \to 0^+\), let \(u = \frac{1}{x} \to +\infty\); then \(\frac{e^{-1/x^2}}{x} = \frac{u}{e^{u^2}} \to 0\). Also \(e^{3x} \to 1\) and \(\frac{\sin x}{x} \to 1\). Therefore, the limit is:<br/>
+\[\frac{0 + 2}{1 \cdot 1} = 2.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Alternatively, adding the three logarithmic derivatives directly gives \(\frac{d}{dx}\ln(y_1 y_2 y_3) = 1 + \frac{2}{x^3} - 1 = \frac{2}{x^3}\), which integrates directly to \(y_1 y_2 y_3 = e^{-1/x^2}\) using \(y_1(1)y_2(1)y_3(1) = \frac{1}{e}\). Thus, the limit is \(2\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>2</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:variable-separable-differential-equations</text></tag>
+      <tag><text>chapter:differential-equations</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION4_MATCHLIST_Q14 - Mean deviation and variance of frequency distribution</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider the following frequency distribution:</p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <tbody>
+    <tr>
+      <th>Value</th><td>4</td><td>5</td><td>8</td><td>9</td><td>6</td><td>12</td><td>11</td>
+    </tr>
+    <tr>
+      <th>Frequency</th><td>5</td><td>\(f_1\)</td><td>\(f_2\)</td><td>2</td><td>1</td><td>1</td><td>3</td>
+    </tr>
+  </tbody>
+</table>
+<p>Suppose that the sum of the frequencies is \(19\) and the median of this frequency distribution is \(6\). For the given frequency distribution, let \(\alpha\) denote the mean deviation about the mean, \(\beta\) denote the mean deviation about the median, and \(\sigma^2\) denote the variance.</p>
+<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) \(7f_1 + 9f_2\) is equal to</td><td>(1) \(146\)</td></tr>
+    <tr><td>(Q) \(19\alpha\) is equal to</td><td>(2) \(47\)</td></tr>
+    <tr><td>(R) \(19\beta\) is equal to</td><td>(3) \(48\)</td></tr>
+    <tr><td>(S) \(19\sigma^2\) is equal to</td><td>(4) \(145\)</td></tr>
+    <tr><td></td><td>(5) \(55\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>The total frequency is \(N = 19\) and the median is \(6\). Sorting the values in ascending order gives \(x_i \in \{4, 5, 6, 8, 9, 11, 12\}\) with respective frequencies \(5, f_1, 1, f_2, 2, 3, 1\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For \(N = 19\) (odd), the median is the \(\frac{19 + 1}{2} = 10\)-th observation when arranged in ascending order.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Mean: \(\bar{x} = \frac{1}{N} \sum f_i x_i\).<br/>
+2. Mean deviation about mean: \(\alpha = \frac{1}{N} \sum f_i |x_i - \bar{x}|\).<br/>
+3. Mean deviation about median \(M\): \(\beta = \frac{1}{N} \sum f_i |x_i - M|\).<br/>
+4. Variance: \(\sigma^2 = \frac{1}{N} \sum f_i (x_i - \bar{x})^2\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From the total frequency:<br/>
+\[5 + f_1 + 1 + f_2 + 2 + 3 + 1 = 19 \implies f_1 + f_2 = 7.\]
+Since the \(10\)-th observation is \(6\) and the value \(6\) has frequency \(1\), the cumulative frequency up to \(5\) must be \(9\):<br/>
+\[5 + f_1 = 9 \implies f_1 = 4, \quad \text{and} \quad f_2 = 7 - 4 = 3.\]
+Now evaluate each quantity:<br/>
+- For (P): \(7f_1 + 9f_2 = 7(4) + 9(3) = 28 + 27 = 55\), which matches (5).<br/>
+- Mean \(\bar{x}\):<br/>
+\[\bar{x} = \frac{4(5) + 5(4) + 6(1) + 8(3) + 9(2) + 11(3) + 12(1)}{19} = \frac{20 + 20 + 6 + 24 + 18 + 33 + 12}{19} = \frac{133}{19} = 7.\]
+- For (Q): \(19\alpha = \sum f_i |x_i - 7| = 5(3) + 4(2) + 1(1) + 3(1) + 2(2) + 3(4) + 1(5) = 15 + 8 + 1 + 3 + 4 + 12 + 5 = 48\), which matches (3).<br/>
+- For (R): \(19\beta = \sum f_i |x_i - 6| = 5(2) + 4(1) + 1(0) + 3(2) + 2(3) + 3(5) + 1(6) = 10 + 4 + 0 + 6 + 6 + 15 + 6 = 47\), which matches (2).<br/>
+- For (S): \(19\sigma^2 = \sum f_i (x_i - 7)^2 = 5(9) + 4(4) + 1(1) + 3(1) + 2(4) + 3(16) + 1(25) = 45 + 16 + 1 + 3 + 8 + 48 + 25 = 146\), which matches (1).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>The mean deviation about the median (\(47/19\)) is strictly less than the mean deviation about the mean (\(48/19\)), as expected. Thus, the correct matching is (P) \(\to\) (5), (Q) \(\to\) (3), (R) \(\to\) (2), (S) \(\to\) (1).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (5), (Q) \(\to\) (3), (R) \(\to\) (2), (S) \(\to\) (4)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (5), (Q) \(\to\) (2), (R) \(\to\) (3), (S) \(\to\) (1)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (5), (Q) \(\to\) (3), (R) \(\to\) (2), (S) \(\to\) (1)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (3), (Q) \(\to\) (2), (R) \(\to\) (5), (S) \(\to\) (4)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:measures-of-dispersion</text></tag>
+      <tag><text>chapter:statistics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION4_MATCHLIST_Q15 - Continuity monotonicity extrema and differentiability properties</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\mathbb{R}\) denote the set of all real numbers. For a real number \(x\), let \([x]\) denote the greatest integer less than or equal to \(x\). Let \(n\) denote a natural number.</p>
+<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) The minimum value of \(n\) for which the function \(f(x) = \left[ \frac{10x^3 - 45x^2 + 60x + 35}{n} \right]\) is continuous on the interval \([1, 2]\), is</td><td>(1) \(8\)</td></tr>
+    <tr><td>(Q) The minimum value of \(n\) for which \(g(x) = (2n^2 - 13n - 15)(x^3 + 3x)\), \(x \in \mathbb{R}\), is an increasing function on \(\mathbb{R}\), is</td><td>(2) \(9\)</td></tr>
+    <tr><td>(R) The smallest natural number \(n\) which is greater than \(5\), such that \(x = 3\) is a point of local minima of \(h(x) = (x^2 - 9)^n (x^2 + 2x + 3)\), is</td><td>(3) \(5\)</td></tr>
+    <tr><td>(S) Number of \(x_0 \in \mathbb{R}\) such that \(l(x) = \sum_{k=0}^4 \left(\sin|x - k| + \cos\left|x - k + \frac{1}{2}\right|\right)\), \(x \in \mathbb{R}\), is NOT differentiable at \(x_0\), is</td><td>(4) \(6\)</td></tr>
+    <tr><td></td><td>(5) \(10\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given four calculus conditions in List-I involving continuity of a greatest-integer function, monotonicity of a cubic, a local minimum of a polynomial, and non-differentiability of a trigonometric sum, where \(n \in \mathbb{N}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Natural numbers are \(\mathbb{N} = \{1, 2, 3, \dots\}\). A function \([u(x)]\) is continuous on \([1, 2]\) if and only if \(u(x)\) lies strictly between two consecutive integers (or is constant) on \([1, 2]\), wait: if \(u(x)\) attains an integer value in \((1, 2)\) or at an endpoint while varying, \([u(x)]\) jumps.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \([u(x)]\) is continuous on \([a, b]\) when the range of \(u(x)\) on \([a, b]\) contains no integer in its interior and does not jump at an endpoint.<br/>
+2. A differentiable function \(g\) is increasing on \(\mathbb{R}\) iff \(g'(x) \ge 0\) for all \(x \in \mathbb{R}\).<br/>
+3. \(\cos|t| = \cos t\) is differentiable everywhere, whereas \(\sin|t|\) is non-differentiable at \(t = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>- For (P): Let \(p(x) = 10x^3 - 45x^2 + 60x + 35\). Then \(p'(x) = 30x^2 - 90x + 60 = 30(x - 1)(x - 2) \le 0\) on \([1, 2]\), so \(p(x)\) decreases from \(p(1) = 60\) to \(p(2) = 55\). For \(f(x) = [p(x)/n]\) to be continuous on \([1, 2]\), the interval \([\frac{55}{n}, \frac{60}{n}]\) must not contain any integer, so there must exist an integer \(k\) such that \(k &lt; \frac{55}{n} &lt; \frac{60}{n} &lt; k + 1\). Testing \(n \ge 6\) (since length \(5/n &lt; 1\)):<br/>
+  - \(n = 6\): \([9.16, 10]\) contains \(10\).<br/>
+  - \(n = 7\): \([7.85, 8.57]\) contains \(8\).<br/>
+  - \(n = 8\): \([6.875, 7.5]\) contains \(7\).<br/>
+  - \(n = 9\): \([6.11, 6.67]\) lies strictly inside \((6, 7)\), so \(f(x) = 6\) is constant and continuous. Thus minimum \(n = 9\), matching (2).<br/>
+- For (Q): \(g'(x) = (2n^2 - 13n - 15)(3x^2 + 3)\). Since \(3x^2 + 3 &gt; 0\) for all \(x \in \mathbb{R}\), \(g\) is increasing iff \(2n^2 - 13n - 15 \ge 0 \iff (2n - 15)(n + 1) \ge 0 \iff n \ge 7.5\). The minimum natural number is \(n = 8\), matching (1).<br/>
+- For (R): \(h(x) = (x - 3)^n (x + 3)^n (x^2 + 2x + 3)\). Near \(x = 3\), both \((x + 3)^n\) and \((x^2 + 2x + 3) = (x + 1)^2 + 2\) are strictly positive. Thus \(x = 3\) is a local minimum of \(h(x)\) iff \((x - 3)^n\) has a local minimum at \(x = 3\), which holds iff \(n\) is even. The smallest even \(n &gt; 5\) is \(n = 6\), matching (4).<br/>
+- For (S): Since \(\cos|x - k + \frac{1}{2}| = \cos(x - k + \frac{1}{2})\) is smooth everywhere, non-differentiability can only occur at \(x = k\) for \(k \in \{0, 1, 2, 3, 4\}\) due to \(\sin|x - k|\). At \(x = k\), the left-hand derivative of \(\sin|x - k|\) is \(-1\) and the right-hand derivative is \(+1\), while all other terms are differentiable at \(x = k\). Hence \(l(x)\) is non-differentiable at \(5\) points, matching (3).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the correct matching is (P) \(\to\) (2), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (3).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (1), (Q) \(\to\) (3), (R) \(\to\) (2), (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (2), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (3)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (5), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (3)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (2), (Q) \(\to\) (3), (R) \(\to\) (1), (S) \(\to\) (5)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:calculus-properties</text></tag>
+      <tag><text>chapter:limits-continuity-and-differentiability</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+<question type="multichoice">
+    <name><text>JEEADVANCED_MATHEMATICS_2025_SECTION4_MATCHLIST_Q16 - Vector cross products and homogeneous linear system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\vec{w} = \hat{i} + \hat{j} - 2\hat{k}\), and \(\vec{u}\) and \(\vec{v}\) be two vectors, such that \(\vec{u} \times \vec{v} = \vec{w}\) and \(\vec{v} \times \vec{w} = \vec{u}\). Let \(\alpha, \beta, \gamma\), and \(t\) be real numbers such that</p>
+\[\vec{u} = \alpha \hat{i} + \beta \hat{j} + \gamma \hat{k}, \quad -t\alpha + \beta + \gamma = 0, \quad \alpha - t\beta + \gamma = 0, \quad \text{and} \quad \alpha + \beta - t\gamma = 0.\]
+<p>Match each entry in List-I to the correct entry in List-II and choose the correct option.</p>
+<table border="1" cellpadding="4" cellspacing="0">
+  <thead>
+    <tr><th>List-I</th><th>List-II</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>(P) \(|\vec{v}|^2\) is equal to</td><td>(1) \(0\)</td></tr>
+    <tr><td>(Q) If \(\alpha = \sqrt{3}\), then \(\gamma^2\) is equal to</td><td>(2) \(1\)</td></tr>
+    <tr><td>(R) If \(\alpha = \sqrt{3}\), then \((\beta + \gamma)^2\) is equal to</td><td>(3) \(2\)</td></tr>
+    <tr><td>(S) If \(\alpha = \sqrt{2}\), then \(t + 3\) is equal to</td><td>(4) \(3\)</td></tr>
+    <tr><td></td><td>(5) \(5\)</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>We are given \(\vec{w} = \hat{i} + \hat{j} - 2\hat{k}\), \(\vec{u} \times \vec{v} = \vec{w}\), \(\vec{v} \times \vec{w} = \vec{u}\), and \(\vec{u} = (\alpha, \beta, \gamma)\) satisfying the homogeneous linear system \(-t\alpha + \beta + \gamma = 0\), \(\alpha - t\beta + \gamma = 0\), \(\alpha + \beta - t\gamma = 0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Since \(\vec{w} \neq \vec{0}\), neither \(\vec{u}\) nor \(\vec{v}\) can be the zero vector.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Cross product properties: \(\vec{a} \times \vec{b}\) is orthogonal to both \(\vec{a}\) and \(\vec{b}\), and \(|\vec{a} \times \vec{b}| = |\vec{a}||\vec{b}|\sin\theta\).<br/>
+2. A homogeneous linear system \(M\vec{u} = \vec{0}\) has a non-trivial solution iff \(\det(M) = 0\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>From \(\vec{u} \times \vec{v} = \vec{w}\) and \(\vec{v} \times \vec{w} = \vec{u}\), the vectors \(\vec{u}, \vec{v}, \vec{w}\) are mutually orthogonal. Taking magnitudes:<br/>
+\[|\vec{u}||\vec{v}| = |\vec{w}| \quad \text{and} \quad |\vec{v}||\vec{w}| = |\vec{u}|.\]
+Substituting \(|\vec{u}| = |\vec{v}||\vec{w}|\) into the first equation gives \(|\vec{v}|^2 |\vec{w}| = |\vec{w}| \implies |\vec{v}|^2 = 1\) (since \(|\vec{w}| = \sqrt{6} \neq 0\)). Thus, (P) matches (2).<br/>
+Also, \(|\vec{u}|^2 = |\vec{w}|^2 = 6\), so \(\alpha^2 + \beta^2 + \gamma^2 = 6\). Orthogonality \(\vec{u} \cdot \vec{w} = 0\) gives:<br/>
+\[\alpha + \beta - 2\gamma = 0.\]
+Since \(\vec{u} \neq \vec{0}\), the determinant of the homogeneous system for \((\alpha, \beta, \gamma)\) must vanish:<br/>
+\[\begin{vmatrix} -t &amp; 1 &amp; 1 \\ 1 &amp; -t &amp; 1 \\ 1 &amp; 1 &amp; -t \end{vmatrix} = (2 - t)(t + 1)^2 = 0 \implies t = 2 \text{ or } t = -1.\]
+- Case 1 (\(t = 2\)): The system gives \(\alpha = \beta = \gamma\). Then \(3\alpha^2 = 6 \implies \alpha^2 = 2\).<br/>
+- Case 2 (\(t = -1\)): The system gives \(\alpha + \beta + \gamma = 0\). Combining with \(\alpha + \beta - 2\gamma = 0\) yields \(3\gamma = 0 \implies \gamma = 0\) and \(\beta = -\alpha\). Then \(2\alpha^2 = 6 \implies \alpha^2 = 3\).<br/>
+Now evaluate (Q), (R), and (S):<br/>
+- For (Q): When \(\alpha = \sqrt{3}\), \(\alpha^2 = 3\), so Case 2 applies: \(\gamma = 0 \implies \gamma^2 = 0\), matching (1).<br/>
+- For (R): When \(\alpha = \sqrt{3}\), \(\beta = -\sqrt{3}\) and \(\gamma = 0\), so \((\beta + \gamma)^2 = (-\sqrt{3})^2 = 3\), matching (4).<br/>
+- For (S): When \(\alpha = \sqrt{2}\), \(\alpha^2 = 2\), so Case 1 applies: \(t = 2 \implies t + 3 = 5\), matching (5).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Both cases satisfy \(\alpha + \beta - 2\gamma = 0\) and \(\alpha^2 + \beta^2 + \gamma^2 = 6\). Therefore, the correct matching is (P) \(\to\) (2), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (5).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(P) \(\to\) (2), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (2), (Q) \(\to\) (4), (R) \(\to\) (3), (S) \(\to\) (5)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (2), (Q) \(\to\) (1), (R) \(\to\) (4), (S) \(\to\) (3)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>(P) \(\to\) (5), (Q) \(\to\) (4), (R) \(\to\) (1), (S) \(\to\) (3)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2025</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-4</text></tag>
+      <tag><text>topic:vector-product</text></tag>
+      <tag><text>chapter:vector-algebra</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:hard</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    <tag><text>review:required</text></tag></tags>
+  </question>
+</quiz>

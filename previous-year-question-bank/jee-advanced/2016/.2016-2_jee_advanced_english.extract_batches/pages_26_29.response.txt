@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION2_MCQ_Q47 - Locus of complex number reciprocal</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, b \in \mathbb{R}\) and \(a^2 + b^2 \neq 0\). Suppose \(S = \left\{ z \in \mathbb{C} : z = \frac{1}{a + ibt}, t \in \mathbb{R}, t \neq 0 \right\}\), where \(i = \sqrt{-1}\). If \(z = x + iy\) and \(z \in S\), then \((x, y)\) lies on</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(a, b \in \mathbb{R}\) with \(a^2 + b^2 \neq 0\), and \(z = x + iy = \frac{1}{a + ibt}\) for \(t \in \mathbb{R} \setminus \{0\}\).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>Rationalizing the denominator:<br/>\[x + iy = \frac{a - ibt}{a^2 + b^2t^2} \implies x = \frac{a}{a^2 + b^2t^2}, \quad y = \frac{-bt}{a^2 + b^2t^2}\]<br/>Note that \(x^2 + y^2 = \frac{a^2 + b^2t^2}{(a^2 + b^2t^2)^2} = \frac{1}{a^2 + b^2t^2}\).<br/>1. Case \(a \neq 0, b \neq 0\):<br/>From \(x = a(x^2 + y^2)\), we get:<br/>\[x^2 + y^2 - \frac{x}{a} = 0 \implies \left(x - \frac{1}{2a}\right)^2 + y^2 = \left(\frac{1}{2|a|}\right)^2\]<br/>- When \(a &gt; 0, b \neq 0\), this is a circle with centre \(\left(\frac{1}{2a}, 0\right)\) and radius \(\frac{1}{2a}\).<br/>- When \(a &lt; 0, b \neq 0\), the centre is \(\left(\frac{1}{2a}, 0\right)\) (not \(\left(-\frac{1}{2a}, 0\right)\)) and radius is \(-\frac{1}{2a}\).<br/>2. Case \(a \neq 0, b = 0\):<br/>Here \(y = 0\) and \(x = \frac{1}{a}\), so \((x, y)\) lies on the \(x\)-axis.<br/>3. Case \(a = 0, b \neq 0\):<br/>Here \(x = 0\) and \(y = -\frac{1}{bt}\), so \((x, y)\) lies on the \(y\)-axis.</p><p><strong>Step 3: Final Conclusion</strong><br/>\((x, y)\) lies on the circle with radius \(\frac{1}{2a}\) and centre \(\left(\frac{1}{2a}, 0\right)\) for \(a &gt; 0, b \neq 0\); on the \(x\)-axis for \(a \neq 0, b = 0\); and on the \(y\)-axis for \(a = 0, b \neq 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the circle with radius \(\frac{1}{2a}\) and centre \(\left(\frac{1}{2a}, 0\right)\) for \(a &gt; 0, b \neq 0\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>the circle with radius \(-\frac{1}{2a}\) and centre \(\left(-\frac{1}{2a}, 0\right)\) for \(a &lt; 0, b \neq 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the \(x\)-axis for \(a \neq 0, b = 0\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the \(y\)-axis for \(a = 0, b \neq 0\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION2_MCQ_Q48 - Shortest distance between parabola and circle</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(P\) be the point on the parabola \(y^2 = 4x\) which is at the shortest distance from the center \(S\) of the circle \(x^2 + y^2 - 4x - 16y + 64 = 0\). Let \(Q\) be the point on the circle dividing the line segment \(SP\) internally. Then</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Parabola: \(y^2 = 4x\). Circle: \(x^2 + y^2 - 4x - 16y + 64 = 0\), which rewrites as \((x - 2)^2 + (y - 8)^2 = 4\), having center \(S = (2, 8)\) and radius \(r = 2\).</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>The shortest distance from a point \(S\) to a smooth curve occurs along the normal to the curve passing through \(S\). The normal to \(y^2 = 4ax\) at \((at^2, 2at)\) is \(y + tx = 2at + at^3\).</p><p><strong>Step 3: Step-by-Step Working</strong><br/>1. For \(y^2 = 4x\), \(a = 1\). Let \(P = (t^2, 2t)\). The normal at \(P\) is \(y + tx = 2t + t^3\).<br/>2. Since the normal passes through \(S(2, 8)\):<br/>\[8 + 2t = 2t + t^3 \implies t^3 = 8 \implies t = 2\]<br/>Hence \(P = (4, 4)\).<br/>3. Distance \(SP\):<br/>\[SP = \sqrt{(4 - 2)^2 + (4 - 8)^2} = \sqrt{4 + 16} = 2\sqrt{5}\]<br/>4. Since \(Q\) lies on the circle and on segment \(SP\), \(SQ = r = 2\) and \(QP = SP - SQ = 2\sqrt{5} - 2\). Thus:<br/>\[SQ : QP = 2 : (2\sqrt{5} - 2) = 1 : (\sqrt{5} - 1) = (\sqrt{5} + 1) : 4\]<br/>5. The normal to the parabola at \(P(4, 4)\) (\(t = 2\)) is \(y + 2x = 12\). Setting \(y = 0\) gives the \(x\)-intercept \(x = 6\).<br/>6. The tangent to the circle at \(Q\) is perpendicular to the radius \(SQ\) (which lies along \(SP\)). Since the slope of \(SP\) is \(\frac{4 - 8}{4 - 2} = -2\), the slope of the tangent at \(Q\) is \(-\frac{1}{-2} = \frac{1}{2}\).</p><p><strong>Step 4: Final Conclusion</strong><br/>\(SP = 2\sqrt{5}\), the \(x\)-intercept of the normal to the parabola at \(P\) is \(6\), and the slope of the tangent to the circle at \(Q\) is \(\frac{1}{2}\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>\(SP = 2\sqrt{5}\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>\(SQ : QP = (\sqrt{5} + 1) : 2\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the \(x\)-intercept of the normal to the parabola at \(P\) is \(6\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>the slope of the tangent to the circle at \(Q\) is \(\frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION2_MCQ_Q49 - Solutions of two-variable linear system</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(a, \lambda, \mu \in \mathbb{R}\). Consider the system of linear equations</p><p>\[ax + 2y = \lambda\]</p><p>\[3x - 2y = \mu\]</p><p>Which of the following statement(s) is(are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>System of linear equations: \(ax + 2y = \lambda\) and \(3x - 2y = \mu\), where \(a, \lambda, \mu \in \mathbb{R}\).</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>For a \(2 \times 2\) linear system, a unique solution exists if and only if the coefficient determinant \(\Delta \neq 0\).</p><p><strong>Step 3: Step-by-Step Working</strong><br/>1. Compute the determinant of the coefficient matrix:<br/>\[\Delta = \begin{vmatrix} a &amp; 2 \\ 3 &amp; -2 \end{vmatrix} = -2a - 6 = -2(a + 3)\]<br/>- If \(a \neq -3\), then \(\Delta \neq 0\), so the system has a unique solution for all values of \(\lambda\) and \(\mu\).<br/>2. If \(a = -3\), adding the two equations \(-3x + 2y = \lambda\) and \(3x - 2y = \mu\) yields \(0 = \lambda + \mu\):<br/>- If \(\lambda + \mu = 0\), the two equations are identical, so the system has infinitely many solutions.<br/>- If \(\lambda + \mu \neq 0\), the equations are inconsistent, so the system has no solution.</p><p><strong>Step 4: Final Conclusion</strong><br/>If \(a \neq -3\), the system has a unique solution for all \(\lambda, \mu\); if \(a = -3\), the system has infinitely many solutions when \(\lambda + \mu = 0\) and no solution when \(\lambda + \mu \neq 0\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If \(a = -3\), then the system has infinitely many solutions for all values of \(\lambda\) and \(\mu\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(a \neq -3\), then the system has a unique solution for all values of \(\lambda\) and \(\mu\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(\lambda + \mu = 0\), then the system has infinitely many solutions for \(a = -3\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If \(\lambda + \mu \neq 0\), then the system has no solution for \(a = -3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION2_MCQ_Q50 - Vector cross and dot product conditions in R3</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Let \(\hat{u} = u_1\hat{i} + u_2\hat{j} + u_3\hat{k}\) be a unit vector in \(\mathbb{R}^3\) and \(\hat{w} = \frac{1}{\sqrt{6}}(\hat{i} + \hat{j} + 2\hat{k})\). Given that there exists a vector \(\vec{v}\) in \(\mathbb{R}^3\) such that \(|\hat{u} \times \vec{v}| = 1\) and \(\hat{w} \cdot (\hat{u} \times \vec{v}) = 1\). Which of the following statement(s) is(are) correct?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(|\hat{u}| = 1\), \(\hat{w} = \frac{1}{\sqrt{6}}(\hat{i} + \hat{j} + 2\hat{k})\) (which is also a unit vector since \(\frac{1 + 1 + 4}{6} = 1\)), \(|\hat{u} \times \vec{v}| = 1\), and \(\hat{w} \cdot (\hat{u} \times \vec{v}) = 1\).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>1. Since \(|\hat{w}| = 1\) and \(|\hat{u} \times \vec{v}| = 1\), the dot product \(\hat{w} \cdot (\hat{u} \times \vec{v}) = 1\) implies that the angle between \(\hat{w}\) and \(\hat{u} \times \vec{v}\) is \(0\), so:<br/>\[\hat{u} \times \vec{v} = \hat{w}\]<br/>2. If \(\vec{v}_0\) is any vector satisfying \(\hat{u} \times \vec{v}_0 = \hat{w}\), then for any scalar \(k \in \mathbb{R}\), the vector \(\vec{v} = \vec{v}_0 + k\hat{u}\) also satisfies:<br/>\[\hat{u} \times (\vec{v}_0 + k\hat{u}) = \hat{u} \times \vec{v}_0 + k(\hat{u} \times \hat{u}) = \hat{w}\]<br/>Hence, there are infinitely many choices for \(\vec{v}\).<br/>3. Because \(\hat{u} \times \vec{v} = \hat{w}\), the vector \(\hat{u}\) is perpendicular to \(\hat{w}\), so \(\hat{u} \cdot \hat{w} = 0\):<br/>\[u_1 + u_2 + 2u_3 = 0\]<br/>- If \(\hat{u}\) lies in the \(xy\)-plane, then \(u_3 = 0\), giving \(u_1 + u_2 = 0 \implies |u_1| = |u_2|\).<br/>- If \(\hat{u}\) lies in the \(xz\)-plane, then \(u_2 = 0\), giving \(u_1 + 2u_3 = 0 \implies |u_1| = 2|u_3|\) (not \(2|u_1| = |u_3|\)).</p><p><strong>Step 3: Final Conclusion</strong><br/>There are infinitely many choices for \(\vec{v}\), and if \(\hat{u}\) lies in the \(xy\)-plane then \(|u_1| = |u_2|\).</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>There is exactly one choice for such \(\vec{v}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>There are infinitely many choices for such \(\vec{v}\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If \(\hat{u}\) lies in the \(xy\)-plane then \(|u_1| = |u_2|\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>If \(\hat{u}\) lies in the \(xz\)-plane then \(2|u_1| = |u_3|\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION3_MCQ_Q51 - Probability that team T1 scores more points</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 1</strong></p><p>Football teams \(T_1\) and \(T_2\) have to play two games against each other. It is assumed that the outcomes of the two games are independent. The probabilities of \(T_1\) winning, drawing and losing a game against \(T_2\) are \(\frac{1}{2}, \frac{1}{6}\) and \(\frac{1}{3}\), respectively. Each team gets \(3\) points for a win, \(1\) point for a draw and \(0\) point for a loss in a game. Let \(X\) and \(Y\) denote the total points scored by teams \(T_1\) and \(T_2\), respectively, after two games.</p><p>\(P(X &gt; Y)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>In each of two independent games between \(T_1\) and \(T_2\):<br/>- \(P(T_1\text{ wins}) = \frac{1}{2}\) (\(T_1\) gets \(3\) points, \(T_2\) gets \(0\)).<br/>- \(P(\text{draw}) = \frac{1}{6}\) (each gets \(1\) point).<br/>- \(P(T_1\text{ loses}) = \frac{1}{3}\) (\(T_1\) gets \(0\) points, \(T_2\) gets \(3\)).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>The event \(X &gt; Y\) occurs in two mutually exclusive ways:<br/>1. \(T_1\) wins both games (\(X = 6, Y = 0\)):<br/>\[P(\text{WW}) = \frac{1}{2} \times \frac{1}{2} = \frac{1}{4}\]<br/>2. \(T_1\) wins one game and draws the other (\(X = 4, Y = 1\)), in either order:<br/>\[P(\text{WD or DW}) = 2 \times \frac{1}{2} \times \frac{1}{6} = \frac{1}{6}\]<br/>3. Summing these probabilities:<br/>\[P(X &gt; Y) = \frac{1}{4} + \frac{1}{6} = \frac{3 + 2}{12} = \frac{5}{12}\]</p><p><strong>Step 3: Check and Final Answer</strong><br/>\(0 &lt; \frac{5}{12} &lt; 1\). Thus, \(P(X &gt; Y) = \frac{5}{12}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{4}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{5}{12}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{7}{12}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION3_MCQ_Q52 - Probability that both teams score equal points</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 1</strong></p><p>Football teams \(T_1\) and \(T_2\) have to play two games against each other. It is assumed that the outcomes of the two games are independent. The probabilities of \(T_1\) winning, drawing and losing a game against \(T_2\) are \(\frac{1}{2}, \frac{1}{6}\) and \(\frac{1}{3}\), respectively. Each team gets \(3\) points for a win, \(1\) point for a draw and \(0\) point for a loss in a game. Let \(X\) and \(Y\) denote the total points scored by teams \(T_1\) and \(T_2\), respectively, after two games.</p><p>\(P(X = Y)\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>For two independent games between \(T_1\) and \(T_2\), \(P(\text{W}) = \frac{1}{2}\), \(P(\text{D}) = \frac{1}{6}\), and \(P(\text{L}) = \frac{1}{3}\) from \(T_1\)'s perspective.</p><p><strong>Step 2: Step-by-Step Working</strong><br/>The event \(X = Y\) occurs in two mutually exclusive ways:<br/>1. Both games are draws (\(X = 2, Y = 2\)):<br/>\[P(\text{DD}) = \frac{1}{6} \times \frac{1}{6} = \frac{1}{36}\]<br/>2. \(T_1\) wins one game and loses the other (\(X = 3, Y = 3\)), in either order:<br/>\[P(\text{WL or LW}) = 2 \times \frac{1}{2} \times \frac{1}{3} = \frac{1}{3}\]<br/>3. Summing these probabilities:<br/>\[P(X = Y) = \frac{1}{36} + \frac{1}{3} = \frac{1 + 12}{36} = \frac{13}{36}\]</p><p><strong>Step 3: Check and Final Answer</strong><br/>\(0 &lt; \frac{13}{36} &lt; 1\). Thus, \(P(X = Y) = \frac{13}{36}\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{11}{36}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{3}\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{13}{36}\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\frac{1}{2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION3_MCQ_Q53 - Orthocentre of triangle formed by focus and intersections</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 2</strong></p><p>Let \(F_1(x_1, 0)\) and \(F_2(x_2, 0)\), for \(x_1 &lt; 0\) and \(x_2 &gt; 0\), be the foci of the ellipse \(\frac{x^2}{9} + \frac{y^2}{8} = 1\). Suppose a parabola having vertex at the origin and focus at \(F_2\) intersects the ellipse at point \(M\) in the first quadrant and at point \(N\) in the fourth quadrant.</p><p>The orthocentre of the triangle \(F_1MN\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Ellipse: \(\frac{x^2}{9} + \frac{y^2}{8} = 1\), so \(a^2 = 9, b^2 = 8\), and \(c = \sqrt{9 - 8} = 1\). Thus \(F_1 = (-1, 0)\) and \(F_2 = (1, 0)\).<br/>The parabola with vertex \((0, 0)\) and focus \(F_2(1, 0)\) has equation \(y^2 = 4x\).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>1. Find the intersection points \(M\) and \(N\) by substituting \(y^2 = 4x\) into the ellipse:<br/>\[\frac{x^2}{9} + \frac{4x}{8} = 1 \implies 2x^2 + 9x - 18 = 0 \implies (2x - 3)(x + 6) = 0\]<br/>Since \(x \geq 0\) on \(y^2 = 4x\), we have \(x = \frac{3}{2}\) and \(y^2 = 4\left(\frac{3}{2}\right) = 6 \implies y = \pm\sqrt{6}\).<br/>Thus, \(M = \left(\frac{3}{2}, \sqrt{6}\right)\) and \(N = \left(\frac{3}{2}, -\sqrt{6}\right)\).<br/>2. By symmetry about the \(x\)-axis, the altitude from \(F_1(-1, 0)\) to \(MN\) lies along the \(x\)-axis, so the orthocentre \(H\) has coordinates \((h, 0)\).<br/>3. The altitude from \(M\) to \(F_1N\) is perpendicular to \(F_1N\):<br/>\[\text{Slope of } F_1N = \frac{-\sqrt{6} - 0}{\frac{3}{2} - (-1)} = -\frac{2\sqrt{6}}{5}\]<br/>\[\text{Slope of } MH = \frac{0 - \sqrt{6}}{h - \frac{3}{2}} = \frac{-\sqrt{6}}{h - \frac{3}{2}}\]<br/>Using \(m_{F_1N} \cdot m_{MH} = -1\):<br/>\[\left(-\frac{2\sqrt{6}}{5}\right)\left(\frac{-\sqrt{6}}{h - \frac{3}{2}}\right) = -1 \implies \frac{12}{5\left(h - \frac{3}{2}\right)} = -1 \implies h - \frac{3}{2} = -\frac{12}{5} \implies h = \frac{3}{2} - \frac{12}{5} = -\frac{9}{10}\]</p><p><strong>Step 3: Final Answer</strong><br/>The orthocentre of \(\triangle F_1MN\) is \(\left(-\frac{9}{10}, 0\right)\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\left(-\frac{9}{10}, 0\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{2}{3}, 0\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{9}{10}, 0\right)\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(\left(\frac{2}{3}, \sqrt{6}\right)\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEE_ADVANCED_MATHEMATICS_2016_SECTION3_MCQ_Q54 - Ratio of areas of triangle MQR and quadrilateral MF1NF2</text></name>
+    <questiontext format="html"><text><![CDATA[<p><strong>PARAGRAPH 2</strong></p><p>Let \(F_1(x_1, 0)\) and \(F_2(x_2, 0)\), for \(x_1 &lt; 0\) and \(x_2 &gt; 0\), be the foci of the ellipse \(\frac{x^2}{9} + \frac{y^2}{8} = 1\). Suppose a parabola having vertex at the origin and focus at \(F_2\) intersects the ellipse at point \(M\) in the first quadrant and at point \(N\) in the fourth quadrant.</p><p>If the tangents to the ellipse at \(M\) and \(N\) meet at \(R\) and the normal to the parabola at \(M\) meets the \(x\)-axis at \(Q\), then the ratio of area of the triangle \(MQR\) to area of the quadrilateral \(MF_1NF_2\) is</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>From the ellipse \(\frac{x^2}{9} + \frac{y^2}{8} = 1\) and parabola \(y^2 = 4x\), the foci are \(F_1(-1, 0)\) and \(F_2(1, 0)\), and the intersection points are \(M\left(\frac{3}{2}, \sqrt{6}\right)\) and \(N\left(\frac{3}{2}, -\sqrt{6}\right)\).</p><p><strong>Step 2: Step-by-Step Working</strong><br/>1. Find \(R\): The tangent to the ellipse at \(M\left(\frac{3}{2}, \sqrt{6}\right)\) is:<br/>\[\frac{x \cdot \frac{3}{2}}{9} + \frac{y\sqrt{6}}{8} = 1 \implies \frac{x}{6} + \frac{y\sqrt{6}}{8} = 1\]<br/>By symmetry, the tangents at \(M\) and \(N\) intersect on the \(x\)-axis (\(y = 0\)), giving \(x_R = 6\), so \(R = (6, 0)\).<br/>2. Find \(Q\): For the parabola \(y^2 = 4x\) (\(a = 1\)), the subnormal at any point is constant and equal to \(2a = 2\). Hence, the \(x\)-intercept of the normal at \(M\) is:<br/>\[x_Q = x_M + 2 = \frac{3}{2} + 2 = \frac{7}{2} \implies Q = \left(\frac{7}{2}, 0\right)\]<br/>3. Area of \(\triangle MQR\):<br/>The base \(QR = 6 - \frac{7}{2} = \frac{5}{2}\) lies on the \(x\)-axis, and the height is \(y_M = \sqrt{6}\):<br/>\[\text{Area}(\triangle MQR) = \frac{1}{2} \times \frac{5}{2} \times \sqrt{6} = \frac{5\sqrt{6}}{4}\]<br/>4. Area of quadrilateral \(MF_1NF_2\):<br/>Its diagonals \(MN\) (length \(2\sqrt{6}\)) and \(F_1F_2\) (length \(2\)) are perpendicular, so:<br/>\[\text{Area}(MF_1NF_2) = \frac{1}{2} \times MN \times F_1F_2 = \frac{1}{2} \times 2\sqrt{6} \times 2 = 2\sqrt{6}\]<br/>5. Compute the ratio:<br/>\[\frac{\text{Area}(\triangle MQR)}{\text{Area}(MF_1NF_2)} = \frac{\frac{5\sqrt{6}}{4}}{2\sqrt{6}} = \frac{5}{8}\]</p><p><strong>Step 3: Final Answer</strong><br/>The required ratio is \(5 : 8\).</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(3 : 4\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(4 : 5\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(5 : 8\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(2 : 3\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2016</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:mathematics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

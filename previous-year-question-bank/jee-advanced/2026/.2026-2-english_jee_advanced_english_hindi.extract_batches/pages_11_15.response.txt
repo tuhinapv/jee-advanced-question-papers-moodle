@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION1_Q04 - Time period of small radial oscillations</text></name>
+    <questiontext format="html"><text><![CDATA[<p>A particle of mass \(m\), and angular momentum \(\ell\) is moving in a circular orbit of radius \(r_0\) under the influence of an attractive force \(\vec{F}(r) = -\frac{k}{r^2}\hat{r}\). Keeping its angular momentum unchanged, the particle is displaced radially by a small distance \(\delta r \ll r_0\), due to which its radial distance varies periodically. The corresponding time period is:</p><hr/><p>द्रव्यमान \(m\) और कोणीय संवेग \(\ell\) का एक कण एक आकर्षक बल \(\vec{F}(r) = -\frac{k}{r^2}\hat{r}\) के प्रभाव में त्रिज्या \(r_0\) की एक वृत्ताकार कक्षा में गति कर रहा है। इसके कोणीय संवेग को अपरिवर्तित रखते हुए, कण को त्रिज्यीय रूप से एक छोटी दूरी \(\delta r \ll r_0\) तक विस्थापित किया जाता है, जिसके कारण इसकी त्रिज्यीय दूरी आवर्ती रूप से परिवर्तित होती है। संगत आवर्तकाल है:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Particle mass \(m\), constant angular momentum \(\ell\), equilibrium circular orbit radius \(r_0\), central attractive force \(\vec{F}(r) = -\frac{k}{r^2}\hat{r}\), and small radial displacement \(\delta r \ll r_0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Radial unit vector \(\hat{r}\) points outward from the force center; \(k &gt; 0\) for an attractive force.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Effective potential energy for central force motion: \(U_{\text{eff}}(r) = U(r) + \frac{\ell^2}{2mr^2}\), where \(U(r) = -\int \vec{F}\cdot d\vec{r} = -\frac{k}{r}\).<br/>2. Circular orbit equilibrium condition: \(\left.\frac{dU_{\text{eff}}}{dr}\right|_{r=r_0} = 0\).<br/>3. Effective spring constant for small radial oscillations: \(k_{\text{eff}} = \left.\frac{d^2U_{\text{eff}}}{dr^2}\right|_{r=r_0}\).<br/>4. Time period of simple harmonic motion: \(T = 2\pi\sqrt{\frac{m}{k_{\text{eff}}}}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>The effective potential energy is:<br/>\[U_{\text{eff}}(r) = -\frac{k}{r} + \frac{\ell^2}{2mr^2}.\]<br/>Differentiating with respect to \(r\) and setting to zero at \(r = r_0\):<br/>\[\frac{dU_{\text{eff}}}{dr} = \frac{k}{r^2} - \frac{\ell^2}{mr^3} = 0 \quad \text{at } r = r_0 \implies r_0 = \frac{\ell^2}{mk}.\]<br/>Differentiating a second time:<br/>\[\frac{d^2U_{\text{eff}}}{dr^2} = -\frac{2k}{r^3} + \frac{3\ell^2}{mr^4}.\]<br/>Evaluating at \(r = r_0\), using \(\frac{\ell^2}{mr_0} = k\):<br/>\[k_{\text{eff}} = -\frac{2k}{r_0^3} + \frac{3k}{r_0^3} = \frac{k}{r_0^3}.\]<br/>Therefore, the time period of small radial oscillations is:<br/>\[T = 2\pi\sqrt{\frac{m}{k_{\text{eff}}}} = 2\pi\sqrt{\frac{mr_0^3}{k}}.\]<br/>Substituting \(r_0 = \frac{\ell^2}{mk}\):<br/>\[T = 2\pi\sqrt{\frac{m}{k}\left(\frac{\ell^2}{mk}\right)^3} = 2\pi\sqrt{\frac{\ell^6}{m^2k^4}} = \frac{2\pi\ell^3}{mk^2}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>For an inverse-square force, the radial oscillation period equals the Keplerian orbital period \(T = 2\pi\sqrt{\frac{mr_0^3}{k}} = \frac{2\pi\ell^3}{mk^2}\), which gives closed elliptical orbits. Dimensionally, \([\ell^3/(mk^2)] = \frac{(\text{kg m}^2\text{ s}^{-1})^3}{\text{kg}\cdot(\text{kg m}^3\text{ s}^{-2})^2} = \text{s}\). Thus, the corresponding time period is \(\frac{2\pi\ell^3}{mk^2}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>कण का द्रव्यमान \(m\), नियत कोणीय संवेग \(\ell\), साम्य वृत्ताकार कक्षा की त्रिज्या \(r_0\), केंद्रीय आकर्षक बल \(\vec{F}(r) = -\frac{k}{r^2}\hat{r}\), तथा अल्प त्रिज्यीय विस्थापन \(\delta r \ll r_0\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>त्रिज्यीय एकांक सदिश \(\hat{r}\) बल केंद्र से बाहर की ओर इंगित करता है; आकर्षक बल के लिए \(k &gt; 0\) है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. केंद्रीय बल गति के लिए प्रभावी स्थितिज ऊर्जा: \(U_{\text{eff}}(r) = U(r) + \frac{\ell^2}{2mr^2}\), जहाँ \(U(r) = -\int \vec{F}\cdot d\vec{r} = -\frac{k}{r}\)।<br/>2. वृत्ताकार कक्षा साम्य की शर्त: \(\left.\frac{dU_{\text{eff}}}{dr}\right|_{r=r_0} = 0\)।<br/>3. अल्प त्रिज्यीय दोलनों के लिए प्रभावी स्प्रिंग नियतांक: \(k_{\text{eff}} = \left.\frac{d^2U_{\text{eff}}}{dr^2}\right|_{r=r_0}\)।<br/>4. सरल आवर्त गति का आवर्तकाल: \(T = 2\pi\sqrt{\frac{m}{k_{\text{eff}}}}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>प्रभावी स्थितिज ऊर्जा है:<br/>\[U_{\text{eff}}(r) = -\frac{k}{r} + \frac{\ell^2}{2mr^2}।\]<br/>\(r\) के सापेक्ष अवकलन करके \(r = r_0\) पर शून्य रखने पर:<br/>\[\frac{dU_{\text{eff}}}{dr} = \frac{k}{r^2} - \frac{\ell^2}{mr^3} = 0 \quad (r = r_0 \text{ पर}) \implies r_0 = \frac{\ell^2}{mk}।\]<br/>दूसरी बार अवकलन करने पर:<br/>\[\frac{d^2U_{\text{eff}}}{dr^2} = -\frac{2k}{r^3} + \frac{3\ell^2}{mr^4}।\]<br/>\(r = r_0\) पर \(\frac{\ell^2}{mr_0} = k\) का उपयोग करके मान निकालने पर:<br/>\[k_{\text{eff}} = -\frac{2k}{r_0^3} + \frac{3k}{r_0^3} = \frac{k}{r_0^3}।\]<br/>अतः अल्प त्रिज्यीय दोलनों का आवर्तकाल है:<br/>\[T = 2\pi\sqrt{\frac{m}{k_{\text{eff}}}} = 2\pi\sqrt{\frac{mr_0^3}{k}}।\]<br/>\(r_0 = \frac{\ell^2}{mk}\) रखने पर:<br/>\[T = 2\pi\sqrt{\frac{m}{k}\left(\frac{\ell^2}{mk}\right)^3} = 2\pi\sqrt{\frac{\ell^6}{m^2k^4}} = \frac{2\pi\ell^3}{mk^2}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>व्युत्क्रम-वर्ग बल के लिए, त्रिज्यीय दोलन आवर्तकाल केप्लर के कक्षीय आवर्तकाल \(T = 2\pi\sqrt{\frac{mr_0^3}{k}} = \frac{2\pi\ell^3}{mk^2}\) के बराबर होता है। विमीय रूप से, \([\ell^3/(mk^2)] = \text{s}\) है। अतः संगत आवर्तकाल \(\frac{2\pi\ell^3}{mk^2}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\frac{2\pi\ell^3}{mk^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(2\pi\sqrt{\frac{m}{k}}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2\pi\ell^3}{3mk^2}\)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>\(\frac{2\pi\ell^3}{5mk^2}\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:gravitation</text></tag>
+      <tag><text>typology:calculation-mcq</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q05 - Two isosceles prisms with plane mirror</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider two isosceles prisms 1 and 2 with prism angles \(A_1\) and \(A_2\) and refractive indices \(n_1\) and \(n_2\), respectively, as shown in the figure. The faces \(a_1b_1\) and \(a_2b_2\) are parallel to each other and perpendicular to the mirror \(M\). If a ray of light is incident on the face \(a_1c_1\) and emerges from the face \(a_2c_2\), then the correct statement(s) is/are:</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Two isosceles prisms with plane mirror" /></p><hr/><p>चित्र में दर्शाए अनुसार क्रमशः प्रिज्म कोणों \(A_1\) और \(A_2\) तथा अपवर्तनांकों \(n_1\) और \(n_2\) वाले दो समद्विबाहु प्रिज्मों 1 और 2 पर विचार कीजिए। फलक \(a_1b_1\) और \(a_2b_2\) एक-दूसरे के समांतर हैं और दर्पण \(M\) के लंबवत हैं। यदि प्रकाश की एक किरण फलक \(a_1c_1\) पर आपतित होती है और फलक \(a_2c_2\) से निर्गत होती है, तो सही कथन है/हैं:</p>
+<p><img src="@@PLUGINFILE@@/img-0.jpeg" alt="Two isosceles prisms with plane mirror" /></p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Two isosceles prisms 1 and 2 have apex angles \(A_1, A_2\) and refractive indices \(n_1, n_2\). Faces \(a_1b_1 \parallel a_2b_2\), and both are perpendicular to plane mirror \(M\). Angle of incidence on \(a_1c_1\) is \(i_1\), angle of emergence from \(a_1b_1\) is \(e_1\), angle of incidence on \(a_2b_2\) is \(i_2\), and angle of emergence from \(a_2c_2\) is \(e_2\). \(\theta\) is the angle between the angle bisectors of \(A_1\) and \(A_2\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>All angles of incidence and emergence are measured with respect to the outward normals of the respective prism faces.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Law of reflection on plane mirror \(M\): angle of incidence equals angle of reflection.<br/>2. Minimum deviation condition in a prism of angle \(A\) and refractive index \(n\): \(i = e\) and \(\sin i = \sin e = n\sin\left(\frac{A}{2}\right)\).<br/>3. Thin prism minimum deviation: \(\delta_m = (n - 1)A\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Since \(a_1b_1 \parallel a_2b_2\) and both are perpendicular to mirror \(M\), the normals to faces \(a_1b_1\) and \(a_2b_2\) are parallel to \(M\). A ray emerging from \(a_1b_1\) at angle \(e_1\) to its normal strikes \(M\) at grazing angle \(e_1\), reflects at the same grazing angle \(e_1\), and therefore strikes \(a_2b_2\) at angle \(i_2 = e_1\) to its normal. Thus, \(e_1 = i_2\) always holds.<br/><br/>1. If prism 1 is at minimum deviation, then \(\sin e_1 = n_1\sin\left(\frac{A_1}{2}\right)\). Since \(i_2 = e_1\) always, \(\sin i_2 = n_1\sin\left(\frac{A_1}{2}\right)\) is always true.<br/>2. If both prisms are at minimum deviation, then \(\sin e_1 = n_1\sin\left(\frac{A_1}{2}\right)\) and \(\sin i_2 = n_2\sin\left(\frac{A_2}{2}\right)\). Equating \(e_1 = i_2\) gives \(n_1\sin\left(\frac{A_1}{2}\right) = n_2\sin\left(\frac{A_2}{2}\right)\), so \(\frac{n_2}{n_1} = \frac{\sin(A_1/2)}{\sin(A_2/2)}\).<br/>3. If only prism 2 is at minimum deviation, \(\sin i_2 = n_2\sin\left(\frac{A_2}{2}\right)\), which implies \(\sin e_1 = n_2\sin\left(\frac{A_2}{2}\right)\). However, \(i_1\) need not equal \(e_1\) unless prism 1 is also at minimum deviation, so \(\sin i_1 = n_2\sin\left(\frac{A_2}{2}\right)\) is not always true.<br/>4. From the geometry of the isosceles prisms, the angle bisector of \(A_1\) makes an angle \(\frac{A_1}{2}\) with \(a_1b_1\), and the angle bisector of \(A_2\) makes an angle \(\frac{A_2}{2}\) with \(a_2b_2\). Since \(a_1b_1 \parallel a_2b_2\), the angle \(\theta\) between the two bisectors is \(\theta = \frac{A_1}{2} + \frac{A_2}{2}\). For thin prisms at minimum deviation, \(A_1 = \frac{\delta_{m1}}{n_1 - 1}\) and \(A_2 = \frac{\delta_{m2}}{n_2 - 1}\), giving \(\theta = \frac{\delta_{m1}}{2(n_1 - 1)} + \frac{\delta_{m2}}{2(n_2 - 1)}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Hence, the correct statements are: if both prisms are at minimum deviation, \(\frac{n_2}{n_1} = \sin\left(\frac{A_1}{2}\right)/\sin\left(\frac{A_2}{2}\right)\); if both prisms are thin and at minimum deviation, \(\theta = \frac{\delta_{m1}}{2(n_1-1)} + \frac{\delta_{m2}}{2(n_2-1)}\); and if prism 1 is at minimum deviation, \(\sin i_2 = n_1\sin\left(\frac{A_1}{2}\right)\) is always true.</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>दो समद्विबाहु प्रिज्मों 1 और 2 के शीर्ष कोण \(A_1, A_2\) और अपवर्तनांक \(n_1, n_2\) हैं। फलक \(a_1b_1 \parallel a_2b_2\), और दोनों समतल दर्पण \(M\) के लंबवत हैं। \(a_1c_1\) पर आपतन कोण \(i_1\), \(a_1b_1\) से निर्गत कोण \(e_1\), \(a_2b_2\) पर आपतन कोण \(i_2\), और \(a_2c_2\) से निर्गत कोण \(e_2\) है। \(\theta\), \(A_1\) और \(A_2\) के कोण समद्विभाजकों के बीच का कोण है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>सभी आपतन और निर्गत कोण संबंधित प्रिज्म फलकों के बाहरी अभिलंबों के सापेक्ष मापे गए हैं।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. समतल दर्पण \(M\) पर परावर्तन का नियम: आपतन कोण बराबर परावर्तन कोण।<br/>2. कोण \(A\) और अपवर्तनांक \(n\) वाले प्रिज्म में न्यूनतम विचलन की शर्त: \(i = e\) और \(\sin i = \sin e = n\sin\left(\frac{A}{2}\right)\)।<br/>3. पतले प्रिज्म का न्यूनतम विचलन: \(\delta_m = (n - 1)A\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>चूँकि \(a_1b_1 \parallel a_2b_2\) और दोनों दर्पण \(M\) के लंबवत हैं, इसलिए फलकों \(a_1b_1\) और \(a_2b_2\) के अभिलंब \(M\) के समांतर हैं। \(a_1b_1\) से अपने अभिलंब से \(e_1\) कोण पर निकलने वाली किरण \(M\) से \(e_1\) कोण पर टकराती है, उसी \(e_1\) कोण पर परावर्तित होती है, और इसलिए \(a_2b_2\) पर उसके अभिलंब से \(i_2 = e_1\) कोण पर आपतित होती है। अतः \(e_1 = i_2\) सदैव सत्य है।<br/><br/>1. यदि प्रिज्म 1 न्यूनतम विचलन की स्थिति में है, तो \(\sin e_1 = n_1\sin\left(\frac{A_1}{2}\right)\)। चूँकि \(i_2 = e_1\) सदैव सत्य है, इसलिए \(\sin i_2 = n_1\sin\left(\frac{A_1}{2}\right)\) सदैव सत्य है।<br/>2. यदि दोनों प्रिज्म न्यूनतम विचलन की स्थिति में हैं, तो \(\sin e_1 = n_1\sin\left(\frac{A_1}{2}\right)\) और \(\sin i_2 = n_2\sin\left(\frac{A_2}{2}\right)\)। \(e_1 = i_2\) रखने पर \(n_1\sin\left(\frac{A_1}{2}\right) = n_2\sin\left(\frac{A_2}{2}\right)\), अतः \(\frac{n_2}{n_1} = \frac{\sin(A_1/2)}{\sin(A_2/2)}\) प्राप्त होता है।<br/>3. यदि केवल प्रिज्म 2 न्यूनतम विचलन की स्थिति में है, तो \(\sin i_2 = n_2\sin\left(\frac{A_2}{2}\right)\), जिससे \(\sin e_1 = n_2\sin\left(\frac{A_2}{2}\right)\) प्राप्त होता है। परंतु \(i_1\) का \(e_1\) के बराबर होना आवश्यक नहीं है जब तक कि प्रिज्म 1 भी न्यूनतम विचलन में न हो, अतः \(\sin i_1 = n_2\sin\left(\frac{A_2}{2}\right)\) सदैव सत्य नहीं है।<br/>4. समद्विबाहु प्रिज्मों की ज्यामिति से, \(A_1\) का कोण समद्विभाजक \(a_1b_1\) से \(\frac{A_1}{2}\) कोण बनाता है, और \(A_2\) का कोण समद्विभाजक \(a_2b_2\) से \(\frac{A_2}{2}\) कोण बनाता है। चूँकि \(a_1b_1 \parallel a_2b_2\), दोनों समद्विभाजकों के बीच का कोण \(\theta = \frac{A_1}{2} + \frac{A_2}{2}\) है। पतले प्रिज्मों के लिए न्यूनतम विचलन पर \(A_1 = \frac{\delta_{m1}}{n_1 - 1}\) और \(A_2 = \frac{\delta_{m2}}{n_2 - 1}\), जिससे \(\theta = \frac{\delta_{m1}}{2(n_1 - 1)} + \frac{\delta_{m2}}{2(n_2 - 1)}\) प्राप्त होता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सही कथन ये हैं: यदि दोनों प्रिज्म न्यूनतम विचलन की स्थिति में हैं, तो \(\frac{n_2}{n_1} = \sin\left(\frac{A_1}{2}\right)/\sin\left(\frac{A_2}{2}\right)\); यदि दोनों प्रिज्म पतले हैं और न्यूनतम विचलन में हैं, तो \(\theta = \frac{\delta_{m1}}{2(n_1-1)} + \frac{\delta_{m2}}{2(n_2-1)}\); तथा यदि प्रिज्म 1 न्यूनतम विचलन में है, तो \(\sin i_2 = n_1\sin\left(\frac{A_1}{2}\right)\) सदैव सत्य है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If both the prisms are at minimum deviation condition, then \(\frac{n_2}{n_1} = \sin\left(\frac{A_1}{2}\right) / \sin\left(\frac{A_2}{2}\right)\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If prism 2 is at minimum deviation condition, then \(\sin i_1 = n_2 \sin\left(\frac{A_2}{2}\right)\) is always true.</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If both the prisms 1 and 2 are thin and are at minimum deviation condition with angles of deviation \(\delta_{m1}\) and \(\delta_{m2}\), respectively, then \(\theta = \frac{\delta_{m1}}{2(n_1-1)} + \frac{\delta_{m2}}{2(n_2-1)}\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If prism 1 is at minimum deviation condition, then \(\sin i_2 = n_1 \sin\left(\frac{A_1}{2}\right)\) is always true.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:ray-optics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:diagram</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q06 - Charged particle motion in electric, magnetic, and gravitational fields</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a vacuum chamber, a particle of charge \(1\,\mu\text{C}\) and mass \(1\,\text{mg}\) is projected with a velocity \((\hat{i} + 2\hat{j})\,\text{m s}^{-1}\) from the \(XZ\) plane at time \(t = 0\) in an electric field of \(1\hat{i}\,\text{V m}^{-1}\). At \(t = 0.2\,\text{s}\), the electric field is switched off and a magnetic field of \(6\hat{j}\,\text{T}\) is switched on. The acceleration due to gravity is \(-10\hat{j}\,\text{m s}^{-2}\). Correct option(s) is/are:</p><hr/><p>एक निर्वात कक्ष में, \(1\,\mu\text{C}\) आवेश और \(1\,\text{mg}\) द्रव्यमान वाले एक कण को समय \(t = 0\) पर \(XZ\) तल से \((\hat{i} + 2\hat{j})\,\text{m s}^{-1}\) के वेग से \(1\hat{i}\,\text{V m}^{-1}\) के विद्युत क्षेत्र में प्रक्षेपित किया जाता है। \(t = 0.2\,\text{s}\) पर, विद्युत क्षेत्र को बंद कर दिया जाता है और \(6\hat{j}\,\text{T}\) का चुंबकीय क्षेत्र चालू कर दिया जाता है। गुरुत्वीय त्वरण \(-10\hat{j}\,\text{m s}^{-2}\) है। सही विकल्प है/हैं:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Charge \(q = 1\ \mu\text{C} = 10^{-6}\text{ C}\), mass \(m = 1\text{ mg} = 10^{-6}\text{ kg}\), so \(\frac{q}{m} = 1\text{ C kg}^{-1}\). At \(t = 0\): \(y(0) = 0\) (on \(XZ\) plane), \(\vec{v}(0) = (\hat{i} + 2\hat{j})\text{ m s}^{-1}\). For \(0 \le t \le 0.2\text{ s}\): \(\vec{E} = 1\hat{i}\text{ V m}^{-1}\), \(\vec{g} = -10\hat{j}\text{ m s}^{-2}\). For \(t &gt; 0.2\text{ s}\): \(\vec{E} = \vec{0}\), \(\vec{B} = 6\hat{j}\text{ T}\), \(\vec{g} = -10\hat{j}\text{ m s}^{-2}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The \(XZ\) plane corresponds to \(y = 0\), and the vertical direction is along \(\hat{j}\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Lorentz force with gravity: \(\vec{a} = \frac{q}{m}(\vec{E} + \vec{v} \times \vec{B}) + \vec{g}\).<br/>2. Uniformly accelerated motion: \(v = u + at\), \(s = ut + \frac{1}{2}at^2\).<br/>3. Radius of circular projection perpendicular to \(\vec{B}\): \(R = \frac{mv_{\perp}}{qB}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Interval \(0 \le t \le 0.2\text{ s}\):</strong><br/>Acceleration is \(\vec{a} = \frac{q}{m}\vec{E} + \vec{g} = 1\hat{i} - 10\hat{j}\text{ m s}^{-2}\).<br/>At \(t = 0.2\text{ s}\):<br/>\[v_x(0.2) = 1 + 1(0.2) = 1.2\text{ m s}^{-1}, \quad v_y(0.2) = 2 - 10(0.2) = 0\text{ m s}^{-1}, \quad v_z(0.2) = 0,\]<br/>\[y(0.2) = 0 + 2(0.2) - \frac{1}{2}(10)(0.2)^2 = 0.4 - 0.2 = 0.2\text{ m} = 20\text{ cm}.\]<br/><br/><strong>Interval \(t &gt; 0.2\text{ s}\):</strong><br/>Since \(\vec{B} = 6\hat{j}\text{ T}\), the magnetic force \(q(\vec{v} \times \vec{B})\) has zero \(\hat{j}\)-component. Thus, the vertical acceleration remains \(a_y = -10\text{ m s}^{-2}\), while the motion in the \(XZ\) plane is uniform circular motion with constant speed \(v_{xz} = v_x(0.2) = 1.2\text{ m s}^{-1}\).<br/>1. Radius of the circular trajectory projection for \(t &gt; 0.2\text{ s}\):<br/>\[R = \frac{m v_{xz}}{q B} = \frac{1.2}{1 \times 6} = 0.2\text{ m} = 20\text{ cm}.\]<br/>2. Vertical position for \(t \ge 0.2\text{ s}\) (with \(\Delta t = t - 0.2\text{ s}\) and \(v_y(0.2) = 0\)):<br/>\[y(t) = 0.2 - \frac{1}{2}(10)(\Delta t)^2 = 0.2 - 5(\Delta t)^2\text{ m}.\]<br/>- At \(t = 0.3\text{ s}\) (\(\Delta t = 0.1\text{ s}\)): \(y(0.3) = 0.2 - 5(0.01) = 0.15\text{ m} = 15\text{ cm}\).<br/>- At \(t = 0.35\text{ s}\) (\(\Delta t = 0.15\text{ s}\)): \(y(0.35) = 0.2 - 5(0.0225) = 0.0875\text{ m} = 8.75\text{ cm} \neq 0\).<br/>- At \(t = 0.4\text{ s}\) (\(\Delta t = 0.2\text{ s}\)): \(y(0.4) = 0.2 - 5(0.04) = 0\text{ m} = 0\text{ cm} \neq 10\text{ cm}\).</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: the vertical distance from the \(XZ\) plane at \(t = 0.3\text{ s}\) is \(15\text{ cm}\), and the radius of the trajectory for \(t &gt; 0.2\text{ s}\) is \(20\text{ cm}\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>आवेश \(q = 1\ \mu\text{C} = 10^{-6}\text{ C}\), द्रव्यमान \(m = 1\text{ mg} = 10^{-6}\text{ kg}\), अतः \(\frac{q}{m} = 1\text{ C kg}^{-1}\)। \(t = 0\) पर: \(y(0) = 0\) (\(XZ\) तल पर), \(\vec{v}(0) = (\hat{i} + 2\hat{j})\text{ m s}^{-1}\)। \(0 \le t \le 0.2\text{ s}\) के लिए: \(\vec{E} = 1\hat{i}\text{ V m}^{-1}\), \(\vec{g} = -10\hat{j}\text{ m s}^{-2}\)। \(t &gt; 0.2\text{ s}\) के लिए: \(\vec{E} = \vec{0}\), \(\vec{B} = 6\hat{j}\text{ T}\), \(\vec{g} = -10\hat{j}\text{ m s}^{-2}\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>\(XZ\) तल \(y = 0\) के संगत है, और ऊर्ध्वाधर दिशा \(\hat{j}\) के अनुदिश है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. गुरुत्वाकर्षण के साथ लॉरेंत्ज़ बल: \(\vec{a} = \frac{q}{m}(\vec{E} + \vec{v} \times \vec{B}) + \vec{g}\)।<br/>2. एकसमान त्वरित गति: \(v = u + at\), \(s = ut + \frac{1}{2}at^2\)।<br/>3. \(\vec{B}\) के लंबवत वृत्ताकार प्रक्षेप की त्रिज्या: \(R = \frac{mv_{\perp}}{qB}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>अंतराल \(0 \le t \le 0.2\text{ s}\):</strong><br/>त्वरण \(\vec{a} = \frac{q}{m}\vec{E} + \vec{g} = 1\hat{i} - 10\hat{j}\text{ m s}^{-2}\) है।<br/>\(t = 0.2\text{ s}\) पर:<br/>\[v_x(0.2) = 1 + 1(0.2) = 1.2\text{ m s}^{-1}, \quad v_y(0.2) = 2 - 10(0.2) = 0\text{ m s}^{-1}, \quad v_z(0.2) = 0,\]<br/>\[y(0.2) = 0 + 2(0.2) - \frac{1}{2}(10)(0.2)^2 = 0.4 - 0.2 = 0.2\text{ m} = 20\text{ cm}।\]<br/><br/><strong>अंतराल \(t &gt; 0.2\text{ s}\):</strong><br/>चूँकि \(\vec{B} = 6\hat{j}\text{ T}\), चुंबकीय बल \(q(\vec{v} \times \vec{B})\) का \(\hat{j}\)-घटक शून्य है। अतः ऊर्ध्वाधर त्वरण \(a_y = -10\text{ m s}^{-2}\) बना रहता है, जबकि \(XZ\) तल में गति नियत चाल \(v_{xz} = v_x(0.2) = 1.2\text{ m s}^{-1}\) के साथ एकसमान वृत्ताकार गति होती है।<br/>1. \(t &gt; 0.2\text{ s}\) के लिए प्रक्षेप पथ की त्रिज्या:<br/>\[R = \frac{m v_{xz}}{q B} = \frac{1.2}{1 \times 6} = 0.2\text{ m} = 20\text{ cm}।\]<br/>2. \(t \ge 0.2\text{ s}\) के लिए ऊर्ध्वाधर स्थिति (\(\Delta t = t - 0.2\text{ s}\) और \(v_y(0.2) = 0\) के साथ):<br/>\[y(t) = 0.2 - \frac{1}{2}(10)(\Delta t)^2 = 0.2 - 5(\Delta t)^2\text{ m}।\]<br/>- \(t = 0.3\text{ s}\) (\(\Delta t = 0.1\text{ s}\)) पर: \(y(0.3) = 0.2 - 5(0.01) = 0.15\text{ m} = 15\text{ cm}\)।<br/>- \(t = 0.35\text{ s}\) (\(\Delta t = 0.15\text{ s}\)) पर: \(y(0.35) = 0.2 - 5(0.0225) = 0.0875\text{ m} = 8.75\text{ cm} \neq 0\)।<br/>- \(t = 0.4\text{ s}\) (\(\Delta t = 0.2\text{ s}\)) पर: \(y(0.4) = 0.2 - 5(0.04) = 0\text{ m} = 0\text{ cm} \neq 10\text{ cm}\)।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं: \(t = 0.3\text{ s}\) पर \(XZ\) तल से कण की ऊर्ध्वाधर दूरी \(15\text{ cm}\) है, तथा \(t &gt; 0.2\text{ s}\) के लिए कण के प्रक्षेप पथ की त्रिज्या \(20\text{ cm}\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The vertical distance of the particle from the \(XZ\) plane at \(t = 0.3\text{ s}\) is \(15\text{ cm}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The vertical distance of the particle from the \(XZ\) plane at \(t = 0.4\text{ s}\) is \(10\text{ cm}\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The radius of the trajectory of the particle for \(t &gt; 0.2\text{ s}\) is \(20\text{ cm}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The particle will be in the \(XZ\) plane at \(t = 0.35\text{ s}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:magnetic-effects-of-current</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q07 - Equipotential locus of two point charges</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two charges \(Q_1 = q\) and \(Q_2 = mq\) are placed at the points \(P_1(a, b)\) and \(P_2(ma, mb)\), respectively, in the \(XY\) plane, where \(a, b \neq 0\) and \(m \neq 0, 1\). If \(V_1\) is the potential at a point in the \(XY\) plane due to charge \(Q_1\) and \(V_2\) is the potential at that point due to charge \(Q_2\). Correct statement(s) for the points at which \(|V_1| = |V_2|\) is/are:</p><hr/><p>दो आवेश \(Q_1 = q\) और \(Q_2 = mq\) क्रमशः \(XY\) तल में बिंदुओं \(P_1(a, b)\) और \(P_2(ma, mb)\) पर रखे गए हैं, जहाँ \(a, b \neq 0\) और \(m \neq 0, 1\) है। यदि \(V_1\), आवेश \(Q_1\) के कारण \(XY\) तल के किसी बिंदु पर विभव है और \(V_2\), आवेश \(Q_2\) के कारण उस बिंदु पर विभव है, तो उन बिंदुओं के लिए जहाँ \(|V_1| = |V_2|\) है, सही कथन है/हैं:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(Q_1 = q\) at \(P_1(a, b)\), \(Q_2 = mq\) at \(P_2(ma, mb)\) with \(a, b \neq 0\) and \(m \neq 0, 1\). Condition: \(|V_1| = |V_2|\) at \((x, y)\) in the \(XY\) plane.</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Electrostatic potential due to a point charge \(Q\) at distance \(r\) is \(V = \frac{Q}{4\pi\varepsilon_0 r}\), with \(V = 0\) at infinity.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. \(|V_1| = |V_2| \implies \frac{|q|}{r_1} = \frac{|mq|}{r_2} \implies r_2 = |m| r_1\).<br/>2. Standard circle equation: \(x^2 + y^2 + 2gx + 2fy + c = 0\) has center \((-g, -f)\) and radius \(\sqrt{g^2 + f^2 - c}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Squaring \(r_2 = |m|r_1\):<br/>\[(x - ma)^2 + (y - mb)^2 = m^2\left[(x - a)^2 + (y - b)^2\right].\]<br/>Expanding both sides:<br/>\[x^2 + y^2 - 2m(ax + by) + m^2(a^2 + b^2) = m^2(x^2 + y^2) - 2m^2(ax + by) + m^2(a^2 + b^2).\]<br/>Canceling \(m^2(a^2 + b^2)\) and rearranging:<br/>\[(m^2 - 1)(x^2 + y^2) - 2m(m - 1)(ax + by) = 0.\]<br/>Since \(m \neq 1\), dividing by \((m - 1)\) yields the general locus:<br/>\[(m + 1)(x^2 + y^2) - 2m(ax + by) = 0.\]<br/><br/>Now examine each case:<br/>1. For \(m = -1\): \((0)(x^2 + y^2) - 2(-1)(ax + by) = 0 \implies ax + by = 0\). This is true.<br/>2. For \(m = 2\): \(3(x^2 + y^2) - 4(ax + by) = 0 \implies x^2 + y^2 - \frac{4}{3}ax - \frac{4}{3}by = 0\). This is a circle centered at \(\left(\frac{2}{3}a, \frac{2}{3}b\right)\) with radius \(\sqrt{\left(\frac{2}{3}a\right)^2 + \left(\frac{2}{3}b\right)^2} = \frac{2}{3}\sqrt{a^2 + b^2}\). This is true.<br/>3. For \(m = -2\): \((-1)(x^2 + y^2) + 4(ax + by) = 0 \implies x^2 + y^2 - 4ax - 4by = 0\). This is a circle centered at \((2a, 2b)\) with radius \(\sqrt{(2a)^2 + (2b)^2} = 2\sqrt{a^2 + b^2}\). This is true.<br/>4. For \(m = -3\): \((-2)(x^2 + y^2) + 6(ax + by) = 0 \implies x^2 + y^2 - 3ax - 3by = 0\), which is a circle, not the straight line \(3bx + 3ay = 0\). This is false.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Note that for all \(m \neq \pm 1\), the locus is an Apollonius circle passing through the origin \((0, 0)\). Thus, the correct statements are the ones for \(m = -1\), \(m = 2\), and \(m = -2\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>\(Q_1 = q\) बिंदु \(P_1(a, b)\) पर और \(Q_2 = mq\) बिंदु \(P_2(ma, mb)\) पर स्थित है, जहाँ \(a, b \neq 0\) और \(m \neq 0, 1\) है। शर्त: \(XY\) तल में \((x, y)\) पर \(|V_1| = |V_2|\) है।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>दूरी \(r\) पर स्थित बिंदु आवेश \(Q\) के कारण स्थिरवैद्युत विभव \(V = \frac{Q}{4\pi\varepsilon_0 r}\) होता है, जहाँ अनंत पर \(V = 0\) माना गया है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. \(|V_1| = |V_2| \implies \frac{|q|}{r_1} = \frac{|mq|}{r_2} \implies r_2 = |m| r_1\)।<br/>2. वृत्त का मानक समीकरण: \(x^2 + y^2 + 2gx + 2fy + c = 0\) का केंद्र \((-g, -f)\) और त्रिज्या \(\sqrt{g^2 + f^2 - c}\) होती है।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>\(r_2 = |m|r_1\) का वर्ग करने पर:<br/>\[(x - ma)^2 + (y - mb)^2 = m^2\left[(x - a)^2 + (y - b)^2\right]।\]<br/>दोनों पक्षों का प्रसार करने पर:<br/>\[x^2 + y^2 - 2m(ax + by) + m^2(a^2 + b^2) = m^2(x^2 + y^2) - 2m^2(ax + by) + m^2(a^2 + b^2)।\]<br/>\(m^2(a^2 + b^2)\) को निरस्त कर पुनर्व्यवस्थित करने पर:<br/>\[(m^2 - 1)(x^2 + y^2) - 2m(m - 1)(ax + by) = 0।\]<br/>चूँकि \(m \neq 1\), \((m - 1)\) से भाग देने पर व्यापक बिंदुपथ प्राप्त होता है:<br/>\[(m + 1)(x^2 + y^2) - 2m(ax + by) = 0।\]<br/><br/>अब प्रत्येक स्थिति की जाँच करने पर:<br/>1. \(m = -1\) के लिए: \((0)(x^2 + y^2) - 2(-1)(ax + by) = 0 \implies ax + by = 0\)। यह सत्य है।<br/>2. \(m = 2\) के लिए: \(3(x^2 + y^2) - 4(ax + by) = 0 \implies x^2 + y^2 - \frac{4}{3}ax - \frac{4}{3}by = 0\)। यह केंद्र \(\left(\frac{2}{3}a, \frac{2}{3}b\right)\) और त्रिज्या \(\sqrt{\left(\frac{2}{3}a\right)^2 + \left(\frac{2}{3}b\right)^2} = \frac{2}{3}\sqrt{a^2 + b^2}\) वाला एक वृत्त है। यह सत्य है।<br/>3. \(m = -2\) के लिए: \((-1)(x^2 + y^2) + 4(ax + by) = 0 \implies x^2 + y^2 - 4ax - 4by = 0\)। यह केंद्र \((2a, 2b)\) और त्रिज्या \(\sqrt{(2a)^2 + (2b)^2} = 2\sqrt{a^2 + b^2}\) वाला एक वृत्त है। यह सत्य है।<br/>4. \(m = -3\) के लिए: \((-2)(x^2 + y^2) + 6(ax + by) = 0 \implies x^2 + y^2 - 3ax - 3by = 0\), जो एक वृत्त है, न कि सरल रेखा \(3bx + 3ay = 0\)। यह असत्य है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>ध्यान दें कि सभी \(m \neq \pm 1\) के लिए, बिंदुपथ मूल बिंदु \((0, 0)\) से गुजरने वाला एक अपोलोनियस वृत्त है। अतः \(m = -1\), \(m = 2\), और \(m = -2\) से संबंधित कथन सत्य हैं।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(m = -1\), locus of these points is \(ax + by = 0\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(m = 2\), the locus of these points is a circle of radius \(\frac{2}{3}\sqrt{a^2 + b^2}\) centered at \(\left(\frac{2}{3}a, \frac{2}{3}b\right)\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>For \(m = -2\), the locus of these points is a circle of radius \(2\sqrt{a^2 + b^2}\) centered at \((2a, 2b)\)</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>For \(m = -3\), locus of these points is \(3bx + 3ay = 0\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q08 - Rotational motion of electric dipole in uniform field</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Consider an electric dipole comprising two charges \(+q\) and \(-q\) each with mass \(m\), separated by a fixed distance \(d\) and initially at rest with its dipole moment pointing along \(\hat{i}\). A uniform electric field \(E\hat{j}\) is turned on at time \(t = 0\) and it is turned off at \(t = t_{f}\), when the dipole moment makes an angle \(\theta_{f}\) with \(\hat{i}\). Neglecting any sources of energy loss, correct option(s) is/are:</p><hr/><p>एक वैद्युत द्विध्रुव पर विचार कीजिए जिसमें \(+q\) और \(-q\) आवेश हैं, जिनमें से प्रत्येक का द्रव्यमान \(m\) है, जो एक निश्चित दूरी \(d\) से पृथक हैं और प्रारंभ में विराम अवस्था में हैं तथा इसका द्विध्रुव आघूर्ण \(\hat{i}\) की दिशा में है। समय \(t = 0\) पर एकसमान विद्युत क्षेत्र \(E\hat{j}\) चालू किया जाता है और \(t = t_{f}\) पर इसे बंद कर दिया जाता है, जब द्विध्रुव आघूर्ण \(\hat{i}\) के साथ \(\theta_{f}\) कोण बनाता है। ऊर्जा हानि के किसी भी स्रोत को नगण्य मानते हुए, सही विकल्प है/हैं:</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Dipole charges \(+q\) and \(-q\), each of mass \(m\), fixed separation \(d\), initially at rest with \(\vec{p}_0 = qd\hat{i}\). Uniform electric field \(\vec{E} = E\hat{j}\) is active for \(0 \le t \le t_f\), until the dipole makes angle \(\theta_f\) with \(\hat{i}\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Angle \(\theta\) is measured from \(+\hat{i}\) towards \(+\hat{j}\). No friction or radiation losses.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Net force on a dipole in a uniform electric field: \(\vec{F}_{\text{net}} = q\vec{E} + (-q)\vec{E} = \vec{0}\).<br/>2. Moment of inertia of two equal masses \(m\) separated by \(d\) about their center of mass: \(I = 2m\left(\frac{d}{2}\right)^2 = \frac{md^2}{2}\).<br/>3. Potential energy of dipole: \(U = -\vec{p}\cdot\vec{E} = -qEd\sin\theta\).<br/>4. Conservation of mechanical energy: \(\Delta K = -\Delta U\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>1. Since \(\vec{F}_{\text{net}} = \vec{0}\) in a uniform electric field and the dipole starts from rest, the center of mass remains stationary and is not deflected towards \(\hat{j}\).<br/>2. From conservation of energy between \(\theta = 0\) (where \(K_i = 0, U_i = 0\)) and \(\theta = \theta_f\) (where \(K_f = \frac{1}{2}I\omega_f^2, U_f = -qEd\sin\theta_f\)):<br/>\[\Delta K = \frac{1}{2}I\omega_f^2 = qEd\sin\theta_f.\]<br/>- If \(\theta_f = \frac{\pi}{3}\), then \(\Delta K = qEd\sin\left(\frac{\pi}{3}\right) = \frac{\sqrt{3}}{2}qEd \neq 2\sqrt{3}qEd\).<br/>- If \(\omega_f = \sqrt{\frac{2qE}{md}}\), then:<br/>\[\frac{1}{2}\left(\frac{md^2}{2}\right)\left(\frac{2qE}{md}\right) = qEd\sin\theta_f \implies \frac{1}{2}qEd = qEd\sin\theta_f \implies \sin\theta_f = \frac{1}{2} \implies \theta_f = \frac{\pi}{6}.\]<br/>3. For \(t &gt; t_f\), the electric field is turned off, so there is zero external torque on the dipole. With \(\theta_f = \frac{\pi}{4}\), the dipole has a non-zero angular velocity \(\omega_f\) and therefore continues to rotate about its center of mass with constant angular velocity.</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: if \(\omega_f = \sqrt{\frac{2qE}{md}}\), then \(\theta_f = \frac{\pi}{6}\); and for \(\theta_f = \frac{\pi}{4}\), the dipole rotates around its center of mass with a constant angular velocity after \(t &gt; t_f\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>द्विध्रुव के आवेश \(+q\) और \(-q\), प्रत्येक का द्रव्यमान \(m\), निश्चित दूरी \(d\), प्रारंभ में विराम अवस्था में जहाँ \(\vec{p}_0 = qd\hat{i}\)। एकसमान विद्युत क्षेत्र \(\vec{E} = E\hat{j}\) समय \(0 \le t \le t_f\) तक सक्रिय रहता है, जब तक द्विध्रुव \(\hat{i}\) के साथ \(\theta_f\) कोण नहीं बना लेता।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>कोण \(\theta\), \(+\hat{i}\) से \(+\hat{j}\) की ओर मापा जाता है। कोई घर्षण या विकिरण हानि नहीं है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. एकसमान विद्युत क्षेत्र में द्विध्रुव पर कुल बल: \(\vec{F}_{\text{net}} = q\vec{E} + (-q)\vec{E} = \vec{0}\)।<br/>2. \(d\) दूरी से पृथक दो समान द्रव्यमानों \(m\) का उनके द्रव्यमान केंद्र के परितः जड़त्व आघूर्ण: \(I = 2m\left(\frac{d}{2}\right)^2 = \frac{md^2}{2}\)।<br/>3. द्विध्रुव की स्थितिज ऊर्जा: \(U = -\vec{p}\cdot\vec{E} = -qEd\sin\theta\)।<br/>4. यांत्रिक ऊर्जा संरक्षण: \(\Delta K = -\Delta U\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>1. चूँकि एकसमान विद्युत क्षेत्र में \(\vec{F}_{\text{net}} = \vec{0}\) है और द्विध्रुव विराम से प्रारंभ होता है, इसलिए द्रव्यमान केंद्र स्थिर रहता है और \(\hat{j}\) की ओर विक्षेपित नहीं होता है।<br/>2. \(\theta = 0\) (जहाँ \(K_i = 0, U_i = 0\)) और \(\theta = \theta_f\) (जहाँ \(K_f = \frac{1}{2}I\omega_f^2, U_f = -qEd\sin\theta_f\)) के बीच ऊर्जा संरक्षण से:<br/>\[\Delta K = \frac{1}{2}I\omega_f^2 = qEd\sin\theta_f।\]<br/>- यदि \(\theta_f = \frac{\pi}{3}\), तो \(\Delta K = qEd\sin\left(\frac{\pi}{3}\right) = \frac{\sqrt{3}}{2}qEd \neq 2\sqrt{3}qEd\)।<br/>- यदि \(\omega_f = \sqrt{\frac{2qE}{md}}\), तो:<br/>\[\frac{1}{2}\left(\frac{md^2}{2}\right)\left(\frac{2qE}{md}\right) = qEd\sin\theta_f \implies \frac{1}{2}qEd = qEd\sin\theta_f \implies \sin\theta_f = \frac{1}{2} \implies \theta_f = \frac{\pi}{6}।\]<br/>3. \(t &gt; t_f\) के लिए विद्युत क्षेत्र बंद कर दिया जाता है, अतः द्विध्रुव पर कोई बाह्य बल आघूर्ण नहीं लगता है। \(\theta_f = \frac{\pi}{4}\) पर द्विध्रुव का कोणीय वेग \(\omega_f\) अशून्य होता है और इसलिए वह अपने द्रव्यमान केंद्र के परितः नियत कोणीय वेग से घूर्णन करता रहता है।</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं: यदि \(\omega_f = \sqrt{\frac{2qE}{md}}\), तो \(\theta_f = \frac{\pi}{6}\); तथा \(\theta_f = \frac{\pi}{4}\) के लिए, \(t &gt; t_f\) के बाद द्विध्रुव अपने द्रव्यमान केंद्र के परितः एक नियत कोणीय वेग से घूर्णन करता है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The center of mass of the dipole is deflected towards \(\hat{j}\) in the presence of the field.</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>If the magnitude of the final angular velocity \(\omega_{f} = \sqrt{\frac{2qE}{md}}\), then \(\theta_{f} = \frac{\pi}{6}\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>If \(\theta_{f} = \pi/3\), then the change in kinetic energy of the dipole is given by \(2\sqrt{3} qEd\).</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>For \(\theta_{f} = \pi/4\), the dipole rotates around its center of mass with a constant angular velocity after \(t &gt; t_{f}\).</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:electrostatics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION2_Q09 - Thermodynamic processes of monoatomic ideal gas</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Ten moles of an ideal monoatomic gas, initially in state \(a\) at atmospheric pressure and temperature \(T_{a} = 27^{\circ}\text{C}\), is enclosed in a metal cylinder of volume \(V_{0}\) fitted with a frictionless piston. The gas is suddenly compressed to state \(b\) with volume \(V_{0}/3\). Now, keeping the piston stationary, the cylinder is submerged in a water bath of temperature \(11^{\circ}\text{C}\) until the gas reaches the temperature of the water bath, which is denoted as state \(c\). Finally, while still in the water bath, the piston is brought slowly to its initial position, which is denoted as state \(f\). If \(R\) is universal gas constant, then the correct option(s) is/are:</p>
+<p>[Given: \(9^{1/3} = 2.08\)]</p><hr/><p>एक आदर्श एकपरमाणुक गैस के दस मोल, जो प्रारंभ में वायुमंडलीय दाब और \(T_{a} = 27^{\circ}\text{C}\) ताप पर अवस्था \(a\) में हैं, घर्षणरहित पिस्टन लगे आयतन \(V_{0}\) के एक धातु के बेलन में बंद हैं। गैस को अचानक आयतन \(V_{0}/3\) की अवस्था \(b\) तक संपीड़ित किया जाता है। अब, पिस्टन को स्थिर रखते हुए, बेलन को \(11^{\circ}\text{C}\) ताप के जल ऊष्मक में तब तक डुबोया जाता है जब तक कि गैस जल ऊष्मक के ताप तक न पहुँच जाए, जिसे अवस्था \(c\) के रूप में दर्शाया गया है। अंततः, जल ऊष्मक में रहते हुए ही, पिस्टन को धीरे-धीरे इसकी प्रारंभिक स्थिति में लाया जाता है, जिसे अवस्था \(f\) के रूप में दर्शाया गया है। यदि \(R\) सार्वत्रिक गैस नियतांक है, तो सही विकल्प है/हैं:</p>
+<p>[दिया गया है: \(9^{1/3} = 2.08\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(n = 10\) moles of monoatomic ideal gas (\(\gamma = \frac{5}{3}\), \(C_V = \frac{3}{2}R\)). State \(a\): \(P_a = P_0\), \(V_a = V_0\), \(T_a = 27^\circ\text{C} = 300\text{ K}\). Sudden compression \(a \to b\) to \(V_b = \frac{V_0}{3}\). Isochoric cooling \(b \to c\) to \(T_c = 11^\circ\text{C} = 284\text{ K}\). Slow expansion \(c \to f\) in the \(284\text{ K}\) bath to \(V_f = V_0\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Sudden compression is adiabatic (\(PV^\gamma = \text{const}\), \(TV^{\gamma-1} = \text{const}\)). Slow expansion in a constant-temperature water bath is isothermal.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Adiabatic relations: \(T_b V_b^{\gamma-1} = T_a V_a^{\gamma-1}\) and \(P_b V_b^\gamma = P_a V_a^\gamma\).<br/>2. Internal energy change of an ideal gas: \(\Delta U = n C_V \Delta T\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/><strong>Process \(a \to b\) (Adiabatic compression):</strong><br/>\[T_b = T_a \left(\frac{V_a}{V_b}\right)^{\gamma - 1} = 300 \times 3^{2/3} = 300 \times 9^{1/3} = 300 \times 2.08 = 624\text{ K}.\]<br/>\[P_b = P_a \left(\frac{V_a}{V_b}\right)^{\gamma} = P_0 \times 3^{5/3} = 3 \times 3^{2/3} P_0 = 3 \times 2.08 P_0 = 6.24 P_0 \neq 2.08 P_0.\]<br/>Change in internal energy from \(a\) to \(b\):<br/>\[\Delta U_{a \to b} = n C_V (T_b - T_a) = 10 \left(\frac{3}{2}R\right)(624 - 300) = 15R \times 324 = 4860R.\]<br/><br/><strong>Processes \(b \to c\) (Isochoric) and \(c \to f\) (Isothermal):</strong><br/>In \(b \to c\), volume stays constant at \(V_0/3\) and pressure drops to \(P_c\). In \(c \to f\), the gas expands isothermally at \(T_f = 284\text{ K}\) back to \(V_0\). Since \(T_f = 284\text{ K} &lt; T_a = 300\text{ K}\) at the same volume \(V_0\), \(P_f &lt; P_a\). This matches the \(P\)-\(V\) diagram showing an adiabatic compression \(a \to b\), a vertical drop \(b \to c\), and a flatter isothermal expansion \(c \to f\) ending below \(a\).<br/>Net change in internal energy for the whole process \(a \to f\):<br/>\[\Delta U_{a \to f} = n C_V (T_f - T_a) = 10 \left(\frac{3}{2}R\right)(284 - 300) = 15R(-16) = -240R.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the true statements are: the schematic \(P\)-\(V\) diagram shown is correct; the change in internal energy from \(a\) to \(b\) is \(4860R\); and the net change in internal energy in the whole process is \(-240R\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>एकपरमाणुक आदर्श गैस के \(n = 10\) मोल (\(\gamma = \frac{5}{3}\), \(C_V = \frac{3}{2}R\))। अवस्था \(a\): \(P_a = P_0\), \(V_a = V_0\), \(T_a = 27^\circ\text{C} = 300\text{ K}\)। \(V_b = \frac{V_0}{3}\) तक अचानक संपीड़न \(a \to b\)। \(T_c = 11^\circ\text{C} = 284\text{ K}\) तक समआयतनिक शीतलन \(b \to c\)। \(284\text{ K}\) ऊष्मक में \(V_f = V_0\) तक धीमा प्रसार \(c \to f\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अचानक संपीड़न रुद्धोष्म होता है (\(PV^\gamma = \text{नियत}\), \(TV^{\gamma-1} = \text{नियत}\))। नियत-ताप जल ऊष्मक में धीमा प्रसार समतापी होता है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. रुद्धोष्म संबंध: \(T_b V_b^{\gamma-1} = T_a V_a^{\gamma-1}\) और \(P_b V_b^\gamma = P_a V_a^\gamma\)।<br/>2. आदर्श गैस की आंतरिक ऊर्जा में परिवर्तन: \(\Delta U = n C_V \Delta T\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/><strong>प्रक्रम \(a \to b\) (रुद्धोष्म संपीड़न):</strong><br/>\[T_b = T_a \left(\frac{V_a}{V_b}\right)^{\gamma - 1} = 300 \times 3^{2/3} = 300 \times 9^{1/3} = 300 \times 2.08 = 624\text{ K}।\]<br/>\[P_b = P_a \left(\frac{V_a}{V_b}\right)^{\gamma} = P_0 \times 3^{5/3} = 3 \times 3^{2/3} P_0 = 3 \times 2.08 P_0 = 6.24 P_0 \neq 2.08 P_0।\]<br/>\(a\) से \(b\) तक आंतरिक ऊर्जा में परिवर्तन:<br/>\[\Delta U_{a \to b} = n C_V (T_b - T_a) = 10 \left(\frac{3}{2}R\right)(624 - 300) = 15R \times 324 = 4860R।\]<br/><br/><strong>प्रक्रम \(b \to c\) (समआयतनिक) और \(c \to f\) (समतापी):</strong><br/>\(b \to c\) में आयतन \(V_0/3\) पर नियत रहता है और दाब घटकर \(P_c\) हो जाता है। \(c \to f\) में गैस \(T_f = 284\text{ K}\) पर समतापी रूप से \(V_0\) तक प्रसारित होती है। चूँकि समान आयतन \(V_0\) पर \(T_f = 284\text{ K} &lt; T_a = 300\text{ K}\), इसलिए \(P_f &lt; P_a\) है। यह दर्शाए गए \(P\)-\(V\) आरेख से मेल खाता है जिसमें रुद्धोष्म संपीड़न \(a \to b\), ऊर्ध्वाधर गिरावट \(b \to c\), और \(a\) के नीचे समाप्त होने वाला समतापी प्रसार \(c \to f\) है।<br/>संपूर्ण प्रक्रम \(a \to f\) में आंतरिक ऊर्जा में शुद्ध परिवर्तन:<br/>\[\Delta U_{a \to f} = n C_V (T_f - T_a) = 10 \left(\frac{3}{2}R\right)(284 - 300) = 15R(-16) = -240R।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>अतः सत्य कथन ये हैं: दर्शाया गया \(P\)-\(V\) आरेख सही है; \(a\) से \(b\) में आंतरिक ऊर्जा में परिवर्तन \(4860R\) है; तथा संपूर्ण प्रक्रम में आंतरिक ऊर्जा में शुद्ध परिवर्तन \(-240R\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The schematic P-V diagram of the processes described above is:</p><p><img src="@@PLUGINFILE@@/img-1.jpeg" alt="Schematic P-V diagram" /></p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The change in internal energy in going from state \(a\) to \(b\) is \(4860R\).</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The net change in the internal energy in the whole process is \(-240R\).</p>]]></text></answer>
+    <answer fraction="-25" format="html"><text><![CDATA[<p>The pressure and temperature of the state \(b\) are \(2.08\) times the atmospheric pressure and \(624\text{ K}\), respectively.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-2</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION3_Q10 - Screw gauge zero error and wire diameter</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Two thin wires, Wire-1 of diameter \(0.650\text{ mm}\) and Wire-2 of unknown diameter \(d\) are given. To obtain the value of \(d\), the diameters of the two wires are measured with a screw gauge. The screw gauge has a pitch of \(0.5\text{ mm}\) and there are \(100\) divisions on the circular scale (CS). The smallest division on the linear scale (LS) is \(0.5\text{ mm}\). The table shows the readings of LS and CS for the measurements. The value of \(d\) (in \(\mu\text{m}\)) is:</p>
+<table>
+  <thead>
+    <tr><th></th><th>LS (mm)</th><th>CS</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Wire-1</td><td>0.5</td><td>42</td></tr>
+    <tr><td>Wire-2</td><td>1.5</td><td>95</td></tr>
+  </tbody>
+</table><hr/><p>दो पतले तार, \(0.650\text{ mm}\) व्यास वाला तार-1 और अज्ञात व्यास \(d\) वाला तार-2 दिए गए हैं। \(d\) का मान प्राप्त करने के लिए, दोनों तारों के व्यास एक स्क्रू गेज से मापे जाते हैं। स्क्रू गेज का पिच \(0.5\text{ mm}\) है और वृत्ताकार पैमाने (CS) पर \(100\) भाग हैं। रैखिक पैमाने (LS) पर सबसे छोटा भाग \(0.5\text{ mm}\) है। सारणी मापों के लिए LS और CS के पाठ्यांक दर्शाती है। \(d\) का मान (\(\mu\text{m}\) में) है:</p>
+<table>
+  <thead>
+    <tr><th></th><th>LS (mm)</th><th>CS</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>तार-1</td><td>0.5</td><td>42</td></tr>
+    <tr><td>तार-2</td><td>1.5</td><td>95</td></tr>
+  </tbody>
+</table>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Pitch \(= 0.5\text{ mm}\), circular scale divisions \(N = 100\). Wire-1 true diameter \(= 0.650\text{ mm}\), observed reading: \(\text{LS} = 0.5\text{ mm}\), \(\text{CS} = 42\). Wire-2 observed reading: \(\text{LS} = 1.5\text{ mm}\), \(\text{CS} = 95\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Zero error \(e = \text{Observed reading} - \text{True value}\), so \(\text{True value} = \text{Observed reading} - e\).</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Least count: \(\text{LC} = \frac{\text{Pitch}}{N}\).<br/>2. Observed reading \(= \text{LS reading} + (\text{CS reading} \times \text{LC})\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Least count of the screw gauge:<br/>\[\text{LC} = \frac{0.5\text{ mm}}{100} = 0.005\text{ mm}.\]<br/>Observed reading for Wire-1:<br/>\[R_1 = 0.5\text{ mm} + 42 \times 0.005\text{ mm} = 0.5 + 0.210 = 0.710\text{ mm}.\]<br/>Zero error of the screw gauge:<br/>\[e = R_1 - 0.650\text{ mm} = 0.710 - 0.650 = +0.060\text{ mm}.\]<br/>Observed reading for Wire-2:<br/>\[R_2 = 1.5\text{ mm} + 95 \times 0.005\text{ mm} = 1.5 + 0.475 = 1.975\text{ mm}.\]<br/>True diameter of Wire-2:<br/>\[d = R_2 - e = 1.975 - 0.060 = 1.915\text{ mm}.\]<br/>Converting to micrometers (\(\mu\text{m}\)):<br/>\[d = 1.915 \times 1000\ \mu\text{m} = 1915\ \mu\text{m}.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Difference in observed readings \(R_2 - R_1 = 1.975 - 0.710 = 1.265\text{ mm}\), so \(d = 0.650 + 1.265 = 1.915\text{ mm} = 1915\ \mu\text{m}\). Hence, the value of \(d\) is \(1915\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>पिच \(= 0.5\text{ mm}\), वृत्ताकार पैमाने के भाग \(N = 100\)। तार-1 का वास्तविक व्यास \(= 0.650\text{ mm}\), प्रेक्षित पाठ्यांक: \(\text{LS} = 0.5\text{ mm}\), \(\text{CS} = 42\)। तार-2 का प्रेक्षित पाठ्यांक: \(\text{LS} = 1.5\text{ mm}\), \(\text{CS} = 95\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>शून्यांक त्रुटि \(e = \text{प्रेक्षित पाठ्यांक} - \text{वास्तविक मान}\), अतः \(\text{वास्तविक मान} = \text{प्रेक्षित पाठ्यांक} - e\)।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. अल्पतमांक: \(\text{LC} = \frac{\text{पिच}}{N}\)।<br/>2. प्रेक्षित पाठ्यांक \(= \text{LS पाठ्यांक} + (\text{CS पाठ्यांक} \times \text{LC})\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>स्क्रू गेज का अल्पतमांक:<br/>\[\text{LC} = \frac{0.5\text{ mm}}{100} = 0.005\text{ mm}।\]<br/>तार-1 का प्रेक्षित पाठ्यांक:<br/>\[R_1 = 0.5\text{ mm} + 42 \times 0.005\text{ mm} = 0.5 + 0.210 = 0.710\text{ mm}।\]<br/>स्क्रू गेज की शून्यांक त्रुटि:<br/>\[e = R_1 - 0.650\text{ mm} = 0.710 - 0.650 = +0.060\text{ mm}।\]<br/>तार-2 का प्रेक्षित पाठ्यांक:<br/>\[R_2 = 1.5\text{ mm} + 95 \times 0.005\text{ mm} = 1.5 + 0.475 = 1.975\text{ mm}।\]<br/>तार-2 का वास्तविक व्यास:<br/>\[d = R_2 - e = 1.975 - 0.060 = 1.915\text{ mm}।\]<br/>माइक्रोमीटर (\(\mu\text{m}\)) में बदलने पर:<br/>\[d = 1.915 \times 1000\ \mu\text{m} = 1915\ \mu\text{m}।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>प्रेक्षित पाठ्यांकों का अंतर \(R_2 - R_1 = 1.975 - 0.710 = 1.265\text{ mm}\), अतः \(d = 0.650 + 1.265 = 1.915\text{ mm} = 1915\ \mu\text{m}\)। इसलिए \(d\) का मान \(1915\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>1915</text>
+      <tolerance>0</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:units-and-measurements</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:easy</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="numerical">
+    <name><text>JEEADVANCED_PHYSICS_2026_SECTION3_Q11 - Fractional error in wavelength from single slit diffraction</text></name>
+    <questiontext format="html"><text><![CDATA[<p>In a single slit diffraction experiment, a slit of width \((0.016 \pm 0.002)\text{ mm}\) is used to measure the wavelength of a monochromatic light source. In the diffraction pattern, the angular distance between the central maximum and first minimum is measured to be \((2^{\circ} \pm 40')\). The value of the fractional error in the measurement of wavelength is:</p>
+<p>[Given: \(\sin(2^{\circ}) = 0.035\)]</p><hr/><p>एकल झिरी विवर्तन प्रयोग में, एकवर्णी प्रकाश स्रोत की तरंगदैर्ध्य मापने के लिए \((0.016 \pm 0.002)\text{ mm}\) चौड़ाई की झिरी का उपयोग किया जाता है। विवर्तन प्रतिरूप में, केंद्रीय उच्चिष्ठ और प्रथम निम्निष्ठ के बीच की कोणीय दूरी \((2^{\circ} \pm 40')\) मापी जाती है। तरंगदैर्ध्य के मापन में भिन्नात्मक त्रुटि का मान है:</p>
+<p>[दिया गया है: \(\sin(2^{\circ}) = 0.035\)]</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>Slit width \(a = 0.016\text{ mm}\), \(\Delta a = 0.002\text{ mm}\). Angular position of first minimum \(\theta = 2^\circ\), \(\Delta\theta = 40'\), \(\sin(2^\circ) = 0.035\).</p>
+<p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Maximum fractional error is computed by adding the magnitudes of individual relative error contributions. Angular uncertainty \(\Delta\theta\) must be converted to radians.</p>
+<p><strong>Step 3: Relevant Formulae and Principles</strong><br/>1. Condition for first minimum in single-slit diffraction: \(\lambda = a\sin\theta\).<br/>2. Error propagation: \(\frac{\Delta\lambda}{\lambda} = \frac{\Delta a}{a} + \frac{\cos\theta\,\Delta\theta}{\sin\theta}\).</p>
+<p><strong>Step 4: Step-by-Step Working</strong><br/>Relative error in slit width:<br/>\[\frac{\Delta a}{a} = \frac{0.002}{0.016} = \frac{1}{8} = 0.125.\]<br/>Convert \(\Delta\theta = 40'\) into radians:<br/>\[\Delta\theta = \left(\frac{40}{60}\right)^\circ \times \frac{\pi}{180^\circ} = \frac{2}{3} \times \frac{\pi}{180} = \frac{\pi}{270}\text{ rad} \approx 0.01164\text{ rad}.\]<br/>Since \(\theta = 2^\circ\) is small, \(\cos(2^\circ) \approx 0.9994 \approx 1\). Using \(\sin(2^\circ) = 0.035\):<br/>\[\frac{\cos(2^\circ)\,\Delta\theta}{\sin(2^\circ)} \approx \frac{0.9994 \times 0.01164}{0.035} \approx 0.3324.\]<br/>Adding both contributions:<br/>\[\frac{\Delta\lambda}{\lambda} = 0.125 + 0.3324 = 0.4574 \approx 0.46.\]</p>
+<p><strong>Step 5: Check and Final Answer</strong><br/>Using the small-angle approximation \(\frac{\Delta\theta}{\theta} = \frac{40'}{120'} = \frac{1}{3} \approx 0.3333\) also gives \(0.125 + 0.3333 = 0.4583 \approx 0.46\). Rounded to two decimal places, the fractional error in the measurement of wavelength is \(0.46\).</p><hr/><p><strong>चरण 1: दिए गए आँकड़े और शर्तें</strong><br/>झिरी की चौड़ाई \(a = 0.016\text{ mm}\), \(\Delta a = 0.002\text{ mm}\)। प्रथम निम्निष्ठ की कोणीय स्थिति \(\theta = 2^\circ\), \(\Delta\theta = 40'\), \(\sin(2^\circ) = 0.035\)।</p>
+<p><strong>चरण 2: मान्यताएँ और चिह्न परिपाटी</strong><br/>अधिकतम भिन्नात्मक त्रुटि की गणना प्रत्येक सापेक्ष त्रुटि के परिमाण को जोड़कर की जाती है। कोणीय अनिश्चितता \(\Delta\theta\) को रेडियन में बदला जाना आवश्यक है।</p>
+<p><strong>चरण 3: संबंधित सूत्र और सिद्धांत</strong><br/>1. एकल-झिरी विवर्तन में प्रथम निम्निष्ठ की शर्त: \(\lambda = a\sin\theta\)।<br/>2. त्रुटि संचरण: \(\frac{\Delta\lambda}{\lambda} = \frac{\Delta a}{a} + \frac{\cos\theta\,\Delta\theta}{\sin\theta}\)।</p>
+<p><strong>चरण 4: चरण-दर-चरण हल</strong><br/>झिरी की चौड़ाई में सापेक्ष त्रुटि:<br/>\[\frac{\Delta a}{a} = \frac{0.002}{0.016} = \frac{1}{8} = 0.125।\]<br/>\(\Delta\theta = 40'\) को रेडियन में बदलने पर:<br/>\[\Delta\theta = \left(\frac{40}{60}\right)^\circ \times \frac{\pi}{180^\circ} = \frac{2}{3} \times \frac{\pi}{180} = \frac{\pi}{270}\text{ rad} \approx 0.01164\text{ rad}।\]<br/>चूँकि \(\theta = 2^\circ\) छोटा है, \(\cos(2^\circ) \approx 0.9994 \approx 1\)। \(\sin(2^\circ) = 0.035\) का उपयोग करने पर:<br/>\[\frac{\cos(2^\circ)\,\Delta\theta}{\sin(2^\circ)} \approx \frac{0.9994 \times 0.01164}{0.035} \approx 0.3324।\]<br/>दोनों योगदानों को जोड़ने पर:<br/>\[\frac{\Delta\lambda}{\lambda} = 0.125 + 0.3324 = 0.4574 \approx 0.46।\]</p>
+<p><strong>चरण 5: जाँच और अंतिम उत्तर</strong><br/>लघु-कोण सन्निकटन \(\frac{\Delta\theta}{\theta} = \frac{40'}{120'} = \frac{1}{3} \approx 0.3333\) का उपयोग करने पर भी \(0.125 + 0.3333 = 0.4583 \approx 0.46\) प्राप्त होता है। दो दशमलव स्थानों तक पूर्णांकित करने पर, तरंगदैर्ध्य के मापन में भिन्नात्मक त्रुटि \(0.46\) है।</p>]]></text></generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <answer fraction="100" format="moodle_auto_format">
+      <text>0.46</text>
+      <tolerance>0.02</tolerance>
+    </answer>
+    <unitgradingtype>0</unitgradingtype>
+    <unitpenalty>0.1000000</unitpenalty>
+    <showunits>3</showunits>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2026</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>lang:hi</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:wave-optics</text></tag>
+      <tag><text>typology:numerical-answer</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:moderate</text></tag>
+      <tag><text>media:equation</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+</quiz>

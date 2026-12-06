@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION3_Q13 - Charged particle moving with constant velocity in crossed fields</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.13, Q.14 and Q.15 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>A charged particle (electron or proton) is introduced at the origin (\(x = 0, y = 0, z = 0\)) with a given initial velocity \(\vec{v}\). A uniform electric field \(\vec{E}\) and a uniform magnetic field \(\vec{B}\) exist everywhere. The velocity \(\vec{v}\), electric field \(\vec{E}\) and magnetic field \(\vec{B}\) are given in columns 1, 2 and 3, respectively. The quantities \(E_0, B_0\) are positive in magnitude.</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) Electron with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\)</td><td>(i) \(\vec{E} = E_0\hat{z}\)</td><td>(P) \(\vec{B} = -B_0\hat{x}\)</td></tr>
+          <tr><td>(II) Electron with \(\vec{v} = \frac{E_0}{B_0}\hat{y}\)</td><td>(ii) \(\vec{E} = -E_0\hat{y}\)</td><td>(Q) \(\vec{B} = B_0\hat{x}\)</td></tr>
+          <tr><td>(III) Proton with \(\vec{v} = 0\)</td><td>(iii) \(\vec{E} = -E_0\hat{x}\)</td><td>(R) \(\vec{B} = B_0\hat{y}\)</td></tr>
+          <tr><td>(IV) Proton with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\)</td><td>(iv) \(\vec{E} = E_0\hat{x}\)</td><td>(S) \(\vec{B} = B_0\hat{z}\)</td></tr>
+        </tbody>
+      </table>
+      <p>In which case will the particle move in a straight line with <em>constant</em> velocity?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A charged particle (electron of charge \(-e\) or proton of charge \(+e\)) starts at the origin with initial velocity \(\vec{v}\) in uniform electric field \(\vec{E}\) and uniform magnetic field \(\vec{B}\), where \(E_0 > 0\) and \(B_0 > 0\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The particle moves in a straight line with constant non-zero velocity if and only if the net Lorentz force on it is zero (\(\vec{F}_{\text{net}} = \vec{0}\)) and \(\vec{v} \neq \vec{0}\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lorentz force: \(\vec{F} = q\left(\vec{E} + \vec{v} \times \vec{B}\right)\).<br/>For \(\vec{F} = \vec{0}\), we require \(\vec{E} + \vec{v} \times \vec{B} = \vec{0}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Consider the case of an electron (\(q = -e\)) with \(\vec{v} = \frac{E_0}{B_0}\hat{y}\), \(\vec{E} = -E_0\hat{x}\), and \(\vec{B} = B_0\hat{z}\):<br/>\[\vec{v} \times \vec{B} = \left(\frac{E_0}{B_0}\hat{y}\right) \times \left(B_0\hat{z}\right) = E_0(\hat{y} \times \hat{z}) = E_0\hat{x}\]<br/>Adding the electric field:<br/>\[\vec{E} + \vec{v} \times \vec{B} = -E_0\hat{x} + E_0\hat{x} = \vec{0}\]<br/>Thus, the net Lorentz force is \(\vec{F} = (-e)(\vec{0}) = \vec{0}\). Since \(\vec{v} \neq \vec{0}\), the electron continues to move in a straight line with constant velocity \(\frac{E_0}{B_0}\hat{y}\).<br/>By contrast, if \(\vec{v} = 0\) with a non-zero electric field, the particle experiences a non-zero force \(q\vec{E}\) and accelerates; and if \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\) with \(\vec{E} = E_0\hat{z}\) and \(\vec{B} = B_0\hat{z}\), the electric force \(eE_0\hat{z}\) is unopposed.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>The velocity-selector condition \(\vec{E} = -\vec{v} \times \vec{B}\) is satisfied for \(\vec{v} = \frac{E_0}{B_0}\hat{y}\), \(\vec{E} = -E_0\hat{x}\), and \(\vec{B} = B_0\hat{z}\), corresponding to the combination (II) (iii) (S).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (ii) (R)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (i) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (iii) (P)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(II) (iii) (S)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:electromagnetism</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION3_Q14 - Helical path with axis along positive z direction</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.13, Q.14 and Q.15 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>A charged particle (electron or proton) is introduced at the origin (\(x = 0, y = 0, z = 0\)) with a given initial velocity \(\vec{v}\). A uniform electric field \(\vec{E}\) and a uniform magnetic field \(\vec{B}\) exist everywhere. The velocity \(\vec{v}\), electric field \(\vec{E}\) and magnetic field \(\vec{B}\) are given in columns 1, 2 and 3, respectively. The quantities \(E_0, B_0\) are positive in magnitude.</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) Electron with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\)</td><td>(i) \(\vec{E} = E_0\hat{z}\)</td><td>(P) \(\vec{B} = -B_0\hat{x}\)</td></tr>
+          <tr><td>(II) Electron with \(\vec{v} = \frac{E_0}{B_0}\hat{y}\)</td><td>(ii) \(\vec{E} = -E_0\hat{y}\)</td><td>(Q) \(\vec{B} = B_0\hat{x}\)</td></tr>
+          <tr><td>(III) Proton with \(\vec{v} = 0\)</td><td>(iii) \(\vec{E} = -E_0\hat{x}\)</td><td>(R) \(\vec{B} = B_0\hat{y}\)</td></tr>
+          <tr><td>(IV) Proton with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\)</td><td>(iv) \(\vec{E} = E_0\hat{x}\)</td><td>(S) \(\vec{B} = B_0\hat{z}\)</td></tr>
+        </tbody>
+      </table>
+      <p>In which case will the particle describe a helical path with axis along the positive \(z\) direction?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A charged particle starts at the origin with velocity \(\vec{v}\) in uniform fields \(\vec{E}\) and \(\vec{B}\). We seek a helical trajectory whose axis lies along the \(+z\) direction.</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For a helical path with axis along \(+\hat{z}\), the magnetic field \(\vec{B}\) must be directed along the \(z\)-axis (so circular motion occurs in the \(xy\)-plane), the particle must have a non-zero velocity component in the \(xy\)-plane, and any motion along the \(z\)-axis must be directed along \(+\hat{z}\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lorentz force: \(\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Consider a proton (\(q = +e\)) with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\), \(\vec{E} = E_0\hat{z}\), and \(\vec{B} = B_0\hat{z}\):<br/>1. In the \(xy\)-plane, the initial velocity \(\vec{v}_{\perp} = 2\frac{E_0}{B_0}\hat{x}\) is perpendicular to \(\vec{B} = B_0\hat{z}\). The magnetic force \(q(\vec{v}_{\perp} \times \vec{B})\) causes the proton to execute uniform circular motion in the \(xy\)-plane.<br/>2. Along the \(z\)-axis, the magnetic force has no \(z\)-component, while the electric field \(\vec{E} = E_0\hat{z}\) exerts a constant force \(F_z = +eE_0\) in the \(+\hat{z}\) direction. Starting from \(v_z(0) = 0\), the proton accelerates along \(+\hat{z}\) with \(z(t) = \frac{1}{2}\frac{eE_0}{m_p}t^2 > 0\).<br/>Combining circular motion in the \(xy\)-plane with motion in the \(+z\) direction produces a helical path (with increasing pitch) whose axis is along the positive \(z\) direction.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Only the magnetic field along \(\hat{z}\) combined with a non-zero transverse velocity and a positive \(z\)-directed electric force on a positive charge yields a helix along \(+\hat{z}\). This corresponds to the combination (IV) (i) (S).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(IV) (i) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (ii) (R)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (iii) (P)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (ii) (R)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:electromagnetism</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION3_Q15 - Particle moving in straight line along negative y-axis</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.13, Q.14 and Q.15 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>A charged particle (electron or proton) is introduced at the origin (\(x = 0, y = 0, z = 0\)) with a given initial velocity \(\vec{v}\). A uniform electric field \(\vec{E}\) and a uniform magnetic field \(\vec{B}\) exist everywhere. The velocity \(\vec{v}\), electric field \(\vec{E}\) and magnetic field \(\vec{B}\) are given in columns 1, 2 and 3, respectively. The quantities \(E_0, B_0\) are positive in magnitude.</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) Electron with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\)</td><td>(i) \(\vec{E} = E_0\hat{z}\)</td><td>(P) \(\vec{B} = -B_0\hat{x}\)</td></tr>
+          <tr><td>(II) Electron with \(\vec{v} = \frac{E_0}{B_0}\hat{y}\)</td><td>(ii) \(\vec{E} = -E_0\hat{y}\)</td><td>(Q) \(\vec{B} = B_0\hat{x}\)</td></tr>
+          <tr><td>(III) Proton with \(\vec{v} = 0\)</td><td>(iii) \(\vec{E} = -E_0\hat{x}\)</td><td>(R) \(\vec{B} = B_0\hat{y}\)</td></tr>
+          <tr><td>(IV) Proton with \(\vec{v} = 2\frac{E_0}{B_0}\hat{x}\)</td><td>(iv) \(\vec{E} = E_0\hat{x}\)</td><td>(S) \(\vec{B} = B_0\hat{z}\)</td></tr>
+        </tbody>
+      </table>
+      <p>In which case would the particle move in a straight line along the negative direction of \(y\)-axis (<em>i.e.</em>, move along \(-\hat{y}\))?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A charged particle starts at the origin with initial velocity \(\vec{v}\) in uniform fields \(\vec{E}\) and \(\vec{B}\). We require the trajectory to be a straight line along \(-\hat{y}\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>For straight-line motion along \(-\hat{y}\) from the origin, the initial velocity must either be zero or along \(-\hat{y}\), and the net Lorentz force at all times must have zero components along \(\hat{x}\) and \(\hat{z}\) and be directed along \(-\hat{y}\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Lorentz force: \(\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>Consider a proton (\(q = +e\)) starting from rest (\(\vec{v} = 0\)) in \(\vec{E} = -E_0\hat{y}\) and \(\vec{B} = B_0\hat{y}\):<br/>1. At \(t = 0\), \(\vec{v} = 0\), so the magnetic force is zero, and the electric force is \(\vec{F}_E = (+e)(-E_0\hat{y}) = -eE_0\hat{y}\).<br/>2. The proton accelerates from rest in the \(-\hat{y}\) direction, so at any time \(t > 0\), its velocity is \(\vec{v}(t) = -v(t)\hat{y}\).<br/>3. Since \(\vec{v}(t)\) is antiparallel to \(\vec{B} = B_0\hat{y}\), the magnetic force remains zero at all times: \(\vec{v} \times \vec{B} = (-v(t)\hat{y}) \times (B_0\hat{y}) = \vec{0}\).<br/>Thus, the proton moves strictly in a straight line along the negative \(y\)-axis.<br/>Note that if \(\vec{B}\) were along \(-B_0\hat{x}\) instead, then once the proton acquired velocity along \(-\hat{y}\), the magnetic force \(q(\vec{v} \times \vec{B})\) would deflect it along \(-\hat{z}\), curving the path away from the \(y\)-axis.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Straight-line motion along \(-\hat{y}\) requires \(\vec{v} = 0\), \(\vec{E} = -E_0\hat{y}\) for a proton, and \(\vec{B}\) parallel to the \(y\)-axis so \(\vec{v} \times \vec{B} = \vec{0}\). This corresponds to the combination (III) (ii) (R).</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(II) (iii) (Q)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>(III) (ii) (R)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(IV) (ii) (S)</p>]]></text></answer>
+    <answer fraction="-33.33333" format="html"><text><![CDATA[<p>(III) (ii) (P)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:electromagnetism</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION3_Q16 - Thermodynamic process matching with missing PV diagrams</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.16, Q.17 and Q.18 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>An ideal gas is undergoing a cyclic thermodynamic process in different ways as shown in the corresponding \(P\) - \(V\) diagrams in column 3 of the table. Consider only the path from state 1 to state 2. \(W\) denotes the corresponding work done on the system. The equations and plots in the table have standard notations as used in thermodynamic processes. Here \(\gamma\) is the ratio of heat capacities at constant pressure and constant volume. The number of moles in the gas is \(n\).</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) \(W_{1\rightarrow 2} = \frac{1}{\gamma - 1}(P_2 V_2 - P_1 V_1)\)</td><td>(i) Isothermal</td><td>(P)</td></tr>
+          <tr><td>(II) \(W_{1\rightarrow 2} = -P V_2 + P V_1\)</td><td>(ii) Isochoric</td><td>(Q)</td></tr>
+          <tr><td>(III) \(W_{1\rightarrow 2} = 0\)</td><td>(iii) Isobaric</td><td>(R)</td></tr>
+          <tr><td>(IV) \(W_{1\rightarrow 2} = -nRT \ln\left(\frac{V_2}{V_1}\right)\)</td><td>(iv) Adiabatic</td><td>(S)</td></tr>
+        </tbody>
+      </table>
+      <p>Which of the following options is the only correct representation of a process in which \(\Delta U = \Delta Q - P\Delta V\) ?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Review Issue Identification</strong><br/>This question requires manual review because the \(P\)-\(V\) diagrams for Column 3 items (P), (Q), (R), and (S) are missing from the source page context. Without these diagrams, the Column 3 match cannot be verified from the provided source.</p>
+        <p><strong>Step 2: Placeholder Notice</strong><br/>The final choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary editorial placeholder added for import review and is not part of the original exam paper.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(II) (iv) (R)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(III) (iii) (P)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(II) (iii) (S)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(II) (iii) (P)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION3_Q17 - Thermodynamic process combination with missing PV diagrams</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.16, Q.17 and Q.18 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>An ideal gas is undergoing a cyclic thermodynamic process in different ways as shown in the corresponding \(P\) - \(V\) diagrams in column 3 of the table. Consider only the path from state 1 to state 2. \(W\) denotes the corresponding work done on the system. The equations and plots in the table have standard notations as used in thermodynamic processes. Here \(\gamma\) is the ratio of heat capacities at constant pressure and constant volume. The number of moles in the gas is \(n\).</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) \(W_{1\rightarrow 2} = \frac{1}{\gamma - 1}(P_2 V_2 - P_1 V_1)\)</td><td>(i) Isothermal</td><td>(P)</td></tr>
+          <tr><td>(II) \(W_{1\rightarrow 2} = -P V_2 + P V_1\)</td><td>(ii) Isochoric</td><td>(Q)</td></tr>
+          <tr><td>(III) \(W_{1\rightarrow 2} = 0\)</td><td>(iii) Isobaric</td><td>(R)</td></tr>
+          <tr><td>(IV) \(W_{1\rightarrow 2} = -nRT \ln\left(\frac{V_2}{V_1}\right)\)</td><td>(iv) Adiabatic</td><td>(S)</td></tr>
+        </tbody>
+      </table>
+      <p>Which one of the following options is the correct combination?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Review Issue Identification</strong><br/>This question requires manual review because the \(P\)-\(V\) diagrams for Column 3 items (P), (Q), (R), and (S) are missing from the source page context. Without these diagrams, the Column 3 match cannot be verified from the provided source.</p>
+        <p><strong>Step 2: Placeholder Notice</strong><br/>The final choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary editorial placeholder added for import review and is not part of the original exam paper.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(IV) (ii) (S)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(III) (ii) (S)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(II) (iv) (P)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(II) (iv) (R)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_SECTION3_Q18 - Thermodynamic process for speed of sound correction with missing PV diagrams</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p><strong>Answer Q.16, Q.17 and Q.18 by appropriately matching the information given in the three columns of the following table.</strong></p>
+      <p>An ideal gas is undergoing a cyclic thermodynamic process in different ways as shown in the corresponding \(P\) - \(V\) diagrams in column 3 of the table. Consider only the path from state 1 to state 2. \(W\) denotes the corresponding work done on the system. The equations and plots in the table have standard notations as used in thermodynamic processes. Here \(\gamma\) is the ratio of heat capacities at constant pressure and constant volume. The number of moles in the gas is \(n\).</p>
+      <table border="1" cellpadding="4" cellspacing="0">
+        <thead>
+          <tr><th>Column 1</th><th>Column 2</th><th>Column 3</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>(I) \(W_{1\rightarrow 2} = \frac{1}{\gamma - 1}(P_2 V_2 - P_1 V_1)\)</td><td>(i) Isothermal</td><td>(P)</td></tr>
+          <tr><td>(II) \(W_{1\rightarrow 2} = -P V_2 + P V_1\)</td><td>(ii) Isochoric</td><td>(Q)</td></tr>
+          <tr><td>(III) \(W_{1\rightarrow 2} = 0\)</td><td>(iii) Isobaric</td><td>(R)</td></tr>
+          <tr><td>(IV) \(W_{1\rightarrow 2} = -nRT \ln\left(\frac{V_2}{V_1}\right)\)</td><td>(iv) Adiabatic</td><td>(S)</td></tr>
+        </tbody>
+      </table>
+      <p>Which one of the following options correctly represents a thermodynamic process that is used as a correction in the determination of the speed of sound in an ideal gas?</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Review Issue Identification</strong><br/>This question requires manual review because the \(P\)-\(V\) diagrams for Column 3 items (P), (Q), (R), and (S) are missing from the source page context. Without these diagrams, the Column 3 match cannot be verified from the provided source.</p>
+        <p><strong>Step 2: Placeholder Notice</strong><br/>The final choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary editorial placeholder added for import review and is not part of the original exam paper.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>3.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>1</hidden>
+    <single>true</single>
+    <shuffleanswers>false</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(I) (ii) (Q)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(IV) (ii) (R)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(III) (iv) (R)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>(I) (iv) (Q)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:physics</text></tag>
+      <tag><text>section:section-3</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:match-list-multichoice</text></tag>
+      <tag><text>media:table</text></tag>
+      <tag><text>review:required</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_PHYSICS_2017_CHEMISTRY_SECTION1_Q19 - Ideal gas expansion and compression thermodynamics</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>An ideal gas is expanded from \((p_1, V_1, T_1)\) to \((p_2, V_2, T_2)\) under different conditions. The correct statement(s) among the following is(are)</p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>An ideal gas expands from initial state \((p_1, V_1, T_1)\) to final state \((p_2, V_2, T_2)\), so \(V_2 > V_1\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Work done <em>on</em> the gas is \(w_{\text{on}} = -\int p_{\text{ext}}\,dV\), and work done <em>by</em> the gas is \(w_{\text{by}} = \int p_{\text{ext}}\,dV\). For an ideal gas, internal energy \(U\) depends only on temperature \(T\), and the heat capacity ratio satisfies \(\gamma > 1\).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>First law of thermodynamics: \(\Delta U = q + w_{\text{on}}\).<br/>Isothermal ideal gas process: \(pV = \text{constant}\).<br/>Reversible adiabatic ideal gas process: \(pV^\gamma = \text{constant}\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Irreversible compression against constant pressure \(p_1\):</em> During compression from \((p_2, V_2)\) back to \((p_1, V_1)\) (where \(p_1 \ge p_{\text{gas}}\) along the path), compressing irreversibly against constant external pressure \(p_1\) gives \(w_{\text{on}} = p_1(V_2 - V_1)\), which corresponds to the full rectangle on the \(p\)-\(V\) diagram and is greater than the work done on the gas in any reversible compression or lower-pressure path between the same volumes.<br/>2. <em>Free expansion:</em> In free expansion into vacuum, \(p_{\text{ext}} = 0\) so \(w = 0\), and there is no heat exchange (\(q = 0\), adiabatic). By the first law, \(\Delta U = q + w = 0\). Since \(U\) of an ideal gas depends only on \(T\), \(\Delta T = 0\), making the process simultaneously isothermal and adiabatic.<br/>3. <em>Reversible adiabatic vs. reversible isothermal expansion:</em> Starting from \((p_1, V_1)\), since \(\gamma > 1\), the pressure in a reversible adiabatic expansion (\(p \propto V^{-\gamma}\)) falls more steeply with increasing \(V\) than in a reversible isothermal expansion (\(p \propto V^{-1}\)). Therefore, the area under the \(p\)-\(V\) curve from \(V_1\) to \(V_2\) (work done by the gas) is smaller in the reversible adiabatic expansion than in the reversible isothermal expansion.<br/>4. <em>Change in internal energy:</em> When \(T_1 = T_2\), \(\Delta U = nC_V(T_2 - T_1) = 0\). However, in a reversible adiabatic expansion (\(q = 0\), \(w_{\text{by}} > 0\)), the gas does positive work at the expense of its internal energy, so \(\Delta U = -w_{\text{by}} < 0\) (negative, not positive).</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Thus, the work done on the gas is maximum for irreversible compression against constant pressure \(p_1\), free expansion is simultaneously isothermal and adiabatic, and reversible adiabatic expansion does less work than reversible isothermal expansion between the same volumes.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The work done on the gas is maximum when it is compressed irreversibly from \((p_2, V_2)\) to \((p_1, V_1)\) against constant pressure \(p_1\)</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>If the expansion is carried out freely, it is simultaneously both isothermal as well as adiabatic</p>]]></text></answer>
+    <answer fraction="33.33333" format="html"><text><![CDATA[<p>The work done by the gas is less when it is expanded reversibly from \(V_1\) to \(V_2\) under adiabatic conditions as compared to that when expanded reversibly from \(V_1\) to \(V_2\) under isothermal conditions</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The change in internal energy of the gas is (i) zero, if it is expanded reversibly with \(T_1 = T_2\), and (ii) positive, if it is expanded reversibly under adiabatic conditions with \(T_1 \neq T_2\)</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:thermodynamics</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:text</text></tag>
+      <tag><text>multiconcept:true</text></tag>
+    </tags>
+  </question>
+
+  <question type="multichoice">
+    <name><text>JEEADVANCED_CHEMISTRY_2017_SECTION1_Q20 - Vapour pressure curve and Raoult's law deviation</text></name>
+    <questiontext format="html">
+      <text><![CDATA[<p>For a solution formed by mixing liquids L and M, the vapour pressure of L plotted against the mole fraction of M in solution is shown in the following figure. Here \(x_{\text{L}}\) and \(x_{\text{M}}\) represent mole fractions of L and M, respectively, in the solution. The correct statement(s) applicable to this system is(are)</p><p><img src="@@PLUGINFILE@@/img-5.jpeg" alt="Plot of vapour pressure p_L versus mole fraction x_M showing positive deviation from Raoult's law" /></p>]]></text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text><![CDATA[
+        <p><strong>Step 1: Given Data and Conditions</strong><br/>A binary liquid mixture of components L and M has mole fractions \(x_{\text{L}}\) and \(x_{\text{M}}\) satisfying \(x_{\text{L}} + x_{\text{M}} = 1\). The graph plots the partial vapour pressure \(p_{\text{L}}\) of liquid L on the vertical axis against \(x_{\text{M}}\) (from \(x_{\text{M}} = 1\) on the left to \(x_{\text{M}} = 0\) on the right) on the horizontal axis, terminating at point \(Z\) at \(x_{\text{M}} = 0\).</p>
+        <p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>In a binary solution, \(x_{\text{M}} = 0\) corresponds to \(x_{\text{L}} = 1\) (pure liquid L), and \(x_{\text{M}} = 1\) corresponds to \(x_{\text{L}} = 0\) (pure liquid M).</p>
+        <p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Raoult's law for component L: \(p_{\text{L}} = x_{\text{L}} p_{\text{L}}^\circ = (1 - x_{\text{M}}) p_{\text{L}}^\circ\), which is a straight line from \(p_{\text{L}} = 0\) at \(x_{\text{M}} = 1\) to \(p_{\text{L}} = p_{\text{L}}^\circ\) at \(x_{\text{M}} = 0\).</p>
+        <p><strong>Step 4: Step-by-Step Working</strong><br/>1. <em>Meaning of point \(Z\):</em> At \(x_{\text{M}} = 0\), the solution consists solely of pure liquid L (\(x_{\text{L}} = 1\)), so the vapour pressure at point \(Z\) is the vapour pressure of pure liquid L (\(p_{\text{L}}^\circ\)).<br/>2. <em>Applicability of Raoult's law:</em> The plotted curve is non-linear and lies above the ideal straight line joining \((x_{\text{M}} = 1, p_{\text{L}} = 0)\) and point \(Z\). Hence, Raoult's law is not obeyed across the entire composition range, but it is obeyed in the dilute-solute limit as \(x_{\text{L}} \rightarrow 1\) (\(x_{\text{M}} \rightarrow 0\)), where the curve becomes tangent to the ideal Raoult's law line.<br/>3. <em>Intermolecular interactions:</em> Because the vapour pressure \(p_{\text{L}}\) is greater than the ideal Raoult's law value (positive deviation), molecules of L escape more readily into the vapour phase in the mixture than in pure L. This occurs when the attractive intermolecular interactions between L–L in pure liquid L and M–M in pure liquid M are stronger than the L–M interactions in the solution.</p>
+        <p><strong>Step 5: Check and Final Answer</strong><br/>Therefore, point \(Z\) represents the vapour pressure of pure liquid L with Raoult's law obeyed as \(x_{\text{L}} \rightarrow 1\), and the L–L and M–M interactions in the pure liquids are stronger than the L–M interactions in solution.</p>
+      ]]></text>
+    </generalfeedback>
+    <defaultgrade>4.0000000</defaultgrade>
+    <penalty>0.0000000</penalty>
+    <hidden>0</hidden>
+    <single>false</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>ABCD</answernumbering>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The point \(Z\) represents vapour pressure of pure liquid M and Raoult's law is obeyed from \(x_{\text{L}} = 0\) to \(x_{\text{L}} = 1\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>The point \(Z\) represents vapour pressure of pure liquid L and Raoult's law is obeyed when \(x_{\text{L}} \rightarrow 1\)</p>]]></text></answer>
+    <answer fraction="-50" format="html"><text><![CDATA[<p>The point \(Z\) represents vapour pressure of pure liquid M and Raoult's law is obeyed when \(x_{\text{L}} \rightarrow 0\)</p>]]></text></answer>
+    <answer fraction="50" format="html"><text><![CDATA[<p>Attractive intermolecular interactions between L-L in pure liquid L and M-M in pure liquid M are stronger than those between L-M when mixed in solution</p>]]></text></answer>
+    <tags>
+      <tag><text>standard:jee-advanced</text></tag>
+      <tag><text>year:2017</text></tag>
+      <tag><text>lang:en</text></tag>
+      <tag><text>subject:chemistry</text></tag>
+      <tag><text>section:section-1</text></tag>
+      <tag><text>topic:solutions</text></tag>
+      <tag><text>typology:multiple-correct</text></tag>
+      <tag><text>difficulty:medium</text></tag>
+      <tag><text>calculation:light</text></tag>
+      <tag><text>media:graph</text></tag>
+      <tag><text>multiconcept:false</text></tag>
+    </tags>
+  </question>
+</quiz>
