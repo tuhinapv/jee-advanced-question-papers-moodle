@@ -119,13 +119,13 @@
       <tag><text>multiconcept:false</text></tag>
     <tag><text>review:required</text></tag></tags>
   </question>
-<question type="multichoice">
+<question type="bsbonuschoice">
     <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q44 - Derivative of definite integral with trigonometric limits</text></name>
     <questiontext format="html">
       <text><![CDATA[<p>If \(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t) \, dt\), then</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
-      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\), and we evaluate \(g'\left(\frac{\pi}{2}\right)\) and \(g'\left(-\frac{\pi}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\sin^{-1}(t)\) denotes the principal inverse sine function taking values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), which is continuous on \([-1, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Leibniz rule for differentiation under the integral sign: \[\frac{d}{dx}\int_{u(x)}^{v(x)} h(t)\,dt = h(v(x))v'(x) - h(u(x))u'(x)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the Leibniz rule to \(g(x)\): \[g'(x) = \sin^{-1}(\sin(2x)) \cdot 2\cos(2x) - \sin^{-1}(\sin x) \cdot \cos x\] Evaluating at \(x = \frac{\pi}{2}\): \[g'\left(\frac{\pi}{2}\right) = \sin^{-1}(\sin \pi) \cdot 2\cos\pi - \sin^{-1}\left(\sin\frac{\pi}{2}\right) \cdot \cos\frac{\pi}{2} = \sin^{-1}(0) \cdot (-2) - \frac{\pi}{2} \cdot 0 = 0\] Evaluating at \(x = -\frac{\pi}{2}\): \[g'\left(-\frac{\pi}{2}\right) = \sin^{-1}(\sin(-\pi)) \cdot 2\cos(-\pi) - \sin^{-1}\left(\sin\left(-\frac{\pi}{2}\right)\right) \cdot \cos\left(-\frac{\pi}{2}\right) = \sin^{-1}(0) \cdot (-2) - \left(-\frac{\pi}{2}\right) \cdot 0 = 0\] Since both \(g'\left(\frac{\pi}{2}\right) = 0\) and \(g'\left(-\frac{\pi}{2}\right) = 0\), none of the four original options (\(-2\pi\) or \(2\pi\)) is correct (which is why all candidates were awarded full marks in the official review).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because none of the original choices equals \(0\), the appended editorial choice ("None of the original options is correct.", not part of the source paper) is marked as correct.</p>]]></text>
+      <text><![CDATA[<p><strong>Official bonus:</strong> All candidates receive 4 marks, including for no answer.</p>]]><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\), and we evaluate \(g'\left(\frac{\pi}{2}\right)\) and \(g'\left(-\frac{\pi}{2}\right)\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>\(\sin^{-1}(t)\) denotes the principal inverse sine function taking values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\), which is continuous on \([-1, 1]\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By the Leibniz rule for differentiation under the integral sign: \[\frac{d}{dx}\int_{u(x)}^{v(x)} h(t)\,dt = h(v(x))v'(x) - h(u(x))u'(x)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Applying the Leibniz rule to \(g(x)\): \[g'(x) = \sin^{-1}(\sin(2x)) \cdot 2\cos(2x) - \sin^{-1}(\sin x) \cdot \cos x\] Evaluating at \(x = \frac{\pi}{2}\): \[g'\left(\frac{\pi}{2}\right) = \sin^{-1}(\sin \pi) \cdot 2\cos\pi - \sin^{-1}\left(\sin\frac{\pi}{2}\right) \cdot \cos\frac{\pi}{2} = \sin^{-1}(0) \cdot (-2) - \frac{\pi}{2} \cdot 0 = 0\] Evaluating at \(x = -\frac{\pi}{2}\): \[g'\left(-\frac{\pi}{2}\right) = \sin^{-1}(\sin(-\pi)) \cdot 2\cos(-\pi) - \sin^{-1}\left(\sin\left(-\frac{\pi}{2}\right)\right) \cdot \cos\left(-\frac{\pi}{2}\right) = \sin^{-1}(0) \cdot (-2) - \left(-\frac{\pi}{2}\right) \cdot 0 = 0\] Since both \(g'\left(\frac{\pi}{2}\right) = 0\) and \(g'\left(-\frac{\pi}{2}\right) = 0\), none of the four original options (\(-2\pi\) or \(2\pi\)) is correct (which is why all candidates were awarded full marks in the official review).</p><p><strong>Step 5: Check and Final Answer</strong><br/>Because none of the original choices equals \(0\), the appended editorial choice ("None of the original options is correct.", not part of the source paper) is marked as correct.</p>]]></text>
     </generalfeedback>
     <defaultgrade>4.0000000</defaultgrade>
     <penalty>0.0000000</penalty>
@@ -133,21 +133,19 @@
     <single>false</single>
     <shuffleanswers>false</shuffleanswers>
     <answernumbering>ABCD</answernumbering>
-    <answer fraction="-50" format="html">
+    <answer fraction="100" format="html">
       <text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = -2\pi\)</p>]]></text>
     </answer>
-    <answer fraction="-50" format="html">
+    <answer fraction="0" format="html">
       <text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = 2\pi\)</p>]]></text>
     </answer>
-    <answer fraction="-50" format="html">
+    <answer fraction="0" format="html">
       <text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = 2\pi\)</p>]]></text>
     </answer>
-    <answer fraction="-50" format="html">
+    <answer fraction="0" format="html">
       <text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = -2\pi\)</p>]]></text>
     </answer>
-    <answer fraction="100" format="html">
-      <text><![CDATA[<p>None of the original options is correct.</p>]]></text>
-    </answer>
+
     <tags>
       <tag><text>standard:jee-advanced</text></tag>
       <tag><text>year:2017</text></tag>
@@ -160,15 +158,15 @@
       <tag><text>calculation:light</text></tag>
       <tag><text>media:text</text></tag>
       <tag><text>multiconcept:false</text></tag>
-    <tag><text>review:required</text></tag><tag><text>grading:unsupported</text></tag></tags>
+    <tag><text>review:required</text></tag></tags>
   </question>
-<question type="multichoice">
+<question type="bsbonuschoice">
     <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q45 - Trigonometric relation between half-angle tangents</text></name>
     <questiontext format="html">
       <text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be nonzero real numbers such that \(2(\cos \beta - \cos \alpha) + \cos \alpha \cos \beta = 1\). Then which of the following is/are true?</p>]]></text>
     </questiontext>
     <generalfeedback format="html">
-      <text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in \mathbb{R} \setminus \{0\}\) satisfy \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\).</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>Using the half-angle substitution \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) and \(t_2 = \tan\left(\frac{\beta}{2}\right)\), we have \[\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}, \qquad \cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\]</p><p><strong>Step 3: Step-by-Step Working</strong><br/>Substituting into \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta - 1 = 0\) and multiplying by \((1 + t_1^2)(1 + t_2^2)\): \[2\left[(1 - t_2^2)(1 + t_1^2) - (1 - t_1^2)(1 + t_2^2)\right] + (1 - t_1^2)(1 - t_2^2) - (1 + t_1^2)(1 + t_2^2) = 0\] Simplifying each bracket: \[2\left[2(t_1^2 - t_2^2)\right] - 2(t_1^2 + t_2^2) = 0 \implies 2t_1^2 - 6t_2^2 = 0 \implies t_1^2 = 3t_2^2\] Hence, \(\tan\left(\frac{\alpha}{2}\right) = \pm\sqrt{3}\tan\left(\frac{\beta}{2}\right)\).</p><p><strong>Step 4: Issue Requiring Manual Review</strong><br/>Because both signs \(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) and \(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) are valid branches for different pairs \((\alpha, \beta)\) (neither holds universally for all solutions, and the question was bonused with \(+4\) marks to all candidates in the official review), the intended interpretation and scoring cannot be resolved uniquely. The appended choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary placeholder, not part of the source paper.</p>]]></text>
+      <text><![CDATA[<p><strong>Official bonus:</strong> All candidates receive 4 marks, including for no answer.</p>]]><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \in \mathbb{R} \setminus \{0\}\) satisfy \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\).</p><p><strong>Step 2: Relevant Formulae and Principles</strong><br/>Using the half-angle substitution \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) and \(t_2 = \tan\left(\frac{\beta}{2}\right)\), we have \[\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}, \qquad \cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\]</p><p><strong>Step 3: Step-by-Step Working</strong><br/>Substituting into \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta - 1 = 0\) and multiplying by \((1 + t_1^2)(1 + t_2^2)\): \[2\left[(1 - t_2^2)(1 + t_1^2) - (1 - t_1^2)(1 + t_2^2)\right] + (1 - t_1^2)(1 - t_2^2) - (1 + t_1^2)(1 + t_2^2) = 0\] Simplifying each bracket: \[2\left[2(t_1^2 - t_2^2)\right] - 2(t_1^2 + t_2^2) = 0 \implies 2t_1^2 - 6t_2^2 = 0 \implies t_1^2 = 3t_2^2\] Hence, \(\tan\left(\frac{\alpha}{2}\right) = \pm\sqrt{3}\tan\left(\frac{\beta}{2}\right)\).</p><p><strong>Step 4: Issue Requiring Manual Review</strong><br/>Because both signs \(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) and \(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\) are valid branches for different pairs \((\alpha, \beta)\) (neither holds universally for all solutions, and the question was bonused with \(+4\) marks to all candidates in the official review), the intended interpretation and scoring cannot be resolved uniquely. The appended choice ("This question requires manual review; its text, options, or answer may be unclear.") is a temporary placeholder, not part of the source paper.</p>]]></text>
     </generalfeedback>
     <defaultgrade>4.0000000</defaultgrade>
     <penalty>0.0000000</penalty>
@@ -176,7 +174,7 @@
     <single>false</single>
     <shuffleanswers>false</shuffleanswers>
     <answernumbering>ABCD</answernumbering>
-    <answer fraction="0" format="html">
+    <answer fraction="100" format="html">
       <text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text>
     </answer>
     <answer fraction="0" format="html">
@@ -188,9 +186,7 @@
     <answer fraction="0" format="html">
       <text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) - \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text>
     </answer>
-    <answer fraction="100" format="html">
-      <text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.</p>]]></text>
-    </answer>
+
     <tags>
       <tag><text>standard:jee-advanced</text></tag>
       <tag><text>year:2017</text></tag>
@@ -204,7 +200,7 @@
       <tag><text>media:text</text></tag>
       <tag><text>multiconcept:false</text></tag>
       <tag><text>review:required</text></tag>
-    <tag><text>grading:unsupported</text></tag></tags>
+    </tags>
   </question>
 <question type="bsconditional">
     <name><text>JEEADVANCED_MATHEMATICS_2017_SECTION2_Q46 - Monotonicity and lower bound from differential inequality</text></name>

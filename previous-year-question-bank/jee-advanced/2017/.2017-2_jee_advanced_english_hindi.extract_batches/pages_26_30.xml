@@ -118,10 +118,10 @@ Therefore, the required probability is:
       <tag><text>multiconcept:true</text></tag>
     <tag><text>review:required</text></tag></tags>
   </question>
-<question type="multichoice">
+<question type="bsbonuschoice">
     <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q44 - Derivative of integral with inverse sine integrand</text></name>
     <questiontext format="html"><text><![CDATA[<p>If \(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t) \, dt\), then</p><hr/><p>यदि \(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t) \, dt\) है, तो:</p>]]></text></questiontext>
-    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value of \(\sin^{-1}(t)\) is continuous on \([-1, 1]\) and takes values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Both \(\sin x\) and \(\sin(2x)\) lie in \([-1, 1]\) for all \(x \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton–Leibniz differentiation under the integral sign:
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Official bonus:</strong> All candidates receive 4 marks, including for no answer.</p><p><strong>आधिकारिक बोनस:</strong> सभी उम्मीदवारों को उत्तर न देने पर भी 4 अंक मिलते हैं।</p>]]><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(g(x) = \int_{\sin x}^{\sin(2x)} \sin^{-1}(t)\,dt\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>The principal value of \(\sin^{-1}(t)\) is continuous on \([-1, 1]\) and takes values in \(\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\). Both \(\sin x\) and \(\sin(2x)\) lie in \([-1, 1]\) for all \(x \in \mathbb{R}\).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>By Newton–Leibniz differentiation under the integral sign:
 \[g'(x) = \sin^{-1}(\sin 2x) \cdot \frac{d}{dx}(\sin 2x) - \sin^{-1}(\sin x) \cdot \frac{d}{dx}(\sin x) = 2\cos(2x)\sin^{-1}(\sin 2x) - \cos x\sin^{-1}(\sin x)\]</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Evaluating at \(x = \frac{\pi}{2}\):
 Since \(\sin(\pi) = 0\), \(\sin^{-1}(0) = 0\); and since \(\cos\left(\frac{\pi}{2}\right) = 0\) while \(\sin^{-1}\left(\sin\frac{\pi}{2}\right) = \frac{\pi}{2}\):
 \[g'\left(\frac{\pi}{2}\right) = 2\cos(\pi)\sin^{-1}(0) - \cos\left(\frac{\pi}{2}\right)\sin^{-1}(1) = 2(-1)(0) - 0\left(\frac{\pi}{2}\right) = 0\]
@@ -142,11 +142,11 @@ None of the four original choices matches \(g'\left(\frac{\pi}{2}\right) = 0\) o
     <single>false</single>
     <shuffleanswers>false</shuffleanswers>
     <answernumbering>ABCD</answernumbering>
-    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = -2\pi\)</p>]]></text></answer>
-    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = 2\pi\)</p>]]></text></answer>
-    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = 2\pi\)</p>]]></text></answer>
-    <answer fraction="-50" format="html"><text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = -2\pi\)</p>]]></text></answer>
-    <answer fraction="100" format="html"><text><![CDATA[<p>None of the original options is correct.<br/>मूल विकल्पों में से कोई भी सही नहीं है।</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = -2\pi\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = 2\pi\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g'\left(\frac{\pi}{2}\right) = 2\pi\)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>\(g'\left(-\frac{\pi}{2}\right) = -2\pi\)</p>]]></text></answer>
+
     <tags>
       <tag><text>standard:jee-advanced</text></tag>
       <tag><text>year:2017</text></tag>
@@ -160,12 +160,12 @@ None of the four original choices matches \(g'\left(\frac{\pi}{2}\right) = 0\) o
       <tag><text>calculation:light</text></tag>
       <tag><text>media:text</text></tag>
       <tag><text>multiconcept:false</text></tag>
-    <tag><text>review:required</text></tag><tag><text>grading:unsupported</text></tag></tags>
+    <tag><text>review:required</text></tag></tags>
   </question>
-<question type="multichoice">
+<question type="bsbonuschoice">
     <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q45 - Trigonometric relation between alpha and beta half-angles</text></name>
     <questiontext format="html"><text><![CDATA[<p>Let \(\alpha\) and \(\beta\) be nonzero real numbers such that \(2(\cos \beta - \cos \alpha) + \cos \alpha \cos \beta = 1\). Then which of the following is/are true?</p><hr/><p>मान लीजिए \(\alpha\) और \(\beta\) अशून्य वास्तविक संख्याएँ इस प्रकार हैं कि \(2(\cos \beta - \cos \alpha) + \cos \alpha \cos \beta = 1\) है। तब निम्नलिखित में से कौन-सा/से सत्य है/हैं?</p>]]></text></questiontext>
-    <generalfeedback format="html"><text><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \neq 0\) are real numbers satisfying \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) and \(t_2 = \tan\left(\frac{\beta}{2}\right)\) (assuming \(\alpha, \beta\) are not odd multiples of \(\pi\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the half-angle tangent identities \(\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}\) and \(\cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting into the given equation and multiplying by \((1 + t_1^2)(1 + t_2^2)\):
+    <generalfeedback format="html"><text><![CDATA[<p><strong>Official bonus:</strong> All candidates receive 4 marks, including for no answer.</p><p><strong>आधिकारिक बोनस:</strong> सभी उम्मीदवारों को उत्तर न देने पर भी 4 अंक मिलते हैं।</p>]]><![CDATA[<p><strong>Step 1: Given Data and Conditions</strong><br/>\(\alpha, \beta \neq 0\) are real numbers satisfying \(2(\cos\beta - \cos\alpha) + \cos\alpha\cos\beta = 1\).</p><p><strong>Step 2: Assumptions and Sign Conventions</strong><br/>Let \(t_1 = \tan\left(\frac{\alpha}{2}\right)\) and \(t_2 = \tan\left(\frac{\beta}{2}\right)\) (assuming \(\alpha, \beta\) are not odd multiples of \(\pi\)).</p><p><strong>Step 3: Relevant Formulae and Principles</strong><br/>Using the half-angle tangent identities \(\cos\alpha = \frac{1 - t_1^2}{1 + t_1^2}\) and \(\cos\beta = \frac{1 - t_2^2}{1 + t_2^2}\).</p><p><strong>Step 4: Step-by-Step Working</strong><br/>Substituting into the given equation and multiplying by \((1 + t_1^2)(1 + t_2^2)\):
 \[2\left[(1 - t_2^2)(1 + t_1^2) - (1 - t_1^2)(1 + t_2^2)\right] + (1 - t_1^2)(1 - t_2^2) = (1 + t_1^2)(1 + t_2^2)\]
 Simplifying:
 \[4(t_1^2 - t_2^2) = 2(t_1^2 + t_2^2) \implies t_1^2 = 3t_2^2 \implies \tan\left(\frac{\alpha}{2}\right) = \pm\sqrt{3}\tan\left(\frac{\beta}{2}\right)\]
@@ -180,11 +180,11 @@ Thus, for any given pair \((\alpha, \beta)\) satisfying the equation, either \(\
     <single>false</single>
     <shuffleanswers>false</shuffleanswers>
     <answernumbering>ABCD</answernumbering>
-    <answer fraction="0" format="html"><text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
+    <answer fraction="100" format="html"><text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) + \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
     <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) + \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
     <answer fraction="0" format="html"><text><![CDATA[<p>\(\tan\left(\frac{\alpha}{2}\right) - \sqrt{3}\tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
     <answer fraction="0" format="html"><text><![CDATA[<p>\(\sqrt{3}\tan\left(\frac{\alpha}{2}\right) - \tan\left(\frac{\beta}{2}\right) = 0\)</p>]]></text></answer>
-    <answer fraction="100" format="html"><text><![CDATA[<p>This question requires manual review; its text, options, or answer may be unclear.<br/>इस प्रश्न को मैन्युअल समीक्षा की आवश्यकता है; इसका पाठ, विकल्प या उत्तर अस्पष्ट हो सकता है।</p>]]></text></answer>
+
     <tags>
       <tag><text>standard:jee-advanced</text></tag>
       <tag><text>year:2017</text></tag>
@@ -199,7 +199,7 @@ Thus, for any given pair \((\alpha, \beta)\) satisfying the equation, either \(\
       <tag><text>media:text</text></tag>
       <tag><text>multiconcept:false</text></tag>
       <tag><text>review:required</text></tag>
-    <tag><text>grading:unsupported</text></tag></tags>
+    </tags>
   </question>
 <question type="bsconditional">
     <name><text>JEEADVANCED_MATHEMATICS_2017_SEC2_Q46 - Properties of differentiable function satisfying f'(x) greater than 2f(x)</text></name>
